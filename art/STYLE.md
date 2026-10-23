@@ -1,4 +1,4 @@
-# ICT Learning art style guide
+# Jifunze Hub art style guide
 
 Goal: a friendly, polished, original look for Kenyan Junior School learners (Grades 7-9), similar in warmth and playfulness to a good educational cartoon. Do not imitate any named artist or product.
 

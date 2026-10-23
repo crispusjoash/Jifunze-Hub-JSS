@@ -1,4 +1,4 @@
-// ICT Learning lesson engine v2: Fusion-style mind-map menus, animated scene lessons, owl quizzes, game and assessment sections.
+// Jifunze Hub lesson engine v2: Fusion-style mind-map menus, animated scene lessons, owl quizzes, game and assessment sections.
 // All content is JSON under /content; all art is generated from art.js. Fully offline.
 const $ = (s) => document.querySelector(s);
 const el = (t, c, h) => { const e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; };
@@ -22,7 +22,7 @@ $('#next').onclick = () => ui.onNext && ui.onNext(); $('#back').onclick = () => 
 $('#close').onclick = () => courseMenu(); $('#t-menu').onclick = () => (ctx.mod ? moduleMap(ctx.mod) : courseMenu());
 $('#t-font').onclick = () => frame.style.setProperty('--fs', frame.style.getPropertyValue('--fs') === '1.2' ? '1' : '1.2');
 function overlay(html) { const o = $('#overlay'); if (!o.hidden) { o.hidden = true; return; } o.innerHTML = html; o.hidden = false; }
-$('#t-help').onclick = () => overlay('<h2>How to use ICT Learning</h2><dl><dt>Next / Back arrows</dt><dd>Move through a lesson. Next unlocks when an activity is complete.</dd><dt>Menu button</dt><dd>Returns to the module map.</dd><dt>Book button</dt><dd>Opens the glossary.</dd><dt>A button</dt><dd>Makes the text bigger or smaller.</dd><dt>Quick questions, Game, Assessment</dt><dd>Practice and check what you learned.</dd></dl>');
+$('#t-help').onclick = () => overlay('<h2>How to use Jifunze Hub</h2><dl><dt>Next / Back arrows</dt><dd>Move through a lesson. Next unlocks when an activity is complete.</dd><dt>Menu button</dt><dd>Returns to the module map.</dd><dt>Book button</dt><dd>Opens the glossary.</dd><dt>A button</dt><dd>Makes the text bigger or smaller.</dd><dt>Quick questions, Game, Assessment</dt><dd>Practice and check what you learned.</dd></dl>');
 $('#t-gloss').onclick = () => overlay('<h2>Glossary</h2><dl>' + ((ctx.mod && ctx.mod.glossary) || []).map((g) => `<dt>${esc(g.term)}</dt><dd>${esc(g.def)}</dd>`).join('') + '</dl>' + ((ctx.mod && ctx.mod.glossary) ? '' : '<p>Open a module to see its glossary.</p>'));
 function reset(strip) { view.innerHTML = ''; $('#overlay').hidden = true; ui.onNext = ui.onBack = null; setUI({ strip }); }
 
@@ -150,15 +150,19 @@ kinds.order = (p, v, api) => { const { a, pn } = activity(p, v, p.prompt, 'Click
     if (i === next) { c.classList.add('done'); got.append(el('li', '', p.items[i])); if (++next === p.items.length) { api.record(miss === 0); cheer(a); api.unlock(); } } else { miss++; c.classList.add('shake'); setTimeout(() => c.classList.remove('shake'), 350); } }; list.append(c); });
   pn.append(list, el('b', '', 'Your order:'), got); return { gate: true }; };
 kinds.hotspot = (p, v, api) => {
-  const sc = stage(p); v.append(sc); let found = 0; const cnt = el('div', 'hotcount', `Found 0 / ${p.hazards.length}`); sc.append(cnt);
-  put(sc, el('div', 'bubble', esc(p.prompt))).style.cssText = 'left:300px;top:14px;--tail:60px;max-width:360px;font-size:14px;padding:8px 12px';
-  // hazards may be given in scene units (x, y, r: drawn scene) or normalised image coordinates (nx, ny, nr: generated scene, mapped like object-fit:cover)
-  const posY = p.posY ?? 0.72, cover = (h) => { if (h.nx == null) { const t = su(h.x, h.y); return { x: t.x, y: t.y, r: h.r * 1.27 }; }
-    const sc2 = Math.max(1014 / 1672, 507 / 941), dw = 1672 * sc2, dh = 941 * sc2; return { x: (1014 - dw) / 2 + h.nx * dw, y: (507 - dh) * posY + h.ny * dh, r: h.nr * dw }; };
-  p.hazards.forEach((h) => { const q = cover(h), r = q.r, d = el('div', 'hot'); d.style.cssText = `left:${q.x}px;top:${q.y}px;width:${r * 2}px;height:${r * 2}px`;
-    d.onclick = (e) => { e.stopPropagation(); if (d.classList.contains('found')) return; d.classList.add('found'); const lab = el('div', 'hotlabel', esc(h.label)); lab.style.cssText = `left:${q.x}px;top:${q.y + r + 30 > 500 ? q.y - r - 26 : q.y + r + 4}px`; /* flip above when it would leave the view */ sc.append(lab); cnt.textContent = `Found ${++found} / ${p.hazards.length}`; api.record(true);
-      if (found === p.hazards.length) { cnt.style.background = '#2e9e5b'; api.unlock(); } }; sc.append(d); });
-  sc.onclick = (e) => { if (e.target.closest('.hot') || found === p.hazards.length) return; const r = sc.getBoundingClientRect(), k = r.width / 1014; const m = el('div', 'hot miss'); m.style.cssText = `left:${(e.clientX - r.left) / k}px;top:${(e.clientY - r.top) / k}px;width:40px;height:40px;pointer-events:none`; sc.append(m); setTimeout(() => m.remove(), 400); };
+  // The picture sits below a strip (BAR px) that holds the prompt, the counter and the names of the hazards found,
+  // so nothing but thin rings is ever drawn over the picture itself.
+  const BAR = 98, sc = stage(p); v.append(sc); let found = 0; const N = p.hazards.length;
+  const img = sc.querySelector('.scene-img'); if (img) img.style.cssText = `top:${BAR}px;height:calc(100% - ${BAR}px);object-position:center ${(p.posY ?? 0.72) * 100}%`;
+  const bar = el('div', 'hotbar', `<div class="hbtop"><span class="hbprompt">${esc(p.prompt)}</span><span class="hotcount2">Found 0 / ${N}</span></div><div class="hbchips"></div>`); sc.append(bar);
+  const cnt = bar.querySelector('.hotcount2'), chips = bar.querySelector('.hbchips');
+  // hazards: normalised image coordinates (nx, ny, nr), mapped like object-fit:cover into the area below the strip
+  const posY = p.posY ?? 0.72, AH = 507 - BAR, cover = (h) => { if (h.nx == null) { const t = su(h.x, h.y); return { x: t.x, y: t.y, r: h.r * 1.27 }; }
+    const k = Math.max(1014 / 1672, AH / 941), dw = 1672 * k, dh = 941 * k; return { x: (1014 - dw) / 2 + h.nx * dw, y: BAR + (AH - dh) * posY + h.ny * dh, r: h.nr * dw }; };
+  p.hazards.forEach((h) => { const q = cover(h), r = q.r, d = el('div', 'hot'); d.style.cssText = `left:${q.x}px;top:${q.y}px;width:${r * 2}px;height:${r * 2}px`; d.title = '';
+    d.onclick = (e) => { e.stopPropagation(); if (d.classList.contains('found')) return; d.classList.add('found'); chips.append(el('span', 'hchip', '✓ ' + esc(h.label))); cnt.textContent = `Found ${++found} / ${N}`; sfx.play('ok'); api.record(true);
+      if (found === N) { cnt.classList.add('done'); api.unlock(); } }; sc.append(d); });
+  sc.onclick = (e) => { if (e.target.closest('.hot') || found === N) return; const r = sc.getBoundingClientRect(), k = r.width / 1014; const m = el('div', 'hot miss'); m.style.cssText = `left:${(e.clientX - r.left) / k}px;top:${(e.clientY - r.top) / k}px;width:40px;height:40px;pointer-events:none`; sc.append(m); setTimeout(() => m.remove(), 400); };
   return { gate: true };
 };
 

@@ -1,4 +1,4 @@
-# ICT Learning - CBC Grade 7-9 (Fusion-style interactive lessons)
+# Jifunze Hub - CBC Grade 7-9 (Fusion-style interactive lessons)
 
 Offline HTML5 lesson player. Content is JSON in `content/`, art is generated in `app/art.js` (original SVG, no external images).
 

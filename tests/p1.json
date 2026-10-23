@@ -1,0 +1,5 @@
+[{"eval":"(async()=>{const w=ms=>new Promise(r=>setTimeout(r,ms)); ictl.courseMenu(); await w(700); document.querySelector('.node:not(.locked)').click(); await w(700); ictl.ctx.mod=null; document.querySelector('.node:not(.locked)').click(); for(let t=0;t<60&&!ictl.ctx.mod;t++) await w(100); await w(700); window.M=ictl.ctx.mod; const t=M.topics[0]; ictl.runItem(M,t,t.items[0]); await w(900); document.querySelector('#next').click(); await w(2600);})()","wait":300,"shot":"110_present_point1"},
+ {"eval":"0","wait":4200,"shot":"111_present_point2"},
+ {"eval":"0","wait":16000,"shot":"112_present_later"},
+ {"eval":"document.querySelector('#next').click()","wait":1800,"shot":"113_present_all_shown"},
+ {"eval":"(async()=>{const w=ms=>new Promise(r=>setTimeout(r,ms)); const t=M.topics[1]; ictl.runItem(M,t,t.items.find(i=>i.pages.some(p=>p.type==='hotspot'))); await w(1000); const n=()=>document.querySelector('#next').click(); n(); await w(400); n(); await w(1500); for(const h of document.querySelectorAll('.hot')){h.click(); await w(250);} await w(800);})()","wait":300,"shot":"114_hazard_new"}]

@@ -93,7 +93,7 @@ function logoMark(size = 64) {
   <rect x="4" y="4" width="92" height="92" rx="24" fill="url(#lg1)"/><rect x="18" y="20" width="64" height="44" rx="8" fill="#24113D"/><rect x="40" y="66" width="20" height="8" fill="#24113D"/><rect x="30" y="74" width="40" height="7" rx="3" fill="#24113D"/>
   <path d="M42 30 L42 54 L64 42Z" fill="#FFF4DE"/></svg>`;
 }
-const wordmark = (s = 28) => `<span class="wordmark" style="font-size:${s}px">${logoMark(s * 1.5)}<b>ICT</b> Learning</span>`;
+const wordmark = (s = 28) => `<span class="wordmark" style="font-size:${s}px">${logoMark(s * 1.5)}<b>Jifunze</b> Hub</span>`;
 const ICON_VB = { ladder: '-10 -6 66 162', stepLadder: '-6 -6 78 132', trestle: '-6 -6 132 88', workbench: '-6 -6 202 108', ramp: '-6 -4 184 82', standStool: '-6 -6 82 82', mobileTower: '-6 -6 102 146' };
 const ICON_DRAW = { ladder: () => ladder(0, 0, 150, 0, 46, 6), stepLadder: () => stepLadder(0, 0, 1), trestle: () => trestle(0, 0, 1), workbench: () => workbench(0, 0, 1), ramp: () => ramp(0, 0, 1), standStool: () => standStool(0, 0, 1), mobileTower: () => mobileTower(0, 0, 1) };
 function icon(k, size = 90) { const u = typeof ART !== 'undefined' && (ART.icon(k) || ART.pic(k)); if (u) return `<img src="${u}" style="width:${size}px;height:${size}px;object-fit:contain" alt="" draggable="false">`; return ICON_DRAW[k] ? `<svg viewBox="${ICON_VB[k]}" width="${size}" height="${size}">${ICON_DRAW[k]()}</svg>` : ''; }

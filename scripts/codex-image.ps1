@@ -2,7 +2,8 @@ param(
   [Parameter(Mandatory)][string]$Prompt,
   [Parameter(Mandatory)][string]$Target,
   [int]$TimeoutSec = 300,
-  [switch]$NewChat
+  [switch]$NewChat,
+  [string]$RefImage = ''                     # optional reference picture pasted into the chat before the prompt (run with powershell -STA)
 )
 # Drives the OPEN Codex desktop app (process "ChatGPT"): focus -> (new chat) -> paste -> Enter -> wait for the PNG.
 # Coordinates assume a 1600x900 screen with the Codex window maximised (see test_screenshots/cx0.png).
@@ -24,7 +25,14 @@ try {
   if ([CXI]::IsIconic($win.MainWindowHandle)) { [CXI]::ShowWindow($win.MainWindowHandle, 9) | Out-Null }
   [CXI]::SetForegroundWindow($win.MainWindowHandle) | Out-Null; Start-Sleep 1
   if ($NewChat) { [CXI]::Click(122, 112); Start-Sleep 2; [CXI]::Click(578, 766) } else { [CXI]::Click(800, 766) }
-  Start-Sleep 1; [System.Windows.Forms.SendKeys]::SendWait('^v'); Start-Sleep 1; [System.Windows.Forms.SendKeys]::SendWait('{ENTER}')
+  Start-Sleep 1
+  if ($RefImage) {
+    Add-Type -AssemblyName System.Drawing
+    $img = [System.Drawing.Image]::FromFile($RefImage); [System.Windows.Forms.Clipboard]::SetImage($img); $img.Dispose()
+    [System.Windows.Forms.SendKeys]::SendWait('^v'); Start-Sleep 3
+    Set-Clipboard -Value $full; Start-Sleep 0.5
+  }
+  [System.Windows.Forms.SendKeys]::SendWait('^v'); Start-Sleep 1; [System.Windows.Forms.SendKeys]::SendWait('{ENTER}')
 } finally { Start-Sleep 1; if ($null -ne $old) { Set-Clipboard -Value $old } }
 $t0 = Get-Date
 while (((Get-Date) - $t0).TotalSeconds -lt $TimeoutSec) { if (Test-Path $Target) { Start-Sleep 2; "ready: $Target ({0:N0} bytes, {1:N0}s)" -f (Get-Item $Target).Length, ((Get-Date) - $t0).TotalSeconds; exit 0 }; Start-Sleep 3 }

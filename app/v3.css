@@ -63,3 +63,7 @@
 .bhead { display:flex; align-items:center; gap:8px; color:var(--purple); margin-bottom:6px; } .bhead b { font-size:calc(15px * var(--fs)); }
 .qlabel { position:absolute; right:26px; top:16px; width:300px; background:#fff; border:5px solid #d6453d; border-radius:6px; padding:0 0 8px; font-size:calc(13px * var(--fs)); box-shadow:0 5px 14px rgba(0,0,0,.4); } .qlabel .lhead { background:#d6453d; color:#fff; font-weight:800; text-align:center; padding:4px; letter-spacing:1px; } .qlabel .lsym { display:flex; justify-content:center; gap:6px; padding:6px; } .qlabel ul { margin:0; padding:0 12px 0 28px; line-height:1.35; }
 .credits-link { position:absolute; left:20px; bottom:8px; font-size:12px; color:var(--purple); text-decoration:underline; cursor:pointer; z-index:4; opacity:.8; }
+
+/* scenario and profile */
+.interests { display:flex; flex-wrap:wrap; gap:10px; margin:4px 0 12px; } .interest { display:flex; align-items:center; gap:6px; padding:5px 12px 5px 6px; background:#fff; border:2px solid var(--purple); border-radius:30px; font-weight:700; font-size:calc(14px * var(--fs)); cursor:pointer; box-shadow:0 3px 0 rgba(0,0,0,.2); } .interest.on { background:var(--amber); }
+.careers { display:grid; grid-template-columns:1fr 1fr; gap:8px; max-height:210px; overflow:auto; } .career { display:flex; gap:10px; align-items:center; padding:6px 10px; background:#f5effb; border-radius:10px; font-size:calc(13px * var(--fs)); animation:fadein .3s both; } .career.strong { background:#fff2d3; outline:2px solid var(--amber); } .hintline { color:#777; padding:8px; }

@@ -34,7 +34,7 @@ window.buildQuestion = (q, label, o) => {
 // ---------- picture credits (from art/licence-log.json) with a link on the course menu
 async function showCredits() {
   let rows = '';
-  try { const log = await (await fetch('../art/licence-log.json')).json(); rows = log.map((e) => `<tr><td>${esc(e.file.split('/').pop())}</td><td>${esc(e.author || 'Unknown')}</td><td>${esc(e.license)}</td><td>${esc(e.source_page.replace('https://', ''))}</td></tr>`).join(''); } catch (_) { rows = '<tr><td colspan="4">Credits list unavailable.</td></tr>'; }
+  try { const log = await (await fetch('../art/licence-log.json')).json(); rows = log.map((e) => `<tr><td>${esc(e.file.split('/').pop())}</td><td>${esc((e.author || 'Unknown').replace(/^(.+?)$/, '$1'))}</td><td>${esc(e.license)}</td><td>${esc(e.source_page.replace('https://', ''))}</td></tr>`).join(''); } catch (_) { rows = '<tr><td colspan="4">Credits list unavailable.</td></tr>'; }
   overlay(`<h2>Picture credits</h2><p>Characters, scenes and most icons were created for ICT Learning with AI image tools and then edited.</p><p>The hazard pictograms, safety signs and photo below are public-domain files from Wikimedia Commons (the photo has been colour-graded and framed).</p><table class="lv" style="color:#FFF4DE"><tr><th>File</th><th>Author</th><th>Licence</th><th>Source</th></tr>${rows}</table>`);
 }
 const _courseMenu = courseMenu;
@@ -43,3 +43,27 @@ function addCreditsLink() { const m = view.querySelector('.map'); if (!m || m.qu
 addCreditsLink();
 window.ictl.showCredits = showCredits;
 window.ictl.courseMenu = window.courseMenu;
+
+// ---------- scenario: a short story with a decision; each choice gives feedback and the page unlocks when the best choice is found
+// p.story (text), p.choices [{text, ok, feedback}]
+kinds.scenario = (p, v, api) => {
+  const { a, pn } = activity(p, v, p.title, p.story); const wrap = el('div'); let tried = 0, solved = false; const fb = el('div', 'fb');
+  p.choices.forEach((c) => { const d = el('div', 'opt', `<span class="n">${p.choices.indexOf(c) + 1}</span><span>${c.text}</span>`); d.style.cssText = 'border-color:#d9cdb6;margin:8px 0';
+    d.onclick = () => { if (solved || d.classList.contains('wrong')) return; tried++; d.classList.add(c.ok ? 'right' : 'wrong'); fb.className = 'fb ' + (c.ok ? 'good' : 'bad'); fb.textContent = c.feedback; sfx.play(c.ok ? 'ok' : 'bad');
+      if (c.ok) { solved = true; api.record(tried === 1); cheer(a); api.unlock(); } }; wrap.append(d); });
+  pn.append(wrap, fb); return { gate: true };
+};
+
+// ---------- profile: choose your interests, see matching careers (no scoring; exploration only)
+// p.interests [{id,label,icon}], p.careers [{label,icon,needs:[ids],info}]
+kinds.profile = (p, v, api) => {
+  const { a, pn } = activity(p, v, p.title, p.hint || 'Tap up to three things you enjoy. Careers that match them light up.');
+  const chosen = new Set(); const row = el('div', 'interests'), out = el('div', 'careers'); let touched = false;
+  const render = () => { out.innerHTML = ''; const list = p.careers.map((c) => ({ c, n: c.needs.filter((x) => chosen.has(x)).length })).filter((x) => x.n > 0).sort((x, y) => y.n - x.n);
+    if (!list.length) { out.innerHTML = '<div class="hintline">Pick something you enjoy to see matching careers.</div>'; return; }
+    list.forEach(({ c, n }) => out.append(el('div', 'career' + (n > 1 ? ' strong' : ''), `${icon(c.icon, 56)}<div><b>${esc(c.label)}</b><div>${esc(c.info)}</div></div>`))); };
+  p.interests.forEach((it) => { const d = el('div', 'interest', `${icon(it.icon, 52)}<span>${esc(it.label)}</span>`); d.onclick = () => { sfx.play('click');
+      if (chosen.has(it.id)) { chosen.delete(it.id); d.classList.remove('on'); } else if (chosen.size < 3) { chosen.add(it.id); d.classList.add('on'); }
+      render(); if (!touched && chosen.size >= 2) { touched = true; cheer(a); api.record(true); api.unlock(); } }; row.append(d); });
+  render(); pn.append(row, out); return { gate: true };
+};

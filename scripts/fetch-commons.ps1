@@ -6,7 +6,7 @@ New-Item -ItemType Directory -Force $OutDir | Out-Null
 $titles = ($Names | ForEach-Object { 'File:' + $_ }) -join '|'
 $api = 'https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|size|sha1|extmetadata&iiextmetadatafilter=LicenseShortName|LicenseUrl|Artist&titles=' + [uri]::EscapeDataString($titles)
 $r = Invoke-RestMethod -Uri $api -UserAgent $ua
-$existing = @(); if (Test-Path $Log) { $existing = @(Get-Content $Log -Raw | ConvertFrom-Json) }
+$existing = @(); if (Test-Path $Log) { $existing = ConvertFrom-Json -InputObject (Get-Content $Log -Raw) }  # keep earlier entries (InputObject keeps the JSON array intact)
 $entries = New-Object System.Collections.ArrayList; foreach ($e in $existing) { [void]$entries.Add($e) }
 $failed = @()
 foreach ($p in $r.query.pages.PSObject.Properties.Value) {
@@ -18,7 +18,7 @@ foreach ($p in $r.query.pages.PSObject.Properties.Value) {
     Start-Sleep 4
   }
   if (& $good) {
-    $author = (($m.Artist.value -replace '<[^>]+>', '') -replace '\s+', ' ').Trim()
+    $author = (($m.Artist.value -replace '<[^>]+>', '') -replace '\s+', ' ').Trim(); $author = [regex]::Replace($author, '^(.+?)\1$', '$1')  # Commons repeats some author strings
     $entry = [pscustomobject]@{ file = ($dest -replace '\\', '/'); title = $p.title; source_page = 'https://commons.wikimedia.org/wiki/' + ($p.title -replace ' ', '_'); original_url = $url; author = $author; license = $m.LicenseShortName.value; license_url = $m.LicenseUrl.value; retrieved = (Get-Date -Format 'yyyy-MM-dd'); sha1_verified = $true; credit_required = ($m.LicenseShortName.value -notmatch 'CC0|Public domain') }
     $dup = $entries | Where-Object { $_.file -eq $entry.file }; if ($dup) { [void]$entries.Remove($dup) }; [void]$entries.Add($entry)
   } else { $failed += $fn; if (Test-Path $dest) { [System.IO.File]::Delete((Resolve-Path $dest).Path) } }

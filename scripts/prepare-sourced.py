@@ -12,9 +12,13 @@ for f in os.listdir(SRC):
 
 PURPLE, AMBER, CREAM = (36, 17, 61), (232, 164, 43), (255, 244, 222)
 
-def grade(im, size=520, strength=0.38, radius=48):
-    im = ImageOps.exif_transpose(im).convert('RGB'); s = min(im.size); l, t = (im.width - s) // 2, (im.height - s) // 2
-    im = im.crop((l, t, l + s, t + s)).resize((size, size), Image.LANCZOS)
+def grade(im, size=520, strength=0.38, radius=48, crop=None):
+    im = ImageOps.exif_transpose(im).convert('RGB')
+    if crop:  # (centre x, centre y, side) in source pixels, chosen by eye so the subject is framed and logos are left out
+        cx, cy, side = crop; l, t = max(0, min(im.width - side, cx - side // 2)), max(0, min(im.height - side, cy - side // 2)); im = im.crop((l, t, l + side, t + side))
+    else:
+        s = min(im.size); l, t = (im.width - s) // 2, (im.height - s) // 2; im = im.crop((l, t, l + s, t + s))
+    im = im.resize((size, size), Image.LANCZOS)
     im = ImageEnhance.Contrast(ImageEnhance.Color(im).enhance(0.85)).enhance(1.12)
     duo = ImageOps.colorize(ImageOps.grayscale(im), black=PURPLE, white=CREAM, mid=AMBER)  # purple -> amber -> cream tone map
     im = Image.blend(im, duo, strength)
@@ -23,9 +27,14 @@ def grade(im, size=520, strength=0.38, radius=48):
     border = Image.new('RGBA', im.size, (0, 0, 0, 0)); ImageDraw.Draw(border).rounded_rectangle([3, 3, size - 4, size - 4], radius - 3, outline=AMBER + (255,), width=6)
     return Image.alpha_composite(out, border)
 
+PHOTOS = {  # file prefix -> (output name, crop centre/side in source px)
+    'Kerosene-lamp-01': ('kerosene-lamp.png', None), 'Kenyan_farmer_with_a_biogas_lamp': ('farmer-biogas.png', None),
+    'Connecting_Classrooms': ('tabichi.png', (2350, 1500, 2400)), '2018_London_Marathon_Eliud_Kipchoge': ('kipchoge.png', (3270, 1150, 1900)),
+}
 for f in os.listdir(SRC):
     if f.lower().endswith(('.jpg', '.jpeg')):
-        out = grade(Image.open(os.path.join(SRC, f)))
-        name = {'Kerosene-lamp-01.JPG': 'kerosene-lamp.png'}.get(f, os.path.splitext(f)[0].lower() + '.png')
+        key = next((k for k in PHOTOS if f.startswith(k)), None)
+        name, crop = PHOTOS[key] if key else (os.path.splitext(f)[0].lower() + '.png', None)
+        out = grade(Image.open(os.path.join(SRC, f)), crop=crop)
         out.save(os.path.join(WEB, 'photos', name), optimize=True); print('photo', f, '->', name)
 print('prepared sourced images')

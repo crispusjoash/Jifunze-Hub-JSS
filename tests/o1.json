@@ -1,0 +1,7 @@
+[{"eval":"(async()=>{const w=ms=>new Promise(r=>setTimeout(r,ms)); window.openItem=(ti,id)=>{ const t=M.topics[ti]; ictl.runItem(M,t,t.items.find(i=>i.id===id)); }; ictl.courseMenu(); await w(800); document.querySelectorAll('.node:not(.locked)')[1].click(); await w(900);})()","wait":300,"shot":"130_strand2_menu"},
+ {"eval":"(async()=>{const w=ms=>new Promise(r=>setTimeout(r,ms)); ictl.ctx.mod=null; document.querySelectorAll('.node:not(.locked)')[0].click(); for(let t=0;t<60&&!ictl.ctx.mod;t++) await w(100); await w(900); window.M=ictl.ctx.mod;})()","wait":300,"shot":"131_module_map_2_1"},
+ {"eval":"(async()=>{const w=ms=>new Promise(r=>setTimeout(r,ms)); openItem(0,'n2'); await w(1500); document.querySelectorAll('.xhot')[3].click(); await w(1800);})()","wait":300,"shot":"132_explore_parts"},
+ {"eval":"(async()=>{const w=ms=>new Promise(r=>setTimeout(r,ms)); openItem(0,'n3'); await w(1500); document.querySelector('button[data-k=proj][data-v=cavalier]').click(); await w(300); document.querySelector('button[data-k=angle][data-v=30]').click(); await w(600);})()","wait":300,"shot":"133_lab_cavalier30"},
+ {"eval":"(async()=>{const w=ms=>new Promise(r=>setTimeout(r,ms)); openItem(1,'n2'); await w(3500);})()","wait":300,"shot":"134_drawsteps_early"},
+ {"eval":"0","wait":9000,"shot":"135_drawsteps_mid"},
+ {"eval":"0","wait":16000,"shot":"136_drawsteps_end"}]

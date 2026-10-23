@@ -69,7 +69,7 @@ function buildQuestion(q, label, o) {
   if (t === 'mcq') { const wrap = el('div', 'opts'); items = q.options.map((op, k) => { const d = el('div', 'opt', `<span class="n">${k + 1}</span><span>${op.text}</span>`); d.onclick = () => { if (d.locked) return; sfx.play('click'); if (multi) d.classList.toggle('sel'); else { items.forEach((x) => x.classList.remove('sel')); d.classList.add('sel'); } change(); }; wrap.append(d); return d; }); root.append(wrap); }
   if (t === 'image' || t === 'tf') { const wrap = el('div', 'tiles' + (t === 'tf' ? ' tf' : q.options.length === 3 ? ' three' : '')); if (q.image) wrap.style.top = '210px';
     const opts = t === 'tf' ? [{ label: 'True', big: '✔', c: '#2e9e5b' }, { label: 'False', big: '✘', c: '#d6453d' }] : q.options;
-    items = opts.map((op, k) => { const pic = op.icon ? icon(op.icon, 110) : op.angle != null ? ladderAngle(op.angle, 120) : op.big ? `<div class="big" style="color:${op.c}">${op.big}</div>` : '';
+    items = opts.map((op, k) => { const pic = op.block ? OB.thumb(op.block) : op.icon ? icon(op.icon, 110) : op.angle != null ? ladderAngle(op.angle, 120) : op.big ? `<div class="big" style="color:${op.c}">${op.big}</div>` : '';
       const d = el('div', 'tile', `${pic}<div class="lab">${esc(op.label || '')}</div>`); d.onclick = () => { if (d.locked) return; sfx.play('click'); if (multi) d.classList.toggle('sel'); else { items.forEach((x) => x.classList.remove('sel')); d.classList.add('sel'); } change(); }; wrap.append(d); return d; }); root.append(wrap); }
   let slots = [], chips = [];
   if (t === 'fill') {

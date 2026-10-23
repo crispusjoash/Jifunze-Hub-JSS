@@ -1,7 +1,7 @@
 (async () => {
   const w = (ms) => new Promise((r) => setTimeout(r, ms)); const q = (s) => document.querySelector(s), qa = (s) => [...document.querySelectorAll(s)];
   const out = []; const errs = []; window.addEventListener('error', (e) => errs.push(e.message)); localStorage.clear();
-  ictl.courseMenu(); await w(600); q('.node:not(.locked)').click(); await w(600); qa('.node:not(.locked)')[window.PLAY_MOD || 0].click(); for (let t = 0; t < 50 && !ictl.ctx.mod; t++) await w(100); await w(500);
+  ictl.courseMenu(); await w(600); qa('.node:not(.locked)')[window.PLAY_STRAND || 0].click(); await w(600); qa('.node:not(.locked)')[window.PLAY_MOD || 0].click(); for (let t = 0; t < 50 && !ictl.ctx.mod; t++) await w(100); await w(500);
   const mod = ictl.ctx.mod; if (!mod) throw new Error('module did not load'); const next = async () => { q('#next').click(); await w(150); }; const log = (n, r) => out.push([n, r]);
   async function lesson(item) {
     const pages = item.pages; if (item === ictl.ctx.mod.topics.find((t) => t.items.includes(item)).items[0] && pages[0].type !== 'title') throw new Error('first lesson of a topic has no title card');
@@ -13,11 +13,17 @@
       if (p.type === 'order') for (const it of p.items) qa('.panel .chip').find((x) => x.textContent === it && !x.classList.contains('done')).click();
       if (p.type === 'hotspot') qa('.hot').forEach((h) => h.click());
       if (p.type === 'explore') { const hs = qa('.xhot'); if (hs.length !== p.parts.length) throw new Error('explore hotspot count mismatch'); for (const h of hs) { h.click(); await w(120); if (!q('.xline')) throw new Error('no arrow drawn'); if (!q('.xtext').textContent.length) throw new Error('no text'); } await w(200); }
+      if (p.type === 'drawsteps') { for (let k = 0; k < 8; k++) { q('.vb-next').click(); await w(150); } if (!q('.dsall')) throw new Error('drawsteps did not finish'); if (q('.dsall li') === null) throw new Error('no step list'); }
+      if (p.type === 'oblique') { q('button[data-k="proj"][data-v="cavalier"]').click(); q('button[data-k="angle"][data-v="30"]').click(); await w(100); if (!q('.oblsvg')) throw new Error('no drawing'); }
+      if (p.type === 'locate') { for (let ri = 0; ri < p.rounds.length; ri++) { const rd = p.rounds[ri], svg = q('.loc'), L = rd.proj === 'cabinet' ? rd.d / 2 : rd.d, an = (rd.angle * Math.PI) / 180, m = svg.getScreenCTM();
+          const clickAt = (tx, ty) => svg.dispatchEvent(new MouseEvent('click', { clientX: m.a * tx + m.c * ty + m.e, clientY: m.b * tx + m.d * ty + m.f, bubbles: true }));
+          if (ri === 1) { clickAt(20, 20); await w(80); clickAt(25, 25); await w(120); } else { clickAt(90 + rd.w + L * Math.cos(an), 190 - L * Math.sin(an)); await w(120); }
+          const nb = q('.panel .btn'); if (!nb || nb.style.display === 'none') throw new Error('round did not finish'); if (ri < p.rounds.length - 1) { nb.click(); await w(150); } } }
       if (p.type === 'profile') { const it = qa('.interest'); it[0].click(); it[3].click(); await w(60); if (!qa('.career').length) throw new Error('profile shows no careers'); }
       if (p.type === 'scenario') { const ch = qa('.panel .opt'), wrongI = p.choices.findIndex((c) => !c.ok), okI = p.choices.findIndex((c) => c.ok); ch[wrongI].click(); await w(40); if (!/fb bad/.test(q('.panel .fb').className)) throw new Error('no bad feedback'); ch[okI].click(); await w(40); if (!/fb good/.test(q('.panel .fb').className)) throw new Error('no good feedback'); }
       if (p.type === 'sort') { for (const it of p.items) { const chip = qa('.sitem').find((c) => c.textContent.trim() === it.label && !c.classList.contains('done')); chip.dispatchEvent(new PointerEvent('pointerdown', { clientX: 5, clientY: 5, bubbles: true })); window.dispatchEvent(new PointerEvent('pointerup', { clientX: 5, clientY: 5, bubbles: true })); await w(30); qa('.bin').find((bn) => bn.dataset.k === it.bin).click(); await w(30); } }
       await w(80); if (q('#next').disabled) throw new Error('locked after activity on ' + p.type);
-      if (p.type === 'notes' || p.type === 'title') { const before = q('.w:not(.on)'); await next(); if (before && q('.w:not(.on)')) throw new Error('Next did not finish the text on ' + p.type); }  // first Next completes the animated text
+      if (p.type === 'notes' || p.type === 'title') { await next(); if (p.type === 'notes' && !q('.psummary')) throw new Error('first Next did not show all the points on notes'); if (p.type === 'title' && q('.tbox .w:not(.on)')) throw new Error('first Next did not finish the title text'); }  // first Next completes the animated text
       await next();
     }
   }

@@ -8,7 +8,7 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 app.whenReady().then(async () => {
   const win = new BrowserWindow({ width: 1014, height: 653, useContentSize: true, show: true });
   const errs = []; win.webContents.on('console-message', (_e, lvl, msg, line) => { if (lvl >= 2) errs.push(`${msg} (${line})`); });
-  await win.loadURL('http://localhost:5173/app/index.html'); await sleep(800);
+  await win.loadURL('http://localhost:5173/app/index.html' + (process.env.COVER ? '' : '?nocover=1')); await sleep(800);
   for (const s of steps) {
     if (s.eval) { try { const r = await win.webContents.executeJavaScript(s.eval); if (r !== undefined) console.log('eval =>', JSON.stringify(r)); } catch (e) { console.log('EVAL ERROR', e.message); errs.push('eval: ' + e.message); } }
     await sleep(s.wait || 600);

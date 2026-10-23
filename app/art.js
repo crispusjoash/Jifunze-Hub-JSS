@@ -29,7 +29,7 @@ function person(who, pose = 'stand', h = 200) {
   ${arm('r', 'transform:' + rot[1])}
   <rect x="44" y="70" width="12" height="14" fill="${o.skin}"/>
   ${hair}<circle cx="50" cy="48" r="23" fill="${o.skin}"/>${o.hairStyle === 'afro' ? '' : cap}
-  <circle cx="41" cy="50" r="3" fill="#222"/><circle cx="59" cy="50" r="3" fill="#222"/>${glasses}
+  <circle class="eye" cx="41" cy="50" r="3" fill="#222"/><circle class="eye" cx="59" cy="50" r="3" fill="#222"/>${glasses}
   <path d="M41 62 Q50 70 59 62" fill="none" stroke="#3a1a10" stroke-width="2.5" stroke-linecap="round"/>
   </g></svg>`;
 }
@@ -86,3 +86,20 @@ function hubMonitor(title, sub) {
 function sceneSVG(bg, extra = '') { return `<svg class="scene-svg" viewBox="0 0 800 400" preserveAspectRatio="xMidYMid slice"><g transform="translate(80 0)">${BG[bg] ? BG[bg]() : ''}${extra}</g></svg>`; }
 const su = (x, y) => ({ x: Math.round((x + 80) * 1.2675), y: Math.round(y * 1.2675) }); // scene units -> px in the 1014x507 view
 const PROPS = { ladder, stepLadder, trestle, workbench, ramp, standStool, mobileTower, toolbox, hammer };
+
+// ---- logo, icons, question pictures
+function logoMark(size = 64) {
+  return `<svg class="logo" viewBox="0 0 100 100" width="${size}" height="${size}"><defs><linearGradient id="lg1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f6bd4a"/><stop offset="1" stop-color="#d98d12"/></linearGradient></defs>
+  <rect x="4" y="4" width="92" height="92" rx="24" fill="url(#lg1)"/><rect x="18" y="20" width="64" height="44" rx="8" fill="#24113D"/><rect x="40" y="66" width="20" height="8" fill="#24113D"/><rect x="30" y="74" width="40" height="7" rx="3" fill="#24113D"/>
+  <path d="M42 30 L42 54 L64 42Z" fill="#FFF4DE"/></svg>`;
+}
+const wordmark = (s = 28) => `<span class="wordmark" style="font-size:${s}px">${logoMark(s * 1.5)}<b>ICT</b> Learning</span>`;
+const ICON_VB = { ladder: '-10 -6 66 162', stepLadder: '-6 -6 78 132', trestle: '-6 -6 132 88', workbench: '-6 -6 202 108', ramp: '-6 -4 184 82', standStool: '-6 -6 82 82', mobileTower: '-6 -6 102 146' };
+const ICON_DRAW = { ladder: () => ladder(0, 0, 150, 0, 46, 6), stepLadder: () => stepLadder(0, 0, 1), trestle: () => trestle(0, 0, 1), workbench: () => workbench(0, 0, 1), ramp: () => ramp(0, 0, 1), standStool: () => standStool(0, 0, 1), mobileTower: () => mobileTower(0, 0, 1) };
+function icon(k, size = 90) { return ICON_DRAW[k] ? `<svg viewBox="${ICON_VB[k]}" width="${size}" height="${size}">${ICON_DRAW[k]()}</svg>` : ''; }
+function ladderAngle(deg, size = 150) {
+  const a = (deg * Math.PI) / 180, L = 118, tx = 126, ty = 22, bx = tx - L * Math.sin(a), by = ty + L * Math.cos(a); let r = '';
+  for (let i = 1; i <= 6; i++) { const t = i / 7, x = bx + (tx - bx) * t, y = by + (ty - by) * t; r += `<line x1="${x - 5}" y1="${y}" x2="${x + 5}" y2="${y}" stroke="#c98b3c" stroke-width="4"/>`; }
+  return `<svg viewBox="0 0 160 150" width="${size}" height="${size}"><rect width="160" height="150" fill="#e9f3fb"/><rect x="128" y="0" width="32" height="140" fill="#c9785c"/><rect y="138" width="160" height="12" fill="#7cb86a"/>
+  <line x1="${bx}" y1="${by}" x2="${tx}" y2="${ty}" stroke="#a96d28" stroke-width="7" stroke-linecap="round"/>${r}<line x1="${bx}" y1="${by + 10}" x2="${bx}" y2="138" stroke="none"/></svg>`;
+}

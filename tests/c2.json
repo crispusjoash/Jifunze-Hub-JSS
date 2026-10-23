@@ -1,0 +1,9 @@
+[{"eval":"(async()=>{const w=ms=>new Promise(r=>setTimeout(r,ms)); ictl.courseMenu(); await w(500); document.querySelector('.node:not(.locked)').click(); await w(500); document.querySelector('.node:not(.locked)').click(); await w(700); const m=ictl.ctx.mod; ictl.runItem(m,m.topics[0],m.topics[0].items[0]); })()","wait":1800,"shot":"23_poster"},
+ {"eval":"(()=>{const m=ictl.ctx.mod; ictl.runItem(m,m.topics[0],m.topics[0].items[1]); })()","wait":500},
+ {"eval":"document.querySelector('#next').click()","wait":1800,"shot":"24_cards"},
+ {"eval":"[...document.querySelectorAll('.flip')].slice(0,3).forEach(f=>f.click())","wait":1000,"shot":"25_cards_flipped"},
+ {"eval":"(()=>{const m=ictl.ctx.mod; ictl.runItem(m,m.topics[0],m.topics[0].items[3]); document.querySelector('#next').click(); })()","wait":1000,"shot":"26_q_image"},
+ {"eval":"document.querySelectorAll('.tile')[1].click()","wait":300},
+ {"eval":"document.querySelector('.submit button').click()","wait":700,"shot":"27_q_image_feedback"},
+ {"eval":"(()=>{document.querySelector('#next').click();})()","wait":800,"shot":"28_q_tf"},
+ {"eval":"(()=>{document.querySelectorAll('.tile')[0].click(); document.querySelector('.submit button').click(); setTimeout(()=>document.querySelector('#next').click(),300);})()","wait":1200,"shot":"29_q_fill"}]

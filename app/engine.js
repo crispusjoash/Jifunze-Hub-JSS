@@ -106,9 +106,9 @@ function runItem(mod, topic, item) {
 const kinds = {};
 function playLesson(mod, item, strip, done) {
   const pages = item.pages; let i = 0, gate = false, adv = null, ok = 0, tried = 0;
-  const api = { unlock() { gate = false; setUI({ strip, back: i > 0, next: true, banner: 'Click on Next to continue.', fill: (i + 1) / pages.length }); }, record(g) { tried++; if (g) ok++; } };
+  const api = { index: 0, unlock() { gate = false; setUI({ strip, back: i > 0, next: true, banner: 'Click on Next to continue.', fill: (i + 1) / pages.length }); }, record(g) { tried++; if (g) ok++; } };
   function show() {
-    reset(strip); const r = kinds[pages[i].type](pages[i], view, api) || {}; gate = !!r.gate; adv = r.advance || null;
+    reset(strip); api.index = i; const r = kinds[pages[i].type](pages[i], view, api) || {}; gate = !!r.gate; adv = r.advance || null;
     setUI({ strip, back: i > 0, next: !gate, banner: gate ? '' : 'Click on Next to continue.', fill: (i + 1) / pages.length });
     ui.onNext = () => { if (adv && adv()) return; if (gate) return; if (i < pages.length - 1) { i++; show(); } else done({ score: tried ? Math.round((100 * ok) / tried) : null }); };
     ui.onBack = () => { if (i > 0) { i--; show(); } };

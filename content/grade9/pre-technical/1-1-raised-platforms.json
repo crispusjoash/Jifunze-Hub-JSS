@@ -4,105 +4,882 @@
   "hero": "baraka",
   "draft": true,
   "outcomes": [
-    { "id": "a", "text": "Identify types of raised platforms", "topic": "Types of raised platforms" },
-    { "id": "b", "text": "Describe the risks of working on them", "topic": "Risks of working at height" },
-    { "id": "c", "text": "Observe safety when working on them", "topic": "Working safely" },
-    { "id": "d", "text": "Appreciate the need for safety", "topic": "Why safety matters" }
+    {
+      "id": "a",
+      "text": "Identify types of raised platforms",
+      "topic": "Types of raised platforms"
+    },
+    {
+      "id": "b",
+      "text": "Describe the risks of working on them",
+      "topic": "Risks of working at height"
+    },
+    {
+      "id": "c",
+      "text": "Observe safety when working on them",
+      "topic": "Working safely"
+    },
+    {
+      "id": "d",
+      "text": "Appreciate the need for safety",
+      "topic": "Why safety matters"
+    }
   ],
   "glossary": [
-    { "term": "Raised platform", "def": "Anything that lifts a person or their work above the ground." },
-    { "term": "Hazard", "def": "Something that could cause harm." },
-    { "term": "Risk", "def": "The chance that a hazard will cause harm." },
-    { "term": "Trestle", "def": "A pair of supports that holds a board or workpiece at working height." },
-    { "term": "Three points of contact", "def": "Keeping two hands and a foot, or two feet and a hand, on the ladder at all times." }
+    {
+      "term": "Raised platform",
+      "def": "Anything that lifts a person or their work above the ground."
+    },
+    {
+      "term": "Hazard",
+      "def": "Something that could cause harm."
+    },
+    {
+      "term": "Risk",
+      "def": "The chance that a hazard will cause harm."
+    },
+    {
+      "term": "Trestle",
+      "def": "A pair of supports that holds a board or workpiece at working height."
+    },
+    {
+      "term": "Three points of contact",
+      "def": "Keeping two hands and a foot, or two feet and a hand, on the ladder at all times."
+    }
   ],
   "topics": [
-    { "id": "t1", "title": "Types of raised platforms", "items": [
-      { "id": "t1a", "type": "lesson", "title": "What's happening now?", "pages": [
-        { "type": "scene", "bg": "school", "chars": [ { "who": "baraka", "x": 170 }, { "who": "amani", "x": 520 } ], "lines": [
-          { "who": "amani", "text": "Baraka, the bulb in the corridor has blown. Could you change it for me?", "poses": { "amani": "point" } },
-          { "who": "baraka", "text": "It is too high to reach from the floor, Mr Amani. What can I stand on?" },
-          { "who": "amani", "text": "Good question! We use <b>raised platforms</b> to reach high places. Let's meet them first." } ] } ] },
-      { "id": "t1b", "type": "lesson", "title": "Meet the platforms", "pages": [
-        { "type": "notes", "bg": "workshop", "char": "zuri", "title": "What is a raised platform?", "bullets": ["Anything that lifts you or your work <b>above the ground</b>", "Used to reach <b>high places</b> or to work at a comfortable height", "Found at school, at home, on building sites and in workshops"] },
-        { "type": "cards", "bg": "workshop", "char": "zuri", "title": "Meet the raised platforms", "cards": [
-          { "front": "Ladder", "back": "Straight or extension ladders reach high walls and roofs" },
-          { "front": "Step ladder", "back": "Self-standing steps for shelves, ceilings and light fittings" },
-          { "front": "Trestle", "back": "A pair of supports that holds a board at working height" },
-          { "front": "Stand", "back": "A sturdy frame or stool to stand on or to hold equipment" },
-          { "front": "Mobile platform", "back": "A platform on wheels that can be moved along a building" },
-          { "front": "Work bench", "back": "A strong table at working height for making and repairing" },
-          { "front": "Ramp", "back": "A slope used to move people or loads to a higher level" } ] } ] },
-      { "id": "t1c", "type": "lesson", "title": "Where do we use them?", "pages": [
-        { "type": "match", "bg": "workshop", "char": "zuri", "prompt": "Match each raised platform to a job it suits", "pairs": [["Ladder", "Painting the outside wall of a house"], ["Step ladder", "Changing a bulb in a classroom ceiling"], ["Trestle", "Supporting a plank while it is sawn"], ["Ramp", "Wheeling a trolley of goods into a store"], ["Work bench", "Fitting parts together in the workshop"]] } ] },
-      { "id": "t1q", "type": "quiz", "title": "Quick questions", "intro": "Let's see how much you know about raised platforms. Try the 3 questions that follow. Good luck!", "questions": [
-        { "topic": "Types of raised platforms", "q": "Which of these are raised platforms?", "options": [ { "text": "A step ladder", "correct": true }, { "text": "A trestle", "correct": true }, { "text": "A floor mat", "correct": false }, { "text": "A ramp", "correct": true } ], "right": "Well done! You know your platforms." },
-        { "topic": "Types of raised platforms", "q": "Which raised platform is built on wheels so it can be moved along a wall?", "options": [ { "text": "A trestle", "correct": false }, { "text": "A mobile platform", "correct": true }, { "text": "A work bench", "correct": false } ] },
-        { "topic": "Types of raised platforms", "q": "A trolley of goods must be pushed up to a store floor. Which platform helps most?", "options": [ { "text": "A ramp", "correct": true }, { "text": "A step ladder", "correct": false }, { "text": "A stand", "correct": false } ] } ] } ] },
-
-    { "id": "t2", "title": "Risks of working at height", "items": [
-      { "id": "t2a", "type": "lesson", "title": "What's happening now?", "pages": [
-        { "type": "scene", "bg": "site", "props": [ { "k": "ladder", "a": [300, 150, 190, 12, 44, 6] } ], "chars": [ { "who": "otieno", "x": 520, "pose": "stand" }, { "who": "baraka", "x": 250 } ], "lines": [
-          { "who": "otieno", "text": "I'll be quick. I don't need anyone to hold the ladder!", "poses": { "otieno": "wave" } },
-          { "who": "baraka", "text": "Wait, Otieno! The ground is loose and the ladder is leaning at a strange angle!" },
-          { "who": "otieno", "text": "Aaaah! The ladder slipped!", "poses": { "otieno": "fall" } },
-          { "who": "baraka", "text": "He is only bruised, but it could have been much worse. Let's find out what risks there are when working up high." } ] } ] },
-      { "id": "t2b", "type": "lesson", "title": "Spot the hazards", "pages": [
-        { "type": "hotspot", "bg": "hazard", "prompt": "Click on everything in the workshop that is unsafe.", "hazards": [
-          { "x": 190, "y": 230, "r": 55, "label": "Ladder at a dangerous angle" }, { "x": 190, "y": 360, "r": 45, "label": "Wet floor" }, { "x": 174, "y": 207, "r": 24, "label": "Cracked rung" },
-          { "x": 250, "y": 88, "r": 30, "label": "Toolbox left on the ladder" }, { "x": 400, "y": 340, "r": 60, "label": "Tools and cables on the floor" }, { "x": 495, "y": 305, "r": 50, "label": "Boxes stacked as a step" } ] } ] },
-      { "id": "t2c", "type": "lesson", "title": "Why do accidents happen?", "pages": [
-        { "type": "notes", "bg": "site", "char": "baraka", "pose": "point", "title": "Risks at height", "bullets": ["<b>Falls</b> can cause broken bones and head injuries", "A ladder can <b>slip or tip</b> on soft, wet or uneven ground", "A weak platform can <b>collapse</b> under weight", "Falling tools or materials can <b>hurt people below</b>", "Metal ladders near <b>power lines</b> can cause electric shock"] } ] },
-      { "id": "t2q", "type": "quiz", "title": "Quick questions", "intro": "Let's check what you know about the risks of working at height. Try the 3 questions that follow.", "questions": [
-        { "topic": "Risks of working at height", "q": "Which of these are risks of working on a raised platform?", "options": [ { "text": "Falling and getting injured", "correct": true }, { "text": "A ladder slipping on wet ground", "correct": true }, { "text": "Tools dropping on people below", "correct": true }, { "text": "The platform becoming more comfortable", "correct": false } ] },
-        { "topic": "Risks of working at height", "q": "Why is a metal ladder near overhead power lines dangerous?", "options": [ { "text": "It can cause electric shock", "correct": true }, { "text": "It is too heavy to carry", "correct": false }, { "text": "It makes noise", "correct": false } ] },
-        { "topic": "Risks of working at height", "q": "A worker drops a hammer from a ladder. Who is at risk?", "options": [ { "text": "Only the worker", "correct": false }, { "text": "People standing below", "correct": true }, { "text": "Nobody", "correct": false } ] } ] } ] },
-
-    { "id": "t3", "title": "Working safely", "items": [
-      { "id": "t3a", "type": "lesson", "title": "What's happening now?", "pages": [
-        { "type": "scene", "bg": "workshop", "chars": [ { "who": "amani", "x": 470 }, { "who": "zuri", "x": 200 } ], "lines": [
-          { "who": "zuri", "text": "Mr Amani, I need to fix a shelf high on the wall. Can I just climb the ladder?" },
-          { "who": "amani", "text": "Not so fast, Zuri! First we check the ladder, then the ground, then we climb the right way.", "poses": { "amani": "point" } },
-          { "who": "zuri", "text": "I'm ready to learn the safe way!" } ] } ] },
-      { "id": "t3b", "type": "lesson", "title": "Safe ladder habits", "pages": [
-        { "type": "notes", "bg": "workshop", "char": "amani", "pose": "point", "title": "Safe ladder habits", "bullets": ["<b>Inspect</b> the ladder: no cracks, loose rungs or bent parts", "Place it on <b>firm, level ground</b>", "Keep <b>three points of contact</b> as you climb", "<b>Face</b> the ladder and never lean far to the side", "Never stand on the <b>top step</b> or overload it", "Keep away from <b>power lines</b>; avoid wind and rain"] } ] },
-      { "id": "t3c", "type": "lesson", "title": "Set it up safely", "pages": [
-        { "type": "order", "bg": "workshop", "char": "amani", "prompt": "Put the steps for using a ladder safely in the right order", "items": ["Inspect the ladder for damage", "Set it on firm, level ground", "Ask a helper to hold the base", "Climb facing the ladder with three points of contact"] } ] },
-      { "id": "t3d", "type": "lesson", "title": "Match the danger to the fix", "pages": [
-        { "type": "match", "bg": "workshop", "char": "amani", "prompt": "Match each danger to the best way to reduce it", "pairs": [["Soft or uneven ground", "Choose firm, level ground"], ["A cracked rung", "Do not use it and report it"], ["Tools falling on people", "Carry tools in a belt or bag and keep the area below clear"], ["Overhead power lines", "Keep well away"]] } ] },
-      { "id": "t3q", "type": "quiz", "title": "Quick questions", "intro": "Let's see how well you know the safe habits. Try the 4 questions that follow.", "questions": [
-        { "topic": "Working safely", "q": "Which behaviours are unsafe when using a ladder?", "options": [ { "text": "Standing on the top step to reach further", "correct": true }, { "text": "Leaning far to the side instead of moving the ladder", "correct": true }, { "text": "Facing the ladder and holding on with both hands", "correct": false }, { "text": "Carrying a heavy box in one hand while climbing", "correct": true } ] },
-        { "topic": "Working safely", "q": "A straight ladder reaches a wall 4 metres high. A common rule says to place its foot about 1 metre from the wall. Why?", "options": [ { "text": "So it is stable: not too steep and not too flat", "correct": true }, { "text": "So it looks tidy", "correct": false }, { "text": "So it can be climbed without hands", "correct": false } ] },
-        { "topic": "Working safely", "q": "You notice a loose rung on a ladder. What should you do?", "options": [ { "text": "Use it carefully", "correct": false }, { "text": "Do not use it and report it", "correct": true }, { "text": "Climb quickly", "correct": false } ] },
-        { "topic": "Working safely", "q": "What does 'three points of contact' mean?", "options": [ { "text": "Two hands and a foot, or two feet and a hand, on the ladder", "correct": true }, { "text": "Three people on the ladder", "correct": false }, { "text": "Touching the wall three times", "correct": false } ] } ] } ] },
-
-    { "id": "t4", "title": "Why safety matters", "items": [
-      { "id": "t4a", "type": "lesson", "title": "What's happening now?", "pages": [
-        { "type": "scene", "bg": "school", "chars": [ { "who": "wanjiru", "x": 200 }, { "who": "baraka", "x": 520 } ], "lines": [
-          { "who": "wanjiru", "text": "Baraka, why do you always check the ladder before you climb? It takes so long!" },
-          { "who": "baraka", "text": "A minute of checking can save weeks in hospital, Wanjiru. And it protects people near me too.", "poses": { "baraka": "point" } },
-          { "who": "wanjiru", "text": "I never thought of it that way. Safety is about caring for others as well as myself." } ] } ] },
-      { "id": "t4b", "type": "lesson", "title": "Your safety habits", "pages": [
-        { "type": "notes", "bg": "school", "char": "wanjiru", "title": "Why safety matters", "bullets": ["Accidents cause <b>injury, pain and lost time</b>", "Safe habits show <b>responsibility</b> for yourself and your tools", "Looking out for others shows <b>care and unity</b>", "Report faults and warn others: <b>speak up</b> when something is unsafe"] } ] },
-      { "id": "t4q", "type": "quiz", "title": "Quick questions", "intro": "Let's think about why safety matters. Try the 2 questions that follow.", "questions": [
-        { "topic": "Why safety matters", "q": "Why should you report a broken ladder to your teacher?", "options": [ { "text": "So nobody else gets hurt using it", "correct": true }, { "text": "So you can borrow a new one", "correct": false }, { "text": "It is not necessary", "correct": false } ] },
-        { "topic": "Why safety matters", "q": "Which shows care for others when working at height?", "options": [ { "text": "Keeping the area below clear of people and tools", "correct": true }, { "text": "Working as fast as possible", "correct": false }, { "text": "Leaving tools on top of the ladder", "correct": false } ] } ] } ] }
+    {
+      "id": "t1",
+      "title": "Types of raised platforms",
+      "items": [
+        {
+          "id": "t1a",
+          "type": "lesson",
+          "title": "What's happening now?",
+          "pages": [
+            {
+              "type": "scene",
+              "bg": "school",
+              "chars": [
+                {
+                  "who": "baraka",
+                  "x": 170
+                },
+                {
+                  "who": "amani",
+                  "x": 520
+                }
+              ],
+              "lines": [
+                {
+                  "who": "amani",
+                  "text": "Baraka, the bulb in the corridor has blown. Could you change it for me?",
+                  "poses": {
+                    "amani": "point"
+                  }
+                },
+                {
+                  "who": "baraka",
+                  "text": "It is too high to reach from the floor, Mr Amani. What can I stand on?"
+                },
+                {
+                  "who": "amani",
+                  "text": "Good question! We use <b>raised platforms</b> to reach high places. Let's meet them first."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t1b",
+          "type": "lesson",
+          "title": "Meet the platforms",
+          "pages": [
+            {
+              "type": "notes",
+              "bg": "workshop",
+              "char": "zuri",
+              "title": "What is a raised platform?",
+              "bullets": [
+                "Anything that lifts you or your work <b>above the ground</b>",
+                "Used to reach <b>high places</b> or to work at a comfortable height",
+                "Found at school, at home, on building sites and in workshops"
+              ]
+            },
+            {
+              "type": "cards",
+              "bg": "workshop",
+              "char": "zuri",
+              "title": "Meet the raised platforms",
+              "cards": [
+                {
+                  "front": "Ladder",
+                  "back": "Straight or extension ladders reach high walls and roofs",
+                  "icon": "ladder"
+                },
+                {
+                  "front": "Step ladder",
+                  "back": "Self-standing steps for shelves, ceilings and light fittings",
+                  "icon": "stepLadder"
+                },
+                {
+                  "front": "Trestle",
+                  "back": "A pair of supports that holds a board at working height",
+                  "icon": "trestle"
+                },
+                {
+                  "front": "Stand",
+                  "back": "A sturdy frame or stool to stand on or to hold equipment",
+                  "icon": "standStool"
+                },
+                {
+                  "front": "Mobile platform",
+                  "back": "A platform on wheels that can be moved along a building",
+                  "icon": "mobileTower"
+                },
+                {
+                  "front": "Work bench",
+                  "back": "A strong table at working height for making and repairing",
+                  "icon": "workbench"
+                },
+                {
+                  "front": "Ramp",
+                  "back": "A slope used to move people or loads to a higher level",
+                  "icon": "ramp"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t1c",
+          "type": "lesson",
+          "title": "Where do we use them?",
+          "pages": [
+            {
+              "type": "match",
+              "bg": "workshop",
+              "char": "zuri",
+              "prompt": "Match each raised platform to a job it suits",
+              "pairs": [
+                [
+                  "Ladder",
+                  "Painting the outside wall of a house"
+                ],
+                [
+                  "Step ladder",
+                  "Changing a bulb in a classroom ceiling"
+                ],
+                [
+                  "Trestle",
+                  "Supporting a plank while it is sawn"
+                ],
+                [
+                  "Ramp",
+                  "Wheeling a trolley of goods into a store"
+                ],
+                [
+                  "Work bench",
+                  "Fitting parts together in the workshop"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t1q",
+          "type": "quiz",
+          "title": "Quick questions",
+          "intro": "Let's see how much you know about raised platforms. Try the 3 questions that follow. Good luck!",
+          "questions": [
+            {
+              "topic": "Types of raised platforms",
+              "type": "image",
+              "q": "Which of these is a trestle?",
+              "options": [
+                {
+                  "label": "Ramp",
+                  "icon": "ramp"
+                },
+                {
+                  "label": "Trestle",
+                  "icon": "trestle",
+                  "correct": true
+                },
+                {
+                  "label": "Work bench",
+                  "icon": "workbench"
+                },
+                {
+                  "label": "Step ladder",
+                  "icon": "stepLadder"
+                }
+              ],
+              "right": "Yes! A trestle holds a board at working height."
+            },
+            {
+              "topic": "Types of raised platforms",
+              "type": "tf",
+              "q": "A mobile platform has wheels so it can be moved along a wall.",
+              "answer": true
+            },
+            {
+              "topic": "Types of raised platforms",
+              "type": "fill",
+              "q": "Fill the gaps",
+              "text": "A {1} helps you wheel a trolley up to a higher floor, and a {2} holds a board at working height.",
+              "answers": [
+                "ramp",
+                "trestle"
+              ],
+              "bank": [
+                "trestle",
+                "ramp",
+                "ladder",
+                "bench"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t2",
+      "title": "Risks of working at height",
+      "items": [
+        {
+          "id": "t2a",
+          "type": "lesson",
+          "title": "What's happening now?",
+          "pages": [
+            {
+              "type": "scene",
+              "bg": "site",
+              "props": [
+                {
+                  "k": "ladder",
+                  "a": [
+                    300,
+                    150,
+                    190,
+                    12,
+                    44,
+                    6
+                  ]
+                }
+              ],
+              "chars": [
+                {
+                  "who": "otieno",
+                  "x": 520,
+                  "pose": "stand"
+                },
+                {
+                  "who": "baraka",
+                  "x": 250
+                }
+              ],
+              "lines": [
+                {
+                  "who": "otieno",
+                  "text": "I'll be quick. I don't need anyone to hold the ladder!",
+                  "poses": {
+                    "otieno": "wave"
+                  }
+                },
+                {
+                  "who": "baraka",
+                  "text": "Wait, Otieno! The ground is loose and the ladder is leaning at a strange angle!"
+                },
+                {
+                  "who": "otieno",
+                  "text": "Aaaah! The ladder slipped!",
+                  "poses": {
+                    "otieno": "fall"
+                  }
+                },
+                {
+                  "who": "baraka",
+                  "text": "He is only bruised, but it could have been much worse. Let's find out what risks there are when working up high."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t2b",
+          "type": "lesson",
+          "title": "Spot the hazards",
+          "pages": [
+            {
+              "type": "hotspot",
+              "bg": "hazard",
+              "prompt": "Click on everything in the workshop that is unsafe.",
+              "hazards": [
+                {
+                  "x": 190,
+                  "y": 230,
+                  "r": 55,
+                  "label": "Ladder at a dangerous angle"
+                },
+                {
+                  "x": 190,
+                  "y": 360,
+                  "r": 45,
+                  "label": "Wet floor"
+                },
+                {
+                  "x": 174,
+                  "y": 207,
+                  "r": 24,
+                  "label": "Cracked rung"
+                },
+                {
+                  "x": 250,
+                  "y": 88,
+                  "r": 30,
+                  "label": "Toolbox left on the ladder"
+                },
+                {
+                  "x": 400,
+                  "y": 340,
+                  "r": 60,
+                  "label": "Tools and cables on the floor"
+                },
+                {
+                  "x": 495,
+                  "y": 305,
+                  "r": 50,
+                  "label": "Boxes stacked as a step"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t2c",
+          "type": "lesson",
+          "title": "Why do accidents happen?",
+          "pages": [
+            {
+              "type": "notes",
+              "bg": "site",
+              "char": "baraka",
+              "pose": "point",
+              "title": "Risks at height",
+              "bullets": [
+                "<b>Falls</b> can cause broken bones and head injuries",
+                "A ladder can <b>slip or tip</b> on soft, wet or uneven ground",
+                "A weak platform can <b>collapse</b> under weight",
+                "Falling tools or materials can <b>hurt people below</b>",
+                "Metal ladders near <b>power lines</b> can cause electric shock"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t2q",
+          "type": "quiz",
+          "title": "Quick questions",
+          "intro": "Let's check what you know about the risks of working at height. Try the 3 questions that follow.",
+          "questions": [
+            {
+              "topic": "Risks of working at height",
+              "q": "Which of these are risks in the picture?",
+              "image": {
+                "bg": "hazard"
+              },
+              "options": [
+                {
+                  "text": "Falling and getting injured",
+                  "correct": true
+                },
+                {
+                  "text": "The ladder slipping on wet ground",
+                  "correct": true
+                },
+                {
+                  "text": "Tools dropping on people below",
+                  "correct": true
+                },
+                {
+                  "text": "The platform becoming more comfortable",
+                  "correct": false
+                }
+              ]
+            },
+            {
+              "topic": "Risks of working at height",
+              "type": "tf",
+              "q": "A metal ladder near overhead power lines can cause electric shock.",
+              "answer": true
+            },
+            {
+              "topic": "Risks of working at height",
+              "type": "fill",
+              "q": "Fill the gaps",
+              "text": "A ladder can {1} on wet ground, and falling tools can hurt people {2}.",
+              "answers": [
+                "slip",
+                "below"
+              ],
+              "bank": [
+                "below",
+                "slip",
+                "above",
+                "sing"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t3",
+      "title": "Working safely",
+      "items": [
+        {
+          "id": "t3a",
+          "type": "lesson",
+          "title": "What's happening now?",
+          "pages": [
+            {
+              "type": "scene",
+              "bg": "workshop",
+              "chars": [
+                {
+                  "who": "amani",
+                  "x": 470
+                },
+                {
+                  "who": "zuri",
+                  "x": 200
+                }
+              ],
+              "lines": [
+                {
+                  "who": "zuri",
+                  "text": "Mr Amani, I need to fix a shelf high on the wall. Can I just climb the ladder?"
+                },
+                {
+                  "who": "amani",
+                  "text": "Not so fast, Zuri! First we check the ladder, then the ground, then we climb the right way.",
+                  "poses": {
+                    "amani": "point"
+                  }
+                },
+                {
+                  "who": "zuri",
+                  "text": "I'm ready to learn the safe way!"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t3b",
+          "type": "lesson",
+          "title": "Safe ladder habits",
+          "pages": [
+            {
+              "type": "notes",
+              "bg": "workshop",
+              "char": "amani",
+              "pose": "point",
+              "title": "Safe ladder habits",
+              "bullets": [
+                "<b>Inspect</b> the ladder: no cracks, loose rungs or bent parts",
+                "Place it on <b>firm, level ground</b>",
+                "Keep <b>three points of contact</b> as you climb",
+                "<b>Face</b> the ladder and never lean far to the side",
+                "Never stand on the <b>top step</b> or overload it",
+                "Keep away from <b>power lines</b>; avoid wind and rain"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t3c",
+          "type": "lesson",
+          "title": "Set it up safely",
+          "pages": [
+            {
+              "type": "order",
+              "bg": "workshop",
+              "char": "amani",
+              "prompt": "Put the steps for using a ladder safely in the right order",
+              "items": [
+                "Inspect the ladder for damage",
+                "Set it on firm, level ground",
+                "Ask a helper to hold the base",
+                "Climb facing the ladder with three points of contact"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t3d",
+          "type": "lesson",
+          "title": "Match the danger to the fix",
+          "pages": [
+            {
+              "type": "match",
+              "bg": "workshop",
+              "char": "amani",
+              "prompt": "Match each danger to the best way to reduce it",
+              "pairs": [
+                [
+                  "Soft or uneven ground",
+                  "Choose firm, level ground"
+                ],
+                [
+                  "A cracked rung",
+                  "Do not use it and report it"
+                ],
+                [
+                  "Tools falling on people",
+                  "Carry tools in a belt or bag and keep the area below clear"
+                ],
+                [
+                  "Overhead power lines",
+                  "Keep well away"
+                ]
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t3q",
+          "type": "quiz",
+          "title": "Quick questions",
+          "intro": "Let's see how well you know the safe habits. Try the 4 questions that follow.",
+          "questions": [
+            {
+              "topic": "Working safely",
+              "q": "Which behaviours are unsafe when using a ladder?",
+              "options": [
+                {
+                  "text": "Standing on the top step to reach further",
+                  "correct": true
+                },
+                {
+                  "text": "Leaning far to the side instead of moving the ladder",
+                  "correct": true
+                },
+                {
+                  "text": "Facing the ladder and holding on with both hands",
+                  "correct": false
+                },
+                {
+                  "text": "Carrying a heavy box in one hand while climbing",
+                  "correct": true
+                }
+              ]
+            },
+            {
+              "topic": "Working safely",
+              "type": "image",
+              "q": "A common rule says to put the ladder foot 1 metre out for every 4 metres up. Which ladder is at a safe angle?",
+              "options": [
+                {
+                  "label": "A",
+                  "angle": 4
+                },
+                {
+                  "label": "B",
+                  "angle": 14,
+                  "correct": true
+                },
+                {
+                  "label": "C",
+                  "angle": 38
+                }
+              ],
+              "right": "Correct! About 1 in 4 is stable: not too steep, not too flat."
+            },
+            {
+              "topic": "Working safely",
+              "type": "tf",
+              "q": "It is fine to use a ladder with a loose rung if you climb carefully.",
+              "answer": false
+            },
+            {
+              "topic": "Working safely",
+              "type": "fill",
+              "q": "Fill the gaps",
+              "text": "Keep {1} points of contact: two hands and a foot, or two feet and a {2}.",
+              "answers": [
+                "three",
+                "hand"
+              ],
+              "bank": [
+                "hand",
+                "three",
+                "two",
+                "knee"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "t4",
+      "title": "Why safety matters",
+      "items": [
+        {
+          "id": "t4a",
+          "type": "lesson",
+          "title": "What's happening now?",
+          "pages": [
+            {
+              "type": "scene",
+              "bg": "school",
+              "chars": [
+                {
+                  "who": "wanjiru",
+                  "x": 200
+                },
+                {
+                  "who": "baraka",
+                  "x": 520
+                }
+              ],
+              "lines": [
+                {
+                  "who": "wanjiru",
+                  "text": "Baraka, why do you always check the ladder before you climb? It takes so long!"
+                },
+                {
+                  "who": "baraka",
+                  "text": "A minute of checking can save weeks in hospital, Wanjiru. And it protects people near me too.",
+                  "poses": {
+                    "baraka": "point"
+                  }
+                },
+                {
+                  "who": "wanjiru",
+                  "text": "I never thought of it that way. Safety is about caring for others as well as myself."
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t4b",
+          "type": "lesson",
+          "title": "Your safety habits",
+          "pages": [
+            {
+              "type": "notes",
+              "bg": "school",
+              "char": "wanjiru",
+              "title": "Why safety matters",
+              "bullets": [
+                "Accidents cause <b>injury, pain and lost time</b>",
+                "Safe habits show <b>responsibility</b> for yourself and your tools",
+                "Looking out for others shows <b>care and unity</b>",
+                "Report faults and warn others: <b>speak up</b> when something is unsafe"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "t4q",
+          "type": "quiz",
+          "title": "Quick questions",
+          "intro": "Let's think about why safety matters. Try the 2 questions that follow.",
+          "questions": [
+            {
+              "topic": "Why safety matters",
+              "type": "tf",
+              "q": "Reporting a broken ladder helps protect other people from getting hurt.",
+              "answer": true
+            },
+            {
+              "topic": "Why safety matters",
+              "type": "image",
+              "q": "Which shows care for others when working at height?",
+              "options": [
+                {
+                  "label": "Keep the area below clear",
+                  "icon": "standStool",
+                  "correct": true
+                },
+                {
+                  "label": "Leave tools on top",
+                  "icon": "ladder"
+                },
+                {
+                  "label": "Work as fast as possible",
+                  "icon": "mobileTower"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
   ],
-
-  "game": { "rounds": [
-    { "clue": "You must do this to a ladder before climbing it", "answer": "inspect" },
-    { "clue": "Working at this makes falls more dangerous", "answer": "height" },
-    { "clue": "A ladder on soft ground can do this", "answer": "slip" },
-    { "clue": "A pair of supports that holds a board while you work", "answer": "trestle" } ] },
-
-  "assessment": { "intro": "Answer all the questions. You will see your results at the end.", "questions": [
-    { "outcome": "a", "q": "Which of these is a raised platform?", "options": [ { "text": "A trestle", "correct": true }, { "text": "A notebook", "correct": false }, { "text": "A paint tin", "correct": false } ] },
-    { "outcome": "a", "q": "Which raised platforms are used to reach high places?", "options": [ { "text": "Ladders", "correct": true }, { "text": "Step ladders", "correct": true }, { "text": "Ramps used for trolleys", "correct": false }, { "text": "Mobile platforms", "correct": true } ] },
-    { "outcome": "b", "q": "What is the main risk of working at height?", "options": [ { "text": "Falling", "correct": true }, { "text": "Getting bored", "correct": false }, { "text": "Running out of paint", "correct": false } ] },
-    { "outcome": "b", "q": "Which of these can make a ladder slip?", "options": [ { "text": "Wet or soft ground", "correct": true }, { "text": "Firm, level ground", "correct": false }, { "text": "A helper holding the base", "correct": false } ] },
-    { "outcome": "c", "q": "Which action is safe before climbing a ladder?", "options": [ { "text": "Inspect it for damage", "correct": true }, { "text": "Climb quickly", "correct": false }, { "text": "Carry heavy items in one hand", "correct": false } ] },
-    { "outcome": "c", "q": "Which are safe ways to use a ladder?", "options": [ { "text": "Face the ladder", "correct": true }, { "text": "Keep three points of contact", "correct": true }, { "text": "Stand on the top step", "correct": false } ] },
-    { "outcome": "d", "q": "Why is it important to keep tools off the top of a ladder?", "options": [ { "text": "They could fall and hurt people below", "correct": true }, { "text": "They look untidy", "correct": false }, { "text": "It does not matter", "correct": false } ] },
-    { "outcome": "d", "q": "A classmate is working unsafely at height. What should you do?", "options": [ { "text": "Warn them politely and tell the teacher", "correct": true }, { "text": "Ignore it", "correct": false }, { "text": "Laugh at them", "correct": false } ] }
-  ] }
+  "game": {
+    "rounds": [
+      {
+        "clue": "You must do this to a ladder before climbing it",
+        "answer": "inspect"
+      },
+      {
+        "clue": "Working at this makes falls more dangerous",
+        "answer": "height"
+      },
+      {
+        "clue": "A ladder on soft ground can do this",
+        "answer": "slip"
+      },
+      {
+        "clue": "A pair of supports that holds a board while you work",
+        "answer": "trestle"
+      }
+    ]
+  },
+  "assessment": {
+    "intro": "Answer all the questions. You will see your results at the end.",
+    "questions": [
+      {
+        "outcome": "a",
+        "type": "image",
+        "q": "Which of these is a step ladder?",
+        "options": [
+          {
+            "label": "Ramp",
+            "icon": "ramp"
+          },
+          {
+            "label": "Step ladder",
+            "icon": "stepLadder",
+            "correct": true
+          },
+          {
+            "label": "Work bench",
+            "icon": "workbench"
+          }
+        ]
+      },
+      {
+        "outcome": "a",
+        "q": "Which raised platforms are used to reach high places?",
+        "options": [
+          {
+            "text": "Ladders",
+            "correct": true
+          },
+          {
+            "text": "Step ladders",
+            "correct": true
+          },
+          {
+            "text": "Ramps used for trolleys",
+            "correct": false
+          },
+          {
+            "text": "Mobile platforms",
+            "correct": true
+          }
+        ]
+      },
+      {
+        "outcome": "b",
+        "q": "What is the main risk of working at height?",
+        "options": [
+          {
+            "text": "Falling",
+            "correct": true
+          },
+          {
+            "text": "Getting bored",
+            "correct": false
+          },
+          {
+            "text": "Running out of paint",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "outcome": "b",
+        "q": "Which of these can make a ladder slip?",
+        "options": [
+          {
+            "text": "Wet or soft ground",
+            "correct": true
+          },
+          {
+            "text": "Firm, level ground",
+            "correct": false
+          },
+          {
+            "text": "A helper holding the base",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "outcome": "c",
+        "type": "tf",
+        "q": "You should inspect a ladder for damage before you climb it.",
+        "answer": true
+      },
+      {
+        "outcome": "c",
+        "q": "Which are safe ways to use a ladder?",
+        "options": [
+          {
+            "text": "Face the ladder",
+            "correct": true
+          },
+          {
+            "text": "Keep three points of contact",
+            "correct": true
+          },
+          {
+            "text": "Stand on the top step",
+            "correct": false
+          }
+        ]
+      },
+      {
+        "outcome": "d",
+        "type": "fill",
+        "q": "Fill the gaps",
+        "text": "Keep tools off the top of a ladder because they can {1} and hurt people {2}.",
+        "answers": [
+          "fall",
+          "below"
+        ],
+        "bank": [
+          "below",
+          "fall",
+          "fly",
+          "above"
+        ]
+      },
+      {
+        "outcome": "d",
+        "q": "A classmate is working unsafely at height. What should you do?",
+        "options": [
+          {
+            "text": "Warn them politely and tell the teacher",
+            "correct": true
+          },
+          {
+            "text": "Ignore it",
+            "correct": false
+          },
+          {
+            "text": "Laugh at them",
+            "correct": false
+          }
+        ]
+      }
+    ]
+  }
 }

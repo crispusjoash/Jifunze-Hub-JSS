@@ -21,7 +21,7 @@ function sparkles(root, x, y) { for (let i = 0; i < 12; i++) { const s = el('div
 // ---------- video-style cover
 function cover() {
   const c = el('div', ''); c.id = 'cover';
-  const cast = ['wanjiru', 'zuri', 'baraka', 'amani', 'otieno'].map((w, i) => `<div class="cast" style="left:${70 + i * 190}px;transition-delay:${0.2 + i * 0.15}s">${person(w, i % 2 ? 'wave' : 'stand', 190)}</div>`).join('');
+  const cast = ['zuri', 'baraka', 'amani', 'owl'].map((w, i) => `<div class="cast" style="left:${150 + i * 200}px;transition-delay:${0.2 + i * 0.15}s">${person(w, i % 2 ? 'wave' : 'stand', w === 'owl' ? 170 : 250)}</div>`).join('');
   c.innerHTML = `<div class="blob" style="left:-60px;top:380px;width:260px;height:260px"></div><div class="blob" style="right:-40px;top:20px;width:200px;height:200px;animation-delay:-3s"></div>
     <div class="lm">${wordmark(54)}</div><div class="sub"><b>Pre-Technical Studies</b> &nbsp;|&nbsp; Grade 9</div>
     <div class="tag2">Let's learn!</div><div class="play"><i></i></div><div class="cap">Click to play</div>${cast}<div class="vbar"><i></i></div>`;

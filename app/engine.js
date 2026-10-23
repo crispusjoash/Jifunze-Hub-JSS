@@ -54,14 +54,14 @@ function hubMenu({ strip, hubTitle, hubSub, nodes, foot }) {
 async function loadMap() { if (!ctx.map) ctx.map = await (await fetch(BASE + 'curriculum-map.json')).json(); return ctx.map; }
 async function courseMenu() {
   const map = await loadMap(); ctx.mod = null; ctx.strand = null; const prog = progress.get();
-  const av = ['wanjiru', 'otieno', 'zuri', 'baraka', 'amani'];
+  const av = ['zuri', 'baraka', 'amani', 'owl', 'zuri'];
   hubMenu({ strip: 'Course Menu', hubTitle: 'Pre-Technical Studies', hubSub: 'Grade 9',
     nodes: map.strands.map((s, i) => { const ready = s.subStrands.some((x) => x.file); const total = s.subStrands.reduce((a, x) => a + x.lessons, 0);
       return { label: `Strand ${s.id}: ${s.title}`, badge: s.id, avatar: av[i % 5], tag: ready ? `${total} lessons` : `${total} lessons - coming soon`, locked: !ready, onclick: () => ready ? strandMenu(s) : toast('This strand is still being written.') }; }) });
 }
 function toast(t) { const d = el('div', 'bubble', esc(t)); d.style.cssText = 'left:330px;top:210px;--tail:150px'; view.append(d); setTimeout(() => d.remove(), 1800); }
 function strandMenu(s) {
-  ctx.strand = s; ctx.mod = null; const av = ['baraka', 'zuri', 'wanjiru'];
+  ctx.strand = s; ctx.mod = null; const av = ['baraka', 'zuri', 'amani'];
   hubMenu({ strip: `Strand ${s.id}: ${s.title}`, hubTitle: s.title, hubSub: 'Choose a module',
     nodes: s.subStrands.map((x, i) => ({ label: `${x.id} ${x.title}`, badge: x.id, avatar: av[i % 3], tag: x.file ? `${x.lessons} lessons` : 'coming soon', locked: !x.file, onclick: () => x.file ? openModule(x) : toast('This module is still being written.') })),
     foot: { text: 'Return to Course Menu', onclick: courseMenu } });
@@ -116,8 +116,13 @@ function playLesson(mod, item, strip, done) {
   }
   show();
 }
-function stage(p) { const s = el('div', 'scene'); s.innerHTML = sceneSVG(p.bg || 'workshop', (p.props || []).map((o) => PROPS[o.k](...o.a)).join('')); return s; }
-function actor(sc, who, x, pose, h = 230, bottom) { const a = el('div', 'actor' + (x > 500 ? ' right' : ''), person(who, pose, h)); a.style.left = x + 'px'; if (bottom != null) a.style.bottom = bottom + 'px'; a.dataset.h = h; a.dataset.who = who; sc.append(a); return a; }
+function stage(p) {
+  const s = el('div', 'scene'), url = ART.scene(p.bg || 'workshop');
+  if (url) s.innerHTML = `<img class="scene-img" src="${url}" draggable="false">` + (p.props || []).filter((o) => o.img).map((o) => `<img class="propimg" src="${ART.prop(o.img)}" style="left:${o.x}px;bottom:${o.y}px;height:${o.h}px" draggable="false">`).join('');
+  else s.innerHTML = sceneSVG(p.bg || 'workshop', (p.props || []).filter((o) => o.k).map((o) => PROPS[o.k](...o.a)).join(''));
+  return s;
+}
+function actor(sc, who, x, pose, h = 230, bottom) { if (ART.has(who)) h = Math.round(h * 1.25); const a = el('div', 'actor' + (x > 500 ? ' right' : ''), person(who, pose, h)); a.style.left = x + 'px'; if (bottom != null) a.style.bottom = bottom + 'px'; a.dataset.h = h; a.dataset.who = who; sc.append(a); return a; }
 const setPose = (a, pose) => { a.innerHTML = person(a.dataset.who, pose, +a.dataset.h); };
 
 kinds.scene = (p, v) => {
@@ -184,7 +189,7 @@ function playGame(mod, item, strip, done) {
   const rounds = item.rounds; let r = 0, score = 0; const LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
   function round() {
     reset(strip); const q = rounds[r], ans = q.answer.toUpperCase(); let lives = 6; const got = new Set(); let over = false;
-    const sc = stage({ bg: 'site', props: [{ k: 'ladder', a: [210, 70, 330, 0, 60, 9] }] }); view.append(sc);
+    const sc = stage({ bg: 'sitesvg', props: [{ k: 'ladder', a: [210, 70, 330, 0, 60, 9] }] }); view.append(sc);
     const c = el('div', 'climber', person('baraka', 'climb', 150)); c.style.left = '368px'; c.style.bottom = (60 + r * 70) + 'px'; sc.append(c);
     const top = el('div', 'hm-top', `<div class="hm-clue">Q${r + 1}. ${esc(q.clue)}</div><div class="hm-word"></div><div class="lives"></div>`); const fb = el('div', 'gamefb'); const keys = el('div', 'keys');
     const draw = () => { top.querySelector('.hm-word').textContent = [...ans].map((ch) => (ch === ' ' ? '  ' : got.has(ch) ? ch : '_')).join(' '); top.querySelector('.lives').textContent = '❤'.repeat(lives) + '♡'.repeat(6 - lives); };

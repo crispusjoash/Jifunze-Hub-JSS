@@ -1,0 +1,5 @@
+[{"eval":"ictl.courseMenu()","wait":1500,"shot":"30_course_menu"},
+ {"eval":"(async()=>{const w=ms=>new Promise(r=>setTimeout(r,ms)); document.querySelector('.node:not(.locked)').click(); await w(600); document.querySelector('.node:not(.locked)').click(); await w(900);})()","wait":600,"shot":"31_module_map"},
+ {"eval":"(()=>{const m=ictl.ctx.mod; ictl.runItem(m,m.topics[0],m.topics[0].items[0]);})()","wait":1500,"shot":"32_scene_poster"},
+ {"eval":"document.querySelector('#next').click()","wait":1800,"shot":"33_scene_line1"},
+ {"eval":"document.querySelector('#next').click()","wait":1500,"shot":"34_scene_line2"}]

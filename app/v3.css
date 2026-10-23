@@ -42,3 +42,14 @@
 .qdots { position:absolute; left:24px; top:100px; display:flex; gap:6px; } .qdots i { width:10px; height:10px; border-radius:50%; background:rgba(255,255,255,.3); } .qdots i.on { background:var(--amber); } .qdots i.cur { background:#fff; transform:scale(1.35); }
 .owlbox .owl.hop { animation:owlhop .7s; } @keyframes owlhop { 30% { transform:translateY(-34px) rotate(-6deg);} 60% { transform:translateY(0);} 80% { transform:translateY(-10px);} } .owlbox .owl.oops { animation:shake .5s; }
 .conf { position:absolute; width:9px; height:14px; z-index:12; pointer-events:none; animation:confall 1.4s forwards; } @keyframes confall { to { transform:translate(var(--dx),420px) rotate(540deg); opacity:.2; } }
+
+/* generated artwork */
+.scene-img { position:absolute; inset:0; width:100%; height:100%; object-fit:cover; object-position:center 72%; user-select:none; }
+.propimg { position:absolute; z-index:1; pointer-events:none; }
+.person.art { width:auto; display:block; filter:drop-shadow(0 6px 4px rgba(0,0,0,.25)); user-select:none; }
+.person.art.wave { animation:sway 1.4s ease-in-out infinite alternate; transform-origin:bottom center; } @keyframes sway { from { transform:rotate(-2.5deg);} to { transform:rotate(2.5deg);} }
+.person.art.fall { animation:tumble .9s ease-in forwards; transform-origin:bottom center; } @keyframes tumble { 40% { transform:rotate(30deg); } to { transform:translateY(120px) rotate(84deg); } }
+.owl.art { display:block; width:auto; }
+.avatar .person.art { filter:drop-shadow(0 3px 3px rgba(0,0,0,.25)); }
+
+.actor { z-index:2; }

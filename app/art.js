@@ -10,7 +10,7 @@ const PEOPLE = {
 };
 
 // pose: stand | wave | point | think | fall | climb
-function person(who, pose = 'stand', h = 200) {
+function personDrawn(who, pose = 'stand', h = 200) {
   const o = typeof who === 'string' ? PEOPLE[who] : who; const w = h * 0.5;
   const hair = o.hairStyle === 'afro' ? `<circle cx="50" cy="44" r="29" fill="${o.hair}"/>` : o.hairStyle === 'bun' ? `<circle cx="50" cy="20" r="9" fill="${o.hair}"/>` : '';
   const cap = `<path d="M28 44 Q28 20 50 20 Q72 20 72 44 Q62 32 50 32 Q38 32 28 44Z" fill="${o.hair}"/>`;
@@ -34,7 +34,7 @@ function person(who, pose = 'stand', h = 200) {
   </g></svg>`;
 }
 
-function owl(h = 150) {
+function owlDrawn(h = 150) {
   return `<svg class="owl" viewBox="0 0 120 130" height="${h}"><ellipse cx="60" cy="80" rx="42" ry="46" fill="${PAL.amber}"/><ellipse cx="60" cy="90" rx="26" ry="30" fill="${PAL.cream}"/>
   <circle cx="42" cy="58" r="15" fill="#fff" stroke="${PAL.dark}" stroke-width="3"/><circle cx="78" cy="58" r="15" fill="#fff" stroke="${PAL.dark}" stroke-width="3"/>
   <circle class="pupil" cx="44" cy="60" r="6" fill="${PAL.dark}"/><circle class="pupil" cx="76" cy="60" r="6" fill="${PAL.dark}"/><path d="M54 70 L66 70 L60 82Z" fill="${PAL.dark}"/>
@@ -103,3 +103,11 @@ function ladderAngle(deg, size = 150) {
   return `<svg viewBox="0 0 160 150" width="${size}" height="${size}"><rect width="160" height="150" fill="#e9f3fb"/><rect x="128" y="0" width="32" height="140" fill="#c9785c"/><rect y="138" width="160" height="12" fill="#7cb86a"/>
   <line x1="${bx}" y1="${by}" x2="${tx}" y2="${ty}" stroke="#a96d28" stroke-width="7" stroke-linecap="round"/>${r}<line x1="${bx}" y1="${by + 10}" x2="${bx}" y2="138" stroke="none"/></svg>`;
 }
+
+// image-backed versions (generated artwork); characters without art fall back to the drawn versions above
+function person(who, pose = 'stand', h = 200) {
+  if (typeof who === 'string' && typeof ART !== 'undefined' && ART.has(who)) return `<img class="person art ${pose}" src="${ART.char(who)}" height="${h}" alt="" draggable="false">`;
+  return personDrawn(who, pose, h);
+}
+function owl(h = 150) { return typeof ART !== 'undefined' && ART.has('owl') ? `<img class="owl art" src="${ART.char('owl')}" height="${h}" alt="" draggable="false">` : owlDrawn(h); }
+BG.sitesvg = BG.site; // the drawn site scene is kept for the climbing game (ladder drawn into the scene)

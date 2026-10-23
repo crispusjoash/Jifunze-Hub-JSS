@@ -1,0 +1,9 @@
+[{"eval":"(async()=>{const w=ms=>new Promise(r=>setTimeout(r,ms)); ictl.courseMenu(); await w(400); document.querySelector('.node:not(.locked)').click(); await w(600); document.querySelector('.node:not(.locked)').click(); await w(900); const m=ictl.ctx.mod; ictl.runItem(m,m.topics[1],m.topics[1].items[0]); await w(900); const n=()=>document.querySelector('#next').click(); n(); await w(1200);})()","wait":300,"shot":"35a_before_fall"},
+ {"eval":"(async()=>{const n=()=>document.querySelector('#next').click(); n(); await new Promise(r=>setTimeout(r,300)); n(); await new Promise(r=>setTimeout(r,1800));})()","wait":300,"shot":"35b_fall_scene"},
+ {"eval":"(()=>{const m=ictl.ctx.mod; ictl.runItem(m,m.topics[0],m.topics[0].items[1]);})()","wait":2800,"shot":"36_notes"},
+ {"eval":"document.querySelector('#next').click()","wait":1800},
+ {"eval":"[...document.querySelectorAll('.flip')].slice(0,4).forEach(f=>f.click())","wait":900,"shot":"37_cards"},
+ {"eval":"(()=>{const m=ictl.ctx.mod; ictl.runItem(m,m.topics[0],m.topics[0].items[3]);})()","wait":600},
+ {"eval":"document.querySelector('#next').click()","wait":900},
+ {"eval":"(()=>{document.querySelectorAll('.tile')[1].click(); document.querySelector('.submit button').click();})()","wait":1100,"shot":"38_quiz_owl"},
+ {"eval":"ictl.moduleMap(ictl.ctx.mod)","wait":1000,"shot":"39_module_map"}]

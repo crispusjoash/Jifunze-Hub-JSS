@@ -1,0 +1,8 @@
+[{"eval":"(async()=>{const w=ms=>new Promise(r=>setTimeout(r,ms)); document.querySelector('.node:not(.locked)').click(); await w(500); document.querySelector('.node:not(.locked)').click(); await w(700);})()","wait":300},
+ {"eval":"(()=>{const m=ictl.ctx.mod; ictl.runItem(m,m.topics[0],m.topics[0].items[3]);})()","wait":1200,"shot":"13_quiz_intro"},
+ {"eval":"document.querySelector('#next').click()","wait":900,"shot":"14_quiz_q1"},
+ {"eval":"(()=>{const o=document.querySelectorAll('.opt'); o[0].click(); o[3].click(); o[2].click(); document.querySelector('.submit button').click();})()","wait":900,"shot":"15_quiz_feedback"},
+ {"eval":"(()=>{for(let i=0;i<2;i++){}; })()","wait":100},
+ {"eval":"(async()=>{const w=ms=>new Promise(r=>setTimeout(r,ms)); for(let q=0;q<3;q++){ document.querySelector('#next').click(); await w(300); if(q<2){ document.querySelectorAll('.opt')[0].click(); document.querySelector('.submit button').click(); await w(200);} } })()","wait":600,"shot":"16_quiz_results"},
+ {"eval":"(()=>{const m=ictl.ctx.mod; ictl.runItem(m,null,{type:'game',title:'Module game',rounds:m.game.rounds});})()","wait":1300,"shot":"17_game_start"},
+ {"eval":"(()=>{for(const ch of 'INSPECT'.split('')) [...document.querySelectorAll('.key')].find(k=>k.textContent===ch).click(); [...document.querySelectorAll('.key')].filter(k=>'QZX'.includes(k.textContent)).forEach(k=>k.click());})()","wait":1500,"shot":"18_game_won"}]

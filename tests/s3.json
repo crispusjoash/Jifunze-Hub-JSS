@@ -1,0 +1,5 @@
+[{"eval":"(async()=>{const w=ms=>new Promise(r=>setTimeout(r,ms)); document.querySelector('.node:not(.locked)').click(); await w(500); document.querySelector('.node:not(.locked)').click(); await w(700); document.querySelectorAll('.leaf')[1].click(); await w(3500);})()","wait":500,"shot":"06_notes"},
+ {"eval":"ictl.runItem(ictl.ctx.mod, ictl.ctx.mod.topics[0], ictl.ctx.mod.topics[0].items[2])","wait":1500,"shot":"09_match"},
+ {"eval":"ictl.runItem(ictl.ctx.mod, ictl.ctx.mod.topics[2], ictl.ctx.mod.topics[2].items[2])","wait":1500,"shot":"10_order"},
+ {"eval":"ictl.runItem(ictl.ctx.mod, ictl.ctx.mod.topics[1], ictl.ctx.mod.topics[1].items[1])","wait":1500,"shot":"11_hotspot"},
+ {"eval":"[...document.querySelectorAll('.hot')].slice(0,3).forEach(h=>h.click())","wait":800,"shot":"12_hotspot_found"}]

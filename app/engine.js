@@ -1,91 +1,222 @@
-// Lesson engine: lessons are JSON (content/**), pages are interactive components. No network; progress in localStorage.
+// ICT Learning lesson engine v2: Fusion-style mind-map menus, animated scene lessons, owl quizzes, game and assessment sections.
+// All content is JSON under /content; all art is generated from art.js. Fully offline.
 const $ = (s) => document.querySelector(s);
-const el = (tag, cls, html) => { const e = document.createElement(tag); if (cls) e.className = cls; if (html != null) e.innerHTML = html; return e; };
+const el = (t, c, h) => { const e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; };
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const put = (p, n) => (p.append(n), n);
+const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (_) { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (_) {} } };
+const BASE = '../content/grade9/pre-technical/';
+const frame = $('#frame'), view = $('#view');
+const fit = () => { frame.style.transform = `translate(-50%,-50%) scale(${Math.min(innerWidth / 1014, innerHeight / 653)})`; };
+addEventListener('resize', fit); fit();
 
-const MASCOT = `<svg viewBox="0 0 120 130" width="130"><ellipse cx="60" cy="78" rx="42" ry="46" fill="#E8A42B"/><ellipse cx="60" cy="88" rx="26" ry="30" fill="#FFF4DE"/>
-<circle cx="42" cy="58" r="15" fill="#fff" stroke="#24113D" stroke-width="3"/><circle cx="78" cy="58" r="15" fill="#fff" stroke="#24113D" stroke-width="3"/>
-<circle cx="44" cy="60" r="6" fill="#24113D"/><circle cx="76" cy="60" r="6" fill="#24113D"/><path d="M54 70 L66 70 L60 82Z" fill="#24113D"/>
-<path d="M22 40 L36 30 L38 46Z M98 40 L84 30 L82 46Z" fill="#24113D"/></svg>`;
+const ctx = { map: null, strand: null, mod: null };
+const ui = { onNext: null, onBack: null };
+const progress = { get: () => store.get('progress', {}), mark(k, v) { const p = this.get(); p[k] = Object.assign(p[k] || {}, v); store.set('progress', p); } };
+function setUI({ strip = '', back = false, next = false, banner = '', fill = 0 }) {
+  $('#strip').textContent = strip; $('#back').disabled = !back; $('#next').disabled = !next; $('#fill').style.width = Math.round(fill * 100) + '%';
+  const b = $('#banner'); b.textContent = banner; b.classList.toggle('on', !!banner);
+}
+$('#next').onclick = () => ui.onNext && ui.onNext(); $('#back').onclick = () => ui.onBack && ui.onBack();
+$('#close').onclick = () => courseMenu(); $('#t-menu').onclick = () => (ctx.mod ? moduleMap(ctx.mod) : courseMenu());
+$('#t-font').onclick = () => frame.style.setProperty('--fs', frame.style.getPropertyValue('--fs') === '1.2' ? '1' : '1.2');
+function overlay(html) { const o = $('#overlay'); if (!o.hidden) { o.hidden = true; return; } o.innerHTML = html; o.hidden = false; }
+$('#t-help').onclick = () => overlay('<h2>How to use ICT Learning</h2><dl><dt>Next / Back arrows</dt><dd>Move through a lesson. Next unlocks when an activity is complete.</dd><dt>Menu button</dt><dd>Returns to the module map.</dd><dt>Book button</dt><dd>Opens the glossary.</dd><dt>A button</dt><dd>Makes the text bigger or smaller.</dd><dt>Quick questions, Game, Assessment</dt><dd>Practice and check what you learned.</dd></dl>');
+$('#t-gloss').onclick = () => overlay('<h2>Glossary</h2><dl>' + ((ctx.mod && ctx.mod.glossary) || []).map((g) => `<dt>${esc(g.term)}</dt><dd>${esc(g.def)}</dd>`).join('') + '</dl>' + ((ctx.mod && ctx.mod.glossary) ? '' : '<p>Open a module to see its glossary.</p>'));
+function reset(strip) { view.innerHTML = ''; $('#overlay').hidden = true; ui.onNext = ui.onBack = null; setUI({ strip }); }
 
-const state = { course: null, lesson: null, page: 0, done: {} , solved: false };
+// ---------- mind-map helpers
+function bez(p0, p1, p2, p3, t) { const u = 1 - t; return { x: u * u * u * p0[0] + 3 * u * u * t * p1[0] + 3 * u * t * t * p2[0] + t * t * t * p3[0], y: u * u * u * p0[1] + 3 * u * u * t * p1[1] + 3 * u * t * t * p2[1] + t * t * t * p3[1] }; }
+function ribbon(p0, p1, p2, p3, w0, w1, fill) {
+  const L = [], R = []; for (let i = 0; i <= 24; i++) { const t = i / 24, a = bez(p0, p1, p2, p3, t), b = bez(p0, p1, p2, p3, Math.min(1, t + 0.01)), dx = b.x - a.x, dy = b.y - a.y, n = Math.hypot(dx, dy) || 1, w = (w0 + (w1 - w0) * t) / 2;
+    L.push([a.x - (dy / n) * w, a.y + (dx / n) * w]); R.push([a.x + (dy / n) * w, a.y - (dx / n) * w]); }
+  return `<path d="M${L.map((p) => p.join(',')).join(' L')} L${R.reverse().map((p) => p.join(',')).join(' L')}Z" fill="${fill}"/>`;
+}
+const RIB = `<defs><linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#e9ddf6"/><stop offset=".5" stop-color="#9c70cf"/><stop offset="1" stop-color="#5B2C8F"/></linearGradient></defs>`;
+
+function hubMenu({ strip, hubTitle, hubSub, nodes, foot }) {
+  reset(strip); const m = el('div', 'map'); const cx = 507, cy = 262, rx = 335, ry = 168, n = nodes.length; let rib = RIB;
+  const pos = nodes.map((_, k) => { const th = ((-90 + (k + 0.5) * (360 / n)) * Math.PI) / 180; return [cx + rx * Math.cos(th), cy + ry * Math.sin(th)]; });
+  pos.forEach(([x, y]) => { rib += ribbon([cx, cy], [cx + (x - cx) * 0.2, cy + (y - cy) * 0.9], [cx + (x - cx) * 0.7, cy + (y - cy) * 1.0], [x, y], 34, 6, 'url(#rg)'); });
+  m.innerHTML = `<svg class="rib" viewBox="0 0 1014 507" width="1014" height="507">${rib}</svg>`;
+  const hub = el('div', 'hub fadein', hubMonitor(esc(hubTitle), esc(hubSub || ''))); hub.style.left = cx + 'px'; hub.style.top = cy + 'px'; m.append(hub);
+  nodes.forEach((nd, k) => {
+    const d = el('div', 'node fadein' + (nd.locked ? ' locked' : ''), ''); d.style.left = pos[k][0] + 'px'; d.style.top = pos[k][1] + 'px'; d.style.animationDelay = k * 0.12 + 's';
+    const low = pos[k][1] > cy + 80; const side = pos[k][0] < cx - 20 ? 'right:calc(100% - 6px)' : 'left:calc(100% - 6px)';
+    d.innerHTML = `<div class="avatar" style="${low ? side + ';bottom:2px;left:auto;transform:none;' + (pos[k][0] < cx - 20 ? '' : 'right:auto;left:calc(100% - 6px);') : ''}">${person(nd.avatar || 'zuri', 'stand', low ? 84 : 96)}</div><div class="badge" style="left:-14px;top:-6px">${esc(nd.badge)}</div><div class="pill">${esc(nd.label)}</div><span class="tag">${esc(nd.tag || '')}</span>`;
+    d.onclick = nd.onclick; m.append(d);
+  });
+  if (foot) put(m, el('div', 'ret', foot.text)).onclick = foot.onclick; view.append(m);
+}
+
+// ---------- screens
+async function loadMap() { if (!ctx.map) ctx.map = await (await fetch(BASE + 'curriculum-map.json')).json(); return ctx.map; }
+async function courseMenu() {
+  const map = await loadMap(); ctx.mod = null; ctx.strand = null; const prog = progress.get();
+  const av = ['wanjiru', 'otieno', 'zuri', 'baraka', 'amani'];
+  hubMenu({ strip: 'Course Menu', hubTitle: 'Pre-Technical Studies', hubSub: 'Grade 9',
+    nodes: map.strands.map((s, i) => { const ready = s.subStrands.some((x) => x.file); const total = s.subStrands.reduce((a, x) => a + x.lessons, 0);
+      return { label: `Strand ${s.id}: ${s.title}`, badge: s.id, avatar: av[i % 5], tag: ready ? `${total} lessons` : `${total} lessons - coming soon`, locked: !ready, onclick: () => ready ? strandMenu(s) : toast('This strand is still being written.') }; }) });
+}
+function toast(t) { const d = el('div', 'bubble', esc(t)); d.style.cssText = 'left:330px;top:210px;--tail:150px'; view.append(d); setTimeout(() => d.remove(), 1800); }
+function strandMenu(s) {
+  ctx.strand = s; ctx.mod = null; const av = ['baraka', 'zuri', 'wanjiru'];
+  hubMenu({ strip: `Strand ${s.id}: ${s.title}`, hubTitle: s.title, hubSub: 'Choose a module',
+    nodes: s.subStrands.map((x, i) => ({ label: `${x.id} ${x.title}`, badge: x.id, avatar: av[i % 3], tag: x.file ? `${x.lessons} lessons` : 'coming soon', locked: !x.file, onclick: () => x.file ? openModule(x) : toast('This module is still being written.') })),
+    foot: { text: 'Return to Course Menu', onclick: courseMenu } });
+}
+async function openModule(sub) { ctx.mod = await (await fetch(BASE + sub.file)).json(); ctx.mod.sub = sub; moduleMap(ctx.mod); }
+
+function moduleMap(mod) {
+  ctx.mod = mod; reset(`${mod.title} | Mindmap`); const prog = progress.get(); const m = el('div', 'map');
+  const topics = mod.topics.map((t) => ({ t, items: t.items.map((it) => ({ ...it, topic: t })) }));
+  const extra = [{ title: 'Module game', items: [{ ...mod.game, type: 'game', title: 'Module game' }], single: true }, { title: 'Module assessment', items: [{ ...mod.assessment, type: 'assessment', title: 'Module assessment' }], single: true }];
+  const all = topics.map((x) => ({ title: x.t.title, items: x.items, topic: x.t })).concat(extra.map((e) => ({ title: e.title, items: e.items, single: true })));
+  let rowH = 23, gap = 14; const rows = all.reduce((a, x) => a + (x.single ? 1 : x.items.length), 0);
+  if (rows * rowH + (all.length - 1) * gap > 430) rowH = 20;
+  const total = rows * rowH + (all.length - 1) * gap; let y = (507 - 34 - total) / 2; const O = [286, 262]; let rib = RIB, html = '';
+  all.forEach((x) => {
+    const nr = x.single ? 1 : x.items.length, top = y, yc = top + (nr * rowH) / 2, endx = x.single ? 596 : 588;
+    rib += ribbon(O, [O[0] + 140, O[1]], [470, yc], [endx, yc], 22, 3, 'url(#rg)') + `<circle cx="${endx}" cy="${yc}" r="5" fill="#5B2C8F"/>`;
+    if (!x.single) { const mid = bez(O, [O[0] + 140, O[1]], [470, yc], [endx, yc], 0.72);
+      html += `<div class="topic fadein" style="left:${mid.x - 92}px;top:${mid.y - 40}px" data-t="${esc(x.topic.id)}">${esc(x.title)}</div>`;
+      x.items.forEach((it, j) => { const ly = top + j * rowH; rib += `<path d="M${endx} ${yc} C${endx + 10} ${yc} ${endx + 10} ${ly + rowH / 2} 608 ${ly + rowH / 2}" stroke="#bda6dc" fill="none" stroke-width="1.5"/>`;
+        const done = (prog[mod.id + ':' + it.id] || {}).done; html += `<div class="leaf fadein ${done ? 'done' : ''}" style="top:${ly}px" data-i="${esc(it.id)}"><span class="ico">${{ lesson: '▶', quiz: '?', game: '★' }[it.type] || '▶'}</span>${esc(it.title)}</div>`; });
+    } else { const it = x.items[0], done = (prog[mod.id + ':' + it.type] || {}).done; html += `<div class="leaf fadein ${done ? 'done' : ''}" style="top:${top}px;font-weight:700;color:#111;font-size:15px" data-i="${it.type}"><span class="ico">${it.type === 'game' ? '★' : '✎'}</span>${esc(x.title)}</div>`; }
+    y += nr * rowH + gap;
+  });
+  m.innerHTML = `<svg class="rib" viewBox="0 0 1014 507" width="1014" height="507">${rib}</svg>${html}`;
+  const ch = el('div', 'mapchar fadein', person(mod.hero || 'baraka', 'stand', 250)); m.append(ch); put(m, el('div', 'badge', mod.sub.id)).style.cssText = 'left:98px;top:312px;width:56px;height:44px;border-radius:22px;font-size:20px;line-height:44px';
+  m.append(el('div', 'maptitle', esc(mod.title)));
+  const ret = el('div', 'ret', 'Return to Strand Menu'); ret.onclick = () => strandMenu(ctx.strand || ctx.map.strands.find((s) => s.subStrands.some((q) => q.id === mod.sub.id))); m.append(ret);
+  m.querySelectorAll('.leaf').forEach((d) => d.onclick = () => { const i = d.dataset.i; const found = i === 'game' ? { item: { ...mod.game, type: 'game', title: 'Module game' } } : i === 'assessment' ? { item: { ...mod.assessment, type: 'assessment', title: 'Module assessment' } } : (() => { for (const t of mod.topics) { const it = t.items.find((q) => q.id === i); if (it) return { item: it, topic: t }; } })(); runItem(mod, found.topic, found.item); });
+  m.querySelectorAll('.topic').forEach((d) => d.onclick = () => { const t = mod.topics.find((q) => q.id === d.dataset.t); const prog2 = progress.get(); runItem(mod, t, t.items.find((it) => !(prog2[mod.id + ':' + it.id] || {}).done) || t.items[0]); });
+  view.append(m); setUI({ strip: `${mod.title} | Mindmap`, banner: '' });
+}
+
+function runItem(mod, topic, item) {
+  const key = mod.id + ':' + (item.type === 'game' || item.type === 'assessment' ? item.type : item.id);
+  const strip = [mod.title, topic && topic.title, item.title].filter(Boolean).join(' | ');
+  const finish = (res) => { progress.mark(key, Object.assign({ done: true }, res || {})); moduleMap(mod); };
+  ({ lesson: playLesson, quiz: playQuiz, game: playGame, assessment: playAssessment })[item.type](mod, item, strip, finish);
+}
+
+// ---------- lesson player
 const kinds = {};
+function playLesson(mod, item, strip, done) {
+  const pages = item.pages; let i = 0, gate = false, adv = null, ok = 0, tried = 0;
+  const api = { unlock() { gate = false; setUI({ strip, back: i > 0, next: true, banner: 'Click on Next to continue.', fill: (i + 1) / pages.length }); }, record(g) { tried++; if (g) ok++; } };
+  function show() {
+    reset(strip); const r = kinds[pages[i].type](pages[i], view, api) || {}; gate = !!r.gate; adv = r.advance || null;
+    setUI({ strip, back: i > 0, next: !gate, banner: gate ? '' : 'Click on Next to continue.', fill: (i + 1) / pages.length });
+    ui.onNext = () => { if (adv && adv()) return; if (gate) return; if (i < pages.length - 1) { i++; show(); } else done({ score: tried ? Math.round((100 * ok) / tried) : null }); };
+    ui.onBack = () => { if (i > 0) { i--; show(); } };
+    if (item.draft) view.append(el('span', 'draft', 'DRAFT'));
+  }
+  show();
+}
+function stage(p) { const s = el('div', 'scene'); s.innerHTML = sceneSVG(p.bg || 'workshop', (p.props || []).map((o) => PROPS[o.k](...o.a)).join('')); return s; }
+function actor(sc, who, x, pose, h = 230, bottom) { const a = el('div', 'actor' + (x > 500 ? ' right' : ''), person(who, pose, h)); a.style.left = x + 'px'; if (bottom != null) a.style.bottom = bottom + 'px'; a.dataset.h = h; a.dataset.who = who; sc.append(a); return a; }
+const setPose = (a, pose) => { a.innerHTML = person(a.dataset.who, pose, +a.dataset.h); };
 
-// ---- page components. Each returns {gate:boolean} meaning Next stays locked until solved.
-kinds.intro = (p, s) => { const r = el('div', 'row'); r.append(el('div', 'mascot', MASCOT), el('div', 'bubble', `<h2>${esc(p.title || '')}</h2>${esc(p.text)}`)); s.append(r); };
-
-kinds.explain = (p, s) => { s.append(el('h2', '', esc(p.title))); const ul = el('ul', 'bullets'); p.bullets.forEach((b, i) => { const li = el('li', '', b); li.style.animationDelay = i * 0.35 + 's'; ul.append(li); }); s.append(ul); };
-
-kinds.cards = (p, s) => { s.append(el('h2', '', esc(p.title)), el('p', '', 'Tap each card to flip it.')); const g = el('div', 'grid'); let seen = 0; p.cards.forEach((c) => { const f = el('div', 'flip', `<div class="in"><div class="face f">${c.front}</div><div class="face b">${c.back}</div></div>`); let once = false; f.onclick = () => { f.classList.toggle('on'); if (!once) { once = true; if (++seen === p.cards.length) unlock(); } }; g.append(f); }); s.append(g); return { gate: true }; };
-
-kinds.mcq = (p, s) => {
-  s.append(el('div', 'card', `<b>${esc(p.question)}</b>${p.multi ? '<br>Click <b>all</b> the correct answers, then Submit.' : ''}`));
-  const opts = p.options.map((o, i) => { const d = el('div', 'opt', `<span class="n">${i + 1}</span><span>${o.text}</span>`); d.onclick = () => { if (done) return; if (p.multi) d.classList.toggle('sel'); else { opts.forEach((x) => x.classList.remove('sel')); d.classList.add('sel'); } }; return d; });
-  s.append(...opts); let done = false; const fb = el('div', 'fb'); const b = el('button', 'btn', 'Submit');
-  b.onclick = () => { const ok = p.options.every((o, i) => !!o.correct === opts[i].classList.contains('sel')) && opts.some((x) => x.classList.contains('sel')); done = true; b.disabled = true;
-    opts.forEach((x, i) => { if (p.options[i].correct) x.classList.add('right'); else if (x.classList.contains('sel')) x.classList.add('wrong'); });
-    fb.className = 'fb ' + (ok ? 'good' : 'bad'); fb.textContent = ok ? (p.right || 'Well done!') : (p.wrong || 'Not quite. The green answers are correct.'); record(ok); unlock(); };
-  s.append(b, fb); return { gate: true };
+kinds.scene = (p, v) => {
+  const sc = stage(p); v.append(sc); const act = {}; (p.chars || []).forEach((c) => { act[c.who] = actor(sc, c.who, c.x, c.pose, c.h || 230, c.bottom); }); let li = -1, bub = null;
+  const line = () => { li++; const L = p.lines[li]; bub && bub.remove(); Object.values(act).forEach((a) => a.classList.remove('talking')); if (L.poses) Object.entries(L.poses).forEach(([w, ps]) => act[w] && setPose(act[w], ps));
+    const a = act[L.who]; if (a) a.classList.add('talking'); bub = el('div', 'bubble', L.text); const ax = a ? a.offsetLeft : 400, left = Math.max(12, Math.min(1014 - 370, ax - 60));
+    bub.style.left = left + 'px'; bub.style.bottom = (56 + (a ? +a.dataset.h : 230) + 20) + 'px'; bub.style.setProperty('--tail', Math.max(20, Math.min(300, ax + 40 - left)) + 'px'); sc.append(bub); };
+  line(); sc.append(el('div', 'nexttag', 'NEXT')); return { advance: () => { if (li < p.lines.length - 1) { line(); return true; } return false; } };
 };
-
-kinds.match = (p, s) => {
-  s.append(el('h2', '', esc(p.prompt)), el('p', '', 'Click an item on the left, then its partner on the right.'));
-  const L = el('div'), R = el('div'); const right = [...p.pairs.keys()].sort(() => Math.random() - 0.5); let pick = null, left = p.pairs.length, miss = 0;
+kinds.notes = (p, v) => {
+  const sc = stage(p); v.append(sc); actor(sc, p.char || 'zuri', 700, p.pose || 'wave', 260);
+  sc.append(el('div', 'card', `<div class="head"><i></i><i></i><i></i></div><div class="body"><h3>${esc(p.title)}</h3><ul>${p.bullets.map((b, k) => `<li style="animation-delay:${0.3 + k * 0.55}s">${b}</li>`).join('')}</ul></div>`));
+};
+function activity(p, v, title, hint) { const sc = stage(p); v.append(sc); const a = actor(sc, p.char || 'zuri', 800, 'stand', 240); const pn = el('div', 'panel', `<h2>${esc(title)}</h2><p>${esc(hint)}</p>`); sc.append(pn); return { sc, a, pn }; }
+const cheer = (a) => { setPose(a, 'wave'); a.classList.add('react'); };
+kinds.cards = (p, v, api) => { const { a, pn } = activity(p, v, p.title, 'Tap each card to flip it over.'); const g = el('div', 'grid'); let seen = 0;
+  p.cards.forEach((c) => { const f = el('div', 'flip', `<div class="in"><div class="face f">${c.front}</div><div class="face b">${c.back}</div></div>`); let once = false; f.onclick = () => { f.classList.toggle('on'); if (!once) { once = true; if (++seen === p.cards.length) { cheer(a); api.unlock(); } } }; g.append(f); }); pn.append(g); return { gate: true }; };
+kinds.match = (p, v, api) => { const { a, pn } = activity(p, v, p.prompt, 'Click an item on the left, then its partner on the right.'); const L = el('div'), R = el('div'); let pick = null, left = p.pairs.length, miss = 0;
   p.pairs.forEach((pr, i) => { const c = el('div', 'chip', pr[0]); c.onclick = () => { if (c.classList.contains('done')) return; L.querySelectorAll('.chip').forEach((x) => x.classList.remove('sel')); c.classList.add('sel'); pick = { i, c }; }; L.append(c); });
-  right.forEach((i) => { const c = el('div', 'chip', p.pairs[i][1]); c.onclick = () => { if (!pick || c.classList.contains('done')) return;
-    if (pick.i === i) { c.classList.add('done'); pick.c.classList.remove('sel'); pick.c.classList.add('done'); pick = null; if (--left === 0) { record(miss === 0); unlock(); } }
-    else { miss++; c.classList.add('shake'); setTimeout(() => c.classList.remove('shake'), 350); } }; R.append(c); });
-  const cols = el('div', 'cols'); cols.append(L, R); s.append(cols); return { gate: true };
-};
-
-kinds.order = (p, s) => {
-  s.append(el('h2', '', esc(p.prompt)), el('p', '', 'Click the steps in the correct order.'));
-  const list = el('div'), got = el('div', 'card', '<b>Your order:</b><ol class="bullets" style="padding-left:20px"></ol>'); const ol = got.querySelector('ol'); let next = 0, miss = 0;
+  [...p.pairs.keys()].sort(() => Math.random() - 0.5).forEach((i) => { const c = el('div', 'chip', p.pairs[i][1]); c.onclick = () => { if (!pick || c.classList.contains('done')) return;
+    if (pick.i === i) { c.classList.add('done'); pick.c.classList.remove('sel'); pick.c.classList.add('done'); pick = null; if (--left === 0) { api.record(miss === 0); cheer(a); api.unlock(); } } else { miss++; c.classList.add('shake'); setTimeout(() => c.classList.remove('shake'), 350); } }; R.append(c); });
+  const cols = el('div', 'cols'); cols.append(L, R); pn.append(cols); return { gate: true }; };
+kinds.order = (p, v, api) => { const { a, pn } = activity(p, v, p.prompt, 'Click the steps in the correct order.'); const list = el('div'), got = el('ol'); let next = 0, miss = 0;
   [...p.items.keys()].sort(() => Math.random() - 0.5).forEach((i) => { const c = el('div', 'chip', p.items[i]); c.onclick = () => { if (c.classList.contains('done')) return;
-    if (i === next) { c.classList.add('done'); ol.append(el('li', '', p.items[i])); if (++next === p.items.length) { record(miss === 0); unlock(); } } else { miss++; c.classList.add('shake'); setTimeout(() => c.classList.remove('shake'), 350); } }; list.append(c); });
-  s.append(list, got); return { gate: true };
+    if (i === next) { c.classList.add('done'); got.append(el('li', '', p.items[i])); if (++next === p.items.length) { api.record(miss === 0); cheer(a); api.unlock(); } } else { miss++; c.classList.add('shake'); setTimeout(() => c.classList.remove('shake'), 350); } }; list.append(c); });
+  pn.append(list, el('b', '', 'Your order:'), got); return { gate: true }; };
+kinds.hotspot = (p, v, api) => {
+  const sc = stage(p); v.append(sc); let found = 0; const cnt = el('div', 'hotcount', `Found 0 / ${p.hazards.length}`); sc.append(cnt);
+  put(sc, el('div', 'bubble', esc(p.prompt))).style.cssText = 'left:300px;top:14px;--tail:60px;max-width:360px;font-size:14px;padding:8px 12px';
+  p.hazards.forEach((h) => { const q = su(h.x, h.y), r = h.r * 1.27, d = el('div', 'hot'); d.style.cssText = `left:${q.x}px;top:${q.y}px;width:${r * 2}px;height:${r * 2}px`;
+    d.onclick = (e) => { e.stopPropagation(); if (d.classList.contains('found')) return; d.classList.add('found'); const lab = el('div', 'hotlabel', esc(h.label)); lab.style.cssText = `left:${q.x}px;top:${q.y + r + 4}px`; sc.append(lab); cnt.textContent = `Found ${++found} / ${p.hazards.length}`; api.record(true);
+      if (found === p.hazards.length) { cnt.style.background = '#2e9e5b'; api.unlock(); } }; sc.append(d); });
+  sc.onclick = (e) => { if (e.target.closest('.hot') || found === p.hazards.length) return; const r = sc.getBoundingClientRect(), k = r.width / 1014; const m = el('div', 'hot miss'); m.style.cssText = `left:${(e.clientX - r.left) / k}px;top:${(e.clientY - r.top) / k}px;width:40px;height:40px;pointer-events:none`; sc.append(m); setTimeout(() => m.remove(), 400); };
+  return { gate: true };
 };
 
-kinds.hangman = (p, s) => {
-  let r = 0, score = 0;
-  const round = () => { s.innerHTML = ''; const q = p.rounds[r]; let lives = 6; const ans = q.answer.toUpperCase(); const got = new Set();
-    s.append(el('h2', '', `Q${r + 1}. ${esc(q.clue)}`)); const w = el('div', 'hm-word'), lv = el('div', 'lives'), kb = el('div', 'keys'), fb = el('div', 'fb');
-    const draw = () => { w.textContent = [...ans].map((c) => (c === ' ' ? '  ' : got.has(c) ? c : '_')).join(' '); lv.textContent = '❤'.repeat(lives) + '♡'.repeat(6 - lives); };
-    'ABCDEFGHIJKLMNOPQRSTUVWXYZ'.split('').forEach((ch) => { const k = el('button', 'key', ch); k.onclick = () => { if (k.classList.contains('used') || lives === 0) return; k.classList.add('used'); if (ans.includes(ch)) got.add(ch); else lives--; draw();
-      const won = [...ans].every((c) => c === ' ' || got.has(c)); if (won || lives === 0) { if (won) score++; fb.className = 'fb ' + (won ? 'good' : 'bad'); fb.textContent = won ? 'Wow! You got it right.' : `The answer was ${ans}.`;
-        const n = el('button', 'btn', r + 1 < p.rounds.length ? 'Next question' : 'Finish'); n.onclick = () => { if (++r < p.rounds.length) round(); else { s.innerHTML = ''; s.append(el('h2', '', `Game over: ${score}/${p.rounds.length}`)); record(score === p.rounds.length); unlock(); } }; fb.append(' ', n); } }; kb.append(k); });
-    s.append(lv, w, kb, fb); draw(); };
-  round(); return { gate: true };
-};
-
-kinds.summary = (p, s) => { const r = el('div', 'row'); r.append(el('div', 'mascot', MASCOT), el('div', 'bubble', `<h2>${esc(p.title || 'Remember')}</h2><ul>${p.points.map((x) => `<li>${x}</li>`).join('')}</ul>`)); s.append(r); };
-
-// ---- shell
-let gated = false, correct = 0, tried = 0;
-function unlock() { gated = false; $('#next').disabled = false; $('#hint').textContent = 'Click on Next to continue.'; }
-function record(ok) { tried++; if (ok) correct++; }
-
-function renderPage() {
-  const L = state.lesson, p = L.pages[state.page], s = $('#stage'); s.innerHTML = ''; if (L.draft) s.append(el('span', 'draft', 'DRAFT - not yet teacher reviewed'));
-  const res = kinds[p.type](p, s) || {}; gated = !!res.gate && !state.done[L.id + ':' + state.page]; if (gated && p.skip) gated = false;
-  $('#next').disabled = gated; $('#back').disabled = state.page === 0; $('#hint').textContent = gated ? 'Complete the activity to continue.' : 'Click on Next to continue.';
-  $('#crumb').textContent = `${L.title}  |  ${p.title || p.type}`;
-  $('#dots').innerHTML = L.pages.map((_, i) => `<span class="dot ${i < state.page ? 'on' : ''} ${i === state.page ? 'cur' : ''}"></span>`).join('');
-  $('#next').textContent = state.page === L.pages.length - 1 ? '✓' : '→';
+// ---------- quiz (separate "Quick questions" section) with owl
+const isMulti = (q) => q.options.filter((o) => o.correct).length > 1;
+function playQuiz(mod, item, strip, done) {
+  const qs = item.questions; let i = -1, submitted = false; const res = [];
+  const owlSay = (box, t) => { box.querySelector('.bubble')?.remove(); if (t) box.append(el('div', 'bubble', t)); };
+  function intro() { reset(strip); const q = el('div', 'quiz'); q.innerHTML = `<div class="qcard"><b>Before you start...</b>${esc(item.intro || 'Try the questions that follow. Good luck!')}<br><br>There are ${qs.length} questions.</div><div class="owlbox">${owl(170)}</div>`; view.append(q); setUI({ strip, next: true, banner: 'Click on Next to continue.' }); ui.onNext = () => { i = 0; question(); }; }
+  function question() {
+    reset(strip); submitted = false; const q = qs[i]; const multi = isMulti(q); const root = el('div', 'quiz'); const box = el('div', 'owlbox', owl(170));
+    root.innerHTML = `<div class="qcard"><b>Question ${i + 1}</b>${esc(q.q)}<br>${multi ? 'Click on <b style="display:inline;border:0">all</b> the statements you think are correct. Then click on <b style="display:inline;border:0">Submit</b>.' : 'Choose the best answer, then click on <b style="display:inline;border:0">Submit</b>.'}</div>`;
+    const wrap = el('div', 'opts'); const opts = q.options.map((o, k) => { const d = el('div', 'opt', `<span class="n">${k + 1}</span><span>${o.text}</span>`); d.onclick = () => { if (submitted) return; if (multi) d.classList.toggle('sel'); else { opts.forEach((x) => x.classList.remove('sel')); d.classList.add('sel'); } sb.disabled = !opts.some((x) => x.classList.contains('sel')); }; wrap.append(d); return d; });
+    const sbw = el('div', 'submit'), sb = el('button', '', 'SUBMIT'); sb.disabled = true; sbw.append(sb);
+    sb.onclick = () => { submitted = true; sb.disabled = true; const ok = q.options.every((o, k) => !!o.correct === opts[k].classList.contains('sel')); res.push({ ok, topic: q.topic });
+      opts.forEach((d, k) => { if (q.options[k].correct) d.classList.add('right'); else if (d.classList.contains('sel')) d.classList.add('wrong'); });
+      owlSay(box, ok ? (q.right || 'Well done!') : (q.wrong || "That's not right. We'll tell you which topics you may need to look at again when you've finished the questions.")); setUI({ strip, back: false, next: true, banner: 'Click on Next to move on.', fill: (i + 1) / qs.length }); };
+    root.append(wrap, sbw, box); view.append(root); setUI({ strip, next: false, fill: i / qs.length });
+    ui.onNext = () => { if (!submitted) return; if (++i < qs.length) question(); else results(); };
+  }
+  function results() {
+    reset(strip); const score = res.filter((r) => r.ok).length, pct = Math.round((100 * score) / qs.length); const weak = [...new Set(res.filter((r) => !r.ok).map((r) => r.topic).filter(Boolean))];
+    const r = el('div', 'result', `<h2>Quick questions: results</h2><div class="big">${score} / ${qs.length}</div><p>${pct >= 70 ? 'Great work!' : pct >= 40 ? 'Good try. A little more practice will help.' : 'Keep going. Review the lesson and try again.'}</p>${weak.length ? `<h3>Topics to look at again</h3><ul>${weak.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>` : '<p><b>You answered every question correctly.</b></p>'}`);
+    view.append(r); setUI({ strip, next: true, banner: 'Click on Next to return to the module map.', fill: 1 }); ui.onNext = () => done({ score: pct });
+  }
+  intro();
 }
-function go(d) {
-  const L = state.lesson; if (d > 0 && !gated) state.done[L.id + ':' + state.page] = true;
-  const n = state.page + d; if (n < 0) return; if (n >= L.pages.length) { const prog = store.get('progress', {}); prog[L.id] = { done: true, score: tried ? Math.round(100 * correct / tried) : null }; store.set('progress', prog); return menu(); }
-  state.page = n; renderPage();
+
+// ---------- game: help the climber reach the top (hangman mechanics)
+function playGame(mod, item, strip, done) {
+  const rounds = item.rounds; let r = 0, score = 0; const LETTERS = 'ABCDEFGHIJKLMNOPQRSTUVWXYZ';
+  function round() {
+    reset(strip); const q = rounds[r], ans = q.answer.toUpperCase(); let lives = 6; const got = new Set(); let over = false;
+    const sc = stage({ bg: 'site', props: [{ k: 'ladder', a: [210, 70, 330, 0, 60, 9] }] }); view.append(sc);
+    const c = el('div', 'climber', person('baraka', 'climb', 150)); c.style.left = '368px'; c.style.bottom = (60 + r * 70) + 'px'; sc.append(c);
+    const top = el('div', 'hm-top', `<div class="hm-clue">Q${r + 1}. ${esc(q.clue)}</div><div class="hm-word"></div><div class="lives"></div>`); const fb = el('div', 'gamefb'); const keys = el('div', 'keys');
+    const draw = () => { top.querySelector('.hm-word').textContent = [...ans].map((ch) => (ch === ' ' ? '  ' : got.has(ch) ? ch : '_')).join(' '); top.querySelector('.lives').textContent = '❤'.repeat(lives) + '♡'.repeat(6 - lives); };
+    LETTERS.split('').forEach((ch) => { const k = el('button', 'key', ch); k.onclick = () => { if (over || k.classList.contains('used')) return; k.classList.add('used'); if (ans.includes(ch)) { got.add(ch); k.classList.add('hit'); } else { lives--; c.classList.remove('shakeme'); void c.offsetWidth; c.classList.add('shakeme'); } draw();
+      const won = [...ans].every((x) => x === ' ' || got.has(x)); if (won || lives === 0) { over = true; if (won) { score++; c.style.bottom = (60 + (r + 1) * 70) + 'px'; } else c.style.bottom = '60px';
+        fb.innerHTML = `<div class="bubble">${won ? 'Wow! You got it right.' : 'Oh no! The answer was ' + ans + '.'}</div>`; const n = el('button', '', r + 1 < rounds.length ? 'Next question' : 'Finish'); n.onclick = () => { if (++r < rounds.length) round(); else end(); }; fb.append(n); } }; keys.append(k); });
+    sc.append(top, fb, keys); draw(); setUI({ strip, next: false, fill: r / rounds.length });
+  }
+  function end() { reset(strip); const pct = Math.round((100 * score) / rounds.length); const rs = el('div', 'result', `<h2>Game over</h2><div class="big">${score} / ${rounds.length}</div><p>${score === rounds.length ? 'You climbed all the way to the top!' : 'Good effort. Play again to climb higher.'}</p>`); view.append(rs); setUI({ strip, next: true, banner: 'Click on Next to return to the module map.', fill: 1 }); ui.onNext = () => done({ score: pct }); }
+  round();
 }
-async function menu() {
-  state.lesson = null; const s = $('#stage'); s.innerHTML = ''; $('#crumb').textContent = 'Choose a lesson'; $('#dots').innerHTML = ''; $('#hint').textContent = ''; $('#next').disabled = $('#back').disabled = true;
-  const idx = await (await fetch('../content/index.json')).json(); const prog = store.get('progress', {});
-  s.append(el('h1', '', 'Grade ' + idx.grade + ' – ' + idx.learningArea), el('p', '', 'Pick a lesson. Complete the activities to move on.'));
-  const g = el('div', 'menu'); idx.lessons.forEach((l) => { const c = el('div', 'card', `<h2>${esc(l.title)}</h2><div>${esc(l.strand)}</div>${prog[l.id] ? `<div class="tick">✓ Done${prog[l.id].score != null ? ' – ' + prog[l.id].score + '%' : ''}</div>` : ''}`); c.onclick = () => open(l.file); g.append(c); }); s.append(g);
+
+// ---------- module assessment: no feedback until the end, then competency level per outcome
+function playAssessment(mod, item, strip, done) {
+  const qs = item.questions, lv = item.levels || [[80, 'Exceeding Expectation'], [60, 'Meeting Expectation'], [40, 'Approaching Expectation'], [0, 'Below Expectation']]; let i = -1, sel = false; const res = [];
+  function intro() { reset(strip); const q = el('div', 'quiz'); q.innerHTML = `<div class="qcard"><b>Module assessment</b>${esc(item.intro || 'Answer all the questions. You will see your results at the end.')}<br><br>There are ${qs.length} questions.</div><div class="owlbox">${owl(170)}</div>`; view.append(q); setUI({ strip, next: true, banner: 'Click on Next to begin.' }); ui.onNext = () => { i = 0; question(); }; }
+  function question() {
+    reset(strip); sel = false; const q = qs[i], multi = isMulti(q), root = el('div', 'quiz'); root.innerHTML = `<div class="qcard"><b>Question ${i + 1} of ${qs.length}</b>${esc(q.q)}<br>${multi ? 'Select <b style="display:inline;border:0">all</b> correct answers.' : 'Choose one answer.'}</div>`;
+    const wrap = el('div', 'opts'); const opts = q.options.map((o, k) => { const d = el('div', 'opt', `<span class="n">${k + 1}</span><span>${o.text}</span>`); d.onclick = () => { if (sel === 'done') return; if (multi) d.classList.toggle('sel'); else { opts.forEach((x) => x.classList.remove('sel')); d.classList.add('sel'); } sb.disabled = !opts.some((x) => x.classList.contains('sel')); }; wrap.append(d); return d; });
+    const sbw = el('div', 'submit'), sb = el('button', '', 'SUBMIT'); sb.disabled = true; sbw.append(sb);
+    sb.onclick = () => { sel = 'done'; sb.disabled = true; res.push({ ok: q.options.every((o, k) => !!o.correct === opts[k].classList.contains('sel')), outcome: q.outcome }); if (++i < qs.length) question(); else results(); };
+    root.append(wrap, sbw, el('div', 'owlbox', owl(170))); view.append(root); setUI({ strip, fill: i / qs.length });
+  }
+  function results() {
+    reset(strip); const pct = Math.round((100 * res.filter((r) => r.ok).length) / qs.length), level = lv.find((l) => pct >= l[0])[1];
+    const rows = (mod.outcomes || []).map((o) => { const rr = res.filter((r) => r.outcome === o.id); if (!rr.length) return ''; const p = Math.round((100 * rr.filter((r) => r.ok).length) / rr.length);
+      return `<tr><td>${esc(o.text)}</td><td><div class="meter"><i style="width:${p}%"></i></div></td><td>${p}%</td><td>${p >= 60 ? '✓' : 'Revisit: ' + esc(o.topic || '')}</td></tr>`; }).join('');
+    view.append(el('div', 'result', `<h2>Module assessment: results</h2><div class="big">${pct}%</div><p><b>${esc(level)}</b> (indicative level)</p><table class="lv"><tr><th>Outcome</th><th></th><th></th><th>Next step</th></tr>${rows}</table>`));
+    setUI({ strip, next: true, banner: 'Click on Next to return to the module map.', fill: 1 }); ui.onNext = () => done({ score: pct, level });
+  }
+  intro();
 }
-async function open(file) { state.lesson = await (await fetch('../content/' + file)).json(); state.page = 0; state.done = {}; correct = tried = 0; renderPage(); }
-$('#next').onclick = () => go(1); $('#back').onclick = () => go(-1); $('#home').onclick = menu;
-menu();
-window.ictlState = state;
+
+courseMenu();
+window.ictl = { ctx, courseMenu, strandMenu, moduleMap, runItem, progress };

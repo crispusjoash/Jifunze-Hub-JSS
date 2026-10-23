@@ -1,0 +1,5 @@
+[{"eval":"ictl.courseMenu()","wait":1200,"shot":"01_course_menu"},
+ {"eval":"(async()=>{document.querySelector('.node:not(.locked)').click(); await new Promise(r=>setTimeout(r,600)); document.querySelector('.node:not(.locked)').click();})()","wait":1500,"shot":"03_module_map"},
+ {"eval":"document.querySelectorAll('.leaf')[1].click()","wait":2800,"shot":"06_notes"},
+ {"eval":"document.querySelector('#next').click()","wait":1800,"shot":"07_cards"},
+ {"eval":"document.querySelectorAll('.flip')[0].click(); document.querySelectorAll('.flip')[2].click()","wait":900,"shot":"08_cards_flipped"}]

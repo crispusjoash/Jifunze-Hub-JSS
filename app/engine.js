@@ -118,7 +118,7 @@ function playLesson(mod, item, strip, done) {
 }
 function stage(p) {
   const s = el('div', 'scene'), url = ART.scene(p.bg || 'workshop');
-  if (url) s.innerHTML = `<img class="scene-img" src="${url}" draggable="false">` + (p.props || []).filter((o) => o.img).map((o) => `<img class="propimg" src="${ART.prop(o.img)}" style="left:${o.x}px;bottom:${o.y}px;height:${o.h}px" draggable="false">`).join('');
+  if (url) s.innerHTML = `<img class="scene-img" src="${url}" style="object-position:center ${(p.posY ?? 0.72) * 100}%" draggable="false">` + (p.props || []).filter((o) => o.img).map((o) => `<img class="propimg" src="${ART.prop(o.img)}" style="left:${o.x}px;bottom:${o.y}px;height:${o.h}px" draggable="false">`).join('');
   else s.innerHTML = sceneSVG(p.bg || 'workshop', (p.props || []).filter((o) => o.k).map((o) => PROPS[o.k](...o.a)).join(''));
   return s;
 }
@@ -152,8 +152,11 @@ kinds.order = (p, v, api) => { const { a, pn } = activity(p, v, p.prompt, 'Click
 kinds.hotspot = (p, v, api) => {
   const sc = stage(p); v.append(sc); let found = 0; const cnt = el('div', 'hotcount', `Found 0 / ${p.hazards.length}`); sc.append(cnt);
   put(sc, el('div', 'bubble', esc(p.prompt))).style.cssText = 'left:300px;top:14px;--tail:60px;max-width:360px;font-size:14px;padding:8px 12px';
-  p.hazards.forEach((h) => { const q = su(h.x, h.y), r = h.r * 1.27, d = el('div', 'hot'); d.style.cssText = `left:${q.x}px;top:${q.y}px;width:${r * 2}px;height:${r * 2}px`;
-    d.onclick = (e) => { e.stopPropagation(); if (d.classList.contains('found')) return; d.classList.add('found'); const lab = el('div', 'hotlabel', esc(h.label)); lab.style.cssText = `left:${q.x}px;top:${q.y + r + 4}px`; sc.append(lab); cnt.textContent = `Found ${++found} / ${p.hazards.length}`; api.record(true);
+  // hazards may be given in scene units (x, y, r: drawn scene) or normalised image coordinates (nx, ny, nr: generated scene, mapped like object-fit:cover)
+  const posY = p.posY ?? 0.72, cover = (h) => { if (h.nx == null) { const t = su(h.x, h.y); return { x: t.x, y: t.y, r: h.r * 1.27 }; }
+    const sc2 = Math.max(1014 / 1672, 507 / 941), dw = 1672 * sc2, dh = 941 * sc2; return { x: (1014 - dw) / 2 + h.nx * dw, y: (507 - dh) * posY + h.ny * dh, r: h.nr * dw }; };
+  p.hazards.forEach((h) => { const q = cover(h), r = q.r, d = el('div', 'hot'); d.style.cssText = `left:${q.x}px;top:${q.y}px;width:${r * 2}px;height:${r * 2}px`;
+    d.onclick = (e) => { e.stopPropagation(); if (d.classList.contains('found')) return; d.classList.add('found'); const lab = el('div', 'hotlabel', esc(h.label)); lab.style.cssText = `left:${q.x}px;top:${q.y + r + 30 > 500 ? q.y - r - 26 : q.y + r + 4}px`; /* flip above when it would leave the view */ sc.append(lab); cnt.textContent = `Found ${++found} / ${p.hazards.length}`; api.record(true);
       if (found === p.hazards.length) { cnt.style.background = '#2e9e5b'; api.unlock(); } }; sc.append(d); });
   sc.onclick = (e) => { if (e.target.closest('.hot') || found === p.hazards.length) return; const r = sc.getBoundingClientRect(), k = r.width / 1014; const m = el('div', 'hot miss'); m.style.cssText = `left:${(e.clientX - r.left) / k}px;top:${(e.clientY - r.top) / k}px;width:40px;height:40px;pointer-events:none`; sc.append(m); setTimeout(() => m.remove(), 400); };
   return { gate: true };

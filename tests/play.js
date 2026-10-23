@@ -1,8 +1,8 @@
 (async () => {
   const w = (ms) => new Promise((r) => setTimeout(r, ms)); const q = (s) => document.querySelector(s), qa = (s) => [...document.querySelectorAll(s)];
   const out = []; const errs = []; window.addEventListener('error', (e) => errs.push(e.message)); localStorage.clear();
-  ictl.courseMenu(); await w(600); q('.node:not(.locked)').click(); await w(500); q('.node:not(.locked)').click(); await w(700);
-  const mod = ictl.ctx.mod; const next = async () => { q('#next').click(); await w(150); }; const log = (n, r) => out.push([n, r]);
+  ictl.courseMenu(); await w(600); q('.node:not(.locked)').click(); await w(500); q('.node:not(.locked)').click(); for (let t = 0; t < 50 && !ictl.ctx.mod; t++) await w(100); await w(500);
+  const mod = ictl.ctx.mod; if (!mod) throw new Error('module did not load'); const next = async () => { q('#next').click(); await w(150); }; const log = (n, r) => out.push([n, r]);
   async function lesson(item) {
     const pages = item.pages;
     for (let i = 0; i < pages.length; i++) {

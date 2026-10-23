@@ -80,11 +80,19 @@
                 },
                 {
                   "who": "baraka",
-                  "text": "It is too high to reach from the floor, Mr Amani. What can I stand on?"
+                  "text": "It is too high to reach from the floor, Mr Amani. What can I stand on?",
+                  "poses": {
+                    "baraka": "think",
+                    "amani": "stand"
+                  }
                 },
                 {
                   "who": "amani",
-                  "text": "Good question! We use <b>raised platforms</b> to reach high places. Let's meet them first."
+                  "text": "Good question! We use <b>raised platforms</b> to reach high places. Let's meet them first.",
+                  "poses": {
+                    "baraka": "stand",
+                    "amani": "wave"
+                  }
                 }
               ]
             }
@@ -285,7 +293,11 @@
                 },
                 {
                   "who": "baraka",
-                  "text": "Wait, Zuri! The ground is loose and the ladder is leaning at a strange angle!"
+                  "text": "Wait, Zuri! The ground is loose and the ladder is leaning at a strange angle!",
+                  "poses": {
+                    "baraka": "point",
+                    "zuri": "stand"
+                  }
                 },
                 {
                   "who": "zuri",
@@ -309,46 +321,47 @@
           "pages": [
             {
               "type": "hotspot",
-              "bg": "hazard",
+              "bg": "hazard-workshop",
               "prompt": "Click on everything in the workshop that is unsafe.",
               "hazards": [
                 {
-                  "x": 190,
-                  "y": 230,
-                  "r": 55,
-                  "label": "Ladder at a dangerous angle"
+                  "label": "Ladder at a dangerous angle",
+                  "nx": 0.4605,
+                  "ny": 0.3507,
+                  "nr": 0.0897
                 },
                 {
-                  "x": 190,
-                  "y": 360,
-                  "r": 45,
-                  "label": "Wet floor"
+                  "label": "Wet floor",
+                  "nx": 0.4456,
+                  "ny": 0.6461,
+                  "nr": 0.0807
                 },
                 {
-                  "x": 174,
-                  "y": 207,
-                  "r": 24,
-                  "label": "Cracked rung"
+                  "label": "Cracked rung",
+                  "nx": 0.4725,
+                  "ny": 0.3804,
+                  "nr": 0.0251
                 },
                 {
-                  "x": 250,
-                  "y": 88,
-                  "r": 30,
-                  "label": "Toolbox left on the ladder"
+                  "label": "Toolbox left on top of the ladder",
+                  "nx": 0.4916,
+                  "ny": 0.1063,
+                  "nr": 0.0371
                 },
                 {
-                  "x": 400,
-                  "y": 340,
-                  "r": 60,
-                  "label": "Tools and cables on the floor"
+                  "label": "Tools and cables on the floor",
+                  "nx": 0.6788,
+                  "ny": 0.813,
+                  "nr": 0.1226
                 },
                 {
-                  "x": 495,
-                  "y": 305,
-                  "r": 50,
-                  "label": "Boxes stacked as a step"
+                  "label": "Boxes stacked as a makeshift step",
+                  "nx": 0.9001,
+                  "ny": 0.6376,
+                  "nr": 0.0837
                 }
-              ]
+              ],
+              "posY": 0.38
             }
           ]
         },
@@ -383,7 +396,8 @@
               "topic": "Risks of working at height",
               "q": "Which of these are risks in the picture?",
               "image": {
-                "bg": "hazard"
+                "bg": "hazard-workshop",
+                "posY": 0.5
               },
               "options": [
                 {
@@ -455,18 +469,25 @@
               "lines": [
                 {
                   "who": "zuri",
-                  "text": "Mr Amani, I need to fix a shelf high on the wall. Can I just climb the ladder?"
+                  "text": "Mr Amani, I need to fix a shelf high on the wall. Can I just climb the ladder?",
+                  "poses": {
+                    "zuri": "think"
+                  }
                 },
                 {
                   "who": "amani",
                   "text": "Not so fast, Zuri! First we check the ladder, then the ground, then we climb the right way.",
                   "poses": {
-                    "amani": "point"
+                    "amani": "point",
+                    "zuri": "stand"
                   }
                 },
                 {
                   "who": "zuri",
-                  "text": "I'm ready to learn the safe way!"
+                  "text": "I'm ready to learn the safe way!",
+                  "poses": {
+                    "zuri": "wave"
+                  }
                 }
               ]
             }
@@ -644,18 +665,25 @@
               "lines": [
                 {
                   "who": "zuri",
-                  "text": "Baraka, why do you always check the ladder before you climb? It takes so long!"
+                  "text": "Baraka, why do you always check the ladder before you climb? It takes so long!",
+                  "poses": {
+                    "zuri": "think"
+                  }
                 },
                 {
                   "who": "baraka",
                   "text": "A minute of checking can save weeks in hospital, Zuri. And it protects people near me too.",
                   "poses": {
-                    "baraka": "point"
+                    "baraka": "point",
+                    "zuri": "stand"
                   }
                 },
                 {
                   "who": "zuri",
-                  "text": "I never thought of it that way. Safety is about caring for others as well as myself."
+                  "text": "I never thought of it that way. Safety is about caring for others as well as myself.",
+                  "poses": {
+                    "zuri": "wave"
+                  }
                 }
               ]
             }

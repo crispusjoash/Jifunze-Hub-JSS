@@ -17,7 +17,10 @@ const ART = (() => {
   const props = { stepladder: 'icons/step-ladder.png' };
   const files = [...Object.values(chars), ...Object.values(scenes), ...Object.values(props), ...Object.values(pics), ...Object.values(icons).map((f) => 'icons/' + f),
     ...Object.entries(poses).flatMap(([k, ps]) => ps.map((p) => `characters/${k}-${p}.png`))];
-  const ready = Promise.all(files.map((f) => new Promise((res) => { const i = new Image(); i.onload = i.onerror = res; i.src = base + f; })));
+  const missing = new Set();
+  const ready = Promise.all(files.map((f) => new Promise((res) => { const i = new Image(); i.onload = res; i.onerror = () => { missing.add(f); res(); }; i.src = base + f; }))).then(() => {
+    for (const map of [scenes, icons, pics, props, chars]) for (const [k, f] of Object.entries(map)) if (missing.has(f) || missing.has('icons/' + f)) delete map[k];
+  });
   const hasPose = (k, p) => !!(poses[k] && poses[k].includes(p));
   return { ready, has: (k) => k in chars, hasPose, char: (k, pose) => base + (hasPose(k, pose) ? `characters/${k}-${pose}.png` : chars[k]),
     scene: (k) => (scenes[k] ? base + scenes[k] : null), prop: (k) => (props[k] ? base + props[k] : ''), icon: (k) => (icons[k] ? base + 'icons/' + icons[k] : null), pic: (k) => (pics[k] ? base + pics[k] : null) };

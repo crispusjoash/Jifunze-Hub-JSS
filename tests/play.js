@@ -4,7 +4,7 @@
   ictl.courseMenu(); await w(600); q('.node:not(.locked)').click(); await w(600); qa('.node:not(.locked)')[window.PLAY_MOD || 0].click(); for (let t = 0; t < 50 && !ictl.ctx.mod; t++) await w(100); await w(500);
   const mod = ictl.ctx.mod; if (!mod) throw new Error('module did not load'); const next = async () => { q('#next').click(); await w(150); }; const log = (n, r) => out.push([n, r]);
   async function lesson(item) {
-    const pages = item.pages;
+    const pages = item.pages; if (item === ictl.ctx.mod.topics.find((t) => t.items.includes(item)).items[0] && pages[0].type !== 'title') throw new Error('first lesson of a topic has no title card');
     for (let i = 0; i < pages.length; i++) {
       const p = pages[i];
       if (p.type === 'scene') { if (!q('.poster')) throw new Error('no poster on first scene'); await next(); /* start */ for (let k = 1; k < p.lines.length; k++) await next(); }
@@ -15,7 +15,9 @@
       if (p.type === 'profile') { const it = qa('.interest'); it[0].click(); it[3].click(); await w(60); if (!qa('.career').length) throw new Error('profile shows no careers'); }
       if (p.type === 'scenario') { const ch = qa('.panel .opt'), wrongI = p.choices.findIndex((c) => !c.ok), okI = p.choices.findIndex((c) => c.ok); ch[wrongI].click(); await w(40); if (!/fb bad/.test(q('.panel .fb').className)) throw new Error('no bad feedback'); ch[okI].click(); await w(40); if (!/fb good/.test(q('.panel .fb').className)) throw new Error('no good feedback'); }
       if (p.type === 'sort') { for (const it of p.items) { const chip = qa('.sitem').find((c) => c.textContent.trim() === it.label && !c.classList.contains('done')); chip.dispatchEvent(new PointerEvent('pointerdown', { clientX: 5, clientY: 5, bubbles: true })); window.dispatchEvent(new PointerEvent('pointerup', { clientX: 5, clientY: 5, bubbles: true })); await w(30); qa('.bin').find((bn) => bn.dataset.k === it.bin).click(); await w(30); } }
-      await w(80); if (q('#next').disabled) throw new Error('locked after activity on ' + p.type); await next();
+      await w(80); if (q('#next').disabled) throw new Error('locked after activity on ' + p.type);
+      if (p.type === 'notes' || p.type === 'title') { const before = q('.w:not(.on)'); await next(); if (before && q('.w:not(.on)')) throw new Error('Next did not finish the text on ' + p.type); }  // first Next completes the animated text
+      await next();
     }
   }
   const pointerDrag = async (chip, slot) => { const c = chip.getBoundingClientRect(), s = slot.getBoundingClientRect(); const ev = (t, x, y) => new PointerEvent(t, { clientX: x, clientY: y, bubbles: true, pointerId: 1 });

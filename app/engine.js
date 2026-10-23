@@ -117,7 +117,7 @@ function playLesson(mod, item, strip, done) {
   show();
 }
 function stage(p) {
-  const s = el('div', 'scene'), url = ART.scene(p.bg || 'workshop');
+  const FALLBACK = { 'talent-show': 'school', 'career-fair': 'school', 'store-room': 'workshop' }; const s = el('div', 'scene'), url = ART.scene(p.bg || 'workshop') || ART.scene(FALLBACK[p.bg] || 'workshop');
   if (url) s.innerHTML = `<img class="scene-img" src="${url}" style="object-position:center ${(p.posY ?? 0.72) * 100}%" draggable="false">` + (p.props || []).filter((o) => o.img).map((o) => `<img class="propimg" src="${ART.prop(o.img)}" style="left:${o.x}px;bottom:${o.y}px;height:${o.h}px" draggable="false">`).join('');
   else s.innerHTML = sceneSVG(p.bg || 'workshop', (p.props || []).filter((o) => o.k).map((o) => PROPS[o.k](...o.a)).join(''));
   return s;

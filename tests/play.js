@@ -1,7 +1,7 @@
 (async () => {
   const w = (ms) => new Promise((r) => setTimeout(r, ms)); const q = (s) => document.querySelector(s), qa = (s) => [...document.querySelectorAll(s)];
   const out = []; const errs = []; window.addEventListener('error', (e) => errs.push(e.message)); localStorage.clear();
-  ictl.courseMenu(); await w(600); q('.node:not(.locked)').click(); await w(500); q('.node:not(.locked)').click(); for (let t = 0; t < 50 && !ictl.ctx.mod; t++) await w(100); await w(500);
+  ictl.courseMenu(); await w(600); q('.node:not(.locked)').click(); await w(600); qa('.node:not(.locked)')[window.PLAY_MOD || 0].click(); for (let t = 0; t < 50 && !ictl.ctx.mod; t++) await w(100); await w(500);
   const mod = ictl.ctx.mod; if (!mod) throw new Error('module did not load'); const next = async () => { q('#next').click(); await w(150); }; const log = (n, r) => out.push([n, r]);
   async function lesson(item) {
     const pages = item.pages;
@@ -12,6 +12,7 @@
       if (p.type === 'match') for (const c of qa('.cols > div:first-child .chip')) { c.click(); const pr = p.pairs.find((x) => x[0] === c.textContent); qa('.cols > div:last-child .chip').find((x) => x.textContent === pr[1]).click(); }
       if (p.type === 'order') for (const it of p.items) qa('.panel .chip').find((x) => x.textContent === it && !x.classList.contains('done')).click();
       if (p.type === 'hotspot') qa('.hot').forEach((h) => h.click());
+      if (p.type === 'sort') { for (const it of p.items) { const chip = qa('.sitem').find((c) => c.textContent.trim() === it.label && !c.classList.contains('done')); chip.dispatchEvent(new PointerEvent('pointerdown', { clientX: 5, clientY: 5, bubbles: true })); window.dispatchEvent(new PointerEvent('pointerup', { clientX: 5, clientY: 5, bubbles: true })); await w(30); qa('.bin').find((bn) => bn.dataset.k === it.bin).click(); await w(30); } }
       await w(80); if (q('#next').disabled) throw new Error('locked after activity on ' + p.type); await next();
     }
   }

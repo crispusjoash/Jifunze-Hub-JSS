@@ -96,7 +96,7 @@ function logoMark(size = 64) {
 const wordmark = (s = 28) => `<span class="wordmark" style="font-size:${s}px">${logoMark(s * 1.5)}<b>ICT</b> Learning</span>`;
 const ICON_VB = { ladder: '-10 -6 66 162', stepLadder: '-6 -6 78 132', trestle: '-6 -6 132 88', workbench: '-6 -6 202 108', ramp: '-6 -4 184 82', standStool: '-6 -6 82 82', mobileTower: '-6 -6 102 146' };
 const ICON_DRAW = { ladder: () => ladder(0, 0, 150, 0, 46, 6), stepLadder: () => stepLadder(0, 0, 1), trestle: () => trestle(0, 0, 1), workbench: () => workbench(0, 0, 1), ramp: () => ramp(0, 0, 1), standStool: () => standStool(0, 0, 1), mobileTower: () => mobileTower(0, 0, 1) };
-function icon(k, size = 90) { if (typeof ART !== 'undefined' && ART.icon(k)) return `<img src="${ART.icon(k)}" style="width:${size}px;height:${size}px;object-fit:contain" alt="" draggable="false">`; return ICON_DRAW[k] ? `<svg viewBox="${ICON_VB[k]}" width="${size}" height="${size}">${ICON_DRAW[k]()}</svg>` : ''; }
+function icon(k, size = 90) { const u = typeof ART !== 'undefined' && (ART.icon(k) || ART.pic(k)); if (u) return `<img src="${u}" style="width:${size}px;height:${size}px;object-fit:contain" alt="" draggable="false">`; return ICON_DRAW[k] ? `<svg viewBox="${ICON_VB[k]}" width="${size}" height="${size}">${ICON_DRAW[k]()}</svg>` : ''; }
 function ladderAngle(deg, size = 150) {
   const a = (deg * Math.PI) / 180, L = 118, tx = 126, ty = 22, bx = tx - L * Math.sin(a), by = ty + L * Math.cos(a); let r = '';
   for (let i = 1; i <= 6; i++) { const t = i / 7, x = bx + (tx - bx) * t, y = by + (ty - by) * t; r += `<line x1="${x - 5}" y1="${y}" x2="${x + 5}" y2="${y}" stroke="#c98b3c" stroke-width="4"/>`; }

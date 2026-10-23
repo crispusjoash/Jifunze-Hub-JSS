@@ -73,8 +73,8 @@ function moduleMap(mod) {
   const topics = mod.topics.map((t) => ({ t, items: t.items.map((it) => ({ ...it, topic: t })) }));
   const extra = [{ title: 'Module game', items: [{ ...mod.game, type: 'game', title: 'Module game' }], single: true }, { title: 'Module assessment', items: [{ ...mod.assessment, type: 'assessment', title: 'Module assessment' }], single: true }];
   const all = topics.map((x) => ({ title: x.t.title, items: x.items, topic: x.t })).concat(extra.map((e) => ({ title: e.title, items: e.items, single: true })));
-  let rowH = 23, gap = 14; const rows = all.reduce((a, x) => a + (x.single ? 1 : x.items.length), 0);
-  if (rows * rowH + (all.length - 1) * gap > 430) rowH = 20;
+  const rows = all.reduce((a, x) => a + (x.single ? 1 : x.items.length), 0), avail = 507 - 34 - 16; let gap = 14, rowH = Math.min(23, Math.floor((avail - (all.length - 1) * gap) / rows));
+  if (rowH < 20) { gap = 8; rowH = Math.min(23, Math.floor((avail - (all.length - 1) * gap) / rows)); }
   const total = rows * rowH + (all.length - 1) * gap; let y = (507 - 34 - total) / 2; const O = [286, 262]; let rib = RIB, html = '';
   all.forEach((x) => {
     const nr = x.single ? 1 : x.items.length, top = y, yc = top + (nr * rowH) / 2, endx = x.single ? 596 : 588;
@@ -82,8 +82,8 @@ function moduleMap(mod) {
     if (!x.single) { const mid = bez(O, [O[0] + 140, O[1]], [470, yc], [endx, yc], 0.72);
       html += `<div class="topic fadein" style="left:${mid.x - 92}px;top:${mid.y - 40}px" data-t="${esc(x.topic.id)}">${esc(x.title)}</div>`;
       x.items.forEach((it, j) => { const ly = top + j * rowH; rib += `<path d="M${endx} ${yc} C${endx + 10} ${yc} ${endx + 10} ${ly + rowH / 2} 608 ${ly + rowH / 2}" stroke="#bda6dc" fill="none" stroke-width="1.5"/>`;
-        const done = (prog[mod.id + ':' + it.id] || {}).done; html += `<div class="leaf fadein ${done ? 'done' : ''}" style="top:${ly}px" data-i="${esc(it.id)}"><span class="ico">${{ lesson: '▶', quiz: '?', game: '★' }[it.type] || '▶'}</span>${esc(it.title)}</div>`; });
-    } else { const it = x.items[0], done = (prog[mod.id + ':' + it.type] || {}).done; html += `<div class="leaf fadein ${done ? 'done' : ''}" style="top:${top}px;font-weight:700;color:#111;font-size:15px" data-i="${it.type}"><span class="ico">${it.type === 'game' ? '★' : '✎'}</span>${esc(x.title)}</div>`; }
+        const done = (prog[mod.id + ':' + it.id] || {}).done; html += `<div class="leaf fadein ${done ? 'done' : ''}" style="top:${ly}px;height:${rowH}px;line-height:${rowH - 1}px" data-i="${esc(it.id)}"><span class="ico">${{ lesson: '▶', quiz: '?', game: '★' }[it.type] || '▶'}</span>${esc(it.title)}</div>`; });
+    } else { const it = x.items[0], done = (prog[mod.id + ':' + it.type] || {}).done; html += `<div class="leaf fadein ${done ? 'done' : ''}" style="top:${top}px;height:${rowH}px;line-height:${rowH - 1}px;font-weight:700;color:#111;font-size:15px" data-i="${it.type}"><span class="ico">${it.type === 'game' ? '★' : '✎'}</span>${esc(x.title)}</div>`; }
     y += nr * rowH + gap;
   });
   m.innerHTML = `<svg class="rib" viewBox="0 0 1014 507" width="1014" height="507">${rib}</svg>${html}`;

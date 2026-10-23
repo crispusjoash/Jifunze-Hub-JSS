@@ -1,16 +1,21 @@
-// Asset loader for generated artwork (art/web). Anything not listed here falls back to the drawn art in art.js.
+// Asset loader for generated and sourced artwork (art/web). Anything not listed falls back to the drawn art in art.js.
 // Add a character: art/web/characters/<key>.png (+ <key>-<pose>.png) and list it below. Scenes: art/web/scenes/<key>.jpg. Icons: art/web/icons/<file>.
+// Sourced (free-licence) pictures live in art/web/sourced and are credited in art/licence-log.json (shown on the Picture credits screen).
 const ART = (() => {
   const base = '../art/web/';
   const chars = { baraka: 'characters/baraka.png', zuri: 'characters/zuri.png', amani: 'characters/amani.png', owl: 'characters/owl.png' };
   const poses = { baraka: ['wave', 'point', 'think'], zuri: ['wave', 'point', 'think'], amani: ['wave', 'point', 'think'] };
-  const scenes = { workshop: 'scenes/workshop.jpg', school: 'scenes/school.jpg', site: 'scenes/site.jpg', 'hazard-workshop': 'scenes/hazard-workshop.jpg' };
-  const icons = { ladder: 'ladder.png', stepLadder: 'step-ladder.png', trestle: 'trestle.png', standStool: 'stand.png', mobileTower: 'mobile-platform.png', workbench: 'workbench.png', ramp: 'ramp.png' };
+  const scenes = { workshop: 'scenes/workshop.jpg', school: 'scenes/school.jpg', site: 'scenes/site.jpg', 'hazard-workshop': 'scenes/hazard-workshop.jpg', 'store-room': 'scenes/store-room.jpg' };
+  const icons = { ladder: 'ladder.png', stepLadder: 'step-ladder.png', trestle: 'trestle.png', standStool: 'stand.png', mobileTower: 'mobile-platform.png', workbench: 'workbench.png', ramp: 'ramp.png',
+    bleach: 'bleach.png', paraffin: 'paraffin.png', pesticide: 'pesticide.png', battery: 'battery.png', petrol: 'petrol.png', ratPoison: 'rat-poison.png' };
+  const pics = { 'ghs-flame': 'sourced/GHS-pictogram-flamme.svg', 'ghs-acid': 'sourced/GHS-pictogram-acid.svg', 'ghs-skull': 'sourced/GHS-pictogram-skull.svg', 'ghs-exclam': 'sourced/GHS-pictogram-exclam.svg',
+    'ghs-env': 'sourced/GHS-pictogram-pollu.svg', 'ghs-health': 'sourced/GHS-pictogram-silhouette.svg', 'ghs-oxid': 'sourced/GHS-pictogram-rondflam.svg', 'ghs-explosive': 'sourced/GHS-pictogram-explos.svg', 'ghs-gas': 'sourced/GHS-pictogram-bottle.svg',
+    'ppe-eyes': 'sourced/ISO_7010_M004.svg', 'ppe-gloves': 'sourced/ISO_7010_M009.svg', 'ppe-shoes': 'sourced/ISO_7010_M008.svg', 'ppe-clothing': 'sourced/ISO_7010_M010.svg', 'ppe-mask': 'sourced/ISO_7010_M016.svg', 'lamp': 'photos/kerosene-lamp.png' };
   const props = { stepladder: 'icons/step-ladder.png' };
-  const files = [...Object.values(chars), ...Object.values(scenes), ...Object.values(props), ...Object.values(icons).map((f) => 'icons/' + f),
+  const files = [...Object.values(chars), ...Object.values(scenes), ...Object.values(props), ...Object.values(pics), ...Object.values(icons).map((f) => 'icons/' + f),
     ...Object.entries(poses).flatMap(([k, ps]) => ps.map((p) => `characters/${k}-${p}.png`))];
   const ready = Promise.all(files.map((f) => new Promise((res) => { const i = new Image(); i.onload = i.onerror = res; i.src = base + f; })));
   const hasPose = (k, p) => !!(poses[k] && poses[k].includes(p));
   return { ready, has: (k) => k in chars, hasPose, char: (k, pose) => base + (hasPose(k, pose) ? `characters/${k}-${pose}.png` : chars[k]),
-    scene: (k) => (scenes[k] ? base + scenes[k] : null), prop: (k) => (props[k] ? base + props[k] : ''), icon: (k) => (icons[k] ? base + 'icons/' + icons[k] : null) };
+    scene: (k) => (scenes[k] ? base + scenes[k] : null), prop: (k) => (props[k] ? base + props[k] : ''), icon: (k) => (icons[k] ? base + 'icons/' + icons[k] : null), pic: (k) => (pics[k] ? base + pics[k] : null) };
 })();

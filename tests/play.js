@@ -1,6 +1,6 @@
 (async () => {
   const w = (ms) => new Promise((r) => setTimeout(r, ms)); const q = (s) => document.querySelector(s), qa = (s) => [...document.querySelectorAll(s)];
-  const out = []; const errs = []; window.addEventListener('error', (e) => errs.push(e.message)); localStorage.clear();
+  const out = []; const errs = []; window.addEventListener('error', (e) => errs.push(e.message)); window.ictlFast = true; localStorage.clear();
   ictl.courseMenu(); await w(600); qa('.node:not(.locked)')[window.PLAY_STRAND || 0].click(); await w(600); qa('.node:not(.locked)')[window.PLAY_MOD || 0].click(); for (let t = 0; t < 50 && !ictl.ctx.mod; t++) await w(100); await w(500);
   const mod = ictl.ctx.mod; if (!mod) throw new Error('module did not load'); const next = async () => { q('#next').click(); await w(150); }; const log = (n, r) => out.push([n, r]);
   async function lesson(item) {
@@ -19,6 +19,10 @@
           const clickAt = (tx, ty) => svg.dispatchEvent(new MouseEvent('click', { clientX: m.a * tx + m.c * ty + m.e, clientY: m.b * tx + m.d * ty + m.f, bubbles: true }));
           if (ri === 1) { clickAt(20, 20); await w(80); clickAt(25, 25); await w(120); } else { clickAt(90 + rd.w + L * Math.cos(an), 190 - L * Math.sin(an)); await w(120); }
           const nb = q('.panel .btn'); if (!nb || nb.style.display === 'none') throw new Error('round did not finish'); if (ri < p.rounds.length - 1) { nb.click(); await w(150); } } }
+      if (p.type === 'blocks') { const B = window.__blk; if (!B) throw new Error('no block api');
+        B.load([]); await w(50); B.add('move'); if (B.count() !== 1) throw new Error('clicking a palette block did not add it'); B.load(p.check.kind === 'trials' ? [] : [{ t: 'move', v: { n: 5 } }]); await w(50);
+        if (p.check.kind === 'trials') { const r0 = await B.check(); if (r0 && r0.ok) throw new Error('empty app should fail'); } else { await B.run(); if (B.solved) throw new Error('wrong program was accepted'); }
+        B.load(p.solution); await w(80); if (p.check.kind === 'trials') { const r = await B.check(); if (!r.ok) throw new Error('solution failed: ' + r.msg); } else { await B.run(); await w(100); if (!B.solved) throw new Error('solution not accepted: ' + B.msg()); } }
       if (p.type === 'profile') { const it = qa('.interest'); it[0].click(); it[3].click(); await w(60); if (!qa('.career').length) throw new Error('profile shows no careers'); }
       if (p.type === 'scenario') { const ch = qa('.panel .opt'), wrongI = p.choices.findIndex((c) => !c.ok), okI = p.choices.findIndex((c) => c.ok); ch[wrongI].click(); await w(40); if (!/fb bad/.test(q('.panel .fb').className)) throw new Error('no bad feedback'); ch[okI].click(); await w(40); if (!/fb good/.test(q('.panel .fb').className)) throw new Error('no good feedback'); }
       if (p.type === 'sort') { for (const it of p.items) { const chip = qa('.sitem').find((c) => c.textContent.trim() === it.label && !c.classList.contains('done')); chip.dispatchEvent(new PointerEvent('pointerdown', { clientX: 5, clientY: 5, bubbles: true })); window.dispatchEvent(new PointerEvent('pointerup', { clientX: 5, clientY: 5, bubbles: true })); await w(30); qa('.bin').find((bn) => bn.dataset.k === it.bin).click(); await w(30); } }

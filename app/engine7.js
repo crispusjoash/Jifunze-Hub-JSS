@@ -146,7 +146,7 @@ kinds.explore = (p, v, api) => {
       ${blockBar(158, 114, 140, '#7a45b8', 'move 50 steps')}${blockBar(158, 144, 140, '#7a45b8', 'turn left 90°')}${blockBar(158, 174, 140, '#E8A42B', 'say Hello! for 1 sec', '#24113D')}
       <rect x="342" y="58" width="164" height="150" rx="8" fill="#fff" stroke="#24113D" stroke-width="2"/><image href="${ART.char('owl')}" x="384" y="86" width="64" height="84"/><line x1="470" y1="150" x2="470" y2="118" stroke="#24113D" stroke-width="3"/><polygon points="470,118 490,125 470,132" fill="#2e9e5b" stroke="#24113D" stroke-width="1.5"/>
       <rect x="342" y="218" width="164" height="166" rx="8" fill="#f5effb" stroke="#8a5cc0" stroke-width="2"/><rect x="354" y="232" width="48" height="48" rx="6" fill="#fff" stroke="#24113D" stroke-width="2"/><image href="${ART.char('owl')}" x="360" y="236" width="36" height="40"/><text x="352" y="302" style="font:700 12px Segoe UI" fill="#24113D">Sprite: Owl</text>`;
-    const f = (x, y) => ({ x: x / W, y: y / H }), at = { run: f(415, 27), palette: f(72, 120), cats: f(72, 90), blocks: f(72, 190), script: f(235, 145), hat: f(215, 98), stage: f(424, 180), sprite: f(416, 128), sprites: f(378, 300), flag: f(480, 125) };
+    const f = (x, y) => ({ x: x / W, y: y / H }), at = { run: f(395, 27), palette: f(72, 120), cats: f(116, 100), blocks: f(126, 226), script: f(300, 320), hat: f(268, 96), stage: f(352, 196), sprite: f(404, 150), sprites: f(378, 300), flag: f(480, 125) };
     return _explore7({ ...p, img: { html: OB.svg(W, H, g, 'big') }, parts: p.parts.map((pt) => (pt.at ? { ...pt, x: at[pt.at].x, y: at[pt.at].y } : pt)) }, v, api);
   }
   return _explore7(p, v, api);

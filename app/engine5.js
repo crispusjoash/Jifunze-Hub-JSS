@@ -45,7 +45,7 @@ kinds.notes = (p, v, api) => {
 // p.img = { kind:'char'|'icon'|'scene'|'html', key, pose, html, h }  p.parts = [{ x, y, label, text }]  (x, y are fractions of the picture)
 kinds.explore = (p, v, api) => {
   const sc = stage(p); sc.classList.add('exploring'); v.append(sc);
-  const N = p.parts.length, seen = new Set(); let cur = -1, sumTimer = null;
+  const N = p.parts.length, seen = new Set(); let cur = -1, sumTimer = null, finished = false;
   const area = el('div', 'xarea'), wrap = el('div', 'xwrap'); sc.append(area); area.append(wrap);
   let media; const I = p.img || {};
   if (I.html) { media = el('div', 'xhtml', I.html.replace(/\{\{icon:([\w-]+):(\d+)\}\}/g, (m, k, n) => icon(k, +n))); }
@@ -75,7 +75,7 @@ kinds.explore = (p, v, api) => {
   function select(k) {
     clearTimeout(sumTimer); sfx.play('click'); panel.classList.remove('summary'); cur = k; seen.add(k); hots.forEach((h, j) => { h.classList.toggle('on', j === k); h.classList.toggle('done', seen.has(j)); }); [...chips.children].forEach((c, j) => { c.classList.toggle('on', j === k); c.classList.toggle('done', seen.has(j)); });
     const pt = p.parts[k]; call.innerHTML = `<h3><span class="xbadge">${k + 1}</span>${pt.label}</h3><div class="xtext">${pt.text}</div>`; quickType(call.querySelector('.xtext'), 2.2); requestAnimationFrame(() => arrow(k));
-    if (seen.size === N) { if (!api.__done) { api.__done = true; api.record(true); sfx.play('cheer'); api.unlock(); } sumTimer = setTimeout(() => { if (cur === k) showSummary(); }, 4200); }
+    if (seen.size === N) { if (!finished) { finished = true; api.record(true); sfx.play('cheer'); api.unlock(); } sumTimer = setTimeout(() => { if (cur === k) showSummary(); }, 4200); }
   }
   return { gate: true };
 };

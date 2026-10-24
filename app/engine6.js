@@ -151,7 +151,7 @@ kinds.oblique = (p, v, api) => {
 kinds.locate = (p, v, api) => {
   const { a, pn } = activity(p, v, p.title, p.hint || 'Each grid dot is 10 mm. Click where the corner of the block goes.');
   a.remove(); pn.style.cssText = 'left:20px;top:12px;width:974px;max-height:483px;padding:10px 14px';
-  const R = p.rounds, N = R.length; let r = -1, tries = 0, misses = 0;
+  const R = p.rounds, N = R.length; let r = -1, tries = 0, misses = 0, fin = false;
   const info = el('div', 'locinfo'), stage2 = el('div', 'obstage'), fb = el('div', 'fb'), btn = el('button', 'btn', 'Next round'); btn.style.display = 'none'; pn.append(info, stage2, fb, btn);
   function round(k) {
     r = k; tries = 0; fb.textContent = ''; fb.className = 'fb'; btn.style.display = 'none'; const q = R[k];
@@ -165,7 +165,7 @@ kinds.locate = (p, v, api) => {
       if (dist <= 14) { done(true); } else { misses++; sfx.play('bad'); lg.innerHTML += `<circle class="o-miss" cx="${c.x.toFixed(1)}" cy="${c.y.toFixed(1)}" r="6"/>`;
         if (tries === 1) { fb.className = 'fb bad'; fb.textContent = `Not quite. Use the angle (${q.angle}° from the horizontal) and the length (${L} mm). A guide line is shown.`; lg.innerHTML += `<line class="o-guide" x1="${x + q.w}" y1="${y}" x2="${x + q.w + OB.off(q.angle, 120).x}" y2="${y + OB.off(q.angle, 120).y}"/>`; } else if (tries >= 2) { fb.className = 'fb bad'; fb.textContent = 'The correct corner is shown.'; done(false); } }
     };
-    function done(ok) { svg.querySelector('.lg').innerHTML += ''; const g2 = svg.querySelector('.lg'); g2.innerHTML += `<g class="o-reveal">${OB.block(pr)}</g>`; if (ok) { fb.className = 'fb good'; fb.textContent = 'Correct! That is the end of the receding line, and the back corner of the block.'; sfx.play('ok'); } btn.textContent = k + 1 < N ? 'Next round' : 'Finish'; btn.style.display = ''; if (k + 1 === N) { api.record(misses === 0); if (!api.__fin) { api.__fin = true; sfx.play('cheer'); api.unlock(); } } }
+    function done(ok) { svg.querySelector('.lg').innerHTML += ''; const g2 = svg.querySelector('.lg'); g2.innerHTML += `<g class="o-reveal">${OB.block(pr)}</g>`; if (ok) { fb.className = 'fb good'; fb.textContent = 'Correct! That is the end of the receding line, and the back corner of the block.'; sfx.play('ok'); } btn.textContent = k + 1 < N ? 'Next round' : 'Finish'; btn.style.display = ''; if (k + 1 === N) { api.record(misses === 0); if (!fin) { fin = true; sfx.play('cheer'); api.unlock(); } } }
   }
   btn.onclick = () => { if (r + 1 < N) round(r + 1); };
   round(0); return { gate: true };

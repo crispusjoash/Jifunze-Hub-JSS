@@ -25,7 +25,7 @@
       g += `<circle cx="110" cy="200" r="66" fill="${STEEL}" stroke="${S}" stroke-width="3"/><rect x="26" y="184" width="76" height="32" fill="#fffaf0"/><line x1="26" y1="184" x2="102" y2="184" stroke="${S}" stroke-width="3"/><line x1="26" y1="216" x2="102" y2="216" stroke="${S}" stroke-width="3"/><polygon points="132,174 150,200 132,226 100,226 100,174" fill="#8a8a96" stroke="${S}" stroke-width="3"/>`;
       g += `<circle cx="430" cy="200" r="54" fill="${STEEL}" stroke="${S}" stroke-width="3"/><polygon points="430,168 458,184 458,216 430,232 402,216 402,184" fill="#fffaf0" stroke="${S}" stroke-width="3"/>`;
       g += T(70, 108, 'open end') + T(240, 160, 'handle') + T(396, 124, 'ring end') + T(110, 300, 'The jaws fit the sides of a nut.') + T(110, 322, 'Use the size that fits snugly.');
-      return { g, at: { jaws: f(60, 160), open: f(46, 200), nut: f(124, 200), handle: f(262, 200), ring: f(430, 158), hex: f(430, 200) } };
+      return { g, at: { jaws: f(60, 160), open: f(46, 200), nut: f(124, 200), handle: f(262, 200), ring: f(468, 142), hex: f(420, 208) } };
     },
     pliers() {
       let g = thick(100, 150, 470, 280, STEEL, 26) + thick(100, 256, 470, 126, STEEL, 26);

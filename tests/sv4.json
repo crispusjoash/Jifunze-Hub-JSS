@@ -1,0 +1,5 @@
+[
+{"eval":"(async()=>{const w=ms=>new Promise(r=>setTimeout(r,ms));window.ictlFast=true;localStorage.clear();ictl.courseMenu();await w(600);[...document.querySelectorAll('.node:not(.locked)')][3].click();await w(600);[...document.querySelectorAll('.node:not(.locked)')][1].click();for(let t=0;t<50&&!ictl.ctx.mod;t++)await w(100);await w(500);const m=ictl.ctx.mod;const T=m.topics[0];ictl.runItem(m,T,T.items[1]);await w(1200);document.querySelectorAll('.xhot')[1].click();await w(1500);return 'ok'})()","wait":300,"shot":"s4_hammer"},
+{"eval":"(async()=>{const w=ms=>new Promise(r=>setTimeout(r,ms));const m=ictl.ctx.mod;const T=m.topics[0];ictl.runItem(m,T,T.items[2]);await w(1200);document.querySelectorAll('.xhot')[3].click();await w(1500);return 'ok'})()","wait":300,"shot":"s4_screwdriver"},
+{"eval":"(async()=>{const w=ms=>new Promise(r=>setTimeout(r,ms));const m=ictl.ctx.mod;const T=m.topics[2];ictl.runItem(m,T,T.items[1]);await w(1200);document.querySelectorAll('.xhot')[0].click();await w(1500);return 'ok'})()","wait":300,"shot":"s4_spanner"}
+]

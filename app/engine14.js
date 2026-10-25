@@ -6,7 +6,7 @@
   const outer = kinds.notes, PAL = { purple: ['#6B3FA0', '#fff'], amber: ['#E8A42B', '#24113D'], blue: ['#2f5fc0', '#fff'], teal: ['#0f8b8d', '#fff'], coral: ['#F26B3A', '#fff'], green: ['#2e9e5b', '#fff'], ink: ['#24113D', '#fff'], white: ['#ffffff', '#24113D'], sun: ['#FFE88A', '#24113D'] };
   kinds.notes = (p, v, api) => {
     if (!p.beats || !p.beats.length) return outer(p, v, api);
-    const sc = stage(p); sc.classList.add('directed'); v.append(sc); const fast = () => !!window.ictlFast, B = p.beats.length;
+    const sc = /^bright-/.test(p.bg || '') ? stage(p) : el('div', 'scene fsn'); sc.classList.add('directed'); v.append(sc); const fast = () => !!window.ictlFast, B = p.beats.length;
     const layer = el('div', 'dlayer'); sc.append(layer); const made = [];
     p.beats.forEach((beat, bi) => beat.forEach((e) => {
       const n = el('div', `de de-${e.k} a-${e.a || 'pop'}` + (e.k === 'text' ? ` t-${e.st || 'plain'}` : e.k === 'shape' ? ` sh-${e.sh || 'dot'}` : '')); const [bg, fg] = PAL[e.c || 'purple'] || PAL.purple;

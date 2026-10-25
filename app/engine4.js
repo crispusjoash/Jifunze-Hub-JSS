@@ -1,14 +1,19 @@
 // engine4.js: video-style text. Words appear one by one (optionally read aloud), notes pages get a play/pause/replay bar,
 // every topic opens with an animated title card, and Next first completes any text that is still appearing.
 
-// ---------- narration (offline Web Speech API; off by default)
+// ---------- narration: pre-recorded clips (app/audio, made offline with Piper) matched to the text by a hash, with the browser voice as no fallback
 const narr = (() => {
-  let on = store.get('narrate', false); const ok = 'speechSynthesis' in window;
-  return { get on() { return on && ok; }, get ok() { return ok; }, toggle() { on = !on; store.set('narrate', on); if (!on && ok) speechSynthesis.cancel(); $('#t-narr').classList.toggle('active', on); $('#t-narr').title = on ? 'Read aloud: on' : 'Read aloud: off'; },
-    speak(text, onend) { if (!this.on) return false; try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(text.replace(/\s+/g, ' ')); u.rate = 0.95; u.onend = u.onerror = () => onend && onend(); speechSynthesis.speak(u); return true; } catch (_) { return false; } },
-    stop() { if (this.ok) try { speechSynthesis.cancel(); } catch (_) {} } };
+  const norm = (t) => t.replace(/\s+/g, ' ').trim(), fnv = (t) => { let h = 0x811c9dc5; for (const c of unescape(encodeURIComponent(t))) { h ^= c.charCodeAt(0); h = Math.imul(h, 0x01000193) >>> 0; } return h.toString(16).padStart(8, '0'); };
+  let on = store.get('narrate', true), clips = {}, au = null; const ok = true;
+  fetch('audio/manifest.json').then((r) => r.json()).then((m) => { clips = m; }).catch(() => {});
+  return { get on() { return on && (!!window.__speakLog || Object.keys(clips).length > 0); }, get ok() { return ok; }, norm, fnv, has: (t) => !!clips[fnv(norm(t))],
+    toggle() { on = !on; store.set('narrate', on); if (!on) this.stop(); $('#t-narr').classList.toggle('active', on); $('#t-narr').title = on ? 'Voice: on' : 'Voice: off'; },
+    speak(text, onend) { text = norm(text); if (window.__speakLog) { window.__speakLog.push(text); setTimeout(() => onend && onend(), 0); return true; }
+      if (!this.on || window.ictlFast) return false; const c = clips[fnv(text)]; if (!c) return false;
+      try { this.stop(); au = new Audio('audio/' + c); au.onended = au.onerror = () => { au = null; onend && onend(); }; au.play().catch(() => { au = null; onend && onend(); }); return true; } catch (_) { return false; } },
+    pause() { if (au) au.pause(); }, resume() { if (au) au.play().catch(() => {}); }, stop() { if (au) { au.onended = au.onerror = null; au.pause(); au = null; } } };
 })();
-if (narr.ok) { const b = el('button', '', '🗣'); b.id = 't-narr'; b.title = narr.on ? 'Read aloud: on' : 'Read aloud: off'; b.onclick = () => narr.toggle(); $('#t-snd').after(b); if (narr.on) b.classList.add('active'); }
+{ const b = el('button', '', '🗣'); b.id = 't-narr'; b.title = 'Voice'; b.onclick = () => narr.toggle(); $('#t-snd').after(b); if (store.get('narrate', true)) b.classList.add('active'); }
 
 // ---------- word reveal
 function wordify(root) {
@@ -36,8 +41,8 @@ function textPlayer(groups, { speed = 1, onDone, onProgress, narrate = true } = 
     else if (speaking) { next(120); } else { gi++; wi = 0; next(g.spans.length > 4 ? 380 : 200); }
   }
   api.start = () => { paused = false; next(250); };
-  api.pause = () => { paused = true; clearTimeout(timer); if (narr.ok) try { speechSynthesis.pause(); } catch (_) {} };
-  api.play = () => { if (!paused || finished) return; paused = false; if (narr.ok) try { speechSynthesis.resume(); } catch (_) {} next(80); };
+  api.pause = () => { paused = true; clearTimeout(timer); narr.pause(); };
+  api.play = () => { if (!paused || finished) return; paused = false; narr.resume(); next(80); };
   api.skip = () => { clearTimeout(timer); gs.forEach((g) => { g.el.classList.add('show'); g.spans.forEach((s) => s.classList.add('on')); }); shown = total; if (!finished) done(); };
   api.replay = () => { clearTimeout(timer); narr.stop(); speaking = false; finished = false; paused = false; gi = wi = shown = 0; gs.forEach((g) => { g.el.classList.remove('show'); g.spans.forEach((s) => s.classList.remove('on')); }); onProgress && onProgress(0); next(250); };
   api.start(); return api;

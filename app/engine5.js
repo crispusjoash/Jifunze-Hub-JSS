@@ -25,11 +25,11 @@ kinds.notes = (p, v, api) => {
     summary.querySelectorAll('li').forEach((li, k) => { li.style.opacity = 0; li.style.animation = `fadeup .4s ${0.15 + k * 0.12}s forwards`; });
   }
   function point(k) {
-    if (finished) return; i = k; cap.innerHTML = `<div class="pnum">Point ${k + 1} of ${N}</div><div class="ptext">${p.bullets[k]}</div>`; cap.classList.add('on');
+    if (finished) return; i = k; cap.className = `pcap v${k % 8} t${(k * 3 + 1) % 8}`; cap.dataset.n = k + 1; cap.innerHTML = `<div class="pnum">Point ${k + 1} of ${N}</div><div class="ptext">${p.bullets[k]}</div>`; cap.getBoundingClientRect(); cap.classList.add('on');
     [...dots.children].forEach((d, j) => { d.classList.toggle('on', j < k); d.classList.toggle('cur', j === k); }); prog(k / N); sfx.play('click');
     const txt = cap.querySelector('.ptext'), plain = txt.textContent;
     tp = textPlayer([{ el: txt }], { speed: 2.4, narrate: false, onDone: () => {
-      let n = 0; const need = narr.on ? 2 : 1;  // wait for the reading time, and for the voice when read-aloud is on
+      let n = 0; const spoken = narr.has(plain) || window.__speakLog, need = narr.on && spoken ? 2 : 1;  // wait for the reading time, and for the voice when read-aloud is on
       const go = () => { if (++n < need || paused || finished) return; cap.classList.remove('on'); timer = setTimeout(() => { k + 1 < N ? point(k + 1) : summarise(); }, 420); };
       timer = setTimeout(go, 900 + plain.length * 32); if (narr.on && !narr.speak(plain, go)) go();
     } });
@@ -74,8 +74,8 @@ kinds.explore = (p, v, api) => {
   }
   function select(k) {
     clearTimeout(sumTimer); sfx.play('click'); panel.classList.remove('summary'); cur = k; seen.add(k); hots.forEach((h, j) => { h.classList.toggle('on', j === k); h.classList.toggle('done', seen.has(j)); }); [...chips.children].forEach((c, j) => { c.classList.toggle('on', j === k); c.classList.toggle('done', seen.has(j)); });
-    const pt = p.parts[k]; call.innerHTML = `<h3><span class="xbadge">${k + 1}</span>${pt.label}</h3><div class="xtext">${pt.text}</div>`; quickType(call.querySelector('.xtext'), 2.2); requestAnimationFrame(() => arrow(k));
-    if (seen.size === N) { if (!finished) { finished = true; api.record(true); sfx.play('cheer'); api.unlock(); } sumTimer = setTimeout(() => { if (cur === k) showSummary(); }, 4200); }
+    const pt = p.parts[k]; call.innerHTML = `<h3><span class="xbadge">${k + 1}</span>${pt.label}</h3><div class="xtext">${pt.text}</div>`; quickType(call.querySelector('.xtext'), 2.2); requestAnimationFrame(() => arrow(k)); const say = `${pt.label}. ${call.querySelector('.xtext').textContent}`; if (narr.on) narr.speak(say, null);
+    if (seen.size === N) { if (!finished) { finished = true; api.record(true); sfx.play('cheer'); api.unlock(); } sumTimer = setTimeout(() => { if (cur === k) showSummary(); }, narr.on && !window.ictlFast ? 9000 : 4200); }
   }
   return { gate: true };
 };

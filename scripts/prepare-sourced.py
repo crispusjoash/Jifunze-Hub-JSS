@@ -39,6 +39,8 @@ def grade_plain(im, maxw=820, strength=0.22, radius=26):
 PHOTOS = {  # file prefix -> (output name, crop centre/side in source px)
     'Kerosene-lamp-01': ('kerosene-lamp.png', None), 'Kenyan_farmer_with_a_biogas_lamp': ('farmer-biogas.png', None),
     'Pressurized_water_fire': ('extinguisher-water.png', 'plain'), 'Fire_extinguisher_ajm': ('extinguisher-co2.png', 'plain'),
+    'Claw-hammer': ('t-hammer.png', 'plain'), 'Screwdriver_-_Self': ('t-screwdriver.png', 'plain'), '-Kneeling_Carpenter': ('t-carpenter.png', 'plain'), 'US_Navy_071006': ('t-roof.png', 'plain'), 'Late_20th_century_Matador': ('t-spanner.png', 'plain'), 'Mallet_(AM': ('t-mallet.png', 'plain'), 'Centre_Punch': ('t-punch.png', 'plain'), 'Toolbox_(499': ('t-toolbox.png', 'plain'),
+    'Step-ladder': ('p-stepladder.png', 'plain'), 'Workshop_stool': ('p-stool.png', 'plain'), 'Photo-CarBattery': ('p-battery.png', 'plain'), 'Timber_cutter': ('p-log.png', 'plain'), 'Ryde_Pier': ('p-planks.png', 'plain'), 'Weatherworn': ('p-grain.png', 'plain'), 'NEA_recycling': ('p-bins.png', 'plain'), 'Compost_pile': ('p-compost.png', 'plain'), 'Four_compost': ('p-compost4.png', 'plain'), 'Trash_in_kampala': ('p-trash.png', 'plain'), 'PINZE': ('p-pliers.png', 'plain'), 'Charade': ('p-clamp.png', 'plain'), 'Old_vice': ('p-vice.png', 'plain'), 'Tongs_steel': ('p-tongs.png', 'plain'), 'Office_stainless': ('p-clip.png', 'plain'), 'Pots_and_pans': ('p-market.png', 'plain'), 'Wings_to_Fly': ('p-student.png', 'plain'), 'Shoe_rack_outside': ('p-shoerack.png', 'plain'), 
     'Connecting_Classrooms': ('tabichi.png', (2350, 1500, 2400)), '2018_London_Marathon_Eliud_Kipchoge': ('kipchoge.png', (3270, 1150, 1900)),
 }
 for f in os.listdir(SRC):

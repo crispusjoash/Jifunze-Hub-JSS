@@ -120,6 +120,7 @@ function stage(p) {
   const FALLBACK = { 'talent-show': 'school', 'career-fair': 'school', 'store-room': 'workshop' }; const s = el('div', 'scene'), url = ART.scene(p.bg || 'workshop') || ART.scene(FALLBACK[p.bg] || 'workshop');
   if (url) s.innerHTML = `<img class="scene-img" src="${url}" style="object-position:center ${(p.posY ?? 0.72) * 100}%" draggable="false">` + (p.props || []).filter((o) => o.img).map((o) => `<img class="propimg" src="${ART.prop(o.img)}" style="left:${o.x}px;bottom:${o.y}px;height:${o.h}px" draggable="false">`).join('');
   else s.innerHTML = sceneSVG(p.bg || 'workshop', (p.props || []).filter((o) => o.k).map((o) => PROPS[o.k](...o.a)).join(''));
+  if (/^ph-/.test(p.bg || '') && ART.credit(p.bg)) s.append(el('div', 'phcredit', esc(ART.credit(p.bg))));
   return s;
 }
 function actor(sc, who, x, pose, h = 230, bottom) { if (ART.has(who)) h = Math.round(h * 1.25); const a = el('div', 'actor' + (x > 500 ? ' right' : ''), person(who, pose, h)); a.style.left = x + 'px'; if (bottom != null) a.style.bottom = bottom + 'px'; a.dataset.h = h; a.dataset.who = who; sc.append(a); return a; }

@@ -165,3 +165,26 @@
 .tsec b { color:var(--purple); font-size:calc(14px * var(--fs)); } .tsec small { color:#6b5a80; font-size:calc(11.5px * var(--fs)); line-height:1.2; }
 .topt { text-align:left; border:2px solid #d6c4ec; background:#faf6ff; border-radius:8px; padding:4px 7px; font:600 calc(12px * var(--fs)) "Segoe UI"; line-height:1.25; cursor:pointer; color:#2b2038; } .topt:hover { background:#f0e6ff; } .topt.sel { background:var(--purple); color:#fff; border-color:var(--purple); }
 .tbar { display:flex; align-items:center; gap:10px; margin-top:6px; } .tbar .vmsg { flex:1; margin:0; }
+/* engine11: animated how-to pages */
+.actbar { display:flex; gap:8px; margin:8px 0 4px; } .abtn { border:0; border-radius:18px; padding:8px 16px; font:800 calc(14px * var(--fs)) "Segoe UI"; cursor:pointer; background:var(--purple); color:#fff; } .abtn.re { background:#e8d9ff; color:var(--purple); } .abtn:disabled { opacity:.55; cursor:default; }
+.dgsvg { width:560px; height:auto; display:block; }
+/* kinetic captions: every point of a notes page appears in a different place, colour and entrance, like an edited video */
+.presenting .scene-img { animation:kenburns 26s ease-in-out infinite alternate; transform-origin:35% 60%; } @keyframes kenburns { from { transform:scale(1) translate(0,0); } to { transform:scale(1.09) translate(-1.2%,-1%); } }
+.pcap { --bg:#fff; --fg:#1d1330; --ac:#E8A42B; --bd:#24113D; background:var(--bg); color:var(--fg); border:3px solid var(--bd); left:auto; right:auto; top:auto; bottom:auto; width:auto; overflow:hidden; transition:opacity .45s ease, transform .55s cubic-bezier(.2,.9,.25,1.15); }
+.pcap::before { content:attr(data-n); position:absolute; right:12px; bottom:-18px; font:900 110px/1 "Segoe UI"; color:var(--ac); opacity:.18; pointer-events:none; }
+.pcap .pnum { color:var(--ac); filter:brightness(.82); } .pcap .ptext { position:relative; }
+.pcap b { color:inherit; background:linear-gradient(var(--ac),var(--ac)) no-repeat 0 96%/0% 5px; transition:background-size .7s .6s ease; font-weight:800; padding-bottom:1px; } .pcap.on b { background-size:100% 5px; }
+.pcap .w.on { animation:wpop .28s ease-out; } @keyframes wpop { from { transform:translateY(5px) scale(.94); } to { transform:none; } }
+.pcap.t0 { --bg:#fff; --fg:#1d1330; --ac:#E8A42B; --bd:#24113D; } .pcap.t1 { --bg:#E8A42B; --fg:#24113D; --ac:#fff; --bd:#24113D; } .pcap.t2 { --bg:rgba(36,17,61,.95); --fg:#fff; --ac:#FFD36B; --bd:#E8A42B; }
+.pcap.t3 { --bg:#0f8b8d; --fg:#fff; --ac:#FFE6A7; --bd:#07585a; } .pcap.t4 { --bg:#2f5fc0; --fg:#fff; --ac:#FFD36B; --bd:#1c3a7c; } .pcap.t5 { --bg:#F26B3A; --fg:#fff; --ac:#24113D; --bd:#9c3a16; }
+.pcap.t6 { --bg:#2e9e5b; --fg:#fff; --ac:#FFF4DE; --bd:#1a6838; } .pcap.t7 { --bg:#FFE88A; --fg:#24113D; --ac:#C0392B; --bd:#B8780A; }
+.pcap.v0 { left:30px; bottom:92px; width:600px; transform:translateX(-120%); border-radius:18px; } .pcap.v0.on { transform:none; }
+.pcap.v1 { left:0; right:0; top:0; border-radius:0 0 22px 22px; padding:16px 60px 18px; font-size:calc(28px * var(--fs)); text-align:center; transform:translateY(-110%); } .pcap.v1.on { transform:none; }
+.pcap.v2 { left:50px; top:105px; width:560px; font-size:calc(31px * var(--fs)); border-radius:26px; padding:20px 28px; transform:scale(.6); transform-origin:left center; } .pcap.v2.on { transform:none; }
+.pcap.v3 { left:560px; top:12px; width:430px; font-size:calc(21px * var(--fs)); min-height:0; border-radius:26px 26px 26px 6px; padding:10px 18px 14px; transform:scale(.4) translateY(40px); transform-origin:60% 100%; } .pcap.v3.on { transform:none; }
+.pcap.v4 { left:0; right:0; bottom:96px; border-radius:0; border-left:0; border-right:0; padding:14px 50px 16px; font-size:calc(27px * var(--fs)); transform:translateY(160%); } .pcap.v4.on { transform:none; }
+.pcap.v5 { left:42px; top:36px; width:420px; font-size:calc(24px * var(--fs)); border-radius:6px; border-width:2px; padding:16px 22px 18px; box-shadow:6px 10px 0 rgba(36,17,61,.28); transform:translateY(-130%) rotate(-12deg); } .pcap.v5.on { transform:rotate(-3deg); }
+.pcap.v6 { left:28px; top:44px; bottom:112px; width:390px; display:flex; flex-direction:column; justify-content:center; font-size:calc(27px * var(--fs)); border-radius:24px; transform:translateX(-120%) skewX(-6deg); } .pcap.v6.on { transform:none; }
+.pcap.v7 { left:230px; top:215px; width:450px; font-size:calc(26px * var(--fs)); border-radius:30px; transform:scale(.3) rotate(8deg); } .pcap.v7.on { transform:rotate(1.5deg); }
+.pcap.v1::before, .pcap.v4::before { right:30px; bottom:-30px; } .pcap { min-height:0; }
+.phcredit { position:absolute; right:8px; top:6px; z-index:1; font-size:10px; color:rgba(255,255,255,.88); background:rgba(0,0,0,.38); padding:2px 8px; border-radius:8px; max-width:420px; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; pointer-events:none; }

@@ -30,5 +30,5 @@ const ART = (() => {
   });
   const hasPose = (k, p) => !!(poses[k] && poses[k].includes(p));
   return { ready, has: (k) => k in chars, hasPose, char: (k, pose) => base + (hasPose(k, pose) ? `characters/${k}-${pose}.png` : chars[k]),
-    scene: (k) => (/^ph-/.test(k) ? (k.slice(3) in info ? base + 'photos/bg-' + k.slice(3) + '.jpg' : null) : scenes[k] ? base + scenes[k] : null), credit: (k) => (/^ph-/.test(k) ? info[k.slice(3)] || '' : ''), prop: (k) => (props[k] ? base + props[k] : ''), icon: (k) => (icons[k] ? base + 'icons/' + icons[k] : null), pic: (k) => (pics[k] ? base + pics[k] : null) };
+    scene: (k) => (/^ph-/.test(k) ? (k.slice(3) in info ? base + 'photos/bg-' + k.slice(3) + '.jpg' : null) : scenes[k] ? base + scenes[k] : null), cut: (k) => base + 'cut/' + k + '.png', credit: (k) => (/^ph-/.test(k) ? info[k.slice(3)] || '' : ''), prop: (k) => (props[k] ? base + props[k] : ''), icon: (k) => (icons[k] ? base + 'icons/' + icons[k] : null), pic: (k) => (pics[k] ? base + pics[k] : null) };
 })();

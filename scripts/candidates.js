@@ -7,7 +7,7 @@ const UA = 'JifunzeHub-photos/0.3 (private educational project; crispusjoash@gma
 const get = async (url, bin) => { for (let t = 1; t <= 6; t++) { try { const r = await fetch(url, { headers: { 'User-Agent': UA } }); if (r.ok) return bin ? Buffer.from(await r.arrayBuffer()) : r.json(); } catch (_) {} await sleep(6000 * t); } throw new Error('failed'); };
 const BAD = /logo|map of|flag of|diagram|icon|screenshot|stamp|coat of arms|poster|cover|book|portrait|memorial|ceremony|wedding|sanborn|plate|engraving|postcard|18\d\d|17\d\d|19[0-3]\d/i, STOP = new Set(['the', 'and', 'for', 'with', 'from', 'work', 'workers', 'worker', 'africa', 'kenya']);
 (async () => {
-  const redo = JSON.parse(fs.readFileSync(process.argv[2], 'utf8')), map = JSON.parse(fs.readFileSync(path.join(R, 'art', 'photo-map.json'), 'utf8')), used = new Set(Object.values(map).map((x) => x.title)); const out = []; let n = 0;
+  const redo = JSON.parse(fs.readFileSync(process.argv[2], 'utf8')); if (process.argv[3]) fs.rmSync(DIR, { recursive: true, force: true }), fs.mkdirSync(DIR, { recursive: true }), map = JSON.parse(fs.readFileSync(path.join(R, 'art', 'photo-map.json'), 'utf8')), used = new Set(Object.values(map).map((x) => x.title)); const out = []; let n = 0;
   for (const [key, qs] of Object.entries(redo)) {
     const seen = new Set(); let got = 0;
     for (const q of qs) { if (got >= 5) break;

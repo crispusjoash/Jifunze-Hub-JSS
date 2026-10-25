@@ -116,7 +116,20 @@ function playLesson(mod, item, strip, done) {
   }
   show();
 }
+// Bright designed stages (bg: 'bright-0'..'bright-7'): clean coloured canvas with sweeping ribbons and gently floating shapes, no photographs.
+const BRIGHT = [['#FFF4DE', '#FFFFFF', '#6B3FA0', '#E8A42B'], ['#EDE3FA', '#FFFFFF', '#8E5CC7', '#2f5fc0'], ['#DDF3F1', '#FFFFFF', '#0f8b8d', '#E8A42B'], ['#FFE6D2', '#FFFFFF', '#F26B3A', '#6B3FA0'],
+  ['#DCE9FF', '#FFFFFF', '#2f5fc0', '#8E5CC7'], ['#DFF4E4', '#FFFFFF', '#2e9e5b', '#E8A42B'], ['#FFF0B0', '#FFFFFF', '#E8A42B', '#6B3FA0'], ['#2A1650', '#4B2A86', '#E8A42B', '#8E5CC7']];
+function brightScene(n) {
+  const [c1, c2, a, b] = BRIGHT[n % 8], r = (i) => { const x = Math.sin((n + 1) * 91.7 + i * 12.9898) * 43758.5453; return x - Math.floor(x); }, flip = n % 2 ? -1 : 1, dark = n % 8 === 7;
+  const rib = (op1, op2) => flip > 0 ? `<path d="M-60,470 C220,330 430,540 660,360 S960,120 1100,170 V-20 H-60 Z" fill="${a}" opacity="${op1}"/><path d="M-60,520 C250,420 470,560 720,430 S980,260 1100,300 V560 H-60 Z" fill="${b}" opacity="${op2}"/>` : `<path d="M1080,470 C800,330 590,540 360,360 S60,120 -80,170 V-20 H1080 Z" fill="${a}" opacity="${op1}"/><path d="M1080,520 C770,420 550,560 300,430 S40,260 -80,300 V560 H1080 Z" fill="${b}" opacity="${op2}"/>`;
+  let sh = ''; for (let i = 0; i < 9; i++) {
+    const x = 40 + r(i) * 930, y = 30 + r(i + 20) * 440, k = i % 3, d = 7 + r(i + 40) * 16, col = i % 2 ? a : b, dur = 5 + r(i + 60) * 6, op = dark ? .45 : .32;
+    const shape = k === 0 ? `<circle cx="${x}" cy="${y}" r="${d}" fill="${col}"/>` : k === 1 ? `<circle cx="${x}" cy="${y}" r="${d}" fill="none" stroke="${col}" stroke-width="4"/>` : `<rect x="${x - d}" y="${y - d}" width="${d * 1.8}" height="${d * 1.8}" rx="4" fill="${col}" transform="rotate(${r(i + 80) * 60} ${x} ${y})"/>`;
+    sh += `<g opacity="${op}" style="animation:bfloat ${dur}s ease-in-out ${-r(i) * 5}s infinite alternate">${shape}</g>`; }
+  return `<svg class="scene-img bright" viewBox="0 0 1014 507" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="bg${n}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${c1}"/><stop offset="1" stop-color="${c2}"/></linearGradient></defs><rect width="1014" height="507" fill="url(#bg${n})"/>${rib(dark ? .55 : .22, dark ? .4 : .16)}<g opacity="${dark ? .12 : .06}" stroke="${dark ? '#fff' : '#24113D'}" stroke-width="1">${Array.from({ length: 12 }, (_, i) => `<path d="M${i * 90},0 V507"/>`).join('')}</g>${sh}</svg>`;
+}
 function stage(p) {
+  if (/^bright-\d+$/.test(p.bg || '')) { const s = el('div', 'scene bright-scene'); s.innerHTML = brightScene(+p.bg.slice(7)) + (p.props || []).filter((o) => o.img).map((o) => `<img class="propimg" src="${ART.prop(o.img)}" style="left:${o.x}px;bottom:${o.y}px;height:${o.h}px" draggable="false">`).join(''); return s; }
   const FALLBACK = { 'talent-show': 'school', 'career-fair': 'school', 'store-room': 'workshop' }; const s = el('div', 'scene'), url = ART.scene(p.bg || 'workshop') || ART.scene(FALLBACK[p.bg] || 'workshop');
   if (url) s.innerHTML = `<img class="scene-img" src="${url}" style="object-position:center ${(p.posY ?? 0.72) * 100}%" draggable="false">` + (p.props || []).filter((o) => o.img).map((o) => `<img class="propimg" src="${ART.prop(o.img)}" style="left:${o.x}px;bottom:${o.y}px;height:${o.h}px" draggable="false">`).join('');
   else s.innerHTML = sceneSVG(p.bg || 'workshop', (p.props || []).filter((o) => o.k).map((o) => PROPS[o.k](...o.a)).join(''));

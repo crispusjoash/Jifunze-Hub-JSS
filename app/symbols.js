@@ -1,0 +1,36 @@
+// symbols.js: a small kit of flat vector symbols (viewBox 0 0 100 100) in one consistent style (dark purple outline, brand-friendly fills).
+// SYM.<name>() returns SVG markup; SYMS(name, size) wraps it in an <svg>. Used by notes pages that carry a `scene` (see engine12.js).
+const SYM = (() => {
+  const O = '#24113D', STEEL = '#cfd3dc', STEEL2 = '#9aa3b5', WOOD = '#e1b36b', WOOD2 = '#b9854a', ORANGE = '#E8742B', AMBER = '#E8A42B', PURPLE = '#6B3FA0', RED = '#D9483B', GREEN = '#2e9e5b', BLUE = '#2f5fc0', CREAM = '#FFF4DE', SKY = '#8fd0ee';
+  const st = (f, w = 3.5) => `fill="${f}" stroke="${O}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round"`;
+  const hex = (cx, cy, r) => Array.from({ length: 6 }, (_, i) => `${(cx + r * Math.cos(Math.PI / 3 * i)).toFixed(1)},${(cy + r * Math.sin(Math.PI / 3 * i)).toFixed(1)}`).join(' ');
+  return {
+    hammer: () => `<g transform="rotate(-35 50 52)"><rect x="43" y="30" width="14" height="64" rx="6" ${st(ORANGE)}/><path d="M43 36 H57 M43 44 H57 M43 52 H57" stroke="${O}" stroke-width="2" opacity=".5"/><path d="M14 14 H64 a4 4 0 0 1 4 4 V34 a4 4 0 0 1 -4 4 H14 Z" ${st(STEEL)}/><rect x="68" y="12" width="12" height="28" rx="4" ${st(STEEL2)}/><path d="M14 14 Q2 14 -4 34 L6 37 Q10 24 14 25 Z" ${st(STEEL)}/></g>`,
+    nail: () => `<rect x="45" y="26" width="10" height="62" ${st(STEEL2)}/><polygon points="45,88 55,88 50,100" ${st(STEEL2)}/><rect x="34" y="18" width="32" height="11" rx="4" ${st(STEEL)}/>`,
+    screw: () => `<path d="M38 28 H62 V70 L50 96 L38 70 Z" ${st(STEEL2)}/><path d="M38 42 L62 38 M38 54 L62 50 M38 66 L60 62 M42 78 L58 74" stroke="${O}" stroke-width="2.5"/><ellipse cx="50" cy="26" rx="17" ry="9" ${st(STEEL)}/><path d="M40 26 H60" stroke="${O}" stroke-width="3.5"/>`,
+    screwdriver: () => `<rect x="36" y="4" width="28" height="42" rx="13" ${st(AMBER)}/><path d="M44 12 V38 M50 10 V40 M56 12 V38" stroke="${O}" stroke-width="2.5" opacity=".6"/><rect x="46" y="44" width="8" height="42" ${st(STEEL)}/><path d="M44 86 H56 L53 98 H47 Z" ${st(STEEL2)}/>`,
+    spanner: () => `<g transform="rotate(35 50 50)"><rect x="43" y="40" width="14" height="56" rx="7" ${st(STEEL)}/><path fill-rule="evenodd" d="M28,26 a22,22 0 1,1 44,0 a22,22 0 1,1 -44,0 Z M43,2 h14 v22 h-14 Z" ${st(STEEL)}/></g>`,
+    nut: () => `<polygon points="${hex(50, 50, 38)}" ${st(STEEL)}/><circle cx="50" cy="50" r="16" ${st('#fffaf0')}/><path d="M50 12 L50 22 M20 31 L28 36" stroke="${O}" stroke-width="2" opacity=".35"/>`,
+    bolt: () => `<polygon points="${hex(50, 20, 22)}" ${st(STEEL)}/><rect x="40" y="38" width="20" height="56" ${st(STEEL2)}/><path d="M40 48 L60 44 M40 58 L60 54 M40 68 L60 64 M40 78 L60 74 M40 88 L60 84" stroke="${O}" stroke-width="2.5"/>`,
+    mallet: () => `<g transform="rotate(-25 50 50)"><rect x="43" y="40" width="12" height="54" rx="5" ${st(WOOD2)}/><rect x="12" y="8" width="76" height="38" rx="12" ${st(WOOD)}/><path d="M26 14 V40 M74 14 V40" stroke="${O}" stroke-width="2.5" opacity=".5"/></g>`,
+    punch: () => `<path d="M42 4 H58 V58 L50 98 L42 58 Z" ${st(STEEL)}/><rect x="40" y="26" width="20" height="16" ${st(AMBER)}/><path d="M43 48 H57 M43 53 H57" stroke="${O}" stroke-width="2"/>`,
+    plank: () => `<rect x="4" y="34" width="92" height="32" rx="5" ${st(WOOD)}/><path d="M12 44 H46 M54 52 H88 M20 58 H60" stroke="${WOOD2}" stroke-width="2.5"/><ellipse cx="74" cy="44" rx="6" ry="4" fill="none" stroke="${WOOD2}" stroke-width="2.5"/>`,
+    chair: () => `<path d="M28 8 H66 L62 52 H34 Z" ${st(WOOD)}/><rect x="24" y="52" width="52" height="12" rx="3" ${st(WOOD2)}/><path d="M30 64 L26 94 M70 64 L74 94 M42 64 V92 M58 64 V92" stroke="${O}" stroke-width="5" stroke-linecap="round"/>`,
+    house: () => `<polygon points="50,8 94,46 6,46" ${st(RED)}/><rect x="16" y="46" width="68" height="46" ${st(CREAM)}/><rect x="42" y="62" width="16" height="30" ${st(WOOD2)}/><rect x="22" y="54" width="14" height="14" ${st(SKY)}/><rect x="64" y="54" width="14" height="14" ${st(SKY)}/>`,
+    gear: () => `<g ${st(STEEL2)}>${Array.from({ length: 8 }, (_, i) => `<rect x="43" y="6" width="14" height="18" rx="2" transform="rotate(${i * 45} 50 50)"/>`).join('')}<circle cx="50" cy="50" r="30"/></g><circle cx="50" cy="50" r="12" ${st('#fffaf0')}/>`,
+    goggles: () => `<path d="M4 44 Q4 36 14 36 H86 Q96 36 96 44" fill="none" stroke="${O}" stroke-width="6" stroke-linecap="round"/><rect x="12" y="38" width="34" height="28" rx="12" ${st(SKY)}/><rect x="54" y="38" width="34" height="28" rx="12" ${st(SKY)}/><path d="M46 50 H54" stroke="${O}" stroke-width="5"/><path d="M20 46 L28 42" stroke="#fff" stroke-width="3" stroke-linecap="round"/>`,
+    helmet: () => `<path d="M12 64 Q12 24 50 24 Q88 24 88 64 Z" ${st(AMBER)}/><rect x="6" y="62" width="88" height="12" rx="6" ${st(ORANGE)}/><rect x="44" y="20" width="12" height="40" ${st('#f0b94a')}/>`,
+    warning: () => `<polygon points="50,6 96,88 4,88" ${st(AMBER)}/><rect x="46" y="34" width="8" height="30" rx="4" fill="${O}"/><circle cx="50" cy="75" r="5" fill="${O}"/>`,
+    check: () => `<circle cx="50" cy="50" r="42" ${st(GREEN)}/><path d="M28 52 L44 68 L74 34" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>`,
+    cross: () => `<circle cx="50" cy="50" r="42" ${st(RED)}/><path d="M32 32 L68 68 M68 32 L32 68" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/>`,
+    toolbox: () => `<path d="M30 30 V20 Q30 12 38 12 H62 Q70 12 70 20 V30" fill="none" stroke="${O}" stroke-width="6" stroke-linecap="round"/><rect x="8" y="30" width="84" height="60" rx="8" ${st(RED)}/><rect x="8" y="30" width="84" height="18" rx="6" ${st('#b5352a')}/><rect x="42" y="42" width="16" height="14" rx="3" ${st(AMBER)}/>`,
+    oilcan: () => `<rect x="18" y="44" width="48" height="46" rx="8" ${st(BLUE)}/><path d="M66 56 L94 34 L96 40 L68 66 Z" ${st(STEEL)}/><rect x="30" y="30" width="24" height="16" rx="3" ${st(STEEL)}/><path d="M92 50 q-4 10 0 16 q4 -6 0 -16" fill="${AMBER}" stroke="${O}" stroke-width="2"/>`,
+    drop: () => `<path d="M50 6 Q86 48 80 68 A30 30 0 0 1 20 68 Q14 48 50 6 Z" ${st(SKY)}/><path d="M34 66 Q36 78 48 80" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round"/>`,
+    sun: () => `<circle cx="50" cy="50" r="22" ${st(AMBER)}/>${Array.from({ length: 8 }, (_, i) => `<path d="M50 10 V20" stroke="${O}" stroke-width="5" stroke-linecap="round" transform="rotate(${i * 45} 50 50)"/>`).join('')}`,
+    sparkle: () => `<path d="M50 4 Q54 46 96 50 Q54 54 50 96 Q46 54 4 50 Q46 46 50 4 Z" ${st(AMBER, 3)}/>`,
+    arrow: () => `<path d="M6 36 H58 V16 L96 50 L58 84 V64 H6 Z" ${st(PURPLE)}/>`,
+    rust: () => `<rect x="8" y="30" width="84" height="40" rx="8" ${st(STEEL)}/><path d="M22 40 q8 -6 14 2 q8 4 4 14 q-8 6 -14 -2 q-8 -4 -4 -14 Z M60 46 q8 -6 14 2 q6 8 -2 14 q-10 2 -14 -6 Z" fill="${WOOD2}" stroke="${ORANGE}" stroke-width="2"/>`,
+    hand: () => `<path d="M30 92 V54 L18 40 Q14 34 22 32 Q28 32 34 40 V16 Q36 8 42 12 V38 V10 Q46 4 52 10 V38 V14 Q58 8 63 14 V42 V22 Q70 18 74 26 V70 Q74 92 56 94 Z" ${st('#e0a77d')}/>`
+  };
+})();
+const SYMS = (name, size = 100) => `<svg class="symsvg" viewBox="-6 -6 112 112" width="${size}" height="${size}" overflow="visible">${(SYM[name] || SYM.sparkle)()}</svg>`;

@@ -1,19 +1,8 @@
 // engine4.js: video-style text. Words appear one by one (optionally read aloud), notes pages get a play/pause/replay bar,
 // every topic opens with an animated title card, and Next first completes any text that is still appearing.
 
-// ---------- narration: pre-recorded clips (app/audio, made offline with Piper) matched to the text by a hash, with the browser voice as no fallback
-const narr = (() => {
-  const norm = (t) => t.replace(/\s+/g, ' ').trim(), fnv = (t) => { let h = 0x811c9dc5; for (const c of unescape(encodeURIComponent(t))) { h ^= c.charCodeAt(0); h = Math.imul(h, 0x01000193) >>> 0; } return h.toString(16).padStart(8, '0'); };
-  let on = store.get('narrate', true), clips = {}, au = null; const ok = true;
-  fetch('audio/manifest.json').then((r) => r.json()).then((m) => { clips = m; }).catch(() => {});
-  return { get on() { return on && (!!window.__speakLog || Object.keys(clips).length > 0); }, get ok() { return ok; }, norm, fnv, has: (t) => !!clips[fnv(norm(t))],
-    toggle() { on = !on; store.set('narrate', on); if (!on) this.stop(); $('#t-narr').classList.toggle('active', on); $('#t-narr').title = on ? 'Voice: on' : 'Voice: off'; },
-    speak(text, onend) { text = norm(text); if (window.__speakLog) { window.__speakLog.push(text); setTimeout(() => onend && onend(), 0); return true; }
-      if (!this.on || window.ictlFast) return false; const c = clips[fnv(text)]; if (!c) return false;
-      try { this.stop(); au = new Audio('audio/' + c); au.onended = au.onerror = () => { au = null; onend && onend(); }; au.play().catch(() => { au = null; onend && onend(); }); return true; } catch (_) { return false; } },
-    pause() { if (au) au.pause(); }, resume() { if (au) au.play().catch(() => {}); }, stop() { if (au) { au.onended = au.onerror = null; au.pause(); au = null; } } };
-})();
-{ const b = el('button', '', '🗣'); b.id = 't-narr'; b.title = 'Voice'; b.onclick = () => narr.toggle(); $('#t-snd').after(b); if (store.get('narrate', true)) b.classList.add('active'); }
+// ---------- narration: removed. The course is visual only (like the original), so every call is a no-op and no sound plays.
+const narr = { on: false, ok: false, has: () => false, speak: () => false, pause() {}, resume() {}, stop() {}, toggle() {} };
 
 // ---------- word reveal
 function wordify(root) {

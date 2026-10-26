@@ -1,0 +1,6 @@
+[
+ {"eval": "window.W=ms=>new Promise(r=>setTimeout(r,ms)); window.Q=s=>[...document.querySelectorAll(s)]; (async()=>{ ictl.courseMenu(); await W(600); Q('.node:not(.locked)')[3].click(); await W(700); Q('.node:not(.locked)')[0].click(); for(let t=0;t<50&&!ictl.ctx.mod;t++) await W(100); })(); 'ok'", "wait": 3500},
+ {"eval": "const m=ictl.ctx.mod, t=m.topics[2]; ictl.runItem(m,t,t.items[0]); 1", "wait": 1200},
+ {"eval": "document.querySelector('#next').click(); 1", "wait": 600},
+ {"eval": "document.querySelector('#next').click(); 1", "wait": 2200, "shot": "kitc_opener3"}
+]

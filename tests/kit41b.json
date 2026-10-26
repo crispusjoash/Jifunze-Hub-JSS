@@ -1,0 +1,12 @@
+[
+ {"eval": "window.W=ms=>new Promise(r=>setTimeout(r,ms)); window.Q=s=>[...document.querySelectorAll(s)]; (async()=>{ ictl.courseMenu(); await W(600); Q('.node:not(.locked)')[3].click(); await W(700); Q('.node:not(.locked)')[0].click(); for(let t=0;t<50&&!ictl.ctx.mod;t++) await W(100); })(); 'ok'", "wait": 3500},
+ {"eval": "window.GO=(tid,iid)=>{ const m=ictl.ctx.mod, t=m.topics.find(x=>x.id===tid), it=t.items.find(x=>x.id===iid); ictl.runItem(m,t,it); return it.title; }; GO('t1','k0')", "wait": 1500},
+ {"eval": "document.querySelector('#next').click(); 1", "wait": 700},
+ {"eval": "document.querySelector('#next').click(); 1", "wait": 2500, "shot": "kitb_01_story"},
+ {"eval": "document.querySelector('#next').click(); 1", "wait": 2500, "shot": "kitb_02_story2"},
+ {"eval": "GO('t3','k2')", "wait": 1500, "shot": "kitb_03_show1"},
+ {"eval": "document.querySelector('#next').click(); document.querySelector('#next').click(); 1", "wait": 1300, "shot": "kitb_04_show3"},
+ {"eval": "GO('t3','k4')", "wait": 1500, "shot": "kitb_05_vice"},
+ {"eval": "GO('t2','k2')", "wait": 1200},
+ {"eval": "document.querySelector('.kp-hint').click(); __kit.play(); 1", "wait": 600, "shot": "kitb_06_tryok"}
+]

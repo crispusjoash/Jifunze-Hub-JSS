@@ -106,13 +106,13 @@ function runItem(mod, topic, item) {
 // ---------- lesson player
 const kinds = {};
 function playLesson(mod, item, strip, done) {
-  const pages = item.pages; let i = 0, gate = false, adv = null, ok = 0, tried = 0;
+  const pages = item.pages; let i = 0, gate = false, adv = null, bk = null, ok = 0, tried = 0;
   const api = { index: 0, unlock() { gate = false; setUI({ strip, back: i > 0, next: true, banner: 'Click on Next to continue.', fill: (i + 1) / pages.length }); }, record(g) { tried++; if (g) ok++; } };
   function show() {
-    reset(strip); api.index = i; const r = kinds[pages[i].type](pages[i], view, api) || {}; gate = !!r.gate; adv = r.advance || null;
-    setUI({ strip, back: i > 0, next: !gate, banner: gate ? '' : 'Click on Next to continue.', fill: (i + 1) / pages.length });
+    reset(strip); api.index = i; const r = kinds[pages[i].type](pages[i], view, api) || {}; gate = !!r.gate; adv = r.advance || null; bk = r.back || null;
+    setUI({ strip, back: i > 0 || !!bk, next: !gate, banner: gate ? '' : 'Click on Next to continue.', fill: (i + 1) / pages.length });
     ui.onNext = () => { if (adv && adv()) return; if (gate) return; if (i < pages.length - 1) { i++; show(); } else done({ score: tried ? Math.round((100 * ok) / tried) : null }); };
-    ui.onBack = () => { if (i > 0) { i--; show(); } };
+    ui.onBack = () => { if (bk && bk()) return; if (i > 0) { i--; show(); } };   // pages with their own steps (the notes kit) step back inside the page first
     if (item.draft) view.append(el('span', 'draft', 'DRAFT'));
   }
   show();

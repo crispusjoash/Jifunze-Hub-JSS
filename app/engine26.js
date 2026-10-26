@@ -1,0 +1,121 @@
+// engine26.js: the notes presentation kit, modelled on Fusion ICT's screen families (see FUSION-NOTES-STYLES.md).
+//   npad      notepad + acting picture: one idea per screen in a notepad card; one big picture that highlights / rings what each sentence is about
+//   reveal    key points revealed one at a time on the notepad, each lighting its own picture
+//   explorer  guided click-to-explore: a cluster of pictures round a centre (items) or numbered points on one picture (points);
+//             the next one is ringed red, seen ones go green, the info box updates, Next unlocks when all are seen
+//   showme    watch a task: the steps play on the picture as numbered callouts
+//   tryit     do the task: for each step click the right picture or point; Hint rings the answer
+//   compare   two-part screen: side A, then side B, then the key difference
+//   activity  "Your Activity Zone": an applied task with materials, numbered steps to tick off and a safety note
+// Shared picture scene: items [{img, x, y, w, label}] in a 640x452 area (x, y, w in area pixels); a ring is {i, x, y, r} with x, y as fractions of item i.
+(function () {
+  const AW = 640, AH = 452, fast = () => !!window.ictlFast;
+  const gloss = (html, mod) => {   // glossary words in notepad text: coloured and clickable, like Fusion's pink glossary links
+    const g = (mod && mod.glossary) || []; let out = html;
+    g.forEach((x) => { const term = x.term || x.word || x[0]; if (!term || out.includes('data-gl="' + term + '"')) return; const rx = new RegExp(`(^|[^\\w>])(${term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?:s|es)?)(?![\\w<])`, 'i'); out = out.replace(rx, `$1<span class="gl" data-gl="${esc(term)}">$2</span>`); });
+    return out;
+  };
+  const glossPop = (root, mod) => root.addEventListener('click', (e) => { const s = e.target.closest('.gl'); if (!s) return; const g = ((mod && mod.glossary) || []).find((x) => (x.term || x.word || x[0]) === s.dataset.gl); if (!g) return; root.querySelectorAll('.gl-pop').forEach((n) => n.remove()); const pop = el('div', 'gl-pop', `<b>${esc(s.dataset.gl)}</b>${esc(g.def || g.meaning || g[1] || '')}`); const r = s.getBoundingClientRect(), b = root.getBoundingClientRect(), k = b.width / root.offsetWidth; pop.style.left = Math.min((r.left - b.left) / k, root.offsetWidth - 280) + 'px'; pop.style.top = ((r.bottom - b.top) / k + 6) + 'px'; root.append(pop); setTimeout(() => pop.remove(), 5000); });
+  const scene = (items, cls) => { const a = el('div', 'kp-area ' + (cls || '')); (items || []).forEach((it, i) => { const f = el('figure', 'kp-item', `<img src="${ART.cut(it.img)}" alt="" draggable="false">${it.label ? `<figcaption>${esc(it.label)}</figcaption>` : ''}<i class="kp-ring"></i><em class="kp-tag"></em>`); f.style.cssText = `left:${it.x}px;top:${it.y}px;width:${it.w}px`; f.dataset.i = i; a.append(f); }); return a; };
+  const light = (area, on) => area.querySelectorAll('.kp-item').forEach((f, i) => { const lit = !on || on.includes(i); f.classList.toggle('dim', !lit); f.classList.toggle('lit', !!on && lit); });
+  const ring = (area, rg, tag) => { area.querySelectorAll('.kp-ring').forEach((n) => n.classList.remove('on')); area.querySelectorAll('.kp-tag').forEach((n) => n.classList.remove('on')); if (!rg) return; const f = area.querySelectorAll('.kp-item')[rg.i]; if (!f) return; const r = f.querySelector('.kp-ring'), t = f.querySelector('.kp-tag'); r.style.cssText = `left:${rg.x * 100}%;top:${rg.y * 100}%;width:${(rg.r || 30) * 2}px;height:${(rg.r || 30) * 2}px`; void r.offsetWidth; r.classList.add('on'); if (tag) { t.textContent = tag; t.style.cssText = `left:${rg.x * 100}%;top:calc(${rg.y * 100}% + ${(rg.r || 30) + 6}px)`; t.classList.add('on'); } };
+  const pad = (title, cls) => el('div', 'kp-pad ' + (cls || ''), `<div class="kp-band"><span>${esc(title)}</span></div><div class="kp-body"></div><div class="kp-count"></div>`);
+  const strip = (sc, txt, ready) => { let b = sc.querySelector('.fsn-bar'); if (!b) { b = el('div', 'fsn-bar'); sc.append(b); } b.innerHTML = `<span>${txt}</span>`; b.classList.toggle('ready', !!ready); };
+  const mod = () => (window.ictl && window.ictl.ctx && window.ictl.ctx.mod) || null;
+
+  // ---------- npad: notepad + acting picture
+  kinds.npad = (p, v, api) => {
+    const sc = el('div', 'scene board kit'); v.append(sc); const S = p.steps, N = S.length; let k = 0;
+    const np = pad(p.title), area = scene(p.pics); sc.append(np, area); glossPop(sc, mod());
+    const body = np.querySelector('.kp-body'), cnt = np.querySelector('.kp-count');
+    const draw = () => { const s = S[k]; body.innerHTML = `<div class="kp-text">${gloss(s.t, mod())}</div>`; cnt.innerHTML = S.map((_, i) => `<i class="${i === k ? 'on' : i < k ? 'seen' : ''}"></i>`).join(''); light(area, s.on); ring(area, s.ring, s.tag); if (!fast()) sfx.play('click');
+      strip(sc, k < N - 1 ? 'Click on Next to continue.' : 'Click on Next to continue.', k === N - 1); };
+    draw(); window.__kit = { kind: 'npad', steps: N, get k() { return k; } };
+    return { advance: () => { if (k < N - 1) { k++; draw(); return true; } return false; }, back: () => { if (k > 0) { k--; draw(); return true; } return false; } };
+  };
+
+  // ---------- reveal: points revealed one at a time, each with its own picture
+  kinds.reveal = (p, v, api) => {
+    const sc = el('div', 'scene board kit'); v.append(sc); const P = p.points, N = P.length; let k = 0;
+    const np = pad(p.title, 'list'), pics = P.map((x, i) => ({ img: x.img, label: x.label || '', ...(p.layout ? p.layout[i] : grid(i, N)) })), area = scene(pics, 'reveal'); sc.append(np, area); glossPop(sc, mod());
+    const body = np.querySelector('.kp-body'); body.innerHTML = (p.lead ? `<div class="kp-lead">${p.lead}</div>` : '') + `<ul class="kp-list">${P.map((x) => `<li>${gloss(x.t, mod())}</li>`).join('')}</ul>`;
+    const lis = [...body.querySelectorAll('li')], figs = [...area.querySelectorAll('.kp-item')];
+    const draw = () => { lis.forEach((li, i) => { li.classList.toggle('on', i <= k); li.classList.toggle('cur', i === k); }); figs.forEach((f, i) => { f.classList.toggle('hide', i > k); f.classList.toggle('dim', i < k); f.classList.toggle('lit', i === k); }); np.querySelector('.kp-count').textContent = `${k + 1} of ${N}`; if (!fast()) sfx.play('click'); strip(sc, 'Click on Next to continue.', k === N - 1); };
+    draw(); window.__kit = { kind: 'reveal', steps: N, get k() { return k; } };
+    return { advance: () => { if (k < N - 1) { k++; draw(); return true; } return false; }, back: () => { if (k > 0) { k--; draw(); return true; } return false; } };
+  };
+  function grid(i, n) { const cols = n <= 4 ? 2 : 3, rows = Math.ceil(n / cols), cw = AW / cols, ch = AH / rows, w = Math.min(cw - 30, ch * 1.25 - 40); return { x: (i % cols) * cw + (cw - w) / 2, y: Math.floor(i / cols) * ch + 10, w }; }
+
+  // ---------- explorer: guided click-to-explore (cluster of pictures, or numbered points on one picture)
+  kinds.explorer = (p, v, api) => {
+    const sc = el('div', 'scene board kit'); v.append(sc); const pts = !!p.points, L = pts ? p.points : p.items, N = L.length; let seen = new Set(), cur = 0, done = false;
+    let area;
+    if (pts) { area = scene([{ img: p.img, x: p.pic.x, y: p.pic.y, w: p.pic.w }], 'pts'); const f = area.querySelector('.kp-item'); L.forEach((q, i) => { const b = el('button', 'kp-pt', `${i + 1}`); b.style.cssText = `left:${q.x * 100}%;top:${q.y * 100}%`; b.dataset.i = i; f.append(b); }); }
+    else { const c = p.centre, R = Math.min(AW, AH) / 2 - 70, cx = AW / 2, cy = AH / 2 - 6; const items = [{ img: c.img, x: cx - c.w / 2, y: cy - c.w * (c.h || 0.72) / 2, w: c.w }].concat(L.map((q, i) => { const a = -Math.PI / 2 + (i * 2 * Math.PI) / N, w = q.w || 150; return { img: q.img, label: q.label, x: cx + Math.cos(a) * (R + 40) - w / 2, y: cy + Math.sin(a) * R - w * (q.h || 0.7) / 2, w }; })); area = scene(items, 'cluster'); area.querySelector('.kp-item').classList.add('centre'); }
+    const info = el('div', 'kp-info', `<div class="kp-band"><span>${esc(p.title)}</span></div><div class="kp-body">${p.intro || 'Click on each highlighted picture to find out more.'}</div>`); sc.append(area, info); glossPop(sc, mod());
+    const nodes = pts ? [...area.querySelectorAll('.kp-pt')] : [...area.querySelectorAll('.kp-item')].slice(1);
+    const mark = () => nodes.forEach((n, i) => { n.classList.toggle('next', !done && i === cur); n.classList.toggle('seen', seen.has(i)); n.classList.toggle('fade', seen.size > 0 && i !== last && !(!done && i === cur)); });
+    let last = -1;
+    const open = (i) => { if (i !== cur && !seen.has(i)) { sfx.play('bad'); return; } sfx.play('click'); seen.add(i); last = i; const q = L[i]; info.querySelector('.kp-body').innerHTML = `${q.label ? `<b class="kp-h">${esc(q.label)}</b>` : ''}<div class="kp-text">${gloss(q.text, mod())}</div>`;
+      while (seen.has(cur) && cur < N) cur++; if (seen.size === N && !done) { done = true; api.record(true); api.unlock(); strip(sc, 'Click on Next to continue.', true); } else if (!done) strip(sc, 'Click on the next highlighted picture to see more.'); mark(); };
+    nodes.forEach((n, i) => { n.onclick = () => open(i); }); strip(sc, 'Click on the highlighted picture to begin.'); mark();
+    window.__kit = { kind: 'explorer', steps: N, open: (i) => open(i), get done() { return done; } };
+    return { gate: true };
+  };
+
+  // ---------- showme: the steps of a task as numbered callouts on the picture
+  kinds.showme = (p, v, api) => {
+    const sc = el('div', 'scene board kit'); v.append(sc); const S = p.steps, N = S.length; let k = 0;
+    const area = scene(p.pics, 'show'), call = el('div', 'kp-call'), head = el('div', 'kp-showhead', `<span class="kp-badge">Show me</span>${esc(p.title)}`); area.append(call); sc.append(head, area);
+    const draw = () => { const s = S[k]; light(area, s.on); ring(area, s.ring, s.tag); call.innerHTML = `<span class="n">Step ${k + 1} of ${N}</span>${s.t}`; call.className = 'kp-call on'; const at = s.at || [0.62, 0.7]; call.style.left = (at[0] * AW) + 'px'; call.style.top = (at[1] * AH) + 'px'; if (!fast()) sfx.play('click'); strip(sc, k < N - 1 ? 'Click on Next to see the next step.' : 'Click on Next to continue.', k === N - 1); };
+    draw(); window.__kit = { kind: 'showme', steps: N, get k() { return k; } };
+    return { advance: () => { if (k < N - 1) { k++; draw(); return true; } return false; }, back: () => { if (k > 0) { k--; draw(); return true; } return false; } };
+  };
+
+  // ---------- tryit: for each step click the right picture; Hint rings it
+  kinds.tryit = (p, v, api) => {
+    const sc = el('div', 'scene board kit'); v.append(sc); const S = p.steps, N = S.length; let k = 0, done = false, wrong = 0;
+    const area = scene(p.pics, 'try'), head = el('div', 'kp-showhead', `<span class="kp-badge try">Try it</span>${esc(p.title)}`), task = el('div', 'kp-task'), hint = el('button', 'kp-hint', 'Hint'); sc.append(head, area, task, hint);
+    const figs = [...area.querySelectorAll('.kp-item')];
+    const draw = () => { figs.forEach((f) => f.classList.remove('hinted', 'ok', 'bad')); if (done) return; task.innerHTML = `<span class="n">Step ${k + 1} of ${N}</span>${S[k].q}`; strip(sc, 'Click on the right picture.'); };
+    const pick = (i) => { if (done) return; const s = S[k]; if (i === s.ans) { sfx.play('cheer'); figs[i].classList.remove('hinted'); figs[i].classList.add('ok'); task.innerHTML = `<span class="n">Step ${k + 1} of ${N}</span><b class="good">Correct!</b> ${s.why || ''}`; api.record(wrong === 0); wrong = 0;
+        setTimeout(() => { k++; if (k >= N) { done = true; task.innerHTML = `<b class="good">Well done!</b> ${p.done || 'You did every step in the right order.'}`; strip(sc, 'Click on Next to continue.', true); api.unlock(); } else draw(); }, fast() ? 20 : 1400); }
+      else { sfx.play('bad'); wrong++; figs[i].classList.add('bad'); setTimeout(() => figs[i].classList.remove('bad'), 700); if (wrong >= 2) figs[s.ans].classList.add('hinted'); } };
+    figs.forEach((f, i) => { f.onclick = () => pick(i); }); hint.onclick = () => { if (done) return; sfx.play('click'); figs[S[k].ans].classList.add('hinted'); };
+    draw(); window.__kit = { kind: 'tryit', steps: N, play: () => pick(S[k].ans), get done() { return done; } };
+    return { gate: true };
+  };
+
+  // ---------- compare: side A, side B, then the key difference
+  kinds.compare = (p, v, api) => {
+    const sc = el('div', 'scene board kit'); v.append(sc); let k = 0; const N = p.summary ? 3 : 2;
+    const side = (s, c) => `<div class="kp-side ${c}"><div class="kp-band"><span>${esc(s.title)}</span></div><div class="kp-sidepics">${s.pics.map((x) => `<figure><img src="${ART.cut(x.img)}" alt=""><figcaption>${esc(x.label || '')}</figcaption></figure>`).join('')}</div><ul>${s.points.map((t) => `<li>${gloss(t, mod())}</li>`).join('')}</ul></div>`;
+    sc.innerHTML = `<div class="kp-cmphead">${esc(p.title)}</div><div class="kp-cmp">${side(p.a, 'a')}${side(p.b, 'b')}</div>${p.summary ? `<div class="kp-sum">${p.summary}</div>` : ''}`; glossPop(sc, mod());
+    const A = sc.querySelector('.kp-side.a'), B = sc.querySelector('.kp-side.b'), U = sc.querySelector('.kp-sum');
+    const draw = () => { A.classList.toggle('on', k >= 0); B.classList.toggle('on', k >= 1); U && U.classList.toggle('on', k >= 2); if (!fast()) sfx.play('click'); strip(sc, 'Click on Next to continue.', k === N - 1); };
+    draw(); window.__kit = { kind: 'compare', steps: N, get k() { return k; } };
+    return { advance: () => { if (k < N - 1) { k++; draw(); return true; } return false; }, back: () => { if (k > 0) { k--; draw(); return true; } return false; } };
+  };
+
+  // ---------- opener: "What's happening now?" The guide stands in a sketch-burst scene with a speech bubble; one line per Next
+  const burst = (w, h) => { const pts = [], n = 34; for (let i = 0; i < n; i++) { const a = (i / n) * Math.PI * 2, r = i % 2 ? 0.86 : 1 - ((i * 37) % 7) / 60; pts.push(`${(w / 2 + Math.cos(a) * r * w / 2).toFixed(1)},${(h / 2 + Math.sin(a) * r * h / 2).toFixed(1)}`); } return `<svg class="kp-burst" viewBox="0 0 ${w} ${h}" width="${w}" height="${h}"><polygon points="${pts.join(' ')}" fill="#dcdce4"/><ellipse cx="${w / 2}" cy="${h * 0.86}" rx="${w * 0.42}" ry="${h * 0.1}" fill="#c9c9d4"/></svg>`; };
+  kinds.opener = (p, v, api) => {
+    const sc = el('div', 'scene board kit opener'); v.append(sc); const B = p.beats, N = B.length; let k = 0;
+    sc.innerHTML = `<div class="kp-cmphead">${esc(p.title || "What's happening now?")}</div><div class="kp-scene">${burst(700, 420)}<div class="kp-props"></div><img class="kp-guide" src="${ART.has(p.guide) ? ART.char(p.guide, 'wave') : ART.cut(p.guide)}" alt="" draggable="false"></div><div class="kp-bub"><span></span></div>`;
+    const props = sc.querySelector('.kp-props'), bub = sc.querySelector('.kp-bub');
+    const draw = () => { const b = B[k]; bub.querySelector('span').innerHTML = b.say; bub.classList.remove('on'); void bub.offsetWidth; bub.classList.add('on');
+      const pics = b.pics || []; props.innerHTML = pics.map((x, i) => `<figure style="--i:${i}"><img src="${ART.cut(x.img)}" alt=""><figcaption>${esc(x.label || '')}</figcaption></figure>`).join(''); if (!fast()) sfx.play('click'); strip(sc, 'Click on Next to continue.', k === N - 1); };
+    draw(); window.__kit = { kind: 'opener', steps: N, get k() { return k; } };
+    return { advance: () => { if (k < N - 1) { k++; draw(); return true; } return false; }, back: () => { if (k > 0) { k--; draw(); return true; } return false; } };
+  };
+
+  // ---------- activity: Your Activity Zone
+  kinds.activity = (p, v, api) => {
+    const sc = el('div', 'scene board kit'); v.append(sc); let ticked = 0; const N = p.tasks.length;
+    sc.innerHTML = `<div class="kp-act"><div class="kp-band"><span>Your Activity Zone</span></div><div class="kp-body"><h3>${esc(p.title)}</h3><p>${p.intro}</p><ol>${p.tasks.map((t, i) => `<li><label><input type="checkbox" data-i="${i}"><span>${t}</span></label></li>`).join('')}</ol>${p.safety ? `<div class="kp-safe"><b>Safety:</b> ${p.safety}</div>` : ''}</div></div>
+      <div class="kp-mats"><div class="kp-mh">You will need</div>${p.materials.map((m) => `<figure><img src="${ART.cut(m.img)}" alt=""><figcaption>${esc(m.label)}</figcaption></figure>`).join('')}</div>`;
+    sc.querySelectorAll('input').forEach((c) => c.onchange = () => { sfx.play('click'); ticked = sc.querySelectorAll('input:checked').length; if (ticked === N) { api.record(true); api.unlock(); strip(sc, 'Click on Next to continue.', true); } else strip(sc, `Tick each step when you have done it (${ticked} of ${N}).`); });
+    strip(sc, `Tick each step when you have done it (0 of ${N}).`); window.__kit = { kind: 'activity', tickAll: () => sc.querySelectorAll('input:not(:checked)').forEach((c) => c.click()) };
+    return { gate: true };
+  };
+})();

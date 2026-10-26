@@ -156,13 +156,15 @@ def rv_exam(quiz):
     qs = quiz.get('questions', []) if quiz else []; out, kinds = [], set()
     for q in qs:
         t = q.get('type', 'mcq')
+        if t == 'image' or q.get('image') or re.search(r'\b(picture|image|diagram|shown|pictured|photograph|below|above|this (label|substance|drawing|sketch|symbol|sign|item|tool))\b', q.get('q', ''), re.I): continue   # these need the picture, which a text sheet cannot show
         if t in kinds and len(out) < 2: continue
         if t == 'tf': out.append({'q': 'True or false? <i>%s</i> (1 mark)' % q['q'].rstrip('.'), 'a': ('True.' if q['answer'] else 'False.') + (' ' + (q.get('right') if q['answer'] else q.get('wrong') or '') if (q.get('right') if q['answer'] else q.get('wrong')) else '')})
         elif t == 'fill': out.append({'q': 'Complete the sentence: <i>%s</i> (%d marks)' % (re.sub(r'\{\d+\}', '______', q['text']), len(q['answers'])), 'a': re.sub(r'\{(\d+)\}', lambda mm: '<b>%s</b>' % q['answers'][int(mm.group(1)) - 1], q['text'])})
         elif 'options' in q:
             ok = [o.get('text') or o.get('label') for o in q['options'] if o.get('correct')]
             if not ok or None in ok: continue
-            out.append({'q': '%s (%d mark%s)' % (q['q'], len(ok), '' if len(ok) == 1 else 's'), 'a': '; '.join(ok) + '.'})
+            opts = [o.get('text') or o.get('label') for o in q['options']]
+            out.append({'q': '%s (%d mark%s)<div class="rv-opts">%s</div>' % (q['q'], len(ok), '' if len(ok) == 1 else 's', ' &nbsp;|&nbsp; '.join('<b>%s.</b> %s' % ('ABCDEF'[i], t) for i, t in enumerate(opts))), 'a': '; '.join(ok) + '.'})
         kinds.add(t)
         if len(out) >= 3: break
     return out

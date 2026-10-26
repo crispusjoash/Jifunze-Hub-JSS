@@ -1,0 +1,71 @@
+[
+ {
+  "eval": "window.ictlFast=true; window.W=ms=>new Promise(r=>setTimeout(r,ms)); window.Q=s=>[...document.querySelectorAll(s)]; (async()=>{ ictl.courseMenu(); await W(600); Q('.node:not(.locked)')[4].click(); await W(700); Q('.node:not(.locked)')[0].click(); for(let t=0;t<50&&!ictl.ctx.mod;t++) await W(100); })(); 'ok'",
+  "wait": 3500
+ },
+ {
+  "eval": "(()=>{ const m=ictl.ctx.mod, t=m.topics[0], it=t.items.find(x=>x.id==='pr'); ictl.runItem(m,t,{...it,id:'x',pages:[it.pages[0]]}); return 1 })()",
+  "wait": 900,
+  "shot": "km40_t1p00_match"
+ },
+ {
+  "eval": "(()=>{ const m=ictl.ctx.mod, t=m.topics[0], it=t.items.find(x=>x.id==='pr'); ictl.runItem(m,t,{...it,id:'x',pages:[it.pages[1]]}); return 1 })()",
+  "wait": 900,
+  "shot": "km40_t1p01_activity"
+ },
+ {
+  "eval": "(()=>{ const m=ictl.ctx.mod, t=m.topics[1], it=t.items.find(x=>x.id==='pr'); ictl.runItem(m,t,{...it,id:'x',pages:[it.pages[0]]}); return 1 })()",
+  "wait": 900,
+  "shot": "km40_t2p00_sort"
+ },
+ {
+  "eval": "(()=>{ const m=ictl.ctx.mod, t=m.topics[1], it=t.items.find(x=>x.id==='pr'); ictl.runItem(m,t,{...it,id:'x',pages:[it.pages[1]]}); return 1 })()",
+  "wait": 900,
+  "shot": "km40_t2p01_sort"
+ },
+ {
+  "eval": "(()=>{ const m=ictl.ctx.mod, t=m.topics[1], it=t.items.find(x=>x.id==='pr'); ictl.runItem(m,t,{...it,id:'x',pages:[it.pages[2]]}); return 1 })()",
+  "wait": 900,
+  "shot": "km40_t2p02_activity"
+ },
+ {
+  "eval": "(()=>{ const m=ictl.ctx.mod, t=m.topics[2], it=t.items.find(x=>x.id==='pr'); ictl.runItem(m,t,{...it,id:'x',pages:[it.pages[0]]}); return 1 })()",
+  "wait": 900,
+  "shot": "km40_t3p00_match"
+ },
+ {
+  "eval": "(()=>{ const m=ictl.ctx.mod, t=m.topics[2], it=t.items.find(x=>x.id==='pr'); ictl.runItem(m,t,{...it,id:'x',pages:[it.pages[1]]}); return 1 })()",
+  "wait": 900,
+  "shot": "km40_t3p01_scenario"
+ },
+ {
+  "eval": "(()=>{ const m=ictl.ctx.mod, t=m.topics[2], it=t.items.find(x=>x.id==='pr'); ictl.runItem(m,t,{...it,id:'x',pages:[it.pages[2]]}); return 1 })()",
+  "wait": 900,
+  "shot": "km40_t3p02_scenario"
+ },
+ {
+  "eval": "(()=>{ const m=ictl.ctx.mod, t=m.topics[2], it=t.items.find(x=>x.id==='pr'); ictl.runItem(m,t,{...it,id:'x',pages:[it.pages[3]]}); return 1 })()",
+  "wait": 900,
+  "shot": "km40_t3p03_activity"
+ },
+ {
+  "eval": "(()=>{ const m=ictl.ctx.mod, t=m.topics[3], it=t.items.find(x=>x.id==='pr'); ictl.runItem(m,t,{...it,id:'x',pages:[it.pages[0]]}); return 1 })()",
+  "wait": 900,
+  "shot": "km40_t4p00_sort"
+ },
+ {
+  "eval": "(()=>{ const m=ictl.ctx.mod, t=m.topics[3], it=t.items.find(x=>x.id==='pr'); ictl.runItem(m,t,{...it,id:'x',pages:[it.pages[1]]}); return 1 })()",
+  "wait": 900,
+  "shot": "km40_t4p01_scenario"
+ },
+ {
+  "eval": "(()=>{ const m=ictl.ctx.mod, t=m.topics[3], it=t.items.find(x=>x.id==='pr'); ictl.runItem(m,t,{...it,id:'x',pages:[it.pages[2]]}); return 1 })()",
+  "wait": 900,
+  "shot": "km40_t4p02_scenario"
+ },
+ {
+  "eval": "(()=>{ const m=ictl.ctx.mod, t=m.topics[3], it=t.items.find(x=>x.id==='pr'); ictl.runItem(m,t,{...it,id:'x',pages:[it.pages[3]]}); return 1 })()",
+  "wait": 900,
+  "shot": "km40_t4p03_activity"
+ }
+]

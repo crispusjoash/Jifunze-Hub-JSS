@@ -6,3 +6,4 @@ python scripts/pilot-42.py && python scripts/pilot-fusion.py && python scripts/f
 python scripts/audit-g9.py | tail -2
 python scripts/photoparts.py
 python scripts/kit41.py
+python scripts/kitmod.py

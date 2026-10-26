@@ -68,96 +68,228 @@
       "title": "Identify waste materials found in the environment",
       "items": [
         {
-          "id": "n1",
+          "id": "nt",
           "type": "lesson",
-          "title": "Notes and examples",
+          "title": "Notes",
           "pages": [
             {
-              "type": "notes",
-              "bg": "bright-6",
-              "char": "zuri",
-              "pose": "wave",
+              "type": "npad",
               "title": "What is waste?",
-              "bullets": [
-                "Waste is anything we <b>throw away</b> because we no longer need it",
-                "It comes from <b>homes, schools, markets, farms, workshops and building sites</b>",
-                "Some waste is <b>harmless</b>; some is <b>hazardous</b> and can hurt people, animals or the environment",
-                "Waste is sorted by <b>what it is made of</b>"
-              ],
-              "bg0": "recycling-yard"
-            },
-            {
-              "type": "notes",
-              "bg": "bright-1",
-              "char": "zuri",
-              "pose": "point",
-              "title": "Types of waste material",
-              "bullets": [
-                "<b>Plastic:</b> bottles, bags, containers",
-                "<b>Glass:</b> bottles, jars, broken glass",
-                "<b>Metal:</b> tins, scrap, wire",
-                "<b>Wood waste:</b> off-cuts and sawdust",
-                "<b>Electronic waste (e-waste):</b> old phones, batteries, computers",
-                "<b>Construction waste:</b> bricks, rubble, broken tiles, empty cement bags",
-                "<b>Organic waste:</b> food and plant waste, and <b>paper</b> waste"
-              ],
-              "bg0": "recycling-yard"
-            },
-            {
-              "type": "cards",
-              "bg": "bright-4",
-              "char": "zuri",
-              "title": "Meet the waste",
-              "cards": [
+              "pics": [
                 {
-                  "front": "Plastic",
-                  "back": "Bottles and bags. Plastic takes a very long time to break down.",
-                  "icon": "plasticBottle"
+                  "img": "plank",
+                  "label": "Wood waste",
+                  "x": 23,
+                  "y": 11,
+                  "w": 168
                 },
                 {
-                  "front": "Glass",
-                  "back": "Bottles and jars. Broken glass is sharp and dangerous.",
-                  "icon": "glassBottle"
+                  "img": "icon:eWaste",
+                  "label": "E-waste",
+                  "x": 226,
+                  "y": 22,
+                  "w": 187
                 },
                 {
-                  "front": "Metal",
-                  "back": "Tins and scrap. Metal can be sold or recycled.",
-                  "icon": "tinCan"
+                  "img": "icon:rubble",
+                  "label": "Construction waste",
+                  "x": 440,
+                  "y": 40,
+                  "w": 187
                 },
                 {
-                  "front": "Wood waste",
-                  "back": "Off-cuts and sawdust from workshops. Can be reused or used as fuel.",
-                  "icon": "woodScraps"
+                  "img": "icon:foodWaste",
+                  "label": "Food waste",
+                  "x": 13,
+                  "y": 248,
+                  "w": 187
                 },
                 {
-                  "front": "E-waste",
-                  "back": "Old phones, batteries and computers. They contain harmful substances.",
-                  "icon": "eWaste"
-                },
-                {
-                  "front": "Construction waste",
-                  "back": "Rubble, bricks and cement sacks from building sites.",
-                  "icon": "rubble"
-                },
-                {
-                  "front": "Food waste",
-                  "back": "Peelings and leftovers. Good for making compost.",
-                  "icon": "foodWaste"
-                },
-                {
-                  "front": "Paper",
-                  "back": "Newspapers and cardboard. Can be recycled if dry and clean.",
-                  "icon": "paperWaste"
+                  "img": "icon:plasticBottle",
+                  "label": "Plastic",
+                  "x": 226,
+                  "y": 260,
+                  "w": 187
                 }
               ],
-              "bg0": "recycling-yard"
+              "steps": [
+                {
+                  "t": "<p>Waste is anything we <b>throw away</b> because we no longer need it</p><p>It comes from <b>homes, schools, markets, farms, workshops and building sites</b></p>",
+                  "on": [
+                    0,
+                    1,
+                    2,
+                    3
+                  ]
+                },
+                {
+                  "t": "<p>Some waste is <b>harmless</b>; some is <b>hazardous</b> and can hurt people, animals or the environment</p><p>Waste is sorted by <b>what it is made of</b></p>",
+                  "on": [
+                    0,
+                    1,
+                    2,
+                    3
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "npad",
+              "title": "Types of waste material",
+              "pics": [
+                {
+                  "img": "icon:plasticBottle",
+                  "label": "Plastic",
+                  "x": 13,
+                  "y": 34,
+                  "w": 187
+                },
+                {
+                  "img": "icon:glassBottle",
+                  "label": "Glass",
+                  "x": 253,
+                  "y": 11,
+                  "w": 134
+                },
+                {
+                  "img": "icon:tinCan",
+                  "label": "Metal",
+                  "x": 441,
+                  "y": 11,
+                  "w": 184
+                },
+                {
+                  "img": "plank",
+                  "label": "Wood waste",
+                  "x": 23,
+                  "y": 237,
+                  "w": 168
+                },
+                {
+                  "img": "icon:eWaste",
+                  "label": "E-waste",
+                  "x": 226,
+                  "y": 248,
+                  "w": 187
+                }
+              ],
+              "steps": [
+                {
+                  "t": "<p><b>Plastic:</b> bottles, bags, containers</p><p><b>Glass:</b> bottles, jars, broken glass</p>",
+                  "on": [
+                    0,
+                    1
+                  ]
+                },
+                {
+                  "t": "<p><b>Metal:</b> tins, scrap, wire</p><p><b>Wood waste:</b> off-cuts and sawdust</p>",
+                  "on": [
+                    2,
+                    3,
+                    4
+                  ]
+                },
+                {
+                  "t": "<p><b>Electronic waste (e-waste):</b> old phones, batteries, computers</p><p><b>Construction waste:</b> bricks, rubble, broken tiles, empty cement bags</p>",
+                  "on": [
+                    3,
+                    4
+                  ]
+                },
+                {
+                  "t": "<p><b>Organic waste:</b> food and plant waste, and <b>paper</b> waste</p>",
+                  "on": [
+                    3,
+                    4
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "reveal",
+              "title": "Meet the waste (1 of 2)",
+              "guide": "zuri",
+              "points": [
+                {
+                  "t": "<b>Plastic</b>: Bottles and bags. Plastic takes a very long time to break down.",
+                  "img": "icon:plasticBottle",
+                  "label": "Plastic"
+                },
+                {
+                  "t": "<b>Glass</b>: Bottles and jars. Broken glass is sharp and dangerous.",
+                  "img": "icon:glassBottle",
+                  "label": "Glass"
+                },
+                {
+                  "t": "<b>Metal</b>: Tins and scrap. Metal can be sold or recycled.",
+                  "img": "icon:tinCan",
+                  "label": "Metal"
+                },
+                {
+                  "t": "<b>Wood waste</b>: Off-cuts and sawdust from workshops. Can be reused or used as fuel.",
+                  "img": "plank",
+                  "label": "Wood waste"
+                },
+                {
+                  "t": "<b>E-waste</b>: Old phones, batteries and computers. They contain harmful substances.",
+                  "img": "icon:eWaste",
+                  "label": "E-waste"
+                }
+              ]
+            },
+            {
+              "type": "reveal",
+              "title": "Meet the waste (2 of 2)",
+              "guide": "zuri",
+              "points": [
+                {
+                  "t": "<b>Construction waste</b>: Rubble, bricks and cement sacks from building sites.",
+                  "img": "icon:rubble",
+                  "label": "Construction waste"
+                },
+                {
+                  "t": "<b>Food waste</b>: Peelings and leftovers. Good for making compost.",
+                  "img": "icon:foodWaste",
+                  "label": "Food waste"
+                },
+                {
+                  "t": "<b>Paper</b>: Newspapers and cardboard. Can be recycled if dry and clean.",
+                  "img": "icon:paperWaste",
+                  "label": "Paper"
+                }
+              ]
+            },
+            {
+              "type": "explorer",
+              "title": "Waste dumped near homes",
+              "intro": "Click on each highlighted number to find out more.",
+              "img": "pic:p-trash",
+              "pic": {
+                "x": 47,
+                "y": 21,
+                "w": 547
+              },
+              "points": [
+                {
+                  "x": 0.45,
+                  "y": 0.8,
+                  "label": "Waste heap",
+                  "text": "Mixed waste dumped on open ground. It attracts flies and rats."
+                },
+                {
+                  "x": 0.3,
+                  "y": 0.45,
+                  "label": "Houses nearby",
+                  "text": "People live right beside the waste, which risks disease and fire."
+                }
+              ]
             }
           ]
         },
         {
-          "id": "n2",
+          "id": "pr",
           "type": "lesson",
-          "title": "Find the waste in the compound",
+          "title": "Practice",
           "pages": [
             {
               "type": "hotspot",
@@ -202,14 +334,7 @@
                   "nr": 0.0748
                 }
               ]
-            }
-          ]
-        },
-        {
-          "id": "n3",
-          "type": "lesson",
-          "title": "Match the waste",
-          "pages": [
+            },
             {
               "type": "match",
               "bg": "bright-7",
@@ -242,37 +367,129 @@
                 ]
               ],
               "bg0": "recycling-yard"
+            },
+            {
+              "type": "activity",
+              "title": "Waste audit",
+              "intro": "Find out what waste your school produces.",
+              "tasks": [
+                "Look at the bins and the compound with your teacher.",
+                "List five kinds of waste you find.",
+                "Group them as plastic, glass, metal, paper, food or other."
+              ],
+              "materials": [
+                {
+                  "img": "icon:plasticBottle",
+                  "label": "plastic"
+                },
+                {
+                  "img": "icon:glassBottle",
+                  "label": "glass"
+                },
+                {
+                  "img": "icon:tinCan",
+                  "label": "metal"
+                },
+                {
+                  "img": "icon:paperWaste",
+                  "label": "paper"
+                }
+              ],
+              "guide": "zuri",
+              "safety": "Do not touch waste with bare hands."
             }
           ]
         },
         {
-          "id": "ph_1",
+          "id": "rv",
           "type": "lesson",
-          "title": "Waste in the locality",
+          "title": "Revision notes",
           "pages": [
             {
-              "type": "explore",
-              "bg": "waste-compound",
-              "title": "Waste dumped near homes",
-              "img": {
-                "kind": "pic",
-                "key": "p-trash"
-              },
-              "parts": [
+              "type": "revnotes",
+              "auto": true,
+              "title": "Identify waste materials found in the environment",
+              "outcome": "Identify waste materials found in the environment (KICD outcome a). Key inquiry question: <i>How are waste materials handled in the locality?</i>",
+              "sections": [
                 {
-                  "label": "Waste heap",
-                  "text": "Mixed waste dumped on open ground. It attracts flies and rats.",
-                  "x": 0.45,
-                  "y": 0.8
+                  "t": "def",
+                  "h": "What is waste?",
+                  "p": "Waste is anything we <b>throw away</b> because we no longer need it It comes from <b>homes, schools, markets, farms, workshops and building sites</b>"
                 },
                 {
-                  "label": "Houses nearby",
-                  "text": "People live right beside the waste, which risks disease and fire.",
-                  "x": 0.3,
-                  "y": 0.45
+                  "t": "list",
+                  "h": "More key points",
+                  "items": [
+                    "Some waste is <b>harmless</b>; some is <b>hazardous</b> and can hurt people, animals or the environment",
+                    "Waste is sorted by <b>what it is made of</b>"
+                  ]
+                },
+                {
+                  "t": "list",
+                  "h": "Types of waste material",
+                  "items": [
+                    "<b>Plastic:</b> bottles, bags, containers",
+                    "<b>Glass:</b> bottles, jars, broken glass",
+                    "<b>Metal:</b> tins, scrap, wire",
+                    "<b>Wood waste:</b> off-cuts and sawdust",
+                    "<b>Electronic waste (e-waste):</b> old phones, batteries, computers",
+                    "<b>Construction waste:</b> bricks, rubble, broken tiles, empty cement bags",
+                    "<b>Organic waste:</b> food and plant waste, and <b>paper</b> waste"
+                  ]
+                },
+                {
+                  "t": "list",
+                  "h": "Meet the waste (1 of 2)",
+                  "items": [
+                    "<b>Plastic</b>: Bottles and bags. Plastic takes a very long time to break down.",
+                    "<b>Glass</b>: Bottles and jars. Broken glass is sharp and dangerous.",
+                    "<b>Metal</b>: Tins and scrap. Metal can be sold or recycled.",
+                    "<b>Wood waste</b>: Off-cuts and sawdust from workshops. Can be reused or used as fuel.",
+                    "<b>E-waste</b>: Old phones, batteries and computers. They contain harmful substances."
+                  ]
+                },
+                {
+                  "t": "list",
+                  "h": "Meet the waste (2 of 2)",
+                  "items": [
+                    "<b>Construction waste</b>: Rubble, bricks and cement sacks from building sites.",
+                    "<b>Food waste</b>: Peelings and leftovers. Good for making compost.",
+                    "<b>Paper</b>: Newspapers and cardboard. Can be recycled if dry and clean."
+                  ]
+                },
+                {
+                  "t": "table",
+                  "h": "Waste dumped near homes",
+                  "cols": [
+                    "Part",
+                    "What to know"
+                  ],
+                  "rows": [
+                    [
+                      "<b>Waste heap</b>",
+                      "Mixed waste dumped on open ground. It attracts flies and rats."
+                    ],
+                    [
+                      "<b>Houses nearby</b>",
+                      "People live right beside the waste, which risks disease and fire."
+                    ]
+                  ]
                 }
               ],
-              "credit": "Photo: Wikimedia Commons, CC BY 2.0"
+              "exam": [
+                {
+                  "q": "Which are types of waste found in the environment? (4 marks)",
+                  "a": "Plastic; Glass; Metal; Electronic waste."
+                },
+                {
+                  "q": "Which picture shows plastic waste? (1 mark)",
+                  "a": "A."
+                },
+                {
+                  "q": "True or false? <i>Old phones and batteries are electronic waste</i> (1 mark)",
+                  "a": "True."
+                }
+              ]
             }
           ]
         },
@@ -383,50 +600,73 @@
       "title": "Describe ways of handling waste materials safely in the environment",
       "items": [
         {
-          "id": "n1",
+          "id": "nt",
           "type": "lesson",
-          "title": "Notes and examples",
+          "title": "Notes",
           "pages": [
             {
-              "type": "notes",
-              "bg": "bright-5",
-              "char": "zuri",
-              "pose": "point",
+              "type": "npad",
               "title": "Dangers of waste",
-              "bullets": [
-                "<b>Broken glass</b> and sharp metal cut the skin",
-                "<b>E-waste</b> contains harmful metals that poison soil and water",
-                "<b>Burning plastic</b> and e-waste gives off poisonous smoke",
-                "<b>Sawdust and dry waste</b> catch fire easily",
-                "<b>Rubble and dust</b> can hurt eyes and lungs",
-                "<b>Rotting waste</b> attracts flies, rats and diseases"
+              "pics": [
+                {
+                  "img": "char:zuri:point",
+                  "label": "",
+                  "x": 232,
+                  "y": 11,
+                  "w": 175
+                }
               ],
-              "bg0": "recycling-yard"
+              "steps": [
+                {
+                  "t": "<p><b>Broken glass</b> and sharp metal cut the skin</p><p><b>E-waste</b> contains harmful metals that poison soil and water</p>"
+                },
+                {
+                  "t": "<p><b>Burning plastic</b> and e-waste gives off poisonous smoke</p><p><b>Sawdust and dry waste</b> catch fire easily</p>"
+                },
+                {
+                  "t": "<p><b>Rubble and dust</b> can hurt eyes and lungs</p><p><b>Rotting waste</b> attracts flies, rats and diseases</p>"
+                }
+              ],
+              "poses": [
+                "point",
+                "think",
+                "wave",
+                "point"
+              ]
             },
             {
-              "type": "notes",
-              "bg": "bright-0",
-              "char": "zuri",
-              "pose": "point",
+              "type": "npad",
               "title": "Handling waste safely",
-              "bullets": [
-                "<b>Wear protection:</b> gloves, closed shoes and a mask",
-                "<b>Pick up glass and sharp items</b> with a shovel or tongs, never bare hands",
-                "<b>Sort waste</b> at the source into separate containers",
-                "<b>Keep waste covered</b> and away from drains and children",
-                "<b>Never burn</b> plastic, e-waste, tyres or chemicals",
-                "<b>Wash your hands</b> after handling waste",
-                "Tell an <b>adult</b> about dangerous items"
+              "pics": [
+                {
+                  "img": "char:zuri:point",
+                  "label": "",
+                  "x": 232,
+                  "y": 11,
+                  "w": 175
+                }
               ],
-              "bg0": "recycling-yard"
-            }
-          ]
-        },
-        {
-          "id": "n2",
-          "type": "lesson",
-          "title": "Ways of handling waste",
-          "pages": [
+              "steps": [
+                {
+                  "t": "<p><b>Wear protection:</b> gloves, closed shoes and a mask</p><p><b>Pick up glass and sharp items</b> with a shovel or tongs, never bare hands</p>"
+                },
+                {
+                  "t": "<p><b>Sort waste</b> at the source into separate containers</p><p><b>Keep waste covered</b> and away from drains and children</p>"
+                },
+                {
+                  "t": "<p><b>Never burn</b> plastic, e-waste, tyres or chemicals</p><p><b>Wash your hands</b> after handling waste</p>"
+                },
+                {
+                  "t": "<p>Tell an <b>adult</b> about dangerous items</p>"
+                }
+              ],
+              "poses": [
+                "point",
+                "think",
+                "wave",
+                "point"
+              ]
+            },
             {
               "type": "explore",
               "bg": "bright-3",
@@ -488,9 +728,9 @@
           ]
         },
         {
-          "id": "n3",
+          "id": "pr",
           "type": "lesson",
-          "title": "Safe or unsafe?",
+          "title": "Practice",
           "pages": [
             {
               "type": "sort",
@@ -542,14 +782,7 @@
                 }
               ],
               "bg0": "recycling-yard"
-            }
-          ]
-        },
-        {
-          "id": "n4",
-          "type": "lesson",
-          "title": "What would you do?",
-          "pages": [
+            },
             {
               "type": "scenario",
               "bg": "bright-1",
@@ -599,6 +832,89 @@
                 }
               ],
               "bg0": "recycling-yard"
+            },
+            {
+              "type": "activity",
+              "title": "Safe handling",
+              "intro": "Plan how to handle waste safely.",
+              "tasks": [
+                "List the protective clothing needed.",
+                "Write what to do with broken glass.",
+                "Write how to wash your hands after handling waste."
+              ],
+              "materials": [
+                {
+                  "img": "icon:glassBottle",
+                  "label": "glass"
+                },
+                {
+                  "img": "icon:tinCan",
+                  "label": "cans"
+                },
+                {
+                  "img": "icon:eWaste",
+                  "label": "e-waste"
+                }
+              ],
+              "guide": "zuri",
+              "safety": "Plan only; let an adult handle sharp waste."
+            }
+          ]
+        },
+        {
+          "id": "rv",
+          "type": "lesson",
+          "title": "Revision notes",
+          "pages": [
+            {
+              "type": "revnotes",
+              "auto": true,
+              "title": "Describe ways of handling waste materials safely in the environment",
+              "outcome": "Describe ways of handling waste materials safely in the environment (KICD outcome b). Key inquiry question: <i>How are waste materials handled in the locality?</i>",
+              "sections": [
+                {
+                  "t": "def",
+                  "h": "Dangers of waste",
+                  "p": "<b>Broken glass</b> and sharp metal cut the skin <b>E-waste</b> contains harmful metals that poison soil and water"
+                },
+                {
+                  "t": "list",
+                  "h": "More key points",
+                  "items": [
+                    "<b>Burning plastic</b> and e-waste gives off poisonous smoke",
+                    "<b>Sawdust and dry waste</b> catch fire easily",
+                    "<b>Rubble and dust</b> can hurt eyes and lungs",
+                    "<b>Rotting waste</b> attracts flies, rats and diseases"
+                  ]
+                },
+                {
+                  "t": "list",
+                  "h": "Handling waste safely",
+                  "items": [
+                    "<b>Wear protection:</b> gloves, closed shoes and a mask",
+                    "<b>Pick up glass and sharp items</b> with a shovel or tongs, never bare hands",
+                    "<b>Sort waste</b> at the source into separate containers",
+                    "<b>Keep waste covered</b> and away from drains and children",
+                    "<b>Never burn</b> plastic, e-waste, tyres or chemicals",
+                    "<b>Wash your hands</b> after handling waste",
+                    "Tell an <b>adult</b> about dangerous items"
+                  ]
+                }
+              ],
+              "exam": [
+                {
+                  "q": "Which are safe ways of handling waste? (3 marks)",
+                  "a": "Wear gloves; Use a shovel for broken glass; Wash your hands afterwards."
+                },
+                {
+                  "q": "True or false? <i>You should never burn plastic or e-waste</i> (1 mark)",
+                  "a": "True."
+                },
+                {
+                  "q": "True or false? <i>Broken glass should be picked up with bare hands</i> (1 mark)",
+                  "a": "False."
+                }
+              ]
             }
           ]
         },
@@ -709,46 +1025,269 @@
       "title": "Dispose waste materials using appropriate methods",
       "items": [
         {
-          "id": "n1",
+          "id": "nt",
           "type": "lesson",
-          "title": "Notes and examples",
+          "title": "Notes",
           "pages": [
             {
-              "type": "notes",
-              "bg": "bright-7",
-              "char": "zuri",
-              "pose": "point",
+              "type": "npad",
               "title": "Reduce, reuse and recycle",
-              "bullets": [
-                "<b>Reduce:</b> buy less, avoid single-use plastics, carry a reusable bag",
-                "<b>Reuse:</b> refill bottles, store food in jars, make toys and tools from off-cuts and tins",
-                "<b>Recycle:</b> take paper, glass, metal and plastics to collection points or scrap dealers",
-                "Recycling saves <b>raw materials, energy and money</b> and creates <b>jobs</b>"
+              "pics": [
+                {
+                  "img": "pic:p-bins",
+                  "label": "Sorting bins",
+                  "x": 13,
+                  "y": 147,
+                  "w": 187
+                },
+                {
+                  "img": "pic:p-compost",
+                  "label": "A compost pile",
+                  "x": 226,
+                  "y": 147,
+                  "w": 187
+                },
+                {
+                  "img": "pic:p-compost4",
+                  "label": "Compost bins",
+                  "x": 440,
+                  "y": 147,
+                  "w": 187
+                }
+              ],
+              "steps": [
+                {
+                  "t": "<p><b>Reduce:</b> buy less, avoid single-use plastics, carry a reusable bag</p><p><b>Reuse:</b> refill bottles, store food in jars, make toys and tools from off-cuts and tins</p>"
+                },
+                {
+                  "t": "<p><b>Recycle:</b> take paper, glass, metal and plastics to collection points or scrap dealers</p><p>Recycling saves <b>raw materials, energy and money</b> and creates <b>jobs</b></p>"
+                }
+              ]
+            },
+            {
+              "type": "npad",
+              "title": "Compost and burn",
+              "pics": [
+                {
+                  "img": "pic:p-bins",
+                  "label": "Sorting bins",
+                  "x": 13,
+                  "y": 147,
+                  "w": 187
+                },
+                {
+                  "img": "pic:p-compost",
+                  "label": "A compost pile",
+                  "x": 226,
+                  "y": 147,
+                  "w": 187
+                },
+                {
+                  "img": "pic:p-compost4",
+                  "label": "Compost bins",
+                  "x": 440,
+                  "y": 147,
+                  "w": 187
+                }
+              ],
+              "steps": [
+                {
+                  "t": "<p><b>Compost:</b> put food and plant waste in a heap or pit with leaves; turn it and keep it damp</p><p>After some months it becomes <b>manure</b> for school and home gardens</p>",
+                  "on": [
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "t": "<p><b>Burn:</b> the last choice, only for <b>small amounts of dry paper or wood scraps</b></p><p>Burn in a <b>pit or incinerator</b> away from buildings, with an <b>adult</b> present and water nearby</p>"
+                },
+                {
+                  "t": "<p>Follow <b>local rules</b> about open burning</p><p>Never burn plastic, e-waste, tyres or chemicals</p>"
+                }
+              ]
+            },
+            {
+              "type": "explore",
+              "bg": "bright-3",
+              "title": "Handling waste at school",
+              "hint": "Click each play button. Colours differ from place to place, so follow the labels in your own school.",
+              "img": {
+                "kind": "scene",
+                "key": "recycling-yard"
+              },
+              "parts": [
+                {
+                  "label": "Blue bin: paper",
+                  "text": "Clean, dry paper and cardboard go here to be recycled.",
+                  "x": 0.317,
+                  "y": 0.55
+                },
+                {
+                  "label": "Green bin: glass",
+                  "text": "Glass bottles and jars. Reuse them first; recycle the rest. Wrap broken glass safely.",
+                  "x": 0.402,
+                  "y": 0.55
+                },
+                {
+                  "label": "Yellow bin: plastic",
+                  "text": "Plastic bottles and containers, ready to be reused or taken to a recycler.",
+                  "x": 0.484,
+                  "y": 0.55
+                },
+                {
+                  "label": "Brown bin: food waste",
+                  "text": "Food and plant waste, which can be composted.",
+                  "x": 0.565,
+                  "y": 0.55
+                },
+                {
+                  "label": "Grey bin: other waste",
+                  "text": "Waste that cannot be reused, recycled or composted. It is collected for proper disposal.",
+                  "x": 0.647,
+                  "y": 0.55
+                },
+                {
+                  "label": "Compost heap",
+                  "text": "Food scraps and leaves rot here into manure.",
+                  "x": 0.13,
+                  "y": 0.62
+                },
+                {
+                  "label": "Vegetable garden",
+                  "text": "Compost feeds the garden, so waste becomes useful again.",
+                  "x": 0.83,
+                  "y": 0.58
+                }
               ],
               "bg0": "recycling-yard"
             },
             {
-              "type": "notes",
-              "bg": "bright-2",
-              "char": "zuri",
-              "pose": "point",
-              "title": "Compost and burn",
-              "bullets": [
-                "<b>Compost:</b> put food and plant waste in a heap or pit with leaves; turn it and keep it damp",
-                "After some months it becomes <b>manure</b> for school and home gardens",
-                "<b>Burn:</b> the last choice, only for <b>small amounts of dry paper or wood scraps</b>",
-                "Burn in a <b>pit or incinerator</b> away from buildings, with an <b>adult</b> present and water nearby",
-                "Follow <b>local rules</b> about open burning",
-                "Never burn plastic, e-waste, tyres or chemicals"
+              "type": "npad",
+              "title": "Key inquiry question",
+              "pics": [
+                {
+                  "img": "pic:p-bins",
+                  "label": "Sorting bins",
+                  "x": 13,
+                  "y": 147,
+                  "w": 187
+                },
+                {
+                  "img": "pic:p-compost",
+                  "label": "A compost pile",
+                  "x": 226,
+                  "y": 147,
+                  "w": 187
+                },
+                {
+                  "img": "pic:p-compost4",
+                  "label": "Compost bins",
+                  "x": 440,
+                  "y": 147,
+                  "w": 187
+                }
               ],
-              "bg0": "recycling-yard"
+              "steps": [
+                {
+                  "t": "<p><b>How are waste materials handled in the locality?</b></p><p><b>Collection:</b> county or private collectors pick up waste from homes, markets and schools</p><p><b>Sorting at source:</b> separate bins for plastic, paper, glass, metal and organic waste</p>",
+                  "on": [
+                    0,
+                    2
+                  ]
+                },
+                {
+                  "t": "<p><b>Recycling and reuse:</b> scrap dealers and recyclers buy metal, plastic and paper; people reuse bottles and jars</p><p><b>Composting:</b> farmers, homes and schools turn plant waste into manure</p>",
+                  "on": [
+                    1,
+                    2
+                  ]
+                },
+                {
+                  "t": "<p><b>Safe burning:</b> only small amounts of dry waste, with care</p><p><b>Community clean-ups</b> keep drains, rivers and roads free of waste</p>"
+                }
+              ]
+            },
+            {
+              "type": "explorer",
+              "title": "Sorting bins",
+              "intro": "Click on each highlighted number to find out more.",
+              "img": "pic:p-bins",
+              "pic": {
+                "x": 47,
+                "y": 21,
+                "w": 547
+              },
+              "points": [
+                {
+                  "x": 0.2,
+                  "y": 0.65,
+                  "label": "Cans bin",
+                  "text": "Drink cans go in their own bin so they can be recycled."
+                },
+                {
+                  "x": 0.5,
+                  "y": 0.65,
+                  "label": "Bottles bin",
+                  "text": "Glass and plastic bottles are collected separately."
+                },
+                {
+                  "x": 0.8,
+                  "y": 0.65,
+                  "label": "Paper bin",
+                  "text": "Clean paper is kept dry and sent for recycling."
+                }
+              ]
+            },
+            {
+              "type": "explorer",
+              "title": "A compost pile",
+              "intro": "Click on each highlighted number to find out more.",
+              "img": "pic:p-compost",
+              "pic": {
+                "x": 47,
+                "y": 21,
+                "w": 547
+              },
+              "points": [
+                {
+                  "x": 0.5,
+                  "y": 0.5,
+                  "label": "Plant waste",
+                  "text": "Grass, leaves and kitchen peelings rot down into compost."
+                }
+              ]
+            },
+            {
+              "type": "explorer",
+              "title": "Compost bins",
+              "intro": "Click on each highlighted number to find out more.",
+              "img": "pic:p-compost4",
+              "pic": {
+                "x": 47,
+                "y": 21,
+                "w": 547
+              },
+              "points": [
+                {
+                  "x": 0.45,
+                  "y": 0.55,
+                  "label": "Compost bins",
+                  "text": "Bins with air holes keep the heap warm and let air in."
+                },
+                {
+                  "x": 0.8,
+                  "y": 0.65,
+                  "label": "Finished compost",
+                  "text": "Dark crumbly compost feeds the soil and the crops."
+                }
+              ]
             }
           ]
         },
         {
-          "id": "n2",
+          "id": "pr",
           "type": "lesson",
-          "title": "Choose the best method",
+          "title": "Practice",
           "pages": [
             {
               "type": "sort",
@@ -844,99 +1383,7 @@
                 ]
               ],
               "bg0": "recycling-yard"
-            }
-          ]
-        },
-        {
-          "id": "n3",
-          "type": "lesson",
-          "title": "The recycling corner",
-          "pages": [
-            {
-              "type": "explore",
-              "bg": "bright-3",
-              "title": "Handling waste at school",
-              "hint": "Click each play button. Colours differ from place to place, so follow the labels in your own school.",
-              "img": {
-                "kind": "scene",
-                "key": "recycling-yard"
-              },
-              "parts": [
-                {
-                  "label": "Blue bin: paper",
-                  "text": "Clean, dry paper and cardboard go here to be recycled.",
-                  "x": 0.317,
-                  "y": 0.55
-                },
-                {
-                  "label": "Green bin: glass",
-                  "text": "Glass bottles and jars. Reuse them first; recycle the rest. Wrap broken glass safely.",
-                  "x": 0.402,
-                  "y": 0.55
-                },
-                {
-                  "label": "Yellow bin: plastic",
-                  "text": "Plastic bottles and containers, ready to be reused or taken to a recycler.",
-                  "x": 0.484,
-                  "y": 0.55
-                },
-                {
-                  "label": "Brown bin: food waste",
-                  "text": "Food and plant waste, which can be composted.",
-                  "x": 0.565,
-                  "y": 0.55
-                },
-                {
-                  "label": "Grey bin: other waste",
-                  "text": "Waste that cannot be reused, recycled or composted. It is collected for proper disposal.",
-                  "x": 0.647,
-                  "y": 0.55
-                },
-                {
-                  "label": "Compost heap",
-                  "text": "Food scraps and leaves rot here into manure.",
-                  "x": 0.13,
-                  "y": 0.62
-                },
-                {
-                  "label": "Vegetable garden",
-                  "text": "Compost feeds the garden, so waste becomes useful again.",
-                  "x": 0.83,
-                  "y": 0.58
-                }
-              ],
-              "bg0": "recycling-yard"
-            }
-          ]
-        },
-        {
-          "id": "k1",
-          "type": "lesson",
-          "title": "Key question: how is waste handled here?",
-          "pages": [
-            {
-              "type": "notes",
-              "bg": "bright-6",
-              "char": "zuri",
-              "pose": "point",
-              "title": "Key inquiry question: How are waste materials handled in the locality?",
-              "bullets": [
-                "<b>Collection:</b> county or private collectors pick up waste from homes, markets and schools",
-                "<b>Sorting at source:</b> separate bins for plastic, paper, glass, metal and organic waste",
-                "<b>Recycling and reuse:</b> scrap dealers and recyclers buy metal, plastic and paper; people reuse bottles and jars",
-                "<b>Composting:</b> farmers, homes and schools turn plant waste into manure",
-                "<b>Safe burning:</b> only small amounts of dry waste, with care",
-                "<b>Community clean-ups</b> keep drains, rivers and roads free of waste"
-              ],
-              "bg0": "recycling-yard"
-            }
-          ]
-        },
-        {
-          "id": "n4",
-          "type": "lesson",
-          "title": "What would you do?",
-          "pages": [
+            },
             {
               "type": "scenario",
               "bg": "bright-1",
@@ -961,85 +1408,136 @@
                 }
               ],
               "bg0": "recycling-yard"
+            },
+            {
+              "type": "activity",
+              "title": "Dispose it right",
+              "intro": "Choose a disposal method for each waste.",
+              "tasks": [
+                "Make a table of waste type and best disposal method.",
+                "Explain why each method is suitable.",
+                "Suggest one way to reuse or recycle each item."
+              ],
+              "materials": [
+                {
+                  "img": "icon:foodWaste",
+                  "label": "food waste"
+                }
+              ],
+              "guide": "zuri"
             }
           ]
         },
         {
-          "id": "ph_2",
+          "id": "rv",
           "type": "lesson",
-          "title": "Sorting and composting",
+          "title": "Revision notes",
           "pages": [
             {
-              "type": "explore",
-              "bg": "recycling-yard",
-              "title": "Sorting bins",
-              "img": {
-                "kind": "pic",
-                "key": "p-bins"
-              },
-              "parts": [
+              "type": "revnotes",
+              "auto": true,
+              "title": "Dispose waste materials using appropriate methods",
+              "outcome": "Dispose waste materials using appropriate methods (KICD outcome c). Key inquiry question: <i>How are waste materials handled in the locality?</i>",
+              "sections": [
                 {
-                  "label": "Cans bin",
-                  "text": "Drink cans go in their own bin so they can be recycled.",
-                  "x": 0.2,
-                  "y": 0.65
+                  "t": "def",
+                  "h": "Reduce, reuse and recycle",
+                  "p": "<b>Reduce:</b> buy less, avoid single-use plastics, carry a reusable bag <b>Reuse:</b> refill bottles, store food in jars, make toys and tools from off-cuts and tins"
                 },
                 {
-                  "label": "Bottles bin",
-                  "text": "Glass and plastic bottles are collected separately.",
-                  "x": 0.5,
-                  "y": 0.65
+                  "t": "list",
+                  "h": "More key points",
+                  "items": [
+                    "<b>Recycle:</b> take paper, glass, metal and plastics to collection points or scrap dealers",
+                    "Recycling saves <b>raw materials, energy and money</b> and creates <b>jobs</b>"
+                  ]
                 },
                 {
-                  "label": "Paper bin",
-                  "text": "Clean paper is kept dry and sent for recycling.",
-                  "x": 0.8,
-                  "y": 0.65
-                }
-              ],
-              "credit": "Photo: Wikimedia Commons, CC BY 2.5"
-            },
-            {
-              "type": "explore",
-              "bg": "recycling-yard",
-              "title": "A compost pile",
-              "img": {
-                "kind": "pic",
-                "key": "p-compost"
-              },
-              "parts": [
-                {
-                  "label": "Plant waste",
-                  "text": "Grass, leaves and kitchen peelings rot down into compost.",
-                  "x": 0.5,
-                  "y": 0.5
-                }
-              ],
-              "credit": "Photo: Wikimedia Commons, CC0"
-            },
-            {
-              "type": "explore",
-              "bg": "recycling-yard",
-              "title": "Compost bins",
-              "img": {
-                "kind": "pic",
-                "key": "p-compost4"
-              },
-              "parts": [
-                {
-                  "label": "Compost bins",
-                  "text": "Bins with air holes keep the heap warm and let air in.",
-                  "x": 0.45,
-                  "y": 0.55
+                  "t": "list",
+                  "h": "Compost and burn",
+                  "items": [
+                    "<b>Compost:</b> put food and plant waste in a heap or pit with leaves; turn it and keep it damp",
+                    "After some months it becomes <b>manure</b> for school and home gardens",
+                    "<b>Burn:</b> the last choice, only for <b>small amounts of dry paper or wood scraps</b>",
+                    "Burn in a <b>pit or incinerator</b> away from buildings, with an <b>adult</b> present and water nearby",
+                    "Follow <b>local rules</b> about open burning",
+                    "Never burn plastic, e-waste, tyres or chemicals"
+                  ]
                 },
                 {
-                  "label": "Finished compost",
-                  "text": "Dark crumbly compost feeds the soil and the crops.",
-                  "x": 0.8,
-                  "y": 0.65
+                  "t": "tip",
+                  "h": "Key inquiry question",
+                  "p": "<b>How are waste materials handled in the locality?</b> <b>Collection:</b> county or private collectors pick up waste from homes, markets and schools <b>Sorting at source:</b> separate bins for plastic, paper, glass, metal and organic waste <b>Recycling and reuse:</b> scrap dealers and recyclers buy metal, plastic and paper; people reuse bottles and jars <b>Composting:</b> farmers, homes and schools turn plant waste into manure <b>Safe burning:</b> only small amounts of dry waste, with care <b>Community clean-ups</b> keep drains, rivers and roads free of waste"
+                },
+                {
+                  "t": "table",
+                  "h": "Sorting bins",
+                  "cols": [
+                    "Part",
+                    "What to know"
+                  ],
+                  "rows": [
+                    [
+                      "<b>Cans bin</b>",
+                      "Drink cans go in their own bin so they can be recycled."
+                    ],
+                    [
+                      "<b>Bottles bin</b>",
+                      "Glass and plastic bottles are collected separately."
+                    ],
+                    [
+                      "<b>Paper bin</b>",
+                      "Clean paper is kept dry and sent for recycling."
+                    ]
+                  ]
+                },
+                {
+                  "t": "table",
+                  "h": "A compost pile",
+                  "cols": [
+                    "Part",
+                    "What to know"
+                  ],
+                  "rows": [
+                    [
+                      "<b>Plant waste</b>",
+                      "Grass, leaves and kitchen peelings rot down into compost."
+                    ]
+                  ]
+                },
+                {
+                  "t": "table",
+                  "h": "Compost bins",
+                  "cols": [
+                    "Part",
+                    "What to know"
+                  ],
+                  "rows": [
+                    [
+                      "<b>Compost bins</b>",
+                      "Bins with air holes keep the heap warm and let air in."
+                    ],
+                    [
+                      "<b>Finished compost</b>",
+                      "Dark crumbly compost feeds the soil and the crops."
+                    ]
+                  ]
                 }
               ],
-              "credit": "Photo: Wikimedia Commons, CC0"
+              "exam": [
+                {
+                  "q": "Which are methods of disposing of waste? (4 marks)",
+                  "a": "Reduce; Reuse; Recycle; Compost."
+                },
+                {
+                  "q": "True or false? <i>Reducing waste means making less waste in the first place</i> (1 mark)",
+                  "a": "True."
+                },
+                {
+                  "q": "True or false? <i>Plastic is safe to burn</i> (1 mark)",
+                  "a": "False."
+                }
+              ]
             }
           ]
         },
@@ -1172,48 +1670,76 @@
       "title": "Appreciate the need for proper handling of waste materials",
       "items": [
         {
-          "id": "n1",
+          "id": "nt",
           "type": "lesson",
-          "title": "Notes and examples",
+          "title": "Notes",
           "pages": [
             {
-              "type": "notes",
-              "bg": "bright-5",
-              "char": "zuri",
-              "pose": "point",
+              "type": "npad",
               "title": "Effects of poor waste handling",
-              "bullets": [
-                "Rotting waste causes <b>diseases</b>, flies and bad smells",
-                "Waste blocks <b>drains</b> and causes flooding",
-                "Plastics <b>harm animals</b> that eat them or get caught in them",
-                "Burning waste and chemicals <b>pollute air, water and soil</b>",
-                "Piles of dry waste can start <b>fires</b>",
-                "Littered places look <b>dirty</b> and unwelcoming"
+              "pics": [
+                {
+                  "img": "char:zuri:point",
+                  "label": "",
+                  "x": 232,
+                  "y": 11,
+                  "w": 175
+                }
               ],
-              "bg0": "recycling-yard"
+              "steps": [
+                {
+                  "t": "<p>Rotting waste causes <b>diseases</b>, flies and bad smells</p><p>Waste blocks <b>drains</b> and causes flooding</p>"
+                },
+                {
+                  "t": "<p>Plastics <b>harm animals</b> that eat them or get caught in them</p><p>Burning waste and chemicals <b>pollute air, water and soil</b></p>"
+                },
+                {
+                  "t": "<p>Piles of dry waste can start <b>fires</b></p><p>Littered places look <b>dirty</b> and unwelcoming</p>"
+                }
+              ],
+              "poses": [
+                "point",
+                "think",
+                "wave",
+                "point"
+              ]
             },
             {
-              "type": "notes",
-              "bg": "bright-0",
-              "char": "zuri",
-              "pose": "point",
+              "type": "npad",
               "title": "Benefits of proper handling",
-              "bullets": [
-                "A <b>clean, healthy environment</b> for everyone",
-                "<b>Compost</b> makes crops and school gardens grow better",
-                "Recycling <b>saves resources</b> and money",
-                "It creates <b>jobs and income</b> in collection and recycling",
-                "It protects <b>animals, rivers and soil</b>",
-                "It shows <b>responsibility and care</b> for the community"
+              "pics": [
+                {
+                  "img": "char:zuri:point",
+                  "label": "",
+                  "x": 232,
+                  "y": 11,
+                  "w": 175
+                }
               ],
-              "bg0": "recycling-yard"
+              "steps": [
+                {
+                  "t": "<p>A <b>clean, healthy environment</b> for everyone</p><p><b>Compost</b> makes crops and school gardens grow better</p>"
+                },
+                {
+                  "t": "<p>Recycling <b>saves resources</b> and money</p><p>It creates <b>jobs and income</b> in collection and recycling</p>"
+                },
+                {
+                  "t": "<p>It protects <b>animals, rivers and soil</b></p><p>It shows <b>responsibility and care</b> for the community</p>"
+                }
+              ],
+              "poses": [
+                "point",
+                "think",
+                "wave",
+                "point"
+              ]
             }
           ]
         },
         {
-          "id": "n2",
+          "id": "pr",
           "type": "lesson",
-          "title": "Be a waste champion",
+          "title": "Practice",
           "pages": [
             {
               "type": "scenario",
@@ -1239,6 +1765,75 @@
                 }
               ],
               "bg0": "recycling-yard"
+            },
+            {
+              "type": "activity",
+              "title": "Clean-up plan",
+              "intro": "Plan a clean-up for your school.",
+              "tasks": [
+                "Choose an area to clean.",
+                "List the tools and protective clothing you will need.",
+                "Assign a job to each group member.",
+                "Write what you will do with the waste collected."
+              ],
+              "materials": [],
+              "guide": "zuri"
+            }
+          ]
+        },
+        {
+          "id": "rv",
+          "type": "lesson",
+          "title": "Revision notes",
+          "pages": [
+            {
+              "type": "revnotes",
+              "auto": true,
+              "title": "Appreciate the need for proper handling of waste materials",
+              "outcome": "Appreciate the need for proper handling of waste materials (KICD outcome d). Key inquiry question: <i>How are waste materials handled in the locality?</i>",
+              "sections": [
+                {
+                  "t": "def",
+                  "h": "Effects of poor waste handling",
+                  "p": "Rotting waste causes <b>diseases</b>, flies and bad smells Waste blocks <b>drains</b> and causes flooding"
+                },
+                {
+                  "t": "list",
+                  "h": "More key points",
+                  "items": [
+                    "Plastics <b>harm animals</b> that eat them or get caught in them",
+                    "Burning waste and chemicals <b>pollute air, water and soil</b>",
+                    "Piles of dry waste can start <b>fires</b>",
+                    "Littered places look <b>dirty</b> and unwelcoming"
+                  ]
+                },
+                {
+                  "t": "list",
+                  "h": "Benefits of proper handling",
+                  "items": [
+                    "A <b>clean, healthy environment</b> for everyone",
+                    "<b>Compost</b> makes crops and school gardens grow better",
+                    "Recycling <b>saves resources</b> and money",
+                    "It creates <b>jobs and income</b> in collection and recycling",
+                    "It protects <b>animals, rivers and soil</b>",
+                    "It shows <b>responsibility and care</b> for the community"
+                  ]
+                }
+              ],
+              "exam": [
+                {
+                  "q": "Why is proper handling of waste important? (3 marks)",
+                  "a": "It prevents diseases; It keeps drains clear; It protects animals and soil."
+                },
+                {
+                  "q": "True or false? <i>Compost can help school gardens grow better</i> (1 mark)",
+                  "a": "True."
+                },
+                {
+                  "q": "Complete the sentence: <i>Poor waste handling can cause ______ and ______ in the environment.</i> (2 marks)",
+                  "a": "Poor waste handling can cause <b>disease</b> and <b>pollution</b> in the environment."
+                }
+              ]
             }
           ]
         },

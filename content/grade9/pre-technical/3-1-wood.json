@@ -68,90 +68,252 @@
       "title": "Classify wood according to physical characteristics",
       "items": [
         {
-          "id": "n1",
+          "id": "nt",
           "type": "lesson",
-          "title": "Notes and examples",
+          "title": "Notes",
           "pages": [
             {
-              "type": "notes",
-              "bg": "bright-2",
-              "char": "amani",
-              "pose": "point",
+              "type": "npad",
               "title": "Wood and where it comes from",
-              "bullets": [
-                "Wood comes from the <b>trunks and branches of trees</b>",
-                "Trees are cut down (<b>felled</b>) and the logs are sawn into <b>timber</b>",
-                "We group wood into two classes: <b>softwood</b> and <b>hardwood</b>",
-                "The names tell us the <b>type of tree</b>, not always how hard the wood is"
-              ],
-              "bg0": "timber-yard"
-            },
-            {
-              "type": "notes",
-              "bg": "bright-5",
-              "char": "amani",
-              "pose": "point",
-              "title": "Softwood",
-              "bullets": [
-                "Comes from <b>conifers</b>: trees with needle-like leaves and cones",
-                "Grows <b>fast</b>, so it is cheaper",
-                "Usually <b>light</b> in weight and <b>pale</b> in colour, and easy to cut and nail",
-                "Often contains <b>resin</b> and knots",
-                "Examples in Kenya: <b>pine, cypress and podo</b>"
-              ],
-              "bg0": "timber-yard"
-            },
-            {
-              "type": "notes",
-              "bg": "bright-0",
-              "char": "amani",
-              "pose": "point",
-              "title": "Hardwood",
-              "bullets": [
-                "Comes from <b>broad-leaved</b> trees",
-                "Usually grows <b>slowly</b>, so it costs more",
-                "Usually <b>dense and heavy</b> and often <b>darker</b> in colour; it lasts a long time",
-                "Harder to cut and nail, but gives a fine finish",
-                "Examples in Kenya: <b>mahogany, mvule, teak, mukau, meru oak and olive</b>",
-                "Some hardwoods, such as balsa, are actually <b>soft</b>"
-              ],
-              "bg0": "timber-yard"
-            },
-            {
-              "type": "cards",
-              "bg": "bright-3",
-              "char": "amani",
-              "title": "Examples of wood",
-              "cards": [
+              "pics": [
                 {
-                  "front": "Pine",
-                  "back": "Softwood. Light and pale; used for ceilings, crates and cheap furniture.",
-                  "icon": "planks"
+                  "img": "planks",
+                  "label": "Pine",
+                  "x": 30,
+                  "y": 26,
+                  "w": 260
                 },
                 {
-                  "front": "Cypress",
-                  "back": "Softwood. Fast-growing and common; used for building timber and fence posts.",
-                  "icon": "log"
+                  "img": "icon:log",
+                  "label": "Cypress",
+                  "x": 350,
+                  "y": 14,
+                  "w": 260
                 },
                 {
-                  "front": "Mahogany",
-                  "back": "Hardwood. Dark and strong; used for fine furniture and doors.",
-                  "icon": "woodChair"
+                  "img": "chair",
+                  "label": "Mahogany",
+                  "x": 30,
+                  "y": 247,
+                  "w": 260
                 },
                 {
-                  "front": "Mvule",
-                  "back": "Hardwood. Heavy and durable; used for door frames and strong building work.",
-                  "icon": "log"
+                  "img": "icon:log",
+                  "label": "Mvule",
+                  "x": 350,
+                  "y": 240,
+                  "w": 260
                 }
               ],
-              "bg0": "timber-yard"
+              "steps": [
+                {
+                  "t": "<p>Wood comes from the <b>trunks and branches of trees</b></p><p>Trees are cut down (<b>felled</b>) and the logs are sawn into <b>timber</b></p>"
+                },
+                {
+                  "t": "<p>We group wood into two classes: <b>softwood</b> and <b>hardwood</b></p><p>The names tell us the <b>type of tree</b>, not always how hard the wood is</p>"
+                }
+              ]
+            },
+            {
+              "type": "npad",
+              "title": "Softwood",
+              "pics": [
+                {
+                  "img": "planks",
+                  "label": "Pine",
+                  "x": 30,
+                  "y": 26,
+                  "w": 260
+                },
+                {
+                  "img": "icon:log",
+                  "label": "Cypress",
+                  "x": 350,
+                  "y": 14,
+                  "w": 260
+                },
+                {
+                  "img": "chair",
+                  "label": "Mahogany",
+                  "x": 30,
+                  "y": 247,
+                  "w": 260
+                },
+                {
+                  "img": "icon:log",
+                  "label": "Mvule",
+                  "x": 350,
+                  "y": 240,
+                  "w": 260
+                }
+              ],
+              "steps": [
+                {
+                  "t": "<p>Comes from <b>conifers</b>: trees with needle-like leaves and cones</p><p>Grows <b>fast</b>, so it is cheaper</p>"
+                },
+                {
+                  "t": "<p>Usually <b>light</b> in weight and <b>pale</b> in colour, and easy to cut and nail</p><p>Often contains <b>resin</b> and knots</p>"
+                },
+                {
+                  "t": "<p>Examples in Kenya: <b>pine, cypress and podo</b></p>",
+                  "on": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "npad",
+              "title": "Hardwood",
+              "pics": [
+                {
+                  "img": "chair",
+                  "label": "Mahogany",
+                  "x": 30,
+                  "y": 21,
+                  "w": 260
+                },
+                {
+                  "img": "icon:log",
+                  "label": "Mvule",
+                  "x": 350,
+                  "y": 14,
+                  "w": 260
+                },
+                {
+                  "img": "planks",
+                  "label": "Pine",
+                  "x": 30,
+                  "y": 252,
+                  "w": 260
+                },
+                {
+                  "img": "icon:log",
+                  "label": "Cypress",
+                  "x": 350,
+                  "y": 240,
+                  "w": 260
+                }
+              ],
+              "steps": [
+                {
+                  "t": "<p>Comes from <b>broad-leaved</b> trees</p><p>Usually grows <b>slowly</b>, so it costs more</p>"
+                },
+                {
+                  "t": "<p>Usually <b>dense and heavy</b> and often <b>darker</b> in colour; it lasts a long time</p><p>Harder to cut and nail, but gives a fine finish</p>"
+                },
+                {
+                  "t": "<p>Examples in Kenya: <b>mahogany, mvule, teak, mukau, meru oak and olive</b></p><p>Some hardwoods, such as balsa, are actually <b>soft</b></p>",
+                  "on": [
+                    0,
+                    1
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "explorer",
+              "title": "Examples of wood",
+              "intro": "Click on each highlighted picture to find out more.",
+              "centre": {
+                "img": "char:amani:wave",
+                "w": 150,
+                "h": 2.22
+              },
+              "items": [
+                {
+                  "img": "planks",
+                  "label": "Pine",
+                  "w": 118,
+                  "h": 0.6,
+                  "text": "Softwood. Light and pale; used for ceilings, crates and cheap furniture."
+                },
+                {
+                  "img": "icon:log",
+                  "label": "Cypress",
+                  "w": 118,
+                  "h": 0.69,
+                  "text": "Softwood. Fast-growing and common; used for building timber and fence posts."
+                },
+                {
+                  "img": "chair",
+                  "label": "Mahogany",
+                  "w": 118,
+                  "h": 0.64,
+                  "text": "Hardwood. Dark and strong; used for fine furniture and doors."
+                },
+                {
+                  "img": "icon:log",
+                  "label": "Mvule",
+                  "w": 118,
+                  "h": 0.69,
+                  "text": "Hardwood. Heavy and durable; used for door frames and strong building work."
+                }
+              ]
+            },
+            {
+              "type": "explorer",
+              "title": "Wood grain",
+              "intro": "Click on each highlighted number to find out more.",
+              "img": "pic:p-grain",
+              "pic": {
+                "x": 20,
+                "y": 26,
+                "w": 600
+              },
+              "points": [
+                {
+                  "x": 0.35,
+                  "y": 0.3,
+                  "label": "Knot",
+                  "text": "A knot is where a branch once grew. It is hard and can weaken a plank."
+                },
+                {
+                  "x": 0.8,
+                  "y": 0.4,
+                  "label": "Grain",
+                  "text": "The lines of the grain show how the fibres run. Cut along the grain for strength."
+                },
+                {
+                  "x": 0.7,
+                  "y": 0.85,
+                  "label": "Weathering",
+                  "text": "Wood left outdoors turns grey and cracks, so it needs a finish to protect it."
+                }
+              ]
+            },
+            {
+              "type": "explorer",
+              "title": "Sawn timber",
+              "intro": "Click on each highlighted number to find out more.",
+              "img": "pic:p-planks",
+              "pic": {
+                "x": 47,
+                "y": 21,
+                "w": 547
+              },
+              "points": [
+                {
+                  "x": 0.7,
+                  "y": 0.65,
+                  "label": "Stack of timber",
+                  "text": "Sawn timber is stacked with gaps for air so it can dry evenly."
+                },
+                {
+                  "x": 0.18,
+                  "y": 0.6,
+                  "label": "Waste skip",
+                  "text": "Off-cuts and waste wood go in a skip to be reused or disposed of safely."
+                }
+              ]
             }
           ]
         },
         {
-          "id": "n2",
+          "id": "pr",
           "type": "lesson",
-          "title": "Sort softwood and hardwood",
+          "title": "Practice",
           "pages": [
             {
               "type": "sort",
@@ -264,67 +426,162 @@
                 }
               ],
               "bg0": "timber-yard"
+            },
+            {
+              "type": "activity",
+              "title": "Wood around us",
+              "intro": "Classify the wood you can see.",
+              "tasks": [
+                "Find three wooden objects at school or home.",
+                "Say whether each is hardwood or softwood and how you can tell.",
+                "Describe the colour, weight and grain of each."
+              ],
+              "materials": [
+                {
+                  "img": "icon:planks",
+                  "label": "planks"
+                },
+                {
+                  "img": "icon:woodChair",
+                  "label": "chair"
+                },
+                {
+                  "img": "icon:woodScraps",
+                  "label": "offcuts"
+                }
+              ],
+              "guide": "amani"
             }
           ]
         },
         {
-          "id": "ph_1",
+          "id": "rv",
           "type": "lesson",
-          "title": "Real wood",
+          "title": "Revision notes",
           "pages": [
             {
-              "type": "explore",
-              "bg": "timber-yard",
-              "title": "Wood grain",
-              "img": {
-                "kind": "pic",
-                "key": "p-grain"
-              },
-              "parts": [
+              "type": "revnotes",
+              "auto": true,
+              "title": "Classify wood according to physical characteristics",
+              "outcome": "Classify wood according to physical characteristics (KICD outcome a). Key inquiry question: <i>Why is wood important in day-to-day life?</i>",
+              "sections": [
                 {
-                  "label": "Knot",
-                  "text": "A knot is where a branch once grew. It is hard and can weaken a plank.",
-                  "x": 0.35,
-                  "y": 0.3
+                  "t": "def",
+                  "h": "Wood and where it comes from",
+                  "p": "Wood comes from the <b>trunks and branches of trees</b> Trees are cut down (<b>felled</b>) and the logs are sawn into <b>timber</b>"
                 },
                 {
-                  "label": "Grain",
-                  "text": "The lines of the grain show how the fibres run. Cut along the grain for strength.",
-                  "x": 0.8,
-                  "y": 0.4
+                  "t": "list",
+                  "h": "More key points",
+                  "items": [
+                    "We group wood into two classes: <b>softwood</b> and <b>hardwood</b>",
+                    "The names tell us the <b>type of tree</b>, not always how hard the wood is"
+                  ]
                 },
                 {
-                  "label": "Weathering",
-                  "text": "Wood left outdoors turns grey and cracks, so it needs a finish to protect it.",
-                  "x": 0.7,
-                  "y": 0.85
+                  "t": "list",
+                  "h": "Softwood",
+                  "items": [
+                    "Comes from <b>conifers</b>: trees with needle-like leaves and cones",
+                    "Grows <b>fast</b>, so it is cheaper",
+                    "Usually <b>light</b> in weight and <b>pale</b> in colour, and easy to cut and nail",
+                    "Often contains <b>resin</b> and knots",
+                    "Examples in Kenya: <b>pine, cypress and podo</b>"
+                  ]
+                },
+                {
+                  "t": "list",
+                  "h": "Hardwood",
+                  "items": [
+                    "Comes from <b>broad-leaved</b> trees",
+                    "Usually grows <b>slowly</b>, so it costs more",
+                    "Usually <b>dense and heavy</b> and often <b>darker</b> in colour; it lasts a long time",
+                    "Harder to cut and nail, but gives a fine finish",
+                    "Examples in Kenya: <b>mahogany, mvule, teak, mukau, meru oak and olive</b>",
+                    "Some hardwoods, such as balsa, are actually <b>soft</b>"
+                  ]
+                },
+                {
+                  "t": "table",
+                  "h": "Examples of wood",
+                  "cols": [
+                    "Item",
+                    "What to know"
+                  ],
+                  "rows": [
+                    [
+                      "<b>Pine</b>",
+                      "Softwood. Light and pale; used for ceilings, crates and cheap furniture."
+                    ],
+                    [
+                      "<b>Cypress</b>",
+                      "Softwood. Fast-growing and common; used for building timber and fence posts."
+                    ],
+                    [
+                      "<b>Mahogany</b>",
+                      "Hardwood. Dark and strong; used for fine furniture and doors."
+                    ],
+                    [
+                      "<b>Mvule</b>",
+                      "Hardwood. Heavy and durable; used for door frames and strong building work."
+                    ]
+                  ]
+                },
+                {
+                  "t": "table",
+                  "h": "Wood grain",
+                  "cols": [
+                    "Part",
+                    "What to know"
+                  ],
+                  "rows": [
+                    [
+                      "<b>Knot</b>",
+                      "A knot is where a branch once grew. It is hard and can weaken a plank."
+                    ],
+                    [
+                      "<b>Grain</b>",
+                      "The lines of the grain show how the fibres run. Cut along the grain for strength."
+                    ],
+                    [
+                      "<b>Weathering</b>",
+                      "Wood left outdoors turns grey and cracks, so it needs a finish to protect it."
+                    ]
+                  ]
+                },
+                {
+                  "t": "table",
+                  "h": "Sawn timber",
+                  "cols": [
+                    "Part",
+                    "What to know"
+                  ],
+                  "rows": [
+                    [
+                      "<b>Stack of timber</b>",
+                      "Sawn timber is stacked with gaps for air so it can dry evenly."
+                    ],
+                    [
+                      "<b>Waste skip</b>",
+                      "Off-cuts and waste wood go in a skip to be reused or disposed of safely."
+                    ]
+                  ]
                 }
               ],
-              "credit": "Photo: Wikimedia Commons, CC0"
-            },
-            {
-              "type": "explore",
-              "bg": "timber-yard",
-              "title": "Sawn timber",
-              "img": {
-                "kind": "pic",
-                "key": "p-planks"
-              },
-              "parts": [
+              "exam": [
                 {
-                  "label": "Stack of timber",
-                  "text": "Sawn timber is stacked with gaps for air so it can dry evenly.",
-                  "x": 0.7,
-                  "y": 0.65
+                  "q": "Which are characteristics of softwood? (3 marks)",
+                  "a": "Grows fast; Light and easy to cut; Comes from conifers."
                 },
                 {
-                  "label": "Waste skip",
-                  "text": "Off-cuts and waste wood go in a skip to be reused or disposed of safely.",
-                  "x": 0.18,
-                  "y": 0.6
+                  "q": "True or false? <i>Cypress is a softwood</i> (1 mark)",
+                  "a": "True."
+                },
+                {
+                  "q": "True or false? <i>Mahogany is a softwood</i> (1 mark)",
+                  "a": "False."
                 }
-              ],
-              "credit": "Photo: Wikimedia Commons, CC BY 3.0"
+              ]
             }
           ]
         },
@@ -439,63 +696,82 @@
       "title": "Describe the preparation of wood for use in the production of items",
       "items": [
         {
-          "id": "n1",
+          "id": "nt",
           "type": "lesson",
-          "title": "Notes and examples",
+          "title": "Notes",
           "pages": [
             {
-              "type": "notes",
-              "bg": "bright-2",
-              "char": "amani",
-              "pose": "point",
+              "type": "npad",
               "title": "From tree to timber",
-              "bullets": [
-                "<b>1. Felling:</b> the tree is cut down safely",
-                "<b>2. Trimming and debarking:</b> branches and bark are removed",
-                "<b>3. Conversion:</b> the log is sawn into planks and boards",
-                "<b>4. Seasoning:</b> the timber is dried",
-                "<b>5. Final preparation:</b> it is cut to size, planed and, where needed, treated against insects and rot"
+              "pics": [
+                {
+                  "img": "pic:p-log",
+                  "label": "A log on a cart",
+                  "x": 110,
+                  "y": 60,
+                  "w": 420
+                }
               ],
-              "bg0": "timber-yard"
+              "steps": [
+                {
+                  "t": "<p><b>1. Felling:</b> the tree is cut down safely</p><p><b>2. Trimming and debarking:</b> branches and bark are removed</p>"
+                },
+                {
+                  "t": "<p><b>3. Conversion:</b> the log is sawn into planks and boards</p><p><b>4. Seasoning:</b> the timber is dried</p>"
+                },
+                {
+                  "t": "<p><b>5. Final preparation:</b> it is cut to size, planed and, where needed, treated against insects and rot</p>"
+                }
+              ]
             },
             {
-              "type": "notes",
-              "bg": "bright-5",
-              "char": "amani",
-              "pose": "point",
+              "type": "npad",
               "title": "Conversion",
-              "bullets": [
-                "Conversion means <b>sawing logs into timber</b>, such as planks, boards and poles",
-                "<b>Through-and-through (plain) sawing:</b> the log is sawn with parallel cuts from one side to the other; it is quick and gives the most timber",
-                "<b>Quarter sawing:</b> the log is first cut into four quarters, then sawn; it gives more stable boards but wastes more",
-                "The outer slabs with bark are <b>waste</b> or are used as fuel",
-                "Sawmills use guards; always keep <b>clear of the saw</b>"
+              "pics": [
+                {
+                  "img": "pic:p-log",
+                  "label": "A log on a cart",
+                  "x": 110,
+                  "y": 60,
+                  "w": 420
+                }
               ],
-              "bg0": "timber-yard"
+              "steps": [
+                {
+                  "t": "<p>Conversion means <b>sawing logs into timber</b>, such as planks, boards and poles</p><p><b>Through-and-through (plain) sawing:</b> the log is sawn with parallel cuts from one side to the other; it is quick and gives the most timber</p>"
+                },
+                {
+                  "t": "<p><b>Quarter sawing:</b> the log is first cut into four quarters, then sawn; it gives more stable boards but wastes more</p><p>The outer slabs with bark are <b>waste</b> or are used as fuel</p>"
+                },
+                {
+                  "t": "<p>Sawmills use guards; always keep <b>clear of the saw</b></p>"
+                }
+              ]
             },
             {
-              "type": "notes",
-              "bg": "bright-0",
-              "char": "amani",
-              "pose": "point",
+              "type": "npad",
               "title": "Seasoning",
-              "bullets": [
-                "Fresh (green) wood holds a lot of <b>water</b>",
-                "<b>Seasoning</b> dries the wood to about 12 to 15 per cent moisture",
-                "It stops the wood <b>warping, splitting and shrinking</b> later",
-                "It protects against <b>fungi, rot and insects</b>, and makes wood lighter and stronger",
-                "<b>Natural (air) seasoning:</b> stack timber in the shade with spacers; cheap but slow (months)",
-                "<b>Artificial (kiln) seasoning:</b> dry timber in a heated chamber; fast (days) and controlled"
+              "pics": [
+                {
+                  "img": "pic:p-log",
+                  "label": "A log on a cart",
+                  "x": 110,
+                  "y": 60,
+                  "w": 420
+                }
               ],
-              "bg0": "timber-yard"
-            }
-          ]
-        },
-        {
-          "id": "n2",
-          "type": "lesson",
-          "title": "Conversion: cutting a log",
-          "pages": [
+              "steps": [
+                {
+                  "t": "<p>Fresh (green) wood holds a lot of <b>water</b></p><p><b>Seasoning</b> dries the wood to about 12 to 15 per cent moisture</p>"
+                },
+                {
+                  "t": "<p>It stops the wood <b>warping, splitting and shrinking</b> later</p><p>It protects against <b>fungi, rot and insects</b>, and makes wood lighter and stronger</p>"
+                },
+                {
+                  "t": "<p><b>Natural (air) seasoning:</b> stack timber in the shade with spacers; cheap but slow (months)</p><p><b>Artificial (kiln) seasoning:</b> dry timber in a heated chamber; fast (days) and controlled</p>"
+                }
+              ]
+            },
             {
               "type": "explore",
               "bg": "bright-3",
@@ -541,14 +817,7 @@
                 }
               ],
               "bg0": "timber-yard"
-            }
-          ]
-        },
-        {
-          "id": "n3",
-          "type": "lesson",
-          "title": "Seasoning: stacking timber",
-          "pages": [
+            },
             {
               "type": "explore",
               "bg": "bright-6",
@@ -633,13 +902,44 @@
                 }
               ],
               "bg0": "timber-yard"
+            },
+            {
+              "type": "explorer",
+              "title": "A log on a cart",
+              "intro": "Click on each highlighted number to find out more.",
+              "img": "pic:p-log",
+              "pic": {
+                "x": 46,
+                "y": 21,
+                "w": 548
+              },
+              "points": [
+                {
+                  "x": 0.45,
+                  "y": 0.4,
+                  "label": "Log",
+                  "text": "Trees are felled and cut into logs, which are taken to the sawmill."
+                },
+                {
+                  "x": 0.35,
+                  "y": 0.85,
+                  "label": "Cart wheels",
+                  "text": "Logs are heavy, so they are moved with carts, trucks or machines."
+                },
+                {
+                  "x": 0.82,
+                  "y": 0.78,
+                  "label": "Worker",
+                  "text": "Timber work is dangerous, so people need training and protective gear."
+                }
+              ]
             }
           ]
         },
         {
-          "id": "n4",
+          "id": "pr",
           "type": "lesson",
-          "title": "Put the stages in order",
+          "title": "Practice",
           "pages": [
             {
               "type": "order",
@@ -705,14 +1005,7 @@
                 }
               ],
               "bg0": "timber-yard"
-            }
-          ]
-        },
-        {
-          "id": "n5",
-          "type": "lesson",
-          "title": "What went wrong?",
-          "pages": [
+            },
             {
               "type": "scenario",
               "bg": "bright-2",
@@ -737,43 +1030,121 @@
                 }
               ],
               "bg0": "timber-yard"
+            },
+            {
+              "type": "activity",
+              "title": "Prepare a piece of wood",
+              "intro": "Follow the steps of preparing timber.",
+              "tasks": [
+                "Name the steps from felling to a finished plank.",
+                "Say why wood must be seasoned.",
+                "Inspect a piece of scrap wood for cracks and knots.",
+                "Sand one face smooth."
+              ],
+              "materials": [
+                {
+                  "img": "icon:log",
+                  "label": "log"
+                },
+                {
+                  "img": "icon:planks",
+                  "label": "planks"
+                },
+                {
+                  "img": "icon:woodScraps",
+                  "label": "offcuts"
+                }
+              ],
+              "guide": "amani",
+              "safety": "Wear safety goggles and work with the teacher present."
             }
           ]
         },
         {
-          "id": "ph_2",
+          "id": "rv",
           "type": "lesson",
-          "title": "From tree to timber",
+          "title": "Revision notes",
           "pages": [
             {
-              "type": "explore",
-              "bg": "timber-yard",
-              "title": "A log on a cart",
-              "img": {
-                "kind": "pic",
-                "key": "p-log"
-              },
-              "parts": [
+              "type": "revnotes",
+              "auto": true,
+              "title": "Describe the preparation of wood for use in the production of items",
+              "outcome": "Describe the preparation of wood for use in the production of items (KICD outcome b). Key inquiry question: <i>Why is wood important in day-to-day life?</i>",
+              "sections": [
                 {
-                  "label": "Log",
-                  "text": "Trees are felled and cut into logs, which are taken to the sawmill.",
-                  "x": 0.45,
-                  "y": 0.4
+                  "t": "def",
+                  "h": "From tree to timber",
+                  "p": "<b>1. Felling:</b> the tree is cut down safely <b>2. Trimming and debarking:</b> branches and bark are removed"
                 },
                 {
-                  "label": "Cart wheels",
-                  "text": "Logs are heavy, so they are moved with carts, trucks or machines.",
-                  "x": 0.35,
-                  "y": 0.85
+                  "t": "list",
+                  "h": "More key points",
+                  "items": [
+                    "<b>3. Conversion:</b> the log is sawn into planks and boards",
+                    "<b>4. Seasoning:</b> the timber is dried",
+                    "<b>5. Final preparation:</b> it is cut to size, planed and, where needed, treated against insects and rot"
+                  ]
                 },
                 {
-                  "label": "Worker",
-                  "text": "Timber work is dangerous, so people need training and protective gear.",
-                  "x": 0.82,
-                  "y": 0.78
+                  "t": "list",
+                  "h": "Conversion",
+                  "items": [
+                    "Conversion means <b>sawing logs into timber</b>, such as planks, boards and poles",
+                    "<b>Through-and-through (plain) sawing:</b> the log is sawn with parallel cuts from one side to the other; it is quick and gives the most timber",
+                    "<b>Quarter sawing:</b> the log is first cut into four quarters, then sawn; it gives more stable boards but wastes more",
+                    "The outer slabs with bark are <b>waste</b> or are used as fuel",
+                    "Sawmills use guards; always keep <b>clear of the saw</b>"
+                  ]
+                },
+                {
+                  "t": "list",
+                  "h": "Seasoning",
+                  "items": [
+                    "Fresh (green) wood holds a lot of <b>water</b>",
+                    "<b>Seasoning</b> dries the wood to about 12 to 15 per cent moisture",
+                    "It stops the wood <b>warping, splitting and shrinking</b> later",
+                    "It protects against <b>fungi, rot and insects</b>, and makes wood lighter and stronger",
+                    "<b>Natural (air) seasoning:</b> stack timber in the shade with spacers; cheap but slow (months)",
+                    "<b>Artificial (kiln) seasoning:</b> dry timber in a heated chamber; fast (days) and controlled"
+                  ]
+                },
+                {
+                  "t": "table",
+                  "h": "A log on a cart",
+                  "cols": [
+                    "Part",
+                    "What to know"
+                  ],
+                  "rows": [
+                    [
+                      "<b>Log</b>",
+                      "Trees are felled and cut into logs, which are taken to the sawmill."
+                    ],
+                    [
+                      "<b>Cart wheels</b>",
+                      "Logs are heavy, so they are moved with carts, trucks or machines."
+                    ],
+                    [
+                      "<b>Worker</b>",
+                      "Timber work is dangerous, so people need training and protective gear."
+                    ]
+                  ]
                 }
               ],
-              "credit": "Photo: Wikimedia Commons, public domain"
+              "exam": [
+                {
+                  "q": "What is conversion? (1 mark)",
+                  "a": "Sawing logs into planks and boards."
+                },
+                {
+                  "q": "True or false? <i>Stickers between the layers allow air to flow through the stack</i> (1 mark)",
+                  "a": "True."
+                },
+                {
+                  "q": "True or false? <i>Timber should be stacked directly on wet ground</i> (1 mark)",
+                  "a": "False."
+                }
+              ]
             }
           ]
         },
@@ -892,78 +1263,165 @@
       "title": "Relate types of wood to their uses in the community",
       "items": [
         {
-          "id": "n1",
+          "id": "nt",
           "type": "lesson",
-          "title": "Notes and examples",
+          "title": "Notes",
           "pages": [
             {
-              "type": "notes",
-              "bg": "bright-0",
-              "char": "amani",
-              "pose": "point",
+              "type": "npad",
               "title": "Uses of wood in the community",
-              "bullets": [
-                "<b>Building:</b> roof trusses, ceilings, door and window frames",
-                "<b>Furniture:</b> chairs, tables, beds, desks and cupboards",
-                "<b>Fencing and posts:</b> poles and fence posts",
-                "<b>Packaging:</b> crates and pallets",
-                "<b>Fuel:</b> firewood and charcoal for cooking",
-                "<b>Paper:</b> pulp from softwood trees",
-                "<b>Crafts and tools:</b> carvings, tool handles and musical instruments"
+              "pics": [
+                {
+                  "img": "chair",
+                  "label": "Furniture",
+                  "x": 30,
+                  "y": 21,
+                  "w": 260
+                },
+                {
+                  "img": "icon:log",
+                  "label": "Fuel",
+                  "x": 350,
+                  "y": 14,
+                  "w": 260
+                },
+                {
+                  "img": "planks",
+                  "label": "Packaging",
+                  "x": 30,
+                  "y": 252,
+                  "w": 260
+                },
+                {
+                  "img": "planks",
+                  "label": "Construction",
+                  "x": 350,
+                  "y": 252,
+                  "w": 260
+                }
               ],
-              "bg0": "timber-yard"
+              "steps": [
+                {
+                  "t": "<p><b>Building:</b> roof trusses, ceilings, door and window frames</p><p><b>Furniture:</b> chairs, tables, beds, desks and cupboards</p>",
+                  "on": [
+                    0
+                  ]
+                },
+                {
+                  "t": "<p><b>Fencing and posts:</b> poles and fence posts</p><p><b>Packaging:</b> crates and pallets</p>",
+                  "on": [
+                    2
+                  ]
+                },
+                {
+                  "t": "<p><b>Fuel:</b> firewood and charcoal for cooking</p><p><b>Paper:</b> pulp from softwood trees</p>",
+                  "on": [
+                    1
+                  ]
+                },
+                {
+                  "t": "<p><b>Crafts and tools:</b> carvings, tool handles and musical instruments</p>"
+                }
+              ]
             },
             {
-              "type": "notes",
-              "bg": "bright-3",
-              "char": "amani",
-              "pose": "point",
+              "type": "npad",
               "title": "Matching wood to its use",
-              "bullets": [
-                "<b>Softwood</b> is light, cheap and easy to work, so it is used for <b>roof timber, ceilings, crates and light furniture</b>",
-                "<b>Hardwood</b> is strong and durable, so it is used for <b>fine furniture, doors, floors and carvings</b>",
-                "Choose the wood by the <b>strength, looks, cost and weather</b> the item must stand",
-                "Outdoor wood should resist <b>rain and termites</b>",
-                "Many trades use wood: carpenters, builders, carvers and furniture makers"
+              "pics": [
+                {
+                  "img": "chair",
+                  "label": "Furniture",
+                  "x": 30,
+                  "y": 21,
+                  "w": 260
+                },
+                {
+                  "img": "planks",
+                  "label": "Construction",
+                  "x": 350,
+                  "y": 26,
+                  "w": 260
+                },
+                {
+                  "img": "icon:log",
+                  "label": "Fuel",
+                  "x": 30,
+                  "y": 240,
+                  "w": 260
+                },
+                {
+                  "img": "planks",
+                  "label": "Packaging",
+                  "x": 350,
+                  "y": 252,
+                  "w": 260
+                }
               ],
-              "bg0": "timber-yard"
+              "steps": [
+                {
+                  "t": "<p><b>Softwood</b> is light, cheap and easy to work, so it is used for <b>roof timber, ceilings, crates and light furniture</b></p><p><b>Hardwood</b> is strong and durable, so it is used for <b>fine furniture, doors, floors and carvings</b></p>",
+                  "on": [
+                    0
+                  ]
+                },
+                {
+                  "t": "<p>Choose the wood by the <b>strength, looks, cost and weather</b> the item must stand</p><p>Outdoor wood should resist <b>rain and termites</b></p>"
+                },
+                {
+                  "t": "<p>Many trades use wood: carpenters, builders, carvers and furniture makers</p>",
+                  "on": [
+                    0
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "explorer",
+              "title": "Uses of wood around us",
+              "intro": "Click on each highlighted picture to find out more.",
+              "centre": {
+                "img": "char:amani:wave",
+                "w": 150,
+                "h": 2.22
+              },
+              "items": [
+                {
+                  "img": "chair",
+                  "label": "Furniture",
+                  "w": 118,
+                  "h": 0.64,
+                  "text": "Chairs, tables and cupboards, made by carpenters."
+                },
+                {
+                  "img": "planks",
+                  "label": "Construction",
+                  "w": 118,
+                  "h": 0.6,
+                  "text": "Roof trusses, ceilings, doors and window frames."
+                },
+                {
+                  "img": "icon:log",
+                  "label": "Fuel",
+                  "w": 118,
+                  "h": 0.69,
+                  "text": "Firewood and charcoal used for cooking and heating."
+                },
+                {
+                  "img": "planks",
+                  "label": "Packaging",
+                  "w": 118,
+                  "h": 0.6,
+                  "text": "Crates and pallets for carrying goods."
+                }
+              ]
             }
           ]
         },
         {
-          "id": "n2",
+          "id": "pr",
           "type": "lesson",
-          "title": "Uses of wood",
+          "title": "Practice",
           "pages": [
-            {
-              "type": "cards",
-              "bg": "bright-6",
-              "char": "amani",
-              "title": "Uses of wood around us",
-              "cards": [
-                {
-                  "front": "Furniture",
-                  "back": "Chairs, tables and cupboards, made by carpenters.",
-                  "icon": "woodChair"
-                },
-                {
-                  "front": "Construction",
-                  "back": "Roof trusses, ceilings, doors and window frames.",
-                  "icon": "planks"
-                },
-                {
-                  "front": "Fuel",
-                  "back": "Firewood and charcoal used for cooking and heating.",
-                  "icon": "log"
-                },
-                {
-                  "front": "Packaging",
-                  "back": "Crates and pallets for carrying goods.",
-                  "icon": "planks"
-                }
-              ],
-              "bg0": "timber-yard"
-            },
             {
               "type": "match",
               "bg": "bright-1",
@@ -992,14 +1450,7 @@
                 ]
               ],
               "bg0": "timber-yard"
-            }
-          ]
-        },
-        {
-          "id": "n3",
-          "type": "lesson",
-          "title": "Choose the right wood",
-          "pages": [
+            },
             {
               "type": "scenario",
               "bg": "bright-4",
@@ -1049,6 +1500,109 @@
                 }
               ],
               "bg0": "timber-yard"
+            },
+            {
+              "type": "activity",
+              "title": "Match wood to use",
+              "intro": "Choose the right wood for the job.",
+              "tasks": [
+                "List five wooden items made in your community.",
+                "Choose the type of wood used for each.",
+                "Say why that wood suits the job."
+              ],
+              "materials": [
+                {
+                  "img": "icon:woodChair",
+                  "label": "chair"
+                },
+                {
+                  "img": "icon:planks",
+                  "label": "planks"
+                }
+              ],
+              "guide": "amani"
+            }
+          ]
+        },
+        {
+          "id": "rv",
+          "type": "lesson",
+          "title": "Revision notes",
+          "pages": [
+            {
+              "type": "revnotes",
+              "auto": true,
+              "title": "Relate types of wood to their uses in the community",
+              "outcome": "Relate types of wood to their uses in the community (KICD outcome c). Key inquiry question: <i>Why is wood important in day-to-day life?</i>",
+              "sections": [
+                {
+                  "t": "def",
+                  "h": "Uses of wood in the community",
+                  "p": "<b>Building:</b> roof trusses, ceilings, door and window frames <b>Furniture:</b> chairs, tables, beds, desks and cupboards"
+                },
+                {
+                  "t": "list",
+                  "h": "More key points",
+                  "items": [
+                    "<b>Fencing and posts:</b> poles and fence posts",
+                    "<b>Packaging:</b> crates and pallets",
+                    "<b>Fuel:</b> firewood and charcoal for cooking",
+                    "<b>Paper:</b> pulp from softwood trees",
+                    "<b>Crafts and tools:</b> carvings, tool handles and musical instruments"
+                  ]
+                },
+                {
+                  "t": "list",
+                  "h": "Matching wood to its use",
+                  "items": [
+                    "<b>Softwood</b> is light, cheap and easy to work, so it is used for <b>roof timber, ceilings, crates and light furniture</b>",
+                    "<b>Hardwood</b> is strong and durable, so it is used for <b>fine furniture, doors, floors and carvings</b>",
+                    "Choose the wood by the <b>strength, looks, cost and weather</b> the item must stand",
+                    "Outdoor wood should resist <b>rain and termites</b>",
+                    "Many trades use wood: carpenters, builders, carvers and furniture makers"
+                  ]
+                },
+                {
+                  "t": "table",
+                  "h": "Uses of wood around us",
+                  "cols": [
+                    "Item",
+                    "What to know"
+                  ],
+                  "rows": [
+                    [
+                      "<b>Furniture</b>",
+                      "Chairs, tables and cupboards, made by carpenters."
+                    ],
+                    [
+                      "<b>Construction</b>",
+                      "Roof trusses, ceilings, doors and window frames."
+                    ],
+                    [
+                      "<b>Fuel</b>",
+                      "Firewood and charcoal used for cooking and heating."
+                    ],
+                    [
+                      "<b>Packaging</b>",
+                      "Crates and pallets for carrying goods."
+                    ]
+                  ]
+                }
+              ],
+              "exam": [
+                {
+                  "q": "Which wood is best for roof timber and ceilings? (1 mark)",
+                  "a": "Softwood."
+                },
+                {
+                  "q": "True or false? <i>Softwood is often used for packing crates</i> (1 mark)",
+                  "a": "True."
+                },
+                {
+                  "q": "Which are uses of wood in the community? (3 marks)",
+                  "a": "Furniture; Fuel; Building."
+                }
+              ]
             }
           ]
         },
@@ -1157,70 +1711,106 @@
       "title": "Value the importance of wood in day-to-day life",
       "items": [
         {
-          "id": "n1",
+          "id": "nt",
           "type": "lesson",
-          "title": "Notes and examples",
+          "title": "Notes",
           "pages": [
             {
-              "type": "notes",
-              "bg": "bright-2",
-              "char": "amani",
-              "pose": "point",
+              "type": "npad",
               "title": "Why wood is important",
-              "bullets": [
-                "<b>Shelter:</b> houses, schools, roofs and doors",
-                "<b>Furniture:</b> beds, tables, chairs and desks",
-                "<b>Energy:</b> firewood and charcoal for cooking",
-                "<b>Livelihoods:</b> carpenters, loggers, carvers and timber sellers earn an income",
-                "<b>Everyday items:</b> tool handles, fences, paper and packaging",
-                "<b>The environment:</b> trees give shade, fresh air and homes for animals"
+              "pics": [
+                {
+                  "img": "char:amani:point",
+                  "label": "",
+                  "x": 227,
+                  "y": 11,
+                  "w": 186
+                }
               ],
-              "bg0": "timber-yard"
+              "steps": [
+                {
+                  "t": "<p><b>Shelter:</b> houses, schools, roofs and doors</p><p><b>Furniture:</b> beds, tables, chairs and desks</p>"
+                },
+                {
+                  "t": "<p><b>Energy:</b> firewood and charcoal for cooking</p><p><b>Livelihoods:</b> carpenters, loggers, carvers and timber sellers earn an income</p>"
+                },
+                {
+                  "t": "<p><b>Everyday items:</b> tool handles, fences, paper and packaging</p><p><b>The environment:</b> trees give shade, fresh air and homes for animals</p>"
+                }
+              ],
+              "poses": [
+                "point",
+                "think",
+                "wave",
+                "point"
+              ]
             },
             {
-              "type": "notes",
-              "bg": "bright-5",
-              "char": "amani",
-              "pose": "point",
+              "type": "npad",
               "title": "Using wood wisely",
-              "bullets": [
-                "<b>Plant trees</b> to replace the ones we use",
-                "<b>Use wood sparingly</b>: measure carefully to avoid waste",
-                "<b>Reuse off-cuts</b> for small projects or fuel",
-                "<b>Buy timber</b> from legal, well-managed sources",
-                "<b>Look after wooden items</b> so they last longer",
-                "Follow <b>laws and local rules</b> on cutting trees"
+              "pics": [
+                {
+                  "img": "char:amani:point",
+                  "label": "",
+                  "x": 227,
+                  "y": 11,
+                  "w": 186
+                }
               ],
-              "bg0": "timber-yard"
-            }
-          ]
-        },
-        {
-          "id": "k1",
-          "type": "lesson",
-          "title": "Key question: why is wood important?",
-          "pages": [
+              "steps": [
+                {
+                  "t": "<p><b>Plant trees</b> to replace the ones we use</p><p><b>Use wood sparingly</b>: measure carefully to avoid waste</p>"
+                },
+                {
+                  "t": "<p><b>Reuse off-cuts</b> for small projects or fuel</p><p><b>Buy timber</b> from legal, well-managed sources</p>"
+                },
+                {
+                  "t": "<p><b>Look after wooden items</b> so they last longer</p><p>Follow <b>laws and local rules</b> on cutting trees</p>"
+                }
+              ],
+              "poses": [
+                "point",
+                "think",
+                "wave",
+                "point"
+              ]
+            },
             {
-              "type": "notes",
-              "bg": "bright-0",
-              "char": "amani",
-              "pose": "point",
-              "title": "Key inquiry question: Why is wood important in day-to-day life?",
-              "bullets": [
-                "It gives us <b>shelter</b> and <b>furniture</b>",
-                "It is a main source of <b>fuel</b> for cooking and heating",
-                "It provides <b>jobs and income</b> in many trades",
-                "It is used for <b>tools, fences, packaging and paper</b>",
-                "Trees give <b>shade, fresh air and habitats</b>, so we must use wood wisely and plant more trees"
+              "type": "npad",
+              "title": "Key inquiry question",
+              "pics": [
+                {
+                  "img": "char:amani:point",
+                  "label": "",
+                  "x": 227,
+                  "y": 11,
+                  "w": 186
+                }
               ],
-              "bg0": "timber-yard"
+              "steps": [
+                {
+                  "t": "<p><b>Why is wood important in day-to-day life?</b></p><p>It gives us <b>shelter</b> and <b>furniture</b></p><p>It is a main source of <b>fuel</b> for cooking and heating</p>"
+                },
+                {
+                  "t": "<p>It provides <b>jobs and income</b> in many trades</p><p>It is used for <b>tools, fences, packaging and paper</b></p>"
+                },
+                {
+                  "t": "<p>Trees give <b>shade, fresh air and habitats</b>, so we must use wood wisely and plant more trees</p>"
+                }
+              ],
+              "poses": [
+                "point",
+                "think",
+                "wave",
+                "point"
+              ]
             }
           ]
         },
         {
-          "id": "n2",
+          "id": "pr",
           "type": "lesson",
-          "title": "What would you do?",
+          "title": "Practice",
           "pages": [
             {
               "type": "scenario",
@@ -1246,6 +1836,88 @@
                 }
               ],
               "bg0": "timber-yard"
+            },
+            {
+              "type": "activity",
+              "title": "Value of wood",
+              "intro": "Explain why wood matters.",
+              "tasks": [
+                "List four ways wood helps your family.",
+                "Write how we can use wood wisely.",
+                "Plan one tree you could plant and look after."
+              ],
+              "materials": [
+                {
+                  "img": "icon:log",
+                  "label": "log"
+                },
+                {
+                  "img": "icon:planks",
+                  "label": "planks"
+                }
+              ],
+              "guide": "amani"
+            }
+          ]
+        },
+        {
+          "id": "rv",
+          "type": "lesson",
+          "title": "Revision notes",
+          "pages": [
+            {
+              "type": "revnotes",
+              "auto": true,
+              "title": "Value the importance of wood in day-to-day life",
+              "outcome": "Value the importance of wood in day-to-day life (KICD outcome d). Key inquiry question: <i>Why is wood important in day-to-day life?</i>",
+              "sections": [
+                {
+                  "t": "def",
+                  "h": "Why wood is important",
+                  "p": "<b>Shelter:</b> houses, schools, roofs and doors <b>Furniture:</b> beds, tables, chairs and desks"
+                },
+                {
+                  "t": "list",
+                  "h": "More key points",
+                  "items": [
+                    "<b>Energy:</b> firewood and charcoal for cooking",
+                    "<b>Livelihoods:</b> carpenters, loggers, carvers and timber sellers earn an income",
+                    "<b>Everyday items:</b> tool handles, fences, paper and packaging",
+                    "<b>The environment:</b> trees give shade, fresh air and homes for animals"
+                  ]
+                },
+                {
+                  "t": "list",
+                  "h": "Using wood wisely",
+                  "items": [
+                    "<b>Plant trees</b> to replace the ones we use",
+                    "<b>Use wood sparingly</b>: measure carefully to avoid waste",
+                    "<b>Reuse off-cuts</b> for small projects or fuel",
+                    "<b>Buy timber</b> from legal, well-managed sources",
+                    "<b>Look after wooden items</b> so they last longer",
+                    "Follow <b>laws and local rules</b> on cutting trees"
+                  ]
+                },
+                {
+                  "t": "tip",
+                  "h": "Key inquiry question",
+                  "p": "<b>Why is wood important in day-to-day life?</b> It gives us <b>shelter</b> and <b>furniture</b> It is a main source of <b>fuel</b> for cooking and heating It provides <b>jobs and income</b> in many trades It is used for <b>tools, fences, packaging and paper</b> Trees give <b>shade, fresh air and habitats</b>, so we must use wood wisely and plant more trees"
+                }
+              ],
+              "exam": [
+                {
+                  "q": "Why is wood important in day-to-day life? (3 marks)",
+                  "a": "It gives us shelter and furniture; It is used as fuel; It provides jobs and income."
+                },
+                {
+                  "q": "True or false? <i>We should plant trees to replace the wood we use</i> (1 mark)",
+                  "a": "True."
+                },
+                {
+                  "q": "Complete the sentence: <i>We can use wood wisely by ______ off-cuts and planting ______.</i> (2 marks)",
+                  "a": "We can use wood wisely by <b>reusing</b> off-cuts and planting <b>trees</b>."
+                }
+              ]
             }
           ]
         },

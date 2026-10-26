@@ -8,7 +8,7 @@
     for (let i = 0; i < pages.length; i++) {
       const p = pages[i];
       if (p.type === 'scene') { if (!q('.poster')) throw new Error('no poster on first scene'); await next(); /* start */ for (let k = 1; k < p.lines.length; k++) await next(); }
-      if (p.type === 'cards') { qa('.flip').forEach((f) => f.click()); await w(100); if (!/Discovered \d+ \/ \d+/.test(q('.discovered').textContent)) throw new Error('no counter'); }
+      if (p.type === 'cards') { qa('.flip, .cb-card').forEach((f) => f.click()); await w(100); if (!/Discovered \d+ \/ \d+/.test(q('.discovered').textContent)) throw new Error('no counter'); }
       if (p.type === 'match') for (const c of qa('.cols > div:first-child .chip')) { c.click(); const pr = p.pairs.find((x) => x[0] === c.textContent); qa('.cols > div:last-child .chip').find((x) => x.textContent === pr[1]).click(); }
       if (p.type === 'order') for (const it of p.items) qa('.panel .chip').find((x) => x.textContent === it && !x.classList.contains('done')).click();
       if (p.type === 'hotspot') qa('.hot').forEach((h) => h.click());
@@ -35,7 +35,7 @@
       if (p.type === 'scenario') { const ch = qa('.panel .opt'), wrongI = p.choices.findIndex((c) => !c.ok), okI = p.choices.findIndex((c) => c.ok); ch[wrongI].click(); await w(40); if (!/fb bad/.test(q('.panel .fb').className)) throw new Error('no bad feedback'); ch[okI].click(); await w(40); if (!/fb good/.test(q('.panel .fb').className)) throw new Error('no good feedback'); }
       if (p.type === 'sort') { for (const it of p.items) { const chip = qa('.sitem').find((c) => c.textContent.trim() === it.label && !c.classList.contains('done')); chip.dispatchEvent(new PointerEvent('pointerdown', { clientX: 5, clientY: 5, bubbles: true })); window.dispatchEvent(new PointerEvent('pointerup', { clientX: 5, clientY: 5, bubbles: true })); await w(30); qa('.bin').find((bn) => bn.dataset.k === it.bin).click(); await w(30); } }
       await w(80); if (q('#next').disabled) throw new Error('locked after activity on ' + p.type);
-      if (p.type === 'notes' || p.type === 'title') { await next(); if (p.type === 'notes' && !q('.psummary')) throw new Error('first Next did not show all the points on notes'); if (p.type === 'title' && q('.tbox .w:not(.on)')) throw new Error('first Next did not finish the title text'); }  // first Next completes the animated text
+      if (p.type === 'notes' || p.type === 'title') { await next(); if (p.type === 'notes' && !q('.psummary') && !q('.welcome .fsn-bar.ready')) throw new Error('first Next did not show all the points on notes'); if (p.type === 'title' && q('.tbox .w:not(.on)')) throw new Error('first Next did not finish the title text'); }  // first Next completes the animated text
       await next();
     }
   }
@@ -59,8 +59,10 @@
     if (it.type === 'lesson') { await lesson(it); log(t.id + ':' + it.id, 'ok'); } else log(t.id + ':' + it.id, await questions(it, t.id === 't1' ? 1 : -1));
     if (!q('.map')) throw new Error('did not return to map after ' + it.id);
   }
-  if (mod.game.fusion) { ictl.runItem(mod, null, { type: 'game', title: 'Module game', fusion: mod.game.fusion }); await w(500); const G = window.__fgame; G.run(); for (let z = 0; z < 300 && !G.done; z++) await w(100); log('game result', G.done ? 'fusion game finished' : 'FAILED'); await next(); } else {
-  ictl.runItem(mod, null, { type: 'game', title: 'Module game', rounds: mod.game.rounds }); await w(400);
+  ictl.runItem(mod, null, { ...mod.game, type: 'game', title: 'Module game' }); await w(600);
+  if (window.__tree) { const G = window.__tree; G.run(); for (let z = 0; z < 400 && !G.done; z++) await w(100); log('game result', G.done ? 'tree game finished' : 'FAILED'); await next(); }
+  else if (window.__fgame) { const G = window.__fgame; G.run(); for (let z = 0; z < 300 && !G.done; z++) await w(100); log('game result', G.done ? 'fusion game finished' : 'FAILED'); await next(); }
+  else {
   for (let r = 0; r < mod.game.rounds.length; r++) { const ans = mod.game.rounds[r].answer.toUpperCase(); const keys = r === 1 ? 'QZXJWBMKF'.split('').filter((c) => !ans.includes(c)).slice(0, 6) : [...new Set(ans.split(''))]; for (const ch of keys) qa('.key').find((k) => k.textContent === ch).click(); await w(100); log('game round ' + (r + 1), q('.gamefb').innerText.split('\n')[0]); q('.gamefb button').click(); await w(300); }
   log('game result', q('.result').innerText.split('\n').slice(0, 2).join(' ')); await next(); }
   ictl.runItem(mod, null, { type: 'assessment', title: 'Module assessment', ...mod.assessment }); await w(400); await next();

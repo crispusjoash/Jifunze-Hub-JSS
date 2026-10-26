@@ -1,0 +1,18 @@
+// engine19.js: global look-and-feel changes requested by the user.
+//  1. No cartoon scene backgrounds anywhere: every page sits on a clean white board (hotspot pages keep their picture because the picture IS the activity).
+//  2. Cartoon characters are replaced by cut-out photographs of real people whose lower edge fades into the page (like Fusion's guide kids).
+//  3. Topic title card: "By the end of this lesson, the learner should be able to:" followed by the outcome.
+(function () {
+  const baseStage = stage; stage = function (p) { if (p && (p.keepScene || p.type === 'hotspot' || /^ph-/.test(p.bg || ''))) return baseStage(p); if (p && /^bright-\d+$/.test(p.bg || '')) return baseStage(p);
+    const s = el('div', 'scene board'); (p && p.props || []).filter((o) => o.img).forEach((o) => s.insertAdjacentHTML('beforeend', `<img class="propimg" src="${ART.prop(o.img)}" style="left:${o.x}px;bottom:${o.y}px;height:${o.h}px" draggable="false">`)); return s; };
+  const GUIDE = { baraka: 'g_boy', zuri: 'g_girl', amani: 'g_teacher' }; const basePerson = person;
+  person = function (who, pose, h) { const g = GUIDE[who]; if (g) return `<img class="person cutg" src="${ART.cut(g)}" style="height:${Math.round((h || 230) * 1.15)}px" alt="" draggable="false">`; return basePerson(who, pose, h); };
+  kinds.title = (p, v, api) => {
+    const sc = stage({ bg: 'none' }); sc.classList.add('titlecard'); v.append(sc);
+    const outcome = p.heading; const box = el('div', 'tbox', `<div class="tlabel">Topic ${p.n} of ${p.total}</div><div class="tsub">By the end of this lesson, the learner should be able to:</div><h1>${outcome}</h1>${p.kiq ? `<div class="tkiq"><b>Key inquiry ${p.kiq.length > 1 ? 'questions' : 'question'}</b><ul>${p.kiq.map((q) => `<li>${q}</li>`).join('')}</ul></div>` : ''}`);
+    sc.append(box); const a = actor(sc, p.char || 'amani', 790, 'wave', 250); a.classList.add('talking');
+    const groups = [{ el: box.querySelector('.tsub') }, { el: box.querySelector('h1') }, ...[...box.querySelectorAll('.tkiq li')].map((li) => ({ el: li }))];
+    const pl = textPlayer(groups, { speed: 1.1, onDone: () => a.classList.remove('talking') });
+    return { advance: () => { if (!pl.finished) { pl.skip(); return true; } return false; } };
+  };
+})();

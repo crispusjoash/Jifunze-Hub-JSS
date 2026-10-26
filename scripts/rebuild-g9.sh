@@ -7,3 +7,4 @@ python scripts/audit-g9.py | tail -2
 python scripts/photoparts.py
 python scripts/kit41.py
 python scripts/kitmod.py
+python scripts/revision.py

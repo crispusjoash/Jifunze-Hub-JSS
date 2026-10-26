@@ -172,7 +172,7 @@ def add_revision(path):
     m = json.load(open(path, encoding='utf-8')); n = 0
     if 'topics' not in m: return
     for i, t in enumerate(m['topics']):
-        t['items'] = [it for it in t['items'] if not (it['id'] == 'rv' and it['pages'][0].get('auto'))]   # rebuild generated sheets; hand-written ones (4.1, 4.2) are kept
+        t['items'] = [it for it in t['items'] if not (it['id'] == 'rv' and it['pages'][0].get('auto') and not it['pages'][0].get('v'))]   # rebuild generated sheets; hand-written ones (4.1, 4.2) are kept
         if any(it['id'] == 'rv' for it in t['items']): continue
         nt = next((it for it in t['items'] if it['id'] == 'nt'), None)
         if not nt: continue

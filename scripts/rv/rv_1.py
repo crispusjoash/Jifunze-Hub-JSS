@@ -1,0 +1,213 @@
+"""Strand 1 revision notes: 1.1 Raised platforms, 1.2 Hazardous substances, 1.3 Self-exploration"""
+
+def build(h):
+    Q, P, UL, OL, TB, BOX, FIG, LAB, GAL, DIA = (h[k] for k in ('Q', 'P', 'UL', 'OL', 'TB', 'BOX', 'FIG', 'LAB', 'GAL', 'DIA'))
+    R = {}
+
+    # ===================================================== 1.1 SAFETY ON RAISED PLATFORMS
+    R['1-1', 't1'] = [
+        Q('What is a raised platform?',
+          P('A <b>raised platform</b> is any structure that lifts a person or their work <b>above the ground</b> so that a task can be reached or done at a comfortable height.'),
+          UL('It is used to <b>reach high places</b>, such as walls, roofs, ceilings and shelves.', 'It is used to <b>hold the work at a comfortable height</b>, such as a work bench.', 'Raised platforms are found at <b>school, at home, on building sites and in workshops</b>.')),
+        Q('What types of raised platforms are used in performing tasks?',
+          DIA('tree', 'Types of raised platforms', root='Raised platforms', groups=[
+              {'h': 'For climbing and reaching', 'items': ['Ladder (straight or extension)', 'Step ladder'], 'col': 'b'},
+              {'h': 'For supporting the worker or the work', 'items': ['Trestle', 'Stand or stool', 'Work bench'], 'col': 'g'},
+              {'h': 'Moved from place to place', 'items': ['Mobile platform (on wheels)', 'Ramp (a slope)'], 'col': 'a'}]),
+          GAL('Meet the raised platforms', 'The raised platforms you should be able to name'),
+          TB(['Platform', 'What it is', 'Where it is used'],
+             ['<b>Ladder</b>', 'Straight or extension ladder that leans against a wall', 'Reaching high walls, roofs and tall shelves'],
+             ['<b>Step ladder</b>', 'Self-standing steps with a hinged frame', 'Shelves, ceilings and light fittings'],
+             ['<b>Trestle</b>', 'A pair of supports that holds a board or plank at working height', 'Painting, making a walking or work platform'],
+             ['<b>Stand or stool</b>', 'A sturdy frame or stool to stand on or to hold equipment', 'Short jobs at a small height'],
+             ['<b>Mobile platform</b>', 'A platform with wheels that can be moved along a building', 'Painting, repairs and cleaning walls'],
+             ['<b>Work bench</b>', 'A strong table at working height', 'Making and repairing items in a workshop'],
+             ['<b>Ramp</b>', 'A slope joining a lower level and a higher level', 'Moving people, wheelchairs and loads to a higher level'])),
+        Q('What are the parts of a step ladder and a workshop stool?',
+          LAB('A step ladder'), LAB('A workshop stool')),
+    ]
+    R['1-1', 't2'] = [
+        Q('What are the risks of working on raised platforms?',
+          P('A <b>risk</b> is the chance that something will cause harm. Working at a height carries these risks:'),
+          TB(['Risk', 'What can cause it', 'What can happen'],
+             ['<b>Falls from height</b>', 'Loss of balance, standing on the top step, leaning too far, tiredness', 'Broken bones, head injuries, even death'],
+             ['<b>Slipping or tipping of the platform</b>', 'Wet, soft or uneven ground; ladder at the wrong angle', 'The worker falls with the platform'],
+             ['<b>Collapse</b>', 'A weak, damaged or overloaded platform', 'Serious injury and damage to property'],
+             ['<b>Falling tools and materials</b>', 'Tools left on the platform or carried in the hands', 'People below are hurt'],
+             ['<b>Electric shock</b>', 'A metal ladder near power lines', 'Burns, shock, death'],
+             ['<b>Bad weather and poor light</b>', 'Strong wind, rain, darkness', 'A fall becomes more likely'],
+             ['<b>Careless behaviour</b>', 'Hurry, tiredness, playing on the platform', 'Many accidents at work'])),
+        Q('How does an accident happen on a raised platform?',
+          DIA('flow', 'A typical chain of events that ends in a fall', steps=['Hurry or carelessness', 'Unsafe platform or ground (wet, damaged, uneven)', 'Loss of balance', 'Fall from height', 'Injury or death'], col='r'),
+          P('Most accidents can be <b>stopped at the first step</b>: check the platform, choose firm ground and work without hurry.')),
+        Q('Who and what can be harmed?',
+          UL('<b>The worker</b>: injury, pain, time off work and sometimes disability.', '<b>People below</b>: hurt by falling tools and materials.', '<b>Property</b>: damaged tools, buildings, windows and goods.', '<b>The community</b>: lost income, medical costs and lost working time.')),
+    ]
+    R['1-1', 't3'] = [
+        Q('How do you use a ladder safely?',
+          DIA('ladder', 'The 4 : 1 rule for the angle of a ladder'),
+          OL('<b>Inspect</b> the ladder: no cracks, loose rungs or bent parts.', '<b>Place</b> it on firm, level ground and keep it away from power lines.', '<b>Set the angle</b>: foot 1 m out for every 4 m of height.', '<b>Climb facing the ladder</b>, one rung at a time, with three points of contact.', '<b>Do not lean</b> far to the side, never stand on the top step and never overload it.', '<b>Avoid</b> working in strong wind, rain or poor light.'),
+          LAB('Climbing a ladder safely')),
+        Q('How do you stay safe on each type of platform?',
+          TB(['Platform', 'Safety rules'],
+             ['<b>Ladder</b>', 'Firm level ground, safe angle, three points of contact, never overreach'],
+             ['<b>Step ladder</b>', 'Open fully, lock the braces, never stand on the top step'],
+             ['<b>Trestle</b>', 'Set on level ground, lock the braces, do not overload the plank'],
+             ['<b>Stand or stool</b>', 'Use only a stable one; never stack things to make a step'],
+             ['<b>Mobile platform</b>', 'Lock the wheels when working; never move it with anyone on it'],
+             ['<b>Work bench</b>', 'Keep it tidy, secure the job; never stand on it'],
+             ['<b>Ramp</b>', 'Non-slip surface, safe slope, keep the way clear'])),
+        Q('What protective equipment (PPE) is used when working at height?',
+          TB(['PPE', 'Why it is used'],
+             ['<b>Safety helmet</b>', 'Protects the head from falls and falling objects'],
+             ['<b>Closed, non-slip shoes</b>', 'Grip the rungs and protect the feet'],
+             ['<b>Gloves</b>', 'Improve grip and protect the hands'],
+             ['<b>Safety harness</b>', 'Holds the worker when working high above the ground'],
+             ['<b>Tool belt or bag</b>', 'Keeps both hands free for holding on'])),
+        Q('What are the safety features of a mobile raised platform?',
+          LAB('Parts of a mobile raised platform')),
+    ]
+    R['1-1', 't4'] = [
+        Q('What is the importance of observing safety when working on raised platforms?',
+          UL('It <b>prevents falls, injuries and deaths</b>.', 'It <b>protects other people</b> from falling tools and materials.', 'It <b>prevents damage</b> to tools, buildings and property, and saves time and money.', 'It <b>builds responsibility</b> and good work habits.', 'It helps you and others <b>work confidently</b>.', 'Many workplaces and <b>laws require</b> safe working practices.'), kiq=True),
+        Q('How can you show that you value safety on raised platforms?',
+          UL('<b>Follow the rules</b> every time, even for a short job.', '<b>Inspect</b> the platform before use and <b>report faults</b>.', '<b>Warn others</b> when something is unsafe.', '<b>Wear</b> the right protective equipment.', '<b>Help others</b>: hold the ladder, keep the area clear and teach younger learners.')),
+    ]
+
+    # ===================================================== 1.2 HANDLING HAZARDOUS SUBSTANCES
+    R['1-2', 't1'] = [
+        Q('What is a hazardous substance?',
+          P('A <b>hazardous substance</b> is a substance that can <b>harm people, animals or the environment</b>.'),
+          UL('It may harm through the <b>skin or eyes</b>, when <b>swallowed</b> or <b>breathed in</b>, or by <b>catching fire</b>.', 'It can be a liquid, solid or gas.')),
+        Q('Which hazardous substances are found in our environment?',
+          GAL('Meet the hazardous substances', 'Common hazardous substances'),
+          TB(['Place', 'Examples', 'Danger'],
+             ['<b>At home</b>', 'Bleach, drain cleaners, paraffin, cooking gas', 'Burns, fire, poisoning'],
+             ['<b>At school</b>', 'Laboratory chemicals, fuel for burners', 'Burns, fire, poisoning'],
+             ['<b>On the farm</b>', 'Pesticides, weed killers, rat poison, fuel', 'Poisoning of people and animals'],
+             ['<b>Workshops and garages</b>', 'Petrol, battery acid, paint thinners, used oil', 'Fire, burns, pollution'],
+             ['<b>In waste</b>', 'Old batteries, empty chemical containers, used oil', 'Poison soil and water'])),
+        Q('What makes a car battery a hazardous substance?',
+          LAB('A car battery')),
+    ]
+    R['1-2', 't2'] = [
+        Q('How are hazardous substances classified?',
+          DIA('tree', 'Classes of hazardous substances', root='Hazardous substances', groups=[
+              {'h': 'Flammable', 'items': ['Petrol', 'Paraffin', 'Cooking gas', 'Methylated spirit'], 'col': 'o'},
+              {'h': 'Poisonous', 'items': ['Pesticides', 'Rat poison', 'Weed killers'], 'col': 'p'},
+              {'h': 'Corrosive', 'items': ['Battery acid', 'Caustic soda', 'Strong bleach'], 'col': 'r'},
+              {'h': 'Harmful', 'items': ['Mild irritants', 'Some cleaners and paints'], 'col': 'a'}]),
+          TB(['Class', 'Meaning', 'Precaution'],
+             ['<b>Flammable</b>', 'Catches fire easily', 'Keep away from flames, sparks and heat'],
+             ['<b>Poisonous</b>', 'Can make you very ill or kill you if swallowed, breathed in or absorbed', 'Never taste or breathe it; keep out of reach of children'],
+             ['<b>Corrosive</b>', 'Burns skin and eyes and eats away metal', 'Wear gloves, goggles and an apron'],
+             ['<b>Harmful</b>', 'Irritates skin or makes you ill in smaller amounts', 'Avoid contact and wash hands afterwards']),
+          P('A substance can belong to <b>more than one group</b>. Classify it by the <b>main hazard shown on its label</b>.')),
+        Q('What do the hazard symbols mean?',
+          FIG('Hazard symbols', ('icon:ghs-flame', 'Flammable', 'Catches fire easily.'), ('icon:ghs-skull', 'Poisonous', 'Can kill if swallowed or breathed in.'), ('icon:ghs-acid', 'Corrosive', 'Burns skin and eyes.'), ('icon:ghs-exclam', 'Harmful', 'Irritates or harms in smaller amounts.'))),
+    ]
+    R['1-2', 't3'] = [
+        Q('Why are hazardous substances labelled?',
+          UL('To <b>warn people</b> of the hazard.', 'To tell users <b>how to use</b> the substance safely and what to wear.', 'To give <b>first-aid and emergency</b> instructions.', 'To explain <b>how to store and dispose</b> of it.', 'To <b>identify the contents</b> so that nobody uses or mixes it by mistake.', 'Because <b>safety rules and laws</b> require it.'), kiq=True),
+        Q('What information is found on a safety label?',
+          DIA('label', 'The parts of a safety label'),
+          TB(['Part of the label', 'What it tells you'],
+             ['<b>Signal word</b> (Danger or Warning)', 'How serious the hazard is'],
+             ['<b>Name and contents</b>', 'What the substance is'],
+             ['<b>Hazard symbol</b>', 'The kind of danger'],
+             ['<b>Hazard statement</b>', 'What harm it can cause'],
+             ['<b>Precautions</b>', 'What to wear and what to avoid'],
+             ['<b>First aid</b>', 'What to do after an accident'],
+             ['<b>Storage, disposal and expiry date</b>', 'How to keep it, how to get rid of it and when it is no longer safe'])),
+        Q('How do you read and interpret a label before using a substance?',
+          OL('Read the <b>name</b> to be sure it is the right substance.', 'Look at the <b>symbol</b> and <b>signal word</b> to know the danger.', 'Read the <b>precautions</b> and put on the PPE named.', 'Note the <b>first-aid</b> advice before you start.', 'Check the <b>expiry date</b> and the <b>storage</b> instructions.', 'For workplaces, read the <b>manual or safety sheet</b> for more detail.')),
+    ]
+    R['1-2', 't4'] = [
+        Q('How are hazardous substances handled?',
+          OL('<b>Read the label</b> and instructions first.', 'Wear the right <b>PPE</b>: gloves, goggles, mask, apron and closed shoes.', 'Work in a <b>well-ventilated place</b> away from flames.', '<b>Never mix</b> chemicals, and never taste, smell or play with them.', 'Keep the substance in its <b>original container</b> and label anything you pour out.', '<b>Store</b> safely, <b>dispose</b> correctly and <b>wash your hands</b> afterwards.', 'Know the <b>first-aid</b> steps and tell an adult if there is an accident.'), kiq=True),
+        Q('What protective equipment (PPE) is worn when handling hazardous substances?',
+          GAL('Meet the PPE signs', 'Personal protective equipment'),
+          LAB('Protective equipment (PPE)')),
+        Q('How are hazardous substances stored and disposed of?',
+          TB(['Do', 'Do not'],
+             ['Keep them in the <b>original labelled container</b>', 'Never keep them in drink bottles'],
+             ['Store in a <b>cool, airy place</b> away from heat, flames and sunlight', 'Never leave them in the sun or near a fire'],
+             ['Keep them <b>out of reach</b> of children and animals', 'Never store them where children can reach'],
+             ['Store <b>different groups apart</b>, for example flammables away from acids', 'Never store incompatible substances together'],
+             ['Take waste to a <b>proper disposal point</b> and follow the label', 'Never pour them down drains or on the ground'])),
+        Q('What should you do after an accident?',
+          TB(['Situation', 'What to do'],
+             ['<b>In the eyes</b>', 'Rinse with plenty of clean running water for several minutes and get help'],
+             ['<b>On the skin</b>', 'Remove contaminated clothing and rinse well with water'],
+             ['<b>Swallowed</b>', 'Do not make the person vomit unless the label says so; get medical help quickly'],
+             ['<b>Breathed in</b>', 'Move to fresh air'],
+             ['<b>Fire</b>', 'Raise the alarm, leave the area and call for help']),
+          BOX('Always tell an adult and show them the label.')),
+        Q('How is a fire extinguisher used?',
+          DIA('flow', 'The steps of using a water fire extinguisher', steps=['Pull out the safety pin', 'Aim the nozzle at the base of the fire', 'Squeeze the lever', 'Sweep from side to side'], col='r'),
+          LAB('Parts of a fire extinguisher'),
+          BOX('Never use water on petrol, paraffin or electrical fires. If the fire is big, raise the alarm and leave.', 'Warning')),
+    ]
+    R['1-2', 't5'] = [
+        Q('Why is it important to observe safety when handling hazardous substances?',
+          UL('It <b>prevents burns, fires and poisoning</b>.', 'It protects <b>children and animals</b>, who may not know the danger.', 'It <b>protects the environment</b>: wrong disposal pollutes soil, water and air.', 'It shows <b>responsibility and care</b> for others.', 'It follows <b>rules and laws</b> and protects the community.')),
+        Q('How can you show that you value safety with hazardous substances?',
+          UL('Always <b>read the label</b> and follow it.', '<b>Wear PPE</b> every time, even for a short job.', '<b>Store and dispose</b> of substances correctly.', '<b>Warn others</b> and report spills and damaged containers.', 'Teach younger children to <b>keep away</b> from hazardous substances.')),
+    ]
+
+    # ===================================================== 1.3 SELF-EXPLORATION AND CAREER DEVELOPMENT
+    R['1-3', 't1'] = [
+        Q('What are talents and abilities?',
+          TB(['Term', 'Meaning', 'Example'],
+             ['<b>Talent</b>', 'A natural gift that you are born with', 'A great singing voice'],
+             ['<b>Ability</b>', 'A skill you build through learning and practice', 'Playing the guitar well after months of practice']),
+          P('Most people have <b>several talents and abilities</b>. <b>Self-exploration</b> is how you discover yours.')),
+        Q('What types of talents do people have?',
+          GAL('Types of talent', 'Some types of talent')),
+        Q('How are talents and abilities nurtured?',
+          UL('<b>Practise regularly</b> and set small goals.', '<b>Join clubs and societies</b> and take part in school activities.', '<b>Learn from</b> mentors, teachers and resource persons.', '<b>Welcome feedback</b> and learn from mistakes.', '<b>Display</b> your talents at shows and competitions.', 'Keep up your <b>studies, health and rest</b>.', 'Be <b>patient and positive</b>: talents grow over time.'), kiq=True),
+        Q('How can talents and abilities be displayed?',
+          UL('<b>Clubs and societies</b>: drama, music, science, debating and sports.', '<b>School events</b>: talent shows, concerts, matches and exhibitions.', '<b>Competitions</b> at school, county and national level.', '<b>Community events</b> and school open days.'),
+          BOX('Displaying a talent gives you feedback and confidence. Working with others builds cooperation and respect for different talents.')),
+        Q('What does it mean to know yourself?',
+          LAB('Know yourself')),
+    ]
+    R['1-3', 't3'] = [
+        Q('Which careers can talents and abilities lead to?',
+          DIA('tree', 'Talents and the careers they can lead to', root='Talents and abilities', groups=[
+              {'h': 'Music', 'items': ['Musician', 'Sound engineer', 'Music teacher'], 'col': 'p'},
+              {'h': 'Sport', 'items': ['Athlete', 'Coach', 'Physiotherapist'], 'col': 'g'},
+              {'h': 'Technology', 'items': ['Software developer', 'ICT technician', 'Robotics engineer'], 'col': 'b'},
+              {'h': 'Farming', 'items': ['Farmer', 'Agricultural officer', 'Veterinary doctor'], 'col': 'k'}]),
+          TB(['Talent or ability', 'Possible careers'],
+             ['Art and design', 'Graphic designer, architect, animator'],
+             ['Speaking', 'Presenter, lawyer, teacher'],
+             ['Caring for people', 'Nurse, doctor, counsellor'],
+             ['Building and making', 'Carpenter, engineer, mechanic'])),
+        Q('How have real Kenyans used their talents?',
+          GAL('Real Kenyans using their talents', 'Talents can grow into careers')),
+        Q('How do you find out about a career from a resource person?',
+          P('A <b>resource person</b> is someone who works in a career you are curious about. Ask:'),
+          OL('What education and skills does the job need?', 'What does a normal working day look like?', 'What challenges and rewards does the job have?', 'How did you start, and what advice do you have?'),
+          BOX('Thank the person and write down what you learn.')),
+    ]
+    R['1-3', 't4'] = [
+        Q('What is the difference between ethical and unethical use of talents and abilities?',
+          TB(['', 'Ethical use', 'Unethical use'],
+             ['<b>Meaning</b>', 'Honest, fair and respectful', 'Dishonest or unfair'],
+             ['<b>Examples</b>', 'Performing your own song and crediting others; accepting the result of a fair competition', 'Copying work, cheating in a competition, using skills to trick people'],
+             ['<b>Effect</b>', 'Builds integrity, trust and a good reputation', 'Harms others and destroys trust'])),
+        Q('How can you use your talents and abilities ethically?',
+          UL('<b>Give credit</b> to people whose ideas or work you use.', 'Use your talent to <b>help others</b>, not to harm or cheat them.', 'Be <b>honest</b> about what you can do.', '<b>Share the stage</b> and respect other performers.', 'Accept the result of a <b>fair competition</b>.')),
+    ]
+    R['1-3', 't5'] = [
+        Q('How do you choose a career based on your talents and abilities?',
+          DIA('flow', 'Steps in choosing a career', steps=['Know yourself: talents, interests and values', 'Find out about careers: books, internet, resource people', 'Talk to people who do the job and to your teachers', 'Match your talents to what the career needs', 'Plan the subjects and training you will need'], col='b'),
+          BOX('Choose a career that fits your talents, interests and values, not only one that pays well.')),
+        Q('How do you make a presentation on your career of choice?',
+          DIA('hub', 'What to include in the presentation', centre='My career of choice', items=['Who I am: my talents, abilities and interests', 'The career: what people in it do', 'Why it fits me: how my talents match the job', 'What I need: subjects, training and skills', 'My first steps: clubs, practice and people to learn from'], col='p'),
+          P('Speak <b>clearly and honestly</b> and welcome questions.')),
+        Q('Why is self-exploration necessary for career development?',
+          UL('It helps you <b>know</b> your talents, interests and values.', 'It helps you <b>match yourself to careers</b> that suit you.', 'It helps you make <b>informed choices</b> about subjects and training.', 'It helps you <b>avoid choosing</b> a career that does not suit you.', 'It builds <b>confidence</b> and a sense of purpose.', 'It leads to <b>satisfaction and success</b> in work.'), kiq=True),
+    ]
+    return R

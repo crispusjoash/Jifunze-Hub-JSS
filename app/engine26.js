@@ -12,6 +12,7 @@
   const AW = 640, AH = 452, fast = () => !!window.ictlFast;
   // pictures: 'name' = cut-out photo; 'icon:key' / 'pic:key' = module icons and photos; 'char:name[:pose]' = guide character
   const imgSrc = (k) => { if (!k) return ''; const m = /^(icon|pic|char):(.+)$/.exec(k); if (!m) return ART.cut(k); if (m[1] === 'icon') return ART.icon(m[2]) || ART.pic(m[2]) || ''; if (m[1] === 'pic') return ART.pic(m[2]) || ART.icon(m[2]) || ''; const [c, pose] = m[2].split(':'); return ART.char(c, pose || 'wave'); };
+  window.__imgSrc = imgSrc;
   const gloss = (html, mod) => {   // glossary words in notepad text: coloured and clickable, like Fusion's pink glossary links
     const g = (mod && mod.glossary) || []; let out = html;
     g.forEach((x) => { const term = x.term || x.word || x[0]; if (!term || out.includes('data-gl="' + term + '"')) return; const rx = new RegExp(`(^|[^\\w>])(${term.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}(?:s|es)?)(?![\\w<])`, 'i'); out = out.replace(rx, `$1<span class="gl" data-gl="${esc(term)}">$2</span>`); });

@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<title>Tower of Knowledge</title>
+<!-- Tower of Knowledge: the tower-building game "tower_game" by BMQB / iamkun (MIT licence, see LICENSE-tower_game.txt, main.js is its unmodified build),
+     with a question gate added by Jifunze Hub: a block can only be dropped after a correct answer. -->
+<style>
+@font-face{font-family:wenxue;src:url(assets/wenxue.woff),url(assets/wenxue.ttf)}
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{height:100%;overflow:hidden}
+body{font-family:"Segoe UI",Arial,sans-serif;background:#f95240 url(assets/main-bg.png);color:#1d1330}
+#app{display:flex;height:100%;align-items:stretch;justify-content:center}
+#stage{position:relative;flex:none;overflow:hidden;background:#f05a50}
+#canvas{position:absolute;left:0;top:0;width:100%;height:100%}
+.hide{display:none!important}
+#loading,#landing{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;color:#fff}
+#loading{background:#f05a50}#loading img{width:60%}#loading .bar{width:70%;height:12px;border:3px solid #fff;border-radius:10px;margin:10px 0}#loading .pc{height:100%;width:0;background:#fff;border-radius:10px}
+#landing{justify-content:space-between;padding:6% 0}#landing .title{width:62%;animation:sw 2s ease-in-out alternate infinite;transform-origin:top center}#landing .start{width:66%;cursor:pointer}
+@keyframes sw{0%{transform:rotate(5deg)}100%{transform:rotate(-5deg)}}
+#panel{flex:1;max-width:560px;min-width:230px;background:#fffaf0;border-left:5px solid #e8a42b;padding:10px 14px;display:flex;flex-direction:column;gap:8px;overflow:auto}
+.hd{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.hd h1{font:900 19px "Segoe UI";color:#4b1fa3;flex:1;min-width:140px}
+.chip{background:#fff;border:2px solid #d9c9ee;border-radius:14px;padding:1px 10px;font:800 12.5px "Segoe UI";color:#4b1fa3}.chip b{color:#c26a00}
+.card{background:#fff;border:2px solid #d9c9ee;border-radius:12px;padding:10px 12px}
+.qn{font:800 12px "Segoe UI";color:#6a1fd0;letter-spacing:.5px;text-transform:uppercase;margin-bottom:3px}
+.qq{font:700 15.5px/1.4 "Segoe UI"}
+.opts{display:grid;gap:6px;margin-top:8px}
+.opts button{display:flex;gap:9px;align-items:flex-start;text-align:left;background:#f3ecff;border:2px solid #cdb8f0;border-radius:10px;padding:6px 10px;font:600 14px/1.35 "Segoe UI";color:#1d1330;cursor:pointer}
+.opts button span{flex:none;background:#6a1fd0;color:#fff;border-radius:50%;width:22px;height:22px;text-align:center;font:800 12px/22px "Segoe UI"}
+.opts button:hover:not(:disabled){background:#e6d8ff}.opts button:disabled{cursor:default}
+.opts button.ok{background:#d8f5e2;border-color:#2e9e5b}.opts button.bad{background:#fde0dc;border-color:#c0392b}
+.msg{font:700 14px/1.4 "Segoe UI";min-height:20px}.msg.good{color:#1f7a45}.msg.bad{color:#b0301f}
+#drop{align-self:stretch;border:0;border-radius:14px;padding:10px;font:900 18px "Segoe UI";letter-spacing:1px;color:#fff;background:#b9b3c6;cursor:not-allowed}
+#drop.on{background:linear-gradient(#ff8a3d,#e85d04);cursor:pointer;animation:pulse .9s ease-in-out infinite alternate;box-shadow:0 3px 0 #a33f00}
+@keyframes pulse{to{transform:scale(1.03)}}
+.how{font:600 13.5px/1.5 "Segoe UI"}.how li{margin:3px 0 3px 18px}
+.big{font:900 24px "Segoe UI";color:#4b1fa3}
+.go{align-self:flex-start;border:0;border-radius:16px;padding:8px 22px;font:900 15px "Segoe UI";color:#fff;background:#2e9e5b;cursor:pointer}
+.res{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:8px 0}.res div{background:#f3ecff;border-radius:8px;padding:5px 9px;font:700 13px "Segoe UI"}.res b{display:block;font:900 20px "Segoe UI";color:#4b1fa3}
+.pass{background:#d8f5e2;border:2px solid #2e9e5b;border-radius:10px;padding:6px 10px;font:800 13.5px "Segoe UI";color:#1f7a45}
+</style></head>
+<body>
+<div id="app">
+  <div id="stage">
+    <canvas id="canvas" class="hide"></canvas>
+    <div id="loading"><img src="assets/main-loading.gif" alt=""><div class="bar"><div class="pc"></div></div><div id="ld">Loading...</div></div>
+    <div id="landing" class="hide"><img class="title" src="assets/main-index-title.png" alt="Tower"><img id="start" class="start" src="assets/main-index-start.png" alt="Start"></div>
+  </div>
+  <div id="panel"></div>
+</div>
+<script src="main.js"></script>
+<script>
+(function () {
+  var $ = function (s) { return document.querySelector(s); };
+  var Q = [], PASS = 6, SOUND = true, order = [], qi = 0, cur = null, armed = false, started = false, over = false, passed = false;
+  var asked = 0, right = 0, streak = 0, best = 0, floors = 0, lost = 0, score = 0, game = null, orig = null, booted = false;
+  var panel = $('#panel');
+  var post = function (o) { try { parent.postMessage(Object.assign({ type: 'tower' }, o), '*'); } catch (e) {} };
+  var shuffle = function (a) { var r = a.slice(); for (var i = r.length - 1; i > 0; i--) { var j = Math.floor(Math.random() * (i + 1)), t = r[i]; r[i] = r[j]; r[j] = t; } return r; };
+  var plain = function (h) { var d = document.createElement('div'); d.innerHTML = h; return d.textContent; };
+
+  function size() {
+    var H = window.innerHeight, W = window.innerWidth, sw = Math.min(H / 1.5, W * 0.46);
+    sw = Math.floor(sw); var st = $('#stage'); st.style.width = sw + 'px'; st.style.height = Math.floor(sw * 1.5) + 'px'; st.style.alignSelf = 'center';
+    return [sw, Math.floor(sw * 1.5)];
+  }
+  function chips() { return '<span class="chip">Floors <b id="cf">' + floors + '</b></span><span class="chip">Streak <b id="cs">' + streak + '</b></span><span class="chip">Best <b id="cb">' + best + '</b></span><span class="chip">Lives <b id="cl">' + Math.max(0, 3 - lost) + '</b></span>'; }
+  function head() { return '<div class="hd"><h1>Tower of Knowledge</h1>' + chips() + '</div>'; }
+  function refreshChips() { var m = { cf: floors, cs: streak, cb: best, cl: Math.max(0, 3 - lost) }; for (var k in m) { var n = document.getElementById(k); if (n) n.textContent = m[k]; } }
+
+  function showHow() {
+    panel.innerHTML = '<div class="hd"><h1>Tower of Knowledge</h1></div><div class="card how"><b>How to play</b><ul><li>Answer the question. A <b>right answer unlocks one block</b>; a wrong answer gives you no block.</li><li>When the block swings over the tower, press <b>DROP</b> (or the space bar, or click the tower).</li><li>Build <b>' + PASS + ' floors</b> to pass. You have 3 lives: a block that falls off costs one.</li><li>Keep a streak of right answers going. Perfect drops score extra.</li></ul></div><div class="msg">Press the START picture on the left to begin.</div>';
+  }
+  function nextQuestion() {
+    if (over) return;
+    if (qi >= order.length) { order = shuffle(Q.map(function (_, i) { return i; })); qi = 0; }
+    cur = Q[order[qi++]]; asked++; var letters = 'ABCD';
+    panel.innerHTML = head() + '<div class="card"><div class="qn">Question ' + asked + '</div><div class="qq">' + cur.q + '</div><div class="opts">' + cur.opts.map(function (o, i) { return '<button data-i="' + i + '"><span>' + letters[i] + '</span><i style="font-style:normal">' + o.t + '</i></button>'; }).join('') + '</div></div><div class="msg" id="msg">Answer to unlock a block.</div><button id="drop" disabled>DROP</button>';
+    panel.querySelectorAll('.opts button').forEach(function (b) { b.onclick = function () { answer(+b.dataset.i); }; });
+    $('#drop').onclick = function () { tryDrop(); };
+  }
+  function answer(i) {
+    if (!cur || armed) return; var bs = panel.querySelectorAll('.opts button'), ok = cur.opts[i].ok; var c = cur; cur = null;
+    bs.forEach(function (b) { b.disabled = true; }); bs[i].classList.add(ok ? 'ok' : 'bad');
+    var m = $('#msg'), d = $('#drop');
+    if (ok) {
+      right++; streak++; best = Math.max(best, streak); armed = true; refreshChips();
+      m.className = 'msg good'; m.textContent = 'Correct! Streak ' + streak + '. Press DROP when the block is over the tower.'; d.disabled = false; d.className = 'on';
+    } else {
+      streak = 0; refreshChips(); c.opts.forEach(function (o, k) { if (o.ok) bs[k].classList.add('ok'); });
+      m.className = 'msg bad'; m.textContent = 'Not this time, so no block. The right answer is marked. Next question...';
+      setTimeout(nextQuestion, window.ictlFast ? 30 : 2200);
+    }
+  }
+  function tryDrop() {
+    if (!started || over || !game) return;
+    if (!armed) { var m = $('#msg'); if (m && cur) { m.className = 'msg bad'; m.textContent = 'Answer the question first to unlock the block.'; } return; }
+    var b = game.getInstance('block_' + game.getVariable('BLOCK_COUNT'));
+    if (!b || b.status !== 'SWING') return;
+    orig();
+    if (b.status !== 'SWING') { armed = false; var d = $('#drop'); if (d) { d.disabled = true; d.className = ''; } setTimeout(nextQuestion, window.ictlFast ? 30 : 900); }
+  }
+  function finish() {
+    if (over) return; over = true; armed = false; var acc = asked ? Math.round(100 * right / Math.max(1, asked - (cur ? 1 : 0))) : 0;
+    var win = floors >= PASS;
+    panel.innerHTML = '<div class="hd"><h1>Tower of Knowledge</h1></div><div class="card"><div class="big">' + (win ? 'Well done!' : 'The tower fell!') + '</div><div class="res"><div><b>' + floors + '</b>floors built</div><div><b>' + score + '</b>score</div><div><b>' + best + '</b>best streak</div><div><b>' + right + '</b>right answers</div></div>' +
+      (win ? '<div class="pass">You built ' + PASS + ' floors or more: module game passed.</div>' : '<p class="how">You need ' + PASS + ' floors to pass. Answer carefully and drop the block when it is over the tower.</p>') + '<br><button class="go" id="again">Play again</button></div>';
+    $('#again').onclick = function () { location.reload(); };
+    post({ ev: 'over', floors: floors, score: score, best: best, right: right, pass: win });
+  }
+
+  function boot() {
+    if (booted) return; booted = true; var s = size(), gw = s[0], gh = s[1];
+    var canvasReady = false, domReady = document.readyState === 'complete';
+    var option = { width: gw, height: gh, canvasId: 'canvas', soundOn: SOUND,
+      setGameScore: function (v) { score = v; },
+      setGameSuccess: function (f) { floors = f; refreshChips(); if (f >= PASS && !passed) { passed = true; post({ ev: 'pass', floors: f }); var m = $('#msg'); if (m && !over) { m.className = 'msg good'; m.textContent = PASS + ' floors built: module game passed! Keep going for a higher tower.'; } } },
+      setGameFailed: function (f) { lost = f; refreshChips(); if (f >= 3) setTimeout(finish, window.ictlFast ? 100 : 1600); } };
+    game = TowerGame(option);
+    var showLanding = function () { $('#canvas').classList.remove('hide'); setTimeout(function () { $('#loading').classList.add('hide'); $('#landing').classList.remove('hide'); }, window.ictlFast ? 50 : 800); };
+    game.load(function () { game.init(); orig = game.touchStartListener;
+      game.touchStartListener = function (ev) { var t = ev && ev.target; if (t && t.id !== 'canvas' && t.id !== 'drop') return; tryDrop(); }; },
+      function (st) { var p = Math.min(98, parseInt(st.success / st.total * 100, 10)); $('#ld').textContent = p + '%'; $('.pc').style.width = p + '%'; if (st.success === st.total && !canvasReady) { canvasReady = true; showLanding(); } });
+    $('#start').onclick = function () { if (started) return; started = true; $('#landing').classList.add('hide'); setTimeout(game.start, 400); nextQuestion(); };
+    document.addEventListener('keydown', function (e) { if (e.code === 'Space' || e.key === ' ') { e.preventDefault(); tryDrop(); } });
+    showHow();
+  }
+
+  window.addEventListener('message', function (e) { var d = e.data || {}; if (d.type !== 'init') return; Q = (d.questions || []).filter(function (q) { return q.opts && q.opts.length >= 2 && q.opts.some(function (o) { return o.ok; }); }); PASS = d.pass || 6; SOUND = d.sound !== false; order = shuffle(Q.map(function (_, i) { return i; })); boot(); });
+  post({ ev: 'ready' });
+
+  // test hook: plays the game with perfect timing and right answers
+  window.__tw = { get state() { return { floors: floors, lost: lost, over: over, passed: passed, armed: armed, started: started, asked: asked, right: right, best: best }; },
+    auto: function (opts) { opts = opts || {}; var wrongEvery = opts.wrongEvery || 0, n = 0;
+      var lp = function () { if (over) return;
+        if (!started) { var st = $('#start'); if (st && !$('#landing').classList.contains('hide')) st.click(); }
+        else if (cur && !armed) { var idx = cur.opts.findIndex(function (o) { return o.ok; }); n++; if (wrongEvery && n % wrongEvery === 0) idx = cur.opts.findIndex(function (o) { return !o.ok; }); answer(idx); }
+        else if (armed && game) { var b = game.getInstance('block_' + game.getVariable('BLOCK_COUNT')), line = game.getInstance('line');
+          if (b && b.status === 'SWING' && line) { var x = b.weightX - b.calWidth, tx = floors === 0 ? line.collisionX / 2 : line.x + b.calWidth; if (Math.abs(x - tx) < b.calWidth * 0.12 || opts.blind) tryDrop(); } }
+        setTimeout(lp, 8); }; lp(); } };
+})();
+</script></body></html>

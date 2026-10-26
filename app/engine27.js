@@ -154,6 +154,20 @@
     return p.bonus ? {} : { gate: true };
   };
 
+  // =============== TOWER OF KNOWLEDGE ===============
+  // The open-source tower_game (iamkun / BMQB, MIT, app/tower/) runs in a frame next to the module's questions: a right answer unlocks one block drop.
+  kinds.towergame = (p, v, api) => {
+    const sc = el('div', 'scene fz tw2'); v.append(sc); const fr = document.createElement('iframe'); fr.src = 'tower/index.html'; fr.className = 'tw-frame'; fr.title = 'Tower of Knowledge'; sc.append(fr);
+    let finished = false, won = false;
+    const on = (e) => { if (!fr.isConnected) { window.removeEventListener('message', on); return; } if (e.source !== fr.contentWindow) return; const d = e.data || {}; if (d.type !== 'tower') return;
+      if (d.ev === 'ready') fr.contentWindow.postMessage({ type: 'init', questions: p.questions, pass: p.pass || 6, sound: !sfx.muted }, '*');
+      else if (d.ev === 'pass' && !won) { won = true; api.record(true); sfx.play('cheer'); api.unlock(); bar(sc, 'Module game passed. Click on Next to continue.', true); }
+      else if (d.ev === 'over') { finished = true; if (!won) pass(api, sc, false); } };
+    window.addEventListener('message', on); bar(sc, 'Answer the question, then drop the block. Build 6 floors to pass.');
+    window.__tower = { run() { const lp = () => { const w = fr.contentWindow; if (finished || won) return; if (w && w.__tw) { if (!w.__tw.running) { w.__tw.running = true; w.__tw.auto(); } } setTimeout(lp, 100); }; lp(); }, get done() { return finished || won; }, get frame() { return fr; } };
+    return { gate: true };
+  };
+
   // the game room: one card per game, each with its Fusion picture; finishing any game with 60% passes the module game
   kinds.gamehub = (p, v, api) => {
     const room = el('div', 'scene fz gr2'); v.append(room);
@@ -161,7 +175,7 @@
       room.innerHTML = `<div class="gr-title">Module game</div><p class="gr-sub">Choose a game. Every game uses this module's questions. Score 60% or more in any game to pass.</p><div class="gr-cards">${p.games.map((g, i) => `<button data-i="${i}" class="gr-card g-${g.id}"><span class="pic"><img src="${g.pic}" alt=""></span><b>${esc(g.name)}</b><em>${esc(g.blurb)}</em><span class="go">Play</span></button>`).join('')}</div>`;
       room.querySelectorAll('.gr-card').forEach((b) => b.onclick = () => open(p.games[+b.dataset.i])); bar(room, 'Choose a game to play.'); };
     let passed = false; const sub = { ...api, unlock() { passed = true; api.unlock(); } };
-    const open = (g) => { sfx.play('click'); room.style.display = 'none'; const wrap = el('div', 'gm-game'); v.append(wrap); const back = el('button', 'gm-back', 'All games'); back.onclick = () => { ['__tree', '__buzz', '__hang', '__mil'].forEach((n) => delete window[n]); menu(); }; wrap.append(back); kinds[g.id](g.page, wrap, sub); };
+    const open = (g) => { sfx.play('click'); room.style.display = 'none'; const wrap = el('div', 'gm-game'); v.append(wrap); const back = el('button', 'gm-back', 'All games'); back.onclick = () => { ['__tree', '__buzz', '__hang', '__mil', '__tower'].forEach((n) => delete window[n]); menu(); }; wrap.append(back); kinds[g.id](g.page, wrap, sub); };
     menu(); window.__room = { open: (i) => open(p.games[i]), get games() { return p.games.length; }, get passed() { return passed; } };
     return { gate: true };
   };
@@ -174,13 +188,14 @@
     return { q: `${q.q}<div class="bz-claim">Answer: <b>${o.t}</b></div>`, ok: showRight }; });
   const GAMES = [{ id: 'hangman', name: "Hangman's adventures", blurb: 'Fill the blanks before Hangman gets into trouble.', pic: F('hang', 'happy') },
     { id: 'buzzer', name: 'Win all 10 prizes', blurb: 'Hit TRUE or FALSE on the buzzers before the time is up.', pic: F('buzz', 'buzzer') },
-    { id: 'treegame', name: 'Plant trees, cut CO2', blurb: 'Every right answer plants a tree on the island.', pic: F('tree', 'tree1') }];
+    { id: 'treegame', name: 'Plant trees, cut CO2', blurb: 'Every right answer plants a tree on the island.', pic: F('tree', 'tree1') },
+    { id: 'towergame', name: 'Tower of Knowledge', blurb: 'A right answer unlocks a block. Drop it on the tower and build 6 floors.', pic: 'tower/assets/block.png' }];
   const prev = playGame; playGame = function (mod, item, strip, done) {
     const all = bank(mod, 10); if (all.length < 4) return prev(mod, item, strip, done);
     const words = bank(mod, 60).filter((q) => { const a = q.opts.find((o) => o.ok); return a && q.opts.length >= 3 && /^[A-Za-z][A-Za-z '\-]{2,20}$/.test(plain(a.t).trim()) && /[^AEIOU\s'\-]/i.test(plain(a.t)); }).slice(0, 8).map((q) => ({ q: q.q, a: plain(q.opts.find((o) => o.ok).t).trim() }));
     const games = [];
     if (words.length >= 4) games.push({ ...GAMES[0], page: { type: 'hangman', words } });
-    games.push({ ...GAMES[1], page: { type: 'buzzer', questions: tf(shuffle(all)) } }, { ...GAMES[2], page: { type: 'treegame', questions: all } });
+    games.push({ ...GAMES[1], page: { type: 'buzzer', questions: tf(shuffle(all)) } }, { ...GAMES[2], page: { type: 'treegame', questions: all } }, { ...GAMES[3], page: { type: 'towergame', questions: bank(mod, 40), pass: 6 } });
     return playLesson(mod, { pages: [{ type: 'gamehub', games }] }, strip, done);
   };
   // Who wants to be a millionaire? follows the module assessment (as in Fusion, where it sits in the quiz section). It is a bonus round: it does not change the assessment result.

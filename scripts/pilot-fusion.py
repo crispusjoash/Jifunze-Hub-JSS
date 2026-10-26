@@ -25,12 +25,12 @@ for t in m['topics']:
     t['items'] = [i for i in t['items'] if not str(i['id']).startswith('fx_')]
 def put(tid, after_idx, les):
     t = next(x for x in m['topics'] if x['id'] == tid); t['items'].insert(after_idx, les)
-put('t1', 1, L('fx_hub', 'Explore the driving tools', HUB)); put('t2', 1, L('fx_sim', 'Pick the right tool', SIM)); put('t3', 1, L('fx_story', 'Baraka mends the stool', STORY))
+put('t1', 1, L('fx_hub', 'Explore the driving tools', HUB)); put('t2', 1, L('fx_sim', 'Pick the right tool', SIM))
 json.dump(m, open(F, 'w', encoding='utf-8'), indent=2, ensure_ascii=False); print('fusion pages added')
 
 # ---- Fusion-style module game for 4.2 (demo, then timed rounds with a guide who reacts)
 def o(i, lab, img=None): return {'id': i, 'img': img or i, 'label': lab}
-GAME = {'type': 'fgame', 'title': 'Tool Rush', 'guide': 'g_teen', 'gh': 340, 'time': 9, 'demoSay': 'a nail must be driven into a plank. Which tool fits?',
+GAME = {'type': 'fgame', 'title': 'Tool Rush', 'guide': 'baraka', 'gh': 340, 'time': 9, 'demoSay': 'a nail must be driven into a plank. Which tool fits?',
   'demo': {'job': 'Drive a nail into a plank', 'img': 'nail', 'ok': 'hammer', 'opts': [o('hammer', 'claw hammer'), o('t_cross', 'screwdriver'), o('t_adj', 'spanner')]},
   'rounds': [
     {'job': 'Drive a nail into a plank', 'img': 'nail', 'ok': 'hammer', 'opts': [o('t_cross', 'screwdriver'), o('hammer', 'claw hammer'), o('t_adj', 'spanner')]},

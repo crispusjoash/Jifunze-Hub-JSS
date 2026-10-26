@@ -5,7 +5,8 @@
 (function () {
   const baseStage = stage; stage = function (p) { if (p && (p.keepScene || p.type === 'hotspot' || /^ph-/.test(p.bg || ''))) return baseStage(p); if (p && /^bright-\d+$/.test(p.bg || '')) return baseStage(p);
     const s = el('div', 'scene board'); (p && p.props || []).filter((o) => o.img).forEach((o) => s.insertAdjacentHTML('beforeend', `<img class="propimg" src="${ART.prop(o.img)}" style="left:${o.x}px;bottom:${o.y}px;height:${o.h}px" draggable="false">`)); return s; };
-  const GUIDE = { baraka: 'g_boy', zuri: 'g_girl', amani: 'g_teacher' }; const basePerson = person;
+  // cut-out photo guides were judged too young for Grade 9; the cartoon characters are used again (backgrounds stay plain)
+  const GUIDE = {}; const basePerson = person;
   person = function (who, pose, h) { const g = GUIDE[who]; if (g) return `<img class="person cutg" src="${ART.cut(g)}" style="height:${Math.round((h || 230) * 1.15)}px" alt="" draggable="false">`; return basePerson(who, pose, h); };
   kinds.title = (p, v, api) => {
     const sc = stage({ bg: 'none' }); sc.classList.add('titlecard'); v.append(sc);

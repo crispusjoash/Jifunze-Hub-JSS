@@ -38,3 +38,20 @@ for f in ('4-1-holding-tools.json', '4-2-driving-tools.json'):
                 if p.get('type') == 'notes' and p['title'] in S:
                     sub, pics = S[p['title']]; p['slide'] = {'sub': '… ' + sub, 'lead': 'Key points:', 'pics': pics}; n += 1
     json.dump(m, open(path, 'w', encoding='utf-8'), indent=2, ensure_ascii=False); print(f, n, 'slides')
+
+# ---- de-duplication: the same facts used to appear in 5-6 places per topic. Keep one teaching slide per idea, the interactive pages, and ONE complete revision-notes sheet.
+DROP_TITLES = {'Common holding tools', 'Tasks and the tools for them', 'Common driving tools'}          # covered by the cards, the hub, the simulation and the revision tables
+for f in ('4-1-holding-tools.json', '4-2-driving-tools.json'):
+    path = os.path.join(D, f); m = json.load(open(path, encoding='utf-8')); removed = 0
+    for t in m['topics']:
+        keep = []
+        for it in t['items']:
+            if it['type'] == 'lesson':
+                for pg in it['pages']:
+                    if pg.get('type') == 'story': pg.pop('bullets', None)                                  # the story no longer repeats the slide as a summary card
+                before = len(it['pages']); it['pages'] = [pg for pg in it['pages'] if not (pg.get('type') == 'notes' and (pg.get('title') in DROP_TITLES or str(pg.get('title', '')).startswith('Key inquiry question')))]
+                removed += before - len(it['pages'])
+                if not it['pages']: continue
+            keep.append(it)
+        t['items'] = keep
+    json.dump(m, open(path, 'w', encoding='utf-8'), indent=2, ensure_ascii=False); print(f, 'duplicate note pages removed:', removed)

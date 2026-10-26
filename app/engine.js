@@ -16,7 +16,7 @@ const ui = { onNext: null, onBack: null };
 const progress = { get: () => store.get('progress', {}), mark(k, v) { const p = this.get(); p[k] = Object.assign(p[k] || {}, v); store.set('progress', p); } };
 function setUI({ strip = '', back = false, next = false, banner = '', fill = 0 }) {
   $('#strip').textContent = strip; $('#back').disabled = !back; $('#next').disabled = !next; $('#fill').style.width = Math.round(fill * 100) + '%';
-  const b = $('#banner'); b.textContent = banner; b.classList.toggle('on', !!banner);
+  const b = $('#banner'); b.dataset.text = banner; if (window.ictlStrip) window.ictlStrip(); else { b.textContent = banner; b.classList.toggle('on', !!banner); }   // engine25 docks the player and page text on this strip
 }
 $('#next').onclick = () => ui.onNext && ui.onNext(); $('#back').onclick = () => ui.onBack && ui.onBack();
 $('#close').onclick = () => courseMenu(); $('#t-menu').onclick = () => (ctx.mod ? moduleMap(ctx.mod) : courseMenu());
@@ -82,7 +82,7 @@ function moduleMap(mod) {
     if (!x.single) { const mid = bez(O, [O[0] + 140, O[1]], [470, yc], [endx, yc], 0.72);
       html += `<div class="topic fadein" style="left:${mid.x - 92}px;top:${mid.y - 40}px" data-t="${esc(x.topic.id)}">${esc(x.title)}</div>`;
       x.items.forEach((it, j) => { const ly = top + j * rowH; rib += `<path d="M${endx} ${yc} C${endx + 10} ${yc} ${endx + 10} ${ly + rowH / 2} 608 ${ly + rowH / 2}" stroke="#bda6dc" fill="none" stroke-width="1.5"/>`;
-        const done = (prog[mod.id + ':' + it.id] || {}).done; html += `<div class="leaf fadein ${done ? 'done' : ''}" style="top:${ly}px;height:${rowH}px;line-height:${rowH - 1}px" data-i="${esc(it.id)}"><span class="ico">${{ lesson: '▶', quiz: '?', game: '★' }[it.type] || '▶'}</span>${esc(it.title)}</div>`; });
+        const done = (prog[itemKey(mod, x.topic, it)] || {}).done; html += `<div class="leaf fadein ${done ? 'done' : ''}" style="top:${ly}px;height:${rowH}px;line-height:${rowH - 1}px" data-i="${esc(x.topic.id + '/' + it.id)}"><span class="ico">${{ lesson: '▶', quiz: '?', game: '★' }[it.type] || '▶'}</span>${esc(it.title)}</div>`; });
     } else { const it = x.items[0], done = (prog[mod.id + ':' + it.type] || {}).done; html += `<div class="leaf fadein ${done ? 'done' : ''}" style="top:${top}px;height:${rowH}px;line-height:${rowH - 1}px;font-weight:700;color:#111;font-size:15px" data-i="${it.type}"><span class="ico">${it.type === 'game' ? '★' : '✎'}</span>${esc(x.title)}</div>`; }
     y += nr * rowH + gap;
   });
@@ -90,13 +90,14 @@ function moduleMap(mod) {
   const ch = el('div', 'mapchar fadein', person(mod.hero || 'baraka', 'stand', 250)); m.append(ch); put(m, el('div', 'badge', mod.sub.id)).style.cssText = 'left:98px;top:312px;width:56px;height:44px;border-radius:22px;font-size:20px;line-height:44px';
   m.append(el('div', 'maptitle', esc(mod.title)));
   const ret = el('div', 'ret', 'Return to Strand Menu'); ret.onclick = () => strandMenu(ctx.strand || ctx.map.strands.find((s) => s.subStrands.some((q) => q.id === mod.sub.id))); m.append(ret);
-  m.querySelectorAll('.leaf').forEach((d) => d.onclick = () => { const i = d.dataset.i; const found = i === 'game' ? { item: { ...mod.game, type: 'game', title: 'Module game' } } : i === 'assessment' ? { item: { ...mod.assessment, type: 'assessment', title: 'Module assessment' } } : (() => { for (const t of mod.topics) { const it = t.items.find((q) => q.id === i); if (it) return { item: it, topic: t }; } })(); runItem(mod, found.topic, found.item); });
-  m.querySelectorAll('.topic').forEach((d) => d.onclick = () => { const t = mod.topics.find((q) => q.id === d.dataset.t); const prog2 = progress.get(); runItem(mod, t, t.items.find((it) => !(prog2[mod.id + ':' + it.id] || {}).done) || t.items[0]); });
+  m.querySelectorAll('.leaf').forEach((d) => d.onclick = () => { const i = d.dataset.i; const found = i === 'game' ? { item: { ...mod.game, type: 'game', title: 'Module game' } } : i === 'assessment' ? { item: { ...mod.assessment, type: 'assessment', title: 'Module assessment' } } : (() => { const [tid, iid] = i.split('/'), t = mod.topics.find((q) => q.id === tid); return { item: t.items.find((q) => q.id === iid), topic: t }; })(); runItem(mod, found.topic, found.item); });   // item ids (n1, rv ...) repeat in every topic, so look up inside the clicked topic
+  m.querySelectorAll('.topic').forEach((d) => d.onclick = () => { const t = mod.topics.find((q) => q.id === d.dataset.t); const prog2 = progress.get(); runItem(mod, t, t.items.find((it) => !(prog2[itemKey(mod, t, it)] || {}).done) || t.items[0]); });
   view.append(m); setUI({ strip: `${mod.title} | Mindmap`, banner: '' });
 }
 
+const itemKey = (mod, topic, it) => mod.id + ':' + (topic ? topic.id + '/' : '') + it.id;
 function runItem(mod, topic, item) {
-  const key = mod.id + ':' + (item.type === 'game' || item.type === 'assessment' ? item.type : item.id);
+  const key = item.type === 'game' || item.type === 'assessment' ? mod.id + ':' + item.type : itemKey(mod, topic, item);
   const strip = [mod.title, topic && topic.title, item.title].filter(Boolean).join(' | ');
   const finish = (res) => { progress.mark(key, Object.assign({ done: true }, res || {})); moduleMap(mod); };
   ({ lesson: playLesson, quiz: playQuiz, game: playGame, assessment: playAssessment })[item.type](mod, item, strip, finish);

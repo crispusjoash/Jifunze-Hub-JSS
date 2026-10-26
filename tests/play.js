@@ -61,7 +61,10 @@
     if (!q('.map')) throw new Error('did not return to map after ' + it.id);
   }
   ictl.runItem(mod, null, { ...mod.game, type: 'game', title: 'Module game' }); await w(600);
-  if (window.__tree) { const G = window.__tree; G.run(); for (let z = 0; z < 400 && !G.done; z++) await w(100); log('game result', G.done ? 'tree game finished' : 'FAILED'); await next(); }
+  if (window.__room) { const R = window.__room, names = ['__tree', '__buzz', '__hang', '__mil']; const out = [];
+    for (let i = 0; i < R.games; i++) { delete window.__tree; R.open(i); await w(300); const key = ['__tree', '__buzz', '__hang', '__mil'].find((n) => window[n] && !window[n]._used); const G = window[key]; G._used = true; G.run(); for (let z = 0; z < 600 && !G.done; z++) await w(100); out.push(key.slice(2) + ':' + (G.done ? 'ok' : 'FAILED')); }
+    log('game result', 'room ' + out.join(' ') + (R.passed ? '' : ' NOT PASSED')); await next(); }
+  else if (window.__tree) { const G = window.__tree; G.run(); for (let z = 0; z < 400 && !G.done; z++) await w(100); log('game result', G.done ? 'tree game finished' : 'FAILED'); await next(); }
   else if (window.__fgame) { const G = window.__fgame; G.run(); for (let z = 0; z < 300 && !G.done; z++) await w(100); log('game result', G.done ? 'fusion game finished' : 'FAILED'); await next(); }
   else {
   for (let r = 0; r < mod.game.rounds.length; r++) { const ans = mod.game.rounds[r].answer.toUpperCase(); const keys = r === 1 ? 'QZXJWBMKF'.split('').filter((c) => !ans.includes(c)).slice(0, 6) : [...new Set(ans.split(''))]; for (const ch of keys) qa('.key').find((k) => k.textContent === ch).click(); await w(100); log('game round ' + (r + 1), q('.gamefb').innerText.split('\n')[0]); q('.gamefb button').click(); await w(300); }

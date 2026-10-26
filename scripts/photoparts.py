@@ -30,11 +30,3 @@ for f in ('4-1-holding-tools.json', '4-2-driving-tools.json'):
         t['items'] = keep
     json.dump(m, open(path, 'w', encoding='utf-8'), indent=2, ensure_ascii=False)
 print('photo parts pages in place')
-
-# ---- puppet demos (real cut-out tools moved like puppets) added to 4.2 topic 3 in place of the drawn demos
-PUP = [('a1', 'Watch: driving a nail', 'nail', 'Driving a nail', ['Hold the nail upright with your fingertips, near the head, on the wood.', 'Tap lightly a few times to start the nail into the wood.', 'Take your fingers away, then swing from the elbow and strike the nail head squarely.', 'Stop when the head is flush with the wood. Do not hit the wood itself.']),
-       ('a2', 'Watch: turning a screw', 'screw', 'Turning a screw', ['Fit the tip of the screwdriver into the screw head. It must match the screw.', 'Press firmly in line with the screw, and turn clockwise.', 'Keep turning until the head sits flush with the wood.', 'Lift the screwdriver straight out when the screw is tight.']),
-       ('a3', 'Watch: tightening a nut', 'nut', 'Tightening a nut', ['Choose a spanner that fits the nut snugly, and slide it on.', 'Pull the handle towards you to turn the nut clockwise and tighten it.', 'Lift the spanner off, move it back, and pull again.', 'Remove the spanner when the nut is tight.'])]
-path = os.path.join(D, '4-2-driving-tools.json'); m = json.load(open(path, encoding='utf-8')); t = next(x for x in m['topics'] if x['id'] == 't3'); t['items'] = [i for i in t['items'] if not i['id'].startswith('pp_')]
-for k, (i, lt, scene, title, steps) in enumerate(PUP): t['items'].insert(2 + k, {'id': 'pp_' + i, 'type': 'lesson', 'title': lt, 'pages': [{'type': 'puppet', 'title': title, 'scene': scene, 'steps': steps}]})
-json.dump(m, open(path, 'w', encoding='utf-8'), indent=2, ensure_ascii=False); print('puppet demos added to 4.2')

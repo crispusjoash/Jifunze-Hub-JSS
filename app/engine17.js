@@ -4,6 +4,7 @@
 (function () {
   const BENCH_Y = 372, W = 1014;                     // top edge of the bench surface; objects stand with their feet at BENCH_Y + 26
   const cut = (n) => ART.cut(n);
+  const guidePic = (g) => (ART.has(g) ? ART.char(g, 'wave') : ART.cut(g));
   function scene(extraCls) {
     const sc = el('div', 'scene wb ' + (extraCls || '')); sc.innerHTML = '<div class="wb-wall"></div><div class="wb-peg"></div><div class="wb-benchtop"></div><div class="wb-benchfront"><i></i><i></i><i></i></div>'; return sc;
   }
@@ -38,7 +39,7 @@
   // ---------------------------------------------------------------- STORY: the guide stands behind the bench; objects arrive on the bench
   kinds.story = (p, v, api) => {
     const sc = scene('storywall'); v.append(sc); const fast = () => !!window.ictlFast, B = p.beats.length; sc.append(tag(p.title || ''));
-    const guide = el('div', 'wb-guide', `<img src="${cut(p.guide)}" alt="" draggable="false">`); sc.append(guide);
+    const guide = el('div', 'wb-guide', `<img src="${guidePic(p.guide)}" alt="" draggable="false">`); sc.append(guide);
     const bub = el('div', 'fsn-bubble l wb-bub', '<span></span>'); sc.append(bub);
     const items = []; const slotStep = (n) => Math.min(128, 660 / Math.max(n, 1)), slotX = (n, i) => { const st = slotStep(n); return 322 + st / 2 + i * st; };
     const bottom = barEl(''); const ctrl = el('div', 'vbar2 wb-ctrl', '<button class="vb-play">⏸</button><button class="vb-re">↻</button><div class="vb-track"><i></i></div><span class="vb-note">Playing</span>');
@@ -76,7 +77,7 @@
     const sc = scene('gamewall'); v.append(sc); const R = p.rounds, N = R.length, T = p.time || 9, fast = () => !!window.ictlFast, D = p.demo || R[0];
     let mode = 'intro', k = -1, score = 0, streak = 0, best = 0, right = 0, locked = true, timer = null, left = T, finished = false; sc.append(tag(p.title));
     const hud = el('div', 'wb-hud', `<span class="sc">Score <b>0</b></span><span class="st">Streak <b>0</b></span><span class="rd">Round <b>0</b>/${N}</span>`); sc.append(hud);
-    sc.append(el('div', 'wb-guide', `<img src="${cut(p.guide)}" alt="" draggable="false">`)); const bub = el('div', 'fsn-bubble l wb-bub', '<span></span>'); sc.append(bub);
+    sc.append(el('div', 'wb-guide', `<img src="${guidePic(p.guide)}" alt="" draggable="false">`)); const bub = el('div', 'fsn-bubble l wb-bub', '<span></span>'); sc.append(bub);
     const job = el('div', 'wb-job', ''), tbar = el('div', 'wb-time off', '<i></i>'), holder = el('div', 'wb-holder'), bottom = barEl(''), btn = el('button', 'fgm-go', 'Watch the demo ▶'); sc.append(job, tbar, holder, bottom, btn);
     const say = (t) => { bub.querySelector('span').innerHTML = t; bub.classList.remove('on'); void bub.offsetWidth; bub.classList.add('on'); };
     const msg = (t) => { bottom.classList.remove('ready'); bottom.innerHTML = `<span>${t}</span>`; };

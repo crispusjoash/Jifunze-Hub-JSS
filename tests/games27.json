@@ -1,0 +1,17 @@
+[
+ {"eval": "window.W=ms=>new Promise(r=>setTimeout(r,ms)); window.Q=s=>[...document.querySelectorAll(s)]; (async()=>{ ictl.courseMenu(); await W(600); Q('.node:not(.locked)')[3].click(); await W(700); Q('.node:not(.locked)')[0].click(); for(let t=0;t<50&&!ictl.ctx.mod;t++) await W(100); })(); 'ok'", "wait": 3500},
+ {"eval": "const m=ictl.ctx.mod; ictl.runItem(m,null,{...m.game,type:'game',title:'Module game'}); 1", "wait": 1500, "shot": "g27_00_room"},
+ {"eval": "__room.open(0); 1", "wait": 2500, "shot": "g27_01_hang_intro"},
+ {"eval": "document.querySelector('.hg-begin').click(); 1", "wait": 2500, "shot": "g27_02_hang_play"},
+ {"eval": "const a=[...document.querySelector('.hg-word').textContent]; const keys=[...document.querySelectorAll('.hg-keys button')]; let n=0; for (const b of keys) { if (n<3 && !document.querySelector('.hg-banner').textContent.includes(b.dataset.c)) { b.click(); n++; } } 1", "wait": 1500, "shot": "g27_03_hang_wrong3"},
+ {"eval": "document.querySelector('.gm-back').click(); __room.open(1); 1", "wait": 2000, "shot": "g27_04_buzz_intro"},
+ {"eval": "document.querySelector('.bz-start').click(); 1", "wait": 2500, "shot": "g27_05_buzz_q"},
+ {"eval": "document.querySelector('.bz-btn.t').click(); 1", "wait": 1200, "shot": "g27_06_buzz_answer"},
+ {"eval": "document.querySelector('.gm-back').click(); __room.open(2); 1", "wait": 2000, "shot": "g27_07_tree_intro"},
+ {"eval": "document.querySelector('.tr-play').click(); 1", "wait": 2500, "shot": "g27_08_tree_q"},
+ {"eval": "window.__tree.run(); 1", "wait": 9000, "shot": "g27_09_tree_end"},
+ {"eval": "(()=>{ const mm=ictl.ctx.mod; playLesson(mm,{pages:[{type:'millionaire',questions:window.__gbank(mm,15).filter(q=>q.opts.length>=3),bonus:true}]},'Holding Tools | Who wants to be a millionaire?',()=>{}); return 1; })()", "wait": 2000, "shot": "g27_10_mil_intro"},
+ {"eval": "document.querySelector('.ml-playnow').click(); 1", "wait": 2500, "shot": "g27_11_mil_q"},
+ {"eval": "document.querySelector('.ml-lifes button[data-l=audience]').click(); 1", "wait": 1200, "shot": "g27_12_mil_audience"},
+ {"eval": "document.querySelector('.ml-pop .ml-pb button').click(); document.querySelector('.ml-lifes button[data-l=half]').click(); document.querySelectorAll('.ml-o')[0].click(); 1", "wait": 1000, "shot": "g27_13_mil_final"}
+]

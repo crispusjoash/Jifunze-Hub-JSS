@@ -75,8 +75,9 @@
   else {
   for (let r = 0; r < mod.game.rounds.length; r++) { const ans = mod.game.rounds[r].answer.toUpperCase(); const keys = r === 1 ? 'QZXJWBMKF'.split('').filter((c) => !ans.includes(c)).slice(0, 6) : [...new Set(ans.split(''))]; for (const ch of keys) qa('.key').find((k) => k.textContent === ch).click(); await w(100); log('game round ' + (r + 1), q('.gamefb').innerText.split('\n')[0]); q('.gamefb button').click(); await w(300); }
   log('game result', q('.result').innerText.split('\n').slice(0, 2).join(' ')); await next(); }
-  ictl.runItem(mod, null, { type: 'assessment', title: 'Module assessment', ...mod.assessment }); await w(400); await next();
+  delete window.__mil; ictl.runItem(mod, null, { type: 'assessment', title: 'Module assessment', ...mod.assessment }); await w(400); await next();
   for (let i = 0; i < mod.assessment.questions.length; i++) { await answer(mod.assessment.questions[i], i === 1 || i === 6, false); q('.submit button').click(); await w(100); }
   log('assessment', q('.result').innerText.replace(/\s*\n+\s*/g, ' | ').slice(0, 300)); await next();
+  await w(300); if (window.__mil) { const G = window.__mil; G.run(); for (let z = 0; z < 600 && !G.done; z++) await w(100); log('millionaire', G.done ? 'bonus round finished' : 'FAILED'); await next(); await w(300); if (!q('.map')) throw new Error('did not return to the map after the millionaire round'); }   // bonus round after the assessment
   return JSON.stringify({ out, done: qa('.leaf.done').length, leaves: qa('.leaf').length, errs }, null, 1);
 })()

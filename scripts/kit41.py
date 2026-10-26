@@ -139,17 +139,19 @@ ACT5 = L('az', 'Your Activity Zone', {'type': 'activity', 'title': 'Holding tool
   'tasks': ['Talk to a fundi, a mechanic or a cook about the holding tools they use.', 'Write three ways those tools make their work safer or easier.', 'Make a small poster called "Holding tools help us" and share it in class.'],
   'materials': [{'img': 'toolbox', 'label': 'tools at work'}, {'img': 'tongs', 'label': 'in the kitchen'}, {'img': 'pliers', 'label': 'in the workshop'}]})
 
-# keep: practice pages, revision notes and quick questions that already exist (by topic and id)
-KEEP = {'t1': ['n3', 'rv'], 't2': ['n2', 'n3', 'rv'], 't3': ['n3', 'n4', 'rv'], 't4': ['n2', 'n3', 'rv'], 't5': ['n2', 'rv']}
+# Each topic shows only four branches on the module map (less clutter, and it suits phones):
+#   Notes (the kit pages above, in order) | Practice (try it, the existing practice pages, Your Activity Zone) | Revision notes | Quick questions
+PRACTICE = {'t1': ['n3'], 't2': ['n2', 'n3'], 't3': ['n3', 'n4'], 't4': ['n2', 'n3'], 't5': ['n2']}   # existing practice lessons (sort, match, order, scenarios)
 NEW = {'t1': (T1, ACT1), 't2': (T2, ACT2), 't3': (T3, ACT3), 't4': (T4, ACT4), 't5': (T5, ACT5)}
+pages_of = lambda les: [p for l in les for p in l['pages']]
 m = json.load(open(F, encoding='utf-8'))
 for t in m['topics']:
     old = {it['id']: it for it in t['items']}; quiz = [it for it in t['items'] if it['type'] == 'quiz']
-    kept = [old[i] for i in KEEP[t['id']] if i in old]
-    pages, act = NEW[t['id']]
-    practice = [it for it in kept if it['id'] != 'rv']; rv = [it for it in kept if it['id'] == 'rv']
-    t['items'] = pages + practice + rv + [act] + quiz
-    if t['id'] == 't3':   # the try-it (put the G-clamp steps in order) follows its show-me
-        ids = [it['id'] for it in t['items']]; n3 = t['items'].pop(ids.index('n3')); t['items'].insert(ids.index('k2') + 1, n3)
+    if 'pr' in old: practice = [p for p in old['pr']['pages'] if p['type'] not in ('tryit', 'activity')]   # already merged: reuse the practice pages
+    else: practice = pages_of([old[i] for i in PRACTICE[t['id']] if i in old])
+    kit, act = NEW[t['id']]
+    notes = pages_of([l for l in kit if l['pages'][0]['type'] != 'tryit']); tries = pages_of([l for l in kit if l['pages'][0]['type'] == 'tryit'])
+    rv = dict(old['rv'], title='Revision notes')
+    t['items'] = [L('nt', 'Notes', *notes), L('pr', 'Practice', *(tries + practice + act['pages'])), rv] + quiz
 json.dump(m, open(F, 'w', encoding='utf-8'), indent=2, ensure_ascii=False)
 print('4.1 kit pilot:', {t['id']: len(t['items']) for t in m['topics']})

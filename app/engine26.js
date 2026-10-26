@@ -22,16 +22,28 @@
   const pad = (title, cls) => el('div', 'kp-pad ' + (cls || ''), `<div class="kp-band"><span>${esc(title)}</span></div><div class="kp-body"></div><div class="kp-count"></div>`);
   const strip = (sc, txt, ready) => { let b = sc.querySelector('.fsn-bar'); if (!b) { b = el('div', 'fsn-bar'); sc.append(b); } b.innerHTML = `<span>${txt}</span>`; b.classList.toggle('ready', !!ready); };
   const mod = () => (window.ictl && window.ictl.ctx && window.ictl.ctx.mod) || null;
+  // typewriter: the text of an element is typed out character by character (bold and glossary words keep their markup), with a blinking cursor
+  const typeIn = (root, cps = 60) => {
+    const nodes = []; const tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT); while (tw.nextNode()) nodes.push(tw.currentNode);
+    const full = nodes.map((n) => n.nodeValue), caret = el('span', 'kp-caret'), st = { done: false }; let i = 0, c = 0, timer = null;
+    const finish = () => { clearTimeout(timer); nodes.forEach((n, j) => { n.nodeValue = full[j]; }); caret.remove(); st.done = true; };
+    const tick = () => { while (i < nodes.length && c >= full[i].length) { i++; c = 0; } if (i >= nodes.length) return finish(); c = Math.min(full[i].length, c + 2); nodes[i].nodeValue = full[i].slice(0, c); nodes[i].parentNode.insertBefore(caret, nodes[i].nextSibling); timer = setTimeout(tick, 2000 / cps); };
+    st.finish = finish; if (fast() || !nodes.length) { finish(); return st; } nodes.forEach((n) => { n.nodeValue = ''; }); nodes[0].parentNode.insertBefore(caret, nodes[0].nextSibling); timer = setTimeout(tick, 150); return st;
+  };
+  window.typeText = typeIn;
+  // practice cards (scenario stories, match / sort / order instructions) are built by activity() in engine.js: type their text too
+  const baseActivity = activity; activity = function (p, v, title, hint) { const r = baseActivity(p, v, title, hint); const t = r.pn.querySelector(':scope > p'); if (t) typeIn(t, 70); return r; };
+  const typer = () => { let t = null; return { go: (elm) => { if (t) t.finish(); t = elm ? typeIn(elm) : null; }, busy: () => !!t && !t.done, finish: () => { if (t) t.finish(); } }; };
 
   // ---------- npad: notepad + acting picture
   kinds.npad = (p, v, api) => {
     const sc = el('div', 'scene board kit'); v.append(sc); const S = p.steps, N = S.length; let k = 0;
     const np = pad(p.title), area = scene(p.pics); sc.append(np, area); glossPop(sc, mod());
-    const body = np.querySelector('.kp-body'), cnt = np.querySelector('.kp-count');
+    const body = np.querySelector('.kp-body'), cnt = np.querySelector('.kp-count'), ty = typer();
     const draw = () => { const s = S[k]; body.innerHTML = `<div class="kp-text">${gloss(s.t, mod())}</div>`; cnt.innerHTML = S.map((_, i) => `<i class="${i === k ? 'on' : i < k ? 'seen' : ''}"></i>`).join(''); light(area, s.on); ring(area, s.ring, s.tag); if (!fast()) sfx.play('click');
-      strip(sc, k < N - 1 ? 'Click on Next to continue.' : 'Click on Next to continue.', k === N - 1); };
+      ty.go(body.querySelector('.kp-text')); strip(sc, 'Click on Next to continue.', k === N - 1); };
     draw(); window.__kit = { kind: 'npad', steps: N, get k() { return k; } };
-    return { advance: () => { if (k < N - 1) { k++; draw(); return true; } return false; }, back: () => { if (k > 0) { k--; draw(); return true; } return false; } };
+    return { advance: () => { if (ty.busy()) { ty.finish(); return true; } if (k < N - 1) { k++; draw(); return true; } return false; }, back: () => { if (k > 0) { k--; draw(); return true; } return false; } };
   };
 
   // ---------- reveal: points revealed one at a time, each with its own picture
@@ -39,10 +51,10 @@
     const sc = el('div', 'scene board kit'); v.append(sc); const P = p.points, N = P.length; let k = 0;
     const np = pad(p.title, 'list'), pics = P.map((x, i) => ({ img: x.img, label: x.label || '', ...(p.layout ? p.layout[i] : grid(i, N)) })), area = scene(pics, 'reveal'); sc.append(np, area); glossPop(sc, mod());
     const body = np.querySelector('.kp-body'); body.innerHTML = (p.lead ? `<div class="kp-lead">${p.lead}</div>` : '') + `<ul class="kp-list">${P.map((x) => `<li>${gloss(x.t, mod())}</li>`).join('')}</ul>`;
-    const lis = [...body.querySelectorAll('li')], figs = [...area.querySelectorAll('.kp-item')];
-    const draw = () => { lis.forEach((li, i) => { li.classList.toggle('on', i <= k); li.classList.toggle('cur', i === k); }); figs.forEach((f, i) => { f.classList.toggle('hide', i > k); f.classList.toggle('dim', i < k); f.classList.toggle('lit', i === k); }); np.querySelector('.kp-count').textContent = `${k + 1} of ${N}`; if (!fast()) sfx.play('click'); strip(sc, 'Click on Next to continue.', k === N - 1); };
+    const lis = [...body.querySelectorAll('li')], figs = [...area.querySelectorAll('.kp-item')], ty = typer();
+    const draw = () => { lis.forEach((li, i) => { li.classList.toggle('on', i <= k); li.classList.toggle('cur', i === k); }); figs.forEach((f, i) => { f.classList.toggle('hide', i > k); f.classList.toggle('dim', i < k); f.classList.toggle('lit', i === k); }); np.querySelector('.kp-count').textContent = `${k + 1} of ${N}`; if (!fast()) sfx.play('click'); ty.go(lis[k]); strip(sc, 'Click on Next to continue.', k === N - 1); };
     draw(); window.__kit = { kind: 'reveal', steps: N, get k() { return k; } };
-    return { advance: () => { if (k < N - 1) { k++; draw(); return true; } return false; }, back: () => { if (k > 0) { k--; draw(); return true; } return false; } };
+    return { advance: () => { if (ty.busy()) { ty.finish(); return true; } if (k < N - 1) { k++; draw(); return true; } return false; }, back: () => { if (k > 0) { ty.finish(); k--; draw(); return true; } return false; } };
   };
   function grid(i, n) { const cols = n <= 4 ? 2 : 3, rows = Math.ceil(n / cols), cw = AW / cols, ch = AH / rows, w = Math.min(cw - 30, ch * 1.25 - 40); return { x: (i % cols) * cw + (cw - w) / 2, y: Math.floor(i / cols) * ch + 10, w }; }
 
@@ -55,10 +67,10 @@
     const info = el('div', 'kp-info', `<div class="kp-band"><span>${esc(p.title)}</span></div><div class="kp-body">${p.intro || 'Click on each highlighted picture to find out more.'}</div>`); sc.append(area, info); glossPop(sc, mod());
     const nodes = pts ? [...area.querySelectorAll('.kp-pt')] : [...area.querySelectorAll('.kp-item')].slice(1);
     const mark = () => nodes.forEach((n, i) => { n.classList.toggle('next', !done && i === cur); n.classList.toggle('seen', seen.has(i)); n.classList.toggle('fade', seen.size > 0 && i !== last && !(!done && i === cur)); });
-    let last = -1;
-    const open = (i) => { if (i !== cur && !seen.has(i)) { sfx.play('bad'); return; } sfx.play('click'); seen.add(i); last = i; const q = L[i]; info.querySelector('.kp-body').innerHTML = `${q.label ? `<b class="kp-h">${esc(q.label)}</b>` : ''}<div class="kp-text">${gloss(q.text, mod())}</div>`;
+    let last = -1; const ty = typer();
+    const open = (i) => { if (i !== cur && !seen.has(i)) { sfx.play('bad'); return; } sfx.play('click'); seen.add(i); last = i; const q = L[i]; info.querySelector('.kp-body').innerHTML = `${q.label ? `<b class="kp-h">${esc(q.label)}</b>` : ''}<div class="kp-text">${gloss(q.text, mod())}</div>`; ty.go(info.querySelector('.kp-body .kp-text'));
       while (seen.has(cur) && cur < N) cur++; if (seen.size === N && !done) { done = true; api.record(true); api.unlock(); strip(sc, 'Click on Next to continue.', true); } else if (!done) strip(sc, 'Click on the next highlighted picture to see more.'); mark(); };
-    nodes.forEach((n, i) => { n.onclick = () => open(i); }); strip(sc, 'Click on the highlighted picture to begin.'); mark();
+    nodes.forEach((n, i) => { n.onclick = () => open(i); }); strip(sc, 'Click on the highlighted picture to begin.'); mark(); ty.go(info.querySelector('.kp-body'));
     window.__kit = { kind: 'explorer', steps: N, open: (i) => open(i), get done() { return done; } };
     return { gate: true };
   };
@@ -67,17 +79,18 @@
   kinds.showme = (p, v, api) => {
     const sc = el('div', 'scene board kit'); v.append(sc); const S = p.steps, N = S.length; let k = 0;
     const area = scene(p.pics, 'show'), call = el('div', 'kp-call'), head = el('div', 'kp-showhead', `<span class="kp-badge">Show me</span>${esc(p.title)}`); area.append(call); sc.append(head, area);
-    const draw = () => { const s = S[k]; light(area, s.on); ring(area, s.ring, s.tag); call.innerHTML = `<span class="n">Step ${k + 1} of ${N}</span>${s.t}`; call.className = 'kp-call on'; const at = s.at || [0.62, 0.7]; call.style.left = (at[0] * AW) + 'px'; call.style.top = (at[1] * AH) + 'px'; if (!fast()) sfx.play('click'); strip(sc, k < N - 1 ? 'Click on Next to see the next step.' : 'Click on Next to continue.', k === N - 1); };
+    const ty = typer();
+    const draw = () => { const s = S[k]; light(area, s.on); ring(area, s.ring, s.tag); call.innerHTML = `<span class="n">Step ${k + 1} of ${N}</span><span class="kp-ct">${s.t}</span>`; call.className = 'kp-call on'; const at = s.at || [0.62, 0.7]; call.style.left = (at[0] * AW) + 'px'; call.style.top = (at[1] * AH) + 'px'; if (!fast()) sfx.play('click'); ty.go(call.querySelector('.kp-ct')); strip(sc, k < N - 1 ? 'Click on Next to see the next step.' : 'Click on Next to continue.', k === N - 1); };
     draw(); window.__kit = { kind: 'showme', steps: N, get k() { return k; } };
-    return { advance: () => { if (k < N - 1) { k++; draw(); return true; } return false; }, back: () => { if (k > 0) { k--; draw(); return true; } return false; } };
+    return { advance: () => { if (ty.busy()) { ty.finish(); return true; } if (k < N - 1) { k++; draw(); return true; } return false; }, back: () => { if (k > 0) { k--; draw(); return true; } return false; } };
   };
 
   // ---------- tryit: for each step click the right picture; Hint rings it
   kinds.tryit = (p, v, api) => {
     const sc = el('div', 'scene board kit'); v.append(sc); const S = p.steps, N = S.length; let k = 0, done = false, wrong = 0;
     const area = scene(p.pics, 'try'), head = el('div', 'kp-showhead', `<span class="kp-badge try">Try it</span>${esc(p.title)}`), task = el('div', 'kp-task'), hint = el('button', 'kp-hint', 'Hint'); sc.append(head, area, task, hint);
-    const figs = [...area.querySelectorAll('.kp-item')];
-    const draw = () => { figs.forEach((f) => f.classList.remove('hinted', 'ok', 'bad')); if (done) return; task.innerHTML = `<span class="n">Step ${k + 1} of ${N}</span>${S[k].q}`; strip(sc, 'Click on the right picture.'); };
+    const figs = [...area.querySelectorAll('.kp-item')], ty = typer();
+    const draw = () => { figs.forEach((f) => f.classList.remove('hinted', 'ok', 'bad')); if (done) return; task.innerHTML = `<span class="n">Step ${k + 1} of ${N}</span><span class="kp-ct">${S[k].q}</span>`; ty.go(task.querySelector('.kp-ct')); strip(sc, 'Click on the right picture.'); };
     const pick = (i) => { if (done) return; const s = S[k]; if (i === s.ans) { sfx.play('cheer'); figs[i].classList.remove('hinted'); figs[i].classList.add('ok'); task.innerHTML = `<span class="n">Step ${k + 1} of ${N}</span><b class="good">Correct!</b> ${s.why || ''}`; api.record(wrong === 0); wrong = 0;
         setTimeout(() => { k++; if (k >= N) { done = true; task.innerHTML = `<b class="good">Well done!</b> ${p.done || 'You did every step in the right order.'}`; strip(sc, 'Click on Next to continue.', true); api.unlock(); } else draw(); }, fast() ? 20 : 1400); }
       else { sfx.play('bad'); wrong++; figs[i].classList.add('bad'); setTimeout(() => figs[i].classList.remove('bad'), 700); if (wrong >= 2) figs[s.ans].classList.add('hinted'); } };
@@ -91,10 +104,10 @@
     const sc = el('div', 'scene board kit'); v.append(sc); let k = 0; const N = p.summary ? 3 : 2;
     const side = (s, c) => `<div class="kp-side ${c}"><div class="kp-band"><span>${esc(s.title)}</span></div><div class="kp-sidepics">${s.pics.map((x) => `<figure><img src="${ART.cut(x.img)}" alt=""><figcaption>${esc(x.label || '')}</figcaption></figure>`).join('')}</div><ul>${s.points.map((t) => `<li>${gloss(t, mod())}</li>`).join('')}</ul></div>`;
     sc.innerHTML = `<div class="kp-cmphead">${esc(p.title)}</div><div class="kp-cmp">${side(p.a, 'a')}${side(p.b, 'b')}</div>${p.summary ? `<div class="kp-sum">${p.summary}</div>` : ''}`; glossPop(sc, mod());
-    const A = sc.querySelector('.kp-side.a'), B = sc.querySelector('.kp-side.b'), U = sc.querySelector('.kp-sum');
-    const draw = () => { A.classList.toggle('on', k >= 0); B.classList.toggle('on', k >= 1); U && U.classList.toggle('on', k >= 2); if (!fast()) sfx.play('click'); strip(sc, 'Click on Next to continue.', k === N - 1); };
+    const A = sc.querySelector('.kp-side.a'), B = sc.querySelector('.kp-side.b'), U = sc.querySelector('.kp-sum'), ty = typer();
+    const draw = () => { A.classList.toggle('on', k >= 0); B.classList.toggle('on', k >= 1); U && U.classList.toggle('on', k >= 2); if (!fast()) sfx.play('click'); ty.go([A.querySelector('ul'), B.querySelector('ul'), U][k]); strip(sc, 'Click on Next to continue.', k === N - 1); };
     draw(); window.__kit = { kind: 'compare', steps: N, get k() { return k; } };
-    return { advance: () => { if (k < N - 1) { k++; draw(); return true; } return false; }, back: () => { if (k > 0) { k--; draw(); return true; } return false; } };
+    return { advance: () => { if (ty.busy()) { ty.finish(); return true; } if (k < N - 1) { k++; draw(); return true; } return false; }, back: () => { if (k > 0) { ty.finish(); k--; draw(); return true; } return false; } };
   };
 
   // ---------- opener: "What's happening now?" The guide stands in a sketch-burst scene with a speech bubble; one line per Next
@@ -102,11 +115,11 @@
   kinds.opener = (p, v, api) => {
     const sc = el('div', 'scene board kit opener'); v.append(sc); const B = p.beats, N = B.length; let k = 0;
     sc.innerHTML = `<div class="kp-cmphead">${esc(p.title || "What's happening now?")}</div><div class="kp-scene">${burst(700, 420)}<div class="kp-props"></div><img class="kp-guide" src="${ART.has(p.guide) ? ART.char(p.guide, 'wave') : ART.cut(p.guide)}" alt="" draggable="false"></div><div class="kp-bub"><span></span></div>`;
-    const props = sc.querySelector('.kp-props'), bub = sc.querySelector('.kp-bub');
-    const draw = () => { const b = B[k]; bub.querySelector('span').innerHTML = b.say; bub.classList.remove('on'); void bub.offsetWidth; bub.classList.add('on');
+    const props = sc.querySelector('.kp-props'), bub = sc.querySelector('.kp-bub'), ty = typer();
+    const draw = () => { const b = B[k]; bub.querySelector('span').innerHTML = b.say; bub.classList.remove('on'); void bub.offsetWidth; bub.classList.add('on'); ty.go(bub.querySelector('span'));
       const pics = b.pics || []; props.innerHTML = pics.map((x, i) => `<figure style="--i:${i}"><img src="${ART.cut(x.img)}" alt=""><figcaption>${esc(x.label || '')}</figcaption></figure>`).join(''); if (!fast()) sfx.play('click'); strip(sc, 'Click on Next to continue.', k === N - 1); };
     draw(); window.__kit = { kind: 'opener', steps: N, get k() { return k; } };
-    return { advance: () => { if (k < N - 1) { k++; draw(); return true; } return false; }, back: () => { if (k > 0) { k--; draw(); return true; } return false; } };
+    return { advance: () => { if (ty.busy()) { ty.finish(); return true; } if (k < N - 1) { k++; draw(); return true; } return false; }, back: () => { if (k > 0) { k--; draw(); return true; } return false; } };
   };
 
   // ---------- activity: Your Activity Zone
@@ -115,7 +128,7 @@
     sc.innerHTML = `<div class="kp-act"><div class="kp-band"><span>Your Activity Zone</span></div><div class="kp-body"><h3>${esc(p.title)}</h3><p>${p.intro}</p><ol>${p.tasks.map((t, i) => `<li><label><input type="checkbox" data-i="${i}"><span>${t}</span></label></li>`).join('')}</ol>${p.safety ? `<div class="kp-safe"><b>Safety:</b> ${p.safety}</div>` : ''}</div></div>
       <div class="kp-mats"><div class="kp-mh">You will need</div>${p.materials.map((m) => `<figure><img src="${ART.cut(m.img)}" alt=""><figcaption>${esc(m.label)}</figcaption></figure>`).join('')}</div>`;
     sc.querySelectorAll('input').forEach((c) => c.onchange = () => { sfx.play('click'); ticked = sc.querySelectorAll('input:checked').length; if (ticked === N) { api.record(true); api.unlock(); strip(sc, 'Click on Next to continue.', true); } else strip(sc, `Tick each step when you have done it (${ticked} of ${N}).`); });
-    strip(sc, `Tick each step when you have done it (0 of ${N}).`); window.__kit = { kind: 'activity', tickAll: () => sc.querySelectorAll('input:not(:checked)').forEach((c) => c.click()) };
+    typeIn(sc.querySelector('.kp-act .kp-body'), 80); strip(sc, `Tick each step when you have done it (0 of ${N}).`); window.__kit = { kind: 'activity', tickAll: () => sc.querySelectorAll('input:not(:checked)').forEach((c) => c.click()) };
     return { gate: true };
   };
 })();

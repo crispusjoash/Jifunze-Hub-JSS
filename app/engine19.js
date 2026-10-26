@@ -15,4 +15,13 @@
     const pl = textPlayer(groups, { speed: 1.1, onDone: () => a.classList.remove('talking') });
     return { advance: () => { if (!pl.finished) { pl.skip(); return true; } return false; } };
   };
+
+  // ---- Back button: goes up one level (lesson -> module map -> strand -> course menu), shown whenever there is somewhere to go back to
+  const back = document.getElementById('back2'); const view = document.getElementById('view');
+  const refresh = () => { if (back) back.hidden = !(ctx.mod || ctx.strand); };
+  window.ictl.back = () => { if (view.querySelector('.map') && ctx.strand) return strandMenu(ctx.strand); if (ctx.mod && !view.querySelector('.map')) return moduleMap(ctx.mod); return courseMenu(); };
+  if (back) { back.onclick = () => { sfx.play('click'); window.ictl.back(); }; new MutationObserver(refresh).observe(view, { childList: true }); refresh(); }
+
+  // ---- explore pages can use a cut-out picture: img:{kind:'cut', key:'pliers'}
+  const exploreBase = kinds.explore; kinds.explore = (p, v, api) => { const I = p.img || {}; if (I.kind === 'cut') p = { ...p, img: { html: `<img class="xcut" src="${ART.cut(I.key)}" alt="" draggable="false">` } }; return exploreBase(p, v, api); };
 })();

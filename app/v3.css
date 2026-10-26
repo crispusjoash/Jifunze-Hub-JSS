@@ -413,3 +413,22 @@
 .tg-card .res { text-align:center; } .tg-card .res h2 { margin:0; font:700 34px Arial; } .tg-card .res.win h2 { color:#1f8a44; } .tg-card .res.lose h2 { color:#c2331a; } .tg-card .stars i { font-style:normal; font-size:46px; color:#d6dde3; margin:0 5px; } .tg-card .stars i.on { color:#E8A42B; } .tg-card .res p { font:400 calc(17px * var(--fs))/1.4 Arial; color:#111; margin:6px 0; } .tg-card .res .sc { font-weight:700; }
 .treegame .fsn-bar { z-index:8; }
 .tg-land > * { position:absolute; }
+
+#back2 { margin-left:10px; margin-right:6px; border:2px solid rgba(255,255,255,.75); background:rgba(255,255,255,.14); color:#fff; font:800 14px "Segoe UI"; border-radius:16px; padding:3px 14px; cursor:pointer; } #back2:hover { background:rgba(255,255,255,.3); } #back2[hidden] { display:none; }
+.wl-pic { display:flex; flex-direction:column; align-items:center; justify-content:center; box-sizing:border-box; } .wl-pic img { flex:1 1 auto; min-height:0; width:auto !important; max-width:100%; height:auto; max-height:100% !important; object-fit:contain; } .wl-pic figcaption { flex:0 0 auto; }
+.wl-pic:first-of-type img { max-height:100% !important; }
+.xcut { display:block; max-width:520px; max-height:400px; width:auto; height:auto; } .xwrap:has(.xcut) { display:inline-block; position:relative; } .xhtml:has(.xcut) { width:auto; height:auto; }
+/* ===== Puppet demos (engine23) ===== */
+.puppetpg { background:#fff; } .puppetpg > * { position:absolute; } .pp-stage { left:0; top:64px; width:640px; height:400px; z-index:2; overflow:hidden; } .pp-stage > * { position:absolute; }
+.pp-floor { left:0; right:0; top:378px; height:2px; background:#cfd9e6; box-shadow:0 12px 20px rgba(120,140,170,.15); }
+.pp-wood { background:repeating-linear-gradient(90deg,rgba(90,50,10,.12) 0 3px,transparent 3px 41px), linear-gradient(#d9a566,#b97d3d); border-radius:4px; box-shadow:0 8px 14px rgba(60,36,14,.25); border-top:3px solid #ecc794; }
+.pp-plate { background:linear-gradient(#b8bfc9,#8f97a3); border-radius:4px; box-shadow:0 8px 14px rgba(60,36,14,.25); }
+.pp-nail, .pp-screw, .pp-bolt, .pp-nut { opacity:1; } .pp-nail { opacity:0; } .pp-screw { opacity:0; } .pp-screw .scr { transform:rotateY(var(--spin,0deg)); } .pp-tool { filter:drop-shadow(4px 6px 5px rgba(60,36,14,.35)); } .pp-stage.hit { animation:ppshake .14s; } @keyframes ppshake { 50% { transform:translateY(2px); } }
+.pp-ok { left:50%; top:20px; transform:translateX(-50%); background:#e5f6ea; border:2px solid #2e9e5b; color:#1f6b3e; font:800 18px Arial; border-radius:16px; padding:4px 18px; animation:fsnpop2 .5s both; }
+.pp-side { right:24px; top:84px; width:320px; z-index:3; } .pp-step { font:400 calc(18px * var(--fs))/1.45 Arial; color:#111; min-height:150px; } .pp-step .n { display:block; font:800 13px Arial; letter-spacing:.8px; text-transform:uppercase; color:#6a1fd0; margin-bottom:6px; }
+.pp-btns { display:flex; gap:10px; margin-top:12px; } .pp-btns button { border:0; border-radius:20px; background:#6a1fd0; color:#fff; font:800 15px Arial; padding:9px 20px; cursor:pointer; } .pp-btns .re { background:#e8d9ff; color:#24113D; } .pp-btns button:disabled { opacity:.5; cursor:default; }
+.pp-dots { display:flex; gap:8px; margin-top:14px; } .pp-dots i { width:12px; height:12px; border-radius:50%; background:#dcd0f2; } .pp-dots i.cur { background:#6a1fd0; } .pp-dots i.done { background:#2e9e5b; }
+.pp-title { z-index:6; }
+/* sort pages: wider panel, compact items so the boxes are always in view */
+.panel:has(.bins) { width:720px !important; max-height:480px; padding:10px 16px !important; } .panel:has(.bins) .sortbank { display:flex; flex-wrap:wrap; gap:6px; margin:6px 0 8px; } .panel:has(.bins) .sitem { width:92px; padding:3px; font-size:calc(11px * var(--fs)); } .panel:has(.bins) .sitem img, .panel:has(.bins) .sitem svg { width:36px !important; height:36px !important; }
+.panel:has(.bins) .bins { gap:8px; } .panel:has(.bins) .bin { min-height:86px; padding:5px; } .panel:has(.bins) .bhead img, .panel:has(.bins) .bhead svg { width:26px !important; height:26px !important; } .panel:has(.bins) h2 { font-size:calc(19px * var(--fs)); }

@@ -774,36 +774,30 @@
           "pages": [
             {
               "type": "explore",
-              "bg": "workshop",
-              "title": "A screwdriver and the screws it fits",
+              "bg": "school",
+              "title": "A screwdriver",
               "img": {
-                "tool": "screwdriver"
+                "kind": "cut",
+                "key": "t_cross"
               },
               "parts": [
                 {
                   "label": "Handle",
                   "text": "A wide handle gives a good grip and turning force.",
-                  "at": "handle"
+                  "x": 0.55,
+                  "y": 0.22
                 },
                 {
                   "label": "Shaft",
                   "text": "The steel rod that carries the turning force to the tip.",
-                  "at": "shaft"
+                  "x": 0.28,
+                  "y": 0.72
                 },
                 {
                   "label": "Tip",
-                  "text": "The end that fits into the screw head. It must match the screw.",
-                  "at": "tip"
-                },
-                {
-                  "label": "Slotted screw",
-                  "text": "Has one straight slot. Use a flat-blade screwdriver.",
-                  "at": "slotted"
-                },
-                {
-                  "label": "Cross-head screw",
-                  "text": "Has a cross-shaped slot. Use a cross-head screwdriver of the right size.",
-                  "at": "cross"
+                  "text": "The end that fits into the screw head. A cross-head tip fits a cross-shaped slot.",
+                  "x": 0.04,
+                  "y": 0.93
                 }
               ]
             }
@@ -2172,6 +2166,60 @@
           ]
         },
         {
+          "id": "pp_a1",
+          "type": "lesson",
+          "title": "Watch: driving a nail",
+          "pages": [
+            {
+              "type": "puppet",
+              "title": "Driving a nail",
+              "scene": "nail",
+              "steps": [
+                "Hold the nail upright with your fingertips, near the head, on the wood.",
+                "Tap lightly a few times to start the nail into the wood.",
+                "Take your fingers away, then swing from the elbow and strike the nail head squarely.",
+                "Stop when the head is flush with the wood. Do not hit the wood itself."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pp_a2",
+          "type": "lesson",
+          "title": "Watch: turning a screw",
+          "pages": [
+            {
+              "type": "puppet",
+              "title": "Turning a screw",
+              "scene": "screw",
+              "steps": [
+                "Fit the tip of the screwdriver into the screw head. It must match the screw.",
+                "Press firmly in line with the screw, and turn clockwise.",
+                "Keep turning until the head sits flush with the wood.",
+                "Lift the screwdriver straight out when the screw is tight."
+              ]
+            }
+          ]
+        },
+        {
+          "id": "pp_a3",
+          "type": "lesson",
+          "title": "Watch: tightening a nut",
+          "pages": [
+            {
+              "type": "puppet",
+              "title": "Tightening a nut",
+              "scene": "nut",
+              "steps": [
+                "Choose a spanner that fits the nut snugly, and slide it on.",
+                "Pull the handle towards you to turn the nut clockwise and tighten it.",
+                "Lift the spanner off, move it back, and pull again.",
+                "Remove the spanner when the nut is tight."
+              ]
+            }
+          ]
+        },
+        {
           "id": "fx_story",
           "type": "lesson",
           "title": "Baraka mends the stool",
@@ -2257,63 +2305,6 @@
           ]
         },
         {
-          "id": "a1",
-          "type": "lesson",
-          "title": "Watch: driving a nail",
-          "pages": [
-            {
-              "type": "action",
-              "bg": "workshop",
-              "title": "Driving a nail",
-              "action": "nail",
-              "steps": [
-                "Hold the nail upright with your fingertips, near the head of the nail.",
-                "Tap lightly a few times to start the nail into the wood.",
-                "Take your fingers away, and swing from the elbow, striking the nail head squarely.",
-                "Stop when the head is flush with the wood. Do not hit the wood itself."
-              ]
-            }
-          ]
-        },
-        {
-          "id": "a2",
-          "type": "lesson",
-          "title": "Watch: turning a screw",
-          "pages": [
-            {
-              "type": "action",
-              "bg": "workshop",
-              "title": "Turning a screw",
-              "action": "screw",
-              "steps": [
-                "Fit the tip of the screwdriver into the screw head. It must match the screw.",
-                "Press firmly in line with the screw, and turn clockwise.",
-                "Keep turning until the head sits flush with the wood.",
-                "Lift the screwdriver straight out when the screw is tight."
-              ]
-            }
-          ]
-        },
-        {
-          "id": "a3",
-          "type": "lesson",
-          "title": "Watch: tightening a nut",
-          "pages": [
-            {
-              "type": "action",
-              "bg": "workshop",
-              "title": "Tightening a nut",
-              "action": "nut",
-              "steps": [
-                "Choose a spanner that fits the nut snugly, and slide it on.",
-                "Pull the handle towards you to turn the nut clockwise and tighten it.",
-                "Lift the spanner off, move it back, and pull again.",
-                "Remove the spanner when the nut is tight."
-              ]
-            }
-          ]
-        },
-        {
           "id": "a4",
           "type": "lesson",
           "title": "Real hammering at a school site",
@@ -2363,36 +2354,42 @@
           "pages": [
             {
               "type": "explore",
-              "bg": "workshop",
-              "title": "A double-ended spanner",
+              "bg": "school",
+              "title": "An adjustable spanner",
               "img": {
-                "tool": "spanner"
+                "kind": "cut",
+                "key": "t_adj"
               },
               "parts": [
                 {
-                  "label": "Open end",
-                  "text": "The jaws slide sideways onto a nut. It is quick to use but can slip if the fit is loose.",
-                  "at": "jaws"
+                  "label": "Fixed jaw",
+                  "text": "The jaw that does not move. It grips one side of the nut.",
+                  "x": 0.86,
+                  "y": 0.12
                 },
                 {
-                  "label": "The nut",
-                  "text": "The spanner opening must match the size of the nut, so choose the right spanner.",
-                  "at": "nut"
+                  "label": "Movable jaw",
+                  "text": "Slides to fit the nut. Adjust it so that the fit is snug.",
+                  "x": 0.74,
+                  "y": 0.1
+                },
+                {
+                  "label": "Adjusting screw",
+                  "text": "The thumb wheel that moves the jaw. Turn it to open or close the jaws.",
+                  "x": 0.62,
+                  "y": 0.22
                 },
                 {
                   "label": "Handle",
                   "text": "The long arm gives turning force. Pull it towards you.",
-                  "at": "handle"
+                  "x": 0.4,
+                  "y": 0.62
                 },
                 {
                   "label": "Ring end",
-                  "text": "It surrounds the nut and grips all sides, so it is less likely to slip.",
-                  "at": "ring"
-                },
-                {
-                  "label": "Six-sided hole",
-                  "text": "Matches the six sides of a nut to grip it firmly.",
-                  "at": "hex"
+                  "text": "Some spanners have a ring at the end that grips a nut on all sides.",
+                  "x": 0.1,
+                  "y": 0.9
                 }
               ]
             }

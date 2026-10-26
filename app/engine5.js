@@ -74,7 +74,7 @@ kinds.explore = (p, v, api) => {
   }
   function select(k) {
     clearTimeout(sumTimer); sfx.play('click'); panel.classList.remove('summary'); cur = k; seen.add(k); hots.forEach((h, j) => { h.classList.toggle('on', j === k); h.classList.toggle('done', seen.has(j)); }); [...chips.children].forEach((c, j) => { c.classList.toggle('on', j === k); c.classList.toggle('done', seen.has(j)); });
-    const pt = p.parts[k]; call.innerHTML = `<h3><span class="xbadge">${k + 1}</span>${pt.label}</h3><div class="xtext">${pt.text}</div>`; quickType(call.querySelector('.xtext'), 2.2); requestAnimationFrame(() => arrow(k)); const say = `${pt.label}. ${call.querySelector('.xtext').textContent}`; if (narr.on) narr.speak(say, null);
+    const pt = p.parts[k]; call.innerHTML = `<h3><span class="xbadge">${k + 1}</span>${pt.label}</h3><div class="xtext">${pt.text}</div>`; quickType(call.querySelector('.xtext'), 2.2); setTimeout(() => arrow(k), 40); const say = `${pt.label}. ${call.querySelector('.xtext').textContent}`; if (narr.on) narr.speak(say, null);
     if (seen.size === N) { if (!finished) { finished = true; api.record(true); sfx.play('cheer'); api.unlock(); } sumTimer = setTimeout(() => { if (cur === k) showSummary(); }, narr.on && !window.ictlFast ? 9000 : 4200); }
   }
   return { gate: true };

@@ -9,11 +9,11 @@ const dec = (s) => s.replace(/&quot;/g, '"').replace(/&amp;/g, '&').replace(/&#3
   const out = []; let n = 0;
   for (const kq of qs) {
     const [key, q] = kq.split('=');
-    const u = 'https://www.bing.com/images/search?q=' + encodeURIComponent(q) + (tr === '1' ? '&qft=+filterui:photo-transparent' : '') + '&form=IRFLTR&first=1';
+    const u = 'https://www.bing.com/images/search?q=' + encodeURIComponent(q) + (tr === '1' ? '&qft=+filterui:photo-transparent' : tr === 'g' ? '&qft=+filterui:photo-animatedgif' : '') + '&form=IRFLTR&first=1';
     try {
       const html = await (await fetch(u, { headers: { 'User-Agent': UA, 'Accept-Language': 'en' } })).text(); let got = 0;
       for (const m of html.matchAll(/ m="(\{.*?\})"/g)) {
-        if (got >= 6) break; let j; try { j = JSON.parse(dec(m[1])); } catch (_) { continue; } if (!j.murl || !/\.(png|jpg|jpeg)(\?|$)/i.test(j.murl)) continue;
+        if (got >= 6) break; let j; try { j = JSON.parse(dec(m[1])); } catch (_) { continue; } if (!j.murl || !/\.(png|jpg|jpeg|gif)(\?|$)/i.test(j.murl)) continue;
         try { const r = await fetch(j.turl || j.murl, { headers: { 'User-Agent': UA } }); if (!r.ok) continue; fs.writeFileSync(path.join(dir, n + '.jpg'), Buffer.from(await r.arrayBuffer())); } catch (_) { continue; }
         out.push({ n, key, q, url: j.murl, page: j.purl, title: (j.t || '').slice(0, 60) }); n++; got++;
       }

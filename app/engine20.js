@@ -3,13 +3,16 @@
 //   page: { type:'notes', title, bullets:[...html], slide:{ sub:'... to the topic', lead:'This lesson will show you:', pics:[{img, label}] } }
 (function () {
   const outer = kinds.notes;
-  const spots = [[800, 190, 340], [585, 372, 150], [745, 392, 140], [905, 374, 150], [960, 96, 120], [600, 112, 110], [955, 250, 100]];  // cx, cy(top-ish), width of each picture (first = main)
+  // grid layout of the picture area: one main cell on top, the other pictures in rows below. Cells never overlap and always sit inside the stage.
+  const R = { x: 578, y: 66, w: 410, h: 372 };
+  const cells = (n) => { if (n <= 1) return [{ ...R }]; const rest = n - 1, cols = Math.min(3, rest), rows = Math.ceil(rest / cols), mainH = Math.round(R.h * (rows > 1 ? 0.5 : 0.6)), gap = 8, out = [{ x: R.x, y: R.y, w: R.w, h: mainH }], cw = Math.floor((R.w - gap * (cols - 1)) / cols), ch = Math.floor((R.h - mainH - gap * rows) / rows);
+    for (let i = 0; i < rest; i++) { const r = Math.floor(i / cols), c = i % cols, inRow = r === rows - 1 ? rest - r * cols : cols, off = Math.floor((R.w - (inRow * cw + (inRow - 1) * gap)) / 2); out.push({ x: R.x + off + c * (cw + gap), y: R.y + mainH + gap + r * (ch + gap), w: cw, h: ch }); } return out; };
   kinds.notes = (p, v, api) => {
     if (!p.slide) return outer(p, v, api);
     const sc = el('div', 'scene board welcome'); v.append(sc); const fast = () => !!window.ictlFast, S = p.slide, pics = S.pics || [], B = p.bullets.length;
     sc.append(el('div', 'wl-glow'));
     const col = el('div', 'wl-col', `<h1 class="wl-h1">${p.title}</h1>${S.sub ? `<div class="wl-sub">${S.sub}</div>` : ''}${S.lead ? `<div class="wl-lead">${S.lead}</div>` : ''}<ul class="wl-list">${p.bullets.map((b) => `<li><span>${b}</span></li>`).join('')}</ul>`); sc.append(col);
-    const imgs = pics.slice(0, spots.length).map((it, i) => { const [cx, cy, w] = spots[i], n = el('figure', 'wl-pic', `<img src="${ART.cut(it.img)}" alt="" draggable="false">${it.label && i > 0 ? `<figcaption>${esc(it.label)}</figcaption>` : ''}`); n.style.left = (cx - w / 2) + 'px'; n.style.top = (cy - w * 0.34) + 'px'; n.style.width = w + 'px'; sc.append(n); return n; });
+    const list = pics.slice(0, 7), cl = cells(list.length), imgs = list.map((it, i) => { const c = cl[i], n = el('figure', 'wl-pic', `<img src="${ART.cut(it.img)}" alt="" draggable="false">${it.label && i > 0 ? `<figcaption>${esc(it.label)}</figcaption>` : ''}`); n.style.cssText = `left:${c.x}px;top:${c.y}px;width:${c.w}px;height:${c.h}px`; sc.append(n); return n; });
     const bar = el('div', 'fsn-bar', '<span></span>'), ctrl = el('div', 'vbar2 wl-ctrl', '<button class="vb-play">⏸</button><button class="vb-re">↻</button><div class="vb-track"><i></i></div><span class="vb-note">Playing</span>'); sc.append(ctrl, bar);
     const h1 = col.querySelector('h1'), sub = col.querySelector('.wl-sub'), lead = col.querySelector('.wl-lead'), lis = [...col.querySelectorAll('li')], fill = ctrl.querySelector('.vb-track i'), pb = ctrl.querySelector('.vb-play'), note = ctrl.querySelector('.vb-note');
     let k = -1, timer = null, paused = false, finished = false;

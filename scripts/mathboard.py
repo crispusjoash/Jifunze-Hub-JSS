@@ -163,3 +163,17 @@ def TRIPRISM(x, y, b, h, d, c=BL, fill=None):
     """a triangular prism lying on a rectangular face: the front triangle has bottom-left corner (x, y), base b, height h; length d drawn up and to the right"""
     o = d * 0.6; a, bb, ap = (x, y), (x + b, y), (x + b / 2, y - h); sh = lambda q: (q[0] + o, q[1] - o)
     return [PG([a, bb, ap], c, fill), PG([ap, sh(ap), sh(bb), bb], c, fill), LN(bb, sh(bb), c), LN(sh(ap), sh(bb), c), LN(a, sh(a), GY), LN(sh(a), sh(bb), GY), LN(sh(a), sh(ap), GY)]
+
+def BRG(cx, cy, r, bearing, c=WH, width=None):
+    """a line from (cx, cy) of length r on a compass bearing (degrees clockwise from north, which is straight up)"""
+    return LN((cx, cy), (cx + r * math.sin(math.radians(bearing)), cy - r * math.cos(math.radians(bearing))), c, width)
+def BPT(cx, cy, r, bearing): return (cx + r * math.sin(math.radians(bearing)), cy - r * math.cos(math.radians(bearing)))
+def BARC(cx, cy, r, b0, b1, c=OR):
+    """an arc from bearing b0 to bearing b1 (clockwise) round (cx, cy)"""
+    return {'o': 'arc', 'x': cx, 'y': cy, 'r': r, 'a0': math.radians(b0 - 90), 'a1': math.radians(b1 - 90), 'c': c}
+def ANG(cx, cy, r, a0, a1, c=OR):
+    """an arc from angle a0 to a1 (degrees measured anticlockwise from the right, as on paper)"""
+    return {'o': 'arc', 'x': cx, 'y': cy, 'r': r, 'a0': math.radians(-a0), 'a1': math.radians(-a1), 'c': c}
+def POL(cx, cy, r, angle):
+    """the point at distance r and angle (degrees anticlockwise from the right)"""
+    return (cx + r * math.cos(math.radians(angle)), cy - r * math.sin(math.radians(angle)))

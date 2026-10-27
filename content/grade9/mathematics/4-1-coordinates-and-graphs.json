@@ -1,0 +1,3589 @@
+{
+ "id": "g9-math-4-1",
+ "title": "Coordinates and Graphs",
+ "hero": "amani",
+ "draft": true,
+ "kiq": [
+  "How do we draw graphs of straight lines?",
+  "How do we interpret graphs of straight lines?"
+ ],
+ "outcomes": [
+  {
+   "id": "a",
+   "text": "Plot points on a Cartesian plane",
+   "topic": "Plot points on a Cartesian plane"
+  },
+  {
+   "id": "b",
+   "text": "Draw a straight line graph from a given equation",
+   "topic": "Draw a straight line graph from a given equation"
+  },
+  {
+   "id": "c",
+   "text": "Draw parallel lines on the Cartesian plane",
+   "topic": "Draw parallel lines on the Cartesian plane"
+  },
+  {
+   "id": "d",
+   "text": "Relate the gradients of parallel lines",
+   "topic": "Relate the gradients of parallel lines"
+  },
+  {
+   "id": "e",
+   "text": "Draw perpendicular lines on the Cartesian plane",
+   "topic": "Draw perpendicular lines on the Cartesian plane"
+  },
+  {
+   "id": "f",
+   "text": "Relate the gradients of perpendicular lines",
+   "topic": "Relate the gradients of perpendicular lines"
+  },
+  {
+   "id": "g",
+   "text": "Apply graphs of straight lines in real life situations",
+   "topic": "Apply graphs of straight lines in real life situations"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Cartesian plane",
+   "def": "A flat surface with an x axis and a y axis that cross at the origin, used to plot points."
+  },
+  {
+   "term": "Coordinates",
+   "def": "A pair of numbers (x, y) that give the position of a point on the Cartesian plane."
+  },
+  {
+   "term": "Origin",
+   "def": "The point (0, 0) where the axes cross."
+  },
+  {
+   "term": "Table of values",
+   "def": "A list of x values with the matching y values for an equation."
+  },
+  {
+   "term": "Parallel lines",
+   "def": "Lines in the same plane that never meet. They have the same gradient."
+  },
+  {
+   "term": "Perpendicular lines",
+   "def": "Lines that meet at a right angle (90°). The product of their gradients is −1."
+  },
+  {
+   "term": "Gradient",
+   "def": "How steep a line is: rise ÷ run."
+  }
+ ],
+ "topics": [
+  {
+   "id": "t1",
+   "title": "Plot points on a Cartesian plane",
+   "outcome": "a",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Plotting points",
+       "beats": [
+        {
+         "say": "The Cartesian plane has a horizontal x axis and a vertical y axis that cross at the origin, 0, 0. They divide the plane into four quarters.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "The Cartesian plane",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            514,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ax",
+           "x": 130,
+           "y": 130,
+           "w": 410,
+           "h": 330,
+           "xmin": -5,
+           "xmax": 5,
+           "ymin": -4,
+           "ymax": 4,
+           "pts": [],
+           "ls": [],
+           "step": 1,
+           "grid": true
+          },
+          {
+           "o": "w",
+           "t": "x axis",
+           "x": 600,
+           "y": 335,
+           "s": 40,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "y axis",
+           "x": 335,
+           "y": 150,
+           "s": 40,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "origin (0, 0)",
+           "x": 840,
+           "y": 330,
+           "s": 44,
+           "c": "orange"
+          },
+          {
+           "o": "ar",
+           "a": [
+            790,
+            315
+           ],
+           "b": [
+            345,
+            296
+           ],
+           "c": "orange"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "The position of a point is given by two numbers, the coordinates x, y. Always go along the x axis first, then up or down. To plot 3, 2: go 3 to the right and 2 up.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Coordinates (x, y)",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            490,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ax",
+           "x": 130,
+           "y": 130,
+           "w": 410,
+           "h": 330,
+           "xmin": -5,
+           "xmax": 5,
+           "ymin": -4,
+           "ymax": 4,
+           "pts": [
+            {
+             "p": [
+              3,
+              2
+             ],
+             "c": "orange",
+             "t": "A(3, 2)"
+            }
+           ],
+           "ls": [],
+           "step": 1,
+           "grid": true
+          },
+          {
+           "o": "w",
+           "t": "x first, then y",
+           "x": 840,
+           "y": 250,
+           "s": 50,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "3 right, 2 up",
+           "x": 840,
+           "y": 350,
+           "s": 44,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Points can be in any of the four quarters. Negative x is to the left, and negative y is down. B is at negative 2, 3. C is at negative 3, negative 1. D is at 2, negative 2.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Four quarters",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            370,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ax",
+           "x": 130,
+           "y": 130,
+           "w": 410,
+           "h": 330,
+           "xmin": -5,
+           "xmax": 5,
+           "ymin": -4,
+           "ymax": 4,
+           "pts": [
+            {
+             "p": [
+              3,
+              2
+             ],
+             "c": "orange",
+             "t": "A"
+            },
+            {
+             "p": [
+              -2,
+              3
+             ],
+             "c": "green",
+             "t": "B"
+            },
+            {
+             "p": [
+              -3,
+              -1
+             ],
+             "c": "blue",
+             "t": "C"
+            },
+            {
+             "p": [
+              2,
+              -2
+             ],
+             "c": "pink",
+             "t": "D"
+            }
+           ],
+           "ls": [],
+           "step": 1,
+           "grid": true
+          },
+          {
+           "o": "w",
+           "t": "A(3, 2)",
+           "x": 760,
+           "y": 210,
+           "s": 46,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "B(−2, 3)",
+           "x": 760,
+           "y": 275,
+           "s": 46,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "C(−3, −1)",
+           "x": 760,
+           "y": 340,
+           "s": 46,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "D(2, −2)",
+           "x": 760,
+           "y": 405,
+           "s": 46,
+           "c": "pink"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Plotting points",
+       "problems": [
+        {
+         "q": "In the point (3, 2), what is the y coordinate?",
+         "a": [
+          "2"
+         ],
+         "hint": "Coordinates are (x, y).",
+         "work": [
+          "y = 2"
+         ]
+        },
+        {
+         "q": "Point B is 2 units left of the y axis and 3 up. What is its x coordinate?",
+         "a": [
+          "-2"
+         ],
+         "hint": "Left is negative.",
+         "work": [
+          "x = −2"
+         ]
+        },
+        {
+         "q": "In which quarter is (−3, −1)? Type 1, 2, 3 or 4 (1 = top right, going anticlockwise).",
+         "a": [
+          "3"
+         ],
+         "hint": "Both coordinates are negative: bottom left.",
+         "work": [
+          "third quarter"
+         ]
+        },
+        {
+         "q": "What are the coordinates of the origin? Type as (x,y) without spaces, e.g. (1,2).",
+         "a": [
+          "(0,0)"
+         ],
+         "hint": "Where the axes cross.",
+         "work": [
+          "(0, 0)"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Plot points on a Cartesian plane",
+       "outcome": "Plot points on a Cartesian plane (KICD outcome a)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we plot points on a Cartesian plane?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "dia",
+           "cap": "Points are written (x, y): x first, then y",
+           "d": {
+            "type": "graph",
+            "xmin": -5,
+            "xmax": 5,
+            "ymin": -4,
+            "ymax": 4,
+            "step": 1,
+            "h": 290,
+            "pts": [
+             {
+              "p": [
+               3,
+               2
+              ],
+              "c": "o",
+              "t": "A(3, 2)"
+             },
+             {
+              "p": [
+               -2,
+               3
+              ],
+              "c": "g",
+              "t": "B(−2, 3)"
+             },
+             {
+              "p": [
+               -3,
+               -1
+              ],
+              "c": "b",
+              "t": "C(−3, −1)"
+             },
+             {
+              "p": [
+               2,
+               -2
+              ],
+              "c": "k",
+              "t": "D(2, −2)"
+             }
+            ]
+           }
+          },
+          {
+           "k": "ul",
+           "items": [
+            "The axes cross at the <b>origin (0, 0)</b>.",
+            "Go along the <b>x axis first</b>, then up or down.",
+            "Negative x is left; negative y is down."
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "Write down the coordinates of the origin. (1 mark)",
+         "a": "(0, 0)."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t1q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 4 questions that follow.",
+     "questions": [
+      {
+       "topic": "Plot points on a Cartesian plane",
+       "q": "The coordinates of the origin are:",
+       "options": [
+        {
+         "text": "(0, 0)",
+         "correct": true
+        },
+        {
+         "text": "(1, 1)",
+         "correct": false
+        },
+        {
+         "text": "(0, 1)",
+         "correct": false
+        },
+        {
+         "text": "(1, 0)",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Plot points on a Cartesian plane",
+       "q": "In (3, 2), the 3 is the:",
+       "options": [
+        {
+         "text": "x coordinate",
+         "correct": true
+        },
+        {
+         "text": "y coordinate",
+         "correct": false
+        },
+        {
+         "text": "gradient",
+         "correct": false
+        },
+        {
+         "text": "origin",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Plot points on a Cartesian plane",
+       "q": "The point (−3, −1) is in the:",
+       "options": [
+        {
+         "text": "Bottom-left quarter",
+         "correct": true
+        },
+        {
+         "text": "Top-right quarter",
+         "correct": false
+        },
+        {
+         "text": "Top-left quarter",
+         "correct": false
+        },
+        {
+         "text": "Bottom-right quarter",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Plot points on a Cartesian plane",
+       "type": "tf",
+       "q": "We plot x first and then y.",
+       "answer": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "title": "Draw a straight line graph from a given equation",
+   "outcome": "b",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Drawing a straight line",
+       "beats": [
+        {
+         "say": "To draw a straight line from its equation, first make a table of values. Choose some values of x, and use the equation to work out y. For y equals 2x plus 1: x is negative 2, y is negative 3. And so on.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "y = 2x + 1",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            298,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            90,
+            190
+           ],
+           "b": [
+            1130,
+            190
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            90,
+            280
+           ],
+           "b": [
+            1130,
+            280
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            90,
+            370
+           ],
+           "b": [
+            1130,
+            370
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            90,
+            190
+           ],
+           "b": [
+            90,
+            370
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            380,
+            190
+           ],
+           "b": [
+            380,
+            370
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            530,
+            190
+           ],
+           "b": [
+            530,
+            370
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            680,
+            190
+           ],
+           "b": [
+            680,
+            370
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            830,
+            190
+           ],
+           "b": [
+            830,
+            370
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            980,
+            190
+           ],
+           "b": [
+            980,
+            370
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            1130,
+            190
+           ],
+           "b": [
+            1130,
+            370
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "w",
+           "t": "x",
+           "x": 235.0,
+           "y": 251.2,
+           "s": 40,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "−2",
+           "x": 455.0,
+           "y": 251.2,
+           "s": 40,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "−1",
+           "x": 605.0,
+           "y": 251.2,
+           "s": 40,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "0",
+           "x": 755.0,
+           "y": 251.2,
+           "s": 40,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "1",
+           "x": 905.0,
+           "y": 251.2,
+           "s": 40,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "2",
+           "x": 1055.0,
+           "y": 251.2,
+           "s": 40,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "y = 2x + 1",
+           "x": 235.0,
+           "y": 341.2,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "−3",
+           "x": 455.0,
+           "y": 341.2,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "−1",
+           "x": 605.0,
+           "y": 341.2,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "1",
+           "x": 755.0,
+           "y": 341.2,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "3",
+           "x": 905.0,
+           "y": 341.2,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "5",
+           "x": 1055.0,
+           "y": 341.2,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "two points are enough, three check",
+           "x": 640,
+           "y": 440,
+           "s": 42,
+           "c": "grey",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Plot the points from the table: negative 2, negative 3; negative 1, negative 1; 0, 1; and 1, 3. They all lie on a straight line.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Plot the points",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            418,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ax",
+           "x": 130,
+           "y": 130,
+           "w": 410,
+           "h": 330,
+           "xmin": -5,
+           "xmax": 5,
+           "ymin": -4,
+           "ymax": 4,
+           "pts": [
+            {
+             "p": [
+              -2,
+              -3
+             ],
+             "c": "orange",
+             "t": ""
+            },
+            {
+             "p": [
+              -1,
+              -1
+             ],
+             "c": "orange",
+             "t": ""
+            },
+            {
+             "p": [
+              0,
+              1
+             ],
+             "c": "orange",
+             "t": ""
+            },
+            {
+             "p": [
+              1,
+              3
+             ],
+             "c": "orange",
+             "t": ""
+            }
+           ],
+           "ls": [],
+           "step": 1,
+           "grid": true
+          },
+          {
+           "o": "w",
+           "t": "(−2, −3)  (−1, −1)",
+           "x": 780,
+           "y": 250,
+           "s": 44,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "(0, 1)  (1, 3)",
+           "x": 780,
+           "y": 330,
+           "s": 44,
+           "c": "blue"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Join the points with a ruler and extend the line in both directions. Label it with its equation. The gradient is 2, and it crosses the y axis at 1.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw the line",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            370,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ax",
+           "x": 130,
+           "y": 130,
+           "w": 410,
+           "h": 330,
+           "xmin": -5,
+           "xmax": 5,
+           "ymin": -4,
+           "ymax": 4,
+           "pts": [
+            {
+             "p": [
+              -2,
+              -3
+             ],
+             "c": "orange",
+             "t": ""
+            },
+            {
+             "p": [
+              -1,
+              -1
+             ],
+             "c": "orange",
+             "t": ""
+            },
+            {
+             "p": [
+              0,
+              1
+             ],
+             "c": "orange",
+             "t": ""
+            },
+            {
+             "p": [
+              1,
+              3
+             ],
+             "c": "orange",
+             "t": ""
+            }
+           ],
+           "ls": [
+            {
+             "a": [
+              -2.4,
+              -3.8
+             ],
+             "b": [
+              1.5,
+              4
+             ],
+             "c": "blue",
+             "t": ""
+            }
+           ],
+           "step": 1,
+           "grid": true
+          },
+          {
+           "o": "w",
+           "t": "y = 2x + 1",
+           "x": 820,
+           "y": 250,
+           "s": 60,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "gradient 2",
+           "x": 820,
+           "y": 340,
+           "s": 44,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "y-intercept 1",
+           "x": 820,
+           "y": 410,
+           "s": 44,
+           "c": "orange"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Drawing a line",
+       "problems": [
+        {
+         "q": "For y = 2x + 1, find y when x = 2.",
+         "a": [
+          "5"
+         ],
+         "hint": "Substitute.",
+         "work": [
+          "2(2) + 1 = 5"
+         ]
+        },
+        {
+         "q": "For y = 2x + 1, find y when x = −2.",
+         "a": [
+          "-3"
+         ],
+         "hint": "Substitute.",
+         "work": [
+          "2(−2) + 1 = −3"
+         ]
+        },
+        {
+         "q": "For y = −x + 4, find y when x = 3.",
+         "a": [
+          "1"
+         ],
+         "hint": "Substitute.",
+         "work": [
+          "−3 + 4 = 1"
+         ]
+        },
+        {
+         "q": "Where does y = 2x + 1 cross the y axis? Give the y value.",
+         "a": [
+          "1"
+         ],
+         "hint": "Put x = 0.",
+         "work": [
+          "y = 1"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Draw a straight line graph from a given equation",
+       "outcome": "Draw a straight line graph from a given equation (KICD outcome b)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we draw a straight line from its equation?",
+         "kiq": true,
+         "b": [
+          {
+           "k": "dia",
+           "cap": "Drawing y = 2x + 1",
+           "d": {
+            "type": "flow",
+            "steps": [
+             "Make a table of values (choose x, work out y)",
+             "Plot the points (x, y)",
+             "Join them with a ruler and extend both ways",
+             "Label the line with its equation"
+            ],
+            "col": "b"
+           }
+          },
+          {
+           "k": "table",
+           "cols": [
+            "x",
+            "−2",
+            "−1",
+            "0",
+            "1",
+            "2"
+           ],
+           "rows": [
+            [
+             "y = 2x + 1",
+             "−3",
+             "−1",
+             "1",
+             "3",
+             "5"
+            ]
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "Complete the table for y = 3x − 1 for x = 0, 1, 2. (2 marks)",
+         "a": "y = −1, 2, 5."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t2q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 4 questions that follow.",
+     "questions": [
+      {
+       "topic": "Draw a straight line graph from a given equation",
+       "q": "For y = 2x + 1, when x = 2, y is:",
+       "options": [
+        {
+         "text": "5",
+         "correct": true
+        },
+        {
+         "text": "4",
+         "correct": false
+        },
+        {
+         "text": "3",
+         "correct": false
+        },
+        {
+         "text": "6",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Draw a straight line graph from a given equation",
+       "q": "A table of values is used to:",
+       "options": [
+        {
+         "text": "Find points to plot",
+         "correct": true
+        },
+        {
+         "text": "Measure angles",
+         "correct": false
+        },
+        {
+         "text": "Weigh objects",
+         "correct": false
+        },
+        {
+         "text": "Estimate area",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Draw a straight line graph from a given equation",
+       "q": "y = 2x + 1 crosses the y axis at:",
+       "options": [
+        {
+         "text": "1",
+         "correct": true
+        },
+        {
+         "text": "2",
+         "correct": false
+        },
+        {
+         "text": "0",
+         "correct": false
+        },
+        {
+         "text": "−1",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Draw a straight line graph from a given equation",
+       "type": "tf",
+       "q": "We join the plotted points with a ruler.",
+       "answer": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "title": "Draw parallel lines on the Cartesian plane",
+   "outcome": "c",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Parallel lines",
+       "beats": [
+        {
+         "say": "Parallel lines never meet. Draw y equals 2x plus 1 and y equals 2x minus 2. For the second, x equals 0 gives y negative 2, and x equals 2 gives 2. Plot and join.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Two lines",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            274,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ax",
+           "x": 130,
+           "y": 130,
+           "w": 410,
+           "h": 330,
+           "xmin": -5,
+           "xmax": 5,
+           "ymin": -4,
+           "ymax": 4,
+           "pts": [],
+           "ls": [
+            {
+             "a": [
+              -2.4,
+              -3.8
+             ],
+             "b": [
+              1.5,
+              4
+             ],
+             "c": "blue",
+             "t": ""
+            },
+            {
+             "a": [
+              -1,
+              -4
+             ],
+             "b": [
+              3,
+              4
+             ],
+             "c": "green",
+             "t": ""
+            }
+           ],
+           "step": 1,
+           "grid": true
+          },
+          {
+           "o": "w",
+           "t": "y = 2x + 1",
+           "x": 800,
+           "y": 230,
+           "s": 50,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "y = 2x − 2",
+           "x": 800,
+           "y": 310,
+           "s": 50,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "they never meet",
+           "x": 800,
+           "y": 410,
+           "s": 44,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Parallel lines",
+       "problems": [
+        {
+         "q": "What is the gradient of y = 2x + 1?",
+         "a": [
+          "2"
+         ],
+         "hint": "The number in front of x.",
+         "work": [
+          "m = 2"
+         ]
+        },
+        {
+         "q": "Write the gradient of a line parallel to y = 2x − 2.",
+         "a": [
+          "2"
+         ],
+         "hint": "Parallel lines have equal gradients.",
+         "work": [
+          "m = 2"
+         ]
+        },
+        {
+         "q": "Find c: the line parallel to y = 3x − 4 that passes through (1, 5) is y = 3x + c.",
+         "a": [
+          "2"
+         ],
+         "hint": "5 = 3(1) + c.",
+         "work": [
+          "c = 2"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Draw parallel lines on the Cartesian plane",
+       "outcome": "Draw parallel lines on the Cartesian plane (KICD outcome c)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we draw parallel lines?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "p",
+           "p": "Draw lines with the <b>same gradient</b> but different y-intercepts, such as y = 2x + 1 and y = 2x − 2."
+          },
+          {
+           "k": "dia",
+           "cap": "y = 2x + 1 and y = 2x − 2 are parallel",
+           "d": {
+            "type": "graph",
+            "xmin": -5,
+            "xmax": 5,
+            "ymin": -4,
+            "ymax": 4,
+            "step": 1,
+            "h": 290,
+            "lines": [
+             {
+              "a": [
+               -2.4,
+               -3.8
+              ],
+              "b": [
+               1.5,
+               4
+              ],
+              "c": "b",
+              "t": ""
+             },
+             {
+              "a": [
+               -1,
+               -4
+              ],
+              "b": [
+               3,
+               4
+              ],
+              "c": "g",
+              "t": ""
+             }
+            ]
+           }
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "Find the equation of the line parallel to y = 2x + 5 through (0, −3). (2 marks)",
+         "a": "y = 2x − 3."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t3q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 4 questions that follow.",
+     "questions": [
+      {
+       "topic": "Draw parallel lines on the Cartesian plane",
+       "q": "Parallel lines:",
+       "options": [
+        {
+         "text": "Never meet",
+         "correct": true
+        },
+        {
+         "text": "Cross at right angles",
+         "correct": false
+        },
+        {
+         "text": "Always cross at the origin",
+         "correct": false
+        },
+        {
+         "text": "Are curved",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Draw parallel lines on the Cartesian plane",
+       "q": "Which line is parallel to y = 2x + 1?",
+       "options": [
+        {
+         "text": "y = 2x − 2",
+         "correct": true
+        },
+        {
+         "text": "y = 3x + 1",
+         "correct": false
+        },
+        {
+         "text": "y = −x + 1",
+         "correct": false
+        },
+        {
+         "text": "y = x + 2",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Draw parallel lines on the Cartesian plane",
+       "q": "The line parallel to y = 3x − 4 through (1, 5) is:",
+       "options": [
+        {
+         "text": "y = 3x + 2",
+         "correct": true
+        },
+        {
+         "text": "y = 3x + 5",
+         "correct": false
+        },
+        {
+         "text": "y = 3x − 4",
+         "correct": false
+        },
+        {
+         "text": "y = x + 4",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Draw parallel lines on the Cartesian plane",
+       "type": "tf",
+       "q": "Parallel lines have different gradients.",
+       "answer": false,
+       "wrong": "Parallel lines have the same gradient."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "title": "Relate the gradients of parallel lines",
+   "outcome": "d",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Gradients of parallel lines",
+       "beats": [
+        {
+         "say": "Look at the gradients. Both lines have gradient 2: for every 1 across, they go up 2. Lines with the same gradient are parallel. Only the y-intercepts differ: 1 and negative 2.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Same gradient",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            370,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            160,
+            190
+           ],
+           "b": [
+            1230,
+            190
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            160,
+            280
+           ],
+           "b": [
+            1230,
+            280
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            160,
+            370
+           ],
+           "b": [
+            1230,
+            370
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            160,
+            460
+           ],
+           "b": [
+            1230,
+            460
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            160,
+            190
+           ],
+           "b": [
+            160,
+            460
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            520,
+            190
+           ],
+           "b": [
+            520,
+            460
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            850,
+            190
+           ],
+           "b": [
+            850,
+            460
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            1230,
+            190
+           ],
+           "b": [
+            1230,
+            460
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "w",
+           "t": "line",
+           "x": 340.0,
+           "y": 251.2,
+           "s": 42,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "gradient m",
+           "x": 685.0,
+           "y": 251.2,
+           "s": 42,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "y-intercept c",
+           "x": 1040.0,
+           "y": 251.2,
+           "s": 42,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "y = 2x + 1",
+           "x": 340.0,
+           "y": 341.2,
+           "s": 42,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "2",
+           "x": 685.0,
+           "y": 341.2,
+           "s": 42,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "1",
+           "x": 1040.0,
+           "y": 341.2,
+           "s": 42,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "y = 2x − 2",
+           "x": 340.0,
+           "y": 431.2,
+           "s": 42,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "2",
+           "x": 685.0,
+           "y": 431.2,
+           "s": 42,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "−2",
+           "x": 1040.0,
+           "y": 431.2,
+           "s": 42,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "parallel lines: m₁ = m₂",
+           "x": 640,
+           "y": 480,
+           "s": 52,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "To find a line parallel to y equals 3x minus 4 through the point 1, 5: use the same gradient 3. Then 5 equals 3 times 1 plus c, so c is 2. The line is y equals 3x plus 2.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "A parallel line",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            418,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "parallel to y = 3x − 4: m = 3",
+           "x": 130,
+           "y": 240,
+           "s": 50,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "5 = 3(1) + c,  c = 2",
+           "x": 130,
+           "y": 335,
+           "s": 50,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "y = 3x + 2",
+           "x": 130,
+           "y": 430,
+           "s": 50,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Parallel gradients",
+       "problems": [
+        {
+         "q": "Are y = 4x + 1 and y = 4x − 7 parallel? (yes or no)",
+         "a": [
+          "yes"
+         ],
+         "hint": "Compare gradients.",
+         "work": [
+          "both 4"
+         ]
+        },
+        {
+         "q": "Are y = 2x + 3 and y = 3x + 2 parallel? (yes or no)",
+         "a": [
+          "no"
+         ],
+         "hint": "Gradients 2 and 3.",
+         "work": [
+          "different gradients"
+         ]
+        },
+        {
+         "q": "A line is parallel to 2y = 6x + 4. What is its gradient?",
+         "a": [
+          "3"
+         ],
+         "hint": "y = 3x + 2.",
+         "work": [
+          "m = 3"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Relate the gradients of parallel lines",
+       "outcome": "Relate the gradients of parallel lines (KICD outcome d)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How are the gradients of parallel lines related?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "p",
+           "p": "Parallel lines have <b>equal gradients</b>: m₁ = m₂."
+          },
+          {
+           "k": "table",
+           "cols": [
+            "Lines",
+            "Gradients",
+            "Parallel?"
+           ],
+           "rows": [
+            [
+             "y = 4x + 1, y = 4x − 7",
+             "4 and 4",
+             "<b>Yes</b>"
+            ],
+            [
+             "y = 2x + 3, y = 3x + 2",
+             "2 and 3",
+             "<b>No</b>"
+            ]
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "State the relationship between the gradients of parallel lines. (1 mark)",
+         "a": "They are equal."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t4q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "questions": [
+      {
+       "topic": "Relate the gradients of parallel lines",
+       "q": "The gradients of parallel lines are:",
+       "options": [
+        {
+         "text": "Equal",
+         "correct": true
+        },
+        {
+         "text": "Opposite",
+         "correct": false
+        },
+        {
+         "text": "Always 0",
+         "correct": false
+        },
+        {
+         "text": "Always 1",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Relate the gradients of parallel lines",
+       "q": "Which pair is parallel?",
+       "options": [
+        {
+         "text": "y = 4x + 1 and y = 4x − 7",
+         "correct": true
+        },
+        {
+         "text": "y = 2x and y = 3x",
+         "correct": false
+        },
+        {
+         "text": "y = x and y = −x",
+         "correct": false
+        },
+        {
+         "text": "y = 5 and x = 5",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Relate the gradients of parallel lines",
+       "type": "tf",
+       "q": "y = 2x + 3 and y = 3x + 2 are parallel.",
+       "answer": false,
+       "wrong": "Their gradients are 2 and 3."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "title": "Draw perpendicular lines on the Cartesian plane",
+   "outcome": "e",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Perpendicular lines",
+       "beats": [
+        {
+         "say": "Perpendicular lines meet at a right angle. Draw y equals 2x and y equals negative a half x. They cross at the origin and form a right angle.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "A right angle",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            370,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ax",
+           "x": 130,
+           "y": 130,
+           "w": 410,
+           "h": 330,
+           "xmin": -5,
+           "xmax": 5,
+           "ymin": -4,
+           "ymax": 4,
+           "pts": [],
+           "ls": [
+            {
+             "a": [
+              -2,
+              -4
+             ],
+             "b": [
+              2,
+              4
+             ],
+             "c": "blue",
+             "t": ""
+            },
+            {
+             "a": [
+              -5,
+              2.5
+             ],
+             "b": [
+              5,
+              -2.5
+             ],
+             "c": "green",
+             "t": ""
+            }
+           ],
+           "step": 1,
+           "grid": true
+          },
+          {
+           "o": "w",
+           "t": "y = 2x",
+           "x": 800,
+           "y": 230,
+           "s": 50,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "y = − \\f{1|2}x",
+           "x": 800,
+           "y": 330,
+           "s": 50,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "90°",
+           "x": 800,
+           "y": 430,
+           "s": 50,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Perpendicular lines",
+       "problems": [
+        {
+         "q": "A line has gradient 2. What is the gradient of a line perpendicular to it? (decimal)",
+         "a": [
+          "-0.5"
+         ],
+         "hint": "m₁ × m₂ = −1.",
+         "work": [
+          "2 × m = −1",
+          "m = −0.5"
+         ]
+        },
+        {
+         "q": "Find the gradient of a line perpendicular to a line with gradient 4. (decimal)",
+         "a": [
+          "-0.25"
+         ],
+         "hint": "−1 ÷ 4.",
+         "work": [
+          "= −0.25"
+         ]
+        },
+        {
+         "q": "Find c: the line perpendicular to y = 2x + 3 through (4, 1) is y = −0.5x + c.",
+         "a": [
+          "3"
+         ],
+         "hint": "1 = −0.5(4) + c.",
+         "work": [
+          "1 = −2 + c",
+          "c = 3"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Draw perpendicular lines on the Cartesian plane",
+       "outcome": "Draw perpendicular lines on the Cartesian plane (KICD outcome e)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we draw perpendicular lines?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "p",
+           "p": "Perpendicular lines meet at <b>90°</b>. For a line with gradient m, draw a line with gradient −1/m, such as y = 2x and y = −½x."
+          },
+          {
+           "k": "dia",
+           "cap": "y = 2x and y = −x/2 meet at a right angle",
+           "d": {
+            "type": "graph",
+            "xmin": -5,
+            "xmax": 5,
+            "ymin": -4,
+            "ymax": 4,
+            "step": 1,
+            "h": 290,
+            "lines": [
+             {
+              "a": [
+               -2,
+               -4
+              ],
+              "b": [
+               2,
+               4
+              ],
+              "c": "b",
+              "t": ""
+             },
+             {
+              "a": [
+               -5,
+               2.5
+              ],
+              "b": [
+               5,
+               -2.5
+              ],
+              "c": "g",
+              "t": ""
+             }
+            ]
+           }
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "A line has gradient 5. Find the gradient of a line perpendicular to it. (2 marks)",
+         "a": "−1/5."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t5q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 4 questions that follow.",
+     "questions": [
+      {
+       "topic": "Draw perpendicular lines on the Cartesian plane",
+       "q": "Perpendicular lines meet at:",
+       "options": [
+        {
+         "text": "90°",
+         "correct": true
+        },
+        {
+         "text": "45°",
+         "correct": false
+        },
+        {
+         "text": "180°",
+         "correct": false
+        },
+        {
+         "text": "60°",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Draw perpendicular lines on the Cartesian plane",
+       "q": "A line perpendicular to a line with gradient 2 has gradient:",
+       "options": [
+        {
+         "text": "−1/2",
+         "correct": true
+        },
+        {
+         "text": "2",
+         "correct": false
+        },
+        {
+         "text": "−2",
+         "correct": false
+        },
+        {
+         "text": "1/2",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Draw perpendicular lines on the Cartesian plane",
+       "q": "A line perpendicular to a line with gradient 4 has gradient:",
+       "options": [
+        {
+         "text": "−1/4",
+         "correct": true
+        },
+        {
+         "text": "4",
+         "correct": false
+        },
+        {
+         "text": "−4",
+         "correct": false
+        },
+        {
+         "text": "1/4",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Draw perpendicular lines on the Cartesian plane",
+       "type": "tf",
+       "q": "y = 2x and y = −x/2 are perpendicular.",
+       "answer": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "title": "Relate the gradients of perpendicular lines",
+   "outcome": "f",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Gradients of perpendicular lines",
+       "beats": [
+        {
+         "say": "Compare the gradients: 2 and negative one half. Multiply them: 2 times negative one half is negative 1. For any two perpendicular lines, the product of the gradients is negative 1.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "The rule",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            250,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "m₁ × m₂ = −1",
+           "x": 640,
+           "y": 250,
+           "s": 88,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "2 × (−\\f{1|2}) = −1",
+           "x": 640,
+           "y": 390,
+           "s": 60,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "To find the gradient of a perpendicular line, flip the fraction and change the sign. The perpendicular to gradient 3 has gradient negative one third. The perpendicular to gradient one quarter has gradient negative 4.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Flip and change sign",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            538,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            240,
+            180
+           ],
+           "b": [
+            1030,
+            180
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            240,
+            250
+           ],
+           "b": [
+            1030,
+            250
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            240,
+            320
+           ],
+           "b": [
+            1030,
+            320
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            240,
+            390
+           ],
+           "b": [
+            1030,
+            390
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            240,
+            460
+           ],
+           "b": [
+            1030,
+            460
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            240,
+            180
+           ],
+           "b": [
+            240,
+            460
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            570,
+            180
+           ],
+           "b": [
+            570,
+            460
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            1030,
+            180
+           ],
+           "b": [
+            1030,
+            460
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "w",
+           "t": "m₁",
+           "x": 405.0,
+           "y": 227.6,
+           "s": 44,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "perpendicular m₂",
+           "x": 800.0,
+           "y": 227.6,
+           "s": 44,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "3",
+           "x": 405.0,
+           "y": 297.6,
+           "s": 44,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "−1/3",
+           "x": 800.0,
+           "y": 297.6,
+           "s": 44,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "1/4",
+           "x": 405.0,
+           "y": 367.6,
+           "s": 44,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "−4",
+           "x": 800.0,
+           "y": 367.6,
+           "s": 44,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "−5",
+           "x": 405.0,
+           "y": 437.6,
+           "s": 44,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "1/5",
+           "x": 800.0,
+           "y": 437.6,
+           "s": 44,
+           "c": "white",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Example: find the line perpendicular to y equals 2x plus 3 through the point 4, 1. The new gradient is negative one half. Then 1 equals negative one half times 4 plus c, so c is 3. The line is y equals negative a half x plus 3.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "A perpendicular line",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            538,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "m₁ = 2,  so m₂ = −\\f{1|2}",
+           "x": 130,
+           "y": 240,
+           "s": 46,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "1 = −\\f{1|2}(4) + c,  c = 3",
+           "x": 130,
+           "y": 335,
+           "s": 46,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "y = −\\f{1|2}x + 3",
+           "x": 130,
+           "y": 430,
+           "s": 46,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Perpendicular gradients",
+       "problems": [
+        {
+         "q": "Are lines with gradients 2 and −0.5 perpendicular? (yes or no)",
+         "a": [
+          "yes"
+         ],
+         "hint": "2 × −0.5 = −1.",
+         "work": [
+          "product is −1"
+         ]
+        },
+        {
+         "q": "Are lines with gradients 3 and 1/3 perpendicular? (yes or no)",
+         "a": [
+          "no"
+         ],
+         "hint": "3 × 1/3 = 1, not −1.",
+         "work": [
+          "product is 1"
+         ]
+        },
+        {
+         "q": "What is the product of the gradients of perpendicular lines?",
+         "a": [
+          "-1"
+         ],
+         "hint": "The rule.",
+         "work": [
+          "m₁ × m₂ = −1"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Relate the gradients of perpendicular lines",
+       "outcome": "Relate the gradients of perpendicular lines (KICD outcome f)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How are the gradients of perpendicular lines related?",
+         "kiq": true,
+         "b": [
+          {
+           "k": "p",
+           "p": "<b>m₁ × m₂ = −1</b>. Flip the fraction and change the sign."
+          },
+          {
+           "k": "table",
+           "cols": [
+            "m₁",
+            "Perpendicular m₂",
+            "Product"
+           ],
+           "rows": [
+            [
+             "2",
+             "−1/2",
+             "−1"
+            ],
+            [
+             "3",
+             "−1/3",
+             "−1"
+            ],
+            [
+             "1/4",
+             "−4",
+             "−1"
+            ]
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "Show that y = 3x + 1 and y = −x/3 + 2 are perpendicular. (2 marks)",
+         "a": "3 × (−1/3) = −1."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t6q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "questions": [
+      {
+       "topic": "Relate the gradients of perpendicular lines",
+       "q": "For perpendicular lines the product of the gradients is:",
+       "options": [
+        {
+         "text": "−1",
+         "correct": true
+        },
+        {
+         "text": "1",
+         "correct": false
+        },
+        {
+         "text": "0",
+         "correct": false
+        },
+        {
+         "text": "2",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Relate the gradients of perpendicular lines",
+       "q": "Gradients 3 and −1/3 are:",
+       "options": [
+        {
+         "text": "Perpendicular",
+         "correct": true
+        },
+        {
+         "text": "Parallel",
+         "correct": false
+        },
+        {
+         "text": "Equal",
+         "correct": false
+        },
+        {
+         "text": "Neither",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Relate the gradients of perpendicular lines",
+       "type": "tf",
+       "q": "Gradients 3 and 1/3 are perpendicular.",
+       "answer": false,
+       "wrong": "3 × 1/3 = 1, not −1."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "title": "Apply graphs of straight lines in real life situations",
+   "outcome": "g",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Graphs in real life",
+       "beats": [
+        {
+         "say": "Straight-line graphs describe real situations. A tank has 3 litres of water and a tap adds 2 litres each minute. The water after x minutes is y equals 2x plus 3. The graph starts at 3 on the y axis.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "A filling tank",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            394,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ax",
+           "x": 130,
+           "y": 130,
+           "w": 410,
+           "h": 330,
+           "xmin": -1,
+           "xmax": 6,
+           "ymin": -1,
+           "ymax": 11,
+           "pts": [],
+           "ls": [
+            {
+             "a": [
+              0,
+              3
+             ],
+             "b": [
+              4,
+              11
+             ],
+             "c": "blue",
+             "t": ""
+            }
+           ],
+           "step": 1,
+           "grid": true
+          },
+          {
+           "o": "w",
+           "t": "y = 2x + 3",
+           "x": 800,
+           "y": 230,
+           "s": 60,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "gradient 2: litres a minute",
+           "x": 700,
+           "y": 320,
+           "s": 40,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "3 litres at the start",
+           "x": 800,
+           "y": 400,
+           "s": 40,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "We read values from the graph. After 3 minutes, go up from 3 to the line and across: 9 litres. Check: 2 times 3 plus 3 is 9. To find when the tank holds 7 litres, go across from 7: it is at 2 minutes.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Reading the graph",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            466,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ax",
+           "x": 130,
+           "y": 130,
+           "w": 410,
+           "h": 330,
+           "xmin": -1,
+           "xmax": 6,
+           "ymin": -1,
+           "ymax": 11,
+           "pts": [
+            {
+             "p": [
+              3,
+              9
+             ],
+             "c": "orange",
+             "t": "(3, 9)"
+            },
+            {
+             "p": [
+              2,
+              7
+             ],
+             "c": "green",
+             "t": "(2, 7)"
+            }
+           ],
+           "ls": [
+            {
+             "a": [
+              0,
+              3
+             ],
+             "b": [
+              4,
+              11
+             ],
+             "c": "blue",
+             "t": ""
+            }
+           ],
+           "step": 1,
+           "grid": true
+          },
+          {
+           "o": "w",
+           "t": "x = 3:  y = 2(3) + 3 = 9",
+           "x": 720,
+           "y": 260,
+           "s": 42,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "y = 7:  2x + 3 = 7,  x = 2",
+           "x": 720,
+           "y": 360,
+           "s": 42,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Graphs in real life",
+       "problems": [
+        {
+         "q": "A tank holds y = 2x + 3 litres after x minutes. How many litres after 3 minutes?",
+         "a": [
+          "9"
+         ],
+         "hint": "Put x = 3.",
+         "work": [
+          "2(3) + 3 = 9"
+         ],
+         "unit": "litres"
+        },
+        {
+         "q": "When does the tank (y = 2x + 3) hold 7 litres? (minutes)",
+         "a": [
+          "2"
+         ],
+         "hint": "Solve 2x + 3 = 7.",
+         "work": [
+          "x = 2"
+         ],
+         "unit": "minutes"
+        },
+        {
+         "q": "How many litres are in the tank at the start (x = 0)?",
+         "a": [
+          "3"
+         ],
+         "hint": "Put x = 0.",
+         "work": [
+          "y = 3"
+         ],
+         "unit": "litres"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Apply graphs of straight lines in real life situations",
+       "outcome": "Apply graphs of straight lines in real life situations (KICD outcome g)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we interpret graphs of straight lines in real life?",
+         "kiq": true,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "The <b>gradient</b> is the rate of change (litres per minute).",
+            "The <b>y-intercept</b> is the starting value (3 litres).",
+            "<b>Read values</b> from the graph or put them in the equation."
+           ]
+          },
+          {
+           "k": "dia",
+           "cap": "Water in a tank: y = 2x + 3",
+           "d": {
+            "type": "graph",
+            "xmin": -1,
+            "xmax": 6,
+            "ymin": 0,
+            "ymax": 11,
+            "step": 1,
+            "h": 290,
+            "lines": [
+             {
+              "a": [
+               0,
+               3
+              ],
+              "b": [
+               4,
+               11
+              ],
+              "c": "b",
+              "t": "y = 2x + 3"
+             }
+            ],
+            "pts": [
+             {
+              "p": [
+               3,
+               9
+              ],
+              "c": "o",
+              "t": "(3, 9)"
+             }
+            ]
+           }
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "A taxi fare is y = 50x + 100. State the fare for 4 km. (2 marks)",
+         "a": "50 × 4 + 100 = KES 300."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t7q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "questions": [
+      {
+       "topic": "Apply graphs of straight lines in real life situations",
+       "q": "A tank holds y = 2x + 3 litres. After 3 minutes it holds:",
+       "options": [
+        {
+         "text": "9 litres",
+         "correct": true
+        },
+        {
+         "text": "6 litres",
+         "correct": false
+        },
+        {
+         "text": "5 litres",
+         "correct": false
+        },
+        {
+         "text": "12 litres",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Apply graphs of straight lines in real life situations",
+       "q": "In y = 2x + 3 the number 3 is the:",
+       "options": [
+        {
+         "text": "Starting amount",
+         "correct": true
+        },
+        {
+         "text": "Gradient",
+         "correct": false
+        },
+        {
+         "text": "Time",
+         "correct": false
+        },
+        {
+         "text": "x-intercept",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Apply graphs of straight lines in real life situations",
+       "type": "tf",
+       "q": "The gradient of a real-life line shows the rate of change.",
+       "answer": true
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "game": {
+  "rounds": [
+   {
+    "clue": "The flat surface with an x axis and a y axis",
+    "answer": "cartesian"
+   },
+   {
+    "clue": "Lines that never meet",
+    "answer": "parallel"
+   },
+   {
+    "clue": "Lines that meet at a right angle",
+    "answer": "perpendicular"
+   },
+   {
+    "clue": "The point where the axes cross",
+    "answer": "origin"
+   }
+  ]
+ },
+ "assessment": {
+  "intro": "Answer all the questions. You will see your results at the end.",
+  "questions": [
+   {
+    "topic": "Plot points on a Cartesian plane",
+    "q": "The coordinates of the origin are:",
+    "options": [
+     {
+      "text": "(0, 0)",
+      "correct": true
+     },
+     {
+      "text": "(1, 1)",
+      "correct": false
+     },
+     {
+      "text": "(0, 1)",
+      "correct": false
+     },
+     {
+      "text": "(1, 0)",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Plot points on a Cartesian plane",
+    "q": "In (3, 2), the 3 is the:",
+    "options": [
+     {
+      "text": "x coordinate",
+      "correct": true
+     },
+     {
+      "text": "y coordinate",
+      "correct": false
+     },
+     {
+      "text": "gradient",
+      "correct": false
+     },
+     {
+      "text": "origin",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Plot points on a Cartesian plane",
+    "q": "The point (−3, −1) is in the:",
+    "options": [
+     {
+      "text": "Bottom-left quarter",
+      "correct": true
+     },
+     {
+      "text": "Top-right quarter",
+      "correct": false
+     },
+     {
+      "text": "Top-left quarter",
+      "correct": false
+     },
+     {
+      "text": "Bottom-right quarter",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Draw a straight line graph from a given equation",
+    "q": "For y = 2x + 1, when x = 2, y is:",
+    "options": [
+     {
+      "text": "5",
+      "correct": true
+     },
+     {
+      "text": "4",
+      "correct": false
+     },
+     {
+      "text": "3",
+      "correct": false
+     },
+     {
+      "text": "6",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Draw a straight line graph from a given equation",
+    "q": "A table of values is used to:",
+    "options": [
+     {
+      "text": "Find points to plot",
+      "correct": true
+     },
+     {
+      "text": "Measure angles",
+      "correct": false
+     },
+     {
+      "text": "Weigh objects",
+      "correct": false
+     },
+     {
+      "text": "Estimate area",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Draw a straight line graph from a given equation",
+    "q": "y = 2x + 1 crosses the y axis at:",
+    "options": [
+     {
+      "text": "1",
+      "correct": true
+     },
+     {
+      "text": "2",
+      "correct": false
+     },
+     {
+      "text": "0",
+      "correct": false
+     },
+     {
+      "text": "−1",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Draw parallel lines on the Cartesian plane",
+    "q": "Parallel lines:",
+    "options": [
+     {
+      "text": "Never meet",
+      "correct": true
+     },
+     {
+      "text": "Cross at right angles",
+      "correct": false
+     },
+     {
+      "text": "Always cross at the origin",
+      "correct": false
+     },
+     {
+      "text": "Are curved",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Draw parallel lines on the Cartesian plane",
+    "q": "Which line is parallel to y = 2x + 1?",
+    "options": [
+     {
+      "text": "y = 2x − 2",
+      "correct": true
+     },
+     {
+      "text": "y = 3x + 1",
+      "correct": false
+     },
+     {
+      "text": "y = −x + 1",
+      "correct": false
+     },
+     {
+      "text": "y = x + 2",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Draw parallel lines on the Cartesian plane",
+    "q": "The line parallel to y = 3x − 4 through (1, 5) is:",
+    "options": [
+     {
+      "text": "y = 3x + 2",
+      "correct": true
+     },
+     {
+      "text": "y = 3x + 5",
+      "correct": false
+     },
+     {
+      "text": "y = 3x − 4",
+      "correct": false
+     },
+     {
+      "text": "y = x + 4",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Relate the gradients of parallel lines",
+    "q": "The gradients of parallel lines are:",
+    "options": [
+     {
+      "text": "Equal",
+      "correct": true
+     },
+     {
+      "text": "Opposite",
+      "correct": false
+     },
+     {
+      "text": "Always 0",
+      "correct": false
+     },
+     {
+      "text": "Always 1",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Relate the gradients of parallel lines",
+    "q": "Which pair is parallel?",
+    "options": [
+     {
+      "text": "y = 4x + 1 and y = 4x − 7",
+      "correct": true
+     },
+     {
+      "text": "y = 2x and y = 3x",
+      "correct": false
+     },
+     {
+      "text": "y = x and y = −x",
+      "correct": false
+     },
+     {
+      "text": "y = 5 and x = 5",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Draw perpendicular lines on the Cartesian plane",
+    "q": "Perpendicular lines meet at:",
+    "options": [
+     {
+      "text": "90°",
+      "correct": true
+     },
+     {
+      "text": "45°",
+      "correct": false
+     },
+     {
+      "text": "180°",
+      "correct": false
+     },
+     {
+      "text": "60°",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Draw perpendicular lines on the Cartesian plane",
+    "q": "A line perpendicular to a line with gradient 2 has gradient:",
+    "options": [
+     {
+      "text": "−1/2",
+      "correct": true
+     },
+     {
+      "text": "2",
+      "correct": false
+     },
+     {
+      "text": "−2",
+      "correct": false
+     },
+     {
+      "text": "1/2",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Draw perpendicular lines on the Cartesian plane",
+    "q": "A line perpendicular to a line with gradient 4 has gradient:",
+    "options": [
+     {
+      "text": "−1/4",
+      "correct": true
+     },
+     {
+      "text": "4",
+      "correct": false
+     },
+     {
+      "text": "−4",
+      "correct": false
+     },
+     {
+      "text": "1/4",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Relate the gradients of perpendicular lines",
+    "q": "For perpendicular lines the product of the gradients is:",
+    "options": [
+     {
+      "text": "−1",
+      "correct": true
+     },
+     {
+      "text": "1",
+      "correct": false
+     },
+     {
+      "text": "0",
+      "correct": false
+     },
+     {
+      "text": "2",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Relate the gradients of perpendicular lines",
+    "q": "Gradients 3 and −1/3 are:",
+    "options": [
+     {
+      "text": "Perpendicular",
+      "correct": true
+     },
+     {
+      "text": "Parallel",
+      "correct": false
+     },
+     {
+      "text": "Equal",
+      "correct": false
+     },
+     {
+      "text": "Neither",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Apply graphs of straight lines in real life situations",
+    "q": "A tank holds y = 2x + 3 litres. After 3 minutes it holds:",
+    "options": [
+     {
+      "text": "9 litres",
+      "correct": true
+     },
+     {
+      "text": "6 litres",
+      "correct": false
+     },
+     {
+      "text": "5 litres",
+      "correct": false
+     },
+     {
+      "text": "12 litres",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Apply graphs of straight lines in real life situations",
+    "q": "In y = 2x + 3 the number 3 is the:",
+    "options": [
+     {
+      "text": "Starting amount",
+      "correct": true
+     },
+     {
+      "text": "Gradient",
+      "correct": false
+     },
+     {
+      "text": "Time",
+      "correct": false
+     },
+     {
+      "text": "x-intercept",
+      "correct": false
+     }
+    ]
+   }
+  ]
+ }
+}

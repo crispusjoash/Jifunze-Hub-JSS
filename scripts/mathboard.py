@@ -92,3 +92,61 @@ def fill(topic, text, answers):
 
 # NOTE: the explanation (the beat's `say` text) is written on the board in the strip from y = 498 down, up to three lines.
 # Keep every drawing and label above y = 492, or it will overlap the written explanation.
+
+# ---------------------------------------------------------------- more drawing helpers
+import math
+def F(a, b): return chr(92) + 'f{%s|%s}' % (a, b)     # a fraction inside text
+def TBL(rows, x, y, cw, rh, s=34, colors=None, head=True, cws=None):
+    """a chalk table: rows of strings, column width cw (or a list cws), row height rh; the first row is a yellow header when head=True"""
+    cws = cws or [cw] * len(rows[0]); tw = sum(cws); out = []
+    for r in range(len(rows) + 1): out.append(LN((x, y + r * rh), (x + tw, y + r * rh), GY, width=3))
+    cx = x
+    for c in range(len(cws) + 1):
+        out.append(LN((cx, y), (cx, y + len(rows) * rh), GY, width=3)); cx += cws[c] if c < len(cws) else 0
+    for r, row in enumerate(rows):
+        cx = x
+        for c, t in enumerate(row):
+            col = Y if (head and r == 0) else (colors[r][c] if colors and colors[r][c] else WH)
+            out.append(W(str(t), cx + cws[c] / 2, y + r * rh + rh * 0.68, s=s, c=col, k='center')); cx += cws[c]
+    return out
+def DIM(a, b, text, c=PK, off=(0, -28), s=32):
+    """a dimension line: arrows both ways with a label"""
+    mx, my = (a[0] + b[0]) / 2 + off[0], (a[1] + b[1]) / 2 + off[1]
+    return [AR(a, b, c), AR(b, a, c), W(text, mx, my, s=s, c=c, k='center')]
+def CUBOID(x, y, w, h, d, c=BL, fill=None):
+    """a box in oblique view: front face top-left at (x, y), width w, height h, depth d (drawn up and to the right at 45 degrees)"""
+    o = d * 0.6
+    return [PG([(x, y), (x + w, y), (x + w, y + h), (x, y + h)], c, fill), PG([(x, y), (x + o, y - o), (x + w + o, y - o), (x + w, y)], c, fill), PG([(x + w, y), (x + w + o, y - o), (x + w + o, y + h - o), (x + w, y + h)], c, fill)]
+def CYL(cx, ytop, rx, ry, h, c=GR):
+    return [OV(cx, ytop, rx, ry, c), LN((cx - rx, ytop), (cx - rx, ytop + h), c), LN((cx + rx, ytop), (cx + rx, ytop + h), c), {'o': 'arc', 'x': cx, 'y': ytop + h, 'rx': rx, 'ry': ry, 'a0': 0, 'a1': math.pi, 'c': c}]
+def CONE(cx, ytop, rx, ry, h, c=OR):
+    return [LN((cx, ytop), (cx - rx, ytop + h), c), LN((cx, ytop), (cx + rx, ytop + h), c), OV(cx, ytop + h, rx, ry, c)]
+def SPHERE(cx, cy, r, c=PK):
+    return [CI(cx, cy, r, c), OV(cx, cy, r, r * 0.28, c)]
+def PYRAMID(x, y, w, d, h, c=PU):
+    """a square pyramid: base front-left corner (x, y), base width w and depth d, height h"""
+    o = d * 0.6; fl, fr, br, bl = (x, y), (x + w, y), (x + w + o, y - o), (x + o, y - o); ap = ((x + w / 2) + o / 2, y - o / 2 - h)
+    return [PG([fl, fr, br, bl], c), LN(fl, ap, c), LN(fr, ap, c), LN(br, ap, c), LN(bl, ap, c)]
+def RIGHT(x, y, s=26, c=WH, dx=1, dy=-1):
+    """a right-angle square at the corner (x, y); dx, dy give the direction of the two arms"""
+    return PG([(x + dx * s, y), (x + dx * s, y + dy * s), (x, y + dy * s)], c, close=False)
+def TRI(a, b, c_, col=WH, fill=None): return PG([a, b, c_], col, fill)
+
+def MATBOX(rows, x, y, s=40, row=None, col=None, c=OR):
+    """a box round one row or one column of a matrix drawn with MAT(rows, x, y, s) (centred at x, y)"""
+    cw, rh = s * 1.6, s * 1.25; n, m = len(rows), len(rows[0]); tw, th = m * cw, n * rh; x0, y0 = x - tw / 2, y - th / 2
+    if row is not None: return BX(x0 - 6, y0 + row * rh + 2, tw + 12, rh - 4, c)
+    return BX(x0 + col * cw + 2, y0 - 6, cw - 4, th + 12, c)
+def MATSIZE(rows, s=40): return len(rows[0]) * s * 1.6, len(rows) * s * 1.25
+
+def DASH(a, b, c=WH, n=16, width=None):
+    """a dashed line from a to b (n dashes)"""
+    out = []
+    for i in range(n):
+        t0, t1 = i / n + 0.012, (i + 0.55) / n
+        out.append(LN((a[0] + (b[0] - a[0]) * t0, a[1] + (b[1] - a[1]) * t0), (a[0] + (b[0] - a[0]) * t1, a[1] + (b[1] - a[1]) * t1), c, width=width))
+    return out
+def NLX(v, mn, mx, x=140, w=1000): return x + (v - mn) / (mx - mn) * w     # pixel position of a value on NL(mn, mx, x=x, w=w)
+def GPX(px, py, gx=130, gy=130, w=410, h=330, xmin=-2, xmax=8, ymin=-1, ymax=7):
+    """pixel position of the point (px, py) on AX(gx, gy, w, h, xmin, xmax, ymin, ymax)"""
+    return [gx + (px - xmin) / (xmax - xmin) * w, gy + h - (py - ymin) / (ymax - ymin) * h]

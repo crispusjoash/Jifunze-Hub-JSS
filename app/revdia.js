@@ -136,5 +136,27 @@
     (s.marks || []).forEach((m, i) => { const c = col(m.c, i + 2); o += `<circle cx="${X(m.v)}" cy="${y}" r="6" fill="${c}"/>` + (m.t ? txt(X(m.v), y - (m.up || 22), [m.t], { fs: 14, w: 800, fill: c }) : ''); });
     return svg(s.h || 190, o, 'number line'); };
 
+  // ---- a free-form picture: polygons, lines, circles and labels in a 640 x h box
+  D.shapes = (s) => { let o = ''; (s.items || []).forEach((q) => { const c = col(q.c, 0);
+    if (q.k === 'poly') o += `<polygon points="${q.pts.map((p) => p.join(',')).join(' ')}" fill="${q.fill || 'none'}" stroke="${c}" stroke-width="${q.w || 2.5}" stroke-linejoin="round"/>`;
+    else if (q.k === 'line') o += line(q.a[0], q.a[1], q.b[0], q.b[1], c, { w: q.w || 2.5, dash: q.dash });
+    else if (q.k === 'arrow') o += line(q.a[0], q.a[1], q.b[0], q.b[1], c, { w: q.w || 2.5, arrow: 1 });
+    else if (q.k === 'circle') o += `<circle cx="${q.x}" cy="${q.y}" r="${q.r}" fill="${q.fill || 'none'}" stroke="${c}" stroke-width="${q.w || 2.5}"/>`;
+    else if (q.k === 'ell') o += `<ellipse cx="${q.x}" cy="${q.y}" rx="${q.rx}" ry="${q.ry}" fill="${q.fill || 'none'}" stroke="${c}" stroke-width="${q.w || 2.5}"/>`;
+    else if (q.k === 'dot') o += `<circle cx="${q.x}" cy="${q.y}" r="${q.r || 4}" fill="${c}"/>`;
+    else if (q.k === 'arc') o += `<path d="M${q.x + q.r * Math.cos(q.a0)},${q.y + q.r * Math.sin(q.a0)} A${q.r},${q.r} 0 ${Math.abs(q.a1 - q.a0) > Math.PI ? 1 : 0} 1 ${q.x + q.r * Math.cos(q.a1)},${q.y + q.r * Math.sin(q.a1)}" fill="none" stroke="${c}" stroke-width="${q.w || 2.5}"/>`;
+    else if (q.k === 'text') o += txt(q.x, q.y, String(q.t).split('|'), { fs: q.fs || 14, w: q.b === false ? 500 : 700, fill: q.c ? c : C.ink, anchor: q.a || 'middle' }); });
+    return svg(s.h || 260, o, s.title || 'diagram'); };
+  // ---- a graph: axes, straight lines and points
+  D.graph = (s) => { const x0 = 70, y0 = 14, w = 500, h = (s.h || 280) - 50, X = (v) => x0 + ((v - s.xmin) / (s.xmax - s.xmin)) * w, Y = (v) => y0 + h - ((v - s.ymin) / (s.ymax - s.ymin)) * h, st = s.step || 1; let o = '';
+    for (let v = Math.ceil(s.xmin); v <= s.xmax; v += st) o += line(X(v), y0, X(v), y0 + h, '#d6dde6', { w: 1 }); for (let v = Math.ceil(s.ymin); v <= s.ymax; v += st) o += line(x0, Y(v), x0 + w, Y(v), '#d6dde6', { w: 1 });
+    o += line(x0, Y(0), x0 + w + 10, Y(0), '#333', { w: 1.8, arrow: 1 }) + line(X(0), y0 + h, X(0), y0 - 8, '#333', { w: 1.8, arrow: 1 });
+    for (let v = Math.ceil(s.xmin); v <= s.xmax; v += st) if (v) o += txt(X(v), Y(0) + 15, [(v < 0 ? '−' : '') + Math.abs(v)], { fs: 11, fill: '#555' });
+    for (let v = Math.ceil(s.ymin); v <= s.ymax; v += st) if (v) o += txt(X(0) - 8, Y(v) + 1, [(v < 0 ? '−' : '') + Math.abs(v)], { fs: 11, fill: '#555', anchor: 'end' });
+    o += txt(x0 + w + 16, Y(0) + 4, ['x'], { fs: 13, w: 800, fill: C.p }) + txt(X(0) + 12, y0 - 2, ['y'], { fs: 13, w: 800, fill: C.p });
+    (s.lines || []).forEach((l, i) => { const c = col(l.c, i); o += line(X(l.a[0]), Y(l.a[1]), X(l.b[0]), Y(l.b[1]), c, { w: 3 }) + (l.t ? txt(X(l.b[0]) + (l.dx || 14), Y(l.b[1]) + (l.dy || -8), [l.t], { fs: 13, w: 800, fill: c, anchor: 'start' }) : ''); });
+    (s.pts || []).forEach((p, i) => { const c = col(p.c, i + 2); o += `<circle cx="${X(p.p[0])}" cy="${Y(p.p[1])}" r="5" fill="${c}"/>` + (p.t ? txt(X(p.p[0]) + (p.dx || 10), Y(p.p[1]) + (p.dy || -10), [p.t], { fs: 13, w: 800, fill: c, anchor: 'start' }) : ''); });
+    return svg(s.h || 280, o, 'graph'); };
+
   window.revDia = (s) => { try { return D[s.type] ? D[s.type](s) : ''; } catch (e) { console.error('revDia', s.type, e); return ''; } };
 })();

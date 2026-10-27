@@ -1,0 +1,3559 @@
+{
+ "id": "g9-math-2-1",
+ "title": "Matrices",
+ "hero": "amani",
+ "draft": true,
+ "kiq": [
+  "How do we use matrices in real life situations?"
+ ],
+ "outcomes": [
+  {
+   "id": "a",
+   "text": "Identify a matrix in different situations",
+   "topic": "Identify a matrix in different situations"
+  },
+  {
+   "id": "b",
+   "text": "Determine the order of a matrix in different situations",
+   "topic": "Determine the order of a matrix in different situations"
+  },
+  {
+   "id": "c",
+   "text": "Determine the position of items in a matrix in different situations",
+   "topic": "Determine the position of items in a matrix in different situations"
+  },
+  {
+   "id": "d",
+   "text": "Determine compatibility of matrices in addition and subtraction",
+   "topic": "Determine compatibility of matrices in addition and subtraction"
+  },
+  {
+   "id": "e",
+   "text": "Carry out addition and subtraction of matrices in real life situations",
+   "topic": "Carry out addition and subtraction of matrices in real life situations"
+  },
+  {
+   "id": "f",
+   "text": "Reflect on the use of matrices in real life situations",
+   "topic": "Reflect on the use of matrices in real life situations"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Matrix",
+   "def": "A set of numbers arranged in rows and columns inside brackets. The plural is matrices."
+  },
+  {
+   "term": "Element",
+   "def": "One number (or item) in a matrix. It is also called an entry."
+  },
+  {
+   "term": "Row",
+   "def": "A horizontal line of elements in a matrix."
+  },
+  {
+   "term": "Column",
+   "def": "A vertical line of elements in a matrix."
+  },
+  {
+   "term": "Order",
+   "def": "The size of a matrix written as rows × columns. A matrix with 2 rows and 3 columns has order 2 × 3."
+  },
+  {
+   "term": "Compatible",
+   "def": "Matrices are compatible for addition and subtraction when they have the same order."
+  },
+  {
+   "term": "Square matrix",
+   "def": "A matrix with the same number of rows and columns."
+  }
+ ],
+ "topics": [
+  {
+   "id": "t1",
+   "title": "Identify a matrix in different situations",
+   "outcome": "a",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "What is a matrix?",
+       "beats": [
+        {
+         "say": "We see tables everywhere: football league tables, bus timetables, shopping lists. A table arranges information in <b>rows</b> going across and <b>columns</b> going down. A matrix is a table of numbers.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Tables",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            202,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            140,
+            170
+           ],
+           "b": [
+            1140,
+            170
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            140,
+            236
+           ],
+           "b": [
+            1140,
+            236
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            140,
+            302
+           ],
+           "b": [
+            1140,
+            302
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            140,
+            368
+           ],
+           "b": [
+            1140,
+            368
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            140,
+            434
+           ],
+           "b": [
+            1140,
+            434
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            140,
+            170
+           ],
+           "b": [
+            140,
+            434
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            390,
+            170
+           ],
+           "b": [
+            390,
+            434
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            640,
+            170
+           ],
+           "b": [
+            640,
+            434
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            890,
+            170
+           ],
+           "b": [
+            890,
+            434
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            1140,
+            170
+           ],
+           "b": [
+            1140,
+            434
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "w",
+           "t": "Team",
+           "x": 265.0,
+           "y": 214.88,
+           "s": 36,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "Won",
+           "x": 515.0,
+           "y": 214.88,
+           "s": 36,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "Drawn",
+           "x": 765.0,
+           "y": 214.88,
+           "s": 36,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "Lost",
+           "x": 1015.0,
+           "y": 214.88,
+           "s": 36,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "Gor Mahia",
+           "x": 265.0,
+           "y": 280.88,
+           "s": 36,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "5",
+           "x": 515.0,
+           "y": 280.88,
+           "s": 36,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "2",
+           "x": 765.0,
+           "y": 280.88,
+           "s": 36,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "1",
+           "x": 1015.0,
+           "y": 280.88,
+           "s": 36,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "AFC Leopards",
+           "x": 265.0,
+           "y": 346.88,
+           "s": 36,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "4",
+           "x": 515.0,
+           "y": 346.88,
+           "s": 36,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "3",
+           "x": 765.0,
+           "y": 346.88,
+           "s": 36,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "1",
+           "x": 1015.0,
+           "y": 346.88,
+           "s": 36,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "Tusker",
+           "x": 265.0,
+           "y": 412.88,
+           "s": 36,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "3",
+           "x": 515.0,
+           "y": 412.88,
+           "s": 36,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "2",
+           "x": 765.0,
+           "y": 412.88,
+           "s": 36,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "3",
+           "x": 1015.0,
+           "y": 412.88,
+           "s": 36,
+           "c": "white",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Take away the words and keep just the numbers. Put them inside brackets. This arrangement of numbers in rows and columns is a <b>matrix</b>.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "A matrix",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            250,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "5",
+             "2",
+             "1"
+            ],
+            [
+             "4",
+             "3",
+             "1"
+            ],
+            [
+             "3",
+             "2",
+             "3"
+            ]
+           ],
+           "x": 640,
+           "y": 300,
+           "s": 60,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "3 rows, 3 columns",
+           "x": 640,
+           "y": 470,
+           "s": 44,
+           "c": "grey",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Here is a shopping list as a matrix. The rows are two shops and the columns are the prices of sugar and flour. Each number is called an <b>element</b> of the matrix.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Shopping prices",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            418,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "sugar",
+           "x": 560,
+           "y": 190,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "flour",
+           "x": 720,
+           "y": 190,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "Shop A",
+           "x": 330,
+           "y": 260,
+           "s": 40,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Shop B",
+           "x": 330,
+           "y": 340,
+           "s": 40,
+           "c": "green"
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "120",
+             "130"
+            ],
+            [
+             "125",
+             "128"
+            ]
+           ],
+           "x": 640,
+           "y": 300,
+           "s": 48,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "elements: 120, 130, 125, 128",
+           "x": 640,
+           "y": 450,
+           "s": 42,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Identify a matrix",
+       "problems": [
+        {
+         "q": "In the matrix [[3, 5], [7, 9]], how many elements are there?",
+         "a": [
+          "4"
+         ],
+         "hint": "Count all the numbers.",
+         "work": [
+          "3, 5, 7, 9",
+          "4 elements"
+         ]
+        },
+        {
+         "q": "A table has 3 rows and 4 columns of numbers. How many elements does the matrix have?",
+         "a": [
+          "12"
+         ],
+         "hint": "Rows × columns.",
+         "work": [
+          "3 × 4 = 12"
+         ]
+        },
+        {
+         "q": "A football table matrix has one row per team. For 6 teams and 3 columns (W, D, L), how many elements?",
+         "a": [
+          "18"
+         ],
+         "hint": "6 × 3.",
+         "work": [
+          "6 × 3 = 18"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Identify a matrix in different situations",
+       "outcome": "Identify a matrix in different situations (KICD outcome a)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "What is a matrix?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "p",
+           "p": "A <b>matrix</b> is a set of numbers arranged in <b>rows</b> (across) and <b>columns</b> (down) inside brackets. Each number is an <b>element</b>."
+          },
+          {
+           "k": "dia",
+           "cap": "Rows go across, columns go down",
+           "d": {
+            "type": "shapes",
+            "h": 170,
+            "items": [
+             {
+              "k": "poly",
+              "pts": [
+               [
+                250,
+                40
+               ],
+               [
+                390,
+                40
+               ],
+               [
+                390,
+                140
+               ],
+               [
+                250,
+                140
+               ]
+              ],
+              "c": "b",
+              "fill": "#eaf6ff"
+             },
+             {
+              "k": "text",
+              "x": 290,
+              "y": 75,
+              "t": "1",
+              "fs": 20
+             },
+             {
+              "k": "text",
+              "x": 320,
+              "y": 75,
+              "t": "2",
+              "fs": 20
+             },
+             {
+              "k": "text",
+              "x": 350,
+              "y": 75,
+              "t": "3",
+              "fs": 20
+             },
+             {
+              "k": "text",
+              "x": 290,
+              "y": 115,
+              "t": "4",
+              "fs": 20
+             },
+             {
+              "k": "text",
+              "x": 320,
+              "y": 115,
+              "t": "5",
+              "fs": 20
+             },
+             {
+              "k": "text",
+              "x": 350,
+              "y": 115,
+              "t": "6",
+              "fs": 20
+             },
+             {
+              "k": "text",
+              "x": 180,
+              "y": 92,
+              "t": "rows|go across",
+              "c": "o",
+              "fs": 14
+             },
+             {
+              "k": "text",
+              "x": 320,
+              "y": 160,
+              "t": "columns go down",
+              "c": "g",
+              "fs": 14
+             }
+            ]
+           }
+          },
+          {
+           "k": "ul",
+           "items": [
+            "Examples: league tables, timetables, shopping lists and sales records."
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How do we use matrices in real life situations?",
+         "kiq": true,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "To <b>store</b> information neatly in a table.",
+            "To <b>add and subtract</b> records, such as sales for two days.",
+            "To <b>compare</b> results, such as teams in a league."
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "Give two examples of matrices from everyday life. (2 marks)",
+         "a": "For example a football league table and a bus timetable."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t1q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 4 questions that follow.",
+     "questions": [
+      {
+       "topic": "Identify a matrix in different situations",
+       "q": "A matrix is an arrangement of numbers in:",
+       "options": [
+        {
+         "text": "Rows and columns",
+         "correct": true
+        },
+        {
+         "text": "A circle",
+         "correct": false
+        },
+        {
+         "text": "A single line only",
+         "correct": false
+        },
+        {
+         "text": "A triangle",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Identify a matrix in different situations",
+       "q": "Which is an example of a matrix?",
+       "options": [
+        {
+         "text": "A football league table",
+         "correct": true
+        },
+        {
+         "text": "A single number",
+         "correct": false
+        },
+        {
+         "text": "A word",
+         "correct": false
+        },
+        {
+         "text": "A clock face",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Identify a matrix in different situations",
+       "type": "tf",
+       "q": "Each number in a matrix is called an element.",
+       "answer": true
+      },
+      {
+       "topic": "Identify a matrix in different situations",
+       "q": "Rows in a matrix go:",
+       "options": [
+        {
+         "text": "Across",
+         "correct": true
+        },
+        {
+         "text": "Down",
+         "correct": false
+        },
+        {
+         "text": "Diagonally",
+         "correct": false
+        },
+        {
+         "text": "In circles",
+         "correct": false
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "title": "Determine the order of a matrix in different situations",
+   "outcome": "b",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "The order of a matrix",
+       "beats": [
+        {
+         "say": "A row goes across. A column goes down. In this matrix there are 2 rows, shown in orange, and 3 columns.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Rows and columns",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            442,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "1",
+             "2",
+             "3"
+            ],
+            [
+             "4",
+             "5",
+             "6"
+            ]
+           ],
+           "x": 640,
+           "y": 300,
+           "s": 60,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "bx",
+           "x": 490.0,
+           "y": 227.0,
+           "w": 300.0,
+           "h": 71.0,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "row 1",
+           "x": 1000,
+           "y": 255,
+           "s": 44,
+           "c": "orange"
+          },
+          {
+           "o": "bx",
+           "x": 594.0,
+           "y": 219.0,
+           "w": 92.0,
+           "h": 162.0,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "column 2",
+           "x": 640,
+           "y": 440,
+           "s": 44,
+           "c": "blue",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "The <b>order</b> of a matrix tells its size. Write the number of rows first, then the number of columns, with a times sign between. This matrix has 2 rows and 3 columns, so its order is 2 by 3.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Order",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            178,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "1",
+             "2",
+             "3"
+            ],
+            [
+             "4",
+             "5",
+             "6"
+            ]
+           ],
+           "x": 400,
+           "y": 300,
+           "s": 60,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "order = rows × columns",
+           "x": 920,
+           "y": 250,
+           "s": 48,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "= 2 × 3",
+           "x": 920,
+           "y": 350,
+           "s": 70,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "More examples. A matrix with 3 rows and 1 column has order 3 by 1. One with 2 rows and 2 columns has order 2 by 2. When rows and columns are equal it is called a square matrix.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Examples",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            250,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "7"
+            ],
+            [
+             "8"
+            ],
+            [
+             "9"
+            ]
+           ],
+           "x": 220,
+           "y": 300,
+           "s": 54,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "3 × 1",
+           "x": 220,
+           "y": 470,
+           "s": 44,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "1",
+             "0"
+            ],
+            [
+             "3",
+             "5"
+            ]
+           ],
+           "x": 640,
+           "y": 300,
+           "s": 54,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "2 × 2  square",
+           "x": 640,
+           "y": 470,
+           "s": 44,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "4",
+             "6",
+             "8",
+             "2"
+            ]
+           ],
+           "x": 1030,
+           "y": 300,
+           "s": 54,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "1 × 4",
+           "x": 1030,
+           "y": 470,
+           "s": 44,
+           "c": "orange",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Order of a matrix",
+       "problems": [
+        {
+         "q": "Write the order of a matrix with 2 rows and 3 columns (e.g. 2x3).",
+         "a": [
+          "2x3",
+          "2*3"
+         ],
+         "hint": "Rows first, then columns.",
+         "work": [
+          "2 × 3"
+         ]
+        },
+        {
+         "q": "What is the order of [[1, 2, 3, 4]]? (rows x columns)",
+         "a": [
+          "1x4",
+          "1*4"
+         ],
+         "hint": "There is 1 row and 4 columns.",
+         "work": [
+          "1 × 4"
+         ]
+        },
+        {
+         "q": "A matrix has order 3 x 2. How many columns does it have?",
+         "a": [
+          "2"
+         ],
+         "hint": "Order is rows × columns.",
+         "work": [
+          "3 rows, 2 columns"
+         ]
+        },
+        {
+         "q": "A matrix has order 4 x 3. How many elements?",
+         "a": [
+          "12"
+         ],
+         "hint": "Multiply the two numbers.",
+         "work": [
+          "4 × 3 = 12"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Determine the order of a matrix in different situations",
+       "outcome": "Determine the order of a matrix in different situations (KICD outcome b)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we find the order of a matrix?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "p",
+           "p": "The <b>order</b> of a matrix is <b>number of rows × number of columns</b>."
+          },
+          {
+           "k": "table",
+           "cols": [
+            "Matrix",
+            "Rows",
+            "Columns",
+            "Order"
+           ],
+           "rows": [
+            [
+             "[[1,2,3],[4,5,6]]",
+             "2",
+             "3",
+             "<b>2 × 3</b>"
+            ],
+            [
+             "[[7],[8],[9]]",
+             "3",
+             "1",
+             "<b>3 × 1</b>"
+            ],
+            [
+             "[[1,0],[3,5]]",
+             "2",
+             "2",
+             "<b>2 × 2</b> (square)"
+            ]
+           ]
+          },
+          {
+           "k": "box",
+           "p": "Rows first, then columns. A 2 × 3 matrix has 6 elements.",
+           "h": "Remember"
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "State the order of a matrix with 3 rows and 4 columns. (1 mark)",
+         "a": "3 × 4."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t2q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
+     "questions": [
+      {
+       "topic": "Determine the order of a matrix in different situations",
+       "q": "The order of a matrix with 2 rows and 3 columns is:",
+       "options": [
+        {
+         "text": "2 × 3",
+         "correct": true
+        },
+        {
+         "text": "3 × 2",
+         "correct": false
+        },
+        {
+         "text": "5",
+         "correct": false
+        },
+        {
+         "text": "6 × 1",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Determine the order of a matrix in different situations",
+       "q": "The order of [[1, 2, 3, 4]] is:",
+       "options": [
+        {
+         "text": "1 × 4",
+         "correct": true
+        },
+        {
+         "text": "4 × 1",
+         "correct": false
+        },
+        {
+         "text": "2 × 2",
+         "correct": false
+        },
+        {
+         "text": "1 × 1",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Determine the order of a matrix in different situations",
+       "q": "How many elements has a 3 × 4 matrix?",
+       "options": [
+        {
+         "text": "12",
+         "correct": true
+        },
+        {
+         "text": "7",
+         "correct": false
+        },
+        {
+         "text": "3",
+         "correct": false
+        },
+        {
+         "text": "4",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Determine the order of a matrix in different situations",
+       "type": "tf",
+       "q": "In the order we write the number of rows first.",
+       "answer": true
+      },
+      {
+       "topic": "Determine the order of a matrix in different situations",
+       "type": "tf",
+       "q": "A 3 × 3 matrix is a square matrix.",
+       "answer": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "title": "Determine the position of items in a matrix in different situations",
+   "outcome": "c",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Position of an element",
+       "beats": [
+        {
+         "say": "Every element has a position given by its row and then its column. Look at this matrix. The element 6 is in row 2 and column 3.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Position",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            250,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "1",
+             "2",
+             "3"
+            ],
+            [
+             "4",
+             "5",
+             "6"
+            ]
+           ],
+           "x": 640,
+           "y": 300,
+           "s": 64,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "bx",
+           "x": 480.4,
+           "y": 302.0,
+           "w": 319.20000000000005,
+           "h": 76.0,
+           "c": "orange"
+          },
+          {
+           "o": "bx",
+           "x": 693.2,
+           "y": 214.0,
+           "w": 98.4,
+           "h": 172.0,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "row 2",
+           "x": 1040,
+           "y": 340,
+           "s": 44,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "column 3",
+           "x": 640,
+           "y": 450,
+           "s": 44,
+           "c": "blue",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "We name the position with the letter a and two small numbers: the row first, then the column. So the element in row 2, column 3 is called a 2 3, and its value is 6.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Naming positions",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            442,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "a_{23} = 6",
+           "x": 640,
+           "y": 250,
+           "s": 84,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "row 2, column 3",
+           "x": 640,
+           "y": 350,
+           "s": 48,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "a_{11} = 1",
+           "x": 340,
+           "y": 450,
+           "s": 48,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "a_{12} = 2",
+           "x": 640,
+           "y": 450,
+           "s": 48,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "a_{21} = 4",
+           "x": 940,
+           "y": 450,
+           "s": 48,
+           "c": "white"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Reading a table: in a football table matrix, row 2 is the second team and column 1 is the wins. So the entry in row 2, column 1 shows how many matches that team won.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "In a table",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            298,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            200,
+            180
+           ],
+           "b": [
+            1080,
+            180
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            200,
+            242
+           ],
+           "b": [
+            1080,
+            242
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            200,
+            304
+           ],
+           "b": [
+            1080,
+            304
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            200,
+            366
+           ],
+           "b": [
+            1080,
+            366
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            200,
+            428
+           ],
+           "b": [
+            1080,
+            428
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            200,
+            180
+           ],
+           "b": [
+            200,
+            428
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            420,
+            180
+           ],
+           "b": [
+            420,
+            428
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            640,
+            180
+           ],
+           "b": [
+            640,
+            428
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            860,
+            180
+           ],
+           "b": [
+            860,
+            428
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            1080,
+            180
+           ],
+           "b": [
+            1080,
+            428
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "w",
+           "t": "",
+           "x": 310.0,
+           "y": 222.16,
+           "s": 36,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "W",
+           "x": 530.0,
+           "y": 222.16,
+           "s": 36,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "D",
+           "x": 750.0,
+           "y": 222.16,
+           "s": 36,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "L",
+           "x": 970.0,
+           "y": 222.16,
+           "s": 36,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "Team 1",
+           "x": 310.0,
+           "y": 284.16,
+           "s": 36,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "5",
+           "x": 530.0,
+           "y": 284.16,
+           "s": 36,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "2",
+           "x": 750.0,
+           "y": 284.16,
+           "s": 36,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "1",
+           "x": 970.0,
+           "y": 284.16,
+           "s": 36,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "Team 2",
+           "x": 310.0,
+           "y": 346.16,
+           "s": 36,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "4",
+           "x": 530.0,
+           "y": 346.16,
+           "s": 36,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "3",
+           "x": 750.0,
+           "y": 346.16,
+           "s": 36,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "1",
+           "x": 970.0,
+           "y": 346.16,
+           "s": 36,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "Team 3",
+           "x": 310.0,
+           "y": 408.16,
+           "s": 36,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "3",
+           "x": 530.0,
+           "y": 408.16,
+           "s": 36,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "2",
+           "x": 750.0,
+           "y": 408.16,
+           "s": 36,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "3",
+           "x": 970.0,
+           "y": 408.16,
+           "s": 36,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "row 2, column 1: 4 wins",
+           "x": 640,
+           "y": 460,
+           "s": 46,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Position of elements",
+       "problems": [
+        {
+         "q": "In [[1, 2, 3], [4, 5, 6]], what is the element in row 2, column 3?",
+         "a": [
+          "6"
+         ],
+         "hint": "Go to row 2, then across to column 3.",
+         "work": [
+          "row 2 is 4, 5, 6",
+          "column 3 is 6"
+         ]
+        },
+        {
+         "q": "In [[1, 2, 3], [4, 5, 6]], what is a12?",
+         "a": [
+          "2"
+         ],
+         "hint": "Row 1, column 2.",
+         "work": [
+          "row 1: 1, 2, 3",
+          "second element = 2"
+         ]
+        },
+        {
+         "q": "In [[7, 8], [9, 10]], in which row is the element 9? (give the row number)",
+         "a": [
+          "2"
+         ],
+         "hint": "Look at the second row.",
+         "work": [
+          "row 2: 9, 10"
+         ]
+        },
+        {
+         "q": "In [[7, 8], [9, 10]], what is a22?",
+         "a": [
+          "10"
+         ],
+         "hint": "Row 2, column 2.",
+         "work": [
+          "10"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Determine the position of items in a matrix in different situations",
+       "outcome": "Determine the position of items in a matrix in different situations (KICD outcome c)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we find the position of an element?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "p",
+           "p": "The position is given by the <b>row first, then the column</b>. The element in row i and column j is written <b>a<sub>ij</sub></b>."
+          },
+          {
+           "k": "table",
+           "cols": [
+            "Matrix [[1,2,3],[4,5,6]]",
+            "Value"
+           ],
+           "rows": [
+            [
+             "a<sub>11</sub>",
+             "1"
+            ],
+            [
+             "a<sub>12</sub>",
+             "2"
+            ],
+            [
+             "a<sub>21</sub>",
+             "4"
+            ],
+            [
+             "a<sub>23</sub> (row 2, column 3)",
+             "<b>6</b>"
+            ]
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "In [[2,4,6],[8,10,12]] state the element a<sub>22</sub>. (1 mark)",
+         "a": "10."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t3q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 4 questions that follow.",
+     "questions": [
+      {
+       "topic": "Determine the position of items in a matrix in different situations",
+       "q": "In [[1, 2, 3], [4, 5, 6]] the element in row 2, column 3 is:",
+       "options": [
+        {
+         "text": "6",
+         "correct": true
+        },
+        {
+         "text": "3",
+         "correct": false
+        },
+        {
+         "text": "5",
+         "correct": false
+        },
+        {
+         "text": "4",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Determine the position of items in a matrix in different situations",
+       "q": "In [[1, 2, 3], [4, 5, 6]], a₁₂ is:",
+       "options": [
+        {
+         "text": "2",
+         "correct": true
+        },
+        {
+         "text": "4",
+         "correct": false
+        },
+        {
+         "text": "1",
+         "correct": false
+        },
+        {
+         "text": "5",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Determine the position of items in a matrix in different situations",
+       "q": "The position of an element is given as:",
+       "options": [
+        {
+         "text": "Row first, then column",
+         "correct": true
+        },
+        {
+         "text": "Column first, then row",
+         "correct": false
+        },
+        {
+         "text": "Row only",
+         "correct": false
+        },
+        {
+         "text": "Column only",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Determine the position of items in a matrix in different situations",
+       "type": "tf",
+       "q": "a₂₁ means row 2, column 1.",
+       "answer": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "title": "Determine compatibility of matrices in addition and subtraction",
+   "outcome": "d",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Compatible matrices",
+       "beats": [
+        {
+         "say": "We can only add or subtract matrices that have the same order. We say they are <b>compatible</b>. A 2 by 2 matrix and another 2 by 2 matrix are compatible for addition.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Same order",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            298,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "1",
+             "2"
+            ],
+            [
+             "3",
+             "4"
+            ]
+           ],
+           "x": 300,
+           "y": 300,
+           "s": 54,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "+",
+           "x": 500,
+           "y": 310,
+           "s": 64,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "5",
+             "6"
+            ],
+            [
+             "7",
+             "8"
+            ]
+           ],
+           "x": 700,
+           "y": 300,
+           "s": 54,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "both 2 × 2",
+           "x": 500,
+           "y": 450,
+           "s": 48,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "compatible",
+           "x": 1000,
+           "y": 300,
+           "s": 52,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "ck",
+           "x": 1160,
+           "y": 230,
+           "c": "green",
+           "s": 50
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "A 2 by 3 matrix and a 3 by 2 matrix have different orders. We cannot add them because there are no elements to match up. They are not compatible.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Different order",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            418,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "1",
+             "2",
+             "3"
+            ],
+            [
+             "4",
+             "5",
+             "6"
+            ]
+           ],
+           "x": 280,
+           "y": 300,
+           "s": 50,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "+",
+           "x": 480,
+           "y": 310,
+           "s": 64,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "1",
+             "2"
+            ],
+            [
+             "3",
+             "4"
+            ],
+            [
+             "5",
+             "6"
+            ]
+           ],
+           "x": 680,
+           "y": 300,
+           "s": 50,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "2 × 3",
+           "x": 280,
+           "y": 450,
+           "s": 44,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "3 × 2",
+           "x": 680,
+           "y": 450,
+           "s": 44,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "not compatible",
+           "x": 1020,
+           "y": 300,
+           "s": 48,
+           "c": "red",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Compatibility",
+       "problems": [
+        {
+         "q": "Can a 2x2 matrix be added to a 2x2 matrix? (yes or no)",
+         "a": [
+          "yes"
+         ],
+         "hint": "They have the same order.",
+         "work": [
+          "same order, so compatible"
+         ]
+        },
+        {
+         "q": "Can a 2x3 matrix be added to a 3x2 matrix? (yes or no)",
+         "a": [
+          "no"
+         ],
+         "hint": "The orders are different.",
+         "work": [
+          "2x3 and 3x2 are different"
+         ]
+        },
+        {
+         "q": "A 3x3 matrix is added to a matrix of order 3x3. What is the order of the sum? (e.g. 3x3)",
+         "a": [
+          "3x3",
+          "3*3"
+         ],
+         "hint": "The sum has the same order.",
+         "work": [
+          "3 × 3"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Determine compatibility of matrices in addition and subtraction",
+       "outcome": "Determine compatibility of matrices in addition and subtraction (KICD outcome d)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "When are matrices compatible for addition and subtraction?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "p",
+           "p": "Matrices are <b>compatible</b> only when they have the <b>same order</b> (the same number of rows and the same number of columns)."
+          },
+          {
+           "k": "table",
+           "cols": [
+            "Matrices",
+            "Orders",
+            "Compatible?"
+           ],
+           "rows": [
+            [
+             "A and B",
+             "2×2 and 2×2",
+             "<b>Yes</b>"
+            ],
+            [
+             "A and C",
+             "2×3 and 3×2",
+             "<b>No</b>"
+            ],
+            [
+             "A and D",
+             "3×3 and 3×3",
+             "<b>Yes</b>"
+            ]
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "Explain why a 2×3 matrix cannot be added to a 3×2 matrix. (2 marks)",
+         "a": "They have different orders, so the elements cannot be matched."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t4q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "questions": [
+      {
+       "topic": "Determine compatibility of matrices in addition and subtraction",
+       "q": "Matrices are compatible for addition when they have:",
+       "options": [
+        {
+         "text": "The same order",
+         "correct": true
+        },
+        {
+         "text": "The same elements",
+         "correct": false
+        },
+        {
+         "text": "Different orders",
+         "correct": false
+        },
+        {
+         "text": "Only one row",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Determine compatibility of matrices in addition and subtraction",
+       "q": "Which pair can be added?",
+       "options": [
+        {
+         "text": "2 × 2 and 2 × 2",
+         "correct": true
+        },
+        {
+         "text": "2 × 3 and 3 × 2",
+         "correct": false
+        },
+        {
+         "text": "1 × 2 and 2 × 1",
+         "correct": false
+        },
+        {
+         "text": "3 × 3 and 2 × 2",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Determine compatibility of matrices in addition and subtraction",
+       "type": "tf",
+       "q": "A 2 × 3 matrix and a 3 × 2 matrix are compatible.",
+       "answer": false,
+       "wrong": "Their orders are different, so they are not compatible."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "title": "Carry out addition and subtraction of matrices in real life situations",
+   "outcome": "e",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Adding and subtracting matrices",
+       "beats": [
+        {
+         "say": "To add compatible matrices, add the elements in the same positions. Top left with top left, top right with top right, and so on.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Adding",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            202,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "1",
+             "2"
+            ],
+            [
+             "3",
+             "4"
+            ]
+           ],
+           "x": 220,
+           "y": 300,
+           "s": 50,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "+",
+           "x": 390,
+           "y": 310,
+           "s": 56,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "5",
+             "6"
+            ],
+            [
+             "7",
+             "8"
+            ]
+           ],
+           "x": 560,
+           "y": 300,
+           "s": 50,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "=",
+           "x": 730,
+           "y": 310,
+           "s": 56,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "1+5",
+             "2+6"
+            ],
+            [
+             "3+7",
+             "4+8"
+            ]
+           ],
+           "x": 960,
+           "y": 300,
+           "s": 50,
+           "c": "blue",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Work out each sum. One plus five is six, two plus six is eight, three plus seven is ten, four plus eight is twelve.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Adding",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            202,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "1",
+             "2"
+            ],
+            [
+             "3",
+             "4"
+            ]
+           ],
+           "x": 220,
+           "y": 300,
+           "s": 50,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "+",
+           "x": 390,
+           "y": 310,
+           "s": 56,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "5",
+             "6"
+            ],
+            [
+             "7",
+             "8"
+            ]
+           ],
+           "x": 560,
+           "y": 300,
+           "s": 50,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "=",
+           "x": 730,
+           "y": 310,
+           "s": 56,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "6",
+             "8"
+            ],
+            [
+             "10",
+             "12"
+            ]
+           ],
+           "x": 940,
+           "y": 300,
+           "s": 50,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Subtraction works the same way: subtract each element from the one in the same position. Eight minus three is five, and so on.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Subtracting",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            322,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "8",
+             "9"
+            ],
+            [
+             "7",
+             "6"
+            ]
+           ],
+           "x": 220,
+           "y": 300,
+           "s": 50,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "−",
+           "x": 390,
+           "y": 310,
+           "s": 56,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "3",
+             "4"
+            ],
+            [
+             "2",
+             "1"
+            ]
+           ],
+           "x": 560,
+           "y": 300,
+           "s": 50,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "=",
+           "x": 730,
+           "y": 310,
+           "s": 56,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "5",
+             "5"
+            ],
+            [
+             "5",
+             "5"
+            ]
+           ],
+           "x": 940,
+           "y": 300,
+           "s": 50,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "A real example. A shop sells 20 and 15 bags on Monday, and 18 and 22 on Tuesday, of sugar and flour. Add the two days to get the totals: 38 sugar and 37 flour.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Sales in two days",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            466,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Monday",
+           "x": 160,
+           "y": 220,
+           "s": 40,
+           "c": "blue"
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "20",
+             "15"
+            ]
+           ],
+           "x": 160,
+           "y": 300,
+           "s": 48,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "+",
+           "x": 360,
+           "y": 310,
+           "s": 48,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "Tuesday",
+           "x": 560,
+           "y": 220,
+           "s": 40,
+           "c": "green"
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "18",
+             "22"
+            ]
+           ],
+           "x": 560,
+           "y": 300,
+           "s": 48,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "=",
+           "x": 760,
+           "y": 310,
+           "s": 48,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "Total",
+           "x": 940,
+           "y": 220,
+           "s": 40,
+           "c": "orange"
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "38",
+             "37"
+            ]
+           ],
+           "x": 940,
+           "y": 300,
+           "s": 48,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "sugar   flour",
+           "x": 940,
+           "y": 400,
+           "s": 36,
+           "c": "grey",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Adding and subtracting",
+       "problems": [
+        {
+         "q": "Add [[1, 2], [3, 4]] + [[5, 6], [7, 8]]. What is the element in row 2, column 2 of the answer?",
+         "a": [
+          "12"
+         ],
+         "hint": "Add 4 + 8.",
+         "work": [
+          "[[6, 8], [10, 12]]",
+          "row 2 column 2 = 12"
+         ]
+        },
+        {
+         "q": "Subtract [[8, 9], [7, 6]] − [[3, 4], [2, 1]]. What is the element in row 1, column 1?",
+         "a": [
+          "5"
+         ],
+         "hint": "8 − 3.",
+         "work": [
+          "[[5, 5], [5, 5]]"
+         ]
+        },
+        {
+         "q": "Monday sales are [20, 15] and Tuesday [18, 22]. What is the total of the second item?",
+         "a": [
+          "37"
+         ],
+         "hint": "15 + 22.",
+         "work": [
+          "15 + 22 = 37"
+         ]
+        },
+        {
+         "q": "[[4, 1], [2, 3]] + [[1, 1], [1, 1]]: what is the element in row 2, column 1?",
+         "a": [
+          "3"
+         ],
+         "hint": "2 + 1.",
+         "work": [
+          "[[5, 2], [3, 4]]"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Carry out addition and subtraction of matrices in real life situations",
+       "outcome": "Carry out addition and subtraction of matrices in real life situations (KICD outcome e)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we add and subtract matrices?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ol",
+           "items": [
+            "Check that the matrices are <b>compatible</b> (same order).",
+            "Add or subtract the elements in the <b>same positions</b>.",
+            "Write the answer as a matrix of the same order."
+           ]
+          },
+          {
+           "k": "table",
+           "cols": [
+            "Work out",
+            "Answer"
+           ],
+           "rows": [
+            [
+             "[[1,2],[3,4]] + [[5,6],[7,8]]",
+             "[[6,8],[10,12]]"
+            ],
+            [
+             "[[8,9],[7,6]] − [[3,4],[2,1]]",
+             "[[5,5],[5,5]]"
+            ],
+            [
+             "[20, 15] + [18, 22] (sales)",
+             "[38, 37]"
+            ]
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "Work out [[3,1],[2,5]] + [[4,2],[1,1]]. (2 marks)",
+         "a": "[[7,3],[3,6]]."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t5q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 4 questions that follow.",
+     "questions": [
+      {
+       "topic": "Carry out addition and subtraction of matrices in real life situations",
+       "q": "[[1, 2], [3, 4]] + [[5, 6], [7, 8]] = ",
+       "options": [
+        {
+         "text": "[[6, 8], [10, 12]]",
+         "correct": true
+        },
+        {
+         "text": "[[5, 12], [21, 32]]",
+         "correct": false
+        },
+        {
+         "text": "[[6, 8], [10, 14]]",
+         "correct": false
+        },
+        {
+         "text": "[[4, 4], [4, 4]]",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Carry out addition and subtraction of matrices in real life situations",
+       "q": "[[8, 9], [7, 6]] − [[3, 4], [2, 1]] = ",
+       "options": [
+        {
+         "text": "[[5, 5], [5, 5]]",
+         "correct": true
+        },
+        {
+         "text": "[[11, 13], [9, 7]]",
+         "correct": false
+        },
+        {
+         "text": "[[5, 5], [5, 4]]",
+         "correct": false
+        },
+        {
+         "text": "[[3, 4], [2, 1]]",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Carry out addition and subtraction of matrices in real life situations",
+       "q": "When adding matrices we add:",
+       "options": [
+        {
+         "text": "Elements in the same positions",
+         "correct": true
+        },
+        {
+         "text": "The first row only",
+         "correct": false
+        },
+        {
+         "text": "Rows to columns",
+         "correct": false
+        },
+        {
+         "text": "Only the biggest numbers",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Carry out addition and subtraction of matrices in real life situations",
+       "type": "tf",
+       "q": "The sum of two 2 × 2 matrices is a 2 × 2 matrix.",
+       "answer": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "title": "Reflect on the use of matrices in real life situations",
+   "outcome": "f",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Matrices in real life",
+       "beats": [
+        {
+         "say": "Matrices store information neatly. Sports use league tables, bus companies use timetables, shops record sales and stock, and spreadsheets are full of matrices. They make it easy to add, compare and find information.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Where we use matrices",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "league tables",
+           "x": 140,
+           "y": 250,
+           "s": 46,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "timetables",
+           "x": 140,
+           "y": 340,
+           "s": 46,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "sales and stock records",
+           "x": 140,
+           "y": 430,
+           "s": 46,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "matrices",
+           "x": 900,
+           "y": 340,
+           "s": 64,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "ar",
+           "a": [
+            520,
+            250
+           ],
+           "b": [
+            730,
+            320
+           ],
+           "c": "blue"
+          },
+          {
+           "o": "ar",
+           "a": [
+            460,
+            340
+           ],
+           "b": [
+            700,
+            340
+           ],
+           "c": "green"
+          },
+          {
+           "o": "ar",
+           "a": [
+            620,
+            430
+           ],
+           "b": [
+            740,
+            370
+           ],
+           "c": "orange"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Matrices in real life",
+       "problems": [
+        {
+         "q": "A team has played 8 games: 5 won, 2 drawn, 1 lost. How many numbers are in its row of the table (W, D, L)?",
+         "a": [
+          "3"
+         ],
+         "hint": "One for each column.",
+         "work": [
+          "W, D, L = 3"
+         ]
+        },
+        {
+         "q": "Two shops: A = [10, 12], B = [8, 9]. Add the matrices. What is the first element of the sum?",
+         "a": [
+          "18"
+         ],
+         "hint": "10 + 8.",
+         "work": [
+          "[18, 21]"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Reflect on the use of matrices in real life situations",
+       "outcome": "Reflect on the use of matrices in real life situations (KICD outcome f)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "Why are matrices useful in real life?",
+         "kiq": true,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "They <b>organize</b> data in rows and columns so it is easy to read.",
+            "They make it quick to <b>add and compare</b> records.",
+            "They are used in sports tables, schedules, stock records and spreadsheets."
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "State one use of matrices in a school. (1 mark)",
+         "a": "For example a timetable or a table of marks."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t6q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "questions": [
+      {
+       "topic": "Reflect on the use of matrices in real life situations",
+       "q": "Which uses a matrix?",
+       "options": [
+        {
+         "text": "A bus timetable",
+         "correct": true
+        },
+        {
+         "text": "A single price",
+         "correct": false
+        },
+        {
+         "text": "A name",
+         "correct": false
+        },
+        {
+         "text": "A colour",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Reflect on the use of matrices in real life situations",
+       "type": "tf",
+       "q": "Matrices help us organize data.",
+       "answer": true
+      },
+      {
+       "topic": "Reflect on the use of matrices in real life situations",
+       "type": "tf",
+       "q": "Matrices are used in spreadsheets.",
+       "answer": true
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "game": {
+  "rounds": [
+   {
+    "clue": "Numbers arranged in rows and columns",
+    "answer": "matrix"
+   },
+   {
+    "clue": "A single number in a matrix",
+    "answer": "element"
+   },
+   {
+    "clue": "The size of a matrix, rows by columns",
+    "answer": "order"
+   },
+   {
+    "clue": "A line of elements going across",
+    "answer": "row"
+   }
+  ]
+ },
+ "assessment": {
+  "intro": "Answer all the questions. You will see your results at the end.",
+  "questions": [
+   {
+    "topic": "Identify a matrix in different situations",
+    "q": "A matrix is an arrangement of numbers in:",
+    "options": [
+     {
+      "text": "Rows and columns",
+      "correct": true
+     },
+     {
+      "text": "A circle",
+      "correct": false
+     },
+     {
+      "text": "A single line only",
+      "correct": false
+     },
+     {
+      "text": "A triangle",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Identify a matrix in different situations",
+    "q": "Which is an example of a matrix?",
+    "options": [
+     {
+      "text": "A football league table",
+      "correct": true
+     },
+     {
+      "text": "A single number",
+      "correct": false
+     },
+     {
+      "text": "A word",
+      "correct": false
+     },
+     {
+      "text": "A clock face",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Identify a matrix in different situations",
+    "q": "Rows in a matrix go:",
+    "options": [
+     {
+      "text": "Across",
+      "correct": true
+     },
+     {
+      "text": "Down",
+      "correct": false
+     },
+     {
+      "text": "Diagonally",
+      "correct": false
+     },
+     {
+      "text": "In circles",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Determine the order of a matrix in different situations",
+    "q": "The order of a matrix with 2 rows and 3 columns is:",
+    "options": [
+     {
+      "text": "2 × 3",
+      "correct": true
+     },
+     {
+      "text": "3 × 2",
+      "correct": false
+     },
+     {
+      "text": "5",
+      "correct": false
+     },
+     {
+      "text": "6 × 1",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Determine the order of a matrix in different situations",
+    "q": "The order of [[1, 2, 3, 4]] is:",
+    "options": [
+     {
+      "text": "1 × 4",
+      "correct": true
+     },
+     {
+      "text": "4 × 1",
+      "correct": false
+     },
+     {
+      "text": "2 × 2",
+      "correct": false
+     },
+     {
+      "text": "1 × 1",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Determine the order of a matrix in different situations",
+    "q": "How many elements has a 3 × 4 matrix?",
+    "options": [
+     {
+      "text": "12",
+      "correct": true
+     },
+     {
+      "text": "7",
+      "correct": false
+     },
+     {
+      "text": "3",
+      "correct": false
+     },
+     {
+      "text": "4",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Determine the position of items in a matrix in different situations",
+    "q": "In [[1, 2, 3], [4, 5, 6]] the element in row 2, column 3 is:",
+    "options": [
+     {
+      "text": "6",
+      "correct": true
+     },
+     {
+      "text": "3",
+      "correct": false
+     },
+     {
+      "text": "5",
+      "correct": false
+     },
+     {
+      "text": "4",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Determine the position of items in a matrix in different situations",
+    "q": "In [[1, 2, 3], [4, 5, 6]], a₁₂ is:",
+    "options": [
+     {
+      "text": "2",
+      "correct": true
+     },
+     {
+      "text": "4",
+      "correct": false
+     },
+     {
+      "text": "1",
+      "correct": false
+     },
+     {
+      "text": "5",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Determine the position of items in a matrix in different situations",
+    "q": "The position of an element is given as:",
+    "options": [
+     {
+      "text": "Row first, then column",
+      "correct": true
+     },
+     {
+      "text": "Column first, then row",
+      "correct": false
+     },
+     {
+      "text": "Row only",
+      "correct": false
+     },
+     {
+      "text": "Column only",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Determine compatibility of matrices in addition and subtraction",
+    "q": "Matrices are compatible for addition when they have:",
+    "options": [
+     {
+      "text": "The same order",
+      "correct": true
+     },
+     {
+      "text": "The same elements",
+      "correct": false
+     },
+     {
+      "text": "Different orders",
+      "correct": false
+     },
+     {
+      "text": "Only one row",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Determine compatibility of matrices in addition and subtraction",
+    "q": "Which pair can be added?",
+    "options": [
+     {
+      "text": "2 × 2 and 2 × 2",
+      "correct": true
+     },
+     {
+      "text": "2 × 3 and 3 × 2",
+      "correct": false
+     },
+     {
+      "text": "1 × 2 and 2 × 1",
+      "correct": false
+     },
+     {
+      "text": "3 × 3 and 2 × 2",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Carry out addition and subtraction of matrices in real life situations",
+    "q": "[[1, 2], [3, 4]] + [[5, 6], [7, 8]] = ",
+    "options": [
+     {
+      "text": "[[6, 8], [10, 12]]",
+      "correct": true
+     },
+     {
+      "text": "[[5, 12], [21, 32]]",
+      "correct": false
+     },
+     {
+      "text": "[[6, 8], [10, 14]]",
+      "correct": false
+     },
+     {
+      "text": "[[4, 4], [4, 4]]",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Carry out addition and subtraction of matrices in real life situations",
+    "q": "[[8, 9], [7, 6]] − [[3, 4], [2, 1]] = ",
+    "options": [
+     {
+      "text": "[[5, 5], [5, 5]]",
+      "correct": true
+     },
+     {
+      "text": "[[11, 13], [9, 7]]",
+      "correct": false
+     },
+     {
+      "text": "[[5, 5], [5, 4]]",
+      "correct": false
+     },
+     {
+      "text": "[[3, 4], [2, 1]]",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Carry out addition and subtraction of matrices in real life situations",
+    "q": "When adding matrices we add:",
+    "options": [
+     {
+      "text": "Elements in the same positions",
+      "correct": true
+     },
+     {
+      "text": "The first row only",
+      "correct": false
+     },
+     {
+      "text": "Rows to columns",
+      "correct": false
+     },
+     {
+      "text": "Only the biggest numbers",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Reflect on the use of matrices in real life situations",
+    "q": "Which uses a matrix?",
+    "options": [
+     {
+      "text": "A bus timetable",
+      "correct": true
+     },
+     {
+      "text": "A single price",
+      "correct": false
+     },
+     {
+      "text": "A name",
+      "correct": false
+     },
+     {
+      "text": "A colour",
+      "correct": false
+     }
+    ]
+   }
+  ]
+ }
+}

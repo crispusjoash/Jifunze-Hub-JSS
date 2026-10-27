@@ -81,7 +81,7 @@
       case 'pg': { const P = op.pts, pts = polyPts(P, op.close !== false); if (op.fill && p >= 1) { g.fillStyle = op.fill; g.beginPath(); P.forEach((q, i) => (i ? g.lineTo(...q) : g.moveTo(...q))); g.closePath(); g.fill(); } return stroke(pts, p, op); }
       case 'ci': { const pts = oval(op.x, op.y, op.r, op.r); if (op.fill && p >= 1) { g.fillStyle = op.fill; g.beginPath(); g.arc(op.x, op.y, op.r, 0, 7); g.fill(); } return stroke(pts, p, op); }
       case 'dt': return dot(op.x, op.y, op.r || 8, p, op);
-      case 'arc': { const pts = []; for (let i = 0; i <= 30; i++) { const a = op.a0 + (op.a1 - op.a0) * (i / 30); pts.push([op.x + Math.cos(a) * op.r, op.y + Math.sin(a) * op.r]); } return stroke(pts, p, op); }
+      case 'arc': { const pts = []; for (let i = 0; i <= 30; i++) { const a = op.a0 + (op.a1 - op.a0) * (i / 30); pts.push([op.x + Math.cos(a) * (op.rx || op.r), op.y + Math.sin(a) * (op.ry || op.r)]); } return stroke(pts, p, op); }
       case 'nl': return numline(op, p);
       case 'ax': return axes(op, p);
       case 'mat': return matrix(op, p);

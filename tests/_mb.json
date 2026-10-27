@@ -1,0 +1,48 @@
+[
+ {
+  "eval": "window.ictlFast=false; window.W=ms=>new Promise(r=>setTimeout(r,ms)); window.Q=s=>[...document.querySelectorAll(s)]; (async()=>{ ictl.setSubject(ictl.SUBJECTS[1]); await ictl.courseMenu(); await W(700); Q('.node:not(.locked)')[1].click(); await W(700); Q('.node:not(.locked)')[2].click(); for(let t=0;t<50&&!ictl.ctx.mod;t++) await W(100); })(); 'ok'",
+  "wait": 4500
+ },
+ {
+  "eval": "(()=>{ const m=ictl.ctx.mod,t=m.topics[0],it=t.items.find(x=>x.id==='nt'); ictl.runItem(m,t,Object.assign({},it,{id:'x',pages:[it.pages[0]]})); return 1 })()",
+  "wait": 900
+ },
+ {
+  "eval": "(()=>{ __board.seek(0,1); return 1 })()",
+  "wait": 350,
+  "shot": "c23_0_0_0"
+ },
+ {
+  "eval": "(()=>{ const m=ictl.ctx.mod,t=m.topics[1],it=t.items.find(x=>x.id==='nt'); ictl.runItem(m,t,Object.assign({},it,{id:'x',pages:[it.pages[0]]})); return 1 })()",
+  "wait": 900
+ },
+ {
+  "eval": "(()=>{ __board.seek(0,1); return 1 })()",
+  "wait": 350,
+  "shot": "c23_1_0_0"
+ },
+ {
+  "eval": "(()=>{ __board.seek(2,1); return 1 })()",
+  "wait": 350,
+  "shot": "c23_1_0_2"
+ },
+ {
+  "eval": "(()=>{ const m=ictl.ctx.mod,t=m.topics[2],it=t.items.find(x=>x.id==='nt'); ictl.runItem(m,t,Object.assign({},it,{id:'x',pages:[it.pages[0]]})); return 1 })()",
+  "wait": 900
+ },
+ {
+  "eval": "(()=>{ __board.seek(2,1); return 1 })()",
+  "wait": 350,
+  "shot": "c23_2_0_2"
+ },
+ {
+  "eval": "(()=>{ __board.seek(3,1); return 1 })()",
+  "wait": 350,
+  "shot": "c23_2_0_3"
+ },
+ {
+  "eval": "(()=>{ __board.seek(4,1); return 1 })()",
+  "wait": 350,
+  "shot": "c23_2_0_4"
+ }
+]

@@ -1,0 +1,5 @@
+[
+ {"eval": "window.ictlFast=false; window.W=ms=>new Promise(r=>setTimeout(r,ms)); window.Q=s=>[...document.querySelectorAll(s)]; window.__ce=[]; console.error=(...a)=>__ce.push(String(a[1]&&a[1].stack||a[0]).slice(0,200)); window.addEventListener('error',e=>__ce.push(e.message)); (async()=>{ ictl.setSubject(ictl.SUBJECTS[1]); await ictl.courseMenu(); await W(700); Q('.node:not(.locked)')[0].click(); await W(700); Q('.node:not(.locked)')[0].click(); for(let t=0;t<50&&!ictl.ctx.mod;t++) await W(100); })(); 'ok'", "wait": 4500},
+ {"eval": "(()=>{ const m=ictl.ctx.mod,t=m.topics[0],it=t.items.find(x=>x.id==='nt'); ictl.runItem(m,t,Object.assign({},it,{id:'x',pages:[it.pages[1]]})); return 1 })()", "wait": 9000},
+ {"eval": "(()=>{ return JSON.stringify({errs:__ce.slice(0,3),k:__board.k,pen:__board.chalk}) })()", "wait": 300}
+]

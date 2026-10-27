@@ -1,0 +1,4440 @@
+{
+ "id": "g9-math-2-2",
+ "title": "Equations of a Straight Line",
+ "hero": "amani",
+ "draft": true,
+ "kiq": [
+  "How do we use gradient or steepness in our daily activities?"
+ ],
+ "outcomes": [
+  {
+   "id": "a",
+   "text": "Identify the gradient in real life situations",
+   "topic": "Identify the gradient in real life situations"
+  },
+  {
+   "id": "b",
+   "text": "Determine the gradient of a line from two known points",
+   "topic": "Determine the gradient of a line from two known points"
+  },
+  {
+   "id": "c",
+   "text": "Determine the equation of a straight line given two points",
+   "topic": "Determine the equation of a straight line given two points"
+  },
+  {
+   "id": "d",
+   "text": "Determine the equation of a straight line from a known point and a gradient",
+   "topic": "Determine the equation of a straight line from a known point and a gradient"
+  },
+  {
+   "id": "e",
+   "text": "Express the equation of a straight line in the form y = mx + c",
+   "topic": "Express the equation of a straight line in the form y = mx + c"
+  },
+  {
+   "id": "f",
+   "text": "Interpret the equation y = mx + c in different situations",
+   "topic": "Interpret the equation y = mx + c in different situations"
+  },
+  {
+   "id": "g",
+   "text": "Determine the x and y intercepts of a straight line",
+   "topic": "Determine the x and y intercepts of a straight line"
+  },
+  {
+   "id": "h",
+   "text": "Recognise the use of equations of straight lines in real life",
+   "topic": "Recognise the use of equations of straight lines in real life"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Gradient",
+   "def": "How steep a line is: the vertical change divided by the horizontal change. It is often written m."
+  },
+  {
+   "term": "Rise",
+   "def": "The vertical change between two points on a line."
+  },
+  {
+   "term": "Run",
+   "def": "The horizontal change between two points on a line."
+  },
+  {
+   "term": "y-intercept",
+   "def": "The point where a line crosses the y axis, found by putting x = 0. In y = mx + c it is c."
+  },
+  {
+   "term": "x-intercept",
+   "def": "The point where a line crosses the x axis, found by putting y = 0."
+  },
+  {
+   "term": "Parallel lines",
+   "def": "Lines with the same gradient. They never meet."
+  },
+  {
+   "term": "Linear equation",
+   "def": "An equation whose graph is a straight line, such as y = 2x + 1."
+  }
+ ],
+ "topics": [
+  {
+   "id": "t1",
+   "title": "Identify the gradient in real life situations",
+   "outcome": "a",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Steepness and gradient",
+       "beats": [
+        {
+         "say": "Gradient tells us how steep something is. Look at this ramp. Going up it, the <b>rise</b> is how far we go up, and the <b>run</b> is how far we go across.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Gradient",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            250,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "pg",
+           "pts": [
+            [
+             200,
+             440
+            ],
+            [
+             640,
+             440
+            ],
+            [
+             640,
+             240
+            ]
+           ],
+           "c": "white",
+           "close": true
+          },
+          {
+           "o": "ar",
+           "a": [
+            660,
+            440
+           ],
+           "b": [
+            660,
+            240
+           ],
+           "c": "blue"
+          },
+          {
+           "o": "ar",
+           "a": [
+            660,
+            240
+           ],
+           "b": [
+            660,
+            440
+           ],
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "rise",
+           "x": 712.0,
+           "y": 340.0,
+           "s": 32,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "ar",
+           "a": [
+            200,
+            462
+           ],
+           "b": [
+            640,
+            462
+           ],
+           "c": "green"
+          },
+          {
+           "o": "ar",
+           "a": [
+            640,
+            462
+           ],
+           "b": [
+            200,
+            462
+           ],
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "run",
+           "x": 420.0,
+           "y": 490.0,
+           "s": 32,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "pg",
+           "pts": [
+            [
+             610,
+             440
+            ],
+            [
+             610,
+             410
+            ],
+            [
+             640,
+             410
+            ]
+           ],
+           "c": "white",
+           "close": false
+          },
+          {
+           "o": "w",
+           "t": "gradient = rise ÷ run",
+           "x": 860,
+           "y": 170,
+           "s": 52,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "A stair step rises 15 centimetres for every 30 centimetres it runs. The gradient is 15 divided by 30, which is one half. The bigger the gradient, the steeper the slope.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Stairs",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            202,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "pg",
+           "pts": [
+            [
+             180,
+             440
+            ],
+            [
+             320,
+             440
+            ],
+            [
+             320,
+             380
+            ],
+            [
+             460,
+             380
+            ],
+            [
+             460,
+             320
+            ],
+            [
+             600,
+             320
+            ],
+            [
+             600,
+             260
+            ],
+            [
+             740,
+             260
+            ]
+           ],
+           "c": "white",
+           "close": false
+          },
+          {
+           "o": "w",
+           "t": "rise 15",
+           "x": 360,
+           "y": 420,
+           "s": 38,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "run 30",
+           "x": 250,
+           "y": 478,
+           "s": 38,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "gradient = \\f{15|30} = \\f{1|2}",
+           "x": 940,
+           "y": 350,
+           "s": 52,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Compare two ladders. Ladder A reaches 4 metres up a wall with its foot 1 metre away: gradient 4. Ladder B reaches 3 metres with its foot 3 metres away: gradient 1. Ladder A is steeper.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Ladders",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            226,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "pg",
+           "pts": [
+            [
+             180,
+             440
+            ],
+            [
+             260,
+             440
+            ],
+            [
+             260,
+             130
+            ]
+           ],
+           "c": "white",
+           "close": true
+          },
+          {
+           "o": "w",
+           "t": "A: 4 m up, 1 m out",
+           "x": 330,
+           "y": 470,
+           "s": 34,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "gradient = 4",
+           "x": 300,
+           "y": 250,
+           "s": 40,
+           "c": "blue"
+          },
+          {
+           "o": "pg",
+           "pts": [
+            [
+             600,
+             440
+            ],
+            [
+             900,
+             440
+            ],
+            [
+             900,
+             140
+            ]
+           ],
+           "c": "white",
+           "close": true
+          },
+          {
+           "o": "w",
+           "t": "B: 3 m up, 3 m out",
+           "x": 750,
+           "y": 470,
+           "s": 34,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "gradient = 1",
+           "x": 940,
+           "y": 250,
+           "s": 40,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "A is steeper",
+           "x": 1100,
+           "y": 400,
+           "s": 50,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Gradients are used on roads, ramps and roofs. A road sign for ten per cent means the road rises 10 metres for every 100 metres along. A wheelchair ramp must be gentle, with a small gradient.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "In daily life",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            370,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "road: 10%",
+           "x": 160,
+           "y": 250,
+           "s": 50,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "rise 10 m in 100 m",
+           "x": 160,
+           "y": 320,
+           "s": 38,
+           "c": "grey"
+          },
+          {
+           "o": "w",
+           "t": "roof",
+           "x": 160,
+           "y": 420,
+           "s": 50,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "steeper roof sheds rain faster",
+           "x": 160,
+           "y": 470,
+           "s": 36,
+           "c": "grey"
+          },
+          {
+           "o": "w",
+           "t": "ramp",
+           "x": 760,
+           "y": 250,
+           "s": 50,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "gentle so it is safe",
+           "x": 760,
+           "y": 320,
+           "s": 38,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Gradient in real life",
+       "problems": [
+        {
+         "q": "A ramp rises 2 m over a run of 8 m. What is the gradient? (decimal)",
+         "a": [
+          "0.25"
+         ],
+         "hint": "Gradient = rise ÷ run.",
+         "work": [
+          "2 ÷ 8",
+          "= 0.25"
+         ]
+        },
+        {
+         "q": "A ladder reaches 6 m up a wall with its foot 2 m from the wall. What is the gradient?",
+         "a": [
+          "3"
+         ],
+         "hint": "Rise 6, run 2.",
+         "work": [
+          "6 ÷ 2 = 3"
+         ]
+        },
+        {
+         "q": "Stairs: each step rises 18 cm and runs 24 cm. What is the gradient? (decimal)",
+         "a": [
+          "0.75"
+         ],
+         "hint": "18 ÷ 24.",
+         "work": [
+          "= 0.75"
+         ]
+        },
+        {
+         "q": "A road rises 30 m in a horizontal distance of 300 m. What is the gradient as a decimal?",
+         "a": [
+          "0.1"
+         ],
+         "hint": "Rise ÷ run.",
+         "work": [
+          "30 ÷ 300 = 0.1"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Identify the gradient in real life situations",
+       "outcome": "Identify the gradient in real life situations (KICD outcome a)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "What is gradient, and where do we see it in daily life?",
+         "kiq": true,
+         "b": [
+          {
+           "k": "p",
+           "p": "<b>Gradient</b> measures steepness: <b>gradient = rise ÷ run</b>, the vertical change divided by the horizontal change."
+          },
+          {
+           "k": "dia",
+           "cap": "Rise and run",
+           "d": {
+            "type": "shapes",
+            "h": 190,
+            "items": [
+             {
+              "k": "poly",
+              "pts": [
+               [
+                120,
+                160
+               ],
+               [
+                420,
+                160
+               ],
+               [
+                420,
+                50
+               ]
+              ],
+              "c": "b",
+              "fill": "#eaf6ff"
+             },
+             {
+              "k": "text",
+              "x": 440,
+              "y": 108,
+              "t": "rise",
+              "c": "o",
+              "fs": 15,
+              "a": "start"
+             },
+             {
+              "k": "text",
+              "x": 270,
+              "y": 180,
+              "t": "run",
+              "c": "g",
+              "fs": 15
+             },
+             {
+              "k": "text",
+              "x": 560,
+              "y": 108,
+              "t": "gradient = rise ÷ run",
+              "fs": 15,
+              "c": "p"
+             }
+            ]
+           }
+          },
+          {
+           "k": "table",
+           "cols": [
+            "Situation",
+            "Rise",
+            "Run",
+            "Gradient"
+           ],
+           "rows": [
+            [
+             "Stair step",
+             "15 cm",
+             "30 cm",
+             "1/2"
+            ],
+            [
+             "Ladder",
+             "4 m",
+             "1 m",
+             "4"
+            ],
+            [
+             "Road sign 10%",
+             "10 m",
+             "100 m",
+             "0.1"
+            ]
+           ]
+          },
+          {
+           "k": "ul",
+           "items": [
+            "Steeper slopes have bigger gradients.",
+            "Used for stairs, ramps, roofs, roads and ladders."
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "A ramp rises 1.5 m over a horizontal distance of 6 m. Find its gradient. (2 marks)",
+         "a": "1.5 ÷ 6 = 0.25."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t1q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 4 questions that follow.",
+     "questions": [
+      {
+       "topic": "Identify the gradient in real life situations",
+       "q": "Gradient is:",
+       "options": [
+        {
+         "text": "Rise ÷ run",
+         "correct": true
+        },
+        {
+         "text": "Run ÷ rise",
+         "correct": false
+        },
+        {
+         "text": "Rise + run",
+         "correct": false
+        },
+        {
+         "text": "Rise × run",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Identify the gradient in real life situations",
+       "q": "A ladder reaches 4 m up a wall with its foot 1 m out. Its gradient is:",
+       "options": [
+        {
+         "text": "4",
+         "correct": true
+        },
+        {
+         "text": "1/4",
+         "correct": false
+        },
+        {
+         "text": "3",
+         "correct": false
+        },
+        {
+         "text": "5",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Identify the gradient in real life situations",
+       "type": "tf",
+       "q": "A steeper slope has a bigger gradient.",
+       "answer": true
+      },
+      {
+       "topic": "Identify the gradient in real life situations",
+       "q": "A road sign says 10%. For every 100 m along, the road rises:",
+       "options": [
+        {
+         "text": "10 m",
+         "correct": true
+        },
+        {
+         "text": "1 m",
+         "correct": false
+        },
+        {
+         "text": "100 m",
+         "correct": false
+        },
+        {
+         "text": "1000 m",
+         "correct": false
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "title": "Determine the gradient of a line from two known points",
+   "outcome": "b",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Gradient from two points",
+       "beats": [
+        {
+         "say": "On a graph a line passes through A at 1, 2 and B at 3, 6. Going from A to B we move 2 across and 4 up. So the rise is 4 and the run is 2.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Two points",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            298,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ax",
+           "x": 130,
+           "y": 130,
+           "w": 410,
+           "h": 330,
+           "xmin": -2,
+           "xmax": 8,
+           "ymin": -1,
+           "ymax": 7,
+           "pts": [
+            {
+             "p": [
+              1,
+              2
+             ],
+             "c": "blue",
+             "t": "A"
+            },
+            {
+             "p": [
+              3,
+              6
+             ],
+             "c": "green",
+             "t": "B"
+            }
+           ],
+           "ls": [
+            {
+             "a": [
+              0,
+              0
+             ],
+             "b": [
+              3.5,
+              7
+             ],
+             "c": "white",
+             "t": ""
+            }
+           ],
+           "step": 1,
+           "grid": true
+          },
+          {
+           "o": "w",
+           "t": "A(1, 2)",
+           "x": 780,
+           "y": 200,
+           "s": 48,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "B(3, 6)",
+           "x": 780,
+           "y": 280,
+           "s": 48,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "rise = 4",
+           "x": 780,
+           "y": 380,
+           "s": 46,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "run = 2",
+           "x": 1000,
+           "y": 380,
+           "s": 46,
+           "c": "orange"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "We can do this without a graph. The gradient m is the change in y divided by the change in x: y two minus y one, over x two minus x one. For A and B that is 6 minus 2 over 3 minus 1, which is 2.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Formula",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            226,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "m = \\f{y₂ − y₁|x₂ − x₁}",
+           "x": 140,
+           "y": 280,
+           "s": 64,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "A(1, 2), B(3, 6)",
+           "x": 140,
+           "y": 440,
+           "s": 44,
+           "c": "grey"
+          },
+          {
+           "o": "w",
+           "t": "m = \\f{6 − 2|3 − 1}",
+           "x": 760,
+           "y": 250,
+           "s": 54,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "  = \\f{4|2}",
+           "x": 760,
+           "y": 335,
+           "s": 54,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "  = 2",
+           "x": 760,
+           "y": 420,
+           "s": 54,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "A line can slope down. For points 2, 5 and 4, 1 the change in y is 1 minus 5, which is negative 4, and the change in x is 2. The gradient is negative 2. A downhill line has a negative gradient.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Negative gradient",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            466,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ax",
+           "x": 130,
+           "y": 130,
+           "w": 410,
+           "h": 330,
+           "xmin": -2,
+           "xmax": 8,
+           "ymin": -1,
+           "ymax": 7,
+           "pts": [
+            {
+             "p": [
+              2,
+              5
+             ],
+             "c": "orange",
+             "t": "A"
+            },
+            {
+             "p": [
+              4,
+              1
+             ],
+             "c": "green",
+             "t": "B"
+            }
+           ],
+           "ls": [
+            {
+             "a": [
+              1.5,
+              6
+             ],
+             "b": [
+              4.5,
+              0
+             ],
+             "c": "blue",
+             "t": ""
+            }
+           ],
+           "step": 1,
+           "grid": true
+          },
+          {
+           "o": "w",
+           "t": "m = \\f{1 − 5|4 − 2}",
+           "x": 780,
+           "y": 250,
+           "s": 54,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "  = \\f{−4|2}",
+           "x": 780,
+           "y": 340,
+           "s": 54,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "  = −2",
+           "x": 780,
+           "y": 430,
+           "s": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "slopes down",
+           "x": 960,
+           "y": 440,
+           "s": 40,
+           "c": "orange",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Remember: an uphill line has a positive gradient, a downhill line has a negative gradient, and a flat horizontal line has a gradient of zero.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Signs of gradient",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            466,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "uphill: m > 0",
+           "x": 160,
+           "y": 260,
+           "s": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "downhill: m < 0",
+           "x": 160,
+           "y": 370,
+           "s": 54,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "flat: m = 0",
+           "x": 160,
+           "y": 480,
+           "s": 54,
+           "c": "orange"
+          },
+          {
+           "o": "ln",
+           "a": [
+            760,
+            330
+           ],
+           "b": [
+            1000,
+            200
+           ],
+           "c": "green",
+           "width": 6
+          },
+          {
+           "o": "ln",
+           "a": [
+            760,
+            220
+           ],
+           "b": [
+            1000,
+            350
+           ],
+           "c": "blue",
+           "width": 6
+          },
+          {
+           "o": "ln",
+           "a": [
+            760,
+            440
+           ],
+           "b": [
+            1000,
+            440
+           ],
+           "c": "orange",
+           "width": 6
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Gradient from two points",
+       "problems": [
+        {
+         "q": "Find the gradient of the line through (1, 2) and (3, 6).",
+         "a": [
+          "2"
+         ],
+         "hint": "m = (y₂ − y₁) ÷ (x₂ − x₁).",
+         "work": [
+          "(6 − 2) ÷ (3 − 1)",
+          "= 4 ÷ 2 = 2"
+         ]
+        },
+        {
+         "q": "Find the gradient through (2, 5) and (4, 1).",
+         "a": [
+          "-2"
+         ],
+         "hint": "Change in y is negative.",
+         "work": [
+          "(1 − 5) ÷ (4 − 2)",
+          "= −4 ÷ 2 = −2"
+         ]
+        },
+        {
+         "q": "Find the gradient through (0, 3) and (4, 3).",
+         "a": [
+          "0"
+         ],
+         "hint": "The line is horizontal.",
+         "work": [
+          "(3 − 3) ÷ 4 = 0"
+         ]
+        },
+        {
+         "q": "Find the gradient through (−1, −2) and (3, 6).",
+         "a": [
+          "2"
+         ],
+         "hint": "Be careful with signs.",
+         "work": [
+          "(6 − (−2)) ÷ (3 − (−1))",
+          "= 8 ÷ 4 = 2"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Determine the gradient of a line from two known points",
+       "outcome": "Determine the gradient of a line from two known points (KICD outcome b)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we find the gradient from two points?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "p",
+           "p": "<b>m = (y₂ − y₁) ÷ (x₂ − x₁)</b>"
+          },
+          {
+           "k": "table",
+           "cols": [
+            "Points",
+            "Working",
+            "m"
+           ],
+           "rows": [
+            [
+             "(1, 2), (3, 6)",
+             "(6−2) ÷ (3−1)",
+             "<b>2</b>"
+            ],
+            [
+             "(2, 5), (4, 1)",
+             "(1−5) ÷ (4−2)",
+             "<b>−2</b>"
+            ],
+            [
+             "(0, 3), (4, 3)",
+             "0 ÷ 4",
+             "<b>0</b>"
+            ]
+           ]
+          },
+          {
+           "k": "ul",
+           "items": [
+            "Uphill: positive gradient.",
+            "Downhill: negative gradient.",
+            "Horizontal: zero gradient."
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "Find the gradient of the line through (2, 3) and (6, 11). (2 marks)",
+         "a": "(11−3) ÷ (6−2) = 2."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t2q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
+     "questions": [
+      {
+       "topic": "Determine the gradient of a line from two known points",
+       "q": "The gradient through (1, 2) and (3, 6) is:",
+       "options": [
+        {
+         "text": "2",
+         "correct": true
+        },
+        {
+         "text": "4",
+         "correct": false
+        },
+        {
+         "text": "1/2",
+         "correct": false
+        },
+        {
+         "text": "8",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Determine the gradient of a line from two known points",
+       "q": "The gradient through (2, 5) and (4, 1) is:",
+       "options": [
+        {
+         "text": "−2",
+         "correct": true
+        },
+        {
+         "text": "2",
+         "correct": false
+        },
+        {
+         "text": "−4",
+         "correct": false
+        },
+        {
+         "text": "1/2",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Determine the gradient of a line from two known points",
+       "q": "A horizontal line has gradient:",
+       "options": [
+        {
+         "text": "0",
+         "correct": true
+        },
+        {
+         "text": "1",
+         "correct": false
+        },
+        {
+         "text": "Undefined",
+         "correct": false
+        },
+        {
+         "text": "−1",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Determine the gradient of a line from two known points",
+       "type": "tf",
+       "q": "A line sloping downward has a negative gradient.",
+       "answer": true
+      },
+      {
+       "topic": "Determine the gradient of a line from two known points",
+       "q": "The formula for gradient is:",
+       "options": [
+        {
+         "text": "(y₂ − y₁) ÷ (x₂ − x₁)",
+         "correct": true
+        },
+        {
+         "text": "(x₂ − x₁) ÷ (y₂ − y₁)",
+         "correct": false
+        },
+        {
+         "text": "y₁ + y₂",
+         "correct": false
+        },
+        {
+         "text": "x₁ × y₁",
+         "correct": false
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "title": "Determine the equation of a straight line given two points",
+   "outcome": "c",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Equation from two points",
+       "beats": [
+        {
+         "say": "To find the equation of a line through two points, first find the gradient. For 1, 3 and 3, 7 the gradient is 7 minus 3 over 3 minus 1, which is 4 over 2, which is 2.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Step 1: gradient",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            442,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "points (1, 3) and (3, 7)",
+           "x": 200,
+           "y": 230,
+           "s": 54,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "m = \\f{7 − 3|3 − 1} = \\f{4|2}",
+           "x": 200,
+           "y": 330,
+           "s": 54,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "m = 2",
+           "x": 200,
+           "y": 430,
+           "s": 54,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step two: use the formula y minus y one equals m times x minus x one, with one of the points. Use 1, 3. So y minus 3 equals 2 times x minus 1.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Step 2: the formula",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            514,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "y − y₁ = m(x − x₁)",
+           "x": 640,
+           "y": 250,
+           "s": 72,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "y − 3 = 2(x − 1)",
+           "x": 640,
+           "y": 400,
+           "s": 60,
+           "c": "blue",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step three: simplify. Multiply out the bracket: 2x minus 2. Add 3 to both sides. The equation is y equals 2x plus 1.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Step 3: simplify",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            442,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "y − 3 = 2(x − 1)",
+           "x": 300,
+           "y": 210,
+           "s": 56,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "y − 3 = 2x − 2",
+           "x": 300,
+           "y": 290,
+           "s": 56,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "y = 2x − 2 + 3",
+           "x": 300,
+           "y": 370,
+           "s": 56,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "y = 2x + 1",
+           "x": 300,
+           "y": 450,
+           "s": 56,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Always check with the other point. Put x equals 3 into the equation: 2 times 3 plus 1 is 7. That matches the point 3, 7. So the equation is correct.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Check",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            178,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "y = 2x + 1",
+           "x": 640,
+           "y": 240,
+           "s": 72,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "x = 3:  y = 2(3) + 1 = 7",
+           "x": 640,
+           "y": 360,
+           "s": 56,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "matches (3, 7)",
+           "x": 640,
+           "y": 450,
+           "s": 50,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Equation from two points",
+       "problems": [
+        {
+         "q": "Find the gradient of the line through (1, 3) and (3, 7).",
+         "a": [
+          "2"
+         ],
+         "hint": "Use (y₂ − y₁) ÷ (x₂ − x₁).",
+         "work": [
+          "4 ÷ 2 = 2"
+         ]
+        },
+        {
+         "q": "The line through (1, 3) and (3, 7) has gradient 2. What is its y-intercept c in y = 2x + c?",
+         "a": [
+          "1"
+         ],
+         "hint": "Put in x = 1, y = 3.",
+         "work": [
+          "3 = 2(1) + c",
+          "c = 1"
+         ]
+        },
+        {
+         "q": "Find c: the line through (2, −1) and (5, 5) is y = 2x + c.",
+         "a": [
+          "-5"
+         ],
+         "hint": "m = 6 ÷ 3 = 2; use (2, −1).",
+         "work": [
+          "−1 = 2(2) + c",
+          "c = −5"
+         ]
+        },
+        {
+         "q": "Find the gradient of the line through (0, 4) and (2, 10).",
+         "a": [
+          "3"
+         ],
+         "hint": "(10 − 4) ÷ (2 − 0).",
+         "work": [
+          "6 ÷ 2 = 3"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Determine the equation of a straight line given two points",
+       "outcome": "Determine the equation of a straight line given two points (KICD outcome c)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we find the equation of a line through two points?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "dia",
+           "cap": "Equation from two points",
+           "d": {
+            "type": "flow",
+            "steps": [
+             "Find the gradient m from the two points",
+             "Use y − y₁ = m(x − x₁) with one point",
+             "Simplify to y = mx + c",
+             "Check with the other point"
+            ],
+            "col": "b"
+           }
+          },
+          {
+           "k": "table",
+           "cols": [
+            "Points",
+            "m",
+            "Equation"
+           ],
+           "rows": [
+            [
+             "(1, 3), (3, 7)",
+             "2",
+             "<b>y = 2x + 1</b>"
+            ],
+            [
+             "(2, −1), (5, 5)",
+             "2",
+             "<b>y = 2x − 5</b>"
+            ]
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "Find the equation of the line through (1, 2) and (3, 8). (3 marks)",
+         "a": "m = 3; y − 2 = 3(x − 1); y = 3x − 1."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t3q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 4 questions that follow.",
+     "questions": [
+      {
+       "topic": "Determine the equation of a straight line given two points",
+       "q": "The line through (1, 3) and (3, 7) has equation:",
+       "options": [
+        {
+         "text": "y = 2x + 1",
+         "correct": true
+        },
+        {
+         "text": "y = 2x + 3",
+         "correct": false
+        },
+        {
+         "text": "y = x + 2",
+         "correct": false
+        },
+        {
+         "text": "y = 3x",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Determine the equation of a straight line given two points",
+       "q": "The first step in finding an equation from two points is to find the:",
+       "options": [
+        {
+         "text": "Gradient",
+         "correct": true
+        },
+        {
+         "text": "Area",
+         "correct": false
+        },
+        {
+         "text": "Intercept only",
+         "correct": false
+        },
+        {
+         "text": "Perimeter",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Determine the equation of a straight line given two points",
+       "type": "tf",
+       "q": "We can check an equation with the second point.",
+       "answer": true
+      },
+      {
+       "topic": "Determine the equation of a straight line given two points",
+       "q": "The line through (0, 4) and (2, 10) has gradient:",
+       "options": [
+        {
+         "text": "3",
+         "correct": true
+        },
+        {
+         "text": "2",
+         "correct": false
+        },
+        {
+         "text": "6",
+         "correct": false
+        },
+        {
+         "text": "1/3",
+         "correct": false
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "title": "Determine the equation of a straight line from a known point and a gradient",
+   "outcome": "d",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Equation from a point and gradient",
+       "beats": [
+        {
+         "say": "If we know a point and the gradient, we go straight to the formula. A line has gradient 3 and passes through 2, 5. Put x one equals 2, y one equals 5 and m equals 3.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Point and gradient",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            490,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "y − y₁ = m(x − x₁)",
+           "x": 640,
+           "y": 230,
+           "s": 64,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "m = 3,  (2, 5)",
+           "x": 640,
+           "y": 350,
+           "s": 54,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "y − 5 = 3(x − 2)",
+           "x": 640,
+           "y": 445,
+           "s": 54,
+           "c": "blue",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Simplify: multiply the bracket to get 3x minus 6, then add 5. The equation is y equals 3x minus 1.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Simplify",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            250,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "y − 5 = 3(x − 2)",
+           "x": 300,
+           "y": 240,
+           "s": 58,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "y − 5 = 3x − 6",
+           "x": 300,
+           "y": 335,
+           "s": 58,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "y = 3x − 1",
+           "x": 300,
+           "y": 430,
+           "s": 58,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Another example. Gradient negative 2 through negative 1, 4. Be careful with the signs: x minus negative 1 is x plus 1. The equation is y equals negative 2x plus 2.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "A negative gradient",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            514,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "m = −2,  (−1, 4)",
+           "x": 220,
+           "y": 210,
+           "s": 54,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "y − 4 = −2(x + 1)",
+           "x": 220,
+           "y": 290,
+           "s": 54,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "y − 4 = −2x − 2",
+           "x": 220,
+           "y": 370,
+           "s": 54,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "y = −2x + 2",
+           "x": 220,
+           "y": 450,
+           "s": 54,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Point and gradient",
+       "problems": [
+        {
+         "q": "A line with gradient 3 passes through (2, 5). Find c in y = 3x + c.",
+         "a": [
+          "-1"
+         ],
+         "hint": "Put x = 2, y = 5.",
+         "work": [
+          "5 = 3(2) + c",
+          "c = −1"
+         ]
+        },
+        {
+         "q": "A line with gradient −2 passes through (−1, 4). Find c in y = −2x + c.",
+         "a": [
+          "2"
+         ],
+         "hint": "4 = −2(−1) + c.",
+         "work": [
+          "4 = 2 + c",
+          "c = 2"
+         ]
+        },
+        {
+         "q": "A line with gradient 1/2 passes through (4, 3). Find c.",
+         "a": [
+          "1"
+         ],
+         "hint": "3 = (1/2)(4) + c.",
+         "work": [
+          "3 = 2 + c",
+          "c = 1"
+         ]
+        },
+        {
+         "q": "A line with gradient 5 passes through the origin (0, 0). Find c.",
+         "a": [
+          "0"
+         ],
+         "hint": "Put x = 0, y = 0.",
+         "work": [
+          "0 = 0 + c",
+          "c = 0"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Determine the equation of a straight line from a known point and a gradient",
+       "outcome": "Determine the equation of a straight line from a known point and a gradient (KICD outcome d)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we find the equation from a point and a gradient?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "p",
+           "p": "Use <b>y − y₁ = m(x − x₁)</b> and simplify."
+          },
+          {
+           "k": "table",
+           "cols": [
+            "Gradient and point",
+            "Working",
+            "Equation"
+           ],
+           "rows": [
+            [
+             "3, (2, 5)",
+             "y − 5 = 3(x − 2)",
+             "<b>y = 3x − 1</b>"
+            ],
+            [
+             "−2, (−1, 4)",
+             "y − 4 = −2(x + 1)",
+             "<b>y = −2x + 2</b>"
+            ]
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "Find the equation of the line with gradient 4 through (1, 6). (2 marks)",
+         "a": "y − 6 = 4(x − 1); y = 4x + 2."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t4q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "questions": [
+      {
+       "topic": "Determine the equation of a straight line from a known point and a gradient",
+       "q": "A line with gradient 3 through (2, 5) has equation:",
+       "options": [
+        {
+         "text": "y = 3x − 1",
+         "correct": true
+        },
+        {
+         "text": "y = 3x + 5",
+         "correct": false
+        },
+        {
+         "text": "y = 3x + 1",
+         "correct": false
+        },
+        {
+         "text": "y = 2x + 3",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Determine the equation of a straight line from a known point and a gradient",
+       "q": "The point-gradient formula is:",
+       "options": [
+        {
+         "text": "y − y₁ = m(x − x₁)",
+         "correct": true
+        },
+        {
+         "text": "y = mx",
+         "correct": false
+        },
+        {
+         "text": "y = x + m",
+         "correct": false
+        },
+        {
+         "text": "m = x − y",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Determine the equation of a straight line from a known point and a gradient",
+       "q": "A line with gradient −2 through (−1, 4) has y-intercept:",
+       "options": [
+        {
+         "text": "2",
+         "correct": true
+        },
+        {
+         "text": "4",
+         "correct": false
+        },
+        {
+         "text": "−2",
+         "correct": false
+        },
+        {
+         "text": "6",
+         "correct": false
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "title": "Express the equation of a straight line in the form y = mx + c",
+   "outcome": "e",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "The form y = mx + c",
+       "beats": [
+        {
+         "say": "Every straight line can be written as y equals m x plus c. The letter m is the gradient, and c is where the line crosses the y axis. Here m is 2 and c is 3.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "y = mx + c",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            298,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "y = mx + c",
+           "x": 640,
+           "y": 240,
+           "s": 96,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "m = gradient",
+           "x": 360,
+           "y": 400,
+           "s": 48,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "c = y-intercept",
+           "x": 900,
+           "y": 400,
+           "s": 48,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "y = 2x + 3: m = 2, c = 3",
+           "x": 640,
+           "y": 480,
+           "s": 40,
+           "c": "grey",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "To write an equation in this form, make y the subject. Take 2y equals 4x plus 6. Divide every term by 2: y equals 2x plus 3.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Make y the subject",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            490,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "2y = 4x + 6",
+           "x": 250,
+           "y": 230,
+           "s": 56,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "y = \\f{4x|2} + \\f{6|2}",
+           "x": 250,
+           "y": 330,
+           "s": 56,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "y = 2x + 3",
+           "x": 250,
+           "y": 430,
+           "s": 56,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Another: 3x plus y equals 7. Subtract 3x from both sides to get y equals negative 3x plus 7. So the gradient is negative 3 and c is 7.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Rearranging",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            322,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "3x + y = 7",
+           "x": 250,
+           "y": 230,
+           "s": 56,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "y = −3x + 7",
+           "x": 250,
+           "y": 330,
+           "s": 56,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "m = −3,  c = 7",
+           "x": 250,
+           "y": 430,
+           "s": 56,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "A harder one: 4x minus 2y equals 8. Subtract 4x: negative 2y equals negative 4x plus 8. Divide by negative 2: y equals 2x minus 4.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Harder",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            202,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "4x − 2y = 8",
+           "x": 250,
+           "y": 230,
+           "s": 56,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "−2y = −4x + 8",
+           "x": 250,
+           "y": 330,
+           "s": 56,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "y = 2x − 4",
+           "x": 250,
+           "y": 430,
+           "s": 56,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "The form y = mx + c",
+       "problems": [
+        {
+         "q": "Write 2y = 4x + 6 as y = mx + c. What is c?",
+         "a": [
+          "3"
+         ],
+         "hint": "Divide everything by 2.",
+         "work": [
+          "y = 2x + 3",
+          "c = 3"
+         ]
+        },
+        {
+         "q": "Write 3x + y = 7 as y = mx + c. What is m?",
+         "a": [
+          "-3"
+         ],
+         "hint": "y = −3x + 7.",
+         "work": [
+          "m = −3"
+         ]
+        },
+        {
+         "q": "Write 4x − 2y = 8 as y = mx + c. What is c?",
+         "a": [
+          "-4"
+         ],
+         "hint": "−2y = −4x + 8, divide by −2.",
+         "work": [
+          "y = 2x − 4",
+          "c = −4"
+         ]
+        },
+        {
+         "q": "What is the gradient of y = 5x − 2?",
+         "a": [
+          "5"
+         ],
+         "hint": "The number in front of x.",
+         "work": [
+          "m = 5"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Express the equation of a straight line in the form y = mx + c",
+       "outcome": "Express the equation of a straight line in the form y = mx + c (KICD outcome e)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we express a line in the form y = mx + c?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "p",
+           "p": "Make <b>y the subject</b>: the number multiplying x is the gradient <b>m</b> and the constant is the y-intercept <b>c</b>."
+          },
+          {
+           "k": "table",
+           "cols": [
+            "Equation",
+            "In y = mx + c",
+            "m",
+            "c"
+           ],
+           "rows": [
+            [
+             "2y = 4x + 6",
+             "y = 2x + 3",
+             "2",
+             "3"
+            ],
+            [
+             "3x + y = 7",
+             "y = −3x + 7",
+             "−3",
+             "7"
+            ],
+            [
+             "4x − 2y = 8",
+             "y = 2x − 4",
+             "2",
+             "−4"
+            ]
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "Write 6x − 3y = 12 in the form y = mx + c. (2 marks)",
+         "a": "−3y = −6x + 12; y = 2x − 4."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t5q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 4 questions that follow.",
+     "questions": [
+      {
+       "topic": "Express the equation of a straight line in the form y = mx + c",
+       "q": "2y = 4x + 6 in the form y = mx + c is:",
+       "options": [
+        {
+         "text": "y = 2x + 3",
+         "correct": true
+        },
+        {
+         "text": "y = 4x + 3",
+         "correct": false
+        },
+        {
+         "text": "y = x + 3",
+         "correct": false
+        },
+        {
+         "text": "y = 2x + 6",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Express the equation of a straight line in the form y = mx + c",
+       "q": "In y = 5x − 2 the gradient is:",
+       "options": [
+        {
+         "text": "5",
+         "correct": true
+        },
+        {
+         "text": "−2",
+         "correct": false
+        },
+        {
+         "text": "2",
+         "correct": false
+        },
+        {
+         "text": "7",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Express the equation of a straight line in the form y = mx + c",
+       "q": "In y = mx + c, c is the:",
+       "options": [
+        {
+         "text": "y-intercept",
+         "correct": true
+        },
+        {
+         "text": "Gradient",
+         "correct": false
+        },
+        {
+         "text": "x-intercept",
+         "correct": false
+        },
+        {
+         "text": "Area",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Express the equation of a straight line in the form y = mx + c",
+       "type": "tf",
+       "q": "3x + y = 7 gives y = −3x + 7.",
+       "answer": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "title": "Interpret the equation y = mx + c in different situations",
+   "outcome": "f",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Interpreting y = mx + c",
+       "beats": [
+        {
+         "say": "A taxi charges 100 shillings to start and 50 shillings for every kilometre. The cost y for x kilometres is y equals 50x plus 100. The gradient 50 is the cost per kilometre, and c, 100, is the fixed charge.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "A taxi fare",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            322,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "y = 50x + 100",
+           "x": 640,
+           "y": 230,
+           "s": 76,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "50 = cost per km (gradient)",
+           "x": 640,
+           "y": 340,
+           "s": 48,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "100 = starting charge (c)",
+           "x": 640,
+           "y": 420,
+           "s": 48,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Make a table. At 0 kilometres the cost is 100. At 2 kilometres it is 200. At 4 kilometres 300. The points lie on a straight line that starts at 100 on the y axis.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Table of values",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            418,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            140,
+            200
+           ],
+           "b": [
+            1270,
+            200
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            140,
+            290
+           ],
+           "b": [
+            1270,
+            290
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            140,
+            380
+           ],
+           "b": [
+            1270,
+            380
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            140,
+            200
+           ],
+           "b": [
+            140,
+            380
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            470,
+            200
+           ],
+           "b": [
+            470,
+            380
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            670,
+            200
+           ],
+           "b": [
+            670,
+            380
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            870,
+            200
+           ],
+           "b": [
+            870,
+            380
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            1070,
+            200
+           ],
+           "b": [
+            1070,
+            380
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            1270,
+            200
+           ],
+           "b": [
+            1270,
+            380
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "w",
+           "t": "x (km)",
+           "x": 305.0,
+           "y": 261.2,
+           "s": 40,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "0",
+           "x": 570.0,
+           "y": 261.2,
+           "s": 40,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "2",
+           "x": 770.0,
+           "y": 261.2,
+           "s": 40,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "4",
+           "x": 970.0,
+           "y": 261.2,
+           "s": 40,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "6",
+           "x": 1170.0,
+           "y": 261.2,
+           "s": 40,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "y = 50x + 100",
+           "x": 305.0,
+           "y": 351.2,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "100",
+           "x": 570.0,
+           "y": 351.2,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "200",
+           "x": 770.0,
+           "y": 351.2,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "300",
+           "x": 970.0,
+           "y": 351.2,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "400",
+           "x": 1170.0,
+           "y": 351.2,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "each 2 km adds KES 100",
+           "x": 640,
+           "y": 430,
+           "s": 44,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Lines with the same gradient are parallel. y equals 2x plus 1 and y equals 2x minus 3 both have gradient 2, so they never meet. Lines at right angles have gradients that multiply to negative 1.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Parallel lines",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            394,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "y = 2x + 1",
+           "x": 160,
+           "y": 250,
+           "s": 54,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "y = 2x − 3",
+           "x": 160,
+           "y": 340,
+           "s": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "same gradient: parallel",
+           "x": 160,
+           "y": 440,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            820,
+            400
+           ],
+           "b": [
+            1020,
+            200
+           ],
+           "c": "blue",
+           "width": 6
+          },
+          {
+           "o": "ln",
+           "a": [
+            880,
+            450
+           ],
+           "b": [
+            1080,
+            250
+           ],
+           "c": "green",
+           "width": 6
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Interpreting y = mx + c",
+       "problems": [
+        {
+         "q": "A taxi charges y = 50x + 100 (x km). What is the cost for 6 km?",
+         "a": [
+          "400"
+         ],
+         "hint": "Put x = 6.",
+         "work": [
+          "50(6) + 100",
+          "= 400"
+         ],
+         "unit": "KES"
+        },
+        {
+         "q": "In y = 50x + 100, what does the number 100 mean? Type the amount in shillings.",
+         "a": [
+          "100"
+         ],
+         "hint": "It is the starting charge.",
+         "work": [
+          "when x = 0, y = 100"
+         ],
+         "unit": "KES"
+        },
+        {
+         "q": "A line is parallel to y = 2x + 1. What is its gradient?",
+         "a": [
+          "2"
+         ],
+         "hint": "Parallel lines have equal gradients.",
+         "work": [
+          "m = 2"
+         ]
+        },
+        {
+         "q": "What is the gradient of a line perpendicular to a line with gradient 2? (decimal)",
+         "a": [
+          "-0.5"
+         ],
+         "hint": "The product of the gradients is −1.",
+         "work": [
+          "2 × m = −1",
+          "m = −0.5"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Interpret the equation y = mx + c in different situations",
+       "outcome": "Interpret the equation y = mx + c in different situations (KICD outcome f)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we interpret y = mx + c?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "<b>m</b> is the rate of change (gradient): in y = 50x + 100, KES 50 for each kilometre.",
+            "<b>c</b> is the value when x = 0: the fixed charge, KES 100.",
+            "Parallel lines have the <b>same m</b>; perpendicular lines have gradients that multiply to −1."
+           ]
+          },
+          {
+           "k": "dia",
+           "cap": "y = 50x + 100 as a straight line",
+           "d": {
+            "type": "graph",
+            "xmin": 0,
+            "xmax": 6,
+            "ymin": 0,
+            "ymax": 400,
+            "step": 1,
+            "h": 260,
+            "lines": [
+             {
+              "a": [
+               0,
+               100
+              ],
+              "b": [
+               6,
+               400
+              ],
+              "c": "b",
+              "t": "y = 50x + 100"
+             }
+            ]
+           }
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "A line has equation y = 3x + 5. State its gradient and its y-intercept. (2 marks)",
+         "a": "Gradient 3; y-intercept 5."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t6q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 4 questions that follow.",
+     "questions": [
+      {
+       "topic": "Interpret the equation y = mx + c in different situations",
+       "q": "In y = 50x + 100, the number 50 is the:",
+       "options": [
+        {
+         "text": "Cost per kilometre",
+         "correct": true
+        },
+        {
+         "text": "Starting charge",
+         "correct": false
+        },
+        {
+         "text": "Total cost",
+         "correct": false
+        },
+        {
+         "text": "Number of kilometres",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Interpret the equation y = mx + c in different situations",
+       "q": "Lines with the same gradient are:",
+       "options": [
+        {
+         "text": "Parallel",
+         "correct": true
+        },
+        {
+         "text": "Perpendicular",
+         "correct": false
+        },
+        {
+         "text": "Equal",
+         "correct": false
+        },
+        {
+         "text": "Curved",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Interpret the equation y = mx + c in different situations",
+       "q": "y = 50x + 100 gives the cost for 6 km as:",
+       "options": [
+        {
+         "text": "400",
+         "correct": true
+        },
+        {
+         "text": "300",
+         "correct": false
+        },
+        {
+         "text": "350",
+         "correct": false
+        },
+        {
+         "text": "600",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Interpret the equation y = mx + c in different situations",
+       "type": "tf",
+       "q": "Parallel lines never meet.",
+       "answer": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "title": "Determine the x and y intercepts of a straight line",
+   "outcome": "g",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Intercepts",
+       "beats": [
+        {
+         "say": "The y-intercept is where the line crosses the y axis, where x is zero. The x-intercept is where it crosses the x axis, where y is zero. For y equals 2x minus 6, put x equals 0 to find y.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Intercepts",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            298,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "x = 0  gives the y-intercept",
+           "x": 160,
+           "y": 270,
+           "s": 50,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "y = 0  gives the x-intercept",
+           "x": 160,
+           "y": 370,
+           "s": 50,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "y = 2x − 6",
+           "x": 760,
+           "y": 470,
+           "s": 50,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Put x equals 0: y equals 2 times 0 minus 6, which is negative 6. The y-intercept is negative 6. Put y equals 0: 0 equals 2x minus 6, so 2x equals 6 and x equals 3. The x-intercept is 3.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "y = 2x − 6",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            298,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "x = 0:  y = −6",
+           "x": 150,
+           "y": 250,
+           "s": 56,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "y = 0:  2x = 6,  x = 3",
+           "x": 150,
+           "y": 360,
+           "s": 56,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "(0, −6)",
+           "x": 760,
+           "y": 250,
+           "s": 50,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "(3, 0)",
+           "x": 760,
+           "y": 360,
+           "s": 50,
+           "c": "blue"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Another line: 3x plus 2y equals 12. With x equals 0, 2y equals 12, so y is 6. With y equals 0, 3x equals 12, so x is 4. The line crosses the axes at 0, 6 and 4, 0.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "3x + 2y = 12",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            346,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "x = 0:  2y = 12,  y = 6",
+           "x": 150,
+           "y": 250,
+           "s": 56,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "y = 0:  3x = 12,  x = 4",
+           "x": 150,
+           "y": 360,
+           "s": 56,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "(0, 6)",
+           "x": 860,
+           "y": 250,
+           "s": 50,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "(4, 0)",
+           "x": 860,
+           "y": 360,
+           "s": 50,
+           "c": "blue"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Intercepts",
+       "problems": [
+        {
+         "q": "Find the y-intercept of y = 2x − 6.",
+         "a": [
+          "-6"
+         ],
+         "hint": "Put x = 0.",
+         "work": [
+          "y = −6"
+         ]
+        },
+        {
+         "q": "Find the x-intercept of y = 2x − 6.",
+         "a": [
+          "3"
+         ],
+         "hint": "Put y = 0: 2x = 6.",
+         "work": [
+          "x = 3"
+         ]
+        },
+        {
+         "q": "Find the x-intercept of 3x + 2y = 12.",
+         "a": [
+          "4"
+         ],
+         "hint": "Put y = 0.",
+         "work": [
+          "3x = 12",
+          "x = 4"
+         ]
+        },
+        {
+         "q": "Find the y-intercept of 3x + 2y = 12.",
+         "a": [
+          "6"
+         ],
+         "hint": "Put x = 0.",
+         "work": [
+          "2y = 12",
+          "y = 6"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Determine the x and y intercepts of a straight line",
+       "outcome": "Determine the x and y intercepts of a straight line (KICD outcome g)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we find the intercepts of a line?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "table",
+           "cols": [
+            "Intercept",
+            "Put",
+            "For y = 2x − 6"
+           ],
+           "rows": [
+            [
+             "<b>y-intercept</b>",
+             "x = 0",
+             "y = −6"
+            ],
+            [
+             "<b>x-intercept</b>",
+             "y = 0",
+             "x = 3"
+            ]
+           ]
+          },
+          {
+           "k": "box",
+           "p": "For 3x + 2y = 12 the intercepts are (4, 0) and (0, 6).",
+           "h": "Remember"
+          },
+          {
+           "k": "dia",
+           "cap": "y = 2x − 6 crosses the axes at (3, 0) and (0, −6)",
+           "d": {
+            "type": "graph",
+            "xmin": -2,
+            "xmax": 6,
+            "ymin": -7,
+            "ymax": 3,
+            "step": 1,
+            "h": 280,
+            "lines": [
+             {
+              "a": [
+               -0.5,
+               -7
+              ],
+              "b": [
+               4.5,
+               3
+              ],
+              "c": "b",
+              "t": ""
+             }
+            ],
+            "pts": [
+             {
+              "p": [
+               3,
+               0
+              ],
+              "c": "g",
+              "t": "(3, 0)"
+             },
+             {
+              "p": [
+               0,
+               -6
+              ],
+              "c": "o",
+              "t": "(0, −6)"
+             }
+            ]
+           }
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "Find the x and y intercepts of 2x + 5y = 10. (2 marks)",
+         "a": "x-intercept 5; y-intercept 2."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t7q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 4 questions that follow.",
+     "questions": [
+      {
+       "topic": "Determine the x and y intercepts of a straight line",
+       "q": "To find the y-intercept we put:",
+       "options": [
+        {
+         "text": "x = 0",
+         "correct": true
+        },
+        {
+         "text": "y = 0",
+         "correct": false
+        },
+        {
+         "text": "x = y",
+         "correct": false
+        },
+        {
+         "text": "m = 0",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Determine the x and y intercepts of a straight line",
+       "q": "The x-intercept of y = 2x − 6 is:",
+       "options": [
+        {
+         "text": "3",
+         "correct": true
+        },
+        {
+         "text": "−6",
+         "correct": false
+        },
+        {
+         "text": "6",
+         "correct": false
+        },
+        {
+         "text": "−3",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Determine the x and y intercepts of a straight line",
+       "q": "The y-intercept of 3x + 2y = 12 is:",
+       "options": [
+        {
+         "text": "6",
+         "correct": true
+        },
+        {
+         "text": "4",
+         "correct": false
+        },
+        {
+         "text": "12",
+         "correct": false
+        },
+        {
+         "text": "3",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Determine the x and y intercepts of a straight line",
+       "type": "tf",
+       "q": "The x-intercept is where the line crosses the x axis.",
+       "answer": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "title": "Recognise the use of equations of straight lines in real life",
+   "outcome": "h",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Straight lines in real life",
+       "beats": [
+        {
+         "say": "Straight-line equations describe many real situations. A water tank already has 50 litres and a tap adds 20 litres each minute, so the volume is y equals 20x plus 50. After 6 minutes: 170 litres.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Filling a tank",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            394,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "y = 20x + 50",
+           "x": 640,
+           "y": 230,
+           "s": 72,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "x = 6:  y = 20(6) + 50",
+           "x": 640,
+           "y": 350,
+           "s": 54,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "y = 170 litres",
+           "x": 640,
+           "y": 440,
+           "s": 54,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Where do we use gradient? To design safe ramps and roofs, to describe the speed of change like the rate a tank fills, to compare prices and to predict values from a line on a graph.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Using gradient",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            394,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "ramps and roofs",
+           "x": 300,
+           "y": 220,
+           "s": 56,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "rates of change",
+           "x": 300,
+           "y": 305,
+           "s": 56,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "comparing prices",
+           "x": 300,
+           "y": 390,
+           "s": 56,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "predicting values",
+           "x": 300,
+           "y": 475,
+           "s": 56,
+           "c": "pink"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Lines in real life",
+       "problems": [
+        {
+         "q": "A tank has 50 litres and fills at 20 litres per minute: y = 20x + 50. How many litres after 6 minutes?",
+         "a": [
+          "170"
+         ],
+         "hint": "Put x = 6.",
+         "work": [
+          "20(6) + 50",
+          "= 170"
+         ],
+         "unit": "litres"
+        },
+        {
+         "q": "Using y = 20x + 50, after how many minutes are there 250 litres?",
+         "a": [
+          "10"
+         ],
+         "hint": "Solve 20x + 50 = 250.",
+         "work": [
+          "20x = 200",
+          "x = 10"
+         ],
+         "unit": "minutes"
+        },
+        {
+         "q": "A phone plan costs y = 5x + 100 (x GB). What is the cost for 4 GB?",
+         "a": [
+          "120"
+         ],
+         "hint": "Put x = 4.",
+         "work": [
+          "5(4) + 100 = 120"
+         ],
+         "unit": "KES"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Recognise the use of equations of straight lines in real life",
+       "outcome": "Recognise the use of equations of straight lines in real life (KICD outcome h)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we use equations of straight lines in real life?",
+         "kiq": true,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "<b>Tanks</b>: volume = rate × time + starting amount, y = 20x + 50.",
+            "<b>Costs</b>: fare = rate × distance + fixed charge.",
+            "<b>Ramps and roofs</b>: gradient decides how steep they are.",
+            "Predict values by reading from the line or putting a value in the equation."
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "A tank has 30 litres and fills at 10 litres per minute. Write the equation and find the volume after 5 minutes. (3 marks)",
+         "a": "y = 10x + 30; at x = 5, y = 80 litres."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t8q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "questions": [
+      {
+       "topic": "Recognise the use of equations of straight lines in real life",
+       "q": "A tank has 50 litres and fills at 20 litres a minute: y = 20x + 50. After 6 minutes:",
+       "options": [
+        {
+         "text": "170 litres",
+         "correct": true
+        },
+        {
+         "text": "120 litres",
+         "correct": false
+        },
+        {
+         "text": "70 litres",
+         "correct": false
+        },
+        {
+         "text": "250 litres",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Recognise the use of equations of straight lines in real life",
+       "type": "tf",
+       "q": "Straight-line graphs can predict values.",
+       "answer": true
+      },
+      {
+       "topic": "Recognise the use of equations of straight lines in real life",
+       "q": "In a taxi fare line the gradient shows the:",
+       "options": [
+        {
+         "text": "Rate per km",
+         "correct": true
+        },
+        {
+         "text": "Fixed charge",
+         "correct": false
+        },
+        {
+         "text": "Number of passengers",
+         "correct": false
+        },
+        {
+         "text": "Driver’s name",
+         "correct": false
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "game": {
+  "rounds": [
+   {
+    "clue": "How steep a line is",
+    "answer": "gradient"
+   },
+   {
+    "clue": "The point where a line crosses the y axis",
+    "answer": "intercept"
+   },
+   {
+    "clue": "Lines with the same gradient",
+    "answer": "parallel"
+   },
+   {
+    "clue": "The vertical change between two points",
+    "answer": "rise"
+   }
+  ]
+ },
+ "assessment": {
+  "intro": "Answer all the questions. You will see your results at the end.",
+  "questions": [
+   {
+    "topic": "Identify the gradient in real life situations",
+    "q": "Gradient is:",
+    "options": [
+     {
+      "text": "Rise ÷ run",
+      "correct": true
+     },
+     {
+      "text": "Run ÷ rise",
+      "correct": false
+     },
+     {
+      "text": "Rise + run",
+      "correct": false
+     },
+     {
+      "text": "Rise × run",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Identify the gradient in real life situations",
+    "q": "A ladder reaches 4 m up a wall with its foot 1 m out. Its gradient is:",
+    "options": [
+     {
+      "text": "4",
+      "correct": true
+     },
+     {
+      "text": "1/4",
+      "correct": false
+     },
+     {
+      "text": "3",
+      "correct": false
+     },
+     {
+      "text": "5",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Identify the gradient in real life situations",
+    "q": "A road sign says 10%. For every 100 m along, the road rises:",
+    "options": [
+     {
+      "text": "10 m",
+      "correct": true
+     },
+     {
+      "text": "1 m",
+      "correct": false
+     },
+     {
+      "text": "100 m",
+      "correct": false
+     },
+     {
+      "text": "1000 m",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Determine the gradient of a line from two known points",
+    "q": "The gradient through (1, 2) and (3, 6) is:",
+    "options": [
+     {
+      "text": "2",
+      "correct": true
+     },
+     {
+      "text": "4",
+      "correct": false
+     },
+     {
+      "text": "1/2",
+      "correct": false
+     },
+     {
+      "text": "8",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Determine the gradient of a line from two known points",
+    "q": "The gradient through (2, 5) and (4, 1) is:",
+    "options": [
+     {
+      "text": "−2",
+      "correct": true
+     },
+     {
+      "text": "2",
+      "correct": false
+     },
+     {
+      "text": "−4",
+      "correct": false
+     },
+     {
+      "text": "1/2",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Determine the gradient of a line from two known points",
+    "q": "A horizontal line has gradient:",
+    "options": [
+     {
+      "text": "0",
+      "correct": true
+     },
+     {
+      "text": "1",
+      "correct": false
+     },
+     {
+      "text": "Undefined",
+      "correct": false
+     },
+     {
+      "text": "−1",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Determine the equation of a straight line given two points",
+    "q": "The line through (1, 3) and (3, 7) has equation:",
+    "options": [
+     {
+      "text": "y = 2x + 1",
+      "correct": true
+     },
+     {
+      "text": "y = 2x + 3",
+      "correct": false
+     },
+     {
+      "text": "y = x + 2",
+      "correct": false
+     },
+     {
+      "text": "y = 3x",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Determine the equation of a straight line given two points",
+    "q": "The first step in finding an equation from two points is to find the:",
+    "options": [
+     {
+      "text": "Gradient",
+      "correct": true
+     },
+     {
+      "text": "Area",
+      "correct": false
+     },
+     {
+      "text": "Intercept only",
+      "correct": false
+     },
+     {
+      "text": "Perimeter",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Determine the equation of a straight line given two points",
+    "q": "The line through (0, 4) and (2, 10) has gradient:",
+    "options": [
+     {
+      "text": "3",
+      "correct": true
+     },
+     {
+      "text": "2",
+      "correct": false
+     },
+     {
+      "text": "6",
+      "correct": false
+     },
+     {
+      "text": "1/3",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Determine the equation of a straight line from a known point and a gradient",
+    "q": "A line with gradient 3 through (2, 5) has equation:",
+    "options": [
+     {
+      "text": "y = 3x − 1",
+      "correct": true
+     },
+     {
+      "text": "y = 3x + 5",
+      "correct": false
+     },
+     {
+      "text": "y = 3x + 1",
+      "correct": false
+     },
+     {
+      "text": "y = 2x + 3",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Determine the equation of a straight line from a known point and a gradient",
+    "q": "The point-gradient formula is:",
+    "options": [
+     {
+      "text": "y − y₁ = m(x − x₁)",
+      "correct": true
+     },
+     {
+      "text": "y = mx",
+      "correct": false
+     },
+     {
+      "text": "y = x + m",
+      "correct": false
+     },
+     {
+      "text": "m = x − y",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Determine the equation of a straight line from a known point and a gradient",
+    "q": "A line with gradient −2 through (−1, 4) has y-intercept:",
+    "options": [
+     {
+      "text": "2",
+      "correct": true
+     },
+     {
+      "text": "4",
+      "correct": false
+     },
+     {
+      "text": "−2",
+      "correct": false
+     },
+     {
+      "text": "6",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Express the equation of a straight line in the form y = mx + c",
+    "q": "2y = 4x + 6 in the form y = mx + c is:",
+    "options": [
+     {
+      "text": "y = 2x + 3",
+      "correct": true
+     },
+     {
+      "text": "y = 4x + 3",
+      "correct": false
+     },
+     {
+      "text": "y = x + 3",
+      "correct": false
+     },
+     {
+      "text": "y = 2x + 6",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Express the equation of a straight line in the form y = mx + c",
+    "q": "In y = 5x − 2 the gradient is:",
+    "options": [
+     {
+      "text": "5",
+      "correct": true
+     },
+     {
+      "text": "−2",
+      "correct": false
+     },
+     {
+      "text": "2",
+      "correct": false
+     },
+     {
+      "text": "7",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Express the equation of a straight line in the form y = mx + c",
+    "q": "In y = mx + c, c is the:",
+    "options": [
+     {
+      "text": "y-intercept",
+      "correct": true
+     },
+     {
+      "text": "Gradient",
+      "correct": false
+     },
+     {
+      "text": "x-intercept",
+      "correct": false
+     },
+     {
+      "text": "Area",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Interpret the equation y = mx + c in different situations",
+    "q": "In y = 50x + 100, the number 50 is the:",
+    "options": [
+     {
+      "text": "Cost per kilometre",
+      "correct": true
+     },
+     {
+      "text": "Starting charge",
+      "correct": false
+     },
+     {
+      "text": "Total cost",
+      "correct": false
+     },
+     {
+      "text": "Number of kilometres",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Interpret the equation y = mx + c in different situations",
+    "q": "Lines with the same gradient are:",
+    "options": [
+     {
+      "text": "Parallel",
+      "correct": true
+     },
+     {
+      "text": "Perpendicular",
+      "correct": false
+     },
+     {
+      "text": "Equal",
+      "correct": false
+     },
+     {
+      "text": "Curved",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Interpret the equation y = mx + c in different situations",
+    "q": "y = 50x + 100 gives the cost for 6 km as:",
+    "options": [
+     {
+      "text": "400",
+      "correct": true
+     },
+     {
+      "text": "300",
+      "correct": false
+     },
+     {
+      "text": "350",
+      "correct": false
+     },
+     {
+      "text": "600",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Determine the x and y intercepts of a straight line",
+    "q": "To find the y-intercept we put:",
+    "options": [
+     {
+      "text": "x = 0",
+      "correct": true
+     },
+     {
+      "text": "y = 0",
+      "correct": false
+     },
+     {
+      "text": "x = y",
+      "correct": false
+     },
+     {
+      "text": "m = 0",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Determine the x and y intercepts of a straight line",
+    "q": "The x-intercept of y = 2x − 6 is:",
+    "options": [
+     {
+      "text": "3",
+      "correct": true
+     },
+     {
+      "text": "−6",
+      "correct": false
+     },
+     {
+      "text": "6",
+      "correct": false
+     },
+     {
+      "text": "−3",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Determine the x and y intercepts of a straight line",
+    "q": "The y-intercept of 3x + 2y = 12 is:",
+    "options": [
+     {
+      "text": "6",
+      "correct": true
+     },
+     {
+      "text": "4",
+      "correct": false
+     },
+     {
+      "text": "12",
+      "correct": false
+     },
+     {
+      "text": "3",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Recognise the use of equations of straight lines in real life",
+    "q": "A tank has 50 litres and fills at 20 litres a minute: y = 20x + 50. After 6 minutes:",
+    "options": [
+     {
+      "text": "170 litres",
+      "correct": true
+     },
+     {
+      "text": "120 litres",
+      "correct": false
+     },
+     {
+      "text": "70 litres",
+      "correct": false
+     },
+     {
+      "text": "250 litres",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Recognise the use of equations of straight lines in real life",
+    "q": "In a taxi fare line the gradient shows the:",
+    "options": [
+     {
+      "text": "Rate per km",
+      "correct": true
+     },
+     {
+      "text": "Fixed charge",
+      "correct": false
+     },
+     {
+      "text": "Number of passengers",
+      "correct": false
+     },
+     {
+      "text": "Driver’s name",
+      "correct": false
+     }
+    ]
+   }
+  ]
+ }
+}

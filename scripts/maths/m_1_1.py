@@ -22,7 +22,7 @@ def notes():
     meet = board('Meet the integers', [
         B('<b>Integers</b> are all the whole numbers: the positive numbers, the negative numbers, and zero.', head('Integers'), W('…, −3, −2, −1, 0, 1, 2, 3, …', 640, 280, s=66, k='center'), clear=True),
         B('Look at this number line. <b>Zero</b> is in the middle. It is neither positive nor negative.', NL(-6, 6, marks=[{'v': 0, 'c': Y, 't': 'zero', 'up': 40}]), clear=True),
-        B('Numbers to the <b>left</b> of zero are <b>negative</b>. Numbers to the <b>right</b> of zero are <b>positive</b>.', W('negative numbers', 300, 190, s=44, c=BL), AR((300, 210), (300, 260), BL), W('positive numbers', 980, 190, s=44, c=GR), AR((980, 210), (980, 260), GR)),
+        B('Numbers to the <b>left</b> of zero are <b>negative</b>. Numbers to the <b>right</b> of zero are <b>positive</b>.', W('negative numbers', 300, 190, s=44, c=BL), AR((300, 210), (300, 260), BL), W('positive numbers', 980, 190, s=44, c=GR, k='center'), AR((980, 210), (980, 260), GR)),
         B('Numbers the same distance from zero, on opposite sides, are called <b>opposites</b>. Four and negative four are opposites.',
           NL(-6, 6, marks=[{'v': -4, 'c': BL, 't': '−4'}, {'v': 4, 'c': GR, 't': '4'}], hops=[{'a': -4, 'b': 0, 'c': BL, 't': '4 steps'}, {'a': 4, 'b': 0, 'c': GR, 't': '4 steps', 'dn': True}]), W('−4 and 4 are opposites', 640, 490, s=54, c=Y, k='center'), clear=True),
         B('The further <b>right</b> a number is, the <b>bigger</b> it is. So negative five is less than two.', NL(-6, 6, marks=[{'v': -5, 'c': BL, 't': '−5'}, {'v': 2, 'c': GR, 't': '2'}]), W('−5 < 2', 640, 430, s=70, c=Y, k='center'), W('the further right, the bigger', 640, 482, s=34, c=GY, k='center'), clear=True),
@@ -50,7 +50,7 @@ def notes():
           W('same signs: positive', 330, 440, s=44, c=GR, k='center'), W('different signs: negative', 900, 440, s=44, c=BL, k='center'), clear=True),
         B('Example one: three times negative four. Think of it as <b>three groups of negative four</b>. Added together that is negative twelve.', head('3 × (−4)'), steps(['3 × (−4)', '= (−4) + (−4) + (−4)', '= −12'], 640, 240, dy=88, s=60, colors=[WH, BL, GR], k='center'), clear=True),
         B('Example two: negative five times negative six. The signs are the <b>same</b>, so the answer is <b>positive</b>: thirty.', head('(−5) × (−6)'), steps(['(−5) × (−6)', 'same signs: positive', '= 30'], 640, 240, dy=88, s=60, colors=[WH, OR, GR], k='center'), clear=True),
-        B('Dividing follows exactly the <b>same sign rules</b> as multiplying.', head('Dividing integers'), W('(−12) ÷ 3 = −4', 200, 230, s=56, c=BL), W('(−12) ÷ (−3) = 4', 200, 320, s=56, c=GR), W('12 ÷ (−3) = −4', 200, 410, s=56, c=BL), W('same signs: positive', 800, 320, s=40, c=GR), W('different signs: negative', 800, 230, s=40, c=BL), clear=True),
+        B('Dividing follows exactly the <b>same sign rules</b> as multiplying.', head('Dividing integers'), W('(−12) ÷ 3 = −4', 200, 230, s=56, c=BL), W('(−12) ÷ (−3) = 4', 200, 320, s=56, c=GR), W('12 ÷ (−3) = −4', 200, 410, s=56, c=BL), W('same signs: positive', 760, 320, s=40, c=GR), W('different signs: negative', 760, 230, s=40, c=BL), clear=True),
     ])
     # ------------------------------------------------ b) combined operations
     bod = board('Combined operations', [

@@ -69,38 +69,40 @@ function strandMenu(s) {
     nodes: s.subStrands.map((x, i) => ({ label: `${x.id} ${x.title}`, badge: x.id, avatar: av[i % 3], tag: x.file ? `${x.lessons} lessons` : 'coming soon', locked: !x.file, onclick: () => x.file ? openModule(x) : toast('This module is still being written.') })),
     foot: { text: 'Return to Course Menu', onclick: courseMenu } });
 }
-async function openModule(sub) { ctx.mod = await (await fetch(BASE + sub.file)).json(); ctx.mod.sub = sub; ctx.group = null; moduleMap(ctx.mod); }
+async function openModule(sub) { ctx.mod = await (await fetch(BASE + sub.file)).json(); ctx.mod.sub = sub; ctx.group = null; ctx.topic = null; moduleMap(ctx.mod); }
 
 function moduleMap(mod) {
+  // three levels of mind map: module -> (groups ->) topics -> the lessons of one topic; each level shows only one kind of branch so the page stays clear
   ctx.mod = mod; reset(`${mod.title} | Mindmap`); const prog = progress.get(); const m = el('div', 'map');
-  const grp = mod.groups && mod.groups.length ? mod.groups.find((q) => q.id === ctx.group) : null, lvl1 = !!(mod.groups && mod.groups.length && !grp);   // modules with many topics add a level: module map -> groups -> topics
-  const topics = (lvl1 ? [] : grp ? mod.topics.filter((t) => grp.topics.includes(t.id)) : mod.topics).map((t) => ({ t, items: t.items.map((it) => ({ ...it, topic: t })) }));
-  const extra = grp ? [] : [{ title: 'Module game', items: [{ ...mod.game, type: 'game', title: 'Module game' }], single: true }, { title: 'Module assessment', items: [{ ...mod.assessment, type: 'assessment', title: 'Module assessment' }], single: true }];
-  const all = (lvl1 ? mod.groups.map((g) => ({ title: g.title, group: g, items: [], single: true })) : topics.map((x) => ({ title: x.t.title, items: x.items, topic: x.t }))).concat(extra.map((e) => ({ title: e.title, items: e.items, single: true })));
-  const lessons = all.reduce((a, x) => a + (x.single ? 1 : x.items.length), 0), cols = lessons > 24 ? 2 : 1;   // long modules list each topic's lessons in two columns so the rows stay readable
-  all.forEach((x) => { x.nr = x.single ? 1 : Math.ceil(x.items.length / cols); });
-  const rows = all.reduce((a, x) => a + x.nr, 0), avail = 507 - 34 - 16; let gap = 14, rowH = Math.min(23, Math.floor((avail - (all.length - 1) * gap) / rows));
-  if (rowH < 20) { gap = 8; rowH = Math.min(23, Math.floor((avail - (all.length - 1) * gap) / rows)); }
-  const total = rows * rowH + (all.length - 1) * gap; let y = (507 - 34 - total) / 2; const O = [286, 262]; let rib = RIB, html = '';
+  const grp = mod.groups && mod.groups.length ? mod.groups.find((q) => q.id === ctx.group) : null, lvl1 = !!(mod.groups && mod.groups.length && !grp), tp = ctx.topic ? mod.topics.find((q) => q.id === ctx.topic) : null;
+  const doneOf = (t) => t.items.filter((it) => (prog[itemKey(mod, t, it)] || {}).done).length;
+  let all;
+  if (tp) all = tp.items.map((it) => ({ title: it.title, single: true, item: it, topic: tp }));
+  else if (lvl1) all = mod.groups.map((g) => ({ title: g.title, single: true, group: g }));
+  else all = (grp ? mod.topics.filter((t) => grp.topics.includes(t.id)) : mod.topics).map((t) => ({ title: t.title, single: true, tnode: t }));
+  if (!tp && !grp) all = all.concat([{ title: 'Module game', single: true, game: mod.game }, { title: 'Module assessment', single: true, assess: mod.assessment }]);
+  const rows = all.length, avail = 507 - 34 - 16; let gap = 14, rowH = Math.min(44, Math.floor((avail - (rows - 1) * gap) / rows));
+  if (rowH < 20) { gap = 8; rowH = Math.min(44, Math.floor((avail - (rows - 1) * gap) / rows)); }
+  const total = rows * rowH + (rows - 1) * gap; let y = (507 - 34 - total) / 2; const O = [286, 262]; let rib = RIB, html = '';
   all.forEach((x) => {
-    const nr = x.nr, top = y, yc = top + (nr * rowH) / 2, endx = x.single ? 596 : 588;
+    const top = y, yc = top + rowH / 2, endx = 596, st = `top:${top}px;height:${rowH}px`, two = `display:flex;align-items:center;line-height:1.15;${st}`;
     rib += ribbon(O, [O[0] + 140, O[1]], [470, yc], [endx, yc], 22, 3, 'url(#rg)') + `<circle cx="${endx}" cy="${yc}" r="5" fill="#5B2C8F"/>`;
-    if (!x.single) { const mid = bez(O, [O[0] + 140, O[1]], [470, yc], [endx, yc], 0.72);
-      const bh = nr * rowH + gap - 2, fs = bh >= 64 ? 14 : bh >= 44 ? 13 : 11.5, ln = Math.max(1, Math.floor(bh / (fs * 1.15)));   // the label must fit the rows its topic owns, so long outcome titles are clamped instead of spilling onto the next topic
-      html += `<div class="topic fadein" title="${esc(x.title)}" style="left:${mid.x - 130}px;top:${yc - bh / 2 + (bh >= 64 ? mid.y - yc : 0)}px;width:200px;height:${bh}px;display:flex;align-items:center;justify-content:center;font-size:${fs}px" data-t="${esc(x.topic.id)}"><span style="display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:${ln};overflow:hidden">${esc(x.title)}</span></div>`;
-      x.items.forEach((it, j) => { const ly = top + Math.floor(j / cols) * rowH, c = j % cols, lx = 608 + c * 194; if (c === 0) rib += `<path d="M${endx} ${yc} C${endx + 10} ${yc} ${endx + 10} ${ly + rowH / 2} 608 ${ly + rowH / 2}" stroke="#bda6dc" fill="none" stroke-width="1.5"/>`;
-        const done = (prog[itemKey(mod, x.topic, it)] || {}).done; html += `<div class="leaf fadein ${done ? 'done' : ''} ${cols > 1 ? 'two' : ''}" style="top:${ly}px;left:${lx}px;height:${rowH}px;line-height:${rowH - 1}px" data-i="${esc(x.topic.id + '/' + it.id)}"><span class="ico">${{ lesson: '▶', quiz: '?', game: '★' }[it.type] || '▶'}</span>${esc(it.title)}</div>`; });
-    } else if (x.group) { const ts = mod.topics.filter((t) => x.group.topics.includes(t.id)), its = ts.reduce((a, t) => a.concat(t.items.map((it) => ({ t, it }))), []), nd = its.filter((q) => (prog[itemKey(mod, q.t, q.it)] || {}).done).length;
-      html += `<div class="leaf fadein ${nd === its.length ? 'done' : ''}" style="top:${top}px;height:${rowH}px;line-height:${rowH - 1}px;font-weight:700;color:#111;font-size:15px" data-g="${esc(x.group.id)}"><span class="ico">▶</span>${esc(x.title)} <span style="font-weight:400;color:#666;font-size:12.5px">· ${ts.length} topics, ${nd} of ${its.length} done</span></div>`;
-    } else { const it = x.items[0], done = (prog[mod.id + ':' + it.type] || {}).done; html += `<div class="leaf fadein ${done ? 'done' : ''}" style="top:${top}px;height:${rowH}px;line-height:${rowH - 1}px;font-weight:700;color:#111;font-size:15px" data-i="${it.type}"><span class="ico">${it.type === 'game' ? '★' : '✎'}</span>${esc(x.title)}</div>`; }
-    y += nr * rowH + gap;
+    if (x.item) { const done = (prog[itemKey(mod, x.topic, x.item)] || {}).done; html += `<div class="leaf fadein ${done ? 'done' : ''}" style="${two};font-weight:700;color:#111;font-size:15px" data-i="${esc(x.topic.id + '/' + x.item.id)}"><span class="ico">${{ lesson: '▶', quiz: '?', game: '★' }[x.item.type] || '▶'}</span>${esc(x.title)}</div>`; }
+    else if (x.tnode) { const n = x.tnode.items.length, d = doneOf(x.tnode); html += `<div class="leaf fadein ${d === n ? 'done' : ''}" title="${esc(x.title)}" style="${two};font-weight:700;color:#111;font-size:${rowH >= 36 ? 14 : 13}px" data-tn="${esc(x.tnode.id)}"><span class="ico">▶</span><span style="display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:${rowH >= 36 ? 2 : 1};overflow:hidden">${esc(x.title)} <span style="font-weight:400;color:#666;font-size:12px">· ${d} of ${n} done</span></span></div>`; }
+    else if (x.group) { const ts = mod.topics.filter((t) => x.group.topics.includes(t.id)), nd = ts.reduce((a, t) => a + doneOf(t), 0), ni = ts.reduce((a, t) => a + t.items.length, 0);
+      html += `<div class="leaf fadein ${nd === ni ? 'done' : ''}" style="${two};font-weight:700;color:#111;font-size:15px" data-g="${esc(x.group.id)}"><span class="ico">▶</span>${esc(x.title)} <span style="font-weight:400;color:#666;font-size:12.5px">&nbsp;· ${ts.length} topics, ${nd} of ${ni} done</span></div>`; }
+    else { const type = x.game ? 'game' : 'assessment', done = (prog[mod.id + ':' + type] || {}).done; html += `<div class="leaf fadein ${done ? 'done' : ''}" style="${two};font-weight:700;color:#111;font-size:15px" data-i="${type}"><span class="ico">${x.game ? '★' : '✎'}</span>${esc(x.title)}</div>`; }
+    y += rowH + gap;
   });
   m.innerHTML = `<svg class="rib" viewBox="0 0 1014 507" width="1014" height="507">${rib}</svg>${html}`;
   const ch = el('div', 'mapchar fadein', person(mod.hero || 'baraka', 'stand', 250)); m.append(ch); put(m, el('div', 'badge', mod.sub.id)).style.cssText = 'left:98px;top:312px;width:56px;height:44px;border-radius:22px;font-size:20px;line-height:44px';
-  m.append(el('div', 'maptitle', esc(mod.title)));
-  const ret = el('div', 'ret', grp ? 'Back to ' + mod.title : 'Return to Strand Menu'); ret.onclick = grp ? () => { ctx.group = null; moduleMap(mod); } : () => strandMenu(ctx.strand || ctx.map.strands.find((s) => s.subStrands.some((q) => q.id === mod.sub.id))); m.append(ret);
-  m.querySelectorAll('.leaf').forEach((d) => d.onclick = () => { if (d.dataset.g) { ctx.group = d.dataset.g; return moduleMap(mod); } const i = d.dataset.i; const found = i === 'game' ? { item: { ...mod.game, type: 'game', title: 'Module game' } } : i === 'assessment' ? { item: { ...mod.assessment, type: 'assessment', title: 'Module assessment' } } : (() => { const [tid, iid] = i.split('/'), t = mod.topics.find((q) => q.id === tid); return { item: t.items.find((q) => q.id === iid), topic: t }; })(); runItem(mod, found.topic, found.item); });   // item ids (n1, rv ...) repeat in every topic, so look up inside the clicked topic
-  m.querySelectorAll('.topic').forEach((d) => d.onclick = () => { const t = mod.topics.find((q) => q.id === d.dataset.t); const prog2 = progress.get(); runItem(mod, t, t.items.find((it) => !(prog2[itemKey(mod, t, it)] || {}).done) || t.items[0]); });
+  m.append(el('div', 'maptitle', esc(tp ? tp.title : grp ? grp.title : mod.title)));
+  const back = tp ? () => { ctx.topic = null; moduleMap(mod); } : grp ? () => { ctx.group = null; moduleMap(mod); } : () => strandMenu(ctx.strand || ctx.map.strands.find((s) => s.subStrands.some((q) => q.id === mod.sub.id)));
+  const ret = el('div', 'ret', tp ? 'Back to ' + (grp ? grp.title : mod.title) : grp ? 'Back to ' + mod.title : 'Return to Strand Menu'); ret.onclick = back; m.append(ret);
+  m.querySelectorAll('.leaf').forEach((d) => d.onclick = () => {
+    if (d.dataset.g) { ctx.group = d.dataset.g; return moduleMap(mod); }
+    if (d.dataset.tn) { ctx.topic = d.dataset.tn; return moduleMap(mod); }
+    const i = d.dataset.i; const found = i === 'game' ? { item: { ...mod.game, type: 'game', title: 'Module game' } } : i === 'assessment' ? { item: { ...mod.assessment, type: 'assessment', title: 'Module assessment' } } : (() => { const [tid, iid] = i.split('/'), t = mod.topics.find((q) => q.id === tid); return { item: t.items.find((q) => q.id === iid), topic: t }; })(); runItem(mod, found.topic, found.item); });   // item ids (n1, rv ...) repeat in every topic, so look up inside the clicked topic
   view.append(m); setUI({ strip: `${mod.title} | Mindmap`, banner: '' });
 }
 

@@ -20,7 +20,7 @@
   // ---- Back button: goes up one level (lesson -> module map -> strand -> course menu), shown whenever there is somewhere to go back to
   const back = document.getElementById('back2'); const view = document.getElementById('view');
   const refresh = () => { if (back) back.hidden = !(ctx.mod || ctx.strand); };
-  window.ictl.back = () => { if (view.querySelector('.map') && ctx.group) { ctx.group = null; return moduleMap(ctx.mod); } if (view.querySelector('.map') && ctx.strand) return strandMenu(ctx.strand); if (ctx.mod && !view.querySelector('.map')) return moduleMap(ctx.mod); return courseMenu(); };
+  window.ictl.back = () => { if (view.querySelector('.map') && ctx.topic) { ctx.topic = null; return moduleMap(ctx.mod); } if (view.querySelector('.map') && ctx.group) { ctx.group = null; return moduleMap(ctx.mod); } if (view.querySelector('.map') && ctx.strand) return strandMenu(ctx.strand); if (ctx.mod && !view.querySelector('.map')) return moduleMap(ctx.mod); return courseMenu(); };
   if (back) { back.onclick = () => { sfx.play('click'); window.ictl.back(); }; new MutationObserver(refresh).observe(view, { childList: true }); refresh(); }
 
   // ---- explore pages can use a cut-out picture: img:{kind:'cut', key:'pliers'}

@@ -150,3 +150,16 @@ def NLX(v, mn, mx, x=140, w=1000): return x + (v - mn) / (mx - mn) * w     # pix
 def GPX(px, py, gx=130, gy=130, w=410, h=330, xmin=-2, xmax=8, ymin=-1, ymax=7):
     """pixel position of the point (px, py) on AX(gx, gy, w, h, xmin, xmax, ymin, ymax)"""
     return [gx + (px - xmin) / (xmax - xmin) * w, gy + h - (py - ymin) / (ymax - ymin) * h]
+
+def POLYGON(cx, cy, r, n, rot=-90):
+    """the corner points of a regular polygon with n sides and circumradius r (rot = angle of the first corner, degrees, -90 is straight up)"""
+    return [(cx + r * math.cos(math.radians(rot + 360 * i / n)), cy + r * math.sin(math.radians(rot + 360 * i / n))) for i in range(n)]
+def SECTOR(cx, cy, r, a0, a1, c=WH, fill=None):
+    """a circle sector from angle a0 to a1 (degrees, measured anticlockwise from the right, as on paper)"""
+    p0 = (cx + r * math.cos(math.radians(-a0)), cy + r * math.sin(math.radians(-a0))); p1 = (cx + r * math.cos(math.radians(-a1)), cy + r * math.sin(math.radians(-a1)))
+    out = [{'o': 'arc', 'x': cx, 'y': cy, 'r': r, 'a0': math.radians(-a0), 'a1': math.radians(-a1), 'c': c}, LN((cx, cy), p0, c), LN((cx, cy), p1, c)]
+    return out
+def TRIPRISM(x, y, b, h, d, c=BL, fill=None):
+    """a triangular prism lying on a rectangular face: the front triangle has bottom-left corner (x, y), base b, height h; length d drawn up and to the right"""
+    o = d * 0.6; a, bb, ap = (x, y), (x + b, y), (x + b / 2, y - h); sh = lambda q: (q[0] + o, q[1] - o)
+    return [PG([a, bb, ap], c, fill), PG([ap, sh(ap), sh(bb), bb], c, fill), LN(bb, sh(bb), c), LN(sh(ap), sh(bb), c), LN(a, sh(a), GY), LN(sh(a), sh(bb), GY), LN(sh(a), sh(ap), GY)]

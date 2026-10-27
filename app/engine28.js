@@ -15,7 +15,7 @@
 
   // ---- shapes: points for stroke(). Wobble uses sin, never random, so every frame redraws the identical line.
   function curve(a, b, ctrl, n = 40) {
-    const m = ctrl || [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2], pts = [], amp = Math.min(2, Math.hypot(b[0] - a[0], b[1] - a[1]) / 80);
+    const m = ctrl || [(a[0] + b[0]) / 2, (a[1] + b[1]) / 2], pts = [], amp = Math.min(1.1, Math.hypot(b[0] - a[0], b[1] - a[1]) / 130);
     for (let i = 0; i <= n; i++) { const u = i / n, v = 1 - u, w = amp * Math.sin(u * 9); pts.push([v * v * a[0] + 2 * v * u * m[0] + u * u * b[0] + w, v * v * a[1] + 2 * v * u * m[1] + u * u * b[1] + w]); }
     return pts;
   }

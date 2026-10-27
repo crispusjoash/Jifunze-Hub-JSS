@@ -1,0 +1,1967 @@
+{
+ "id": "g9-math-3-6",
+ "title": "Approximations and Errors",
+ "hero": "amani",
+ "draft": true,
+ "kiq": [
+  "How do we estimate measurements of different quantities?"
+ ],
+ "outcomes": [
+  {
+   "id": "a",
+   "text": "Approximate quantities in measurements in different situations",
+   "topic": "Approximate quantities in measurements in different situations"
+  },
+  {
+   "id": "b",
+   "text": "Determine errors using estimations and actual measurements of quantities",
+   "topic": "Determine errors using estimations and actual measurements of quantities"
+  },
+  {
+   "id": "c",
+   "text": "Determine percentage errors using actual measurements of quantities",
+   "topic": "Determine percentage errors using actual measurements of quantities"
+  },
+  {
+   "id": "d",
+   "text": "Appreciate approximations and errors in real life situations",
+   "topic": "Appreciate approximations and errors in real life situations"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Approximation",
+   "def": "A value that is close to the exact value but not exactly equal to it."
+  },
+  {
+   "term": "Estimate",
+   "def": "A sensible guess of a quantity made without exact measurement."
+  },
+  {
+   "term": "Actual value",
+   "def": "The exact value found by careful measurement."
+  },
+  {
+   "term": "Error",
+   "def": "The difference between the estimated value and the actual value."
+  },
+  {
+   "term": "Percentage error",
+   "def": "The error as a percentage of the actual value: (error ÷ actual value) × 100."
+  },
+  {
+   "term": "Significant figures",
+   "def": "The digits of a number that carry meaning, counted from the first non-zero digit."
+  },
+  {
+   "term": "Arbitrary units",
+   "def": "Informal units such as a hand span, a pace or a cup, used to estimate measurements."
+  }
+ ],
+ "topics": [
+  {
+   "id": "t1",
+   "title": "Approximate quantities in measurements in different situations",
+   "outcome": "a",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Estimating quantities",
+       "beats": [
+        {
+         "say": "We often estimate before measuring. We can use arbitrary units such as a hand span or a pace. If a classroom is 12 paces long and one pace is about 0.75 metres, the length is about 12 times 0.75, which is 9 metres.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Using paces",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            322,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "12 paces × 0.75 m",
+           "x": 250,
+           "y": 260,
+           "s": 66,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "≈ 9 m",
+           "x": 250,
+           "y": 380,
+           "s": 66,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "≈  means  “is about”",
+           "x": 640,
+           "y": 470,
+           "s": 44,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "We estimate other quantities too: the mass of a bag by lifting it, the capacity of a cup by comparing it, or the area of a floor by counting tiles. Then we check with a measuring instrument.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Other quantities",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            442,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "length: paces, spans",
+           "x": 160,
+           "y": 250,
+           "s": 50,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "mass: lifting and comparing",
+           "x": 160,
+           "y": 340,
+           "s": 50,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "capacity: cups and bottles",
+           "x": 160,
+           "y": 430,
+           "s": 50,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "then measure to check",
+           "x": 900,
+           "y": 340,
+           "s": 48,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Rounding gives an approximation. Round to the nearest 10, 100, or to a number of decimal places. 3.46 to one decimal place is 3.5. 4567 to the nearest 100 is 4600.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Rounding",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            250,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            150,
+            190
+           ],
+           "b": [
+            1150,
+            190
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            150,
+            270
+           ],
+           "b": [
+            1150,
+            270
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            150,
+            350
+           ],
+           "b": [
+            1150,
+            350
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            150,
+            430
+           ],
+           "b": [
+            1150,
+            430
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            150,
+            510
+           ],
+           "b": [
+            1150,
+            510
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            150,
+            190
+           ],
+           "b": [
+            150,
+            510
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            450,
+            190
+           ],
+           "b": [
+            450,
+            510
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            850,
+            190
+           ],
+           "b": [
+            850,
+            510
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            1150,
+            190
+           ],
+           "b": [
+            1150,
+            510
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "w",
+           "t": "number",
+           "x": 300.0,
+           "y": 244.4,
+           "s": 40,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "rounded to",
+           "x": 650.0,
+           "y": 244.4,
+           "s": 40,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "answer",
+           "x": 1000.0,
+           "y": 244.4,
+           "s": 40,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "3.46",
+           "x": 300.0,
+           "y": 324.4,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "1 decimal place",
+           "x": 650.0,
+           "y": 324.4,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "3.5",
+           "x": 1000.0,
+           "y": 324.4,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "4567",
+           "x": 300.0,
+           "y": 404.4,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "nearest 100",
+           "x": 650.0,
+           "y": 404.4,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "4600",
+           "x": 1000.0,
+           "y": 404.4,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "0.0372",
+           "x": 300.0,
+           "y": 484.4,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "2 sig. figures",
+           "x": 650.0,
+           "y": 484.4,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "0.037",
+           "x": 1000.0,
+           "y": 484.4,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "We can estimate a calculation by rounding each number first. 48 times 21 is about 50 times 20, which is 1000. The exact answer is 1008, so the estimate is close.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Estimating a calculation",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            634,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "48 × 21",
+           "x": 250,
+           "y": 240,
+           "s": 58,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "≈ 50 × 20 = 1000",
+           "x": 250,
+           "y": 335,
+           "s": 58,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "exact = 1008",
+           "x": 250,
+           "y": 430,
+           "s": 58,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Approximations",
+       "problems": [
+        {
+         "q": "A room is 12 paces long and a pace is 0.75 m. Estimate the length in metres.",
+         "a": [
+          "9"
+         ],
+         "hint": "12 × 0.75.",
+         "work": [
+          "= 9"
+         ],
+         "unit": "m"
+        },
+        {
+         "q": "Round 3.46 to 1 decimal place.",
+         "a": [
+          "3.5"
+         ],
+         "hint": "Look at the second decimal.",
+         "work": [
+          "3.5"
+         ]
+        },
+        {
+         "q": "Round 4567 to the nearest 100.",
+         "a": [
+          "4600"
+         ],
+         "hint": "Look at the tens digit.",
+         "work": [
+          "4600"
+         ]
+        },
+        {
+         "q": "Estimate 48 × 21 by rounding each number to 1 significant figure first (50 × 20).",
+         "a": [
+          "1000"
+         ],
+         "hint": "Round, then multiply.",
+         "work": [
+          "50 × 20 = 1000"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Approximate quantities in measurements in different situations",
+       "outcome": "Approximate quantities in measurements in different situations (KICD outcome a)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we approximate and estimate quantities?",
+         "kiq": true,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "Use <b>arbitrary units</b>: hand spans, paces, cups.",
+            "<b>Round</b> numbers to the nearest 10, 100, a decimal place or significant figures.",
+            "<b>Estimate</b> a calculation by rounding each number first."
+           ]
+          },
+          {
+           "k": "table",
+           "cols": [
+            "Estimate",
+            "Working",
+            "Answer"
+           ],
+           "rows": [
+            [
+             "Room 12 paces (0.75 m each)",
+             "12 × 0.75",
+             "<b>≈ 9 m</b>"
+            ],
+            [
+             "48 × 21",
+             "50 × 20",
+             "<b>≈ 1000</b>"
+            ],
+            [
+             "3.46 to 1 d.p.",
+             "round",
+             "<b>3.5</b>"
+            ]
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "Round 5.678 to 2 decimal places. (1 mark)",
+         "a": "5.68."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t1q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
+     "questions": [
+      {
+       "topic": "Approximate quantities in measurements in different situations",
+       "q": "An approximation is a value that is:",
+       "options": [
+        {
+         "text": "Close to the exact value",
+         "correct": true
+        },
+        {
+         "text": "Exactly right",
+         "correct": false
+        },
+        {
+         "text": "Always bigger",
+         "correct": false
+        },
+        {
+         "text": "Always negative",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Approximate quantities in measurements in different situations",
+       "q": "3.46 rounded to 1 decimal place is:",
+       "options": [
+        {
+         "text": "3.5",
+         "correct": true
+        },
+        {
+         "text": "3.4",
+         "correct": false
+        },
+        {
+         "text": "3.6",
+         "correct": false
+        },
+        {
+         "text": "3.46",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Approximate quantities in measurements in different situations",
+       "q": "4567 rounded to the nearest 100 is:",
+       "options": [
+        {
+         "text": "4600",
+         "correct": true
+        },
+        {
+         "text": "4500",
+         "correct": false
+        },
+        {
+         "text": "4570",
+         "correct": false
+        },
+        {
+         "text": "5000",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Approximate quantities in measurements in different situations",
+       "type": "tf",
+       "q": "A hand span can be used as an arbitrary unit.",
+       "answer": true
+      },
+      {
+       "topic": "Approximate quantities in measurements in different situations",
+       "q": "A good estimate of 48 × 21 is:",
+       "options": [
+        {
+         "text": "1000",
+         "correct": true
+        },
+        {
+         "text": "100",
+         "correct": false
+        },
+        {
+         "text": "2000",
+         "correct": false
+        },
+        {
+         "text": "500",
+         "correct": false
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "title": "Determine errors using estimations and actual measurements of quantities",
+   "outcome": "b",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Finding the error",
+       "beats": [
+        {
+         "say": "The error is how far the estimate is from the actual value. Error is the estimated value minus the actual value, ignoring the sign. We write it as the positive difference.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Error",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            178,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "error = |estimate − actual|",
+           "x": 640,
+           "y": 260,
+           "s": 70,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "the size of the difference",
+           "x": 640,
+           "y": 400,
+           "s": 48,
+           "c": "grey",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Example: you estimate the length of a table to be 1.5 metres. You measure it and find 1.2 metres. The error is 1.5 minus 1.2, which is 0.3 metres.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            226,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "estimate = 1.5 m",
+           "x": 250,
+           "y": 230,
+           "s": 58,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "actual = 1.2 m",
+           "x": 250,
+           "y": 325,
+           "s": 58,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "error = 1.5 − 1.2 = 0.3 m",
+           "x": 250,
+           "y": 420,
+           "s": 58,
+           "c": "orange"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Rounding also creates errors. If we round 3.46 to 3.5, the error is 3.5 minus 3.46, which is 0.04. The more places we keep, the smaller the error.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Rounding error",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            394,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "3.46 ≈ 3.5",
+           "x": 200,
+           "y": 260,
+           "s": 58,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "error = 3.5 − 3.46 = 0.04",
+           "x": 200,
+           "y": 380,
+           "s": 58,
+           "c": "orange"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Errors",
+       "problems": [
+        {
+         "q": "You estimate a table to be 1.5 m but it is 1.2 m. Find the error.",
+         "a": [
+          "0.3"
+         ],
+         "hint": "|1.5 − 1.2|.",
+         "work": [
+          "= 0.3"
+         ],
+         "unit": "m"
+        },
+        {
+         "q": "A bag is estimated at 8 kg; its actual mass is 7.4 kg. Find the error.",
+         "a": [
+          "0.6"
+         ],
+         "hint": "8 − 7.4.",
+         "work": [
+          "= 0.6"
+         ],
+         "unit": "kg"
+        },
+        {
+         "q": "Rounding 3.46 to 3.5. Find the error.",
+         "a": [
+          "0.04"
+         ],
+         "hint": "3.5 − 3.46.",
+         "work": [
+          "= 0.04"
+         ]
+        },
+        {
+         "q": "A jug is estimated to hold 2 litres but holds 2.25 litres. Find the error.",
+         "a": [
+          "0.25"
+         ],
+         "hint": "2.25 − 2.",
+         "work": [
+          "= 0.25"
+         ],
+         "unit": "litres"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Determine errors using estimations and actual measurements of quantities",
+       "outcome": "Determine errors using estimations and actual measurements of quantities (KICD outcome b)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we determine errors?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "p",
+           "p": "<b>Error = |estimated value − actual value|.</b> The actual value is found by careful measurement."
+          },
+          {
+           "k": "table",
+           "cols": [
+            "Estimate",
+            "Actual",
+            "Error"
+           ],
+           "rows": [
+            [
+             "1.5 m",
+             "1.2 m",
+             "<b>0.3 m</b>"
+            ],
+            [
+             "8 kg",
+             "7.4 kg",
+             "<b>0.6 kg</b>"
+            ],
+            [
+             "3.5 (rounded)",
+             "3.46",
+             "<b>0.04</b>"
+            ]
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "A length is estimated as 4.2 m and is really 4.0 m. Find the error. (1 mark)",
+         "a": "0.2 m."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t2q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 4 questions that follow.",
+     "questions": [
+      {
+       "topic": "Determine errors using estimations and actual measurements of quantities",
+       "q": "Error equals:",
+       "options": [
+        {
+         "text": "|estimate − actual|",
+         "correct": true
+        },
+        {
+         "text": "estimate + actual",
+         "correct": false
+        },
+        {
+         "text": "estimate × actual",
+         "correct": false
+        },
+        {
+         "text": "estimate ÷ actual",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Determine errors using estimations and actual measurements of quantities",
+       "q": "Estimate 1.5 m, actual 1.2 m. The error is:",
+       "options": [
+        {
+         "text": "0.3 m",
+         "correct": true
+        },
+        {
+         "text": "2.7 m",
+         "correct": false
+        },
+        {
+         "text": "0.8 m",
+         "correct": false
+        },
+        {
+         "text": "1.8 m",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Determine errors using estimations and actual measurements of quantities",
+       "q": "Rounding 3.46 to 3.5 gives an error of:",
+       "options": [
+        {
+         "text": "0.04",
+         "correct": true
+        },
+        {
+         "text": "0.4",
+         "correct": false
+        },
+        {
+         "text": "0.14",
+         "correct": false
+        },
+        {
+         "text": "0.46",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Determine errors using estimations and actual measurements of quantities",
+       "type": "tf",
+       "q": "The actual value is found by careful measurement.",
+       "answer": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "title": "Determine percentage errors using actual measurements of quantities",
+   "outcome": "c",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Percentage error",
+       "beats": [
+        {
+         "say": "A small error matters less when the measurement is large. So we compare the error with the actual value, as a percentage. Percentage error is the error divided by the actual value, times 100.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Percentage error",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            442,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "% error = \\f{error|actual value} × 100",
+           "x": 640,
+           "y": 270,
+           "s": 70,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Example: you estimate a rope to be 12 metres, but it is really 10 metres. The error is 2 metres. Percentage error is 2 over 10 times 100, which is 20 per cent.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example 1",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            274,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "error = 12 − 10 = 2 m",
+           "x": 200,
+           "y": 260,
+           "s": 56,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "% error = \\f{2|10} × 100 = 20%",
+           "x": 200,
+           "y": 380,
+           "s": 56,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Example: a scale shows 52 kilograms for a mass that is really 50 kilograms. The error is 2, and the percentage error is 2 over 50 times 100, which is 4 per cent. The same error of 2 is much smaller compared with 50.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example 2",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            274,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "error = 52 − 50 = 2 kg",
+           "x": 200,
+           "y": 260,
+           "s": 56,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "% error = \\f{2|50} × 100 = 4%",
+           "x": 200,
+           "y": 380,
+           "s": 56,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "We can use a spreadsheet or calculator to find errors. Put the estimate in A1 and the actual value in B1. Then the percentage error is the absolute value of A1 minus B1, divided by B1, times 100.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Using IT",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            250,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "=ABS(A1-B1)/B1*100",
+           "x": 640,
+           "y": 270,
+           "s": 66,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "12 and 10 give 20",
+           "x": 640,
+           "y": 390,
+           "s": 48,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Percentage error",
+       "problems": [
+        {
+         "q": "Estimated 12 m, actual 10 m. Find the percentage error.",
+         "a": [
+          "20"
+         ],
+         "hint": "(2 ÷ 10) × 100.",
+         "work": [
+          "error 2",
+          "20%"
+         ],
+         "unit": "%"
+        },
+        {
+         "q": "A scale shows 52 kg; the actual mass is 50 kg. Find the percentage error.",
+         "a": [
+          "4"
+         ],
+         "hint": "(2 ÷ 50) × 100.",
+         "work": [
+          "4%"
+         ],
+         "unit": "%"
+        },
+        {
+         "q": "Estimated 45 cm, actual 50 cm. Find the percentage error.",
+         "a": [
+          "10"
+         ],
+         "hint": "Error 5; 5 ÷ 50 × 100.",
+         "work": [
+          "10%"
+         ],
+         "unit": "%"
+        },
+        {
+         "q": "A tank is estimated to hold 480 litres but really holds 400 litres. Find the percentage error.",
+         "a": [
+          "20"
+         ],
+         "hint": "Error 80; 80 ÷ 400 × 100.",
+         "work": [
+          "20%"
+         ],
+         "unit": "%"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Determine percentage errors using actual measurements of quantities",
+       "outcome": "Determine percentage errors using actual measurements of quantities (KICD outcome c)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we determine percentage errors?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "p",
+           "p": "<b>Percentage error = (error ÷ actual value) × 100%.</b>"
+          },
+          {
+           "k": "dia",
+           "cap": "Finding a percentage error",
+           "d": {
+            "type": "flow",
+            "steps": [
+             "Find the error = |estimate − actual|",
+             "Divide the error by the ACTUAL value",
+             "Multiply by 100"
+            ],
+            "col": "o"
+           }
+          },
+          {
+           "k": "table",
+           "cols": [
+            "Estimate",
+            "Actual",
+            "Error",
+            "% error"
+           ],
+           "rows": [
+            [
+             "12 m",
+             "10 m",
+             "2",
+             "<b>20%</b>"
+            ],
+            [
+             "52 kg",
+             "50 kg",
+             "2",
+             "<b>4%</b>"
+            ],
+            [
+             "45 cm",
+             "50 cm",
+             "5",
+             "<b>10%</b>"
+            ]
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "Estimated mass 52 kg, actual 50 kg. Find the percentage error. (2 marks)",
+         "a": "2/50 × 100 = 4%."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t3q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 4 questions that follow.",
+     "questions": [
+      {
+       "topic": "Determine percentage errors using actual measurements of quantities",
+       "q": "Percentage error is:",
+       "options": [
+        {
+         "text": "(error ÷ actual) × 100",
+         "correct": true
+        },
+        {
+         "text": "(error ÷ estimate) × 10",
+         "correct": false
+        },
+        {
+         "text": "error × actual",
+         "correct": false
+        },
+        {
+         "text": "actual ÷ error",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Determine percentage errors using actual measurements of quantities",
+       "q": "Estimated 12 m, actual 10 m. The percentage error is:",
+       "options": [
+        {
+         "text": "20%",
+         "correct": true
+        },
+        {
+         "text": "2%",
+         "correct": false
+        },
+        {
+         "text": "10%",
+         "correct": false
+        },
+        {
+         "text": "12%",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Determine percentage errors using actual measurements of quantities",
+       "q": "A scale shows 52 kg and the real mass is 50 kg. The percentage error is:",
+       "options": [
+        {
+         "text": "4%",
+         "correct": true
+        },
+        {
+         "text": "2%",
+         "correct": false
+        },
+        {
+         "text": "5%",
+         "correct": false
+        },
+        {
+         "text": "52%",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Determine percentage errors using actual measurements of quantities",
+       "type": "tf",
+       "q": "We divide the error by the actual value.",
+       "answer": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "title": "Appreciate approximations and errors in real life situations",
+   "outcome": "d",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Why accuracy matters",
+       "beats": [
+        {
+         "say": "Approximations and errors matter in real life. A shopkeeper must weigh goods accurately. A tailor must measure carefully. Consumers should check that scales are correct. In experiments, we reduce errors by using the right instrument and reading it carefully.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Accuracy",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            250,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "shopkeepers weigh goods fairly",
+           "x": 140,
+           "y": 250,
+           "s": 46,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "tailors measure carefully",
+           "x": 140,
+           "y": 340,
+           "s": 46,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "scientists reduce errors",
+           "x": 140,
+           "y": 430,
+           "s": 46,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "accuracy",
+           "x": 900,
+           "y": 340,
+           "s": 70,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "How to reduce errors: use the right instrument, read it at eye level, repeat the measurement and find the average, and take care of measuring tools. Estimate first, so you can notice a mistake.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Reducing errors",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            418,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "use the right instrument",
+           "x": 250,
+           "y": 220,
+           "s": 52,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "read at eye level",
+           "x": 250,
+           "y": 305,
+           "s": 52,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "repeat and take the average",
+           "x": 250,
+           "y": 390,
+           "s": 52,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "estimate first",
+           "x": 250,
+           "y": 475,
+           "s": 52,
+           "c": "pink"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Why accuracy matters",
+       "problems": [
+        {
+         "q": "A shopkeeper weighs 2 kg of sugar as 2.1 kg. Find the percentage error.",
+         "a": [
+          "5"
+         ],
+         "hint": "Error 0.1; 0.1 ÷ 2 × 100.",
+         "work": [
+          "5%"
+         ],
+         "unit": "%"
+        },
+        {
+         "q": "Name one way to reduce measurement errors. Type: repeat",
+         "a": [
+          "repeat"
+         ],
+         "hint": "Repeat the measurement and take the average.",
+         "work": [
+          "repeat the measurement"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Appreciate approximations and errors in real life situations",
+       "outcome": "Appreciate approximations and errors in real life situations (KICD outcome d)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "Why do approximations and errors matter in real life?",
+         "kiq": true,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "Shopkeepers must weigh goods <b>fairly</b>; consumers should check scales.",
+            "Tailors, builders and scientists need <b>accurate</b> measurements.",
+            "Reduce errors: right instrument, read at eye level, <b>repeat</b> and average, estimate first."
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "State two ways of reducing errors in measurement. (2 marks)",
+         "a": "Use the right instrument and repeat the measurement."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t4q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "questions": [
+      {
+       "topic": "Appreciate approximations and errors in real life situations",
+       "q": "Which helps to reduce errors?",
+       "options": [
+        {
+         "text": "Repeating the measurement",
+         "correct": true
+        },
+        {
+         "text": "Guessing",
+         "correct": false
+        },
+        {
+         "text": "Using a broken ruler",
+         "correct": false
+        },
+        {
+         "text": "Reading from the side",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Appreciate approximations and errors in real life situations",
+       "type": "tf",
+       "q": "Shopkeepers should weigh goods accurately.",
+       "answer": true
+      },
+      {
+       "topic": "Appreciate approximations and errors in real life situations",
+       "type": "tf",
+       "q": "Errors never happen in measurement.",
+       "answer": false,
+       "wrong": "Every measurement has some error; we try to make it small."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "game": {
+  "rounds": [
+   {
+    "clue": "A value close to the exact value",
+    "answer": "approximation"
+   },
+   {
+    "clue": "The difference between estimate and actual value",
+    "answer": "error"
+   },
+   {
+    "clue": "A sensible guess of a quantity",
+    "answer": "estimate"
+   },
+   {
+    "clue": "Error as a percentage of the actual value",
+    "answer": "percentage error"
+   }
+  ]
+ },
+ "assessment": {
+  "intro": "Answer all the questions. You will see your results at the end.",
+  "questions": [
+   {
+    "topic": "Approximate quantities in measurements in different situations",
+    "q": "An approximation is a value that is:",
+    "options": [
+     {
+      "text": "Close to the exact value",
+      "correct": true
+     },
+     {
+      "text": "Exactly right",
+      "correct": false
+     },
+     {
+      "text": "Always bigger",
+      "correct": false
+     },
+     {
+      "text": "Always negative",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Approximate quantities in measurements in different situations",
+    "q": "3.46 rounded to 1 decimal place is:",
+    "options": [
+     {
+      "text": "3.5",
+      "correct": true
+     },
+     {
+      "text": "3.4",
+      "correct": false
+     },
+     {
+      "text": "3.6",
+      "correct": false
+     },
+     {
+      "text": "3.46",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Approximate quantities in measurements in different situations",
+    "q": "4567 rounded to the nearest 100 is:",
+    "options": [
+     {
+      "text": "4600",
+      "correct": true
+     },
+     {
+      "text": "4500",
+      "correct": false
+     },
+     {
+      "text": "4570",
+      "correct": false
+     },
+     {
+      "text": "5000",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Determine errors using estimations and actual measurements of quantities",
+    "q": "Error equals:",
+    "options": [
+     {
+      "text": "|estimate − actual|",
+      "correct": true
+     },
+     {
+      "text": "estimate + actual",
+      "correct": false
+     },
+     {
+      "text": "estimate × actual",
+      "correct": false
+     },
+     {
+      "text": "estimate ÷ actual",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Determine errors using estimations and actual measurements of quantities",
+    "q": "Estimate 1.5 m, actual 1.2 m. The error is:",
+    "options": [
+     {
+      "text": "0.3 m",
+      "correct": true
+     },
+     {
+      "text": "2.7 m",
+      "correct": false
+     },
+     {
+      "text": "0.8 m",
+      "correct": false
+     },
+     {
+      "text": "1.8 m",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Determine errors using estimations and actual measurements of quantities",
+    "q": "Rounding 3.46 to 3.5 gives an error of:",
+    "options": [
+     {
+      "text": "0.04",
+      "correct": true
+     },
+     {
+      "text": "0.4",
+      "correct": false
+     },
+     {
+      "text": "0.14",
+      "correct": false
+     },
+     {
+      "text": "0.46",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Determine percentage errors using actual measurements of quantities",
+    "q": "Percentage error is:",
+    "options": [
+     {
+      "text": "(error ÷ actual) × 100",
+      "correct": true
+     },
+     {
+      "text": "(error ÷ estimate) × 10",
+      "correct": false
+     },
+     {
+      "text": "error × actual",
+      "correct": false
+     },
+     {
+      "text": "actual ÷ error",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Determine percentage errors using actual measurements of quantities",
+    "q": "Estimated 12 m, actual 10 m. The percentage error is:",
+    "options": [
+     {
+      "text": "20%",
+      "correct": true
+     },
+     {
+      "text": "2%",
+      "correct": false
+     },
+     {
+      "text": "10%",
+      "correct": false
+     },
+     {
+      "text": "12%",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Determine percentage errors using actual measurements of quantities",
+    "q": "A scale shows 52 kg and the real mass is 50 kg. The percentage error is:",
+    "options": [
+     {
+      "text": "4%",
+      "correct": true
+     },
+     {
+      "text": "2%",
+      "correct": false
+     },
+     {
+      "text": "5%",
+      "correct": false
+     },
+     {
+      "text": "52%",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Appreciate approximations and errors in real life situations",
+    "q": "Which helps to reduce errors?",
+    "options": [
+     {
+      "text": "Repeating the measurement",
+      "correct": true
+     },
+     {
+      "text": "Guessing",
+      "correct": false
+     },
+     {
+      "text": "Using a broken ruler",
+      "correct": false
+     },
+     {
+      "text": "Reading from the side",
+      "correct": false
+     }
+    ]
+   }
+  ]
+ }
+}

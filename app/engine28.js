@@ -4,7 +4,7 @@
 // rendering an MP4, and the beats are plain JSON written by scripts/mathboard.py.
 //   { type:'board', title, beats:[ { say:'caption', clear?:true, dur?:seconds, ops:[ {o:'w', t:'x^2 + 3', x, y, s, c, k:'center'} ... ] } ] }
 // ops: w write | ln line | ar arrow | ov oval | bx box | ck tick | pg polygon | ci circle | dt dot | arc | fr text with fractions | nl number line | ax axes | mat matrix | bar bars
-// In the text of a write op:  x^2  x_1  x^{n+1}  \f{3|4} (a fraction).   Each op may carry w: how much of the beat it takes.
+// In the text of a write op:  x^2  x_1  x^{n+1}  \f{3|4} (a fraction).   Each op may carry wt: how much of the beat it takes (do not use w, which some ops use for their width).
 (function () {
   const W = 1280, H = 640, SCALE = 1, FONT = '"Kalam","Chalkboard SE","Segoe Print",cursive';
   const C = { yellow: '#ffe066', blue: '#4fc3f7', orange: '#ffb74d', pink: '#f48fb1', green: '#81c784', red: '#ef5350', purple: '#b39ddb', white: '#f2f2f2', grey: '#9aa7a2' };
@@ -97,7 +97,7 @@
     (document.fonts && document.fonts.load ? document.fonts.load('bold 30px Kalam') : Promise.resolve()).catch(() => {}).then(() => setTimeout(step, 300));
   })();
   const WT = { w: (o) => Math.max(1, String(o.t || '').length / 9), nl: (o) => 4 + (o.hops || []).length * 1.3, ax: (o) => 3 + ((o.pts || []).length + (o.ls || []).length) * 0.9, mat: (o) => 2 + o.rows.length * o.rows[0].length * 0.3, bar: (o) => 3 + o.vals.length * 0.4, pg: () => 1.4, ci: () => 1.2 };
-  const weight = (op) => op.w || (WT[op.o] ? WT[op.o](op) : 1);
+  const weight = (op) => op.wt || (WT[op.o] ? WT[op.o](op) : 1);
 
   // the explanation is written on the board too, in the strip at the bottom: words come from the caption text, <b> words in yellow
   const TX = 56, TY0 = 530, TLH = 33, TS = 28, TW = 1168;
@@ -106,19 +106,16 @@
     return { lines, n }; };
   const drawSay = (g, lay, p) => { let left = Math.ceil(lay.n * p); g.textBaseline = 'alphabetic'; g.textAlign = 'left'; g.font = `bold ${TS}px ${FONT}`; lay.lines.forEach((ln, i) => { ln.forEach((t) => { if (left <= 0 || /^\s+$/.test(t.w)) return; const part = t.w.slice(0, left); g.fillStyle = t.bold ? C.yellow : '#dfe8e4'; g.fillText(part, TX + t.x, TY0 + i * TLH); left -= t.w.length; }); }); };
 
-  // narration: clips recorded by scripts/make-board-audio.py, found by the hash of the beat's text
-  const fnv = (t) => { let h = 0x811c9dc5; const b = new TextEncoder().encode(t); for (let i = 0; i < b.length; i++) { h = Math.imul(h ^ b[i], 0x01000193) >>> 0; } return h.toString(16).padStart(8, '0'); };
-  let manifest = null; const loadManifest = () => (manifest ? Promise.resolve(manifest) : fetch('audio/math/manifest.json').then((r) => (r.ok ? r.json() : {})).catch(() => ({})).then((m) => (manifest = m)));
+  // playback speed: 1x is deliberately slow (about half the original pace); the learner can go from half of that up to twice
+  const SPEEDS = [0.5, 0.75, 1, 1.25, 1.5, 2], BASE = 0.55;
   kinds.board = (p, v, api) => {
     const sc = el('div', 'scene bd2'); v.append(sc); const cv = document.createElement('canvas'); cv.width = W * SCALE; cv.height = H * SCALE; sc.append(cv); const g = cv.getContext('2d'), B = Board(g), beats = p.beats, N = beats.length;
     const off = document.createElement('canvas'); off.width = cv.width; off.height = cv.height; const og = off.getContext('2d'), OB = Board(og); let cacheK = -1, lay = null, layK = -1;   // finished beats are drawn once into an offscreen board
-    const ctl = el('div', 'vbar2 bd-ctrl', '<button class="vb-play" title="Pause / play (space)">⏸</button><button class="vb-re" title="Watch again from the start">↻</button><div class="vb-track"><i></i></div><span class="vb-note"></span>'); sc.append(ctl);
-    let playing = true, k = 0, t = 0, finished = false, lastDraw = 0, last = performance.now(), dead = false, dirty = true;
-    const dur = beats.map((b) => b.dur || Math.max(2.8, words(b.say) / 2.4 + 1.1, b.ops.reduce((a, o) => a + weight(o), 0) * 0.5)), fast = () => !!window.ictlFast, clip = (i) => (manifest && beats[i].say ? manifest[fnv(beats[i].say)] : null), D = (i) => (fast() ? 0.05 : clip(i) ? Math.max(clip(i).d + 0.8, 2.2) : dur[i]);
-    const au = new Audio(); au.preload = 'auto'; let heard = -1;   // the voice: one clip per beat
-    const startVoice = () => { heard = k; if (fast() || sfx.muted) return; const c = clip(k); if (!c) { try { au.pause(); } catch (_) {} return; } try { au.src = 'audio/math/' + c.f; au.currentTime = 0; const pr = au.play(); if (pr && pr.catch) pr.catch(() => {}); } catch (_) {} const n = clip(k + 1); if (n) { const pre = new Audio(); pre.preload = 'auto'; pre.src = 'audio/math/' + n.f; } };
-    const stopVoice = () => { try { au.pause(); } catch (_) {} };
-    const nEl = ctl.querySelector('.vb-note'), pBtn = ctl.querySelector('.vb-play'), track = ctl.querySelector('.vb-track i');
+    const ctl = el('div', 'vbar2 bd-ctrl', '<button class="vb-play" title="Pause / play (space)">⏸</button><button class="vb-re" title="Watch again from the start">↻</button><button class="vb-sl" title="Slower">-</button><span class="vb-sp"></span><button class="vb-fa" title="Faster">+</button><div class="vb-track"><i></i></div><span class="vb-note"></span>'); sc.append(ctl);
+    let playing = true, k = 0, t = 0, finished = false, lastDraw = 0, last = performance.now(), dead = false, dirty = true, si = Math.max(0, Math.min(SPEEDS.length - 1, store.get('boardSpeed', 2)));
+    const dur = beats.map((b) => b.dur || Math.max(2.8, words(b.say) / 2.4 + 1.1, b.ops.reduce((a, o) => a + weight(o), 0) * 0.5)), fast = () => !!window.ictlFast, D = (i) => (fast() ? 0.05 : dur[i]);
+    const nEl = ctl.querySelector('.vb-note'), pBtn = ctl.querySelector('.vb-play'), track = ctl.querySelector('.vb-track i'), spEl = ctl.querySelector('.vb-sp');
+    const showSpeed = () => { spEl.textContent = SPEEDS[si] + 'x'; ctl.querySelector('.vb-sl').disabled = si === 0; ctl.querySelector('.vb-fa').disabled = si === SPEEDS.length - 1; }; showSpeed();
     const paintBg = (c2) => { const grad = c2.createLinearGradient(0, 0, 0, H); grad.addColorStop(0, '#16302b'); grad.addColorStop(1, '#0f211e'); c2.fillStyle = grad; c2.fillRect(0, 0, W, H); c2.fillStyle = 'rgba(0,0,0,.22)'; c2.fillRect(0, 498, W, H - 498); c2.strokeStyle = 'rgba(255,255,255,.18)'; c2.lineWidth = 2; c2.setLineDash([10, 8]); c2.beginPath(); c2.moveTo(40, 498); c2.lineTo(W - 40, 498); c2.stroke(); c2.setLineDash([]); };
     const runBeat = (b2, board, q) => { const ops = b2.ops || [], ws = ops.map(weight), tot = ws.reduce((a, c) => a + c, 0); let acc = 0; ops.forEach((op, j) => { const pj = clamp((q * tot - acc) / ws[j]); acc += ws[j]; if (pj > 0) board.run(op, pj); }); };
     const fromOf = (kk) => { let f = 0; for (let i = 0; i <= kk; i++) if (beats[i].clear) f = i; return f; };
@@ -128,20 +125,25 @@
       if (layK !== k) { lay = layoutSay(g, beats[k].say); layK = k; } drawSay(g, lay, clamp(t / Math.max(0.01, D(k) * 0.85)));
       if (B.pen && playing && !finished) { g.fillStyle = 'rgba(255,255,255,.9)'; g.beginPath(); g.arc(B.pen[0] + 3, B.pen[1] + 3, 5, 0, 7); g.fill(); g.fillStyle = 'rgba(255,230,102,.35)'; g.beginPath(); g.arc(B.pen[0] + 3, B.pen[1] + 3, 11, 0, 7); g.fill(); }
       nEl.textContent = `${k + 1} / ${N}`; track.style.width = Math.round(((k + clamp(t / D(k))) / N) * 100) + '%'; };
-    const done = () => { if (finished) return; finished = true; stopVoice(); api.record(true); api.unlock(); sfx.play('cheer'); strip(sc, 'Click on Next to continue, or the replay button to watch again.', true); };
+    const done = () => { if (finished) return; finished = true; api.record(true); api.unlock(); sfx.play('cheer'); strip(sc, 'Click on Next to continue, or the replay button to watch again.', true); };
     const tick = (now) => { if (dead || !sc.isConnected) return; const dt = Math.min(0.1, (now - last) / 1000); last = now;
-      if (playing && !finished) { t += dt; dirty = true; if (heard !== k) startVoice(); if (t >= D(k)) { if (k < N - 1) { k++; t = 0; } else { t = D(k); done(); } } }
-      if (dirty && (now - lastDraw >= 30 || !playing)) { draw(); dirty = false; lastDraw = now; } requestAnimationFrame(tick); };   // about 30 pictures a second is plenty for chalk and keeps older computers smooth
-    const setPlay = (on) => { playing = on; pBtn.textContent = on ? '⏸' : '▶'; dirty = true; try { if (on) { if (heard === k && au.src && !au.ended && !fast() && !sfx.muted) { const pr = au.play(); if (pr && pr.catch) pr.catch(() => {}); } } else au.pause(); } catch (_) {} };
+      try {
+        if (playing && !finished) { t += dt * (fast() ? 1 : BASE * SPEEDS[si]); dirty = true; if (t >= D(k)) { if (k < N - 1) { k++; t = 0; } else { t = D(k); done(); } } }
+        if (dirty && (now - lastDraw >= 30 || !playing)) { draw(); dirty = false; lastDraw = now; }
+      } catch (e) { console.error('board', e); }   // one bad frame must never stop the lesson
+      requestAnimationFrame(tick); };   // about 30 pictures a second is plenty for chalk and keeps older computers smooth
+    const setPlay = (on) => { playing = on; pBtn.textContent = on ? '⏸' : '▶'; dirty = true; };
     pBtn.onclick = () => { sfx.play('click'); setPlay(!playing); };
-    ctl.querySelector('.vb-re').onclick = () => { sfx.play('click'); stopVoice(); heard = -1; k = 0; t = 0; finished = false; setPlay(true); strip(sc, 'Watch the board.'); dirty = true; };
+    ctl.querySelector('.vb-re').onclick = () => { sfx.play('click'); k = 0; t = 0; finished = false; setPlay(true); strip(sc, 'Watch the board.'); dirty = true; };
+    const setSpeed = (d) => { si = Math.max(0, Math.min(SPEEDS.length - 1, si + d)); store.set('boardSpeed', si); showSpeed(); sfx.play('click'); };
+    ctl.querySelector('.vb-sl').onclick = () => setSpeed(-1); ctl.querySelector('.vb-fa').onclick = () => setSpeed(1);
     const keyf = (e) => { if (!sc.isConnected) return removeEventListener('keydown', keyf); if (e.code === 'Space' && e.target === document.body) { e.preventDefault(); setPlay(!playing); } }; addEventListener('keydown', keyf);
-    strip(sc, 'Watch the board. Next skips ahead; the arrow replays.');
-    Promise.all([(document.fonts && document.fonts.load ? document.fonts.load('bold 30px Kalam') : Promise.resolve()).catch(() => {}), loadManifest()]).then(() => { last = performance.now(); requestAnimationFrame(tick); });
-    window.__board = { get voice() { return au; }, seek(i, f) { k = i; t = D(i) * f; setPlay(false); dirty = true; draw(); }, steps: N, get k() { return k; }, get done() { return finished; }, run() { const lp = () => { if (finished || dead) return; if (!playing) setPlay(true); setTimeout(lp, 50); }; lp(); } };
-    const advance = () => { if (finished && k >= N - 1 && t >= D(k)) return false; if (t < D(k) - 0.01) { t = D(k); stopVoice(); dirty = true; return true; } if (k < N - 1) { k++; t = 0; dirty = true; return true; } done(); return false; };
-    const back = () => { if (t > 0.4) { t = 0; heard = -1; dirty = true; return true; } if (k > 0) { k--; t = 0; heard = -1; finished = false; dirty = true; return true; } return false; };
-    return { gate: true, advance, back, destroy() { dead = true; stopVoice(); } };
+    strip(sc, 'Watch the board. Next skips ahead; the arrow replays; + and - change the speed.');
+    (document.fonts && document.fonts.load ? document.fonts.load('bold 30px Kalam') : Promise.resolve()).catch(() => {}).then(() => { last = performance.now(); requestAnimationFrame(tick); });
+    window.__board = { get dur() { return dur; }, get playing() { return playing; }, get t() { return t; }, get fin() { return finished; }, seek(i, f) { k = i; t = D(i) * f; setPlay(false); dirty = true; draw(); }, speed: (i) => { si = i; showSpeed(); }, steps: N, get k() { return k; }, get done() { return finished; }, run() { const lp = () => { if (finished || dead) return; if (!playing) setPlay(true); setTimeout(lp, 50); }; lp(); } };
+    const advance = () => { if (finished && k >= N - 1 && t >= D(k)) return false; if (t < D(k) - 0.01) { t = D(k); dirty = true; return true; } if (k < N - 1) { k++; t = 0; dirty = true; return true; } done(); return false; };
+    const back = () => { if (t > 0.4) { t = 0; dirty = true; return true; } if (k > 0) { k--; t = 0; finished = false; dirty = true; return true; } return false; };
+    return { gate: true, advance, back, destroy() { dead = true; } };
   };
   // the small status helper used by the other kit pages
   const strip = (sc, t, ready) => { let b = sc.querySelector('.fsn-bar'); if (!b) { b = el('div', 'fsn-bar'); sc.append(b); } b.innerHTML = `<span>${t}</span>`; b.classList.toggle('ready', !!ready); };

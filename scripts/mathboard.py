@@ -4,10 +4,10 @@ Y, BL, OR, PK, GR, RD, PU, WH, GY = 'yellow', 'blue', 'orange', 'pink', 'green',
 M = '−'     # minus sign
 def n(v): return str(v).replace('-', M)   # -3 -> '-3' with the real minus
 
-def W(t, x, y, s=42, c=WH, k=None, w=None):
+def W(t, x, y, s=42, c=WH, k=None, wt=None):
     o = {'o': 'w', 't': t, 'x': x, 'y': y, 's': s, 'c': c}
     if k: o['k'] = k
-    if w: o['w'] = w
+    if wt: o['wt'] = wt
     return o
 def LN(a, b, c=WH, width=None, ctrl=None):
     o = {'o': 'ln', 'a': list(a), 'b': list(b), 'c': c}

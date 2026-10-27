@@ -89,6 +89,13 @@
       default: return null; } };
     return { run, get pen() { return pen; }, resetPen() { pen = null; } };
   }
+  // A cold canvas font is slow the first time each size is used, which made the first board stutter on older computers.
+  // Warm every size the boards use once, in small chunks, as soon as the page has loaded.
+  (function () {
+    const sizes = [18, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40, 42, 44, 46, 48, 52, 54, 56, 58, 60, 62, 64, 66, 70, 80, 84, 96, 100], c2 = document.createElement('canvas').getContext('2d'); let i = 0;
+    const step = () => { for (let n = 0; n < 3 && i < sizes.length; n++, i++) { c2.font = `bold ${sizes[i]}px ${FONT}`; c2.measureText('0123456789 abcdefghijklmnopqrstuvwxyz ABCDEFGHIJKLMNOPQRSTUVWXYZ −×÷°'); c2.fillText('Aa 123 −', 0, 20); } if (i < sizes.length) setTimeout(step, 40); };
+    (document.fonts && document.fonts.load ? document.fonts.load('bold 30px Kalam') : Promise.resolve()).catch(() => {}).then(() => setTimeout(step, 300));
+  })();
   const WT = { w: (o) => Math.max(1, String(o.t || '').length / 9), nl: (o) => 4 + (o.hops || []).length * 1.3, ax: (o) => 3 + ((o.pts || []).length + (o.ls || []).length) * 0.9, mat: (o) => 2 + o.rows.length * o.rows[0].length * 0.3, bar: (o) => 3 + o.vals.length * 0.4, pg: () => 1.4, ci: () => 1.2 };
   const weight = (op) => op.w || (WT[op.o] ? WT[op.o](op) : 1);
 

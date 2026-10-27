@@ -6,7 +6,7 @@
 // ops: w write | ln line | ar arrow | ov oval | bx box | ck tick | pg polygon | ci circle | dt dot | arc | fr text with fractions | nl number line | ax axes | mat matrix | bar bars
 // In the text of a write op:  x^2  x_1  x^{n+1}  \f{3|4} (a fraction).   Each op may carry w: how much of the beat it takes.
 (function () {
-  const W = 1280, H = 640, SCALE = 1.2, FONT = '"Kalam","Chalkboard SE","Segoe Print",cursive';
+  const W = 1280, H = 640, SCALE = 1, FONT = '"Kalam","Chalkboard SE","Segoe Print",cursive';
   const C = { yellow: '#ffe066', blue: '#4fc3f7', orange: '#ffb74d', pink: '#f48fb1', green: '#81c784', red: '#ef5350', purple: '#b39ddb', white: '#f2f2f2', grey: '#9aa7a2' };
   const clamp = (v) => Math.max(0, Math.min(1, v));
   const col = (c) => C[c] || c || C.white;
@@ -103,7 +103,7 @@
     const sc = el('div', 'scene bd2'); v.append(sc); const cv = document.createElement('canvas'); cv.width = W * SCALE; cv.height = H * SCALE; sc.append(cv); const g = cv.getContext('2d'), B = Board(g), beats = p.beats, N = beats.length;
     const off = document.createElement('canvas'); off.width = cv.width; off.height = cv.height; const og = off.getContext('2d'), OB = Board(og); let cacheK = -1, lay = null, layK = -1;   // finished beats are drawn once into an offscreen board
     const ctl = el('div', 'vbar2 bd-ctrl', '<button class="vb-play" title="Pause / play (space)">⏸</button><button class="vb-re" title="Watch again from the start">↻</button><div class="vb-track"><i></i></div><span class="vb-note"></span>'); sc.append(ctl);
-    let playing = true, k = 0, t = 0, finished = false, last = performance.now(), dead = false, dirty = true;
+    let playing = true, k = 0, t = 0, finished = false, lastDraw = 0, last = performance.now(), dead = false, dirty = true;
     const dur = beats.map((b) => b.dur || Math.max(2.8, words(b.say) / 2.4 + 1.1, b.ops.reduce((a, o) => a + weight(o), 0) * 0.5)), fast = () => !!window.ictlFast, D = (i) => (fast() ? 0.05 : dur[i]);
     const nEl = ctl.querySelector('.vb-note'), pBtn = ctl.querySelector('.vb-play'), track = ctl.querySelector('.vb-track i');
     const paintBg = (c2) => { const grad = c2.createLinearGradient(0, 0, 0, H); grad.addColorStop(0, '#16302b'); grad.addColorStop(1, '#0f211e'); c2.fillStyle = grad; c2.fillRect(0, 0, W, H); c2.fillStyle = 'rgba(0,0,0,.22)'; c2.fillRect(0, 498, W, H - 498); c2.strokeStyle = 'rgba(255,255,255,.18)'; c2.lineWidth = 2; c2.setLineDash([10, 8]); c2.beginPath(); c2.moveTo(40, 498); c2.lineTo(W - 40, 498); c2.stroke(); c2.setLineDash([]); };
@@ -118,7 +118,7 @@
     const done = () => { if (finished) return; finished = true; api.record(true); api.unlock(); sfx.play('cheer'); strip(sc, 'Click on Next to continue, or the replay button to watch again.', true); };
     const tick = (now) => { if (dead || !sc.isConnected) return; const dt = Math.min(0.1, (now - last) / 1000); last = now;
       if (playing && !finished) { t += dt; dirty = true; if (t >= D(k)) { if (k < N - 1) { k++; t = 0; } else { t = D(k); done(); } } }
-      if (dirty) { draw(); dirty = false; } requestAnimationFrame(tick); };
+      if (dirty && (now - lastDraw >= 30 || !playing)) { draw(); dirty = false; lastDraw = now; } requestAnimationFrame(tick); };   // about 30 pictures a second is plenty for chalk and keeps older computers smooth
     const setPlay = (on) => { playing = on; pBtn.textContent = on ? '⏸' : '▶'; dirty = true; };
     pBtn.onclick = () => { sfx.play('click'); setPlay(!playing); };
     ctl.querySelector('.vb-re').onclick = () => { sfx.play('click'); k = 0; t = 0; finished = false; setPlay(true); strip(sc, 'Watch the board.'); dirty = true; };

@@ -32,6 +32,9 @@ def CI(x, y, r, c=WH, fill=None):
     if fill: o['fill'] = fill
     return o
 def ARC(x, y, r, a0, a1, c=WH): return {'o': 'arc', 'x': x, 'y': y, 'r': r, 'a0': a0, 'a1': a1, 'c': c}
+def IM(src, x, y, w, h):
+    """a picture (a notes-kit picture key such as 'planks', 'icon:log' or 'pic:p-grain') that fades in on the board inside the box x, y, w, h"""
+    return {'o': 'im', 'src': src, 'x': x, 'y': y, 'w': w, 'h': h}
 def NL(mn, mx, marks=None, hops=None, x=140, y=300, w=1000, step=1, label=1, ls=26):
     return {'o': 'nl', 'x': x, 'y': y, 'w': w, 'min': mn, 'max': mx, 'step': step, 'label': label, 'marks': marks or [], 'hops': hops or [], 'ls': ls}
 def AX(x, y, w, h, xmin, xmax, ymin, ymax, pts=None, ls=None, step=1, grid=True):

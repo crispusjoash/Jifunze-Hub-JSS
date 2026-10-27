@@ -23,6 +23,10 @@
   const boxPts = (x, y, w, h) => [].concat(curve([x, y], [x + w, y + 2], null, 14), curve([x + w, y + 2], [x + w - 2, y + h], null, 10), curve([x + w - 2, y + h], [x + 1, y + h - 2], null, 14), curve([x + 1, y + h - 2], [x - 2, y - 5], null, 10));
   const polyPts = (P, close) => { const out = []; const n = P.length; for (let i = 0; i < (close ? n : n - 1); i++) out.push(...curve(P[i], P[(i + 1) % n], null, 18)); return out; };
 
+  // 'im' op: a picture (a cut-out photo or icon, looked up by the notes kit's picture keys) fades in on the board; pictures are loaded before the lesson starts
+  const PICS = {};
+  const picture = (key) => { if (!(key in PICS)) { const src = window.__imgSrc ? window.__imgSrc(key) : ''; if (!src) { PICS[key] = null; return null; } const im = new Image(); im.src = src; PICS[key] = im; } return PICS[key]; };
+  const preload = (beats, ms = 2500) => { const ims = []; beats.forEach((b) => (b.ops || []).forEach((o) => { if (o.o === 'im') { const im = picture(o.src); if (im && !im.complete) ims.push(new Promise((r) => { im.onload = im.onerror = r; })); } })); return ims.length ? Promise.race([Promise.all(ims), new Promise((r) => setTimeout(r, ms))]) : Promise.resolve(); };
   function Board(g) {
     let pen = null;
     const stroke = (pts, p, o = {}) => { if (p <= 0 || !pts.length) return; const n = Math.max(2, Math.ceil(pts.length * p)); g.strokeStyle = col(o.c); g.lineWidth = o.width || 4.5; g.lineCap = g.lineJoin = 'round'; g.beginPath(); g.moveTo(...pts[0]); for (let i = 1; i < n; i++) g.lineTo(...pts[i]); g.stroke(); if (p < 1) pen = pts[n - 1]; };
@@ -86,6 +90,7 @@
       case 'ax': return axes(op, p);
       case 'mat': return matrix(op, p);
       case 'bar': return bars(op, p);
+      case 'im': { const im = picture(op.src); if (!im || !im.complete || !im.naturalWidth) return null; const r = Math.min(op.w / im.naturalWidth, op.h / im.naturalHeight), w = im.naturalWidth * r, h = im.naturalHeight * r; g.save(); g.globalAlpha = clamp(p * 1.6); g.drawImage(im, op.x + (op.w - w) / 2, op.y + (op.h - h) / 2 + (1 - clamp(p)) * 14, w, h); g.restore(); return null; }
       default: return null; } };
     return { run, get pen() { return pen; }, resetPen() { pen = null; } };
   }
@@ -96,7 +101,7 @@
     const step = () => { for (let n = 0; n < 3 && i < sizes.length; n++, i++) { c2.font = `bold ${sizes[i]}px ${FONT}`; c2.measureText('0123456789 abcdefghijklmnopqrstuvwxyz ABCDEFGHIJKLMNOPQRSTUVWXYZ −×÷°'); c2.fillText('Aa 123 −', 0, 20); } if (i < sizes.length) setTimeout(step, 40); };
     (document.fonts && document.fonts.load ? document.fonts.load('bold 30px Kalam') : Promise.resolve()).catch(() => {}).then(() => setTimeout(step, 300));
   })();
-  const WT = { w: (o) => Math.max(1, String(o.t || '').length / 9), nl: (o) => 4 + (o.hops || []).length * 1.3, ax: (o) => 3 + ((o.pts || []).length + (o.ls || []).length) * 0.9, mat: (o) => 2 + o.rows.length * o.rows[0].length * 0.3, bar: (o) => 3 + o.vals.length * 0.4, pg: () => 1.4, ci: () => 1.2 };
+  const WT = { w: (o) => Math.max(1, String(o.t || '').length / 9), nl: (o) => 4 + (o.hops || []).length * 1.3, ax: (o) => 3 + ((o.pts || []).length + (o.ls || []).length) * 0.9, mat: (o) => 2 + o.rows.length * o.rows[0].length * 0.3, bar: (o) => 3 + o.vals.length * 0.4, pg: () => 1.4, ci: () => 1.2, im: () => 0.9 };
   const weight = (op) => op.wt || (WT[op.o] ? WT[op.o](op) : 1);
 
   // the explanation is written on the board too, in the strip at the bottom: words come from the caption text, <b> words in yellow
@@ -149,7 +154,7 @@
     ctl.querySelector('.vb-sl').onclick = () => setSpeed(-1); ctl.querySelector('.vb-fa').onclick = () => setSpeed(1);
     const keyf = (e) => { if (!sc.isConnected) return removeEventListener('keydown', keyf); if (e.code === 'Space' && e.target === document.body) { e.preventDefault(); setPlay(!playing); } }; addEventListener('keydown', keyf);
     strip(sc, 'Watch the board. Next skips ahead; the arrow replays; + and - change the speed.');
-    (document.fonts && document.fonts.load ? document.fonts.load('bold 30px Kalam') : Promise.resolve()).catch(() => {}).then(() => { last = performance.now(); requestAnimationFrame(tick); });
+    (document.fonts && document.fonts.load ? document.fonts.load('bold 30px Kalam') : Promise.resolve()).catch(() => {}).then(() => preload(beats)).then(() => { last = performance.now(); requestAnimationFrame(tick); });
     window.__board = { get chalk() { return Chalk.on; }, get dur() { return dur; }, get playing() { return playing; }, get t() { return t; }, get fin() { return finished; }, seek(i, f) { k = i; t = D(i) * f; setPlay(false); dirty = true; draw(); }, speed: (i) => { si = i; showSpeed(); }, steps: N, get k() { return k; }, get done() { return finished; }, run() { const lp = () => { if (finished || dead) return; if (!playing) setPlay(true); setTimeout(lp, 50); }; lp(); } };
     const advance = () => { if (finished && k >= N - 1 && t >= D(k)) return false; if (t < D(k) - 0.01) { t = D(k); dirty = true; return true; } if (k < N - 1) { k++; t = 0; dirty = true; return true; } done(); return false; };
     const back = () => { if (t > 0.4) { t = 0; dirty = true; return true; } if (k > 0) { k--; t = 0; finished = false; dirty = true; return true; } return false; };

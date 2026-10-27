@@ -1,7 +1,7 @@
 """Layout check for the maths board lessons: every drawing and label must sit inside the board (x 20..1262, y 40..492, above the written
 explanation) and each explanation must fit the three lines it is written on.  Usage: python scripts/mathcheck.py [module json ...]"""
 import glob, json, os, re, sys
-MD = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content', 'grade9', 'mathematics')
+MD = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content', 'grade9', os.environ.get('CHECK_DIR', 'mathematics'))   # CHECK_DIR=pre-technical checks the Pre-Technical boards
 def tw(t, s):
     t = re.sub(r'\\f\{([^|]*)\|([^}]*)\}', lambda m: m.group(1) if len(m.group(1)) > len(m.group(2)) else m.group(2), t)
     t = re.sub(r'[\^_]\{?([^}\s]*)\}?', lambda m: m.group(1), t)

@@ -1,2018 +1,2989 @@
 {
-  "id": "g9-pts-2-2",
-  "title": "Visual Programming",
-  "hero": "baraka",
-  "draft": true,
-  "kiq": [
-    "How are applications developed using visual programming software?"
-  ],
-  "outcomes": [
-    {
-      "id": "a",
-      "text": "Explain the application areas of visual programming software in solving problems",
-      "topic": "Explain the application areas of visual programming software in solving problems"
-    },
-    {
-      "id": "b",
-      "text": "Create an application using visual programming software for solving problems in day-to-day life",
-      "topic": "Create an application using visual programming software for solving problems"
-    },
-    {
-      "id": "c",
-      "text": "Embrace the use of visual programming in day-to-day life",
-      "topic": "Embrace the use of visual programming in day-to-day life"
-    }
-  ],
-  "glossary": [
-    {
-      "term": "Visual programming",
-      "def": "Making programs by snapping together blocks or connecting pictures instead of typing lines of code."
-    },
-    {
-      "term": "Block",
-      "def": "A piece of a program that does one job, such as moving a character or asking a question."
-    },
-    {
-      "term": "Sprite",
-      "def": "A character or object on the stage that the program controls."
-    },
-    {
-      "term": "Stage",
-      "def": "The screen area where the program runs and you see the result."
-    },
-    {
-      "term": "Script",
-      "def": "A stack of blocks that runs from top to bottom."
-    },
-    {
-      "term": "Loop",
-      "def": "A block that repeats the blocks inside it a number of times."
-    },
-    {
-      "term": "Condition",
-      "def": "A test, such as \"if the answer is yes\", that decides which blocks run."
-    },
-    {
-      "term": "Debugging",
-      "def": "Finding and fixing mistakes in a program."
-    }
-  ],
-  "topics": [
-    {
-      "id": "t1",
-      "title": "Explain the application areas of visual programming software in solving problems",
-      "items": [
-        {
-          "id": "nt",
-          "type": "lesson",
-          "title": "Notes",
-          "pages": [
-            {
-              "type": "npad",
-              "title": "What is visual programming?",
-              "pics": [
-                {
-                  "img": "char:amani:point",
-                  "label": "",
-                  "x": 227,
-                  "y": 11,
-                  "w": 186
-                }
-              ],
-              "steps": [
-                {
-                  "t": "<p>A way of making programs by <b>snapping blocks together</b> instead of typing code</p><p>Each block does <b>one job</b>, such as move, say, repeat or ask</p>"
-                },
-                {
-                  "t": "<p>Blocks only fit together in ways that <b>make sense</b>, so beginners make fewer errors</p><p>You press <b>Run</b> and see the result straight away on the <b>stage</b></p>"
-                },
-                {
-                  "t": "<p>It is used to learn programming and to build <b>real, useful apps</b> quickly</p>"
-                }
-              ],
-              "poses": [
-                "point",
-                "think",
-                "wave",
-                "point"
-              ]
-            },
-            {
-              "type": "npad",
-              "title": "Application areas of visual programming",
-              "pics": [
-                {
-                  "img": "char:amani:point",
-                  "label": "",
-                  "x": 227,
-                  "y": 11,
-                  "w": 186
-                }
-              ],
-              "steps": [
-                {
-                  "t": "<p><b>Games:</b> a character that moves, scores points and avoids obstacles</p><p><b>Interactive stories:</b> characters that talk and scenes that change</p>"
-                },
-                {
-                  "t": "<p><b>Animations:</b> moving pictures, cartoons and greeting cards</p><p><b>Learning apps:</b> quizzes, spelling and maths practice</p>"
-                },
-                {
-                  "t": "<p><b>Simulations:</b> traffic lights, plant growth, and how a ladder slips</p><p><b>Everyday tools:</b> calculators, reminders and checklists</p>"
-                },
-                {
-                  "t": "<p><b>Controlling devices:</b> robots and small sensors</p>"
-                }
-              ],
-              "poses": [
-                "point",
-                "think",
-                "wave",
-                "point"
-              ]
-            },
-            {
-              "type": "npad",
-              "title": "Solving problems with visual programming",
-              "pics": [
-                {
-                  "img": "char:amani:point",
-                  "label": "",
-                  "x": 227,
-                  "y": 11,
-                  "w": 186
-                }
-              ],
-              "steps": [
-                {
-                  "t": "<p><b>Learning:</b> a quiz app helps a class revise for a test</p><p><b>Farming:</b> a reminder app tells a farmer when to water or spray</p>"
-                },
-                {
-                  "t": "<p><b>Business:</b> a calculator app adds up prices and change for a kiosk</p><p><b>Safety:</b> a checklist app reminds workers to check a ladder before climbing</p>"
-                },
-                {
-                  "t": "<p><b>Health:</b> an animated story teaches handwashing to young children</p><p><b>Community:</b> a game that teaches road safety to pupils</p>"
-                }
-              ],
-              "poses": [
-                "point",
-                "think",
-                "wave",
-                "point"
-              ]
-            },
-            {
-              "type": "explore",
-              "bg": "bright-1",
-              "title": "The parts of a visual programming screen",
-              "img": {
-                "vpl": true
-              },
-              "parts": [
-                {
-                  "label": "Run bar",
-                  "text": "The green flag runs your program. The red square stops it.",
-                  "at": "run"
-                },
-                {
-                  "label": "Block categories",
-                  "text": "Blocks are grouped by colour and job: Motion, Looks, Control, Sensing and more.",
-                  "at": "cats"
-                },
-                {
-                  "label": "Block palette",
-                  "text": "The blocks you can use. Drag a block, or click it, to add it to your script.",
-                  "at": "blocks"
-                },
-                {
-                  "label": "Script area",
-                  "text": "Where you snap blocks together. The program runs from the top block downwards.",
-                  "at": "script"
-                },
-                {
-                  "label": "Hat block",
-                  "text": "A block that starts the script, such as \"when green flag clicked\".",
-                  "at": "hat"
-                },
-                {
-                  "label": "Stage",
-                  "text": "The screen where the program runs and you see what it does.",
-                  "at": "stage"
-                },
-                {
-                  "label": "Sprite",
-                  "text": "The character or object that your blocks control. Here it is the owl.",
-                  "at": "sprite"
-                }
-              ],
-              "bg0": "school"
-            }
-          ]
-        },
-        {
-          "id": "pr",
-          "type": "lesson",
-          "title": "Practice",
-          "pages": [
-            {
-              "type": "match",
-              "bg": "bright-4",
-              "char": "zuri",
-              "prompt": "Match each problem to the kind of app that could solve it",
-              "pairs": [
-                [
-                  "Pupils want to revise for a test",
-                  "A quiz app"
-                ],
-                [
-                  "A farmer keeps forgetting to water seedlings",
-                  "A reminder app"
-                ],
-                [
-                  "A kiosk owner must add up prices",
-                  "A calculator app"
-                ],
-                [
-                  "Children need to learn handwashing steps",
-                  "An animated story"
-                ],
-                [
-                  "A club wants a fun way to teach road safety",
-                  "A game"
-                ]
-              ],
-              "bg0": "school"
-            },
-            {
-              "type": "sort",
-              "bg": "bright-7",
-              "char": "zuri",
-              "prompt": "Which application area does each idea belong to?",
-              "bins": [
-                {
-                  "id": "g",
-                  "label": "Games",
-                  "icon": "ghs-exclam"
-                },
-                {
-                  "id": "s",
-                  "label": "Stories and animations",
-                  "icon": "tArt"
-                },
-                {
-                  "id": "u",
-                  "label": "Useful tools",
-                  "icon": "tCoding"
-                }
-              ],
-              "items": [
-                {
-                  "label": "A character that collects stars",
-                  "icon": "tSport",
-                  "bin": "g"
-                },
-                {
-                  "label": "A cartoon that waves hello",
-                  "icon": "tArt",
-                  "bin": "s"
-                },
-                {
-                  "label": "A shopping calculator",
-                  "icon": "tCoding",
-                  "bin": "u"
-                },
-                {
-                  "label": "A race against time",
-                  "icon": "tSport",
-                  "bin": "g"
-                },
-                {
-                  "label": "A story with talking animals",
-                  "icon": "tArt",
-                  "bin": "s"
-                },
-                {
-                  "label": "A watering reminder",
-                  "icon": "tFarming",
-                  "bin": "u"
-                }
-              ],
-              "bg0": "school"
-            },
-            {
-              "type": "activity",
-              "title": "Where programs help",
-              "intro": "Find problems that an app could solve.",
-              "tasks": [
-                "List three everyday problems at school or home.",
-                "For each, say how a simple app could help.",
-                "Choose the best idea and describe what the app would do."
-              ],
-              "materials": [],
-              "guide": "zuri"
-            }
-          ]
-        },
-        {
-          "id": "rv",
-          "type": "lesson",
-          "title": "Revision notes",
-          "pages": [
-            {
-              "type": "revnotes",
-              "auto": true,
-              "v": 2,
-              "title": "Explain the application areas of visual programming software in solving problems",
-              "outcome": "Explain the application areas of visual programming software in solving problems (KICD outcome a)",
-              "sections": [
-                {
-                  "t": "q",
-                  "h": "What is visual programming?",
-                  "kiq": false,
-                  "b": [
-                    {
-                      "k": "p",
-                      "p": "<b>Visual programming</b> is a way of making programs by <b>snapping blocks together</b> instead of typing code."
-                    },
-                    {
-                      "k": "ul",
-                      "items": [
-                        "Each block does <b>one job</b>, such as move, say, repeat or ask.",
-                        "Blocks only fit together in ways that make sense, so beginners make <b>fewer errors</b>.",
-                        "You press <b>Run</b> and see the result straight away on the stage.",
-                        "It is used to <b>learn programming</b> and to build real, useful apps quickly."
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "t": "q",
-                  "h": "What are the application areas of visual programming software?",
-                  "kiq": false,
-                  "b": [
-                    {
-                      "k": "table",
-                      "cols": [
-                        "Area",
-                        "Example"
-                      ],
-                      "rows": [
-                        [
-                          "<b>Games</b>",
-                          "A character that moves, scores points and avoids obstacles"
-                        ],
-                        [
-                          "<b>Interactive stories</b>",
-                          "Characters that talk and scenes that change"
-                        ],
-                        [
-                          "<b>Animations</b>",
-                          "Moving pictures, cartoons and greeting cards"
-                        ],
-                        [
-                          "<b>Learning apps</b>",
-                          "Quizzes, spelling and maths practice"
-                        ],
-                        [
-                          "<b>Simulations</b>",
-                          "Traffic lights, plant growth, how a ladder slips"
-                        ],
-                        [
-                          "<b>Everyday tools</b>",
-                          "Calculators, reminders and checklists"
-                        ],
-                        [
-                          "<b>Controlling devices</b>",
-                          "Robots and small sensors"
-                        ]
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "t": "q",
-                  "h": "How does visual programming solve problems?",
-                  "kiq": false,
-                  "b": [
-                    {
-                      "k": "table",
-                      "cols": [
-                        "Problem area",
-                        "App that solves it"
-                      ],
-                      "rows": [
-                        [
-                          "<b>Learning</b>",
-                          "A quiz app helps a class revise for a test"
-                        ],
-                        [
-                          "<b>Farming</b>",
-                          "A reminder app tells a farmer when to water or spray"
-                        ],
-                        [
-                          "<b>Business</b>",
-                          "A calculator app adds up prices and change for a kiosk"
-                        ],
-                        [
-                          "<b>Safety</b>",
-                          "A checklist app reminds workers to check a ladder before climbing"
-                        ],
-                        [
-                          "<b>Health</b>",
-                          "An animated story teaches handwashing to young children"
-                        ],
-                        [
-                          "<b>Community</b>",
-                          "A game that teaches road safety to pupils"
-                        ]
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "t": "q",
-                  "h": "What are the parts of a visual programming screen?",
-                  "kiq": false,
-                  "b": [
-                    {
-                      "k": "dia",
-                      "cap": "The parts of a visual programming screen",
-                      "d": {
-                        "type": "vplscreen"
-                      }
-                    },
-                    {
-                      "k": "table",
-                      "cols": [
-                        "No.",
-                        "Part",
-                        "What it does"
-                      ],
-                      "rows": [
-                        [
-                          "1",
-                          "<b>Run bar</b>",
-                          "The green flag runs your program; the red square stops it"
-                        ],
-                        [
-                          "2",
-                          "<b>Block categories</b>",
-                          "Blocks are grouped by colour and job: Motion, Looks, Control, Sensing and more"
-                        ],
-                        [
-                          "3",
-                          "<b>Block palette</b>",
-                          "The blocks you can pick and drag"
-                        ],
-                        [
-                          "4",
-                          "<b>Script area</b>",
-                          "Where you snap blocks together to build the program"
-                        ],
-                        [
-                          "5",
-                          "<b>Stage</b>",
-                          "Where the program runs and you see the result"
-                        ],
-                        [
-                          "6",
-                          "<b>Sprite list</b>",
-                          "The characters and objects used in the program"
-                        ]
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "exam": [
-                {
-                  "q": "Which are application areas of visual programming? (4 marks)<div class=\"rv-opts\"><b>A.</b> Games &nbsp;|&nbsp; <b>B.</b> Interactive stories &nbsp;|&nbsp; <b>C.</b> Animations &nbsp;|&nbsp; <b>D.</b> Quizzes and learning apps &nbsp;|&nbsp; <b>E.</b> Making paper</div>",
-                  "a": "Games; Interactive stories; Animations; Quizzes and learning apps."
-                },
-                {
-                  "q": "True or false? <i>In visual programming you build programs by snapping blocks together</i> (1 mark)",
-                  "a": "True."
-                },
-                {
-                  "q": "How can a farmer use a visual programming app? (1 mark)<div class=\"rv-opts\"><b>A.</b> As a reminder to water or spray the crops &nbsp;|&nbsp; <b>B.</b> To print money &nbsp;|&nbsp; <b>C.</b> To change the weather</div>",
-                  "a": "As a reminder to water or spray the crops."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "t1q",
-          "type": "quiz",
-          "title": "Quick questions",
-          "intro": "Let us check what you learned in this topic. Try the 7 questions that follow.",
-          "questions": [
-            {
-              "topic": "Explain the application areas of visual programming software in solving problems",
-              "q": "Which are application areas of visual programming?",
-              "options": [
-                {
-                  "text": "Games",
-                  "correct": true
-                },
-                {
-                  "text": "Interactive stories",
-                  "correct": true
-                },
-                {
-                  "text": "Animations",
-                  "correct": true
-                },
-                {
-                  "text": "Quizzes and learning apps",
-                  "correct": true
-                },
-                {
-                  "text": "Making paper",
-                  "correct": false
-                }
-              ]
-            },
-            {
-              "topic": "Explain the application areas of visual programming software in solving problems",
-              "type": "tf",
-              "q": "In visual programming you build programs by snapping blocks together.",
-              "answer": true
-            },
-            {
-              "topic": "Explain the application areas of visual programming software in solving problems",
-              "q": "How can a farmer use a visual programming app?",
-              "options": [
-                {
-                  "text": "As a reminder to water or spray the crops",
-                  "correct": true
-                },
-                {
-                  "text": "To print money",
-                  "correct": false
-                },
-                {
-                  "text": "To change the weather",
-                  "correct": false
-                }
-              ]
-            },
-            {
-              "topic": "Explain the application areas of visual programming software in solving problems",
-              "type": "fill",
-              "q": "Fill the gaps",
-              "text": "In visual programming you drag and snap {1} together, and the result appears on the {2}.",
-              "answers": [
-                "blocks",
-                "stage"
-              ],
-              "bank": [
-                "stage",
-                "blocks",
-                "wires",
-                "paper"
-              ]
-            },
-            {
-              "topic": "Explain the application areas of visual programming software in solving problems",
-              "q": "Which block category does \"move 10 steps\" belong to?",
-              "options": [
-                {
-                  "text": "Motion",
-                  "correct": true
-                },
-                {
-                  "text": "Looks",
-                  "correct": false
-                },
-                {
-                  "text": "Sensing",
-                  "correct": false
-                }
-              ]
-            },
-            {
-              "topic": "Explain the application areas of visual programming software in solving problems",
-              "type": "tf",
-              "q": "Visual programming can be used to make useful everyday tools such as calculators.",
-              "answer": true
-            },
-            {
-              "topic": "Explain the application areas of visual programming software in solving problems",
-              "type": "image",
-              "q": "Which picture shows a career that uses programming?",
-              "options": [
-                {
-                  "label": "A",
-                  "icon": "cDeveloper",
-                  "correct": true
-                },
-                {
-                  "label": "B",
-                  "icon": "cAgri"
-                },
-                {
-                  "label": "C",
-                  "icon": "cAthlete"
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "t2",
-      "title": "Create an application using visual programming software for solving problems",
-      "items": [
-        {
-          "id": "nt",
-          "type": "lesson",
-          "title": "Notes",
-          "pages": [
-            {
-              "type": "npad",
-              "title": "Block categories",
-              "pics": [
-                {
-                  "img": "char:amani:point",
-                  "label": "",
-                  "x": 227,
-                  "y": 11,
-                  "w": 186
-                }
-              ],
-              "steps": [
-                {
-                  "t": "<p><b>Motion</b> (purple): move, turn</p><p><b>Pen</b>: draw a line as the sprite moves</p>"
-                },
-                {
-                  "t": "<p><b>Looks</b> (amber): say something, change costume</p><p><b>Control</b> (green): repeat a set of blocks, or decide with \"if\"</p>"
-                },
-                {
-                  "t": "<p><b>Sensing</b> (blue): ask a question and use the answer</p><p>Blocks of the same job share a <b>colour</b>, so they are easy to find</p>"
-                }
-              ],
-              "poses": [
-                "point",
-                "think",
-                "wave",
-                "point"
-              ]
-            },
-            {
-              "type": "npad",
-              "title": "Steps in making an application",
-              "pics": [
-                {
-                  "img": "char:amani:point",
-                  "label": "",
-                  "x": 227,
-                  "y": 11,
-                  "w": 186
-                }
-              ],
-              "steps": [
-                {
-                  "t": "<p><b>1. Identify the problem</b> the app should solve</p><p><b>2. Plan:</b> decide what it asks, shows and does</p>"
-                },
-                {
-                  "t": "<p><b>3. Build:</b> snap the blocks together</p><p><b>4. Run and test</b> it with different answers</p>"
-                },
-                {
-                  "t": "<p><b>5. Fix and improve</b> any mistakes: this is called debugging</p><p><b>6. Share</b> the finished app with other people</p>"
-                }
-              ],
-              "poses": [
-                "point",
-                "think",
-                "wave",
-                "point"
-              ]
-            },
-            {
-              "type": "npad",
-              "title": "Loops and decisions",
-              "pics": [
-                {
-                  "img": "char:amani:point",
-                  "label": "",
-                  "x": 227,
-                  "y": 11,
-                  "w": 186
-                }
-              ],
-              "steps": [
-                {
-                  "t": "<p>A <b>loop</b> repeats blocks, so you do not repeat them yourself</p><p>\"<b>repeat 4</b> { move 100, turn 90° }\" draws a square</p>"
-                },
-                {
-                  "t": "<p>A <b>decision</b> chooses what to do: \"if the answer is yes, say <i>Dry the floor</i>, else say <i>Safe</i>\"</p><p>The <b>order</b> of blocks matters: the program runs from top to bottom</p>"
-                },
-                {
-                  "t": "<p>Use <b>clear messages</b> so that people know what to type</p>"
-                }
-              ],
-              "poses": [
-                "point",
-                "think",
-                "wave",
-                "point"
-              ]
-            },
-            {
-              "type": "npad",
-              "title": "Key inquiry question",
-              "pics": [
-                {
-                  "img": "char:amani:point",
-                  "label": "",
-                  "x": 227,
-                  "y": 11,
-                  "w": 186
-                }
-              ],
-              "steps": [
-                {
-                  "t": "<p><b>How are applications developed using visual programming software?</b></p><p><b>Identify</b> the problem and decide what the app must do</p><p><b>Plan</b> the steps: what it asks, shows and decides</p>"
-                },
-                {
-                  "t": "<p><b>Choose</b> blocks from the palette and <b>snap them together</b> in the script area, starting with a hat block</p><p>Use <b>loops</b> to repeat and <b>conditions</b> to decide</p>"
-                },
-                {
-                  "t": "<p><b>Run</b> the program on the stage and <b>test</b> it with different inputs</p><p><b>Debug</b> mistakes, improve the app and <b>share</b> it</p>"
-                }
-              ],
-              "poses": [
-                "point",
-                "think",
-                "wave",
-                "point"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "pr",
-          "type": "lesson",
-          "title": "Practice",
-          "pages": [
-            {
-              "type": "blocks",
-              "bg": "bright-3",
-              "title": "Puzzle 1: reach the flag",
-              "goal": "Snap blocks together so the owl reaches the flag. The owl starts facing right. <b>Hint:</b> go right, turn left, then go up.",
-              "palette": [
-                "move",
-                "turnR",
-                "turnL"
-              ],
-              "start": {
-                "x": 40,
-                "y": 220,
-                "dir": 0
-              },
-              "flag": {
-                "x": 230,
-                "y": 130
-              },
-              "check": {
-                "kind": "reach"
-              },
-              "hint": "First move right by 190. Then turn left 90° so the owl faces up, and move 90.",
-              "solution": [
-                {
-                  "t": "move",
-                  "v": {
-                    "n": 190
-                  }
-                },
-                {
-                  "t": "turnL",
-                  "v": {
-                    "n": 90
-                  }
-                },
-                {
-                  "t": "move",
-                  "v": {
-                    "n": 90
-                  }
-                }
-              ],
-              "bg0": "school"
-            },
-            {
-              "type": "blocks",
-              "bg": "bright-6",
-              "title": "Puzzle 2: draw a square with a loop",
-              "goal": "Draw a square with sides of 100. Use <b>pen down</b> and a <b>repeat</b> block. You may use at most 5 blocks.",
-              "palette": [
-                "penDown",
-                "move",
-                "turnR",
-                "repeat"
-              ],
-              "start": {
-                "x": 150,
-                "y": 230,
-                "dir": 0
-              },
-              "check": {
-                "kind": "square",
-                "maxBlocks": 5,
-                "needs": [
-                  "penDown",
-                  "repeat"
-                ]
-              },
-              "hint": "A square has 4 equal sides and 4 turns of 90°. Put \"move\" and \"turn right\" inside \"repeat 4\".",
-              "solution": [
-                {
-                  "t": "penDown",
-                  "v": {}
-                },
-                {
-                  "t": "repeat",
-                  "v": {
-                    "n": 4
-                  },
-                  "a": [
-                    {
-                      "t": "move",
-                      "v": {
-                        "n": 100
-                      }
-                    },
-                    {
-                      "t": "turnR",
-                      "v": {
-                        "n": 90
-                      }
-                    }
-                  ]
-                }
-              ],
-              "bg0": "school"
-            },
-            {
-              "type": "blocks",
-              "bg": "bright-1",
-              "title": "Puzzle 3: tell a story",
-              "goal": "Make the owl tell a short story. Add at least <b>3 different say blocks</b>. The first must say <b>Hello</b>. Change the words in the boxes.",
-              "palette": [
-                "say",
-                "move"
-              ],
-              "start": {
-                "x": 230,
-                "y": 190,
-                "dir": 0
-              },
-              "preload": [
-                {
-                  "t": "say",
-                  "v": {
-                    "s": "Hello!"
-                  }
-                }
-              ],
-              "check": {
-                "kind": "story",
-                "min": 3,
-                "first": "hello"
-              },
-              "hint": "Add two more \"say\" blocks below and type something new in each one.",
-              "solution": [
-                {
-                  "t": "say",
-                  "v": {
-                    "s": "Hello! I am Bundi the owl."
-                  }
-                },
-                {
-                  "t": "say",
-                  "v": {
-                    "s": "I live in a big tree."
-                  }
-                },
-                {
-                  "t": "say",
-                  "v": {
-                    "s": "Today I am learning to code!"
-                  }
-                }
-              ],
-              "bg0": "school"
-            },
-            {
-              "type": "blocks",
-              "bg": "bright-4",
-              "title": "Build 1: a welcome app",
-              "goal": "Build an app that <b>asks the user's name</b> and then <b>greets them by name</b>. Use \"ask\" and \"say ... and the answer\". Then click <b>Check my app</b>.",
-              "palette": [
-                "ask",
-                "sayJoin",
-                "say"
-              ],
-              "start": {
-                "x": 230,
-                "y": 190,
-                "dir": 0
-              },
-              "check": {
-                "kind": "trials",
-                "trials": [
-                  {
-                    "answer": "Wanjiru",
-                    "expect": "wanjiru"
-                  },
-                  {
-                    "answer": "Otieno",
-                    "expect": "otieno"
-                  }
-                ],
-                "pass": "It greets everyone by name!"
-              },
-              "hint": "Put \"ask\" first. Then \"say Hello, and the answer\". The answer block uses what the user typed.",
-              "solution": [
-                {
-                  "t": "ask",
-                  "v": {
-                    "s": "What is your name?"
-                  }
-                },
-                {
-                  "t": "sayJoin",
-                  "v": {
-                    "s": "Hello, "
-                  }
-                }
-              ],
-              "bg0": "school"
-            },
-            {
-              "type": "blocks",
-              "bg": "bright-7",
-              "title": "Build 2: a quiz app",
-              "goal": "Build a one-question quiz: <b>ask</b> \"What is the capital city of Kenya?\" and use <b>if answer = Nairobi</b> to say <b>Correct</b>, and otherwise say <b>Try again</b>.",
-              "palette": [
-                "ask",
-                "ifAns",
-                "say"
-              ],
-              "start": {
-                "x": 230,
-                "y": 190,
-                "dir": 0
-              },
-              "check": {
-                "kind": "trials",
-                "trials": [
-                  {
-                    "answer": "Nairobi",
-                    "expect": "correct"
-                  },
-                  {
-                    "answer": "nairobi ",
-                    "expect": "correct"
-                  },
-                  {
-                    "answer": "Mombasa",
-                    "expect": "try again"
-                  }
-                ],
-                "pass": "Your quiz marks right and wrong answers correctly!"
-              },
-              "hint": "Put an \"if answer = ...\" block after \"ask\". Type Nairobi in the box. Put a \"say Correct\" block inside, and a \"say Try again\" block under \"else\".",
-              "solution": [
-                {
-                  "t": "ask",
-                  "v": {
-                    "s": "What is the capital city of Kenya?"
-                  }
-                },
-                {
-                  "t": "ifAns",
-                  "v": {
-                    "s": "Nairobi"
-                  },
-                  "a": [
-                    {
-                      "t": "say",
-                      "v": {
-                        "s": "Correct! Well done."
-                      }
-                    }
-                  ],
-                  "b": [
-                    {
-                      "t": "say",
-                      "v": {
-                        "s": "Try again!"
-                      }
-                    }
-                  ]
-                }
-              ],
-              "bg0": "school"
-            },
-            {
-              "type": "blocks",
-              "bg": "bright-2",
-              "title": "Build 3: a ladder safety checker",
-              "goal": "Solve a real problem from Module 1.1: ask \"Is the floor under the ladder wet?\" If the answer is <b>yes</b>, say <b>Dry the floor first</b>. Otherwise say <b>It is safe to climb</b>.",
-              "palette": [
-                "ask",
-                "ifAns",
-                "say",
-                "sayJoin"
-              ],
-              "start": {
-                "x": 230,
-                "y": 190,
-                "dir": 0
-              },
-              "check": {
-                "kind": "trials",
-                "trials": [
-                  {
-                    "answer": "yes",
-                    "expect": "dry the floor"
-                  },
-                  {
-                    "answer": "no",
-                    "expect": "safe to climb"
-                  }
-                ],
-                "pass": "Your safety app gives the right advice."
-              },
-              "hint": "Use the same pattern as the quiz: ask, then \"if answer = yes\" with an else.",
-              "solution": [
-                {
-                  "t": "ask",
-                  "v": {
-                    "s": "Is the floor under the ladder wet? (yes or no)"
-                  }
-                },
-                {
-                  "t": "ifAns",
-                  "v": {
-                    "s": "yes"
-                  },
-                  "a": [
-                    {
-                      "t": "say",
-                      "v": {
-                        "s": "Dry the floor first!"
-                      }
-                    }
-                  ],
-                  "b": [
-                    {
-                      "t": "say",
-                      "v": {
-                        "s": "It is safe to climb."
-                      }
-                    }
-                  ]
-                }
-              ],
-              "bg0": "school"
-            },
-            {
-              "type": "order",
-              "bg": "bright-5",
-              "char": "zuri",
-              "prompt": "Put the steps for developing an application in the right order",
-              "items": [
-                "Identify the problem to solve",
-                "Plan what the app will ask and do",
-                "Build the app by snapping blocks together",
-                "Run and test it with different answers",
-                "Fix mistakes and share the app"
-              ],
-              "bg0": "school"
-            },
-            {
-              "type": "activity",
-              "title": "Build your app",
-              "intro": "Create a small app with visual blocks.",
-              "tasks": [
-                "Open the visual programming screen and choose the blocks you need.",
-                "Snap the blocks together to make the app do one job.",
-                "Run the app and test it with two different inputs.",
-                "Fix any block that does not work and run it again."
-              ],
-              "materials": [],
-              "guide": "zuri"
-            }
-          ]
-        },
-        {
-          "id": "rv",
-          "type": "lesson",
-          "title": "Revision notes",
-          "pages": [
-            {
-              "type": "revnotes",
-              "auto": true,
-              "v": 2,
-              "title": "Create an application using visual programming software for solving problems",
-              "outcome": "Create an application using visual programming software for solving problems in day-to-day life (KICD outcome b)",
-              "sections": [
-                {
-                  "t": "q",
-                  "h": "How are applications developed using visual programming software?",
-                  "kiq": false,
-                  "b": [
-                    {
-                      "k": "dia",
-                      "cap": "Steps in making an application",
-                      "d": {
-                        "type": "flow",
-                        "steps": [
-                          "Identify the problem the app should solve",
-                          "Plan: decide what it asks, shows and does",
-                          "Build: snap the blocks together in the script area",
-                          "Run and test it with different answers",
-                          "Debug: fix and improve any mistakes",
-                          "Share the finished app with other people"
-                        ],
-                        "col": "p"
-                      }
-                    },
-                    {
-                      "k": "box",
-                      "p": "<b>Debugging</b> means finding and fixing mistakes (bugs) in a program.",
-                      "h": "Remember"
-                    }
-                  ]
-                },
-                {
-                  "t": "q",
-                  "h": "What are the block categories?",
-                  "kiq": false,
-                  "b": [
-                    {
-                      "k": "dia",
-                      "cap": "Blocks of the same job share a colour",
-                      "d": {
-                        "type": "blocks",
-                        "rows": [
-                          {
-                            "c": "hat",
-                            "t": "when green flag clicked",
-                            "n": "Events (hat block): start the program"
-                          },
-                          {
-                            "c": "motion",
-                            "t": "move 100 steps",
-                            "n": "Motion (purple): move, turn"
-                          },
-                          {
-                            "c": "looks",
-                            "t": "say \"Hello!\"",
-                            "n": "Looks (amber): say something, change costume"
-                          },
-                          {
-                            "c": "control",
-                            "t": "repeat 4",
-                            "n": "Control (green): repeat, or decide with \"if\""
-                          },
-                          {
-                            "c": "sense",
-                            "t": "ask \"What is your name?\"",
-                            "n": "Sensing (blue): ask a question and use the answer"
-                          },
-                          {
-                            "c": "pen",
-                            "t": "pen down",
-                            "n": "Pen: draw a line as the sprite moves"
-                          }
-                        ]
-                      }
-                    }
-                  ]
-                },
-                {
-                  "t": "q",
-                  "h": "How do loops and decisions work?",
-                  "kiq": false,
-                  "b": [
-                    {
-                      "k": "dia",
-                      "cap": "A loop draws a square",
-                      "d": {
-                        "type": "blocks",
-                        "rows": [
-                          {
-                            "c": "hat",
-                            "t": "when green flag clicked"
-                          },
-                          {
-                            "c": "control",
-                            "t": "repeat 4"
-                          },
-                          {
-                            "c": "motion",
-                            "t": "move 100 steps",
-                            "i": 1
-                          },
-                          {
-                            "c": "motion",
-                            "t": "turn 90 degrees",
-                            "i": 1,
-                            "n": "The loop repeats these two blocks 4 times: a square"
-                          }
-                        ]
-                      }
-                    },
-                    {
-                      "k": "dia",
-                      "cap": "A decision chooses what to do",
-                      "d": {
-                        "type": "blocks",
-                        "rows": [
-                          {
-                            "c": "hat",
-                            "t": "when green flag clicked"
-                          },
-                          {
-                            "c": "sense",
-                            "t": "ask \"Is the floor wet?\""
-                          },
-                          {
-                            "c": "control",
-                            "t": "if answer = yes"
-                          },
-                          {
-                            "c": "looks",
-                            "t": "say \"Dry the floor\"",
-                            "i": 1
-                          },
-                          {
-                            "c": "control",
-                            "t": "else"
-                          },
-                          {
-                            "c": "looks",
-                            "t": "say \"It is safe\"",
-                            "i": 1
-                          }
-                        ]
-                      }
-                    },
-                    {
-                      "k": "ul",
-                      "items": [
-                        "A <b>loop</b> repeats blocks, so you do not repeat them yourself.",
-                        "A <b>decision</b> (if / else) chooses what to do.",
-                        "The <b>order of blocks matters</b>: the program runs from top to bottom.",
-                        "Use clear messages so that people know what to type."
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "exam": [
-                {
-                  "q": "How are applications developed using visual programming software? (3 marks)<div class=\"rv-opts\"><b>A.</b> Plan what the app will do &nbsp;|&nbsp; <b>B.</b> Snap blocks together in a script &nbsp;|&nbsp; <b>C.</b> Test it and fix mistakes &nbsp;|&nbsp; <b>D.</b> Never run it</div>",
-                  "a": "Plan what the app will do; Snap blocks together in a script; Test it and fix mistakes."
-                },
-                {
-                  "q": "Complete the sentence: <i>A ______ repeats blocks, and an ______ block decides what to do with an answer.</i> (2 marks)",
-                  "a": "A <b>loop</b> repeats blocks, and an <b>if</b> block decides what to do with an answer."
-                },
-                {
-                  "q": "True or false? <i>The blocks in a script run from top to bottom</i> (1 mark)",
-                  "a": "True."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "t2q",
-          "type": "quiz",
-          "title": "Quick questions",
-          "intro": "Let us check what you learned in this topic. Try the 8 questions that follow.",
-          "questions": [
-            {
-              "topic": "Create an application using visual programming software for solving problems",
-              "q": "How are applications developed using visual programming software?",
-              "options": [
-                {
-                  "text": "Plan what the app will do",
-                  "correct": true
-                },
-                {
-                  "text": "Snap blocks together in a script",
-                  "correct": true
-                },
-                {
-                  "text": "Test it and fix mistakes",
-                  "correct": true
-                },
-                {
-                  "text": "Never run it",
-                  "correct": false
-                }
-              ]
-            },
-            {
-              "topic": "Create an application using visual programming software for solving problems",
-              "type": "fill",
-              "q": "Fill the gaps",
-              "text": "A {1} repeats blocks, and an {2} block decides what to do with an answer.",
-              "answers": [
-                "loop",
-                "if"
-              ],
-              "bank": [
-                "if",
-                "loop",
-                "sprite",
-                "stage"
-              ]
-            },
-            {
-              "topic": "Create an application using visual programming software for solving problems",
-              "type": "tf",
-              "q": "The blocks in a script run from top to bottom.",
-              "answer": true
-            },
-            {
-              "topic": "Create an application using visual programming software for solving problems",
-              "q": "What is debugging?",
-              "options": [
-                {
-                  "text": "Finding and fixing mistakes in a program",
-                  "correct": true
-                },
-                {
-                  "text": "Drawing a picture",
-                  "correct": false
-                },
-                {
-                  "text": "Turning off the computer",
-                  "correct": false
-                }
-              ]
-            },
-            {
-              "topic": "Create an application using visual programming software for solving problems",
-              "q": "Which blocks draw a square most simply?",
-              "options": [
-                {
-                  "text": "Pen down, then repeat 4 of: move 100, turn right 90°",
-                  "correct": true
-                },
-                {
-                  "text": "Move 100 once",
-                  "correct": false
-                },
-                {
-                  "text": "Say Hello four times",
-                  "correct": false
-                }
-              ]
-            },
-            {
-              "topic": "Create an application using visual programming software for solving problems",
-              "q": "Which block asks the user a question and waits for an answer?",
-              "options": [
-                {
-                  "text": "ask ... and wait",
-                  "correct": true
-                },
-                {
-                  "text": "move 10 steps",
-                  "correct": false
-                },
-                {
-                  "text": "pen down",
-                  "correct": false
-                }
-              ]
-            },
-            {
-              "topic": "Create an application using visual programming software for solving problems",
-              "type": "tf",
-              "q": "You should test an app with different answers before you share it.",
-              "answer": true
-            },
-            {
-              "topic": "Create an application using visual programming software for solving problems",
-              "q": "Which is the correct FIRST step in making an app?",
-              "options": [
-                {
-                  "text": "Identify the problem the app should solve",
-                  "correct": true
-                },
-                {
-                  "text": "Share it with everyone",
-                  "correct": false
-                },
-                {
-                  "text": "Fix the mistakes",
-                  "correct": false
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "id": "t3",
-      "title": "Embrace the use of visual programming in day-to-day life",
-      "items": [
-        {
-          "id": "nt",
-          "type": "lesson",
-          "title": "Notes",
-          "pages": [
-            {
-              "type": "npad",
-              "title": "Why visual programming helps in daily life",
-              "pics": [
-                {
-                  "img": "char:amani:point",
-                  "label": "",
-                  "x": 227,
-                  "y": 11,
-                  "w": 186
-                }
-              ],
-              "steps": [
-                {
-                  "t": "<p>It lets <b>anyone</b> build an app, even without typing code</p><p>You can make a <b>tool for your own problem</b>, such as a revision quiz or a reminder</p>"
-                },
-                {
-                  "t": "<p>It builds <b>problem-solving and logical thinking</b></p><p>It is a <b>first step</b> to careers such as software developer and robotics</p>"
-                },
-                {
-                  "t": "<p>Apps can be shared so that <b>many people</b> benefit</p>"
-                }
-              ],
-              "poses": [
-                "point",
-                "think",
-                "wave",
-                "point"
-              ]
-            },
-            {
-              "type": "npad",
-              "title": "Using it responsibly",
-              "pics": [
-                {
-                  "img": "char:amani:point",
-                  "label": "",
-                  "x": 227,
-                  "y": 11,
-                  "w": 186
-                }
-              ],
-              "steps": [
-                {
-                  "t": "<p><b>Take care of digital devices</b>: keep them clean, charged and safe</p><p><b>Share devices and resources fairly</b> when working in groups</p>"
-                },
-                {
-                  "t": "<p><b>Stay safe online</b> when searching for ideas: do not share personal details</p><p><b>Give credit</b> to people whose ideas, pictures or sounds you use</p>"
-                },
-                {
-                  "t": "<p><b>Respect others</b> and test that your app does no harm</p><p>Use your skills to <b>help your community</b></p>"
-                }
-              ],
-              "poses": [
-                "point",
-                "think",
-                "wave",
-                "point"
-              ]
-            }
-          ]
-        },
-        {
-          "id": "pr",
-          "type": "lesson",
-          "title": "Practice",
-          "pages": [
-            {
-              "type": "scenario",
-              "bg": "bright-1",
-              "char": "zuri",
-              "title": "Share the computer",
-              "story": "Two groups must build an app, but there is only one computer. Group A has finished using it for 40 minutes. Group B has not started. What is the fairest action?",
-              "choices": [
-                {
-                  "text": "Group A keeps using it until they finish everything",
-                  "ok": false,
-                  "feedback": "That is not fair. Everyone should have a turn."
-                },
-                {
-                  "text": "Take turns with a fixed time for each group, and plan on paper while waiting",
-                  "ok": true,
-                  "feedback": "Correct! Sharing fairly and using waiting time well shows responsibility."
-                },
-                {
-                  "text": "Group B takes the computer without asking",
-                  "ok": false,
-                  "feedback": "Taking it without asking is disrespectful. Agree on turns together."
-                }
-              ],
-              "bg0": "school"
-            },
-            {
-              "type": "scenario",
-              "bg": "bright-4",
-              "char": "zuri",
-              "title": "Using someone else's picture",
-              "story": "You find a nice picture online and want to use it in your app. What should you do?",
-              "choices": [
-                {
-                  "text": "Use it and say you drew it",
-                  "ok": false,
-                  "feedback": "That is dishonest. Always give credit."
-                },
-                {
-                  "text": "Check that it may be used and credit the creator",
-                  "ok": true,
-                  "feedback": "Correct! Respect other people's work and follow the licence."
-                },
-                {
-                  "text": "Share your name and phone number to download it",
-                  "ok": false,
-                  "feedback": "Never share personal details just to download something."
-                }
-              ],
-              "bg0": "school"
-            },
-            {
-              "type": "match",
-              "bg": "bright-7",
-              "char": "zuri",
-              "prompt": "Match each responsible habit to the reason for it",
-              "pairs": [
-                [
-                  "Clean the keyboard and screen carefully",
-                  "Looks after digital devices"
-                ],
-                [
-                  "Take turns on the computer",
-                  "Shares resources fairly"
-                ],
-                [
-                  "Do not give personal details online",
-                  "Keeps you safe on the internet"
-                ],
-                [
-                  "Credit the maker of a picture",
-                  "Shows honesty and respect"
-                ],
-                [
-                  "Test the app before sharing",
-                  "Avoids harm to others"
-                ]
-              ],
-              "bg0": "school"
-            },
-            {
-              "type": "activity",
-              "title": "Programming in my life",
-              "intro": "Think about how visual programming can help people.",
-              "tasks": [
-                "Ask an adult what apps they use daily.",
-                "Write which of them you could make with blocks.",
-                "Present one idea to the class."
-              ],
-              "materials": [],
-              "guide": "zuri"
-            }
-          ]
-        },
-        {
-          "id": "rv",
-          "type": "lesson",
-          "title": "Revision notes",
-          "pages": [
-            {
-              "type": "revnotes",
-              "auto": true,
-              "v": 2,
-              "title": "Embrace the use of visual programming in day-to-day life",
-              "outcome": "Embrace the use of visual programming in day-to-day life (KICD outcome c)",
-              "sections": [
-                {
-                  "t": "q",
-                  "h": "Why does visual programming help in daily life?",
-                  "kiq": false,
-                  "b": [
-                    {
-                      "k": "ul",
-                      "items": [
-                        "It lets <b>anyone build an app</b>, even without typing code.",
-                        "You can make a tool for <b>your own problem</b>, such as a revision quiz or a reminder.",
-                        "It builds <b>problem-solving and logical thinking</b>.",
-                        "It is a first step to careers such as <b>software developer and robotics</b>.",
-                        "Apps can be <b>shared</b>, so that many people benefit."
-                      ]
-                    }
-                  ]
-                },
-                {
-                  "t": "q",
-                  "h": "How should visual programming be used responsibly?",
-                  "kiq": false,
-                  "b": [
-                    {
-                      "k": "ul",
-                      "items": [
-                        "Take care of digital devices: keep them clean, charged and safe.",
-                        "Share devices and resources fairly when working in groups.",
-                        "Stay safe online when searching for ideas: do not share personal details.",
-                        "Give credit to people whose ideas, pictures or sounds you use.",
-                        "Respect others and test that your app does no harm.",
-                        "Use your skills to help your community."
-                      ]
-                    }
-                  ]
-                }
-              ],
-              "exam": [
-                {
-                  "q": "Why is visual programming useful in daily life? (3 marks)<div class=\"rv-opts\"><b>A.</b> You can make a tool for your own problem &nbsp;|&nbsp; <b>B.</b> It builds problem-solving skills &nbsp;|&nbsp; <b>C.</b> Anyone can start without typing code &nbsp;|&nbsp; <b>D.</b> It makes devices break</div>",
-                  "a": "You can make a tool for your own problem; It builds problem-solving skills; Anyone can start without typing code."
-                },
-                {
-                  "q": "True or false? <i>You should share computers fairly when working in groups</i> (1 mark)",
-                  "a": "True."
-                },
-                {
-                  "q": "What should you NOT share when searching online for ideas? (1 mark)<div class=\"rv-opts\"><b>A.</b> Your personal details &nbsp;|&nbsp; <b>B.</b> The title of your project &nbsp;|&nbsp; <b>C.</b> Your favourite colour of block</div>",
-                  "a": "Your personal details."
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "t3q",
-          "type": "quiz",
-          "title": "Quick questions",
-          "intro": "Let us check what you learned in this topic. Try the 6 questions that follow.",
-          "questions": [
-            {
-              "topic": "Embrace the use of visual programming in day-to-day life",
-              "q": "Why is visual programming useful in daily life?",
-              "options": [
-                {
-                  "text": "You can make a tool for your own problem",
-                  "correct": true
-                },
-                {
-                  "text": "It builds problem-solving skills",
-                  "correct": true
-                },
-                {
-                  "text": "Anyone can start without typing code",
-                  "correct": true
-                },
-                {
-                  "text": "It makes devices break",
-                  "correct": false
-                }
-              ]
-            },
-            {
-              "topic": "Embrace the use of visual programming in day-to-day life",
-              "type": "tf",
-              "q": "You should share computers fairly when working in groups.",
-              "answer": true
-            },
-            {
-              "topic": "Embrace the use of visual programming in day-to-day life",
-              "q": "What should you NOT share when searching online for ideas?",
-              "options": [
-                {
-                  "text": "Your personal details",
-                  "correct": true
-                },
-                {
-                  "text": "The title of your project",
-                  "correct": false
-                },
-                {
-                  "text": "Your favourite colour of block",
-                  "correct": false
-                }
-              ]
-            },
-            {
-              "topic": "Embrace the use of visual programming in day-to-day life",
-              "type": "fill",
-              "q": "Fill the gaps",
-              "text": "We take {1} of digital devices and give {2} to the people whose work we use.",
-              "answers": [
-                "care",
-                "credit"
-              ],
-              "bank": [
-                "credit",
-                "care",
-                "blame",
-                "notes"
-              ]
-            },
-            {
-              "topic": "Embrace the use of visual programming in day-to-day life",
-              "type": "tf",
-              "q": "Visual programming can lead to careers such as software development.",
-              "answer": true
-            },
-            {
-              "topic": "Embrace the use of visual programming in day-to-day life",
-              "q": "Which shows responsibility when making an app?",
-              "options": [
-                {
-                  "text": "Testing it so it does no harm",
-                  "correct": true
-                },
-                {
-                  "text": "Giving credit for pictures you use",
-                  "correct": true
-                },
-                {
-                  "text": "Hiding mistakes",
-                  "correct": false
-                }
-              ]
-            }
-          ]
-        }
-      ]
-    }
-  ],
-  "game": {
-    "rounds": [
-      {
-        "clue": "Making programs by snapping blocks together",
-        "answer": "visual"
-      },
-      {
-        "clue": "A block that repeats the blocks inside it",
-        "answer": "loop"
-      },
-      {
-        "clue": "The character or object that your blocks control",
-        "answer": "sprite"
-      },
-      {
-        "clue": "Finding and fixing mistakes in a program",
-        "answer": "debugging"
-      },
-      {
-        "clue": "The screen area where your program runs",
-        "answer": "stage"
-      }
-    ]
+ "id": "g9-pts-2-2",
+ "title": "Visual Programming",
+ "hero": "baraka",
+ "draft": true,
+ "kiq": [
+  "How are applications developed using visual programming software?"
+ ],
+ "outcomes": [
+  {
+   "id": "a",
+   "text": "Explain the application areas of visual programming software in solving problems",
+   "topic": "Explain the application areas of visual programming software in solving problems"
   },
-  "assessment": {
-    "intro": "Answer all the questions. You will see your results at the end.",
-    "questions": [
-      {
-        "topic": "Explain the application areas of visual programming software in solving problems",
-        "q": "Which are application areas of visual programming?",
-        "options": [
-          {
-            "text": "Games",
-            "correct": true
-          },
-          {
-            "text": "Animations",
-            "correct": true
-          },
-          {
-            "text": "Quizzes and learning apps",
-            "correct": true
-          },
-          {
-            "text": "Building bridges with bricks",
-            "correct": false
-          }
-        ],
-        "outcome": "a"
-      },
-      {
-        "topic": "Explain the application areas of visual programming software in solving problems",
-        "type": "tf",
-        "q": "Visual programming can help solve everyday problems such as reminders.",
-        "answer": true,
-        "outcome": "a"
-      },
-      {
-        "topic": "Explain the application areas of visual programming software in solving problems",
-        "q": "What is a sprite?",
-        "options": [
-          {
-            "text": "The character or object that the blocks control",
-            "correct": true
-          },
-          {
-            "text": "The colour of the stage",
-            "correct": false
-          },
-          {
-            "text": "A kind of keyboard",
-            "correct": false
-          }
-        ],
-        "outcome": "a"
-      },
-      {
-        "topic": "Explain the application areas of visual programming software in solving problems",
-        "type": "fill",
-        "q": "Fill the gaps",
-        "text": "Blocks are dragged into the {1} area, and the program runs on the {2}.",
-        "answers": [
-          "script",
-          "stage"
-        ],
-        "bank": [
-          "stage",
-          "script",
-          "paper",
-          "palette"
-        ],
-        "outcome": "a"
-      },
-      {
-        "topic": "Explain the application areas of visual programming software in solving problems",
-        "type": "tf",
-        "q": "Motion blocks, such as \"move\", make a sprite travel.",
-        "answer": true,
-        "outcome": "a"
-      },
-      {
-        "topic": "Create an application using visual programming software for solving problems",
-        "q": "Which step comes first in making an app?",
-        "options": [
-          {
-            "text": "Identify the problem",
-            "correct": true
-          },
-          {
-            "text": "Share it",
-            "correct": false
-          },
-          {
-            "text": "Test it",
-            "correct": false
-          }
-        ],
-        "outcome": "b"
-      },
-      {
-        "topic": "Create an application using visual programming software for solving problems",
-        "q": "How can you draw a square using the fewest blocks?",
-        "options": [
-          {
-            "text": "Pen down and repeat 4 of: move, turn right 90°",
-            "correct": true
-          },
-          {
-            "text": "Say Hello",
-            "correct": false
-          },
-          {
-            "text": "Turn left 10°",
-            "correct": false
-          }
-        ],
-        "outcome": "b"
-      },
-      {
-        "topic": "Create an application using visual programming software for solving problems",
-        "type": "tf",
-        "q": "The order of blocks in a script matters.",
-        "answer": true,
-        "outcome": "b"
-      },
-      {
-        "topic": "Create an application using visual programming software for solving problems",
-        "q": "Which block lets an app decide between two actions?",
-        "options": [
-          {
-            "text": "if ... else",
-            "correct": true
-          },
-          {
-            "text": "pen up",
-            "correct": false
-          },
-          {
-            "text": "move",
-            "correct": false
-          }
-        ],
-        "outcome": "b"
-      },
-      {
-        "topic": "Create an application using visual programming software for solving problems",
-        "type": "fill",
-        "q": "Fill the gaps",
-        "text": "We find and fix mistakes by {1}, and we should always {2} the app before sharing it.",
-        "answers": [
-          "debugging",
-          "test"
-        ],
-        "bank": [
-          "test",
-          "debugging",
-          "delete",
-          "hide"
-        ],
-        "outcome": "b"
-      },
-      {
-        "topic": "Create an application using visual programming software for solving problems",
-        "type": "tf",
-        "q": "A loop repeats the blocks inside it.",
-        "answer": true,
-        "outcome": "b"
-      },
-      {
-        "topic": "Embrace the use of visual programming in day-to-day life",
-        "q": "Which shows responsible use of computers?",
-        "options": [
-          {
-            "text": "Taking turns",
-            "correct": true
-          },
-          {
-            "text": "Looking after the devices",
-            "correct": true
-          },
-          {
-            "text": "Taking all the time yourself",
-            "correct": false
-          }
-        ],
-        "outcome": "c"
-      },
-      {
-        "topic": "Embrace the use of visual programming in day-to-day life",
-        "type": "tf",
-        "q": "You should give credit to people whose pictures you use.",
-        "answer": true,
-        "outcome": "c"
-      },
-      {
-        "topic": "Embrace the use of visual programming in day-to-day life",
-        "q": "Which is a way visual programming helps in daily life?",
-        "options": [
-          {
-            "text": "Making your own revision quiz or reminder",
-            "correct": true
-          },
-          {
-            "text": "Making your internet slower",
-            "correct": false
-          },
-          {
-            "text": "Avoiding all learning",
-            "correct": false
-          }
-        ],
-        "outcome": "c"
-      },
-      {
-        "topic": "Embrace the use of visual programming in day-to-day life",
-        "type": "tf",
-        "q": "It is safe to give your phone number to download a picture.",
-        "answer": false,
-        "outcome": "c"
-      },
-      {
-        "topic": "Embrace the use of visual programming in day-to-day life",
-        "q": "Visual programming skills can lead to careers such as:",
-        "options": [
-          {
-            "text": "Software developer",
-            "correct": true
-          },
-          {
-            "text": "None at all",
-            "correct": false
-          },
-          {
-            "text": "Only weather forecaster",
-            "correct": false
-          }
-        ],
-        "outcome": "c"
-      }
-    ]
+  {
+   "id": "b",
+   "text": "Create an application using visual programming software for solving problems in day-to-day life",
+   "topic": "Create an application using visual programming software for solving problems"
+  },
+  {
+   "id": "c",
+   "text": "Embrace the use of visual programming in day-to-day life",
+   "topic": "Embrace the use of visual programming in day-to-day life"
   }
+ ],
+ "glossary": [
+  {
+   "term": "Visual programming",
+   "def": "Making programs by snapping together blocks or connecting pictures instead of typing lines of code."
+  },
+  {
+   "term": "Block",
+   "def": "A piece of a program that does one job, such as moving a character or asking a question."
+  },
+  {
+   "term": "Sprite",
+   "def": "A character or object on the stage that the program controls."
+  },
+  {
+   "term": "Stage",
+   "def": "The screen area where the program runs and you see the result."
+  },
+  {
+   "term": "Script",
+   "def": "A stack of blocks that runs from top to bottom."
+  },
+  {
+   "term": "Loop",
+   "def": "A block that repeats the blocks inside it a number of times."
+  },
+  {
+   "term": "Condition",
+   "def": "A test, such as \"if the answer is yes\", that decides which blocks run."
+  },
+  {
+   "term": "Debugging",
+   "def": "Finding and fixing mistakes in a program."
+  }
+ ],
+ "topics": [
+  {
+   "id": "t1",
+   "title": "Explain the application areas of visual programming software in solving problems",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Notes",
+     "pages": [
+      {
+       "type": "board",
+       "title": "What is visual programming?",
+       "beats": [
+        {
+         "say": "A way of making programs by snapping blocks together instead of typing code. Each block does one job, such as move, say, repeat or ask",
+         "ops": [
+          {
+           "o": "w",
+           "t": "What is visual programming?",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            652.0,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "• snapping blocks together",
+           "x": 90,
+           "y": 185,
+           "s": 40,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "• one job",
+           "x": 90,
+           "y": 239,
+           "s": 40,
+           "c": "blue"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Blocks only fit together in ways that make sense, so beginners make fewer errors. You press Run and see the result straight away on the stage",
+         "ops": [
+          {
+           "o": "w",
+           "t": "• make sense",
+           "x": 90,
+           "y": 293,
+           "s": 40,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "• Run",
+           "x": 90,
+           "y": 347,
+           "s": 40,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "• stage",
+           "x": 90,
+           "y": 401,
+           "s": 40,
+           "c": "pink"
+          }
+         ]
+        },
+        {
+         "say": "It is used to learn programming and to build real, useful apps quickly",
+         "ops": [
+          {
+           "o": "w",
+           "t": "• real, useful apps",
+           "x": 90,
+           "y": 455,
+           "s": 40,
+           "c": "yellow"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Application areas of visual programming",
+       "beats": [
+        {
+         "say": "Games: a character that moves, scores points and avoids obstacles. Interactive stories: characters that talk and scenes that change",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Application areas of visual programming",
+           "x": 60,
+           "y": 74,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            643.0,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "• Games",
+           "x": 90,
+           "y": 185,
+           "s": 40,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "• Interactive stories",
+           "x": 90,
+           "y": 239,
+           "s": 40,
+           "c": "blue"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Animations: moving pictures, cartoons and greeting cards. Learning apps: quizzes, spelling and maths practice",
+         "ops": [
+          {
+           "o": "w",
+           "t": "• Animations",
+           "x": 90,
+           "y": 293,
+           "s": 40,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "• Learning apps",
+           "x": 90,
+           "y": 347,
+           "s": 40,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Simulations: traffic lights, plant growth, and how a ladder slips. Everyday tools: calculators, reminders and checklists",
+         "ops": [
+          {
+           "o": "w",
+           "t": "• Simulations",
+           "x": 90,
+           "y": 401,
+           "s": 40,
+           "c": "pink"
+          },
+          {
+           "o": "w",
+           "t": "• Everyday tools",
+           "x": 90,
+           "y": 455,
+           "s": 40,
+           "c": "yellow"
+          }
+         ]
+        },
+        {
+         "say": "Controlling devices: robots and small sensors",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Application areas of visual programming",
+           "x": 60,
+           "y": 74,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            643.0,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "• Controlling devices",
+           "x": 90,
+           "y": 185,
+           "s": 40,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Solving problems with visual programming",
+       "beats": [
+        {
+         "say": "Learning: a quiz app helps a class revise for a test. Farming: a reminder app tells a farmer when to water or spray",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Solving problems with visual programming",
+           "x": 60,
+           "y": 74,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658.0,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "• Learning",
+           "x": 90,
+           "y": 185,
+           "s": 40,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "• Farming",
+           "x": 90,
+           "y": 239,
+           "s": 40,
+           "c": "blue"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Business: a calculator app adds up prices and change for a kiosk. Safety: a checklist app reminds workers to check a ladder before climbing",
+         "ops": [
+          {
+           "o": "w",
+           "t": "• Business",
+           "x": 90,
+           "y": 293,
+           "s": 40,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "• Safety",
+           "x": 90,
+           "y": 347,
+           "s": 40,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Health: an animated story teaches handwashing to young children. Community: a game that teaches road safety to pupils",
+         "ops": [
+          {
+           "o": "w",
+           "t": "• Health",
+           "x": 90,
+           "y": 401,
+           "s": 40,
+           "c": "pink"
+          },
+          {
+           "o": "w",
+           "t": "• Community",
+           "x": 90,
+           "y": 455,
+           "s": 40,
+           "c": "yellow"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Automation and data analysis",
+       "beats": [
+        {
+         "say": "Automation: tools such as Microsoft Power Automate let people build workflows from visual blocks to automate tasks like data entry or e-mail",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Automation and data analysis",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            674.0,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "• Automation",
+           "x": 90,
+           "y": 185,
+           "s": 40,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Data analysis: software such as Tableau or KNIME lets users analyse data and make reports without writing code",
+         "ops": [
+          {
+           "o": "w",
+           "t": "• Data analysis",
+           "x": 90,
+           "y": 239,
+           "s": 40,
+           "c": "blue"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "What is visual programming?",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 227,
+         "y": 11,
+         "w": 186
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>A way of making programs by <b>snapping blocks together</b> instead of typing code</p><p>Each block does <b>one job</b>, such as move, say, repeat or ask</p>"
+        },
+        {
+         "t": "<p>Blocks only fit together in ways that <b>make sense</b>, so beginners make fewer errors</p><p>You press <b>Run</b> and see the result straight away on the <b>stage</b></p>"
+        },
+        {
+         "t": "<p>It is used to learn programming and to build <b>real, useful apps</b> quickly</p>"
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Application areas of visual programming",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 227,
+         "y": 11,
+         "w": 186
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p><b>Games:</b> a character that moves, scores points and avoids obstacles</p><p><b>Interactive stories:</b> characters that talk and scenes that change</p>"
+        },
+        {
+         "t": "<p><b>Animations:</b> moving pictures, cartoons and greeting cards</p><p><b>Learning apps:</b> quizzes, spelling and maths practice</p>"
+        },
+        {
+         "t": "<p><b>Simulations:</b> traffic lights, plant growth, and how a ladder slips</p><p><b>Everyday tools:</b> calculators, reminders and checklists</p>"
+        },
+        {
+         "t": "<p><b>Controlling devices:</b> robots and small sensors</p>"
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Solving problems with visual programming",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 227,
+         "y": 11,
+         "w": 186
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p><b>Learning:</b> a quiz app helps a class revise for a test</p><p><b>Farming:</b> a reminder app tells a farmer when to water or spray</p>"
+        },
+        {
+         "t": "<p><b>Business:</b> a calculator app adds up prices and change for a kiosk</p><p><b>Safety:</b> a checklist app reminds workers to check a ladder before climbing</p>"
+        },
+        {
+         "t": "<p><b>Health:</b> an animated story teaches handwashing to young children</p><p><b>Community:</b> a game that teaches road safety to pupils</p>"
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ]
+      },
+      {
+       "type": "explore",
+       "bg": "bright-1",
+       "title": "The parts of a visual programming screen",
+       "img": {
+        "vpl": true
+       },
+       "parts": [
+        {
+         "label": "Run bar",
+         "text": "The green flag runs your program. The red square stops it.",
+         "at": "run"
+        },
+        {
+         "label": "Block categories",
+         "text": "Blocks are grouped by colour and job: Motion, Looks, Control, Sensing and more.",
+         "at": "cats"
+        },
+        {
+         "label": "Block palette",
+         "text": "The blocks you can use. Drag a block, or click it, to add it to your script.",
+         "at": "blocks"
+        },
+        {
+         "label": "Script area",
+         "text": "Where you snap blocks together. The program runs from the top block downwards.",
+         "at": "script"
+        },
+        {
+         "label": "Hat block",
+         "text": "A block that starts the script, such as \"when green flag clicked\".",
+         "at": "hat"
+        },
+        {
+         "label": "Stage",
+         "text": "The screen where the program runs and you see what it does.",
+         "at": "stage"
+        },
+        {
+         "label": "Sprite",
+         "text": "The character or object that your blocks control. Here it is the owl.",
+         "at": "sprite"
+        }
+       ],
+       "bg0": "school"
+      },
+      {
+       "type": "npad",
+       "title": "Automation and data analysis",
+       "pics": [
+        {
+         "img": "char:baraka:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p><b>Automation</b>: tools such as Microsoft Power Automate let people build workflows from visual blocks to automate tasks like data entry or e-mail</p>"
+        },
+        {
+         "t": "<p><b>Data analysis</b>: software such as Tableau or KNIME lets users analyse data and make reports without writing code</p>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Practice",
+     "pages": [
+      {
+       "type": "match",
+       "bg": "bright-4",
+       "char": "zuri",
+       "prompt": "Match each problem to the kind of app that could solve it",
+       "pairs": [
+        [
+         "Pupils want to revise for a test",
+         "A quiz app"
+        ],
+        [
+         "A farmer keeps forgetting to water seedlings",
+         "A reminder app"
+        ],
+        [
+         "A kiosk owner must add up prices",
+         "A calculator app"
+        ],
+        [
+         "Children need to learn handwashing steps",
+         "An animated story"
+        ],
+        [
+         "A club wants a fun way to teach road safety",
+         "A game"
+        ]
+       ],
+       "bg0": "school"
+      },
+      {
+       "type": "sort",
+       "bg": "bright-7",
+       "char": "zuri",
+       "prompt": "Which application area does each idea belong to?",
+       "bins": [
+        {
+         "id": "g",
+         "label": "Games",
+         "icon": "ghs-exclam"
+        },
+        {
+         "id": "s",
+         "label": "Stories and animations",
+         "icon": "tArt"
+        },
+        {
+         "id": "u",
+         "label": "Useful tools",
+         "icon": "tCoding"
+        }
+       ],
+       "items": [
+        {
+         "label": "A character that collects stars",
+         "icon": "tSport",
+         "bin": "g"
+        },
+        {
+         "label": "A cartoon that waves hello",
+         "icon": "tArt",
+         "bin": "s"
+        },
+        {
+         "label": "A shopping calculator",
+         "icon": "tCoding",
+         "bin": "u"
+        },
+        {
+         "label": "A race against time",
+         "icon": "tSport",
+         "bin": "g"
+        },
+        {
+         "label": "A story with talking animals",
+         "icon": "tArt",
+         "bin": "s"
+        },
+        {
+         "label": "A watering reminder",
+         "icon": "tFarming",
+         "bin": "u"
+        }
+       ],
+       "bg0": "school"
+      },
+      {
+       "type": "activity",
+       "title": "Where programs help",
+       "intro": "Find problems that an app could solve.",
+       "tasks": [
+        "List three everyday problems at school or home.",
+        "For each, say how a simple app could help.",
+        "Choose the best idea and describe what the app would do."
+       ],
+       "materials": [],
+       "guide": "zuri"
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Explain the application areas of visual programming software in solving problems",
+       "outcome": "Explain the application areas of visual programming software in solving problems (KICD outcome a)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "What is visual programming?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "p",
+           "p": "<b>Visual programming</b> is a way of making programs by <b>snapping blocks together</b> instead of typing code."
+          },
+          {
+           "k": "ul",
+           "items": [
+            "Each block does <b>one job</b>, such as move, say, repeat or ask.",
+            "Blocks only fit together in ways that make sense, so beginners make <b>fewer errors</b>.",
+            "You press <b>Run</b> and see the result straight away on the stage.",
+            "It is used to <b>learn programming</b> and to build real, useful apps quickly."
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "What are the application areas of visual programming software?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "table",
+           "cols": [
+            "Area",
+            "Example"
+           ],
+           "rows": [
+            [
+             "<b>Games</b>",
+             "A character that moves, scores points and avoids obstacles"
+            ],
+            [
+             "<b>Interactive stories</b>",
+             "Characters that talk and scenes that change"
+            ],
+            [
+             "<b>Animations</b>",
+             "Moving pictures, cartoons and greeting cards"
+            ],
+            [
+             "<b>Learning apps</b>",
+             "Quizzes, spelling and maths practice"
+            ],
+            [
+             "<b>Simulations</b>",
+             "Traffic lights, plant growth, how a ladder slips"
+            ],
+            [
+             "<b>Everyday tools</b>",
+             "Calculators, reminders and checklists"
+            ],
+            [
+             "<b>Controlling devices</b>",
+             "Robots and small sensors"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How does visual programming solve problems?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "table",
+           "cols": [
+            "Problem area",
+            "App that solves it"
+           ],
+           "rows": [
+            [
+             "<b>Learning</b>",
+             "A quiz app helps a class revise for a test"
+            ],
+            [
+             "<b>Farming</b>",
+             "A reminder app tells a farmer when to water or spray"
+            ],
+            [
+             "<b>Business</b>",
+             "A calculator app adds up prices and change for a kiosk"
+            ],
+            [
+             "<b>Safety</b>",
+             "A checklist app reminds workers to check a ladder before climbing"
+            ],
+            [
+             "<b>Health</b>",
+             "An animated story teaches handwashing to young children"
+            ],
+            [
+             "<b>Community</b>",
+             "A game that teaches road safety to pupils"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "What are the parts of a visual programming screen?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "dia",
+           "cap": "The parts of a visual programming screen",
+           "d": {
+            "type": "vplscreen"
+           }
+          },
+          {
+           "k": "table",
+           "cols": [
+            "No.",
+            "Part",
+            "What it does"
+           ],
+           "rows": [
+            [
+             "1",
+             "<b>Run bar</b>",
+             "The green flag runs your program; the red square stops it"
+            ],
+            [
+             "2",
+             "<b>Block categories</b>",
+             "Blocks are grouped by colour and job: Motion, Looks, Control, Sensing and more"
+            ],
+            [
+             "3",
+             "<b>Block palette</b>",
+             "The blocks you can pick and drag"
+            ],
+            [
+             "4",
+             "<b>Script area</b>",
+             "Where you snap blocks together to build the program"
+            ],
+            [
+             "5",
+             "<b>Stage</b>",
+             "Where the program runs and you see the result"
+            ],
+            [
+             "6",
+             "<b>Sprite list</b>",
+             "The characters and objects used in the program"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How is visual programming used in automation and data analysis?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "<b>Automation</b>: tools such as Microsoft Power Automate let people build workflows from visual blocks to automate tasks like data entry or e-mail",
+            "<b>Data analysis</b>: software such as Tableau or KNIME lets users analyse data and make reports without writing code"
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "Which are application areas of visual programming? (4 marks)<div class=\"rv-opts\"><b>A.</b> Games &nbsp;|&nbsp; <b>B.</b> Interactive stories &nbsp;|&nbsp; <b>C.</b> Animations &nbsp;|&nbsp; <b>D.</b> Quizzes and learning apps &nbsp;|&nbsp; <b>E.</b> Making paper</div>",
+         "a": "Games; Interactive stories; Animations; Quizzes and learning apps."
+        },
+        {
+         "q": "True or false? <i>In visual programming you build programs by snapping blocks together</i> (1 mark)",
+         "a": "True."
+        },
+        {
+         "q": "How can a farmer use a visual programming app? (1 mark)<div class=\"rv-opts\"><b>A.</b> As a reminder to water or spray the crops &nbsp;|&nbsp; <b>B.</b> To print money &nbsp;|&nbsp; <b>C.</b> To change the weather</div>",
+         "a": "As a reminder to water or spray the crops."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t1q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 7 questions that follow.",
+     "questions": [
+      {
+       "topic": "Explain the application areas of visual programming software in solving problems",
+       "q": "Which are application areas of visual programming?",
+       "options": [
+        {
+         "text": "Games",
+         "correct": true
+        },
+        {
+         "text": "Interactive stories",
+         "correct": true
+        },
+        {
+         "text": "Animations",
+         "correct": true
+        },
+        {
+         "text": "Quizzes and learning apps",
+         "correct": true
+        },
+        {
+         "text": "Making paper",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Explain the application areas of visual programming software in solving problems",
+       "type": "tf",
+       "q": "In visual programming you build programs by snapping blocks together.",
+       "answer": true
+      },
+      {
+       "topic": "Explain the application areas of visual programming software in solving problems",
+       "q": "How can a farmer use a visual programming app?",
+       "options": [
+        {
+         "text": "As a reminder to water or spray the crops",
+         "correct": true
+        },
+        {
+         "text": "To print money",
+         "correct": false
+        },
+        {
+         "text": "To change the weather",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Explain the application areas of visual programming software in solving problems",
+       "type": "fill",
+       "q": "Fill the gaps",
+       "text": "In visual programming you drag and snap {1} together, and the result appears on the {2}.",
+       "answers": [
+        "blocks",
+        "stage"
+       ],
+       "bank": [
+        "stage",
+        "blocks",
+        "wires",
+        "paper"
+       ]
+      },
+      {
+       "topic": "Explain the application areas of visual programming software in solving problems",
+       "q": "Which block category does \"move 10 steps\" belong to?",
+       "options": [
+        {
+         "text": "Motion",
+         "correct": true
+        },
+        {
+         "text": "Looks",
+         "correct": false
+        },
+        {
+         "text": "Sensing",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Explain the application areas of visual programming software in solving problems",
+       "type": "tf",
+       "q": "Visual programming can be used to make useful everyday tools such as calculators.",
+       "answer": true
+      },
+      {
+       "topic": "Explain the application areas of visual programming software in solving problems",
+       "type": "image",
+       "q": "Which picture shows a career that uses programming?",
+       "options": [
+        {
+         "label": "A",
+         "icon": "cDeveloper",
+         "correct": true
+        },
+        {
+         "label": "B",
+         "icon": "cAgri"
+        },
+        {
+         "label": "C",
+         "icon": "cAthlete"
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "title": "Create an application using visual programming software for solving problems",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Notes",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Block categories",
+       "beats": [
+        {
+         "say": "Motion (purple): move, turn. Pen: draw a line as the sprite moves",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Block categories",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            490.0,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "• Motion",
+           "x": 90,
+           "y": 185,
+           "s": 40,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "• Pen",
+           "x": 90,
+           "y": 239,
+           "s": 40,
+           "c": "blue"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Looks (amber): say something, change costume. Control (green): repeat a set of blocks, or decide with \"if\"",
+         "ops": [
+          {
+           "o": "w",
+           "t": "• Looks",
+           "x": 90,
+           "y": 293,
+           "s": 40,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "• Control",
+           "x": 90,
+           "y": 347,
+           "s": 40,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Sensing (blue): ask a question and use the answer. Blocks of the same job share a colour, so they are easy to find",
+         "ops": [
+          {
+           "o": "w",
+           "t": "• Sensing",
+           "x": 90,
+           "y": 401,
+           "s": 40,
+           "c": "pink"
+          },
+          {
+           "o": "w",
+           "t": "• colour",
+           "x": 90,
+           "y": 455,
+           "s": 40,
+           "c": "yellow"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Steps in making an application",
+       "beats": [
+        {
+         "say": "1. Identify the problem the app should solve. 2. Plan: decide what it asks, shows and does",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Steps in making an application",
+           "x": 60,
+           "y": 74,
+           "s": 36,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            598.0,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "• 1. Identify the problem",
+           "x": 90,
+           "y": 185,
+           "s": 40,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "• 2. Plan",
+           "x": 90,
+           "y": 239,
+           "s": 40,
+           "c": "blue"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "3. Build: snap the blocks together. 4. Run and test it with different answers",
+         "ops": [
+          {
+           "o": "w",
+           "t": "• 3. Build",
+           "x": 90,
+           "y": 293,
+           "s": 40,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "• 4. Run and test",
+           "x": 90,
+           "y": 347,
+           "s": 40,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "5. Fix and improve any mistakes: this is called debugging. 6. Share the finished app with other people",
+         "ops": [
+          {
+           "o": "w",
+           "t": "• 5. Fix and improve",
+           "x": 90,
+           "y": 401,
+           "s": 40,
+           "c": "pink"
+          },
+          {
+           "o": "w",
+           "t": "• 6. Share",
+           "x": 90,
+           "y": 455,
+           "s": 40,
+           "c": "yellow"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Loops and decisions",
+       "beats": [
+        {
+         "say": "A loop repeats blocks, so you do not repeat them yourself. \"repeat 4 { move 100, turn 90° }\" draws a square",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Loops and decisions",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            571.0,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "• loop",
+           "x": 90,
+           "y": 185,
+           "s": 40,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "• repeat 4",
+           "x": 90,
+           "y": 239,
+           "s": 40,
+           "c": "blue"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "A decision chooses what to do: \"if the answer is yes, say Dry the floor, else say Safe\". The order of blocks matters: the program runs from top to bottom",
+         "ops": [
+          {
+           "o": "w",
+           "t": "• decision",
+           "x": 90,
+           "y": 293,
+           "s": 40,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "• order",
+           "x": 90,
+           "y": 347,
+           "s": 40,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Use clear messages so that people know what to type",
+         "ops": [
+          {
+           "o": "w",
+           "t": "• clear messages",
+           "x": 90,
+           "y": 401,
+           "s": 40,
+           "c": "pink"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Key inquiry question",
+       "beats": [
+        {
+         "say": "How are applications developed using visual programming software? Identify the problem and decide what the app must do. Plan the steps: what it asks, shows and decides",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Key inquiry question",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            598.0,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "• Identify",
+           "x": 90,
+           "y": 185,
+           "s": 40,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "• Plan",
+           "x": 90,
+           "y": 239,
+           "s": 40,
+           "c": "blue"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Choose blocks from the palette and snap them together in the script area, starting with a hat block. Use loops to repeat and conditions to decide",
+         "ops": [
+          {
+           "o": "w",
+           "t": "• Choose",
+           "x": 90,
+           "y": 293,
+           "s": 40,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "• snap them together",
+           "x": 90,
+           "y": 347,
+           "s": 40,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "• loops",
+           "x": 90,
+           "y": 401,
+           "s": 40,
+           "c": "pink"
+          }
+         ]
+        },
+        {
+         "say": "Run the program on the stage and test it with different inputs. Debug mistakes, improve the app and share it",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Key inquiry question",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            598.0,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "• Run",
+           "x": 90,
+           "y": 185,
+           "s": 40,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "• test",
+           "x": 90,
+           "y": 239,
+           "s": 40,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "• Debug",
+           "x": 90,
+           "y": 293,
+           "s": 40,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Block categories",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 227,
+         "y": 11,
+         "w": 186
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p><b>Motion</b> (purple): move, turn</p><p><b>Pen</b>: draw a line as the sprite moves</p>"
+        },
+        {
+         "t": "<p><b>Looks</b> (amber): say something, change costume</p><p><b>Control</b> (green): repeat a set of blocks, or decide with \"if\"</p>"
+        },
+        {
+         "t": "<p><b>Sensing</b> (blue): ask a question and use the answer</p><p>Blocks of the same job share a <b>colour</b>, so they are easy to find</p>"
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Steps in making an application",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 227,
+         "y": 11,
+         "w": 186
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p><b>1. Identify the problem</b> the app should solve</p><p><b>2. Plan:</b> decide what it asks, shows and does</p>"
+        },
+        {
+         "t": "<p><b>3. Build:</b> snap the blocks together</p><p><b>4. Run and test</b> it with different answers</p>"
+        },
+        {
+         "t": "<p><b>5. Fix and improve</b> any mistakes: this is called debugging</p><p><b>6. Share</b> the finished app with other people</p>"
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Loops and decisions",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 227,
+         "y": 11,
+         "w": 186
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>A <b>loop</b> repeats blocks, so you do not repeat them yourself</p><p>\"<b>repeat 4</b> { move 100, turn 90° }\" draws a square</p>"
+        },
+        {
+         "t": "<p>A <b>decision</b> chooses what to do: \"if the answer is yes, say <i>Dry the floor</i>, else say <i>Safe</i>\"</p><p>The <b>order</b> of blocks matters: the program runs from top to bottom</p>"
+        },
+        {
+         "t": "<p>Use <b>clear messages</b> so that people know what to type</p>"
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Key inquiry question",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 227,
+         "y": 11,
+         "w": 186
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p><b>How are applications developed using visual programming software?</b></p><p><b>Identify</b> the problem and decide what the app must do</p><p><b>Plan</b> the steps: what it asks, shows and decides</p>"
+        },
+        {
+         "t": "<p><b>Choose</b> blocks from the palette and <b>snap them together</b> in the script area, starting with a hat block</p><p>Use <b>loops</b> to repeat and <b>conditions</b> to decide</p>"
+        },
+        {
+         "t": "<p><b>Run</b> the program on the stage and <b>test</b> it with different inputs</p><p><b>Debug</b> mistakes, improve the app and <b>share</b> it</p>"
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Practice",
+     "pages": [
+      {
+       "type": "blocks",
+       "bg": "bright-3",
+       "title": "Puzzle 1: reach the flag",
+       "goal": "Snap blocks together so the owl reaches the flag. The owl starts facing right. <b>Hint:</b> go right, turn left, then go up.",
+       "palette": [
+        "move",
+        "turnR",
+        "turnL"
+       ],
+       "start": {
+        "x": 40,
+        "y": 220,
+        "dir": 0
+       },
+       "flag": {
+        "x": 230,
+        "y": 130
+       },
+       "check": {
+        "kind": "reach"
+       },
+       "hint": "First move right by 190. Then turn left 90° so the owl faces up, and move 90.",
+       "solution": [
+        {
+         "t": "move",
+         "v": {
+          "n": 190
+         }
+        },
+        {
+         "t": "turnL",
+         "v": {
+          "n": 90
+         }
+        },
+        {
+         "t": "move",
+         "v": {
+          "n": 90
+         }
+        }
+       ],
+       "bg0": "school"
+      },
+      {
+       "type": "blocks",
+       "bg": "bright-6",
+       "title": "Puzzle 2: draw a square with a loop",
+       "goal": "Draw a square with sides of 100. Use <b>pen down</b> and a <b>repeat</b> block. You may use at most 5 blocks.",
+       "palette": [
+        "penDown",
+        "move",
+        "turnR",
+        "repeat"
+       ],
+       "start": {
+        "x": 150,
+        "y": 230,
+        "dir": 0
+       },
+       "check": {
+        "kind": "square",
+        "maxBlocks": 5,
+        "needs": [
+         "penDown",
+         "repeat"
+        ]
+       },
+       "hint": "A square has 4 equal sides and 4 turns of 90°. Put \"move\" and \"turn right\" inside \"repeat 4\".",
+       "solution": [
+        {
+         "t": "penDown",
+         "v": {}
+        },
+        {
+         "t": "repeat",
+         "v": {
+          "n": 4
+         },
+         "a": [
+          {
+           "t": "move",
+           "v": {
+            "n": 100
+           }
+          },
+          {
+           "t": "turnR",
+           "v": {
+            "n": 90
+           }
+          }
+         ]
+        }
+       ],
+       "bg0": "school"
+      },
+      {
+       "type": "blocks",
+       "bg": "bright-1",
+       "title": "Puzzle 3: tell a story",
+       "goal": "Make the owl tell a short story. Add at least <b>3 different say blocks</b>. The first must say <b>Hello</b>. Change the words in the boxes.",
+       "palette": [
+        "say",
+        "move"
+       ],
+       "start": {
+        "x": 230,
+        "y": 190,
+        "dir": 0
+       },
+       "preload": [
+        {
+         "t": "say",
+         "v": {
+          "s": "Hello!"
+         }
+        }
+       ],
+       "check": {
+        "kind": "story",
+        "min": 3,
+        "first": "hello"
+       },
+       "hint": "Add two more \"say\" blocks below and type something new in each one.",
+       "solution": [
+        {
+         "t": "say",
+         "v": {
+          "s": "Hello! I am Bundi the owl."
+         }
+        },
+        {
+         "t": "say",
+         "v": {
+          "s": "I live in a big tree."
+         }
+        },
+        {
+         "t": "say",
+         "v": {
+          "s": "Today I am learning to code!"
+         }
+        }
+       ],
+       "bg0": "school"
+      },
+      {
+       "type": "blocks",
+       "bg": "bright-4",
+       "title": "Build 1: a welcome app",
+       "goal": "Build an app that <b>asks the user's name</b> and then <b>greets them by name</b>. Use \"ask\" and \"say ... and the answer\". Then click <b>Check my app</b>.",
+       "palette": [
+        "ask",
+        "sayJoin",
+        "say"
+       ],
+       "start": {
+        "x": 230,
+        "y": 190,
+        "dir": 0
+       },
+       "check": {
+        "kind": "trials",
+        "trials": [
+         {
+          "answer": "Wanjiru",
+          "expect": "wanjiru"
+         },
+         {
+          "answer": "Otieno",
+          "expect": "otieno"
+         }
+        ],
+        "pass": "It greets everyone by name!"
+       },
+       "hint": "Put \"ask\" first. Then \"say Hello, and the answer\". The answer block uses what the user typed.",
+       "solution": [
+        {
+         "t": "ask",
+         "v": {
+          "s": "What is your name?"
+         }
+        },
+        {
+         "t": "sayJoin",
+         "v": {
+          "s": "Hello, "
+         }
+        }
+       ],
+       "bg0": "school"
+      },
+      {
+       "type": "blocks",
+       "bg": "bright-7",
+       "title": "Build 2: a quiz app",
+       "goal": "Build a one-question quiz: <b>ask</b> \"What is the capital city of Kenya?\" and use <b>if answer = Nairobi</b> to say <b>Correct</b>, and otherwise say <b>Try again</b>.",
+       "palette": [
+        "ask",
+        "ifAns",
+        "say"
+       ],
+       "start": {
+        "x": 230,
+        "y": 190,
+        "dir": 0
+       },
+       "check": {
+        "kind": "trials",
+        "trials": [
+         {
+          "answer": "Nairobi",
+          "expect": "correct"
+         },
+         {
+          "answer": "nairobi ",
+          "expect": "correct"
+         },
+         {
+          "answer": "Mombasa",
+          "expect": "try again"
+         }
+        ],
+        "pass": "Your quiz marks right and wrong answers correctly!"
+       },
+       "hint": "Put an \"if answer = ...\" block after \"ask\". Type Nairobi in the box. Put a \"say Correct\" block inside, and a \"say Try again\" block under \"else\".",
+       "solution": [
+        {
+         "t": "ask",
+         "v": {
+          "s": "What is the capital city of Kenya?"
+         }
+        },
+        {
+         "t": "ifAns",
+         "v": {
+          "s": "Nairobi"
+         },
+         "a": [
+          {
+           "t": "say",
+           "v": {
+            "s": "Correct! Well done."
+           }
+          }
+         ],
+         "b": [
+          {
+           "t": "say",
+           "v": {
+            "s": "Try again!"
+           }
+          }
+         ]
+        }
+       ],
+       "bg0": "school"
+      },
+      {
+       "type": "blocks",
+       "bg": "bright-2",
+       "title": "Build 3: a ladder safety checker",
+       "goal": "Solve a real problem from Module 1.1: ask \"Is the floor under the ladder wet?\" If the answer is <b>yes</b>, say <b>Dry the floor first</b>. Otherwise say <b>It is safe to climb</b>.",
+       "palette": [
+        "ask",
+        "ifAns",
+        "say",
+        "sayJoin"
+       ],
+       "start": {
+        "x": 230,
+        "y": 190,
+        "dir": 0
+       },
+       "check": {
+        "kind": "trials",
+        "trials": [
+         {
+          "answer": "yes",
+          "expect": "dry the floor"
+         },
+         {
+          "answer": "no",
+          "expect": "safe to climb"
+         }
+        ],
+        "pass": "Your safety app gives the right advice."
+       },
+       "hint": "Use the same pattern as the quiz: ask, then \"if answer = yes\" with an else.",
+       "solution": [
+        {
+         "t": "ask",
+         "v": {
+          "s": "Is the floor under the ladder wet? (yes or no)"
+         }
+        },
+        {
+         "t": "ifAns",
+         "v": {
+          "s": "yes"
+         },
+         "a": [
+          {
+           "t": "say",
+           "v": {
+            "s": "Dry the floor first!"
+           }
+          }
+         ],
+         "b": [
+          {
+           "t": "say",
+           "v": {
+            "s": "It is safe to climb."
+           }
+          }
+         ]
+        }
+       ],
+       "bg0": "school"
+      },
+      {
+       "type": "order",
+       "bg": "bright-5",
+       "char": "zuri",
+       "prompt": "Put the steps for developing an application in the right order",
+       "items": [
+        "Identify the problem to solve",
+        "Plan what the app will ask and do",
+        "Build the app by snapping blocks together",
+        "Run and test it with different answers",
+        "Fix mistakes and share the app"
+       ],
+       "bg0": "school"
+      },
+      {
+       "type": "activity",
+       "title": "Build your app",
+       "intro": "Create a small app with visual blocks.",
+       "tasks": [
+        "Open the visual programming screen and choose the blocks you need.",
+        "Snap the blocks together to make the app do one job.",
+        "Run the app and test it with two different inputs.",
+        "Fix any block that does not work and run it again."
+       ],
+       "materials": [],
+       "guide": "zuri"
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Create an application using visual programming software for solving problems",
+       "outcome": "Create an application using visual programming software for solving problems in day-to-day life (KICD outcome b)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How are applications developed using visual programming software?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "dia",
+           "cap": "Steps in making an application",
+           "d": {
+            "type": "flow",
+            "steps": [
+             "Identify the problem the app should solve",
+             "Plan: decide what it asks, shows and does",
+             "Build: snap the blocks together in the script area",
+             "Run and test it with different answers",
+             "Debug: fix and improve any mistakes",
+             "Share the finished app with other people"
+            ],
+            "col": "p"
+           }
+          },
+          {
+           "k": "box",
+           "p": "<b>Debugging</b> means finding and fixing mistakes (bugs) in a program.",
+           "h": "Remember"
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "What are the block categories?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "dia",
+           "cap": "Blocks of the same job share a colour",
+           "d": {
+            "type": "blocks",
+            "rows": [
+             {
+              "c": "hat",
+              "t": "when green flag clicked",
+              "n": "Events (hat block): start the program"
+             },
+             {
+              "c": "motion",
+              "t": "move 100 steps",
+              "n": "Motion (purple): move, turn"
+             },
+             {
+              "c": "looks",
+              "t": "say \"Hello!\"",
+              "n": "Looks (amber): say something, change costume"
+             },
+             {
+              "c": "control",
+              "t": "repeat 4",
+              "n": "Control (green): repeat, or decide with \"if\""
+             },
+             {
+              "c": "sense",
+              "t": "ask \"What is your name?\"",
+              "n": "Sensing (blue): ask a question and use the answer"
+             },
+             {
+              "c": "pen",
+              "t": "pen down",
+              "n": "Pen: draw a line as the sprite moves"
+             }
+            ]
+           }
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How do loops and decisions work?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "dia",
+           "cap": "A loop draws a square",
+           "d": {
+            "type": "blocks",
+            "rows": [
+             {
+              "c": "hat",
+              "t": "when green flag clicked"
+             },
+             {
+              "c": "control",
+              "t": "repeat 4"
+             },
+             {
+              "c": "motion",
+              "t": "move 100 steps",
+              "i": 1
+             },
+             {
+              "c": "motion",
+              "t": "turn 90 degrees",
+              "i": 1,
+              "n": "The loop repeats these two blocks 4 times: a square"
+             }
+            ]
+           }
+          },
+          {
+           "k": "dia",
+           "cap": "A decision chooses what to do",
+           "d": {
+            "type": "blocks",
+            "rows": [
+             {
+              "c": "hat",
+              "t": "when green flag clicked"
+             },
+             {
+              "c": "sense",
+              "t": "ask \"Is the floor wet?\""
+             },
+             {
+              "c": "control",
+              "t": "if answer = yes"
+             },
+             {
+              "c": "looks",
+              "t": "say \"Dry the floor\"",
+              "i": 1
+             },
+             {
+              "c": "control",
+              "t": "else"
+             },
+             {
+              "c": "looks",
+              "t": "say \"It is safe\"",
+              "i": 1
+             }
+            ]
+           }
+          },
+          {
+           "k": "ul",
+           "items": [
+            "A <b>loop</b> repeats blocks, so you do not repeat them yourself.",
+            "A <b>decision</b> (if / else) chooses what to do.",
+            "The <b>order of blocks matters</b>: the program runs from top to bottom.",
+            "Use clear messages so that people know what to type."
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "How are applications developed using visual programming software? (3 marks)<div class=\"rv-opts\"><b>A.</b> Plan what the app will do &nbsp;|&nbsp; <b>B.</b> Snap blocks together in a script &nbsp;|&nbsp; <b>C.</b> Test it and fix mistakes &nbsp;|&nbsp; <b>D.</b> Never run it</div>",
+         "a": "Plan what the app will do; Snap blocks together in a script; Test it and fix mistakes."
+        },
+        {
+         "q": "Complete the sentence: <i>A ______ repeats blocks, and an ______ block decides what to do with an answer.</i> (2 marks)",
+         "a": "A <b>loop</b> repeats blocks, and an <b>if</b> block decides what to do with an answer."
+        },
+        {
+         "q": "True or false? <i>The blocks in a script run from top to bottom</i> (1 mark)",
+         "a": "True."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t2q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 8 questions that follow.",
+     "questions": [
+      {
+       "topic": "Create an application using visual programming software for solving problems",
+       "q": "How are applications developed using visual programming software?",
+       "options": [
+        {
+         "text": "Plan what the app will do",
+         "correct": true
+        },
+        {
+         "text": "Snap blocks together in a script",
+         "correct": true
+        },
+        {
+         "text": "Test it and fix mistakes",
+         "correct": true
+        },
+        {
+         "text": "Never run it",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Create an application using visual programming software for solving problems",
+       "type": "fill",
+       "q": "Fill the gaps",
+       "text": "A {1} repeats blocks, and an {2} block decides what to do with an answer.",
+       "answers": [
+        "loop",
+        "if"
+       ],
+       "bank": [
+        "if",
+        "loop",
+        "sprite",
+        "stage"
+       ]
+      },
+      {
+       "topic": "Create an application using visual programming software for solving problems",
+       "type": "tf",
+       "q": "The blocks in a script run from top to bottom.",
+       "answer": true
+      },
+      {
+       "topic": "Create an application using visual programming software for solving problems",
+       "q": "What is debugging?",
+       "options": [
+        {
+         "text": "Finding and fixing mistakes in a program",
+         "correct": true
+        },
+        {
+         "text": "Drawing a picture",
+         "correct": false
+        },
+        {
+         "text": "Turning off the computer",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Create an application using visual programming software for solving problems",
+       "q": "Which blocks draw a square most simply?",
+       "options": [
+        {
+         "text": "Pen down, then repeat 4 of: move 100, turn right 90°",
+         "correct": true
+        },
+        {
+         "text": "Move 100 once",
+         "correct": false
+        },
+        {
+         "text": "Say Hello four times",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Create an application using visual programming software for solving problems",
+       "q": "Which block asks the user a question and waits for an answer?",
+       "options": [
+        {
+         "text": "ask ... and wait",
+         "correct": true
+        },
+        {
+         "text": "move 10 steps",
+         "correct": false
+        },
+        {
+         "text": "pen down",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Create an application using visual programming software for solving problems",
+       "type": "tf",
+       "q": "You should test an app with different answers before you share it.",
+       "answer": true
+      },
+      {
+       "topic": "Create an application using visual programming software for solving problems",
+       "q": "Which is the correct FIRST step in making an app?",
+       "options": [
+        {
+         "text": "Identify the problem the app should solve",
+         "correct": true
+        },
+        {
+         "text": "Share it with everyone",
+         "correct": false
+        },
+        {
+         "text": "Fix the mistakes",
+         "correct": false
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "title": "Embrace the use of visual programming in day-to-day life",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Notes",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Why visual programming helps in daily life",
+       "beats": [
+        {
+         "say": "It lets anyone build an app, even without typing code. You can make a tool for your own problem, such as a revision quiz or a reminder",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Why visual programming helps in daily life",
+           "x": 60,
+           "y": 74,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            688.0,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "• anyone",
+           "x": 90,
+           "y": 185,
+           "s": 40,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "• tool for your own problem",
+           "x": 90,
+           "y": 239,
+           "s": 40,
+           "c": "blue"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "It builds problem-solving and logical thinking. It is a first step to careers such as software developer and robotics",
+         "ops": [
+          {
+           "o": "w",
+           "t": "• problem-solving and…",
+           "x": 90,
+           "y": 293,
+           "s": 40,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "• first step",
+           "x": 90,
+           "y": 347,
+           "s": 40,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Apps can be shared so that many people benefit",
+         "ops": [
+          {
+           "o": "w",
+           "t": "• many people",
+           "x": 90,
+           "y": 401,
+           "s": 40,
+           "c": "pink"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Using it responsibly",
+       "beats": [
+        {
+         "say": "Take care of digital devices: keep them clean, charged and safe. Share devices and resources fairly when working in groups",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Using it responsibly",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            598.0,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "• Take care of digital devices",
+           "x": 90,
+           "y": 185,
+           "s": 40,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "• Share devices and…",
+           "x": 90,
+           "y": 239,
+           "s": 40,
+           "c": "blue"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Stay safe online when searching for ideas: do not share personal details. Give credit to people whose ideas, pictures or sounds you use",
+         "ops": [
+          {
+           "o": "w",
+           "t": "• Stay safe online",
+           "x": 90,
+           "y": 293,
+           "s": 40,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "• Give credit",
+           "x": 90,
+           "y": 347,
+           "s": 40,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Respect others and test that your app does no harm. Use your skills to help your community",
+         "ops": [
+          {
+           "o": "w",
+           "t": "• Respect others",
+           "x": 90,
+           "y": 401,
+           "s": 40,
+           "c": "pink"
+          },
+          {
+           "o": "w",
+           "t": "• help your community",
+           "x": 90,
+           "y": 455,
+           "s": 40,
+           "c": "yellow"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Why visual programming helps in daily life",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 227,
+         "y": 11,
+         "w": 186
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>It lets <b>anyone</b> build an app, even without typing code</p><p>You can make a <b>tool for your own problem</b>, such as a revision quiz or a reminder</p>"
+        },
+        {
+         "t": "<p>It builds <b>problem-solving and logical thinking</b></p><p>It is a <b>first step</b> to careers such as software developer and robotics</p>"
+        },
+        {
+         "t": "<p>Apps can be shared so that <b>many people</b> benefit</p>"
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Using it responsibly",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 227,
+         "y": 11,
+         "w": 186
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p><b>Take care of digital devices</b>: keep them clean, charged and safe</p><p><b>Share devices and resources fairly</b> when working in groups</p>"
+        },
+        {
+         "t": "<p><b>Stay safe online</b> when searching for ideas: do not share personal details</p><p><b>Give credit</b> to people whose ideas, pictures or sounds you use</p>"
+        },
+        {
+         "t": "<p><b>Respect others</b> and test that your app does no harm</p><p>Use your skills to <b>help your community</b></p>"
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Practice",
+     "pages": [
+      {
+       "type": "scenario",
+       "bg": "bright-1",
+       "char": "zuri",
+       "title": "Share the computer",
+       "story": "Two groups must build an app, but there is only one computer. Group A has finished using it for 40 minutes. Group B has not started. What is the fairest action?",
+       "choices": [
+        {
+         "text": "Group A keeps using it until they finish everything",
+         "ok": false,
+         "feedback": "That is not fair. Everyone should have a turn."
+        },
+        {
+         "text": "Take turns with a fixed time for each group, and plan on paper while waiting",
+         "ok": true,
+         "feedback": "Correct! Sharing fairly and using waiting time well shows responsibility."
+        },
+        {
+         "text": "Group B takes the computer without asking",
+         "ok": false,
+         "feedback": "Taking it without asking is disrespectful. Agree on turns together."
+        }
+       ],
+       "bg0": "school"
+      },
+      {
+       "type": "scenario",
+       "bg": "bright-4",
+       "char": "zuri",
+       "title": "Using someone else's picture",
+       "story": "You find a nice picture online and want to use it in your app. What should you do?",
+       "choices": [
+        {
+         "text": "Use it and say you drew it",
+         "ok": false,
+         "feedback": "That is dishonest. Always give credit."
+        },
+        {
+         "text": "Check that it may be used and credit the creator",
+         "ok": true,
+         "feedback": "Correct! Respect other people's work and follow the licence."
+        },
+        {
+         "text": "Share your name and phone number to download it",
+         "ok": false,
+         "feedback": "Never share personal details just to download something."
+        }
+       ],
+       "bg0": "school"
+      },
+      {
+       "type": "match",
+       "bg": "bright-7",
+       "char": "zuri",
+       "prompt": "Match each responsible habit to the reason for it",
+       "pairs": [
+        [
+         "Clean the keyboard and screen carefully",
+         "Looks after digital devices"
+        ],
+        [
+         "Take turns on the computer",
+         "Shares resources fairly"
+        ],
+        [
+         "Do not give personal details online",
+         "Keeps you safe on the internet"
+        ],
+        [
+         "Credit the maker of a picture",
+         "Shows honesty and respect"
+        ],
+        [
+         "Test the app before sharing",
+         "Avoids harm to others"
+        ]
+       ],
+       "bg0": "school"
+      },
+      {
+       "type": "activity",
+       "title": "Programming in my life",
+       "intro": "Think about how visual programming can help people.",
+       "tasks": [
+        "Ask an adult what apps they use daily.",
+        "Write which of them you could make with blocks.",
+        "Present one idea to the class."
+       ],
+       "materials": [],
+       "guide": "zuri"
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Embrace the use of visual programming in day-to-day life",
+       "outcome": "Embrace the use of visual programming in day-to-day life (KICD outcome c)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "Why does visual programming help in daily life?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "It lets <b>anyone build an app</b>, even without typing code.",
+            "You can make a tool for <b>your own problem</b>, such as a revision quiz or a reminder.",
+            "It builds <b>problem-solving and logical thinking</b>.",
+            "It is a first step to careers such as <b>software developer and robotics</b>.",
+            "Apps can be <b>shared</b>, so that many people benefit."
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How should visual programming be used responsibly?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "Take care of digital devices: keep them clean, charged and safe.",
+            "Share devices and resources fairly when working in groups.",
+            "Stay safe online when searching for ideas: do not share personal details.",
+            "Give credit to people whose ideas, pictures or sounds you use.",
+            "Respect others and test that your app does no harm.",
+            "Use your skills to help your community."
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "Why is visual programming useful in daily life? (3 marks)<div class=\"rv-opts\"><b>A.</b> You can make a tool for your own problem &nbsp;|&nbsp; <b>B.</b> It builds problem-solving skills &nbsp;|&nbsp; <b>C.</b> Anyone can start without typing code &nbsp;|&nbsp; <b>D.</b> It makes devices break</div>",
+         "a": "You can make a tool for your own problem; It builds problem-solving skills; Anyone can start without typing code."
+        },
+        {
+         "q": "True or false? <i>You should share computers fairly when working in groups</i> (1 mark)",
+         "a": "True."
+        },
+        {
+         "q": "What should you NOT share when searching online for ideas? (1 mark)<div class=\"rv-opts\"><b>A.</b> Your personal details &nbsp;|&nbsp; <b>B.</b> The title of your project &nbsp;|&nbsp; <b>C.</b> Your favourite colour of block</div>",
+         "a": "Your personal details."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t3q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 6 questions that follow.",
+     "questions": [
+      {
+       "topic": "Embrace the use of visual programming in day-to-day life",
+       "q": "Why is visual programming useful in daily life?",
+       "options": [
+        {
+         "text": "You can make a tool for your own problem",
+         "correct": true
+        },
+        {
+         "text": "It builds problem-solving skills",
+         "correct": true
+        },
+        {
+         "text": "Anyone can start without typing code",
+         "correct": true
+        },
+        {
+         "text": "It makes devices break",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Embrace the use of visual programming in day-to-day life",
+       "type": "tf",
+       "q": "You should share computers fairly when working in groups.",
+       "answer": true
+      },
+      {
+       "topic": "Embrace the use of visual programming in day-to-day life",
+       "q": "What should you NOT share when searching online for ideas?",
+       "options": [
+        {
+         "text": "Your personal details",
+         "correct": true
+        },
+        {
+         "text": "The title of your project",
+         "correct": false
+        },
+        {
+         "text": "Your favourite colour of block",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Embrace the use of visual programming in day-to-day life",
+       "type": "fill",
+       "q": "Fill the gaps",
+       "text": "We take {1} of digital devices and give {2} to the people whose work we use.",
+       "answers": [
+        "care",
+        "credit"
+       ],
+       "bank": [
+        "credit",
+        "care",
+        "blame",
+        "notes"
+       ]
+      },
+      {
+       "topic": "Embrace the use of visual programming in day-to-day life",
+       "type": "tf",
+       "q": "Visual programming can lead to careers such as software development.",
+       "answer": true
+      },
+      {
+       "topic": "Embrace the use of visual programming in day-to-day life",
+       "q": "Which shows responsibility when making an app?",
+       "options": [
+        {
+         "text": "Testing it so it does no harm",
+         "correct": true
+        },
+        {
+         "text": "Giving credit for pictures you use",
+         "correct": true
+        },
+        {
+         "text": "Hiding mistakes",
+         "correct": false
+        }
+       ]
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "game": {
+  "rounds": [
+   {
+    "clue": "Making programs by snapping blocks together",
+    "answer": "visual"
+   },
+   {
+    "clue": "A block that repeats the blocks inside it",
+    "answer": "loop"
+   },
+   {
+    "clue": "The character or object that your blocks control",
+    "answer": "sprite"
+   },
+   {
+    "clue": "Finding and fixing mistakes in a program",
+    "answer": "debugging"
+   },
+   {
+    "clue": "The screen area where your program runs",
+    "answer": "stage"
+   }
+  ]
+ },
+ "assessment": {
+  "intro": "Answer all the questions. You will see your results at the end.",
+  "questions": [
+   {
+    "topic": "Explain the application areas of visual programming software in solving problems",
+    "q": "Which are application areas of visual programming?",
+    "options": [
+     {
+      "text": "Games",
+      "correct": true
+     },
+     {
+      "text": "Animations",
+      "correct": true
+     },
+     {
+      "text": "Quizzes and learning apps",
+      "correct": true
+     },
+     {
+      "text": "Building bridges with bricks",
+      "correct": false
+     }
+    ],
+    "outcome": "a"
+   },
+   {
+    "topic": "Explain the application areas of visual programming software in solving problems",
+    "type": "tf",
+    "q": "Visual programming can help solve everyday problems such as reminders.",
+    "answer": true,
+    "outcome": "a"
+   },
+   {
+    "topic": "Explain the application areas of visual programming software in solving problems",
+    "q": "What is a sprite?",
+    "options": [
+     {
+      "text": "The character or object that the blocks control",
+      "correct": true
+     },
+     {
+      "text": "The colour of the stage",
+      "correct": false
+     },
+     {
+      "text": "A kind of keyboard",
+      "correct": false
+     }
+    ],
+    "outcome": "a"
+   },
+   {
+    "topic": "Explain the application areas of visual programming software in solving problems",
+    "type": "fill",
+    "q": "Fill the gaps",
+    "text": "Blocks are dragged into the {1} area, and the program runs on the {2}.",
+    "answers": [
+     "script",
+     "stage"
+    ],
+    "bank": [
+     "stage",
+     "script",
+     "paper",
+     "palette"
+    ],
+    "outcome": "a"
+   },
+   {
+    "topic": "Explain the application areas of visual programming software in solving problems",
+    "type": "tf",
+    "q": "Motion blocks, such as \"move\", make a sprite travel.",
+    "answer": true,
+    "outcome": "a"
+   },
+   {
+    "topic": "Create an application using visual programming software for solving problems",
+    "q": "Which step comes first in making an app?",
+    "options": [
+     {
+      "text": "Identify the problem",
+      "correct": true
+     },
+     {
+      "text": "Share it",
+      "correct": false
+     },
+     {
+      "text": "Test it",
+      "correct": false
+     }
+    ],
+    "outcome": "b"
+   },
+   {
+    "topic": "Create an application using visual programming software for solving problems",
+    "q": "How can you draw a square using the fewest blocks?",
+    "options": [
+     {
+      "text": "Pen down and repeat 4 of: move, turn right 90°",
+      "correct": true
+     },
+     {
+      "text": "Say Hello",
+      "correct": false
+     },
+     {
+      "text": "Turn left 10°",
+      "correct": false
+     }
+    ],
+    "outcome": "b"
+   },
+   {
+    "topic": "Create an application using visual programming software for solving problems",
+    "type": "tf",
+    "q": "The order of blocks in a script matters.",
+    "answer": true,
+    "outcome": "b"
+   },
+   {
+    "topic": "Create an application using visual programming software for solving problems",
+    "q": "Which block lets an app decide between two actions?",
+    "options": [
+     {
+      "text": "if ... else",
+      "correct": true
+     },
+     {
+      "text": "pen up",
+      "correct": false
+     },
+     {
+      "text": "move",
+      "correct": false
+     }
+    ],
+    "outcome": "b"
+   },
+   {
+    "topic": "Create an application using visual programming software for solving problems",
+    "type": "fill",
+    "q": "Fill the gaps",
+    "text": "We find and fix mistakes by {1}, and we should always {2} the app before sharing it.",
+    "answers": [
+     "debugging",
+     "test"
+    ],
+    "bank": [
+     "test",
+     "debugging",
+     "delete",
+     "hide"
+    ],
+    "outcome": "b"
+   },
+   {
+    "topic": "Create an application using visual programming software for solving problems",
+    "type": "tf",
+    "q": "A loop repeats the blocks inside it.",
+    "answer": true,
+    "outcome": "b"
+   },
+   {
+    "topic": "Embrace the use of visual programming in day-to-day life",
+    "q": "Which shows responsible use of computers?",
+    "options": [
+     {
+      "text": "Taking turns",
+      "correct": true
+     },
+     {
+      "text": "Looking after the devices",
+      "correct": true
+     },
+     {
+      "text": "Taking all the time yourself",
+      "correct": false
+     }
+    ],
+    "outcome": "c"
+   },
+   {
+    "topic": "Embrace the use of visual programming in day-to-day life",
+    "type": "tf",
+    "q": "You should give credit to people whose pictures you use.",
+    "answer": true,
+    "outcome": "c"
+   },
+   {
+    "topic": "Embrace the use of visual programming in day-to-day life",
+    "q": "Which is a way visual programming helps in daily life?",
+    "options": [
+     {
+      "text": "Making your own revision quiz or reminder",
+      "correct": true
+     },
+     {
+      "text": "Making your internet slower",
+      "correct": false
+     },
+     {
+      "text": "Avoiding all learning",
+      "correct": false
+     }
+    ],
+    "outcome": "c"
+   },
+   {
+    "topic": "Embrace the use of visual programming in day-to-day life",
+    "type": "tf",
+    "q": "It is safe to give your phone number to download a picture.",
+    "answer": false,
+    "outcome": "c"
+   },
+   {
+    "topic": "Embrace the use of visual programming in day-to-day life",
+    "q": "Visual programming skills can lead to careers such as:",
+    "options": [
+     {
+      "text": "Software developer",
+      "correct": true
+     },
+     {
+      "text": "None at all",
+      "correct": false
+     },
+     {
+      "text": "Only weather forecaster",
+      "correct": false
+     }
+    ],
+    "outcome": "c"
+   }
+  ]
+ }
 }

@@ -1,0 +1,2904 @@
+{
+ "id": "g9-math-5-2",
+ "title": "Probability",
+ "hero": "amani",
+ "draft": true,
+ "kiq": [
+  "Why is probability important in real life situations?"
+ ],
+ "outcomes": [
+  {
+   "id": "a",
+   "text": "Perform experiments involving equally likely outcomes",
+   "topic": "Perform experiments involving equally likely outcomes"
+  },
+  {
+   "id": "b",
+   "text": "Determine the range of probability of an event",
+   "topic": "Determine the range of probability of an event"
+  },
+  {
+   "id": "c",
+   "text": "Identify mutually exclusive events",
+   "topic": "Identify mutually exclusive events"
+  },
+  {
+   "id": "d",
+   "text": "Perform experiments of single chance involving mutually exclusive events",
+   "topic": "Perform experiments of single chance involving mutually exclusive events"
+  },
+  {
+   "id": "e",
+   "text": "Perform experiments involving independent events",
+   "topic": "Perform experiments involving independent events"
+  },
+  {
+   "id": "f",
+   "text": "Draw a tree diagram for a single outcome",
+   "topic": "Draw a tree diagram for a single outcome"
+  },
+  {
+   "id": "g",
+   "text": "Appreciate probability in real life situations",
+   "topic": "Appreciate probability in real life situations"
+  }
+ ],
+ "glossary": [
+  {
+   "term": "Experiment",
+   "def": "An activity done to see what happens, such as tossing a coin or rolling a die."
+  },
+  {
+   "term": "Outcome",
+   "def": "One possible result of an experiment."
+  },
+  {
+   "term": "Event",
+   "def": "One outcome or a group of outcomes we are interested in."
+  },
+  {
+   "term": "Probability",
+   "def": "A number from 0 to 1 that tells how likely an event is: favourable outcomes ÷ total outcomes."
+  },
+  {
+   "term": "Equally likely",
+   "def": "Outcomes that have the same chance of happening."
+  },
+  {
+   "term": "Mutually exclusive",
+   "def": "Events that cannot happen at the same time."
+  },
+  {
+   "term": "Independent events",
+   "def": "Events where one does not change the chance of the other."
+  },
+  {
+   "term": "Tree diagram",
+   "def": "A diagram with branches that shows all the outcomes and their probabilities."
+  }
+ ],
+ "topics": [
+  {
+   "id": "t1",
+   "title": "Perform experiments involving equally likely outcomes",
+   "outcome": "a",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Equally likely outcomes",
+       "beats": [
+        {
+         "say": "Probability tells how likely something is to happen. When we toss a fair coin there are two possible outcomes, head or tail, and both are equally likely. Try tossing a coin many times and count the heads.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "An experiment",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            370,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ci",
+           "x": 400,
+           "y": 300,
+           "r": 90,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "H",
+           "x": 400,
+           "y": 322,
+           "s": 80,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "ci",
+           "x": 880,
+           "y": 300,
+           "r": 90,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "T",
+           "x": 880,
+           "y": 322,
+           "s": 80,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "2 equally likely outcomes",
+           "x": 640,
+           "y": 450,
+           "s": 50,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "The probability of an event is the number of favourable outcomes divided by the total number of equally likely outcomes. For a head, one outcome is favourable out of two, so the probability is one half.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Probability",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            322,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "P(event) = \\f{favourable outcomes|total outcomes}",
+           "x": 640,
+           "y": 230,
+           "s": 58,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "P(head) = \\f{1|2}",
+           "x": 640,
+           "y": 390,
+           "s": 64,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "A fair die has six faces numbered 1 to 6, all equally likely. The probability of rolling a 4 is 1 out of 6. The probability of an even number is 3 out of 6, because 2, 4 and 6 are even. That simplifies to one half.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Rolling a die",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            370,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "1   2   3   4   5   6",
+           "x": 640,
+           "y": 210,
+           "s": 64,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "P(4) = \\f{1|6}",
+           "x": 640,
+           "y": 330,
+           "s": 56,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "P(even) = \\f{3|6} = \\f{1|2}",
+           "x": 640,
+           "y": 430,
+           "s": 56,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Equally likely outcomes",
+       "problems": [
+        {
+         "q": "A fair coin is tossed. How many equally likely outcomes are there?",
+         "a": [
+          "2"
+         ],
+         "hint": "Head or tail.",
+         "work": [
+          "2"
+         ]
+        },
+        {
+         "q": "A fair die is rolled. How many outcomes are favourable for \"a 5\"?",
+         "a": [
+          "1"
+         ],
+         "hint": "Only one face.",
+         "work": [
+          "1"
+         ]
+        },
+        {
+         "q": "A fair die is rolled. Find P(even number) as a fraction.",
+         "a": [
+          "1/2"
+         ],
+         "hint": "3 even faces out of 6.",
+         "work": [
+          "3/6 = 1/2"
+         ]
+        },
+        {
+         "q": "A bag has 4 red and 6 blue balls. Find P(red) as a fraction in simplest form.",
+         "a": [
+          "2/5"
+         ],
+         "hint": "4 out of 10.",
+         "work": [
+          "4/10 = 2/5"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Perform experiments involving equally likely outcomes",
+       "outcome": "Perform experiments involving equally likely outcomes (KICD outcome a)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we find the probability of an event with equally likely outcomes?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "p",
+           "p": "<b>P(event) = favourable outcomes ÷ total outcomes</b>."
+          },
+          {
+           "k": "table",
+           "cols": [
+            "Experiment",
+            "Event",
+            "Probability"
+           ],
+           "rows": [
+            [
+             "Toss a coin",
+             "Head",
+             "1/2"
+            ],
+            [
+             "Roll a die",
+             "A 4",
+             "1/6"
+            ],
+            [
+             "Roll a die",
+             "Even number",
+             "3/6 = 1/2"
+            ],
+            [
+             "Bag 4 red, 6 blue",
+             "Red",
+             "4/10 = 2/5"
+            ]
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "A bag has 4 red and 6 blue balls. Find P(red). (2 marks)",
+         "a": "4/10 = 2/5."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t1q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 4 questions that follow.",
+     "questions": [
+      {
+       "topic": "Perform experiments involving equally likely outcomes",
+       "q": "A fair coin has how many equally likely outcomes?",
+       "options": [
+        {
+         "text": "2",
+         "correct": true
+        },
+        {
+         "text": "1",
+         "correct": false
+        },
+        {
+         "text": "4",
+         "correct": false
+        },
+        {
+         "text": "6",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Perform experiments involving equally likely outcomes",
+       "q": "P(a 4) on a fair die is:",
+       "options": [
+        {
+         "text": "1/6",
+         "correct": true
+        },
+        {
+         "text": "1/4",
+         "correct": false
+        },
+        {
+         "text": "4/6",
+         "correct": false
+        },
+        {
+         "text": "1/2",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Perform experiments involving equally likely outcomes",
+       "q": "P(event) is:",
+       "options": [
+        {
+         "text": "favourable ÷ total outcomes",
+         "correct": true
+        },
+        {
+         "text": "total ÷ favourable",
+         "correct": false
+        },
+        {
+         "text": "favourable × total",
+         "correct": false
+        },
+        {
+         "text": "favourable − total",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Perform experiments involving equally likely outcomes",
+       "type": "tf",
+       "q": "P(even) on a fair die is 1/2.",
+       "answer": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t2",
+   "title": "Determine the range of probability of an event",
+   "outcome": "b",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Range of probability",
+       "beats": [
+        {
+         "say": "A probability is always between 0 and 1. An impossible event has probability 0, for example rolling a 7 on an ordinary die. A certain event has probability 1, for example rolling a number less than 7.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "0 to 1",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            202,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            140,
+            300
+           ],
+           "b": [
+            1140,
+            300
+           ],
+           "c": "white"
+          },
+          {
+           "o": "dt",
+           "x": 140,
+           "y": 300,
+           "c": "red",
+           "r": 9
+          },
+          {
+           "o": "dt",
+           "x": 640,
+           "y": 300,
+           "c": "yellow",
+           "r": 9
+          },
+          {
+           "o": "dt",
+           "x": 1140,
+           "y": 300,
+           "c": "green",
+           "r": 9
+          },
+          {
+           "o": "w",
+           "t": "0",
+           "x": 140,
+           "y": 370,
+           "s": 52,
+           "c": "red",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "1/2",
+           "x": 640,
+           "y": 370,
+           "s": 52,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "1",
+           "x": 1140,
+           "y": 370,
+           "s": 52,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "impossible",
+           "x": 200,
+           "y": 230,
+           "s": 40,
+           "c": "red",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "even chance",
+           "x": 640,
+           "y": 230,
+           "s": 40,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "certain",
+           "x": 1080,
+           "y": 230,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "So the range of probability is 0 up to 1, written 0 is less than or equal to P is less than or equal to 1. Probability can never be negative or more than 1. We can write it as a fraction, a decimal or a percentage.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "The range",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            274,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "0 ≤ P(event) ≤ 1",
+           "x": 640,
+           "y": 230,
+           "s": 84,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "\\f{1|2} = 0.5 = 50%",
+           "x": 640,
+           "y": 390,
+           "s": 64,
+           "c": "blue",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Range of probability",
+       "problems": [
+        {
+         "q": "What is the probability of an impossible event?",
+         "a": [
+          "0"
+         ],
+         "hint": "It never happens.",
+         "work": [
+          "0"
+         ]
+        },
+        {
+         "q": "What is the probability of a certain event?",
+         "a": [
+          "1"
+         ],
+         "hint": "It always happens.",
+         "work": [
+          "1"
+         ]
+        },
+        {
+         "q": "Write 1/2 as a percentage (number only).",
+         "a": [
+          "50"
+         ],
+         "hint": "1/2 = 0.5.",
+         "work": [
+          "50"
+         ]
+        },
+        {
+         "q": "Can a probability be 1.5? Type yes or no.",
+         "a": [
+          "no"
+         ],
+         "hint": "The range is 0 to 1.",
+         "work": [
+          "no"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Determine the range of probability of an event",
+       "outcome": "Determine the range of probability of an event (KICD outcome b)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "What is the range of probability of an event?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "dia",
+           "cap": "Probability goes from 0 (impossible) to 1 (certain)",
+           "d": {
+            "type": "numline",
+            "min": 0,
+            "max": 1,
+            "marks": [
+             {
+              "v": 0,
+              "c": "o",
+              "t": "0"
+             },
+             {
+              "v": 1,
+              "c": "g",
+              "t": "1"
+             }
+            ]
+           }
+          },
+          {
+           "k": "ul",
+           "items": [
+            "<b>0</b> = impossible.",
+            "<b>1</b> = certain.",
+            "So <b>0 ≤ P ≤ 1</b>; it can be a fraction, decimal or percentage."
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "State the least and greatest value of a probability. (2 marks)",
+         "a": "0 and 1."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t2q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 4 questions that follow.",
+     "questions": [
+      {
+       "topic": "Determine the range of probability of an event",
+       "q": "The probability of an impossible event is:",
+       "options": [
+        {
+         "text": "0",
+         "correct": true
+        },
+        {
+         "text": "1",
+         "correct": false
+        },
+        {
+         "text": "0.5",
+         "correct": false
+        },
+        {
+         "text": "−1",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Determine the range of probability of an event",
+       "q": "The probability of a certain event is:",
+       "options": [
+        {
+         "text": "1",
+         "correct": true
+        },
+        {
+         "text": "0",
+         "correct": false
+        },
+        {
+         "text": "0.5",
+         "correct": false
+        },
+        {
+         "text": "100",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Determine the range of probability of an event",
+       "q": "Which cannot be a probability?",
+       "options": [
+        {
+         "text": "1.5",
+         "correct": true
+        },
+        {
+         "text": "0",
+         "correct": false
+        },
+        {
+         "text": "0.5",
+         "correct": false
+        },
+        {
+         "text": "1",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Determine the range of probability of an event",
+       "type": "tf",
+       "q": "A probability can be written as a percentage.",
+       "answer": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t3",
+   "title": "Identify mutually exclusive events",
+   "outcome": "c",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Mutually exclusive events",
+       "beats": [
+        {
+         "say": "Two events are mutually exclusive when they cannot happen at the same time. When we roll a die, getting a 2 and getting a 5 are mutually exclusive: the die cannot show both numbers at once.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Cannot both happen",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            490,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ci",
+           "x": 400,
+           "y": 290,
+           "r": 100,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "A: roll a 2",
+           "x": 400,
+           "y": 300,
+           "s": 46,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "ci",
+           "x": 880,
+           "y": 290,
+           "r": 100,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "B: roll a 5",
+           "x": 880,
+           "y": 300,
+           "s": 46,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "the circles do not overlap",
+           "x": 640,
+           "y": 450,
+           "s": 46,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "But getting an even number and getting a 4 are not mutually exclusive, because a 4 is an even number. Both can happen together. Test: can both events happen in one trial? If yes, they are not mutually exclusive.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Not exclusive",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            370,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "even and 4: can both happen? yes",
+           "x": 200,
+           "y": 210,
+           "s": 48,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "   so NOT mutually exclusive",
+           "x": 200,
+           "y": 285,
+           "s": 48,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "odd and even: can both happen? no",
+           "x": 200,
+           "y": 360,
+           "s": 48,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "   so mutually exclusive",
+           "x": 200,
+           "y": 435,
+           "s": 48,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Mutually exclusive events",
+       "problems": [
+        {
+         "q": "A die is rolled. Are \"a 2\" and \"a 5\" mutually exclusive? Type yes or no.",
+         "a": [
+          "yes"
+         ],
+         "hint": "Can both happen?",
+         "work": [
+          "yes"
+         ]
+        },
+        {
+         "q": "A die is rolled. Are \"an even number\" and \"a 4\" mutually exclusive? Type yes or no.",
+         "a": [
+          "no"
+         ],
+         "hint": "4 is even.",
+         "work": [
+          "no"
+         ]
+        },
+        {
+         "q": "Are \"odd number\" and \"even number\" mutually exclusive? Type yes or no.",
+         "a": [
+          "yes"
+         ],
+         "hint": "Cannot both be.",
+         "work": [
+          "yes"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Identify mutually exclusive events",
+       "outcome": "Identify mutually exclusive events (KICD outcome c)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we identify mutually exclusive events?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "p",
+           "p": "Events are <b>mutually exclusive</b> if they <b>cannot happen at the same time</b>."
+          },
+          {
+           "k": "table",
+           "cols": [
+            "Events",
+            "Mutually exclusive?"
+           ],
+           "rows": [
+            [
+             "A 2 and a 5 on one die",
+             "Yes"
+            ],
+            [
+             "Odd and even",
+             "Yes"
+            ],
+            [
+             "Even and a 4",
+             "No (4 is even)"
+            ]
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "Give an example of two mutually exclusive events when a die is rolled. (1 mark)",
+         "a": "A 2 and a 5."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t3q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "questions": [
+      {
+       "topic": "Identify mutually exclusive events",
+       "q": "Mutually exclusive events:",
+       "options": [
+        {
+         "text": "Cannot happen together",
+         "correct": true
+        },
+        {
+         "text": "Always happen together",
+         "correct": false
+        },
+        {
+         "text": "Are independent",
+         "correct": false
+        },
+        {
+         "text": "Have probability 1",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Identify mutually exclusive events",
+       "q": "Which pair is mutually exclusive on one die roll?",
+       "options": [
+        {
+         "text": "A 2 and a 5",
+         "correct": true
+        },
+        {
+         "text": "Even and a 4",
+         "correct": false
+        },
+        {
+         "text": "Even and a 6",
+         "correct": false
+        },
+        {
+         "text": "Less than 4 and a 2",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Identify mutually exclusive events",
+       "type": "tf",
+       "q": "Odd and even are mutually exclusive.",
+       "answer": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t4",
+   "title": "Perform experiments of single chance involving mutually exclusive events",
+   "outcome": "d",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Adding probabilities",
+       "beats": [
+        {
+         "say": "For mutually exclusive events, the probability that A or B happens is found by adding their probabilities. P of A or B equals P of A plus P of B.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "The addition rule",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            466,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "P(A or B) = P(A) + P(B)",
+           "x": 640,
+           "y": 280,
+           "s": 76,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "only for mutually exclusive events",
+           "x": 640,
+           "y": 400,
+           "s": 46,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Example. A bag has 3 red, 5 blue and 2 green balls, 10 in all. The probability of red is 3 out of 10 and of blue is 5 out of 10. A ball cannot be both, so P of red or blue is 3 tenths plus 5 tenths, which is 8 tenths.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "A bag of balls",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            394,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "P(red) = \\f{3|10},  P(blue) = \\f{5|10}",
+           "x": 130,
+           "y": 230,
+           "s": 50,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "P(red or blue) = \\f{3|10} + \\f{5|10}",
+           "x": 130,
+           "y": 325,
+           "s": 50,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "= \\f{8|10} = \\f{4|5}",
+           "x": 130,
+           "y": 420,
+           "s": 50,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "All the outcomes together make probability 1. So the chance that an event does not happen is 1 minus its probability. The probability of not getting green is 1 minus 2 tenths, which is 8 tenths.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Not happening",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            370,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "P(not A) = 1 − P(A)",
+           "x": 640,
+           "y": 250,
+           "s": 72,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "P(green) = \\f{2|10}",
+           "x": 640,
+           "y": 360,
+           "s": 52,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "P(not green) = 1 − \\f{2|10} = \\f{8|10}",
+           "x": 640,
+           "y": 460,
+           "s": 52,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Adding probabilities",
+       "problems": [
+        {
+         "q": "A bag has 3 red, 5 blue and 2 green balls. Find P(red or blue) as a fraction in simplest form.",
+         "a": [
+          "4/5"
+         ],
+         "hint": "8/10.",
+         "work": [
+          "3/10 + 5/10 = 8/10 = 4/5"
+         ]
+        },
+        {
+         "q": "P(green) = 2/10. Find P(not green) as a fraction in simplest form.",
+         "a": [
+          "4/5"
+         ],
+         "hint": "1 − 2/10.",
+         "work": [
+          "8/10 = 4/5"
+         ]
+        },
+        {
+         "q": "On a die, find P(1 or 6) as a fraction in simplest form.",
+         "a": [
+          "1/3"
+         ],
+         "hint": "1/6 + 1/6.",
+         "work": [
+          "2/6 = 1/3"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Perform experiments of single chance involving mutually exclusive events",
+       "outcome": "Perform experiments of single chance involving mutually exclusive events (KICD outcome d)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we find the probability of mutually exclusive events?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "box",
+           "p": "<b>P(A or B) = P(A) + P(B)</b>",
+           "h": "Remember"
+          },
+          {
+           "k": "p",
+           "p": "<b>P(not A) = 1 − P(A)</b>."
+          },
+          {
+           "k": "table",
+           "cols": [
+            "Bag: 3 red, 5 blue, 2 green",
+            "Probability"
+           ],
+           "rows": [
+            [
+             "P(red or blue)",
+             "3/10 + 5/10 = 4/5"
+            ],
+            [
+             "P(not green)",
+             "1 − 2/10 = 4/5"
+            ]
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "P(A) = 0.3 and P(B) = 0.5 are mutually exclusive. Find P(A or B). (2 marks)",
+         "a": "0.8."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t4q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 4 questions that follow.",
+     "questions": [
+      {
+       "topic": "Perform experiments of single chance involving mutually exclusive events",
+       "q": "For mutually exclusive A and B, P(A or B) =",
+       "options": [
+        {
+         "text": "P(A) + P(B)",
+         "correct": true
+        },
+        {
+         "text": "P(A) × P(B)",
+         "correct": false
+        },
+        {
+         "text": "P(A) − P(B)",
+         "correct": false
+        },
+        {
+         "text": "P(A) ÷ P(B)",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Perform experiments of single chance involving mutually exclusive events",
+       "q": "P(not A) =",
+       "options": [
+        {
+         "text": "1 − P(A)",
+         "correct": true
+        },
+        {
+         "text": "P(A)",
+         "correct": false
+        },
+        {
+         "text": "1 + P(A)",
+         "correct": false
+        },
+        {
+         "text": "0",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Perform experiments of single chance involving mutually exclusive events",
+       "q": "P(1 or 6) on a die is:",
+       "options": [
+        {
+         "text": "1/3",
+         "correct": true
+        },
+        {
+         "text": "1/6",
+         "correct": false
+        },
+        {
+         "text": "1/12",
+         "correct": false
+        },
+        {
+         "text": "2/3",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Perform experiments of single chance involving mutually exclusive events",
+       "type": "tf",
+       "q": "The probabilities of all outcomes add up to 1.",
+       "answer": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "title": "Perform experiments involving independent events",
+   "outcome": "e",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Independent events",
+       "beats": [
+        {
+         "say": "Two events are independent when the result of one does not change the chance of the other. Tossing a coin and then rolling a die are independent: the coin has no effect on the die.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Independent",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            322,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ci",
+           "x": 380,
+           "y": 300,
+           "r": 90,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "coin",
+           "x": 380,
+           "y": 315,
+           "s": 44,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "then",
+           "x": 640,
+           "y": 315,
+           "s": 44,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "die",
+           "x": 900,
+           "y": 315,
+           "s": 60,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "bx",
+           "x": 820,
+           "y": 235,
+           "w": 160,
+           "h": 130,
+           "c": "blue"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "For independent events, the probability that both happen is found by multiplying. P of A and B equals P of A times P of B.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "The multiplication rule",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            610,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "P(A and B) = P(A) × P(B)",
+           "x": 640,
+           "y": 280,
+           "s": 72,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "only for independent events",
+           "x": 640,
+           "y": 400,
+           "s": 46,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Example. Toss a coin and roll a die. The probability of a head is a half and of a 6 is a sixth. The probability of a head and a 6 is a half times a sixth, which is one twelfth.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Coin and die",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            346,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "P(head) = \\f{1|2},  P(6) = \\f{1|6}",
+           "x": 130,
+           "y": 230,
+           "s": 50,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "P(head and 6) = \\f{1|2} × \\f{1|6}",
+           "x": 130,
+           "y": 330,
+           "s": 50,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "= \\f{1|12}",
+           "x": 130,
+           "y": 430,
+           "s": 50,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Independent events",
+       "problems": [
+        {
+         "q": "A coin is tossed and a die is rolled. Find P(head and 6) as a fraction.",
+         "a": [
+          "1/12"
+         ],
+         "hint": "1/2 × 1/6.",
+         "work": [
+          "1/12"
+         ]
+        },
+        {
+         "q": "Two coins are tossed. Find P(two heads) as a fraction.",
+         "a": [
+          "1/4"
+         ],
+         "hint": "1/2 × 1/2.",
+         "work": [
+          "1/4"
+         ]
+        },
+        {
+         "q": "A die is rolled twice. Find P(6 and 6) as a fraction.",
+         "a": [
+          "1/36"
+         ],
+         "hint": "1/6 × 1/6.",
+         "work": [
+          "1/36"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Perform experiments involving independent events",
+       "outcome": "Perform experiments involving independent events (KICD outcome e)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we find the probability of independent events?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "p",
+           "p": "Events are <b>independent</b> if one does not change the chance of the other."
+          },
+          {
+           "k": "box",
+           "p": "<b>P(A and B) = P(A) × P(B)</b>",
+           "h": "Remember"
+          },
+          {
+           "k": "table",
+           "cols": [
+            "Experiment",
+            "Probability"
+           ],
+           "rows": [
+            [
+             "Head and a 6 (coin, die)",
+             "1/2 × 1/6 = 1/12"
+            ],
+            [
+             "Two heads (two coins)",
+             "1/2 × 1/2 = 1/4"
+            ]
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "A coin is tossed and a die rolled. Find P(tail and an even number). (2 marks)",
+         "a": "1/2 × 1/2 = 1/4."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t5q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 4 questions that follow.",
+     "questions": [
+      {
+       "topic": "Perform experiments involving independent events",
+       "q": "For independent A and B, P(A and B) =",
+       "options": [
+        {
+         "text": "P(A) × P(B)",
+         "correct": true
+        },
+        {
+         "text": "P(A) + P(B)",
+         "correct": false
+        },
+        {
+         "text": "P(A) − P(B)",
+         "correct": false
+        },
+        {
+         "text": "P(A) ÷ P(B)",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Perform experiments involving independent events",
+       "q": "P(two heads) with two coins is:",
+       "options": [
+        {
+         "text": "1/4",
+         "correct": true
+        },
+        {
+         "text": "1/2",
+         "correct": false
+        },
+        {
+         "text": "1/3",
+         "correct": false
+        },
+        {
+         "text": "2",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Perform experiments involving independent events",
+       "q": "P(head and a 6) is:",
+       "options": [
+        {
+         "text": "1/12",
+         "correct": true
+        },
+        {
+         "text": "1/8",
+         "correct": false
+        },
+        {
+         "text": "1/2",
+         "correct": false
+        },
+        {
+         "text": "1/6",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Perform experiments involving independent events",
+       "type": "tf",
+       "q": "A coin toss does not affect a die roll.",
+       "answer": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "title": "Draw a tree diagram for a single outcome",
+   "outcome": "f",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Tree diagrams",
+       "beats": [
+        {
+         "say": "A tree diagram shows all the outcomes. Start at one point. For one toss of a coin, draw two branches, one to head and one to tail. Write the probability on each branch: a half each.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "One toss",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            250,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            200,
+            280
+           ],
+           "b": [
+            560,
+            180
+           ],
+           "c": "white"
+          },
+          {
+           "o": "ln",
+           "a": [
+            200,
+            280
+           ],
+           "b": [
+            560,
+            380
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "H",
+           "x": 620,
+           "y": 190,
+           "s": 58,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "T",
+           "x": 620,
+           "y": 390,
+           "s": 58,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "1/2",
+           "x": 360,
+           "y": 200,
+           "s": 44,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "1/2",
+           "x": 360,
+           "y": 380,
+           "s": 44,
+           "c": "green"
+          },
+          {
+           "o": "dt",
+           "x": 200,
+           "y": 280,
+           "c": "orange",
+           "r": 9
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Now a bag with 3 red and 2 blue balls. We pick one ball. The probabilities on the branches are 3 fifths for red and 2 fifths for blue. They add up to 1, which is a good check.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "A bag: 3 red, 2 blue",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            538,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            200,
+            280
+           ],
+           "b": [
+            560,
+            180
+           ],
+           "c": "white"
+          },
+          {
+           "o": "ln",
+           "a": [
+            200,
+            280
+           ],
+           "b": [
+            560,
+            380
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "R",
+           "x": 620,
+           "y": 190,
+           "s": 58,
+           "c": "red"
+          },
+          {
+           "o": "w",
+           "t": "B",
+           "x": 620,
+           "y": 390,
+           "s": 58,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "3/5",
+           "x": 360,
+           "y": 200,
+           "s": 44,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "2/5",
+           "x": 360,
+           "y": 380,
+           "s": 44,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "3/5 + 2/5 = 1",
+           "x": 960,
+           "y": 290,
+           "s": 48,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "dt",
+           "x": 200,
+           "y": 280,
+           "c": "orange",
+           "r": 9
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "To find the probability of an outcome, read it off the branch. P of red is 3 fifths. For a two stage tree with independent events we multiply along the branches. Two heads in two tosses is a half times a half, a quarter.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Reading the tree",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            442,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "P(red) = \\f{3|5}",
+           "x": 130,
+           "y": 260,
+           "s": 52,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "two tosses: P(H, H) = \\f{1|2} × \\f{1|2} = \\f{1|4}",
+           "x": 130,
+           "y": 370,
+           "s": 52,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Tree diagrams",
+       "problems": [
+        {
+         "q": "A bag has 3 red and 2 blue balls. What probability goes on the branch for blue? (fraction)",
+         "a": [
+          "2/5"
+         ],
+         "hint": "2 of 5.",
+         "work": [
+          "2/5"
+         ]
+        },
+        {
+         "q": "The branches of a tree diagram for one pick must add up to what?",
+         "a": [
+          "1"
+         ],
+         "hint": "All outcomes.",
+         "work": [
+          "1"
+         ]
+        },
+        {
+         "q": "Two tosses of a coin: P(head, then tail) as a fraction.",
+         "a": [
+          "1/4"
+         ],
+         "hint": "1/2 × 1/2.",
+         "work": [
+          "1/4"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Draw a tree diagram for a single outcome",
+       "outcome": "Draw a tree diagram for a single outcome (KICD outcome f)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we draw a tree diagram for a single outcome?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "dia",
+           "cap": "Pick one ball from a bag of 3 red and 2 blue",
+           "d": {
+            "type": "tree",
+            "root": "Pick one ball",
+            "groups": [
+             {
+              "h": "Red",
+              "items": [
+               "Probability 3/5"
+              ]
+             },
+             {
+              "h": "Blue",
+              "items": [
+               "Probability 2/5"
+              ]
+             }
+            ]
+           }
+          },
+          {
+           "k": "ol",
+           "items": [
+            "Start at one point.",
+            "Draw a <b>branch for each outcome</b>.",
+            "Write the probability on each branch; they <b>add up to 1</b>.",
+            "For two stages, <b>multiply along</b> the branches."
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "Draw a tree diagram for picking one ball from 3 red and 2 blue. (3 marks)",
+         "a": "Two branches: red 3/5, blue 2/5."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t6q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "questions": [
+      {
+       "topic": "Draw a tree diagram for a single outcome",
+       "q": "The branches of a tree diagram for one pick add up to:",
+       "options": [
+        {
+         "text": "1",
+         "correct": true
+        },
+        {
+         "text": "0",
+         "correct": false
+        },
+        {
+         "text": "2",
+         "correct": false
+        },
+        {
+         "text": "10",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Draw a tree diagram for a single outcome",
+       "q": "In a bag of 3 red and 2 blue, the blue branch is:",
+       "options": [
+        {
+         "text": "2/5",
+         "correct": true
+        },
+        {
+         "text": "3/5",
+         "correct": false
+        },
+        {
+         "text": "2/3",
+         "correct": false
+        },
+        {
+         "text": "1/2",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Draw a tree diagram for a single outcome",
+       "type": "tf",
+       "q": "For two stages we multiply along the branches.",
+       "answer": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "title": "Appreciate probability in real life situations",
+   "outcome": "g",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Probability in life",
+       "beats": [
+        {
+         "say": "Probability helps us plan. Weather forecasters give a chance of rain, farmers decide when to plant, doctors judge risks of treatment, and insurance companies set prices. We use probability to make better decisions.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Why probability matters",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            610,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "weather: 70% chance of rain",
+           "x": 230,
+           "y": 220,
+           "s": 52,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "farming: when to plant",
+           "x": 230,
+           "y": 305,
+           "s": 52,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "health: risk of a disease",
+           "x": 230,
+           "y": 390,
+           "s": 52,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "insurance: setting prices",
+           "x": 230,
+           "y": 475,
+           "s": 52,
+           "c": "pink"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Be careful. Probability is about long-run chances and does not guarantee what happens next. Games of chance and betting are risky, and we should not depend on luck for money. Probability helps us make wise, safe choices.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Use it wisely",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            370,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "a chance is not a promise",
+           "x": 250,
+           "y": 240,
+           "s": 56,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "do not gamble with money",
+           "x": 250,
+           "y": 340,
+           "s": 56,
+           "c": "red"
+          },
+          {
+           "o": "w",
+           "t": "use facts to decide",
+           "x": 250,
+           "y": 440,
+           "s": 56,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Probability in life",
+       "problems": [
+        {
+         "q": "A forecast says a 30% chance of rain. As a decimal, what is the probability of rain?",
+         "a": [
+          "0.3"
+         ],
+         "hint": "30 ÷ 100.",
+         "work": [
+          "0.3"
+         ]
+        },
+        {
+         "q": "The chance of rain is 0.3. Find the chance of no rain.",
+         "a": [
+          "0.7"
+         ],
+         "hint": "1 − 0.3.",
+         "work": [
+          "0.7"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Appreciate probability in real life situations",
+       "outcome": "Appreciate probability in real life situations (KICD outcome g)",
+       "sections": [
+        {
+         "t": "q",
+         "h": "Why is probability important in real life situations?",
+         "kiq": true,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "It helps us <b>plan and decide</b>: weather forecasts, farming, health, insurance.",
+            "It measures <b>risk</b> so that we make safer choices.",
+            "A chance is <b>not a promise</b>; avoid gambling with money."
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "Give two ways probability is used in real life. (2 marks)",
+         "a": "Weather forecasts and insurance."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t7q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "questions": [
+      {
+       "topic": "Appreciate probability in real life situations",
+       "q": "Which uses probability?",
+       "options": [
+        {
+         "text": "Weather forecasts",
+         "correct": true
+        },
+        {
+         "text": "Spelling",
+         "correct": false
+        },
+        {
+         "text": "Colouring",
+         "correct": false
+        },
+        {
+         "text": "Drawing",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Appreciate probability in real life situations",
+       "type": "tf",
+       "q": "A probability is a promise of what will happen.",
+       "answer": false,
+       "wrong": "It only tells how likely something is."
+      },
+      {
+       "topic": "Appreciate probability in real life situations",
+       "type": "tf",
+       "q": "We should depend on gambling for money.",
+       "answer": false,
+       "wrong": "Gambling is risky; use facts to decide."
+      }
+     ]
+    }
+   ]
+  }
+ ],
+ "game": {
+  "rounds": [
+   {
+    "clue": "A number from 0 to 1 for how likely",
+    "answer": "probability"
+   },
+   {
+    "clue": "Events that cannot happen together",
+    "answer": "exclusive"
+   },
+   {
+    "clue": "Events that do not affect each other",
+    "answer": "independent"
+   },
+   {
+    "clue": "A diagram with branches",
+    "answer": "tree"
+   }
+  ]
+ },
+ "assessment": {
+  "intro": "Answer all the questions. You will see your results at the end.",
+  "questions": [
+   {
+    "topic": "Perform experiments involving equally likely outcomes",
+    "q": "A fair coin has how many equally likely outcomes?",
+    "options": [
+     {
+      "text": "2",
+      "correct": true
+     },
+     {
+      "text": "1",
+      "correct": false
+     },
+     {
+      "text": "4",
+      "correct": false
+     },
+     {
+      "text": "6",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Perform experiments involving equally likely outcomes",
+    "q": "P(a 4) on a fair die is:",
+    "options": [
+     {
+      "text": "1/6",
+      "correct": true
+     },
+     {
+      "text": "1/4",
+      "correct": false
+     },
+     {
+      "text": "4/6",
+      "correct": false
+     },
+     {
+      "text": "1/2",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Perform experiments involving equally likely outcomes",
+    "q": "P(event) is:",
+    "options": [
+     {
+      "text": "favourable ÷ total outcomes",
+      "correct": true
+     },
+     {
+      "text": "total ÷ favourable",
+      "correct": false
+     },
+     {
+      "text": "favourable × total",
+      "correct": false
+     },
+     {
+      "text": "favourable − total",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Determine the range of probability of an event",
+    "q": "The probability of an impossible event is:",
+    "options": [
+     {
+      "text": "0",
+      "correct": true
+     },
+     {
+      "text": "1",
+      "correct": false
+     },
+     {
+      "text": "0.5",
+      "correct": false
+     },
+     {
+      "text": "−1",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Determine the range of probability of an event",
+    "q": "The probability of a certain event is:",
+    "options": [
+     {
+      "text": "1",
+      "correct": true
+     },
+     {
+      "text": "0",
+      "correct": false
+     },
+     {
+      "text": "0.5",
+      "correct": false
+     },
+     {
+      "text": "100",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Determine the range of probability of an event",
+    "q": "Which cannot be a probability?",
+    "options": [
+     {
+      "text": "1.5",
+      "correct": true
+     },
+     {
+      "text": "0",
+      "correct": false
+     },
+     {
+      "text": "0.5",
+      "correct": false
+     },
+     {
+      "text": "1",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Identify mutually exclusive events",
+    "q": "Mutually exclusive events:",
+    "options": [
+     {
+      "text": "Cannot happen together",
+      "correct": true
+     },
+     {
+      "text": "Always happen together",
+      "correct": false
+     },
+     {
+      "text": "Are independent",
+      "correct": false
+     },
+     {
+      "text": "Have probability 1",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Identify mutually exclusive events",
+    "q": "Which pair is mutually exclusive on one die roll?",
+    "options": [
+     {
+      "text": "A 2 and a 5",
+      "correct": true
+     },
+     {
+      "text": "Even and a 4",
+      "correct": false
+     },
+     {
+      "text": "Even and a 6",
+      "correct": false
+     },
+     {
+      "text": "Less than 4 and a 2",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Perform experiments of single chance involving mutually exclusive events",
+    "q": "For mutually exclusive A and B, P(A or B) =",
+    "options": [
+     {
+      "text": "P(A) + P(B)",
+      "correct": true
+     },
+     {
+      "text": "P(A) × P(B)",
+      "correct": false
+     },
+     {
+      "text": "P(A) − P(B)",
+      "correct": false
+     },
+     {
+      "text": "P(A) ÷ P(B)",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Perform experiments of single chance involving mutually exclusive events",
+    "q": "P(not A) =",
+    "options": [
+     {
+      "text": "1 − P(A)",
+      "correct": true
+     },
+     {
+      "text": "P(A)",
+      "correct": false
+     },
+     {
+      "text": "1 + P(A)",
+      "correct": false
+     },
+     {
+      "text": "0",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Perform experiments of single chance involving mutually exclusive events",
+    "q": "P(1 or 6) on a die is:",
+    "options": [
+     {
+      "text": "1/3",
+      "correct": true
+     },
+     {
+      "text": "1/6",
+      "correct": false
+     },
+     {
+      "text": "1/12",
+      "correct": false
+     },
+     {
+      "text": "2/3",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Perform experiments involving independent events",
+    "q": "For independent A and B, P(A and B) =",
+    "options": [
+     {
+      "text": "P(A) × P(B)",
+      "correct": true
+     },
+     {
+      "text": "P(A) + P(B)",
+      "correct": false
+     },
+     {
+      "text": "P(A) − P(B)",
+      "correct": false
+     },
+     {
+      "text": "P(A) ÷ P(B)",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Perform experiments involving independent events",
+    "q": "P(two heads) with two coins is:",
+    "options": [
+     {
+      "text": "1/4",
+      "correct": true
+     },
+     {
+      "text": "1/2",
+      "correct": false
+     },
+     {
+      "text": "1/3",
+      "correct": false
+     },
+     {
+      "text": "2",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Perform experiments involving independent events",
+    "q": "P(head and a 6) is:",
+    "options": [
+     {
+      "text": "1/12",
+      "correct": true
+     },
+     {
+      "text": "1/8",
+      "correct": false
+     },
+     {
+      "text": "1/2",
+      "correct": false
+     },
+     {
+      "text": "1/6",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Draw a tree diagram for a single outcome",
+    "q": "The branches of a tree diagram for one pick add up to:",
+    "options": [
+     {
+      "text": "1",
+      "correct": true
+     },
+     {
+      "text": "0",
+      "correct": false
+     },
+     {
+      "text": "2",
+      "correct": false
+     },
+     {
+      "text": "10",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Draw a tree diagram for a single outcome",
+    "q": "In a bag of 3 red and 2 blue, the blue branch is:",
+    "options": [
+     {
+      "text": "2/5",
+      "correct": true
+     },
+     {
+      "text": "3/5",
+      "correct": false
+     },
+     {
+      "text": "2/3",
+      "correct": false
+     },
+     {
+      "text": "1/2",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Appreciate probability in real life situations",
+    "q": "Which uses probability?",
+    "options": [
+     {
+      "text": "Weather forecasts",
+      "correct": true
+     },
+     {
+      "text": "Spelling",
+      "correct": false
+     },
+     {
+      "text": "Colouring",
+      "correct": false
+     },
+     {
+      "text": "Drawing",
+      "correct": false
+     }
+    ]
+   }
+  ]
+ }
+}

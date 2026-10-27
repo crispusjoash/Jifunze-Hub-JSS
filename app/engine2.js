@@ -23,7 +23,7 @@ function cover() {
   const c = el('div', ''); c.id = 'cover';
   const cast = ['zuri', 'baraka', 'amani', 'owl'].map((w, i) => `<div class="cast" style="left:${150 + i * 200}px;transition-delay:${0.2 + i * 0.15}s">${person(w, i % 2 ? 'wave' : 'stand', w === 'owl' ? 170 : 250)}</div>`).join('');
   c.innerHTML = `<div class="blob" style="left:-60px;top:380px;width:260px;height:260px"></div><div class="blob" style="right:-40px;top:20px;width:200px;height:200px;animation-delay:-3s"></div>
-    <div class="lm">${wordmark(54)}</div><div class="sub"><b>Mathematics</b> &nbsp;|&nbsp; <b>Pre-Technical Studies</b> &nbsp;|&nbsp; <b>Creative Arts and Sports</b> &nbsp;|&nbsp; Grade 9</div>
+    <div class="lm">${wordmark(54)}</div><div class="sub"><b>Mathematics</b> &nbsp;|&nbsp; <b>Pre-Technical Studies</b> &nbsp;|&nbsp; <b>Creative Arts and Sports</b> &nbsp;|&nbsp; <b>Integrated Science</b> &nbsp;|&nbsp; <b>Agriculture and Nutrition</b> &nbsp;|&nbsp; <b>Social Studies</b> &nbsp;|&nbsp; Grade 9</div>
     <div class="tag2">Let's learn!</div><div class="play"><i></i></div><div class="cap">Click to play</div>${cast}<div class="vbar"><i></i></div>`;
   frame.append(c); let busy = false;
   c.onclick = () => { if (busy) return; busy = true; sfx.play('whoosh'); c.classList.add('go'); setTimeout(() => sfx.play('cheer'), 900);

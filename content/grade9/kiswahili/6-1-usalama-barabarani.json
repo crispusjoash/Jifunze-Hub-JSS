@@ -81,6 +81,51 @@
        "title": "Kusikiliza kwa Kufasiri",
        "beats": [
         {
+         "say": "Tazama picha: Traffic light. Inaonyesha kitu halisi kinachohusiana na mada hii.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Kusikiliza kwa Kufasiri",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            610,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_trafficlight",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Traffic light",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "Kusikiliza kwa kufasiri ni kuelewa maana ya ndani ya kile kinachosemwa, si maneno peke yake. Sikiliza toni ya msemaji, maneno aliyoyasisitiza na hisia zake. Kwa mfano, Polepole ndio mwendo huonyesha onyo la usalama.",
          "ops": [
           {
@@ -212,18 +257,12 @@
        "title": "Kusikiliza kwa Kufasiri",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_trafficlight",
+         "label": "Traffic light",
+         "x": 110,
+         "y": 30,
+         "w": 420
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -238,7 +277,8 @@
         {
          "t": "<p>Katika mazungumzo kuhusu usalama barabarani, fasiri maonyo kama Vaa mkanda, Usitumie simu unapoendesha na Vuka kwenye kivuko, kisha uchukue hatua.</p>"
         }
-       ]
+       ],
+       "photo": true
       }
      ]
     },

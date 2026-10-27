@@ -78,6 +78,51 @@
        "title": "Human activities on maps",
        "beats": [
         {
+         "say": "Look at the picture: Compass. It shows something from real life that connects to this topic.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Human activities on maps",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            634,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_compassrose",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Compass",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "A topographical map shows both natural features such as rivers, hills and forests and human features such as roads, towns and farms. It uses symbols and colours, which are explained in the key, and contour lines to show height.",
          "ops": [
           {
@@ -445,18 +490,12 @@
        "title": "Human activities on maps",
        "pics": [
         {
-         "img": "char:baraka:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_compassrose",
+         "label": "Compass",
+         "x": 110,
+         "y": 30,
+         "w": 420
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -480,7 +519,8 @@
         {
          "t": "<p>Topographical maps help in planning roads, farms, settlements and in tourism and defence.</p>"
         }
-       ]
+       ],
+       "photo": true
       }
      ]
     },

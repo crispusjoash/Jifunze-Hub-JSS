@@ -6,17 +6,18 @@ import json, os, sys, glob
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from mathboard import W, B, IM, head, Y, GY
 R = os.path.join(HERE, '..'); PLAN = json.load(open(os.path.join(R, 'art', 'pic-plan.json'), encoding='utf-8'))
-DIRS = {'math': 'mathematics', 'arts': 'creative-arts', 'sci': 'integrated-science', 'agri': 'agriculture-nutrition', 'ss': 'social-studies'}
+DIRS = {'math': 'mathematics', 'arts': 'creative-arts', 'sci': 'integrated-science', 'agri': 'agriculture-nutrition', 'ss': 'social-studies', 'sw': 'kiswahili', 'en': 'english', 'cre': 'christian-religious-education', 'hre': 'hindu-religious-education', 'ire': 'islamic-religious-education'}
 HAVE = lambda k: os.path.exists(os.path.join(R, 'art', 'web', 'cut', 'x_%s.png' % k))
 LAY = {1: [(110, 30, 420)], 2: [(20, 70, 290), (330, 70, 290)], 3: [(20, 20, 290), (330, 20, 290), (175, 240, 290)], 4: [(30, 26, 260), (350, 14, 260), (30, 247, 260), (350, 240, 260)]}
 
 def card_pics(keys): return [{'img': 'x_' + k, 'label': PLAN['pics'][k]['label'], 'x': x, 'y': y, 'w': w} for k, (x, y, w) in zip(keys, LAY[len(keys)])]
-def board_beat(title, keys):
+def board_beat(title, keys, sub=''):
     n = len(keys); w = min(560, (1240 - (n - 1) * 20) // n); ops = [head(title)]
     for i, k in enumerate(keys):
         x = 20 + i * (w + 20) + (1240 - n * w - (n - 1) * 20) // 2; ops += [IM('x_' + k, x, 140, w, 290), W(PLAN['pics'][k]['label'], x + w / 2, 470, s=34, c=Y, k='center')]
     labels = [PLAN['pics'][k]['label'] for k in keys]
     say = ('Look at the picture: %s. It shows something from real life that connects to this topic.' % labels[0]) if n == 1 else 'Look at these pictures: %s. They show real examples that connect to this topic.' % ', '.join(labels)
+    if sub == 'sw': say = ('Tazama picha: %s. Inaonyesha kitu halisi kinachohusiana na mada hii.' % labels[0]) if n == 1 else 'Tazama picha hizi: %s. Zinaonyesha mifano halisi inayohusiana na mada hii.' % ', '.join(labels)
     b = B(say, *ops, clear=True); b['photo'] = True; return b
 
 total = 0
@@ -33,6 +34,6 @@ for sub, mods in PLAN['place'].items():
             for p in (nc['pages'] if nc else []):
                 if p['type'] == 'npad' and not p.get('photo'): p['pics'] = card_pics(keys); p.pop('poses', None); p['photo'] = True; changed = True; total += 1
             if nt and nt['pages'] and nt['pages'][0]['type'] == 'board' and not nt['pages'][0]['beats'][0].get('photo'):
-                nt['pages'][0]['beats'].insert(0, board_beat(nt['pages'][0]['title'], keys)); changed = True; total += 1
+                nt['pages'][0]['beats'].insert(0, board_beat(nt['pages'][0]['title'], keys, sub)); changed = True; total += 1
         if changed: json.dump(m, open(fs[0], 'w', encoding='utf-8'), indent=1, ensure_ascii=False); print('patched', os.path.basename(fs[0]))
 print(total, 'pages changed')

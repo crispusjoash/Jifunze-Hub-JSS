@@ -10,13 +10,29 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from mathboard import *
 from revision import Q, P, UL, OL, TB, BOX, DIA
 
-def assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EXAM, QZ, ROUNDS, hero='amani'):
+import re as _re
+def cards(pages, gloss, guide='amani'):
+    """card-style notes (npad, like the Pre-Technical notepads) built from the written explanation of each board: one idea per card, glossary words in bold"""
+    terms = sorted([g[0] for g in gloss], key=len, reverse=True); out = []
+    for pg in pages:
+        steps = []
+        for b in pg['beats']:
+            sents = [x.strip() for x in _re.split(r'(?<=[.?!])\s+', b['say']) if x.strip()]
+            for i in range(0, len(sents), 2):
+                t = ' '.join(sents[i:i + 2])
+                for term in terms: t = _re.sub(r'(?<![\w>])(%s)(?![\w<])' % _re.escape(term), lambda m: '<b>' + m.group(1) + '</b>', t, count=1, flags=_re.I)
+                t = _re.sub(r'^(Example\.?|Step \d+:|Remember:?)', lambda m: '<b>' + m.group(1) + '</b>', t)
+                steps.append({'t': '<p>' + t + '</p>'})
+        if steps: out.append({'type': 'npad', 'title': pg['title'], 'pics': [{'img': 'char:%s:point' % guide, 'label': '', 'x': 231, 'y': 11, 'w': 178}], 'poses': ['point', 'think', 'wave', 'point'], 'steps': steps})
+    return out
+
+def assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EXAM, QZ, ROUNDS, hero='amani', groups=None):
     topics = []
     for i, (oid, otext) in enumerate(OUT):
         tid = 't%d' % (i + 1)
         rv = {'type': 'revnotes', 'auto': True, 'v': 2, 'title': otext, 'outcome': otext if oid == '+' else '%s (KICD outcome %s)' % (otext, oid), 'sections': RV[tid], 'exam': [{'q': q, 'a': a} for q, a in EXAM.get(tid, [])]}
         topics.append({'id': tid, 'title': otext, 'outcome': oid, 'items': [
-            {'id': 'nt', 'type': 'lesson', 'title': 'Watch and learn', 'pages': NT[tid]}, {'id': 'pr', 'type': 'lesson', 'title': 'Try it', 'pages': [PR[tid]]},
+            {'id': 'nt', 'type': 'lesson', 'title': 'Watch and learn', 'pages': NT[tid] + cards(NT[tid], GLOSS, hero)}, {'id': 'pr', 'type': 'lesson', 'title': 'Try it', 'pages': [PR[tid]]},
             {'id': 'rv', 'type': 'lesson', 'title': 'Revision notes', 'pages': [rv]},
             {'id': tid + 'q', 'type': 'quiz', 'title': 'Quick questions', 'intro': 'Let us check what you learned in this topic. Try the %d questions that follow.' % len(QZ[tid]), 'questions': QZ[tid]}]})
     A = [dict(q) for tid in QZ for q in QZ[tid][:6] if 'options' in q][:0]
@@ -24,9 +40,15 @@ def assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EXAM, QZ, ROUNDS, hero='ama
         n = 0
         for q in QZ[tid]:
             if 'options' in q and n < 3: A.append(dict(q)); n += 1
-    return {'id': 'g9-math-' + ID, 'title': TITLE, 'hero': hero, 'draft': True, 'kiq': KIQ, 'outcomes': [{'id': a, 'text': b, 'topic': b} for a, b in OUT if a != '+'], 'glossary': [{'term': a, 'def': b} for a, b in GLOSS], 'topics': topics,
+    gr = None
+    if groups:
+        gr, n = [], 0
+        for gi, (gt, cnt) in enumerate(groups): gr.append({'id': 'g%d' % (gi + 1), 'title': gt, 'topics': [t['id'] for t in topics[n:n + cnt]]}); n += cnt
+        assert n == len(topics), 'group counts must cover every topic'
+    mod = {'id': 'g9-math-' + ID, 'title': TITLE, 'hero': hero, 'draft': True, 'kiq': KIQ, 'outcomes': [{'id': a, 'text': b, 'topic': b} for a, b in OUT if a != '+'], 'glossary': [{'term': a, 'def': b} for a, b in GLOSS], 'topics': topics,
             'game': {'rounds': [{'clue': c, 'answer': a} for c, a in ROUNDS]}, 'assessment': {'intro': 'Answer all the questions. You will see your results at the end.', 'questions': A}}
-
+    if gr: mod['groups'] = gr
+    return mod
 
 def combine(OUT, NT, PR, RV, EX, QZ, exts):
     """Adds extra topics to a module. Each ext is a module with AFTER (the base topic id it follows, e.g. 't2'), OUT [('+', title)], notes(), practice(), revision(), quiz()

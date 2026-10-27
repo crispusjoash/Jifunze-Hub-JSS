@@ -85,4 +85,4 @@ def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
     import x_4_1a, x_4_1b
     O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, [x_4_1a, x_4_1b])
-    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('The flat surface with an x axis and a y axis', 'cartesian'), ('Lines that never meet', 'parallel'), ('Lines that meet at a right angle', 'perpendicular'), ('The point where the axes cross', 'origin')])
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('The flat surface with an x axis and a y axis', 'cartesian'), ('Lines that never meet', 'parallel'), ('Lines that meet at a right angle', 'perpendicular'), ('The point where the axes cross', 'origin')], groups=[('Plotting points and drawing lines', 4), ('Parallel and perpendicular lines', 4), ('Using graphs', 4)])

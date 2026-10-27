@@ -467,6 +467,39 @@
          "clear": true
         }
        ]
+      },
+      {
+       "type": "npad",
+       "title": "Compass directions",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p>The compass shows four main directions: north, east, south and west. In between are north-east, south-east, south-west and north-west.</p>"
+        },
+        {
+         "t": "<p>These are the compass directions.</p>"
+        },
+        {
+         "t": "<p>We can also give a direction as an angle from north or south. N 30 degrees E means start facing north and turn 30 degrees towards the east.</p>"
+        },
+        {
+         "t": "<p>A <b>true bearing</b> measures the direction as an angle from north, turning clockwise, always with three figures. North is 000 degrees, east is 090, south is 180 and west is 270.</p>"
+        }
+       ]
       }
      ]
     },
@@ -962,6 +995,45 @@
           }
          ],
          "clear": true
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Bearing of one point from another",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p>The bearing of B from A means: stand at A, face north, and turn clockwise until you face B. The angle you turn through is the bearing.</p>"
+        },
+        {
+         "t": "<p>Draw the north line at A first.</p>"
+        },
+        {
+         "t": "<p><b>Example</b>: B is 5 kilometres east and 5 kilometres north of A. The right angle has equal sides, so the angle from north is 45 degrees.</p>"
+        },
+        {
+         "t": "<p>The bearing of B from A is 045 degrees. The distance AB is about 7.07 kilometres.</p>"
+        },
+        {
+         "t": "<p>A <b>back bearing</b> is the bearing of the return journey, from B back to A. Add 180 degrees if the bearing is less than 180, or subtract 180 if it is bigger.</p>"
+        },
+        {
+         "t": "<p>The <b>back bearing</b> of 045 degrees is 225 degrees.</p>"
         }
        ]
       }
@@ -1466,6 +1538,39 @@
           }
          ],
          "clear": true
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Scale drawing with bearings",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p>A <b>scale</b> drawing is a smaller copy of the real situation, with every length reduced by the same ratio. A scale of 1 centimetre to 20 kilometres means 1 centimetre on paper stands for 20 kilometres on the ground.</p>"
+        },
+        {
+         "t": "<p>To locate a point, a ship leaves port P and sails 120 kilometres on a bearing of 060 degrees. Draw north at P, measure 60 degrees clockwise, and mark 6 centimetres along that line.</p>"
+        },
+        {
+         "t": "<p>That point is the ship.</p>"
+        },
+        {
+         "t": "<p>Then the ship turns and sails 80 kilometres due south, which is 4 centimetres down on the drawing. Measure the distance back to the port and its bearing, then convert using the <b>scale</b>.</p>"
         }
        ]
       }
@@ -2193,6 +2298,63 @@
           }
          ],
          "clear": true
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Compass and true bearings",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p>A <b>compass bearing</b> is an acute angle measured from north or from south, towards east or west, like N 35 degrees W. A <b>true bearing</b> is measured clockwise from north, with three figures.</p>"
+        },
+        {
+         "t": "<p>We need to change from one to the other.</p>"
+        },
+        {
+         "t": "<p>Look at which quarter the direction is in. North-east: the <b>true bearing</b> equals the angle.</p>"
+        },
+        {
+         "t": "<p>South-east: 180 minus the angle. South-west: 180 plus the angle.</p>"
+        },
+        {
+         "t": "<p>North-west: 360 minus the angle.</p>"
+        },
+        {
+         "t": "<p><b>Example</b> 1. N 35 degrees W is in the north-west quarter, so the <b>true bearing</b> is 360 minus 35, which is 325 degrees.</p>"
+        },
+        {
+         "t": "<p><b>Example</b> 2. S 50 degrees E is south-east: 180 minus 50 is 130 degrees.</p>"
+        },
+        {
+         "t": "<p>Now go back. For a <b>true bearing</b> of 250 degrees, it is between 180 and 270, so it is in the south-west quarter.</p>"
+        },
+        {
+         "t": "<p>Subtract 180: 250 minus 180 is 70. The <b>compass bearing</b> is S 70 degrees W.</p>"
+        },
+        {
+         "t": "<p>Check 308 degrees. It is between 270 and 360, the north-west quarter.</p>"
+        },
+        {
+         "t": "<p>360 minus 308 is 52. So the <b>compass bearing</b> is N 52 degrees W.</p>"
+        },
+        {
+         "t": "<p>Always draw a quick sketch to check that your answer points the right way.</p>"
         }
        ]
       }
@@ -3035,6 +3197,54 @@
           }
          ],
          "clear": true
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Bearing of one point from another",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p><b>Step 1:</b> sketch both points and draw a north line through each. All the north lines are parallel.</p>"
+        },
+        {
+         "t": "<p>The bearing of B from A is 065 degrees, the angle at A, measured clockwise from north to the line AB.</p>"
+        },
+        {
+         "t": "<p><b>Step 2:</b> the two north lines are parallel, so the angles between them inside are co-interior and add up to 180. The angle at B, between the north line and BA, is 180 minus 65, which is 115 degrees.</p>"
+        },
+        {
+         "t": "<p><b>Step 3:</b> the bearing of A from B is measured clockwise from north at B, all the way round to BA. That is 180 plus 65, which is 245 degrees.</p>"
+        },
+        {
+         "t": "<p>So the <b>back bearing</b> is the bearing plus 180.</p>"
+        },
+        {
+         "t": "<p><b>Example</b> with a right angle. Ship B is 8 kilometres north of port A, and ship C is 6 kilometres east of A.</p>"
+        },
+        {
+         "t": "<p>To find the bearing of C from B, use the tangent. Tan of the angle at B is 6 over 8, so the angle is 36.9 degrees.</p>"
+        },
+        {
+         "t": "<p>The angle 36.9 is measured from south at B, towards the east. So the <b>compass bearing</b> of C from B is S 36.9 degrees E.</p>"
+        },
+        {
+         "t": "<p>As a <b>true bearing</b>, it is 180 minus 36.9, which is 143.1 degrees.</p>"
         }
        ]
       }
@@ -4083,6 +4293,75 @@
          "clear": true
         }
        ]
+      },
+      {
+       "type": "npad",
+       "title": "Bearing problems by scale drawing",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p>Follow these steps for every bearing problem. One: choose a <b>scale</b>.</p>"
+        },
+        {
+         "t": "<p>Two: mark the start point and draw a north line. Three: measure the bearing clockwise from north with a protractor.</p>"
+        },
+        {
+         "t": "<p>Four: measure the distance with a ruler.</p>"
+        },
+        {
+         "t": "<p>Five: at each new point draw a new north line, parallel to the first, before measuring the next bearing. Six: join the points, then measure the answer and change it back with the <b>scale</b>.</p>"
+        },
+        {
+         "t": "<p><b>Example.</b> Q is 100 metres due east of P.</p>"
+        },
+        {
+         "t": "<p>From P the bearing of a house H is 060 degrees. From Q the bearing of H is 330 degrees.</p>"
+        },
+        {
+         "t": "<p>Use a <b>scale</b> of 1 centimetre to 25 metres. So PQ is 4 centimetres.</p>"
+        },
+        {
+         "t": "<p>Draw PQ along the east.</p>"
+        },
+        {
+         "t": "<p>At P draw the line at 60 degrees clockwise from north. At Q draw the line at 330 degrees, which is 30 degrees to the left of north.</p>"
+        },
+        {
+         "t": "<p>The two lines cross at the house H.</p>"
+        },
+        {
+         "t": "<p>Measure PH as 3.5 centimetres and QH as 2 centimetres. With the <b>scale</b>, PH is 3.5 times 25, which is about 87 metres, and QH is 2 times 25, which is 50 metres.</p>"
+        },
+        {
+         "t": "<p>The house is 87 metres from P and 50 metres from Q.</p>"
+        },
+        {
+         "t": "<p>A longer journey. A ship sails 40 kilometres on a bearing of 050 degrees to B, then 30 kilometres on a bearing of 140 degrees to C.</p>"
+        },
+        {
+         "t": "<p><b>Scale</b> 1 centimetre to 10 kilometres: 4 centimetres, then 3. Draw the first leg, then a new north line at B.</p>"
+        },
+        {
+         "t": "<p>At B, measure 140 degrees clockwise from north and mark 3 centimetres to reach C. Join A to C.</p>"
+        },
+        {
+         "t": "<p>Measuring gives AC as 5 centimetres, which is 50 kilometres, and the bearing of C from A is about 087 degrees.</p>"
+        }
+       ]
       }
      ]
     },
@@ -4400,6 +4679,30 @@
           }
          ],
          "clear": true
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Angle of elevation",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p>When you look up at something above you, like the top of a tree, the angle between the horizontal and your line of sight is the <b>angle of elevation</b>. It is measured upwards from the horizontal.</p>"
         }
        ]
       }
@@ -4780,6 +5083,39 @@
          "clear": true
         }
        ]
+      },
+      {
+       "type": "npad",
+       "title": "Finding the height",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p>We find heights by <b>scale</b> drawing. You stand 20 metres from a tree and measure an <b>angle of elevation</b> of 35 degrees.</p>"
+        },
+        {
+         "t": "<p>Use the <b>scale</b> 1 centimetre to 5 metres: the base is 4 centimetres.</p>"
+        },
+        {
+         "t": "<p>Draw the base of 4 centimetres, an upright at its end, and a line at 35 degrees from the left end to meet the upright. The upright measures about 2.8 centimetres.</p>"
+        },
+        {
+         "t": "<p>That is 2.8 times 5, which is 14 metres. The tree is about 14 metres tall.</p>"
+        }
+       ]
       }
      ]
     },
@@ -5065,6 +5401,30 @@
           }
          ],
          "clear": true
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Angle of depression",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p>When you look down at something below you, like a boat seen from a cliff, the angle between the horizontal and your line of sight is the <b>angle of depression</b>. It is measured downwards from the horizontal.</p>"
         }
        ]
       }
@@ -5487,6 +5847,39 @@
          "clear": true
         }
        ]
+      },
+      {
+       "type": "npad",
+       "title": "Finding the distance",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p><b>Example</b>: from a cliff 40 metres high, a boat has an <b>angle of depression</b> of 25 degrees. On a <b>scale</b> of 1 cm to 10 m the cliff is 4 cm.</p>"
+        },
+        {
+         "t": "<p>Draw the cliff, a horizontal, and 25 degrees below it. The line meets the sea at the boat.</p>"
+        },
+        {
+         "t": "<p>The distance along the sea measures about 8.6 centimetres, which is 8.6 times 10, or 86 metres. So the boat is about 86 metres from the foot of the cliff.</p>"
+        },
+        {
+         "t": "<p>Notice the alternate angles. The <b>angle of depression</b> from the cliff is equal to the <b>angle of elevation</b> from the boat to the cliff top, because they are alternate angles between parallel lines.</p>"
+        }
+       ]
       }
      ]
     },
@@ -5882,6 +6275,42 @@
           }
          ],
          "clear": true
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Simple surveying",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p><b>Surveying</b> means measuring land and drawing a plan to <b>scale</b>. A surveyor walks along the field and records distances and directions.</p>"
+        },
+        {
+         "t": "<p>Then she draws the plan using a <b>scale</b> and a protractor.</p>"
+        },
+        {
+         "t": "<p><b>Example</b>: a surveyor walks 80 metres due east, then 60 metres due north. Use the <b>scale</b> 1 centimetre to 10 metres: 8 centimetres east and 6 centimetres north.</p>"
+        },
+        {
+         "t": "<p>The straight line back to the start measures 10 centimetres, which is 100 metres.</p>"
+        },
+        {
+         "t": "<p>Measure the angle at the start with a protractor from north: about 53 degrees. So the finishing point is 100 metres from the start on a bearing of 053 degrees.</p>"
         }
        ]
       }
@@ -6689,6 +7118,54 @@
          "clear": true
         }
        ]
+      },
+      {
+       "type": "npad",
+       "title": "Survey with a baseline",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p>To survey a field we walk along a straight baseline from X to Y. At points along it we measure offsets: short lines at right angles to the baseline, out to the boundary.</p>"
+        },
+        {
+         "t": "<p>Everything is written in a field book.</p>"
+        },
+        {
+         "t": "<p>The field book has the distances along the baseline in the middle column. Offsets above the baseline go in the left column and offsets below go in the right column.</p>"
+        },
+        {
+         "t": "<p>We read it from X up to Y.</p>"
+        },
+        {
+         "t": "<p>To find the area, divide the field into triangles and trapezia. Above the baseline: triangle X to 120: half times 120 times 60 is 3 600.</p>"
+        },
+        {
+         "t": "<p>Trapezium: half of 60 plus 90, times 120, is 9 000. Last triangle: half times 120 times 90 is 5 400.</p>"
+        },
+        {
+         "t": "<p>Below the baseline there are two triangles, each with a base of 180 metres and a height of 100 metres: half times 180 times 100 is 9 000 each, so 18 000 square metres. The total area is 18 000 plus 18 000, which is 36 000 square metres.</p>"
+        },
+        {
+         "t": "<p>Land is measured in hectares. One hectare is 10 000 square metres.</p>"
+        },
+        {
+         "t": "<p>So 36 000 square metres divided by 10 000 is 3.6 hectares. To draw the map, choose a <b>scale</b> such as 1 centimetre to 40 metres, so the baseline of 360 metres is 9 centimetres.</p>"
+        }
+       ]
       }
      ]
     },
@@ -7060,6 +7537,36 @@
           }
          ],
          "clear": true
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Scale drawing in real life",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p><b>Scale</b> drawing is used by surveyors, architects, sailors and pilots. Maps and house plans are scale drawings.</p>"
+        },
+        {
+         "t": "<p>They let us plan, build and travel without needing the real size on paper.</p>"
+        },
+        {
+         "t": "<p>Many careers use <b>scale</b> drawing: land surveyor, architect, civil engineer, cartographer, navigator and pilot. Knowing bearings and scales helps us read maps and find our way.</p>"
         }
        ]
       }
@@ -7910,5 +8417,38 @@
     ]
    }
   ]
- }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "title": "Compass and true bearings",
+   "topics": [
+    "t1",
+    "t2",
+    "t3",
+    "t4",
+    "t5",
+    "t6"
+   ]
+  },
+  {
+   "id": "g2",
+   "title": "Elevation and depression",
+   "topics": [
+    "t7",
+    "t8",
+    "t9",
+    "t10"
+   ]
+  },
+  {
+   "id": "g3",
+   "title": "Surveying and its uses",
+   "topics": [
+    "t11",
+    "t12",
+    "t13"
+   ]
+  }
+ ]
 }

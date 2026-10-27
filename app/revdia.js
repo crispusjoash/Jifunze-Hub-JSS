@@ -127,5 +127,14 @@
     n.forEach((q, i) => { const y = 24 + i * 36; o += line(q[0] === 3 ? 224 : 300, q[1], 352, y, '#888', { w: 1.2, dash: '3 3' }) + num(364, y, q[0], C.p) + txt(382, y, wrap(q[2], 30), { anchor: 'start', fs: 13, w: 600 }); });
     return svg(280, o, 'parts of a safety label'); };
 
+  // ---- a number line with marked points and hops
+  D.numline = (s) => { const min = s.min, max = s.max, n = max - min, x0 = 40, w = 560, X = (v) => x0 + ((v - min) / n) * w, y = s.y || 120, lab = (v) => (v < 0 ? '−' + -v : String(v)); let o = '';
+    o += line(x0 - 14, y, x0 + w + 14, y, '#333', { w: 1.6, arrow: 1 }) + line(x0 + w + 14, y, x0 - 14, y, '#333', { w: 1.6, arrow: 1 });
+    for (let v = min; v <= max; v++) { o += line(X(v), y - (v === 0 ? 11 : 7), X(v), y + (v === 0 ? 11 : 7), v === 0 ? C.p : '#333', { w: v === 0 ? 3.5 : 2 }) + txt(X(v), y + 28, [lab(v)], { fs: 14, w: v === 0 ? 800 : 600, fill: v === 0 ? C.p : C.ink }); }
+    (s.hops || []).forEach((h, i) => { const a = X(h.a), b = X(h.b), up = h.dn ? 1 : -1, mx = (a + b) / 2, ht = Math.min(60, Math.abs(b - a) * 0.5 + 14), c = col(h.c, i);
+      o += `<path d="M${a},${y} Q${mx},${y + up * ht * 1.7} ${b},${y}" fill="none" stroke="${c}" stroke-width="2" marker-end="url(#rvah)"/>` + (h.t ? txt(mx, y + up * (ht * 0.85 + 14), [h.t], { fs: 14, w: 800, fill: c }) : ''); });
+    (s.marks || []).forEach((m, i) => { const c = col(m.c, i + 2); o += `<circle cx="${X(m.v)}" cy="${y}" r="6" fill="${c}"/>` + (m.t ? txt(X(m.v), y - (m.up || 22), [m.t], { fs: 14, w: 800, fill: c }) : ''); });
+    return svg(s.h || 190, o, 'number line'); };
+
   window.revDia = (s) => { try { return D[s.type] ? D[s.type](s) : ''; } catch (e) { console.error('revDia', s.type, e); return ''; } };
 })();

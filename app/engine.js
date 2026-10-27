@@ -6,12 +6,13 @@ const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&l
 const put = (p, n) => (p.append(n), n);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (_) { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (_) {} } };
-const BASE = '../content/grade9/pre-technical/';
+const SUBJECTS = [{ id: 'pts', title: 'Pre-Technical Studies', base: '../content/grade9/pre-technical/', avatar: 'zuri', badge: 'P' }, { id: 'math', title: 'Mathematics', base: '../content/grade9/mathematics/', avatar: 'amani', badge: 'M' }];
+let BASE = SUBJECTS[0].base;
 const frame = $('#frame'), view = $('#view');
 const fit = () => { frame.style.transform = `translate(-50%,-50%) scale(${Math.min(innerWidth / 1014, innerHeight / 653)})`; };
 addEventListener('resize', fit); fit();
 
-const ctx = { map: null, strand: null, mod: null };
+const ctx = { map: null, strand: null, mod: null, subject: SUBJECTS[0] };
 const ui = { onNext: null, onBack: null };
 const progress = { get: () => store.get('progress', {}), mark(k, v) { const p = this.get(); p[k] = Object.assign(p[k] || {}, v); store.set('progress', p); } };
 function setUI({ strip = '', back = false, next = false, banner = '', fill = 0 }) {
@@ -55,10 +56,12 @@ async function loadMap() { if (!ctx.map) ctx.map = await (await fetch(BASE + 'cu
 async function courseMenu() {
   const map = await loadMap(); ctx.mod = null; ctx.strand = null; const prog = progress.get();
   const av = ['zuri', 'baraka', 'amani', 'owl', 'zuri'];
-  hubMenu({ strip: 'Course Menu', hubTitle: 'Pre-Technical Studies', hubSub: 'Grade 9',
+  hubMenu({ strip: 'Course Menu', hubTitle: ctx.subject.title, hubSub: 'Grade 9',
     nodes: map.strands.map((s, i) => { const ready = s.subStrands.some((x) => x.file); const total = s.subStrands.reduce((a, x) => a + x.lessons, 0);
-      return { label: `Strand ${s.id}: ${s.title}`, badge: s.id, avatar: av[i % 5], tag: ready ? `${total} lessons` : `${total} lessons - coming soon`, locked: !ready, onclick: () => ready ? strandMenu(s) : toast('This strand is still being written.') }; }) });
+      return { label: `Strand ${s.id}: ${s.title}`, badge: s.id, avatar: av[i % 5], tag: ready ? `${total} lessons` : `${total} lessons - coming soon`, locked: !ready, onclick: () => ready ? strandMenu(s) : toast('This strand is still being written.') }; }), foot: { text: 'Change subject', onclick: subjectMenu } });
 }
+function setSubject(sj) { ctx.subject = sj; BASE = sj.base; ctx.map = null; ctx.mod = null; ctx.strand = null; }
+function subjectMenu() { ctx.mod = null; ctx.strand = null; hubMenu({ strip: 'Subjects', hubTitle: 'Grade 9', hubSub: 'Choose a subject', nodes: SUBJECTS.map((sj) => ({ label: sj.title, badge: sj.badge, avatar: sj.avatar, tag: 'Grade 9', onclick: () => { setSubject(sj); courseMenu(); } })) }); }
 function toast(t) { const d = el('div', 'bubble', esc(t)); d.style.cssText = 'left:330px;top:210px;--tail:150px'; view.append(d); setTimeout(() => d.remove(), 1800); }
 function strandMenu(s) {
   ctx.strand = s; ctx.mod = null; const av = ['baraka', 'zuri', 'amani'];
@@ -247,5 +250,5 @@ function playAssessment(mod, item, strip, done) {
   intro();
 }
 
-courseMenu();
-window.ictl = { ctx, courseMenu, strandMenu, moduleMap, runItem, progress };
+subjectMenu();
+window.ictl = { ctx, courseMenu, strandMenu, moduleMap, runItem, progress, subjectMenu, setSubject, SUBJECTS };

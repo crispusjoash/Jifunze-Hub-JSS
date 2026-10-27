@@ -700,3 +700,24 @@ svg.ic { width:1em; height:1em; fill:currentColor; vertical-align:-0.14em; displ
 .tw2 { position:absolute; inset:0; background:#f05a50 url(tower/assets/main-bg.png); } .tw-frame { position:absolute; left:0; right:0; top:38px; bottom:0; width:100%; height:calc(100% - 38px); border:0; }
 .gr-card.g-towergame .pic img { image-rendering:auto; max-height:92px; object-fit:contain; }
 .gr-card.g-towergame .pic { background:linear-gradient(#f95240,#f05a50); }
+
+/* ---- board lessons (engine28) */
+@font-face { font-family:Kalam; font-weight:700; src:url(fonts/Kalam-Bold.ttf); }
+.bd2 { position:absolute; inset:0; background:#0f211e; overflow:hidden; } .bd2 canvas { position:absolute; left:0; top:0; width:100%; height:100%; }
+.bd-cap { position:absolute; left:0; right:0; bottom:30px; min-height:62px; padding:10px 150px 8px 26px; box-sizing:border-box; background:linear-gradient(rgba(10,20,18,.0),rgba(10,20,18,.88) 40%); color:#fff; font:600 calc(21px * var(--fs)) / 1.35 "Segoe UI",Arial,sans-serif; display:flex; align-items:flex-end; text-shadow:0 1px 3px #000; }
+.bd-cap b { color:#ffe066; } .bd-cap i { color:#81c784; font-style:normal; }
+.bd-ctl { position:absolute; right:12px; bottom:36px; display:flex; gap:6px; align-items:center; z-index:5; } .bd-n { color:#9fb3ad; font:700 12px "Segoe UI"; margin-right:4px; }
+.bd-b { border:0; border-radius:12px; padding:4px 11px; font:800 12px "Segoe UI"; background:#fff; color:#24113D; cursor:pointer; opacity:.92; } .bd-b.on { background:#ffe066; } .bd-b:hover { opacity:1; }
+
+/* ---- maths: fractions in text, and the Try it page (engine29) */
+.mfr { display:inline-flex; flex-direction:column; align-items:center; vertical-align:middle; margin:0 3px; line-height:1.1; font-size:.9em; } .mfr i { font-style:normal; border-bottom:2px solid currentColor; padding:0 4px 1px; } .mfr b { font-weight:inherit; padding:1px 4px 0; }
+.sv2 { position:absolute; inset:0; background:#eef3f9; font-family:"Segoe UI",Arial,sans-serif; color:#1d1330; } .sv-top { position:absolute; left:0; right:0; top:0; height:50px; background:linear-gradient(90deg,#24113D,#6B3FA0); border-bottom:5px solid var(--amber); display:flex; align-items:center; gap:14px; padding:0 22px; }
+.sv-badge { background:var(--amber); color:#24113D; font:900 12px "Segoe UI"; letter-spacing:1.4px; padding:3px 10px; border-radius:6px; } .sv-title { color:#fff; font:900 calc(19px * var(--fs)) "Segoe UI"; flex:1; white-space:nowrap; overflow:hidden; text-overflow:ellipsis; } .sv-dots { display:flex; gap:6px; } .sv-dots i { width:13px; height:13px; border-radius:50%; background:#fff3; border:2px solid #fff8; } .sv-dots i.cur { background:#fff; } .sv-dots i.ok { background:#2e9e5b; border-color:#2e9e5b; }
+.sv-card { position:absolute; left:60px; right:60px; top:72px; bottom:44px; background:#fff; border:3px solid #d9c9ee; border-radius:16px; padding:16px 28px; box-shadow:0 6px 16px rgba(36,17,61,.15); overflow:auto; } .sv-n { font:800 13px "Segoe UI"; color:#6a1fd0; letter-spacing:.6px; text-transform:uppercase; }
+.sv-q { font:700 calc(28px * var(--fs)) / 1.4 "Segoe UI"; margin:8px 0 14px; } .sv-q sup, .sv-work sup { font-size:.65em; } .sv-row { display:flex; gap:10px; align-items:center; } .sv-in { width:230px; font:700 26px "Segoe UI"; padding:6px 12px; border:3px solid #b9a5dd; border-radius:12px; outline:none; } .sv-in:focus { border-color:#6a1fd0; } .sv-in.ok { border-color:#2e9e5b; background:#eaf8ef; } .sv-in.bad { border-color:#c0392b; background:#fde0dc; } .sv-unit { font:700 20px "Segoe UI"; color:#4b1fa3; min-width:30px; }
+.sv-ck, .sv-hint, .sv-next { border:0; border-radius:14px; padding:8px 20px; font:800 15px "Segoe UI"; color:#fff; background:#2e9e5b; cursor:pointer; } .sv-hint { background:#e8a42b; color:#24113D; } .sv-next { background:#6a1fd0; margin-top:10px; } .sv-ck:disabled { opacity:.5; cursor:default; }
+.sv-fb { margin-top:10px; min-height:24px; font:700 calc(17px * var(--fs)) "Segoe UI"; } .sv-fb.good { color:#1f7a45; } .sv-fb.bad { color:#b0301f; } .sv-fb.hint { color:#7a4300; background:#fff3cf; border-radius:8px; padding:6px 12px; display:inline-block; }
+.sv-work { margin-top:10px; background:#f1e9ff; border-left:6px solid #6a1fd0; border-radius:6px; padding:6px 16px; font:600 calc(20px * var(--fs)) / 1.55 "Segoe UI"; } .sv-work:empty { display:none; } .sv-work b { color:#6a1fd0; font-size:13px; text-transform:uppercase; letter-spacing:.6px; display:block; } .sv-ans { color:#1f7a45; font-weight:800; }
+.sv-intro { display:none; }
+
+.sv-unit:empty { display:none; }

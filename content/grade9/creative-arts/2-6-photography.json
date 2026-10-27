@@ -715,6 +715,51 @@
        "title": "Taking photographs",
        "beats": [
         {
+         "say": "Look at the picture: A camera. It shows something from real life that connects to this topic.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Taking photographs",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            490,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_camera",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "A camera",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "Before you take a photograph, look at the scene. Decide on the viewpoint, the main subject and what to leave out. Keep the camera steady, and think about the light, the sky and what is in the foreground.",
          "ops": [
           {
@@ -905,18 +950,12 @@
        "title": "Taking photographs",
        "pics": [
         {
-         "img": "char:zuri:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_camera",
+         "label": "A camera",
+         "x": 110,
+         "y": 30,
+         "w": 420
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -934,7 +973,8 @@
         {
          "t": "<p>Do not photograph in unsafe or restricted places, do not harm animals or plants, and never use a photograph to hurt or mislead anyone.</p>"
         }
-       ]
+       ],
+       "photo": true
       }
      ]
     },

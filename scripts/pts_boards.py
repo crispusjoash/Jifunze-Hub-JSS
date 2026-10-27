@@ -1,7 +1,7 @@
 """Builds the "Watch and learn" board videos for the Pre-Technical Studies modules.
 Each card page (npad), picture explorer and reveal list of a topic is turned into a live chalkboard lesson in the same style as the Mathematics ones:
 the pictures fade in on the board, the key words are written beside them and the full explanation is written in the strip under the board.
-The board pages are put in front of the topic's existing pages.  Idempotent.   Usage: python scripts/pts_boards.py"""
+The board pages become the topic's Watch and learn lesson and the existing card pages move to a separate Notes cards lesson, so the learner can choose.  Idempotent.   Usage: python scripts/pts_boards.py"""
 import json, os, re, sys, glob
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from mathboard import W, LN, B, IM, WH, Y, BL, GR, OR, PK, RD, GY
@@ -92,11 +92,12 @@ def run():
     for path in sorted(glob.glob(os.path.join(DIR, '[1-5]-*.json'))):
         m = json.load(open(path, encoding='utf-8')); added = 0
         for t in m['topics']:
-            nt = next(i for i in t['items'] if i['id'] == 'nt')
-            if nt['pages'] and nt['pages'][0].get('type') == 'board': continue
+            if any(i['id'] == 'nc' for i in t['items']): continue
+            k = next(j for j, i in enumerate(t['items']) if i['id'] == 'nt'); nt = t['items'][k]
             bs = [b for b in (make(p) for p in nt['pages']) if b and b['beats']]
             if not bs: continue
-            nt['pages'] = bs + nt['pages']; added += len(bs)
+            t['items'].insert(k + 1, {'id': 'nc', 'type': 'lesson', 'title': 'Notes cards', 'pages': nt['pages']})   # the card notes stay as they were, in their own lesson; the lesson that opens first is the video
+            nt['pages'] = bs; nt['title'] = 'Watch and learn'; added += len(bs)
         if added: json.dump(m, open(path, 'w', encoding='utf-8'), indent=1, ensure_ascii=False); print(os.path.basename(path), '+', added, 'boards')
         total += added
     print(total, 'board pages added')

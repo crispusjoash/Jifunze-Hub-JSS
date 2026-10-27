@@ -104,7 +104,7 @@ def run():
     n = 0
     for fn, ti, title, rvh, steps in MORE:
         path = os.path.join(DIR, fn + '.json'); m = json.load(open(path, encoding='utf-8')); t = m['topics'][ti]
-        nt = next(i for i in t['items'] if i['id'] == 'nt'); rv = next(i for i in t['items'] if i['id'] == 'rv')['pages'][0]
+        nt = next((i for i in t['items'] if i['id'] == 'nc'), None) or next(i for i in t['items'] if i['id'] == 'nt'); rv = next(i for i in t['items'] if i['id'] == 'rv')['pages'][0]
         if any(p.get('title') == title for p in nt['pages']): continue
         guide = (m.get('hero') or 'amani')
         nt['pages'].append(card(title, guide, steps))

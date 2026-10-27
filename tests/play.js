@@ -41,7 +41,7 @@
         if (K.steps > 1) { q('#back').click(); await w(100); if (K.k !== K.steps - 2) throw new Error(p.type + ' Back did not step back'); await next(); } }
       if (p.type === 'explorer') { const K = window.__kit; const n = (p.points || p.items).length; if (K.done) throw new Error('explorer done before clicking'); for (let i = 0; i < n; i++) { K.open(i); await w(40); } if (!K.done) throw new Error('explorer not done after all items'); }
       if (p.type === 'tryit') { const K = window.__kit; for (let s = 0; s < p.steps.length; s++) { K.play(); await w(120); } if (!K.done) throw new Error('tryit did not finish'); }
-      if (p.type === 'board') { const Bd = window.__board; if (!Bd) throw new Error('no board api'); for (let z = 0; z < 200 && !Bd.done; z++) await w(100); if (!Bd.done) throw new Error('board lesson did not finish'); }
+      if (p.type === 'board') { const Bd = window.__board; if (!Bd) throw new Error('no board api'); for (let z = 0; z < 200 && !Bd.done; z++) await w(100); if (!Bd.done) throw new Error('board lesson did not finish: ' + p.title + ' k=' + Bd.k + ' of ' + Bd.steps + ' t=' + Bd.t); }
       if (p.type === 'solve') { const S = window.__solve; if (!S) throw new Error('no solve api'); S.run(); for (let z = 0; z < 300 && !S.done; z++) await w(100); if (!S.done) throw new Error('solve page did not finish'); }
       if (p.type === 'activity') { const K = window.__kit; if (!q('#next').disabled) throw new Error('activity open before ticking'); K.tickAll(); await w(80); }
       await w(80); if (q('#next').disabled) throw new Error('locked after activity on ' + p.type);

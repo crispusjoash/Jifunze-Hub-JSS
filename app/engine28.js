@@ -126,7 +126,7 @@
   kinds.board = (p, v, api) => {
     const sc = el('div', 'scene bd2'); v.append(sc); const cv = document.createElement('canvas'); cv.width = W * SCALE; cv.height = H * SCALE; sc.append(cv); const g = cv.getContext('2d'), B = Board(g), beats = p.beats, N = beats.length;
     const off = document.createElement('canvas'); off.width = cv.width; off.height = cv.height; const og = off.getContext('2d'), OB = Board(og); let cacheK = -1, lay = null, layK = -1;   // finished beats are drawn once into an offscreen board
-    const ctl = el('div', 'vbar2 bd-ctrl', '<button class="vb-play" title="Pause / play (space)">⏸</button><button class="vb-re" title="Watch again from the start">↻</button><button class="vb-sl" title="Slower">-</button><span class="vb-sp"></span><button class="vb-fa" title="Faster">+</button><div class="vb-track"><i></i></div><span class="vb-note"></span>'); sc.append(ctl);
+    const ctl = el('div', 'vbar2 bd-ctrl', '<button class="vb-play" title="Pause / play (space)">⏸</button><button class="vb-re" title="Watch again from the start">↻</button><button class="vb-b5" title="Back 5 seconds">−5</button><button class="vb-f5" title="Forward 5 seconds">+5</button><button class="vb-sl" title="Slower">-</button><span class="vb-sp"></span><button class="vb-fa" title="Faster">+</button><div class="vb-track"><i></i></div><span class="vb-note"></span>'); sc.append(ctl);
     let playing = true, k = 0, t = 0, finished = false, lastDraw = 0, last = performance.now(), dead = false, dirty = true, si = Math.max(0, Math.min(SPEEDS.length - 1, store.get('boardSpeed', 2)));
     const dur = beats.map((b) => b.dur || Math.max(2.8, words(b.say) / 2.4 + 1.1, b.ops.reduce((a, o) => a + weight(o), 0) * 0.5)), fast = () => !!window.ictlFast, D = (i) => (fast() ? 0.05 : dur[i]);
     const nEl = ctl.querySelector('.vb-note'), pBtn = ctl.querySelector('.vb-play'), track = ctl.querySelector('.vb-track i'), spEl = ctl.querySelector('.vb-sp');
@@ -139,7 +139,7 @@
       const q = clamp(t / Math.max(0.01, D(k) * 0.88)); runBeat(beats[k], B, q);
       if (layK !== k) { lay = layoutSay(g, beats[k].say); layK = k; } drawSay(g, lay, clamp(t / Math.max(0.01, D(k) * 0.85)));
       if (B.pen && playing && !finished) { g.fillStyle = 'rgba(255,255,255,.9)'; g.beginPath(); g.arc(B.pen[0] + 3, B.pen[1] + 3, 5, 0, 7); g.fill(); g.fillStyle = 'rgba(255,230,102,.35)'; g.beginPath(); g.arc(B.pen[0] + 3, B.pen[1] + 3, 11, 0, 7); g.fill(); }
-      nEl.textContent = `${k + 1} / ${N}`; track.style.width = Math.round(((k + clamp(t / D(k))) / N) * 100) + '%'; };
+      nEl.textContent = `${k + 1} / ${N}`; track.style.width = Math.round(clamp(nowT() / total) * 1000) / 10 + '%'; };
     const done = () => { if (finished) return; finished = true; api.record(true); api.unlock(); sfx.play('cheer'); strip(sc, 'Click on Next to continue, or the replay button to watch again.', true); };
     const tick = (now) => { if (dead || !sc.isConnected) { Chalk.pen(null); return; } const dt = Math.min(0.1, (now - last) / 1000); last = now;
       try {
@@ -147,6 +147,16 @@
         if (dirty && (now - lastDraw >= 30 || !playing)) { const gap = (now - lastDraw) / 1000; draw(); dirty = false; lastDraw = now; Chalk.pen(playing && !finished && !fast() && !sfx.muted ? B.pen : null); }   // a soft tick only while the pen is moving
       } catch (e) { console.error('board', e); }   // one bad frame must never stop the lesson
       requestAnimationFrame(tick); };   // about 30 pictures a second is plenty for chalk and keeps older computers smooth
+    // the timeline: drag the bar or click it to jump anywhere, and the two arrow buttons move 5 seconds (of what the learner sees at the current speed)
+    const cum = []; dur.reduce((a, d, i) => { cum[i] = a; return a + d; }, 0); const total = dur.reduce((a, d) => a + d, 0), trackEl = ctl.querySelector('.vb-track');
+    const seekTime = (T) => { T = clamp(T / total) * total; let i = N - 1; while (i > 0 && cum[i] > T) i--; k = i; t = Math.min(D(i), T - cum[i]); if (!fast() ? T >= total - 0.01 : false) { t = D(k); done(); } else if (finished) { finished = false; strip(sc, 'Watch the board.'); } dirty = true; draw(); };
+    const nowT = () => cum[k] + Math.min(t, dur[k]), jump = (sec) => { seekTime(nowT() + sec * BASE * SPEEDS[si]); };
+    ctl.querySelector('.vb-b5').onclick = () => { sfx.play('click'); jump(-5); }; ctl.querySelector('.vb-f5').onclick = () => { sfx.play('click'); jump(5); };
+    let drag = null; const at = (e) => { const r = trackEl.getBoundingClientRect(); return clamp((e.clientX - r.left) / Math.max(1, r.width)) * total; };
+    trackEl.addEventListener('pointerdown', (e) => { e.preventDefault(); trackEl.setPointerCapture(e.pointerId); drag = { was: playing }; playing = false; Chalk.pen(null); seekTime(at(e)); });
+    trackEl.addEventListener('pointermove', (e) => { if (drag) seekTime(at(e)); });
+    const endDrag = (e) => { if (!drag) return; const w = drag.was && !finished; drag = null; if (w) setPlay(true); else setPlay(false); };
+    trackEl.addEventListener('pointerup', endDrag); trackEl.addEventListener('pointercancel', endDrag);
     const setPlay = (on) => { playing = on; pBtn.textContent = on ? '⏸' : '▶'; dirty = true; };
     pBtn.onclick = () => { sfx.play('click'); setPlay(!playing); };
     ctl.querySelector('.vb-re').onclick = () => { sfx.play('click'); k = 0; t = 0; finished = false; setPlay(true); strip(sc, 'Watch the board.'); dirty = true; };

@@ -719,3 +719,10 @@ svg.ic { width:1em; height:1em; fill:currentColor; vertical-align:-0.14em; displ
 .sv-unit:empty { display:none; }
 
 #banner .dock .bd-ctrl { width:340px !important; } #banner .dock .bd-ctrl .vb-sp { color:#fff; font:800 12px "Segoe UI"; min-width:30px; text-align:center; } #banner .dock .bd-ctrl .vb-sl, #banner .dock .bd-ctrl .vb-fa { font-size:15px !important; line-height:20px !important; } #banner .dock .bd-ctrl button:disabled { opacity:.4; }
+
+/* board timeline: draggable bar with a knob, and the 5 second buttons */
+#banner .dock .bd-ctrl { width:420px !important; }
+#banner .dock .bd-ctrl .vb-track { height:10px !important; border-radius:5px; cursor:pointer; position:relative; touch-action:none; overflow:visible; }
+#banner .dock .bd-ctrl .vb-track i { display:block; height:100%; border-radius:5px; position:relative; }
+#banner .dock .bd-ctrl .vb-track i::after { content:""; position:absolute; right:-7px; top:50%; width:14px; height:14px; margin-top:-7px; border-radius:50%; background:#fff; border:3px solid var(--purple); box-sizing:border-box; }
+#banner .dock .bd-ctrl .vb-b5, #banner .dock .bd-ctrl .vb-f5 { font-size:10px !important; letter-spacing:-.5px; }

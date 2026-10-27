@@ -102,4 +102,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('Distance divided by time', 'speed'), ('Speed in a given direction', 'velocity'), ('The rate of change of velocity', 'acceleration'), ('A line from pole to pole', 'longitude')])
+    import x_3_4
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, [x_3_4])
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('Distance divided by time', 'speed'), ('Speed in a given direction', 'velocity'), ('The rate of change of velocity', 'acceleration'), ('A line from pole to pole', 'longitude')], groups=[('Speed, velocity and acceleration', 4), ('Graphs of motion and relative speed', 3), ('Longitudes, time and uses', 4)])

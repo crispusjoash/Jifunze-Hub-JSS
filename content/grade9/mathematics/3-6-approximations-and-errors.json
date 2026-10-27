@@ -1593,6 +1593,617 @@
   },
   {
    "id": "t4",
+   "title": "Truncate numbers and find the error when measurements are added or multiplied",
+   "outcome": "+",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Truncation and propagation of errors",
+       "beats": [
+        {
+         "say": "Truncating a number means cutting off the digits after a chosen place without rounding. Truncated to 2 decimal places, 3.789 becomes 3.78, but rounded it would be 3.79. The truncation error is 3.789 minus 3.78, which is 0.009.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Truncation",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            298,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            190,
+            200
+           ],
+           "b": [
+            1050,
+            200
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            190,
+            270
+           ],
+           "b": [
+            1050,
+            270
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            190,
+            340
+           ],
+           "b": [
+            1050,
+            340
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            190,
+            200
+           ],
+           "b": [
+            190,
+            340
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            410,
+            200
+           ],
+           "b": [
+            410,
+            340
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            710,
+            200
+           ],
+           "b": [
+            710,
+            340
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            1050,
+            200
+           ],
+           "b": [
+            1050,
+            340
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "w",
+           "t": "number",
+           "x": 300.0,
+           "y": 247.6,
+           "s": 40,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "2 d.p. rounded",
+           "x": 560.0,
+           "y": 247.6,
+           "s": 40,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "2 d.p. truncated",
+           "x": 880.0,
+           "y": 247.6,
+           "s": 40,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "3.789",
+           "x": 300.0,
+           "y": 317.6,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "3.79",
+           "x": 560.0,
+           "y": 317.6,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "3.78",
+           "x": 880.0,
+           "y": 317.6,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "truncation error = 0.009",
+           "x": 640,
+           "y": 400,
+           "s": 52,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Errors in measurements combine. Two lengths are 5.2 and 3.4 centimetres, each correct to the nearest 0.1, so each could be 0.05 out. The sum is 8.6. The biggest sum is 5.25 plus 3.45, which is 8.7, and the smallest is 8.5.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Adding measurements",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            514,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "5.2 ± 0.05  and  3.4 ± 0.05",
+           "x": 130,
+           "y": 215,
+           "s": 48,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "sum = 8.6",
+           "x": 130,
+           "y": 297,
+           "s": 48,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "max = 8.7,  min = 8.5",
+           "x": 130,
+           "y": 379,
+           "s": 48,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "absolute errors add: ± 0.1",
+           "x": 130,
+           "y": 461,
+           "s": 48,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "For a product, find the largest and smallest values. A rectangle of 8 by 5 centimetres, each correct to the nearest centimetre, has an area of 40. The largest area is 8.5 times 5.5, which is 46.75. The smallest is 7.5 times 4.5, which is 33.75.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Multiplying measurements",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            634,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "area = 8 × 5 = 40 cm²",
+           "x": 130,
+           "y": 235,
+           "s": 50,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "max = 8.5 × 5.5 = 46.75",
+           "x": 130,
+           "y": 335,
+           "s": 50,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "min = 7.5 × 4.5 = 33.75",
+           "x": 130,
+           "y": 435,
+           "s": 50,
+           "c": "orange"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "The error in the area is up to 46.75 minus 40, which is 6.75, or 40 minus 33.75, which is 6.25. The largest error is 6.75, so the percentage error is 6.75 over 40 times 100, about 16.9 percent. Errors grow when we multiply.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "How big is the error?",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "largest error = 46.75 − 40 = 6.75",
+           "x": 130,
+           "y": 240,
+           "s": 50,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "% error = \\f{6.75|40} × 100",
+           "x": 130,
+           "y": 340,
+           "s": 50,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "≈ 16.9%",
+           "x": 130,
+           "y": 440,
+           "s": 50,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Truncation and propagation of errors",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p>Truncating a number means cutting off the digits after a chosen place without rounding. Truncated to 2 decimal places, 3.789 becomes 3.78, but rounded it would be 3.79.</p>"
+        },
+        {
+         "t": "<p>The truncation <b>error</b> is 3.789 minus 3.78, which is 0.009.</p>"
+        },
+        {
+         "t": "<p>Errors in measurements combine. Two lengths are 5.2 and 3.4 centimetres, each correct to the nearest 0.1, so each could be 0.05 out.</p>"
+        },
+        {
+         "t": "<p>The sum is 8.6. The biggest sum is 5.25 plus 3.45, which is 8.7, and the smallest is 8.5.</p>"
+        },
+        {
+         "t": "<p>For a product, find the largest and smallest values. A rectangle of 8 by 5 centimetres, each correct to the nearest centimetre, has an area of 40.</p>"
+        },
+        {
+         "t": "<p>The largest area is 8.5 times 5.5, which is 46.75. The smallest is 7.5 times 4.5, which is 33.75.</p>"
+        },
+        {
+         "t": "<p>The <b>error</b> in the area is up to 46.75 minus 40, which is 6.75, or 40 minus 33.75, which is 6.25. The largest error is 6.75, so the <b>percentage error</b> is 6.75 over 40 times 100, about 16.9 percent.</p>"
+        },
+        {
+         "t": "<p>Errors grow when we multiply.</p>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Truncation and propagation",
+       "problems": [
+        {
+         "q": "Truncate 3.789 to 2 decimal places.",
+         "a": [
+          "3.78"
+         ],
+         "hint": "Cut off, do not round.",
+         "work": [
+          "3.78"
+         ]
+        },
+        {
+         "q": "Find the truncation error: 3.789 − 3.78.",
+         "a": [
+          "0.009"
+         ],
+         "hint": "Subtract.",
+         "work": [
+          "0.009"
+         ]
+        },
+        {
+         "q": "5.2 and 3.4 are each correct to ±0.05. Find the largest possible sum.",
+         "a": [
+          "8.7"
+         ],
+         "hint": "5.25 + 3.45.",
+         "work": [
+          "8.7"
+         ]
+        },
+        {
+         "q": "A rectangle 8 cm by 5 cm (each to the nearest cm). Find the largest possible area (cm²).",
+         "a": [
+          "46.75"
+         ],
+         "hint": "8.5 × 5.5.",
+         "work": [
+          "46.75"
+         ],
+         "unit": "cm²"
+        },
+        {
+         "q": "Find the smallest possible area of that rectangle (cm²).",
+         "a": [
+          "33.75"
+         ],
+         "hint": "7.5 × 4.5.",
+         "work": [
+          "33.75"
+         ],
+         "unit": "cm²"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Truncate numbers and find the error when measurements are added or multiplied",
+       "outcome": "Truncate numbers and find the error when measurements are added or multiplied",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we truncate numbers and find the error when measurements are added or multiplied?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "<b>Truncating</b> cuts digits off without rounding: 3.789 → 3.78 (rounded: 3.79).",
+            "For sums, the <b>absolute errors add</b>: 5.2 ± 0.05 and 3.4 ± 0.05 give 8.6 ± 0.1.",
+            "For products, work out the <b>largest and smallest</b> values from the limits of each measurement."
+           ]
+          },
+          {
+           "k": "table",
+           "cols": [
+            "8 cm × 5 cm (nearest cm)",
+            "Value"
+           ],
+           "rows": [
+            [
+             "Largest area",
+             "8.5 × 5.5 = 46.75"
+            ],
+            [
+             "Smallest area",
+             "7.5 × 4.5 = 33.75"
+            ],
+            [
+             "Largest error",
+             "6.75 (about 16.9%)"
+            ]
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "Two lengths 12.4 cm and 7.6 cm are correct to the nearest 0.1 cm. Find the greatest possible sum. (2 marks)",
+         "a": "12.45 + 7.65 = 20.1 cm."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t4q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 4 questions that follow.",
+     "questions": [
+      {
+       "topic": "Truncate numbers and find the error when measurements are added or multiplied",
+       "q": "Truncating 3.789 to 2 decimal places gives:",
+       "options": [
+        {
+         "text": "3.78",
+         "correct": true
+        },
+        {
+         "text": "3.79",
+         "correct": false
+        },
+        {
+         "text": "3.8",
+         "correct": false
+        },
+        {
+         "text": "3.7",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Truncate numbers and find the error when measurements are added or multiplied",
+       "q": "When measurements are added, the absolute errors:",
+       "options": [
+        {
+         "text": "Add",
+         "correct": true
+        },
+        {
+         "text": "Multiply",
+         "correct": false
+        },
+        {
+         "text": "Cancel",
+         "correct": false
+        },
+        {
+         "text": "Are ignored",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Truncate numbers and find the error when measurements are added or multiplied",
+       "q": "The largest area of a rectangle 8 cm by 5 cm (nearest cm) is:",
+       "options": [
+        {
+         "text": "46.75 cm²",
+         "correct": true
+        },
+        {
+         "text": "40 cm²",
+         "correct": false
+        },
+        {
+         "text": "45 cm²",
+         "correct": false
+        },
+        {
+         "text": "48 cm²",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Truncate numbers and find the error when measurements are added or multiplied",
+       "type": "tf",
+       "q": "Truncating always rounds the last digit up.",
+       "answer": false,
+       "wrong": "Truncating just cuts the digits off."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t5",
    "title": "Appreciate approximations and errors in real life situations",
    "outcome": "d",
    "items": [
@@ -1830,7 +2441,7 @@
      ]
     },
     {
-     "id": "t4q",
+     "id": "t5q",
      "type": "quiz",
      "title": "Quick questions",
      "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
@@ -2092,6 +2703,72 @@
      },
      {
       "text": "52%",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Truncate numbers and find the error when measurements are added or multiplied",
+    "q": "Truncating 3.789 to 2 decimal places gives:",
+    "options": [
+     {
+      "text": "3.78",
+      "correct": true
+     },
+     {
+      "text": "3.79",
+      "correct": false
+     },
+     {
+      "text": "3.8",
+      "correct": false
+     },
+     {
+      "text": "3.7",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Truncate numbers and find the error when measurements are added or multiplied",
+    "q": "When measurements are added, the absolute errors:",
+    "options": [
+     {
+      "text": "Add",
+      "correct": true
+     },
+     {
+      "text": "Multiply",
+      "correct": false
+     },
+     {
+      "text": "Cancel",
+      "correct": false
+     },
+     {
+      "text": "Are ignored",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Truncate numbers and find the error when measurements are added or multiplied",
+    "q": "The largest area of a rectangle 8 cm by 5 cm (nearest cm) is:",
+    "options": [
+     {
+      "text": "46.75 cm²",
+      "correct": true
+     },
+     {
+      "text": "40 cm²",
+      "correct": false
+     },
+     {
+      "text": "45 cm²",
+      "correct": false
+     },
+     {
+      "text": "48 cm²",
       "correct": false
      }
     ]

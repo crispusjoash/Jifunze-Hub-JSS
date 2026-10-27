@@ -87,4 +87,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('Numbers arranged in rows and columns', 'matrix'), ('A single number in a matrix', 'element'), ('The size of a matrix, rows by columns', 'order'), ('A line of elements going across', 'row')])
+    import x_2_1
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, [x_2_1])
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('Numbers arranged in rows and columns', 'matrix'), ('A single number in a matrix', 'element'), ('The size of a matrix, rows by columns', 'order'), ('A line of elements going across', 'row')], groups=[('Matrix basics', 4), ('Operations on matrices', 3), ('Using matrices', 1)])

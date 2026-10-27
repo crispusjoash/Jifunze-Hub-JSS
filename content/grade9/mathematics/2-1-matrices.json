@@ -3154,6 +3154,1203 @@
   },
   {
    "id": "t6",
+   "title": "Multiply matrices and recognise the identity matrix",
+   "outcome": "+",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Multiplying matrices",
+       "beats": [
+        {
+         "say": "We can multiply two matrices only if the number of columns of the first equals the number of rows of the second. A 2 by 2 matrix times a 2 by 2 matrix works, and gives a 2 by 2 matrix.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "When can we multiply?",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "(2 × 2) × (2 × 2)  →  (2 × 2)",
+           "x": 640,
+           "y": 270,
+           "s": 62,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "columns of A = rows of B",
+           "x": 640,
+           "y": 400,
+           "s": 50,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Rule: multiply each row of the first matrix by each column of the second, adding the products. Row 1 times column 1: 1 times 2 plus 2 times 1 gives 4. Row 1 times column 2: 1 times 0 plus 2 times 3 gives 6.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Row × column",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            346,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "1",
+             "2"
+            ],
+            [
+             "3",
+             "4"
+            ]
+           ],
+           "x": 280,
+           "y": 270,
+           "s": 54,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "×",
+           "x": 430,
+           "y": 285,
+           "s": 60,
+           "c": "white"
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "2",
+             "0"
+            ],
+            [
+             "1",
+             "3"
+            ]
+           ],
+           "x": 580,
+           "y": 270,
+           "s": 54,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "=",
+           "x": 740,
+           "y": 285,
+           "s": 60,
+           "c": "white"
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "4",
+             "6"
+            ],
+            [
+             "?",
+             "?"
+            ]
+           ],
+           "x": 900,
+           "y": 270,
+           "s": 54,
+           "c": "white",
+           "k": "center",
+           "hl": [
+            [
+             0,
+             0
+            ],
+            [
+             0,
+             1
+            ]
+           ]
+          },
+          {
+           "o": "w",
+           "t": "1×2 + 2×1 = 4",
+           "x": 320,
+           "y": 440,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "1×0 + 2×3 = 6",
+           "x": 900,
+           "y": 440,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Row 2 times column 1: 3 times 2 plus 4 times 1 gives 10. Row 2 times column 2: 3 times 0 plus 4 times 3 gives 12. So the product is 4, 6, 10, 12.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "The second row",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            394,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "1",
+             "2"
+            ],
+            [
+             "3",
+             "4"
+            ]
+           ],
+           "x": 280,
+           "y": 270,
+           "s": 54,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "×",
+           "x": 430,
+           "y": 285,
+           "s": 60,
+           "c": "white"
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "2",
+             "0"
+            ],
+            [
+             "1",
+             "3"
+            ]
+           ],
+           "x": 580,
+           "y": 270,
+           "s": 54,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "=",
+           "x": 740,
+           "y": 285,
+           "s": 60,
+           "c": "white"
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "4",
+             "6"
+            ],
+            [
+             "10",
+             "12"
+            ]
+           ],
+           "x": 900,
+           "y": 270,
+           "s": 54,
+           "c": "white",
+           "k": "center",
+           "hl": [
+            [
+             1,
+             0
+            ],
+            [
+             1,
+             1
+            ]
+           ]
+          },
+          {
+           "o": "w",
+           "t": "3×2 + 4×1 = 10",
+           "x": 320,
+           "y": 440,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "3×0 + 4×3 = 12",
+           "x": 900,
+           "y": 440,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Order matters: A times B is usually not equal to B times A. The identity matrix I has 1s on the diagonal and 0s elsewhere. Multiplying any matrix by I leaves it unchanged, like multiplying a number by 1.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "The identity matrix",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            514,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "1",
+             "0"
+            ],
+            [
+             "0",
+             "1"
+            ]
+           ],
+           "x": 300,
+           "y": 270,
+           "s": 60,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "= I",
+           "x": 470,
+           "y": 285,
+           "s": 60,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "A × I = A",
+           "x": 900,
+           "y": 250,
+           "s": 60,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "I × A = A",
+           "x": 900,
+           "y": 360,
+           "s": 60,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Multiplying matrices",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p>We can multiply two matrices only if the number of columns of the first equals the number of rows of the second. A 2 by 2 <b>matrix</b> times a 2 by 2 matrix works, and gives a 2 by 2 matrix.</p>"
+        },
+        {
+         "t": "<p>Rule: multiply each <b>row</b> of the first <b>matrix</b> by each <b>column</b> of the second, adding the products. Row 1 times column 1: 1 times 2 plus 2 times 1 gives 4.</p>"
+        },
+        {
+         "t": "<p><b>Row</b> 1 times <b>column</b> 2: 1 times 0 plus 2 times 3 gives 6.</p>"
+        },
+        {
+         "t": "<p><b>Row</b> 2 times <b>column</b> 1: 3 times 2 plus 4 times 1 gives 10. Row 2 times column 2: 3 times 0 plus 4 times 3 gives 12.</p>"
+        },
+        {
+         "t": "<p>So the product is 4, 6, 10, 12.</p>"
+        },
+        {
+         "t": "<p><b>Order</b> matters: A times B is usually not equal to B times A. The identity <b>matrix</b> I has 1s on the diagonal and 0s elsewhere.</p>"
+        },
+        {
+         "t": "<p>Multiplying any <b>matrix</b> by I leaves it unchanged, like multiplying a number by 1.</p>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Multiplying matrices",
+       "problems": [
+        {
+         "q": "Can a 2 × 3 matrix be multiplied by a 3 × 2 matrix? Type yes or no.",
+         "a": [
+          "yes"
+         ],
+         "hint": "Columns of first = rows of second.",
+         "work": [
+          "yes"
+         ]
+        },
+        {
+         "q": "Find the top left entry of [[1,2],[3,4]] × [[2,0],[1,3]].",
+         "a": [
+          "4"
+         ],
+         "hint": "1×2 + 2×1.",
+         "work": [
+          "4"
+         ]
+        },
+        {
+         "q": "Find the bottom right entry of the same product.",
+         "a": [
+          "12"
+         ],
+         "hint": "3×0 + 4×3.",
+         "work": [
+          "12"
+         ]
+        },
+        {
+         "q": "What is A × I, where I is the identity matrix? Type A.",
+         "a": [
+          "a"
+         ],
+         "hint": "The identity leaves it unchanged.",
+         "work": [
+          "A"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Multiply matrices and recognise the identity matrix",
+       "outcome": "Multiply matrices and recognise the identity matrix",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we multiply matrices and what is the identity matrix?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ol",
+           "items": [
+            "Check: <b>columns of the first = rows of the second</b>.",
+            "Multiply each <b>row</b> by each <b>column</b> and add the products."
+           ]
+          },
+          {
+           "k": "table",
+           "cols": [
+            "Product",
+            "Working",
+            "Entry"
+           ],
+           "rows": [
+            [
+             "Row 1 × column 1",
+             "1×2 + 2×1",
+             "4"
+            ],
+            [
+             "Row 1 × column 2",
+             "1×0 + 2×3",
+             "6"
+            ],
+            [
+             "Row 2 × column 1",
+             "3×2 + 4×1",
+             "10"
+            ],
+            [
+             "Row 2 × column 2",
+             "3×0 + 4×3",
+             "12"
+            ]
+           ]
+          },
+          {
+           "k": "p",
+           "p": "<b>Identity matrix</b> I = [1 0 / 0 1]; A × I = I × A = A. In general AB ≠ BA."
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "Find [[2,1],[0,3]] × [[1,4],[2,0]]. (3 marks)",
+         "a": "[[4,8],[6,0]]."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t6q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 4 questions that follow.",
+     "questions": [
+      {
+       "topic": "Multiply matrices and recognise the identity matrix",
+       "q": "We can multiply A by B when:",
+       "options": [
+        {
+         "text": "Columns of A = rows of B",
+         "correct": true
+        },
+        {
+         "text": "Rows of A = rows of B",
+         "correct": false
+        },
+        {
+         "text": "They have the same entries",
+         "correct": false
+        },
+        {
+         "text": "Both are 3 × 3",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Multiply matrices and recognise the identity matrix",
+       "q": "Row 1 × column 1 of [[1,2],[3,4]] × [[2,0],[1,3]] is:",
+       "options": [
+        {
+         "text": "4",
+         "correct": true
+        },
+        {
+         "text": "2",
+         "correct": false
+        },
+        {
+         "text": "6",
+         "correct": false
+        },
+        {
+         "text": "10",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Multiply matrices and recognise the identity matrix",
+       "q": "The identity matrix I has:",
+       "options": [
+        {
+         "text": "1s on the diagonal and 0s elsewhere",
+         "correct": true
+        },
+        {
+         "text": "All 1s",
+         "correct": false
+        },
+        {
+         "text": "All 0s",
+         "correct": false
+        },
+        {
+         "text": "Only one entry",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Multiply matrices and recognise the identity matrix",
+       "type": "tf",
+       "q": "A × B is always equal to B × A.",
+       "answer": false,
+       "wrong": "Matrix multiplication usually depends on the order."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "title": "Find the determinant and the inverse of a 2 by 2 matrix",
+   "outcome": "+",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Determinant and inverse",
+       "beats": [
+        {
+         "say": "For a 2 by 2 matrix a, b, c, d, the determinant is a times d minus b times c. Multiply the main diagonal, then subtract the product of the other diagonal. For 4, 3, 2, 2 it is 4 times 2 minus 3 times 2, which is 2.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "The determinant",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            418,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "a",
+             "b"
+            ],
+            [
+             "c",
+             "d"
+            ]
+           ],
+           "x": 300,
+           "y": 270,
+           "s": 60,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "det = ad − bc",
+           "x": 800,
+           "y": 230,
+           "s": 60,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "4×2 − 3×2 = 2",
+           "x": 800,
+           "y": 360,
+           "s": 52,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "The inverse of a matrix A is the matrix that gives the identity when multiplied by A. For a 2 by 2 matrix, swap a and d, change the signs of b and c, and divide everything by the determinant.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "The inverse",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            322,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "a",
+             "b"
+            ],
+            [
+             "c",
+             "d"
+            ]
+           ],
+           "x": 230,
+           "y": 270,
+           "s": 54,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "⁻¹  =  \\f{1|ad − bc}",
+           "x": 450,
+           "y": 285,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "d",
+             "−b"
+            ],
+            [
+             "−c",
+             "a"
+            ]
+           ],
+           "x": 850,
+           "y": 270,
+           "s": 54,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "swap a and d",
+           "x": 1090,
+           "y": 250,
+           "s": 36,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "change signs of b, c",
+           "x": 1090,
+           "y": 330,
+           "s": 36,
+           "c": "orange",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Example. A is 4, 3, 2, 2. The determinant is 2. Swap 4 and 2, and change the signs of 3 and 2: 2, negative 3, negative 2, 4. Divide by 2 to get 1, negative 1.5, negative 1, 2. That is the inverse.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            226,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "det = 4×2 − 3×2 = 2",
+           "x": 120,
+           "y": 250,
+           "s": 44,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "swap, change signs:  2  −3  /  −2  4",
+           "x": 120,
+           "y": 350,
+           "s": 44,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "A⁻¹ = ½ × that = 1  −1.5  /  −1  2",
+           "x": 120,
+           "y": 450,
+           "s": 44,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Check: A times its inverse must give the identity. 4 times 1 plus 3 times negative 1 is 1. 4 times negative 1.5 plus 3 times 2 is 0. The other row gives 0 and 1. So the inverse is right. If the determinant is 0, there is no inverse.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Check the inverse",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            466,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "4",
+             "3"
+            ],
+            [
+             "2",
+             "2"
+            ]
+           ],
+           "x": 250,
+           "y": 270,
+           "s": 48,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "×",
+           "x": 380,
+           "y": 285,
+           "s": 52,
+           "c": "white"
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "1",
+             "-1.5"
+            ],
+            [
+             "-1",
+             "2"
+            ]
+           ],
+           "x": 560,
+           "y": 270,
+           "s": 48,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "=",
+           "x": 720,
+           "y": 285,
+           "s": 52,
+           "c": "white"
+          },
+          {
+           "o": "mat",
+           "rows": [
+            [
+             "1",
+             "0"
+            ],
+            [
+             "0",
+             "1"
+            ]
+           ],
+           "x": 880,
+           "y": 270,
+           "s": 48,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "det = 0  →  no inverse",
+           "x": 640,
+           "y": 450,
+           "s": 44,
+           "c": "red",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Determinant and inverse",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p>For a 2 by 2 <b>matrix</b> a, b, c, d, the determinant is a times d minus b times c. Multiply the main diagonal, then subtract the product of the other diagonal.</p>"
+        },
+        {
+         "t": "<p>For 4, 3, 2, 2 it is 4 times 2 minus 3 times 2, which is 2.</p>"
+        },
+        {
+         "t": "<p>The inverse of a <b>matrix</b> A is the matrix that gives the identity when multiplied by A. For a 2 by 2 matrix, swap a and d, change the signs of b and c, and divide everything by the determinant.</p>"
+        },
+        {
+         "t": "<p><b>Example.</b> A is 4, 3, 2, 2.</p>"
+        },
+        {
+         "t": "<p>The determinant is 2. Swap 4 and 2, and change the signs of 3 and 2: 2, negative 3, negative 2, 4.</p>"
+        },
+        {
+         "t": "<p>Divide by 2 to get 1, negative 1.5, negative 1, 2. That is the inverse.</p>"
+        },
+        {
+         "t": "<p>Check: A times its inverse must give the identity. 4 times 1 plus 3 times negative 1 is 1.</p>"
+        },
+        {
+         "t": "<p>4 times negative 1.5 plus 3 times 2 is 0. The other <b>row</b> gives 0 and 1.</p>"
+        },
+        {
+         "t": "<p>So the inverse is right. If the determinant is 0, there is no inverse.</p>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Determinant and inverse",
+       "problems": [
+        {
+         "q": "Find the determinant of [[4,3],[2,2]].",
+         "a": [
+          "2"
+         ],
+         "hint": "4×2 − 3×2.",
+         "work": [
+          "8 − 6 = 2"
+         ]
+        },
+        {
+         "q": "Find the determinant of [[3,2],[4,3]].",
+         "a": [
+          "1"
+         ],
+         "hint": "3×3 − 2×4.",
+         "work": [
+          "9 − 8 = 1"
+         ]
+        },
+        {
+         "q": "The determinant of a matrix is 0. Does it have an inverse? Type yes or no.",
+         "a": [
+          "no"
+         ],
+         "hint": "Division by 0.",
+         "work": [
+          "no"
+         ]
+        },
+        {
+         "q": "The inverse of [[3,2],[4,3]] is [[3,−2],[−4,3]] (det = 1). What is the top right entry? ",
+         "a": [
+          "-2"
+         ],
+         "hint": "Change the sign of b.",
+         "work": [
+          "−2"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Find the determinant and the inverse of a 2 by 2 matrix",
+       "outcome": "Find the determinant and the inverse of a 2 by 2 matrix",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we find the determinant and inverse of a 2 by 2 matrix?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "box",
+           "p": "det of [a b / c d] = <b>ad − bc</b>.  Inverse = <b>(1/det) × [d −b / −c a]</b>",
+           "h": "Remember"
+          },
+          {
+           "k": "table",
+           "cols": [
+            "Matrix [4 3 / 2 2]",
+            "Result"
+           ],
+           "rows": [
+            [
+             "Determinant",
+             "8 − 6 = 2"
+            ],
+            [
+             "Inverse",
+             "[1 −1.5 / −1 2]"
+            ]
+           ]
+          },
+          {
+           "k": "p",
+           "p": "If the determinant is <b>0</b>, the matrix has <b>no inverse</b>."
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "Find the inverse of [[3,2],[4,3]]. (3 marks)",
+         "a": "det = 1, inverse [[3,−2],[−4,3]]."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t7q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 4 questions that follow.",
+     "questions": [
+      {
+       "topic": "Find the determinant and the inverse of a 2 by 2 matrix",
+       "q": "The determinant of [[a,b],[c,d]] is:",
+       "options": [
+        {
+         "text": "ad − bc",
+         "correct": true
+        },
+        {
+         "text": "ad + bc",
+         "correct": false
+        },
+        {
+         "text": "ab − cd",
+         "correct": false
+        },
+        {
+         "text": "a + d",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Find the determinant and the inverse of a 2 by 2 matrix",
+       "q": "The determinant of [[4,3],[2,2]] is:",
+       "options": [
+        {
+         "text": "2",
+         "correct": true
+        },
+        {
+         "text": "14",
+         "correct": false
+        },
+        {
+         "text": "8",
+         "correct": false
+        },
+        {
+         "text": "−2",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Find the determinant and the inverse of a 2 by 2 matrix",
+       "q": "A matrix with determinant 0:",
+       "options": [
+        {
+         "text": "Has no inverse",
+         "correct": true
+        },
+        {
+         "text": "Is the identity",
+         "correct": false
+        },
+        {
+         "text": "Has inverse 0",
+         "correct": false
+        },
+        {
+         "text": "Is a column matrix",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Find the determinant and the inverse of a 2 by 2 matrix",
+       "type": "tf",
+       "q": "To find an inverse we swap a and d and change the signs of b and c.",
+       "answer": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t8",
    "title": "Reflect on the use of matrices in real life situations",
    "outcome": "f",
    "items": [
@@ -3364,7 +4561,7 @@
      ]
     },
     {
-     "id": "t6q",
+     "id": "t8q",
      "type": "quiz",
      "title": "Quick questions",
      "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
@@ -3740,6 +4937,138 @@
     ]
    },
    {
+    "topic": "Multiply matrices and recognise the identity matrix",
+    "q": "We can multiply A by B when:",
+    "options": [
+     {
+      "text": "Columns of A = rows of B",
+      "correct": true
+     },
+     {
+      "text": "Rows of A = rows of B",
+      "correct": false
+     },
+     {
+      "text": "They have the same entries",
+      "correct": false
+     },
+     {
+      "text": "Both are 3 × 3",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Multiply matrices and recognise the identity matrix",
+    "q": "Row 1 × column 1 of [[1,2],[3,4]] × [[2,0],[1,3]] is:",
+    "options": [
+     {
+      "text": "4",
+      "correct": true
+     },
+     {
+      "text": "2",
+      "correct": false
+     },
+     {
+      "text": "6",
+      "correct": false
+     },
+     {
+      "text": "10",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Multiply matrices and recognise the identity matrix",
+    "q": "The identity matrix I has:",
+    "options": [
+     {
+      "text": "1s on the diagonal and 0s elsewhere",
+      "correct": true
+     },
+     {
+      "text": "All 1s",
+      "correct": false
+     },
+     {
+      "text": "All 0s",
+      "correct": false
+     },
+     {
+      "text": "Only one entry",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Find the determinant and the inverse of a 2 by 2 matrix",
+    "q": "The determinant of [[a,b],[c,d]] is:",
+    "options": [
+     {
+      "text": "ad − bc",
+      "correct": true
+     },
+     {
+      "text": "ad + bc",
+      "correct": false
+     },
+     {
+      "text": "ab − cd",
+      "correct": false
+     },
+     {
+      "text": "a + d",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Find the determinant and the inverse of a 2 by 2 matrix",
+    "q": "The determinant of [[4,3],[2,2]] is:",
+    "options": [
+     {
+      "text": "2",
+      "correct": true
+     },
+     {
+      "text": "14",
+      "correct": false
+     },
+     {
+      "text": "8",
+      "correct": false
+     },
+     {
+      "text": "−2",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Find the determinant and the inverse of a 2 by 2 matrix",
+    "q": "A matrix with determinant 0:",
+    "options": [
+     {
+      "text": "Has no inverse",
+      "correct": true
+     },
+     {
+      "text": "Is the identity",
+      "correct": false
+     },
+     {
+      "text": "Has inverse 0",
+      "correct": false
+     },
+     {
+      "text": "Is a column matrix",
+      "correct": false
+     }
+    ]
+   },
+   {
     "topic": "Reflect on the use of matrices in real life situations",
     "q": "Which uses a matrix?",
     "options": [
@@ -3762,5 +5091,33 @@
     ]
    }
   ]
- }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "title": "Matrix basics",
+   "topics": [
+    "t1",
+    "t2",
+    "t3",
+    "t4"
+   ]
+  },
+  {
+   "id": "g2",
+   "title": "Operations on matrices",
+   "topics": [
+    "t5",
+    "t6",
+    "t7"
+   ]
+  },
+  {
+   "id": "g3",
+   "title": "Using matrices",
+   "topics": [
+    "t8"
+   ]
+  }
+ ]
 }

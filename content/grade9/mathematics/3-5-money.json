@@ -2933,6 +2933,1693 @@
   },
   {
    "id": "t6",
+   "title": "Calculate profit, loss, discount and commission",
+   "outcome": "+",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Profit, loss, discount, commission",
+       "beats": [
+        {
+         "say": "Profit is selling price minus buying price, when the selling price is bigger. Loss is buying price minus selling price, when the buying price is bigger. Percentage profit is profit over buying price, times 100.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Profit and loss",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            418,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "profit = selling price − buying price",
+           "x": 640,
+           "y": 240,
+           "s": 48,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "loss = buying price − selling price",
+           "x": 640,
+           "y": 330,
+           "s": 48,
+           "c": "red",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "% profit = \\f{profit|buying price} × 100",
+           "x": 640,
+           "y": 440,
+           "s": 52,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Example. A trader buys a bag of maize for 800 shillings and sells it for 1 000. Profit is 1 000 minus 800, which is 200. Percentage profit is 200 over 800 times 100, which is 25 percent.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Profit example",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            394,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "profit = 1 000 − 800 = 200",
+           "x": 130,
+           "y": 240,
+           "s": 50,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "% profit = \\f{200|800} × 100",
+           "x": 130,
+           "y": 340,
+           "s": 50,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "= 25%",
+           "x": 130,
+           "y": 440,
+           "s": 50,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Example of a loss. A shopkeeper buys shoes for 1 500 and sells them for 1 200. The loss is 300. Percentage loss is 300 over 1 500 times 100, which is 20 percent. Always divide by the buying price.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Loss example",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            346,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "loss = 1 500 − 1 200 = 300",
+           "x": 130,
+           "y": 240,
+           "s": 50,
+           "c": "red"
+          },
+          {
+           "o": "w",
+           "t": "% loss = \\f{300|1500} × 100",
+           "x": 130,
+           "y": 340,
+           "s": 50,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "= 20%",
+           "x": 130,
+           "y": 440,
+           "s": 50,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "A discount is a reduction of the marked price. A television is marked at 4 000 shillings with a 15 percent discount. The discount is 15 over 100 times 4 000, which is 600, so the customer pays 3 400 shillings.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Discount",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            250,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "discount = \\f{15|100} × 4 000 = 600",
+           "x": 130,
+           "y": 240,
+           "s": 50,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "price paid = 4 000 − 600",
+           "x": 130,
+           "y": 340,
+           "s": 50,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "= sh 3 400",
+           "x": 130,
+           "y": 440,
+           "s": 50,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Commission is a payment to a sales person, usually a percentage of the sales. A sales agent earns 5 percent commission on sales of 80 000 shillings. Commission is 5 over 100 times 80 000, which is 4 000 shillings.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Commission",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            298,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "commission = \\f{5|100} × 80 000",
+           "x": 130,
+           "y": 260,
+           "s": 54,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "= sh 4 000",
+           "x": 130,
+           "y": 370,
+           "s": 54,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Profit, loss, discount, commission",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p>Profit is selling price minus buying price, when the selling price is bigger. Loss is buying price minus selling price, when the buying price is bigger.</p>"
+        },
+        {
+         "t": "<p>Percentage profit is profit over buying price, times 100.</p>"
+        },
+        {
+         "t": "<p><b>Example.</b> A trader buys a bag of maize for 800 shillings and sells it for 1 000.</p>"
+        },
+        {
+         "t": "<p>Profit is 1 000 minus 800, which is 200. Percentage profit is 200 over 800 times 100, which is 25 percent.</p>"
+        },
+        {
+         "t": "<p><b>Example</b> of a loss. A shopkeeper buys shoes for 1 500 and sells them for 1 200.</p>"
+        },
+        {
+         "t": "<p>The loss is 300. Percentage loss is 300 over 1 500 times 100, which is 20 percent.</p>"
+        },
+        {
+         "t": "<p>Always divide by the buying price.</p>"
+        },
+        {
+         "t": "<p>A discount is a reduction of the marked price. A television is marked at 4 000 shillings with a 15 percent discount.</p>"
+        },
+        {
+         "t": "<p>The discount is 15 over 100 times 4 000, which is 600, so the customer pays 3 400 shillings.</p>"
+        },
+        {
+         "t": "<p>Commission is a payment to a sales person, usually a percentage of the sales. A sales agent earns 5 percent commission on sales of 80 000 shillings.</p>"
+        },
+        {
+         "t": "<p>Commission is 5 over 100 times 80 000, which is 4 000 shillings.</p>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Profit, loss, discount, commission",
+       "problems": [
+        {
+         "q": "Bought for sh 800 and sold for sh 1 000. Find the profit.",
+         "a": [
+          "200"
+         ],
+         "hint": "1 000 − 800.",
+         "work": [
+          "200"
+         ],
+         "unit": "sh"
+        },
+        {
+         "q": "Find the percentage profit on that sale.",
+         "a": [
+          "25"
+         ],
+         "hint": "200 ÷ 800 × 100.",
+         "work": [
+          "25%"
+         ],
+         "unit": "%"
+        },
+        {
+         "q": "Bought for sh 1 500 and sold for sh 1 200. Find the percentage loss.",
+         "a": [
+          "20"
+         ],
+         "hint": "300 ÷ 1 500 × 100.",
+         "work": [
+          "20%"
+         ],
+         "unit": "%"
+        },
+        {
+         "q": "A television marked sh 4 000 has a 15% discount. Find the price paid.",
+         "a": [
+          "3400"
+         ],
+         "hint": "4 000 − 600.",
+         "work": [
+          "3 400"
+         ],
+         "unit": "sh"
+        },
+        {
+         "q": "Find the commission: 5% of sales of sh 80 000.",
+         "a": [
+          "4000"
+         ],
+         "hint": "5 ÷ 100 × 80 000.",
+         "work": [
+          "4 000"
+         ],
+         "unit": "sh"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Calculate profit, loss, discount and commission",
+       "outcome": "Calculate profit, loss, discount and commission",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we calculate profit, loss, discount and commission?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "table",
+           "cols": [
+            "Quantity",
+            "Formula",
+            "Example"
+           ],
+           "rows": [
+            [
+             "Profit",
+             "selling price − buying price",
+             "1 000 − 800 = 200"
+            ],
+            [
+             "% profit",
+             "profit ÷ buying price × 100",
+             "200 ÷ 800 × 100 = 25%"
+            ],
+            [
+             "Loss",
+             "buying price − selling price",
+             "1 500 − 1 200 = 300"
+            ],
+            [
+             "Discount",
+             "% × marked price",
+             "15% of 4 000 = 600"
+            ],
+            [
+             "Commission",
+             "% × sales",
+             "5% of 80 000 = 4 000"
+            ]
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "A trader buys goods for sh 2 400 and sells them at a profit of 25%. Find the selling price. (3 marks)",
+         "a": "2 400 × 1.25 = sh 3 000."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t6q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
+     "questions": [
+      {
+       "topic": "Calculate profit, loss, discount and commission",
+       "q": "Profit is:",
+       "options": [
+        {
+         "text": "Selling price − buying price",
+         "correct": true
+        },
+        {
+         "text": "Buying price − selling price",
+         "correct": false
+        },
+        {
+         "text": "Selling price + buying price",
+         "correct": false
+        },
+        {
+         "text": "Discount",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Calculate profit, loss, discount and commission",
+       "q": "Bought at 800 and sold at 1 000. The percentage profit is:",
+       "options": [
+        {
+         "text": "25%",
+         "correct": true
+        },
+        {
+         "text": "20%",
+         "correct": false
+        },
+        {
+         "text": "200%",
+         "correct": false
+        },
+        {
+         "text": "80%",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Calculate profit, loss, discount and commission",
+       "q": "15% discount on sh 4 000 is:",
+       "options": [
+        {
+         "text": "sh 600",
+         "correct": true
+        },
+        {
+         "text": "sh 150",
+         "correct": false
+        },
+        {
+         "text": "sh 3 400",
+         "correct": false
+        },
+        {
+         "text": "sh 60",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Calculate profit, loss, discount and commission",
+       "q": "Commission of 5% on sh 80 000 is:",
+       "options": [
+        {
+         "text": "sh 4 000",
+         "correct": true
+        },
+        {
+         "text": "sh 400",
+         "correct": false
+        },
+        {
+         "text": "sh 40 000",
+         "correct": false
+        },
+        {
+         "text": "sh 16 000",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Calculate profit, loss, discount and commission",
+       "type": "tf",
+       "q": "Percentage profit is worked out from the buying price.",
+       "answer": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t7",
+   "title": "Calculate simple and compound interest",
+   "outcome": "+",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Simple and compound interest",
+       "beats": [
+        {
+         "say": "Interest is the money paid for borrowing or saving money. Simple interest is calculated on the original amount only: I equals P times R times T over 100, where P is the principal, R is the rate in percent per year, and T is the time in years.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Simple interest",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            418,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "I = \\f{P × R × T|100}",
+           "x": 640,
+           "y": 270,
+           "s": 72,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "P: principal   R: % per year   T: years",
+           "x": 640,
+           "y": 410,
+           "s": 42,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Example. Save 20 000 shillings at 8 percent per year for 3 years. Interest is 20 000 times 8 times 3 over 100, which is 4 800. The amount after 3 years is the principal plus interest: 24 800 shillings.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Simple interest example",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            610,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "I = \\f{20 000 × 8 × 3|100} = 4 800",
+           "x": 130,
+           "y": 240,
+           "s": 50,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "amount = 20 000 + 4 800",
+           "x": 130,
+           "y": 340,
+           "s": 50,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "= sh 24 800",
+           "x": 130,
+           "y": 440,
+           "s": 50,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Compound interest is calculated on the amount at the start of each year, so interest earns interest. Save 10 000 at 10 percent for 2 years. Year one interest is 1 000, making 11 000. Year two interest is 10 percent of 11 000, which is 1 100.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Compound interest",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            466,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            190,
+            200
+           ],
+           "b": [
+            980,
+            200
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            190,
+            262
+           ],
+           "b": [
+            980,
+            262
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            190,
+            324
+           ],
+           "b": [
+            980,
+            324
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            190,
+            386
+           ],
+           "b": [
+            980,
+            386
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            190,
+            200
+           ],
+           "b": [
+            190,
+            386
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            320,
+            200
+           ],
+           "b": [
+            320,
+            386
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            540,
+            200
+           ],
+           "b": [
+            540,
+            386
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            760,
+            200
+           ],
+           "b": [
+            760,
+            386
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            980,
+            200
+           ],
+           "b": [
+            980,
+            386
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "w",
+           "t": "year",
+           "x": 255.0,
+           "y": 242.16,
+           "s": 40,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "start",
+           "x": 430.0,
+           "y": 242.16,
+           "s": 40,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "interest",
+           "x": 650.0,
+           "y": 242.16,
+           "s": 40,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "end",
+           "x": 870.0,
+           "y": 242.16,
+           "s": 40,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "1",
+           "x": 255.0,
+           "y": 304.16,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "10 000",
+           "x": 430.0,
+           "y": 304.16,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "1 000",
+           "x": 650.0,
+           "y": 304.16,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "11 000",
+           "x": 870.0,
+           "y": 304.16,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "2",
+           "x": 255.0,
+           "y": 366.16,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "11 000",
+           "x": 430.0,
+           "y": 366.16,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "1 100",
+           "x": 650.0,
+           "y": 366.16,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "12 100",
+           "x": 870.0,
+           "y": 366.16,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "So after 2 years the amount is 12 100 and the compound interest is 2 100. Simple interest would have been only 2 000. The shortcut formula is A equals P times 1 plus R over 100, all to the power n.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "The formula",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            322,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "A = P (1 + \\f{R|100})ⁿ",
+           "x": 640,
+           "y": 250,
+           "s": 70,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "A = 10 000 × (1.1)² = 12 100",
+           "x": 640,
+           "y": 380,
+           "s": 44,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "compound interest = 2 100",
+           "x": 640,
+           "y": 460,
+           "s": 44,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Simple and compound interest",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p>Interest is the money paid for borrowing or saving money. Simple interest is calculated on the original amount only: I equals P times R times T over 100, where P is the principal, R is the rate in percent per year, and T is the time in years.</p>"
+        },
+        {
+         "t": "<p><b>Example.</b> Save 20 000 shillings at 8 percent per year for 3 years.</p>"
+        },
+        {
+         "t": "<p>Interest is 20 000 times 8 times 3 over 100, which is 4 800. The amount after 3 years is the principal plus interest: 24 800 shillings.</p>"
+        },
+        {
+         "t": "<p>Compound interest is calculated on the amount at the start of each year, so interest earns interest. Save 10 000 at 10 percent for 2 years.</p>"
+        },
+        {
+         "t": "<p>Year one interest is 1 000, making 11 000. Year two interest is 10 percent of 11 000, which is 1 100.</p>"
+        },
+        {
+         "t": "<p>So after 2 years the amount is 12 100 and the compound interest is 2 100. Simple interest would have been only 2 000.</p>"
+        },
+        {
+         "t": "<p>The shortcut formula is A equals P times 1 plus R over 100, all to the power n.</p>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Interest",
+       "problems": [
+        {
+         "q": "Find the simple interest on sh 20 000 at 8% per year for 3 years.",
+         "a": [
+          "4800"
+         ],
+         "hint": "PRT ÷ 100.",
+         "work": [
+          "4 800"
+         ],
+         "unit": "sh"
+        },
+        {
+         "q": "Find the amount after 3 years in that case.",
+         "a": [
+          "24800"
+         ],
+         "hint": "20 000 + 4 800.",
+         "work": [
+          "24 800"
+         ],
+         "unit": "sh"
+        },
+        {
+         "q": "Sh 10 000 earns compound interest at 10% for 2 years. Find the amount.",
+         "a": [
+          "12100"
+         ],
+         "hint": "10 000 × 1.1 × 1.1.",
+         "work": [
+          "12 100"
+         ],
+         "unit": "sh"
+        },
+        {
+         "q": "Find the compound interest in that case.",
+         "a": [
+          "2100"
+         ],
+         "hint": "12 100 − 10 000.",
+         "work": [
+          "2 100"
+         ],
+         "unit": "sh"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Calculate simple and compound interest",
+       "outcome": "Calculate simple and compound interest",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we calculate simple and compound interest?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "box",
+           "p": "Simple interest: <b>I = PRT ÷ 100</b>. Compound: <b>A = P(1 + R/100)ⁿ</b>.",
+           "h": "Remember"
+          },
+          {
+           "k": "table",
+           "cols": [
+            "Year",
+            "Start",
+            "Interest (10%)",
+            "End"
+           ],
+           "rows": [
+            [
+             "1",
+             "10 000",
+             "1 000",
+             "11 000"
+            ],
+            [
+             "2",
+             "11 000",
+             "1 100",
+             "12 100"
+            ]
+           ]
+          },
+          {
+           "k": "p",
+           "p": "Compound interest earns <b>interest on interest</b>, so it is more than simple interest (2 100 against 2 000)."
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "Find the compound interest on sh 50 000 at 10% for 2 years. (3 marks)",
+         "a": "A = 50 000 × 1.21 = 60 500; interest sh 10 500."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t7q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 4 questions that follow.",
+     "questions": [
+      {
+       "topic": "Calculate simple and compound interest",
+       "q": "Simple interest is:",
+       "options": [
+        {
+         "text": "PRT ÷ 100",
+         "correct": true
+        },
+        {
+         "text": "P + R + T",
+         "correct": false
+        },
+        {
+         "text": "P(1 + R)ⁿ",
+         "correct": false
+        },
+        {
+         "text": "PR ÷ T",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Calculate simple and compound interest",
+       "q": "Simple interest on sh 20 000 at 8% for 3 years:",
+       "options": [
+        {
+         "text": "sh 4 800",
+         "correct": true
+        },
+        {
+         "text": "sh 480",
+         "correct": false
+        },
+        {
+         "text": "sh 1 600",
+         "correct": false
+        },
+        {
+         "text": "sh 24 800",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Calculate simple and compound interest",
+       "q": "Sh 10 000 at 10% compound for 2 years gives:",
+       "options": [
+        {
+         "text": "sh 12 100",
+         "correct": true
+        },
+        {
+         "text": "sh 12 000",
+         "correct": false
+        },
+        {
+         "text": "sh 11 000",
+         "correct": false
+        },
+        {
+         "text": "sh 10 200",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Calculate simple and compound interest",
+       "type": "tf",
+       "q": "Compound interest is calculated on the interest added earlier too.",
+       "answer": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t8",
+   "title": "Work out appreciation, depreciation and hire purchase",
+   "outcome": "+",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Appreciation, depreciation, hire purchase",
+       "beats": [
+        {
+         "say": "Appreciation is an increase in value, such as land. Depreciation is a decrease in value, such as a car or a phone. Each year the value changes by a percentage of the value at the start of that year, like compound interest.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Value changes",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            370,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "appreciation: value goes up",
+           "x": 640,
+           "y": 250,
+           "s": 52,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "depreciation: value goes down",
+           "x": 640,
+           "y": 350,
+           "s": 52,
+           "c": "red",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "A = P (1 ± \\f{R|100})ⁿ",
+           "x": 640,
+           "y": 460,
+           "s": 54,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Example. A car costs 800 000 shillings and depreciates by 20 percent a year. After one year its value is 80 percent of 800 000, which is 640 000. After 2 years it is 80 percent of 640 000, which is 512 000 shillings.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Depreciation",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            346,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "year 1: 800 000 × 0.8 = 640 000",
+           "x": 130,
+           "y": 240,
+           "s": 48,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "year 2: 640 000 × 0.8 = 512 000",
+           "x": 130,
+           "y": 340,
+           "s": 48,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "A = 800 000 × (0.8)²",
+           "x": 130,
+           "y": 440,
+           "s": 48,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Hire purchase means buying by instalments. The buyer pays a deposit, then equal instalments. The total cost is the deposit plus all the instalments. The extra money paid over the cash price is the interest, called the carrying charge.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Hire purchase",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            370,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "total = deposit + (instalment × number)",
+           "x": 640,
+           "y": 250,
+           "s": 50,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "interest = total − cash price",
+           "x": 640,
+           "y": 380,
+           "s": 50,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Example. A sewing machine has a cash price of 7 500 shillings. Achieng pays a deposit of 2 250 and 15 instalments of 550. Instalments total 8 250, so she pays 10 500 altogether. The interest is 10 500 minus 7 500, which is 3 000 shillings.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Hire purchase example",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "15 × 550 = 8 250",
+           "x": 130,
+           "y": 240,
+           "s": 48,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "total = 2 250 + 8 250 = 10 500",
+           "x": 130,
+           "y": 340,
+           "s": 48,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "interest = 10 500 − 7 500 = 3 000",
+           "x": 130,
+           "y": 440,
+           "s": 48,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Appreciation, depreciation, hire purchase",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p>Appreciation is an increase in value, such as land. Depreciation is a decrease in value, such as a car or a phone.</p>"
+        },
+        {
+         "t": "<p>Each year the value changes by a percentage of the value at the start of that year, like compound interest.</p>"
+        },
+        {
+         "t": "<p><b>Example.</b> A car costs 800 000 shillings and depreciates by 20 percent a year.</p>"
+        },
+        {
+         "t": "<p>After one year its value is 80 percent of 800 000, which is 640 000. After 2 years it is 80 percent of 640 000, which is 512 000 shillings.</p>"
+        },
+        {
+         "t": "<p>Hire purchase means buying by instalments. The buyer pays a deposit, then equal instalments.</p>"
+        },
+        {
+         "t": "<p>The total cost is the deposit plus all the instalments. The extra money paid over the cash price is the interest, called the carrying charge.</p>"
+        },
+        {
+         "t": "<p><b>Example.</b> A sewing machine has a cash price of 7 500 shillings.</p>"
+        },
+        {
+         "t": "<p>Achieng pays a deposit of 2 250 and 15 instalments of 550. Instalments total 8 250, so she pays 10 500 altogether.</p>"
+        },
+        {
+         "t": "<p>The interest is 10 500 minus 7 500, which is 3 000 shillings.</p>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Depreciation and hire purchase",
+       "problems": [
+        {
+         "q": "A car worth sh 800 000 depreciates by 20% in one year. Find its value after one year.",
+         "a": [
+          "640000"
+         ],
+         "hint": "80% of 800 000.",
+         "work": [
+          "640 000"
+         ],
+         "unit": "sh"
+        },
+        {
+         "q": "Find its value after two years.",
+         "a": [
+          "512000"
+         ],
+         "hint": "80% of 640 000.",
+         "work": [
+          "512 000"
+         ],
+         "unit": "sh"
+        },
+        {
+         "q": "A machine: deposit sh 2 250 and 15 instalments of sh 550. Find the total paid.",
+         "a": [
+          "10500"
+         ],
+         "hint": "2 250 + 15 × 550.",
+         "work": [
+          "10 500"
+         ],
+         "unit": "sh"
+        },
+        {
+         "q": "The cash price is sh 7 500. Find the interest charged.",
+         "a": [
+          "3000"
+         ],
+         "hint": "10 500 − 7 500.",
+         "work": [
+          "3 000"
+         ],
+         "unit": "sh"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Work out appreciation, depreciation and hire purchase",
+       "outcome": "Work out appreciation, depreciation and hire purchase",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we work out appreciation, depreciation and hire purchase?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "<b>Appreciation</b> raises value, <b>depreciation</b> lowers it: A = P(1 ± R/100)ⁿ.",
+            "<b>Hire purchase</b> total = deposit + instalments; interest = total − cash price."
+           ]
+          },
+          {
+           "k": "table",
+           "cols": [
+            "Example",
+            "Working",
+            "Answer"
+           ],
+           "rows": [
+            [
+             "Car, 20% off per year, 2 years",
+             "800 000 × 0.8²",
+             "sh 512 000"
+            ],
+            [
+             "Hire purchase total",
+             "2 250 + 15 × 550",
+             "sh 10 500"
+            ],
+            [
+             "Interest charged",
+             "10 500 − 7 500",
+             "sh 3 000"
+            ]
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "A phone costs sh 20 000 cash. On hire purchase the deposit is sh 5 000 and there are 10 instalments of sh 2 000. Find the interest charged. (3 marks)",
+         "a": "5 000 + 20 000 = 25 000; interest sh 5 000."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t8q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 4 questions that follow.",
+     "questions": [
+      {
+       "topic": "Work out appreciation, depreciation and hire purchase",
+       "q": "Depreciation means value:",
+       "options": [
+        {
+         "text": "Decreases",
+         "correct": true
+        },
+        {
+         "text": "Increases",
+         "correct": false
+        },
+        {
+         "text": "Stays",
+         "correct": false
+        },
+        {
+         "text": "Doubles",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Work out appreciation, depreciation and hire purchase",
+       "q": "A car of 800 000 loses 20% in a year. Its new value is:",
+       "options": [
+        {
+         "text": "sh 640 000",
+         "correct": true
+        },
+        {
+         "text": "sh 160 000",
+         "correct": false
+        },
+        {
+         "text": "sh 780 000",
+         "correct": false
+        },
+        {
+         "text": "sh 600 000",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Work out appreciation, depreciation and hire purchase",
+       "q": "Hire purchase total =",
+       "options": [
+        {
+         "text": "Deposit + instalments",
+         "correct": true
+        },
+        {
+         "text": "Cash price only",
+         "correct": false
+        },
+        {
+         "text": "Deposit − instalments",
+         "correct": false
+        },
+        {
+         "text": "Interest only",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Work out appreciation, depreciation and hire purchase",
+       "type": "tf",
+       "q": "Interest on hire purchase is the total paid minus the cash price.",
+       "answer": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t9",
    "title": "Appreciate use of money in day to day activities",
    "outcome": "f",
    "items": [
@@ -3107,7 +4794,7 @@
      ]
     },
     {
-     "id": "t6q",
+     "id": "t9q",
      "type": "quiz",
      "title": "Quick questions",
      "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
@@ -3505,6 +5192,204 @@
     ]
    },
    {
+    "topic": "Calculate profit, loss, discount and commission",
+    "q": "Profit is:",
+    "options": [
+     {
+      "text": "Selling price − buying price",
+      "correct": true
+     },
+     {
+      "text": "Buying price − selling price",
+      "correct": false
+     },
+     {
+      "text": "Selling price + buying price",
+      "correct": false
+     },
+     {
+      "text": "Discount",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Calculate profit, loss, discount and commission",
+    "q": "Bought at 800 and sold at 1 000. The percentage profit is:",
+    "options": [
+     {
+      "text": "25%",
+      "correct": true
+     },
+     {
+      "text": "20%",
+      "correct": false
+     },
+     {
+      "text": "200%",
+      "correct": false
+     },
+     {
+      "text": "80%",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Calculate profit, loss, discount and commission",
+    "q": "15% discount on sh 4 000 is:",
+    "options": [
+     {
+      "text": "sh 600",
+      "correct": true
+     },
+     {
+      "text": "sh 150",
+      "correct": false
+     },
+     {
+      "text": "sh 3 400",
+      "correct": false
+     },
+     {
+      "text": "sh 60",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Calculate simple and compound interest",
+    "q": "Simple interest is:",
+    "options": [
+     {
+      "text": "PRT ÷ 100",
+      "correct": true
+     },
+     {
+      "text": "P + R + T",
+      "correct": false
+     },
+     {
+      "text": "P(1 + R)ⁿ",
+      "correct": false
+     },
+     {
+      "text": "PR ÷ T",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Calculate simple and compound interest",
+    "q": "Simple interest on sh 20 000 at 8% for 3 years:",
+    "options": [
+     {
+      "text": "sh 4 800",
+      "correct": true
+     },
+     {
+      "text": "sh 480",
+      "correct": false
+     },
+     {
+      "text": "sh 1 600",
+      "correct": false
+     },
+     {
+      "text": "sh 24 800",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Calculate simple and compound interest",
+    "q": "Sh 10 000 at 10% compound for 2 years gives:",
+    "options": [
+     {
+      "text": "sh 12 100",
+      "correct": true
+     },
+     {
+      "text": "sh 12 000",
+      "correct": false
+     },
+     {
+      "text": "sh 11 000",
+      "correct": false
+     },
+     {
+      "text": "sh 10 200",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Work out appreciation, depreciation and hire purchase",
+    "q": "Depreciation means value:",
+    "options": [
+     {
+      "text": "Decreases",
+      "correct": true
+     },
+     {
+      "text": "Increases",
+      "correct": false
+     },
+     {
+      "text": "Stays",
+      "correct": false
+     },
+     {
+      "text": "Doubles",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Work out appreciation, depreciation and hire purchase",
+    "q": "A car of 800 000 loses 20% in a year. Its new value is:",
+    "options": [
+     {
+      "text": "sh 640 000",
+      "correct": true
+     },
+     {
+      "text": "sh 160 000",
+      "correct": false
+     },
+     {
+      "text": "sh 780 000",
+      "correct": false
+     },
+     {
+      "text": "sh 600 000",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Work out appreciation, depreciation and hire purchase",
+    "q": "Hire purchase total =",
+    "options": [
+     {
+      "text": "Deposit + instalments",
+      "correct": true
+     },
+     {
+      "text": "Cash price only",
+      "correct": false
+     },
+     {
+      "text": "Deposit − instalments",
+      "correct": false
+     },
+     {
+      "text": "Interest only",
+      "correct": false
+     }
+    ]
+   },
+   {
     "topic": "Appreciate use of money in day to day activities",
     "q": "Taxes such as VAT help to pay for:",
     "options": [
@@ -3527,5 +5412,34 @@
     ]
    }
   ]
- }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "title": "Currency, duties and tax",
+   "topics": [
+    "t1",
+    "t2",
+    "t3",
+    "t4",
+    "t5"
+   ]
+  },
+  {
+   "id": "g2",
+   "title": "Profit, interest and credit",
+   "topics": [
+    "t6",
+    "t7",
+    "t8"
+   ]
+  },
+  {
+   "id": "g3",
+   "title": "Using money",
+   "topics": [
+    "t9"
+   ]
+  }
+ ]
 }

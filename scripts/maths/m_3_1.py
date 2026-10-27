@@ -108,4 +108,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('A flat pattern that folds into a solid', 'net'), ('The total area of all the faces of a solid', 'surface area'), ('The part of a circle between two radii', 'sector'), ('A perfectly round solid', 'sphere')])
+    import x_3_1
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, [x_3_1])
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('A flat pattern that folds into a solid', 'net'), ('The total area of all the faces of a solid', 'surface area'), ('The part of a circle between two radii', 'sector'), ('A perfectly round solid', 'sphere')], groups=[('Polygons, prisms and pyramids', 3), ('Sectors, cones and spheres', 3), ('Irregular shapes and uses of area', 2)])

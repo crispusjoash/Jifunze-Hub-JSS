@@ -60,4 +60,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('A value close to the exact value', 'approximation'), ('The difference between estimate and actual value', 'error'), ('A sensible guess of a quantity', 'estimate'), ('Error as a percentage of the actual value', 'percentage error')])
+    import x_3_6
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, [x_3_6])
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('A value close to the exact value', 'approximation'), ('The difference between estimate and actual value', 'error'), ('A sensible guess of a quantity', 'estimate'), ('Error as a percentage of the actual value', 'percentage error')], groups=None)

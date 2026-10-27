@@ -85,4 +85,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('A statement that two quantities are not equal', 'inequality'), ('The part of a graph that satisfies an inequality', 'region'), ('The line that separates the region from the rest', 'boundary'), ('The symbol for greater than or equal to', 'at least')])
+    import x_2_3
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, [x_2_3])
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('A statement that two quantities are not equal', 'inequality'), ('The part of a graph that satisfies an inequality', 'region'), ('The line that separates the region from the rest', 'boundary'), ('The symbol for greater than or equal to', 'at least')], groups=None)

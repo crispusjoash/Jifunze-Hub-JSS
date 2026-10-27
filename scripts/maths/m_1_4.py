@@ -98,4 +98,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('A comparison of two quantities written with a colon', 'ratio'), ('When one quantity increases the other decreases in the opposite ratio', 'inverse'), ('The part of a job done in one unit of time', 'rate'), ('A proportion that depends on two or more quantities', 'compound')])
+    import x_1_4
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, [x_1_4])
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('A comparison of two quantities written with a colon', 'ratio'), ('When one quantity increases the other decreases in the opposite ratio', 'inverse'), ('The part of a job done in one unit of time', 'rate'), ('A proportion that depends on two or more quantities', 'compound')], groups=None)

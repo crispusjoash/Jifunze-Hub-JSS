@@ -3760,6 +3760,559 @@
   },
   {
    "id": "t7",
+   "title": "Find the area of an irregular shape",
+   "outcome": "+",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Area of irregular shapes",
+       "beats": [
+        {
+         "say": "An irregular shape has no formula. We can count squares: count the whole squares inside, and count squares that are more than half covered as whole. Smaller squares give a better estimate, but it takes longer.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Counting squares",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            442,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "count whole squares inside",
+           "x": 130,
+           "y": 215,
+           "s": 48,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "more than half → count as 1",
+           "x": 130,
+           "y": 297,
+           "s": 48,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "less than half → ignore",
+           "x": 130,
+           "y": 379,
+           "s": 48,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "add up and multiply by area of 1 square",
+           "x": 130,
+           "y": 461,
+           "s": 48,
+           "c": "orange"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "A better way is the trapezium rule. Draw a base line and divide it into strips of equal width, here 2 metres. Measure the heights, called ordinates, at each division: 0, 3, 5, 6, 4 and 0 metres.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Strips and ordinates",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            538,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            180,
+            430
+           ],
+           "b": [
+            330,
+            310
+           ],
+           "c": "blue",
+           "width": 6
+          },
+          {
+           "o": "ln",
+           "a": [
+            330,
+            310
+           ],
+           "b": [
+            480,
+            230
+           ],
+           "c": "blue",
+           "width": 6
+          },
+          {
+           "o": "ln",
+           "a": [
+            480,
+            230
+           ],
+           "b": [
+            630,
+            190
+           ],
+           "c": "blue",
+           "width": 6
+          },
+          {
+           "o": "ln",
+           "a": [
+            630,
+            190
+           ],
+           "b": [
+            780,
+            270
+           ],
+           "c": "blue",
+           "width": 6
+          },
+          {
+           "o": "ln",
+           "a": [
+            780,
+            270
+           ],
+           "b": [
+            930,
+            430
+           ],
+           "c": "blue",
+           "width": 6
+          },
+          {
+           "o": "ln",
+           "a": [
+            180,
+            430
+           ],
+           "b": [
+            930,
+            430
+           ],
+           "c": "white",
+           "width": 5
+          },
+          {
+           "o": "ln",
+           "a": [
+            330,
+            430
+           ],
+           "b": [
+            330,
+            310
+           ],
+           "c": "orange"
+          },
+          {
+           "o": "ln",
+           "a": [
+            480,
+            430
+           ],
+           "b": [
+            480,
+            230
+           ],
+           "c": "orange"
+          },
+          {
+           "o": "ln",
+           "a": [
+            630,
+            430
+           ],
+           "b": [
+            630,
+            190
+           ],
+           "c": "orange"
+          },
+          {
+           "o": "ln",
+           "a": [
+            780,
+            430
+           ],
+           "b": [
+            780,
+            270
+           ],
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "0",
+           "x": 160,
+           "y": 455,
+           "s": 34,
+           "c": "grey"
+          },
+          {
+           "o": "w",
+           "t": "3",
+           "x": 330,
+           "y": 455,
+           "s": 34,
+           "c": "grey"
+          },
+          {
+           "o": "w",
+           "t": "5",
+           "x": 480,
+           "y": 455,
+           "s": 34,
+           "c": "grey"
+          },
+          {
+           "o": "w",
+           "t": "6",
+           "x": 630,
+           "y": 455,
+           "s": 34,
+           "c": "grey"
+          },
+          {
+           "o": "w",
+           "t": "4",
+           "x": 780,
+           "y": 455,
+           "s": 34,
+           "c": "grey"
+          },
+          {
+           "o": "w",
+           "t": "width of strip = 2 m",
+           "x": 1000,
+           "y": 280,
+           "s": 40,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Each strip is almost a trapezium. The area is half the strip width, times the first plus the last ordinate, plus twice the sum of the middle ordinates. Here: half of 2 is 1, times 0 plus 0 plus 2 times 3 plus 5 plus 6 plus 4, which is 36.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "The trapezium rule",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            490,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "A = \\f{w|2} [ first + last + 2 (sum of the others) ]",
+           "x": 640,
+           "y": 230,
+           "s": 52,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "= 1 × [0 + 0 + 2(3 + 5 + 6 + 4)]",
+           "x": 640,
+           "y": 350,
+           "s": 46,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "= 1 × 36 = 36 m²",
+           "x": 640,
+           "y": 440,
+           "s": 46,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Area of irregular shapes",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p>An irregular shape has no formula. We can count squares: count the whole squares inside, and count squares that are more than half covered as whole.</p>"
+        },
+        {
+         "t": "<p>Smaller squares give a better estimate, but it takes longer.</p>"
+        },
+        {
+         "t": "<p>A better way is the trapezium rule. Draw a base line and divide it into strips of equal width, here 2 metres.</p>"
+        },
+        {
+         "t": "<p>Measure the heights, called ordinates, at each division: 0, 3, 5, 6, 4 and 0 metres.</p>"
+        },
+        {
+         "t": "<p>Each strip is almost a trapezium. The area is half the strip width, times the first plus the last ordinate, plus twice the sum of the middle ordinates.</p>"
+        },
+        {
+         "t": "<p>Here: half of 2 is 1, times 0 plus 0 plus 2 times 3 plus 5 plus 6 plus 4, which is 36.</p>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Area of irregular shapes",
+       "problems": [
+        {
+         "q": "Ordinates 0, 3, 5, 6, 4, 0 with strip width 2 m. Find the sum of the middle ordinates (3 + 5 + 6 + 4).",
+         "a": [
+          "18"
+         ],
+         "hint": "Add.",
+         "work": [
+          "18"
+         ]
+        },
+        {
+         "q": "Using A = (w/2)[first + last + 2(sum of the others)], find the area (m²).",
+         "a": [
+          "36"
+         ],
+         "hint": "1 × (0 + 0 + 36).",
+         "work": [
+          "36"
+         ],
+         "unit": "m²"
+        },
+        {
+         "q": "Ordinates 2, 4, 6, 4, 2 with strip width 1 m. Find the area (m²).",
+         "a": [
+          "16"
+         ],
+         "hint": "Middle ordinates 4 + 6 + 4 = 14; ½ [2 + 2 + 2 × 14].",
+         "work": [
+          "½ × (4 + 28) = 16"
+         ],
+         "unit": "m²"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Find the area of an irregular shape",
+       "outcome": "Find the area of an irregular shape",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we find the area of an irregular shape?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "<b>Counting squares</b>: whole squares plus squares more than half covered.",
+            "<b>Trapezium rule</b>: divide into strips of equal width w and measure the ordinates."
+           ]
+          },
+          {
+           "k": "box",
+           "p": "A = (w ÷ 2) × [first + last + 2 × (sum of the other ordinates)]",
+           "h": "Remember"
+          },
+          {
+           "k": "table",
+           "cols": [
+            "Ordinates (w = 2 m)",
+            "Area"
+           ],
+           "rows": [
+            [
+             "0, 3, 5, 6, 4, 0",
+             "1 × [0 + 0 + 2(18)] = 36 m²"
+            ]
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "Ordinates 2, 4, 6, 4, 2 with strip width 1 m. Use the trapezium rule to find the area. (3 marks)",
+         "a": "½ [2 + 2 + 2(14)] = 16 m²."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t7q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 4 questions that follow.",
+     "questions": [
+      {
+       "topic": "Find the area of an irregular shape",
+       "q": "When counting squares, a square more than half covered is counted as:",
+       "options": [
+        {
+         "text": "1",
+         "correct": true
+        },
+        {
+         "text": "0",
+         "correct": false
+        },
+        {
+         "text": "½",
+         "correct": false
+        },
+        {
+         "text": "2",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Find the area of an irregular shape",
+       "q": "The trapezium rule uses:",
+       "options": [
+        {
+         "text": "Equal strips and ordinates",
+         "correct": true
+        },
+        {
+         "text": "Only the perimeter",
+         "correct": false
+        },
+        {
+         "text": "Circles",
+         "correct": false
+        },
+        {
+         "text": "The radius",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Find the area of an irregular shape",
+       "q": "Ordinates 0, 3, 5, 6, 4, 0 with strip width 2 m give an area of:",
+       "options": [
+        {
+         "text": "36 m²",
+         "correct": true
+        },
+        {
+         "text": "18 m²",
+         "correct": false
+        },
+        {
+         "text": "72 m²",
+         "correct": false
+        },
+        {
+         "text": "12 m²",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Find the area of an irregular shape",
+       "type": "tf",
+       "q": "Smaller strips give a more accurate area.",
+       "answer": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t8",
    "title": "Recognise the use of area in real life situations",
    "outcome": "g",
    "items": [
@@ -4038,7 +4591,7 @@
      ]
     },
     {
-     "id": "t7q",
+     "id": "t8q",
      "type": "quiz",
      "title": "Quick questions",
      "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
@@ -4518,6 +5071,72 @@
     ]
    },
    {
+    "topic": "Find the area of an irregular shape",
+    "q": "When counting squares, a square more than half covered is counted as:",
+    "options": [
+     {
+      "text": "1",
+      "correct": true
+     },
+     {
+      "text": "0",
+      "correct": false
+     },
+     {
+      "text": "½",
+      "correct": false
+     },
+     {
+      "text": "2",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Find the area of an irregular shape",
+    "q": "The trapezium rule uses:",
+    "options": [
+     {
+      "text": "Equal strips and ordinates",
+      "correct": true
+     },
+     {
+      "text": "Only the perimeter",
+      "correct": false
+     },
+     {
+      "text": "Circles",
+      "correct": false
+     },
+     {
+      "text": "The radius",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Find the area of an irregular shape",
+    "q": "Ordinates 0, 3, 5, 6, 4, 0 with strip width 2 m give an area of:",
+    "options": [
+     {
+      "text": "36 m²",
+      "correct": true
+     },
+     {
+      "text": "18 m²",
+      "correct": false
+     },
+     {
+      "text": "72 m²",
+      "correct": false
+     },
+     {
+      "text": "12 m²",
+      "correct": false
+     }
+    ]
+   },
+   {
     "topic": "Recognise the use of area in real life situations",
     "q": "A conical tent has r = 3.5 m and l = 6 m. Canvas needed (π = 22/7):",
     "options": [
@@ -4562,5 +5181,33 @@
     ]
    }
   ]
- }
+ },
+ "groups": [
+  {
+   "id": "g1",
+   "title": "Polygons, prisms and pyramids",
+   "topics": [
+    "t1",
+    "t2",
+    "t3"
+   ]
+  },
+  {
+   "id": "g2",
+   "title": "Sectors, cones and spheres",
+   "topics": [
+    "t4",
+    "t5",
+    "t6"
+   ]
+  },
+  {
+   "id": "g3",
+   "title": "Irregular shapes and uses of area",
+   "topics": [
+    "t7",
+    "t8"
+   ]
+  }
+ ]
 }

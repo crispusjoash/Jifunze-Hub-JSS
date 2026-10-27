@@ -75,4 +75,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('The money used in a country', 'currency'), ('A tax added to the price of goods', 'VAT'), ('A tax on goods brought into a country', 'import duty'), ('The value of one currency in another', 'exchange rate')])
+    import x_3_5
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, [x_3_5])
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('The money used in a country', 'currency'), ('A tax added to the price of goods', 'VAT'), ('A tax on goods brought into a country', 'import duty'), ('The value of one currency in another', 'exchange rate')], groups=[('Currency, duties and tax', 5), ('Profit, interest and credit', 3), ('Using money', 1)])

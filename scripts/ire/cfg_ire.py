@@ -1,0 +1,5 @@
+DIR = 'islamic-religious-education'; AREA = 'Islamic Religious Education'; SOURCE = 'KICD IRE Grade 9 curriculum design. Outcomes are paraphrased.'
+MAP = [('1', "Qur'an", [('1.1', "Ulum al-Qur'an", 5), ('1.2', 'Selected Chapter: Surah Al-Hujurat (Q 49)', 5)]), ('2', 'Hadith', [('2.1', 'Ulum al-Hadith', 5), ('2.2', 'Selected Hadith', 5)]), ('3', 'Pillars of Iman', [('3.1', 'Belief in the Last Day', 5), ('3.2', 'Belief in Qadar', 4)]),
+       ('4', 'Devotional Acts', [('4.1', 'Shariah (Islamic Law)', 5), ('4.2', 'Tawbah (Repentance)', 5)]), ('5', 'Akhlaq (Moral Values)', [('5.1', 'Virtues in Islam', 5), ('5.2', 'Significance of Islamic Morality', 2), ('5.3', 'Prohibitions in Islam: Zina', 6)]),
+       ('6', 'Muamalat (Social Relations)', [('6.1', 'Domestic Violence', 6), ('6.2', 'Iddah', 5), ('6.3', 'Child Custody', 4), ('6.4', 'Polygamy in Islam', 6), ('6.5', 'Trade and Finance in Islam', 6), ('6.6', 'Contemporary Issues: Jihad, Terrorism and Extremism', 6)]),
+       ('7', 'Islamic Heritage and Civilisation', [('7.1', 'Islam in Kenya', 5), ('7.2', 'Unity of Muslims', 4), ('7.3', 'Muslim Institutions', 5)])]

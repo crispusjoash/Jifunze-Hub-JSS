@@ -106,11 +106,16 @@
     return { lines, n }; };
   const drawSay = (g, lay, p) => { let left = Math.ceil(lay.n * p); g.textBaseline = 'alphabetic'; g.textAlign = 'left'; g.font = `bold ${TS}px ${FONT}`; lay.lines.forEach((ln, i) => { ln.forEach((t) => { if (left <= 0 || /^\s+$/.test(t.w)) return; const part = t.w.slice(0, left); g.fillStyle = t.bold ? C.yellow : '#dfe8e4'; g.fillText(part, TX + t.x, TY0 + i * TLH); left -= t.w.length; }); }); };
 
-  // chalk on a blackboard: filtered noise, switched on while anything is being written and varied a little so it scratches like chalk.
-  // It follows the app's sound button (sfx.muted). The audio context starts on the first lesson, after the learner has clicked.
-  const Chalk = (() => { let ac = null, gain = null, filt = null, state = 0; const init = () => { if (ac) return true; try { ac = new (window.AudioContext || window.webkitAudioContext)(); const len = ac.sampleRate * 2, buf = ac.createBuffer(1, len, ac.sampleRate), d = buf.getChannelData(0); let prev = 0; for (let i = 0; i < len; i++) { const w = Math.random() * 2 - 1; prev = prev * 0.35 + w * 0.65; d[i] = prev; }
-      const src = ac.createBufferSource(); src.buffer = buf; src.loop = true; filt = ac.createBiquadFilter(); filt.type = 'bandpass'; filt.frequency.value = 2800; filt.Q.value = 0.8; gain = ac.createGain(); gain.gain.value = 0; src.connect(filt); filt.connect(gain); gain.connect(ac.destination); src.start(); return true; } catch (_) { ac = null; return false; } };
-    return { set(on) { if (!on && !ac) return; if (!init()) return; try { if (ac.state === 'suspended') ac.resume(); const now = ac.currentTime; if (on) { gain.gain.setTargetAtTime(0.05 + Math.random() * 0.07, now, 0.02); filt.frequency.setTargetAtTime(1800 + Math.random() * 2600, now, 0.04); } else gain.gain.setTargetAtTime(0, now, 0.05); state = on ? 1 : 0; } catch (_) {} }, get on() { return state; } }; })();
+  // Writing sound: a soft, clean "tick" (a short rounded pop, no noise) at a steady pace while the pen is moving, and silence when it stops.
+  // It follows the app's sound button (sfx.muted); no audio files are used.
+  const Chalk = (() => { let ac = null, out = null, last = null, lastTick = 0, n = 0;
+    const init = () => { if (ac) return true; try { ac = new (window.AudioContext || window.webkitAudioContext)(); out = ac.createGain(); out.gain.value = 0.9; out.connect(ac.destination); return true; } catch (_) { ac = null; return false; } };
+    const tick = (amp) => { const t0 = ac.currentTime, f = 1250 + Math.random() * 450, o1 = ac.createOscillator(), o2 = ac.createOscillator(), g = ac.createGain();
+      o1.type = 'sine'; o1.frequency.setValueAtTime(f * 1.5, t0); o1.frequency.exponentialRampToValueAtTime(f, t0 + 0.02); o2.type = 'triangle'; o2.frequency.value = f * 2; const g2 = ac.createGain(); g2.gain.value = 0.25;
+      g.gain.setValueAtTime(0.0001, t0); g.gain.linearRampToValueAtTime(amp, t0 + 0.003); g.gain.exponentialRampToValueAtTime(0.0001, t0 + 0.055); o1.connect(g); o2.connect(g2); g2.connect(g); g.connect(out); o1.start(t0); o2.start(t0); o1.stop(t0 + 0.07); o2.stop(t0 + 0.07); };
+    return { pen(pt) { if (!pt) { last = null; return; } if (!init()) return; if (ac.state === 'suspended') ac.resume(); const prev = last; last = pt; if (!prev) return; if (Math.hypot(pt[0] - prev[0], pt[1] - prev[1]) < 0.8) return;   // the pen has not moved
+      const now = ac.currentTime; if (now - lastTick < 0.075) return; lastTick = now; n++; tick(0.05 + (n % 3 === 0 ? 0.015 : 0)); },
+      get on() { return last ? 1 : 0; } }; })();
   // playback speed: 1x is deliberately slow (about half the original pace); the learner can go from half of that up to twice
   const SPEEDS = [0.5, 0.75, 1, 1.25, 1.5, 2], BASE = 0.55;
   kinds.board = (p, v, api) => {
@@ -131,11 +136,10 @@
       if (B.pen && playing && !finished) { g.fillStyle = 'rgba(255,255,255,.9)'; g.beginPath(); g.arc(B.pen[0] + 3, B.pen[1] + 3, 5, 0, 7); g.fill(); g.fillStyle = 'rgba(255,230,102,.35)'; g.beginPath(); g.arc(B.pen[0] + 3, B.pen[1] + 3, 11, 0, 7); g.fill(); }
       nEl.textContent = `${k + 1} / ${N}`; track.style.width = Math.round(((k + clamp(t / D(k))) / N) * 100) + '%'; };
     const done = () => { if (finished) return; finished = true; api.record(true); api.unlock(); sfx.play('cheer'); strip(sc, 'Click on Next to continue, or the replay button to watch again.', true); };
-    const tick = (now) => { if (dead || !sc.isConnected) { Chalk.set(false); return; } const dt = Math.min(0.1, (now - last) / 1000); last = now;
+    const tick = (now) => { if (dead || !sc.isConnected) { Chalk.pen(null); return; } const dt = Math.min(0.1, (now - last) / 1000); last = now;
       try {
         if (playing && !finished) { t += dt * (fast() ? 1 : BASE * SPEEDS[si]); dirty = true; if (t >= D(k)) { if (k < N - 1) { k++; t = 0; } else { t = D(k); done(); } } }
-        if (dirty && (now - lastDraw >= 30 || !playing)) { draw(); dirty = false; lastDraw = now; }
-        Chalk.set(playing && !finished && !fast() && !sfx.muted && (!!B.pen || t < D(k) * 0.85));   // the chalk scratches while the board or the explanation is being written
+        if (dirty && (now - lastDraw >= 30 || !playing)) { const gap = (now - lastDraw) / 1000; draw(); dirty = false; lastDraw = now; Chalk.pen(playing && !finished && !fast() && !sfx.muted ? B.pen : null); }   // a soft tick only while the pen is moving
       } catch (e) { console.error('board', e); }   // one bad frame must never stop the lesson
       requestAnimationFrame(tick); };   // about 30 pictures a second is plenty for chalk and keeps older computers smooth
     const setPlay = (on) => { playing = on; pBtn.textContent = on ? '⏸' : '▶'; dirty = true; };
@@ -149,7 +153,7 @@
     window.__board = { get chalk() { return Chalk.on; }, get dur() { return dur; }, get playing() { return playing; }, get t() { return t; }, get fin() { return finished; }, seek(i, f) { k = i; t = D(i) * f; setPlay(false); dirty = true; draw(); }, speed: (i) => { si = i; showSpeed(); }, steps: N, get k() { return k; }, get done() { return finished; }, run() { const lp = () => { if (finished || dead) return; if (!playing) setPlay(true); setTimeout(lp, 50); }; lp(); } };
     const advance = () => { if (finished && k >= N - 1 && t >= D(k)) return false; if (t < D(k) - 0.01) { t = D(k); dirty = true; return true; } if (k < N - 1) { k++; t = 0; dirty = true; return true; } done(); return false; };
     const back = () => { if (t > 0.4) { t = 0; dirty = true; return true; } if (k > 0) { k--; t = 0; finished = false; dirty = true; return true; } return false; };
-    return { gate: true, advance, back, destroy() { dead = true; Chalk.set(false); } };
+    return { gate: true, advance, back, destroy() { dead = true; Chalk.pen(null); } };
   };
   // the small status helper used by the other kit pages
   const strip = (sc, t, ready) => { let b = sc.querySelector('.fsn-bar'); if (!b) { b = el('div', 'fsn-bar'); sc.append(b); } b.innerHTML = `<span>${t}</span>`; b.classList.toggle('ready', !!ready); };

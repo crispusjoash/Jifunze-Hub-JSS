@@ -89,3 +89,6 @@ def tf(topic, q, answer, right=None, wrong=None):
     return d
 def fill(topic, text, answers):
     return {'topic': topic, 'type': 'fill', 'text': text, 'answers': answers, 'bank': list(answers)}
+
+# NOTE: the explanation (the beat's `say` text) is written on the board in the strip from y = 498 down, up to three lines.
+# Keep every drawing and label above y = 492, or it will overlap the written explanation.

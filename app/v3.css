@@ -704,10 +704,6 @@ svg.ic { width:1em; height:1em; fill:currentColor; vertical-align:-0.14em; displ
 /* ---- board lessons (engine28) */
 @font-face { font-family:Kalam; font-weight:700; src:url(fonts/Kalam-Bold.ttf); }
 .bd2 { position:absolute; inset:0; background:#0f211e; overflow:hidden; } .bd2 canvas { position:absolute; left:0; top:0; width:100%; height:100%; }
-.bd-cap { position:absolute; left:0; right:0; bottom:30px; min-height:62px; padding:10px 150px 8px 26px; box-sizing:border-box; background:linear-gradient(rgba(10,20,18,.0),rgba(10,20,18,.88) 40%); color:#fff; font:600 calc(21px * var(--fs)) / 1.35 "Segoe UI",Arial,sans-serif; display:flex; align-items:flex-end; text-shadow:0 1px 3px #000; }
-.bd-cap b { color:#ffe066; } .bd-cap i { color:#81c784; font-style:normal; }
-.bd-ctl { position:absolute; right:12px; bottom:36px; display:flex; gap:6px; align-items:center; z-index:5; } .bd-n { color:#9fb3ad; font:700 12px "Segoe UI"; margin-right:4px; }
-.bd-b { border:0; border-radius:12px; padding:4px 11px; font:800 12px "Segoe UI"; background:#fff; color:#24113D; cursor:pointer; opacity:.92; } .bd-b.on { background:#ffe066; } .bd-b:hover { opacity:1; }
 
 /* ---- maths: fractions in text, and the Try it page (engine29) */
 .mfr { display:inline-flex; flex-direction:column; align-items:center; vertical-align:middle; margin:0 3px; line-height:1.1; font-size:.9em; } .mfr i { font-style:normal; border-bottom:2px solid currentColor; padding:0 4px 1px; } .mfr b { font-weight:inherit; padding:1px 4px 0; }
@@ -721,3 +717,5 @@ svg.ic { width:1em; height:1em; fill:currentColor; vertical-align:-0.14em; displ
 .sv-intro { display:none; }
 
 .sv-unit:empty { display:none; }
+
+#banner .dock .bd-ctrl { width:230px !important; }

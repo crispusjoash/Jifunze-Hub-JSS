@@ -92,37 +92,43 @@
   const WT = { w: (o) => Math.max(1, String(o.t || '').length / 9), nl: (o) => 4 + (o.hops || []).length * 1.3, ax: (o) => 3 + ((o.pts || []).length + (o.ls || []).length) * 0.9, mat: (o) => 2 + o.rows.length * o.rows[0].length * 0.3, bar: (o) => 3 + o.vals.length * 0.4, pg: () => 1.4, ci: () => 1.2 };
   const weight = (op) => op.w || (WT[op.o] ? WT[op.o](op) : 1);
 
-  // the first n visible characters of some html, with any open tags closed again
-  const sliceHtml = (html, n) => { let out = '', seen = 0; const open = [], re = /(<[^>]+>)|([^<]+)/g; let m; while ((m = re.exec(html))) { if (m[1]) { out += m[1]; const tg = /^<\/?([a-z0-9]+)/i.exec(m[1]); if (tg) { if (m[1][1] === '/') open.pop(); else if (!/\/>$/.test(m[1])) open.push(tg[1]); } } else { const room = n - seen; if (room <= 0) break; out += m[2].slice(0, room); seen += Math.min(room, m[2].length); if (seen >= n) break; } } return out + open.reverse().map((x) => `</${x}>`).join(''); };
+  // the explanation is written on the board too, in the strip at the bottom: words come from the caption text, <b> words in yellow
+  const TX = 56, TY0 = 530, TLH = 33, TS = 28, TW = 1168;
+  const layoutSay = (g, say) => { const toks = []; let bold = false; String(say || '').replace(/<(\/?)(b|i)>|([^<]+)/gi, (m, close, tag, text) => { if (tag) bold = !close; else text.split(/(\s+)/).forEach((w) => { if (w) toks.push({ w, bold }); }); return ''; });
+    g.font = `bold ${TS}px ${FONT}`; const lines = [[]]; let x = 0, n = 0; toks.forEach((t) => { const wd = g.measureText(t.w).width; if (/^\s+$/.test(t.w)) { if (x > 0) { lines[lines.length - 1].push({ ...t, x, wd }); x += wd; } return; } if (x + wd > TW && x > 0) { lines.push([]); x = 0; } lines[lines.length - 1].push({ ...t, x, wd }); x += wd; n += t.w.length; });
+    return { lines, n }; };
+  const drawSay = (g, lay, p) => { let left = Math.ceil(lay.n * p); g.textBaseline = 'alphabetic'; g.textAlign = 'left'; g.font = `bold ${TS}px ${FONT}`; lay.lines.forEach((ln, i) => { ln.forEach((t) => { if (left <= 0 || /^\s+$/.test(t.w)) return; const part = t.w.slice(0, left); g.fillStyle = t.bold ? C.yellow : '#dfe8e4'; g.fillText(part, TX + t.x, TY0 + i * TLH); left -= t.w.length; }); }); };
+
   kinds.board = (p, v, api) => {
     const sc = el('div', 'scene bd2'); v.append(sc); const cv = document.createElement('canvas'); cv.width = W * SCALE; cv.height = H * SCALE; sc.append(cv); const g = cv.getContext('2d'), B = Board(g), beats = p.beats, N = beats.length;
-    const cap = el('div', 'bd-cap'), ctl = el('div', 'bd-ctl'); sc.append(cap, ctl);
-    const speech = 'speechSynthesis' in window && !window.ictlFast; let capHtml = '', voice = speech && store.get('boardVoice', false), playing = true, k = 0, t = 0, finished = false, speaking = false, last = performance.now(), dead = false;
-    const dur = beats.map((b) => b.dur || Math.max(2.6, words(b.say) / 2.5 + 0.9, b.ops.reduce((a, o) => a + weight(o), 0) * 0.5)), fast = () => !!window.ictlFast, D = (i) => (fast() ? 0.05 : dur[i]);
-    ctl.innerHTML = `<span class="bd-n"></span><button class="bd-b bd-play" title="Pause or play (space)">Pause</button><button class="bd-b bd-rep" title="Watch again from the start">Replay</button>${speech ? '<button class="bd-b bd-vo" title="Read the explanation aloud">Voice</button>' : ''}`;
-    const nEl = ctl.querySelector('.bd-n'), pBtn = ctl.querySelector('.bd-play'), vBtn = ctl.querySelector('.bd-vo');
-    const sayNow = () => { if (!voice || !speech) return; try { speechSynthesis.cancel(); const u = new SpeechSynthesisUtterance(plainText(beats[k].say)); u.rate = 0.95; speaking = true; u.onend = u.onerror = () => { speaking = false; }; speechSynthesis.speak(u); } catch (_) { speaking = false; } };
-    const showBeat = () => { nEl.textContent = `${k + 1} / ${N}`; sayNow(); };
-    const draw = () => { g.setTransform(SCALE, 0, 0, SCALE, 0, 0); const grad = g.createLinearGradient(0, 0, 0, H); grad.addColorStop(0, '#16302b'); grad.addColorStop(1, '#0f211e'); g.fillStyle = grad; g.fillRect(0, 0, W, H); g.fillStyle = 'rgba(255,255,255,.025)'; g.fillRect(0, H - 70, W, 70);
-      g.shadowColor = 'rgba(255,255,255,.22)'; g.shadowBlur = 2; B.resetPen(); let from = 0; for (let i = 0; i <= k; i++) if (beats[i].clear) from = i;
-      for (let i = from; i <= k; i++) { const q = i < k ? 1 : clamp(t / Math.max(0.01, D(i) * 0.88)), ops = beats[i].ops || [], ws = ops.map(weight), tot = ws.reduce((a, b) => a + b, 0); let acc = 0; ops.forEach((op, j) => { const pj = clamp((q * tot - acc) / ws[j]); acc += ws[j]; if (pj > 0) B.run(op, pj); }); }
-      g.shadowBlur = 0; if (B.pen && playing && !finished) { g.fillStyle = 'rgba(255,255,255,.9)'; g.beginPath(); g.arc(B.pen[0] + 3, B.pen[1] + 3, 5, 0, 7); g.fill(); g.fillStyle = 'rgba(255,230,102,.35)'; g.beginPath(); g.arc(B.pen[0] + 3, B.pen[1] + 3, 11, 0, 7); g.fill(); }
-      const text = beats[k].say || '', plain = text.replace(/<[^>]+>/g, ''), shown = Math.ceil(plain.length * clamp(t / Math.max(0.01, D(k) * 0.8))); const html = sliceHtml(text, shown); if (html !== capHtml) { capHtml = html; cap.innerHTML = `<span>${html}</span>`; } };
-    const done = () => { if (finished) return; finished = true; api.record(true); api.unlock(); sfx.play('cheer'); strip(sc, 'Click on Next to continue, or Replay to watch again.', true); };
+    const off = document.createElement('canvas'); off.width = cv.width; off.height = cv.height; const og = off.getContext('2d'), OB = Board(og); let cacheK = -1, lay = null, layK = -1;   // finished beats are drawn once into an offscreen board
+    const ctl = el('div', 'vbar2 bd-ctrl', '<button class="vb-play" title="Pause / play (space)">⏸</button><button class="vb-re" title="Watch again from the start">↻</button><div class="vb-track"><i></i></div><span class="vb-note"></span>'); sc.append(ctl);
+    let playing = true, k = 0, t = 0, finished = false, last = performance.now(), dead = false, dirty = true;
+    const dur = beats.map((b) => b.dur || Math.max(2.8, words(b.say) / 2.4 + 1.1, b.ops.reduce((a, o) => a + weight(o), 0) * 0.5)), fast = () => !!window.ictlFast, D = (i) => (fast() ? 0.05 : dur[i]);
+    const nEl = ctl.querySelector('.vb-note'), pBtn = ctl.querySelector('.vb-play'), track = ctl.querySelector('.vb-track i');
+    const paintBg = (c2) => { const grad = c2.createLinearGradient(0, 0, 0, H); grad.addColorStop(0, '#16302b'); grad.addColorStop(1, '#0f211e'); c2.fillStyle = grad; c2.fillRect(0, 0, W, H); c2.fillStyle = 'rgba(0,0,0,.22)'; c2.fillRect(0, 498, W, H - 498); c2.strokeStyle = 'rgba(255,255,255,.18)'; c2.lineWidth = 2; c2.setLineDash([10, 8]); c2.beginPath(); c2.moveTo(40, 498); c2.lineTo(W - 40, 498); c2.stroke(); c2.setLineDash([]); };
+    const runBeat = (b2, board, q) => { const ops = b2.ops || [], ws = ops.map(weight), tot = ws.reduce((a, c) => a + c, 0); let acc = 0; ops.forEach((op, j) => { const pj = clamp((q * tot - acc) / ws[j]); acc += ws[j]; if (pj > 0) board.run(op, pj); }); };
+    const fromOf = (kk) => { let f = 0; for (let i = 0; i <= kk; i++) if (beats[i].clear) f = i; return f; };
+    const rebuild = () => { og.setTransform(SCALE, 0, 0, SCALE, 0, 0); paintBg(og); for (let i = fromOf(k); i < k; i++) runBeat(beats[i], OB, 1); cacheK = k; };
+    const draw = () => { g.setTransform(SCALE, 0, 0, SCALE, 0, 0); if (cacheK !== k) rebuild(); g.drawImage(off, 0, 0, W, H); B.resetPen();
+      const q = clamp(t / Math.max(0.01, D(k) * 0.88)); runBeat(beats[k], B, q);
+      if (layK !== k) { lay = layoutSay(g, beats[k].say); layK = k; } drawSay(g, lay, clamp(t / Math.max(0.01, D(k) * 0.85)));
+      if (B.pen && playing && !finished) { g.fillStyle = 'rgba(255,255,255,.9)'; g.beginPath(); g.arc(B.pen[0] + 3, B.pen[1] + 3, 5, 0, 7); g.fill(); g.fillStyle = 'rgba(255,230,102,.35)'; g.beginPath(); g.arc(B.pen[0] + 3, B.pen[1] + 3, 11, 0, 7); g.fill(); }
+      nEl.textContent = `${k + 1} / ${N}`; track.style.width = Math.round(((k + clamp(t / D(k))) / N) * 100) + '%'; };
+    const done = () => { if (finished) return; finished = true; api.record(true); api.unlock(); sfx.play('cheer'); strip(sc, 'Click on Next to continue, or the replay button to watch again.', true); };
     const tick = (now) => { if (dead || !sc.isConnected) return; const dt = Math.min(0.1, (now - last) / 1000); last = now;
-      if (playing && !finished) { t += dt; if (t >= D(k)) { if (speaking && !fast()) t = D(k) - 0.001; else if (k < N - 1) { k++; t = 0; showBeat(); } else { t = D(k); done(); } } }
-      draw(); requestAnimationFrame(tick); };
-    const setPlay = (on) => { playing = on; pBtn.textContent = on ? 'Pause' : 'Play'; if (speech) { try { on ? speechSynthesis.resume() : speechSynthesis.pause(); } catch (_) {} } };
+      if (playing && !finished) { t += dt; dirty = true; if (t >= D(k)) { if (k < N - 1) { k++; t = 0; } else { t = D(k); done(); } } }
+      if (dirty) { draw(); dirty = false; } requestAnimationFrame(tick); };
+    const setPlay = (on) => { playing = on; pBtn.textContent = on ? '⏸' : '▶'; dirty = true; };
     pBtn.onclick = () => { sfx.play('click'); setPlay(!playing); };
-    ctl.querySelector('.bd-rep').onclick = () => { sfx.play('click'); k = 0; t = 0; finished = false; setPlay(true); showBeat(); strip(sc, 'Watch the board.'); };
-    if (vBtn) { vBtn.classList.toggle('on', !!voice); vBtn.onclick = () => { voice = !voice; store.set('boardVoice', voice); vBtn.classList.toggle('on', voice); if (voice) sayNow(); else try { speechSynthesis.cancel(); } catch (_) {} }; }
+    ctl.querySelector('.vb-re').onclick = () => { sfx.play('click'); k = 0; t = 0; finished = false; setPlay(true); strip(sc, 'Watch the board.'); dirty = true; };
     const keyf = (e) => { if (!sc.isConnected) return removeEventListener('keydown', keyf); if (e.code === 'Space' && e.target === document.body) { e.preventDefault(); setPlay(!playing); } }; addEventListener('keydown', keyf);
-    strip(sc, 'Watch the board. Next skips ahead; Replay watches again.');
-    (document.fonts && document.fonts.load ? document.fonts.load(`bold 30px Kalam`) : Promise.resolve()).catch(() => {}).then(() => { showBeat(); last = performance.now(); requestAnimationFrame(tick); });
-    window.__board = { seek(i, f) { k = i; t = D(i) * f; setPlay(false); showBeat(); }, steps: N, get k() { return k; }, get done() { return finished; }, run() { const lp = () => { if (finished || dead) return; if (!playing) setPlay(true); setTimeout(lp, 50); }; lp(); } };
-    const advance = () => { if (finished && k >= N - 1 && t >= D(k)) return false; if (t < D(k) - 0.01) { t = D(k); return true; } if (k < N - 1) { k++; t = 0; showBeat(); return true; } done(); return false; };
-    const back = () => { if (t > 0.4) { t = 0; return true; } if (k > 0) { k--; t = 0; finished = false; showBeat(); return true; } return false; };
-    return { gate: true, advance, back, destroy() { dead = true; try { speechSynthesis.cancel(); } catch (_) {} } };
+    strip(sc, 'Watch the board. Next skips ahead; the arrow replays.');
+    (document.fonts && document.fonts.load ? document.fonts.load('bold 30px Kalam') : Promise.resolve()).catch(() => {}).then(() => { last = performance.now(); requestAnimationFrame(tick); });
+    window.__board = { seek(i, f) { k = i; t = D(i) * f; setPlay(false); dirty = true; draw(); }, steps: N, get k() { return k; }, get done() { return finished; }, run() { const lp = () => { if (finished || dead) return; if (!playing) setPlay(true); setTimeout(lp, 50); }; lp(); } };
+    const advance = () => { if (finished && k >= N - 1 && t >= D(k)) return false; if (t < D(k) - 0.01) { t = D(k); dirty = true; return true; } if (k < N - 1) { k++; t = 0; dirty = true; return true; } done(); return false; };
+    const back = () => { if (t > 0.4) { t = 0; dirty = true; return true; } if (k > 0) { k--; t = 0; finished = false; dirty = true; return true; } return false; };
+    return { gate: true, advance, back, destroy() { dead = true; } };
   };
   // the small status helper used by the other kit pages
   const strip = (sc, t, ready) => { let b = sc.querySelector('.fsn-bar'); if (!b) { b = el('div', 'fsn-bar'); sc.append(b); } b.innerHTML = `<span>${t}</span>`; b.classList.toggle('ready', !!ready); };

@@ -5,6 +5,19 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from mathmod import *
 from artboard import SORT, MATCH, ORDER, SCEN, ACT, GROUND, BARLINE
 
+import re as _re
+_B0 = B
+def B(say, *ops, **kw):
+    """like mathboard.B, but a explanation longer than the 3 lines of the board is cut at a sentence end for the board and kept whole in b['full'] (the Notes cards use the whole text)"""
+    b = _B0(say, *ops, **kw)
+    if len(say) > 240:
+        out = ''
+        for sen in _re.split(r'(?<=[.?!])\s+', say):
+            if len(out) + len(sen) + 1 > 240: break
+            out += (' ' if out else '') + sen
+        b['say'] = out or say[:238].rsplit(' ', 1)[0] + '.'; b['full'] = say
+    return b
+
 def TWO(title, left, litems, right, ritems, lc=BL, rc=PK, s=36):
     """two columns of short lines under a heading"""
     return [head(title), W(left, 330, 200, s=50, c=Y, k='center'), steps(litems, 330, 280, dy=70, s=s, colors=[lc, GR, OR, Y], k='center'), W(right, 950, 200, s=50, c=Y, k='center'), steps(ritems, 950, 280, dy=70, s=s, colors=[rc, GR, OR, Y], k='center')]
@@ -56,3 +69,33 @@ def TUBE(x, y, w, h, level=0.6, liquid='#2a8fe0', c=WH, label=None):
 def ARROWS(pairs, c=GR):
     """a food chain style row: a list of (x, y) points joined by arrows"""
     return [AR(pairs[i], pairs[i + 1], c) for i in range(len(pairs) - 1)]
+
+def RAYDIA(u, h=50, f=110, Px=240, cy=330, kind='concave'):
+    """a ray diagram for a curved mirror: the pole P is at (Px, cy) and the light comes from the right.  kind = 'concave' or 'convex'; u = object distance in pixels.
+    Ray 1 runs parallel to the axis and reflects through F; ray 2 runs towards F and reflects parallel to the axis.  Returns the ops (axis, mirror, P, F, C, object, rays, image)."""
+    cs = 1 if kind == 'concave' else -1; ff = cs * abs(f); Fx, Cx = Px + ff, Px + 2 * ff
+    o = [LN((max(40, Cx - 140 if cs < 0 else 70), cy), (770, cy), GY, width=2), MIRROR(Cx, cy, 2 * abs(f), kind, 32 if kind == 'concave' else 30, WH)]
+    for nm, xx, c in (('P', Px, WH), ('F', Fx, Y), ('C', Cx, OR)): o += [LN((xx, cy - 6), (xx, cy + 6), c, width=3), W(nm, xx, cy + 36, s=30, c=c, k='center')]
+    xo = Px + u; tip = (xo, cy - h); o += [AR((xo, cy), tip, BL), W('object', xo, cy + 36, s=26, c=BL, k='center')]
+    v = u * ff / (u - ff); hi = -h * v / u; xi = Px + v; imgy = cy - hi
+    yb = h * (Px - Fx) / (xo - Fx); hitA = (Px, cy - h); hitB = (Px, cy - yb)
+    o += [AR(tip, hitA, GR), AR(tip, hitB, OR)]
+    if v > 0:
+        o += [AR(hitA, (xi, imgy), GR), AR(hitB, (xi, imgy), OR), AR((xi, cy), (xi, imgy), RD), W('image', xi, cy + (62 if hi < 0 else 36), s=26, c=RD, k='center')]
+    else:
+        dx, dy = hitA[0] - xi, hitA[1] - imgy; k = 330 / max(1.0, abs(dx))
+        o += [AR(hitA, (hitA[0] + dx * k, hitA[1] + dy * k), GR), AR(hitB, (hitB[0] + 330, hitB[1]), OR)] + DASH(hitA, (xi, imgy), GR, n=8) + DASH(hitB, (xi, imgy), OR, n=8)
+        o += DASH((xi, cy), (xi, imgy), RD, n=6) + [W('virtual image', xi, cy + 62, s=26, c=RD, k='center')]
+    return o
+
+def HUB(centre, arms, y=300, rx=380, ry=135, cx=640, size=44, cs=46, cols=None):
+    """a hub diagram: the centre words inside an oval, with arms to labelled corners (up to 4, or 6 with top and bottom); arms = list of labels"""
+    cols = cols or [BL, GR, OR, PK, Y, RD]; chalf = len(centre) * cs * 0.235 + 22; out = [OV(cx, y, chalf, 44, Y), W(centre, cx, y + 14, s=cs, c=Y, k='center')]
+    pos = [(-1, -1), (1, -1), (-1, 1), (1, 1), (0, -1), (0, 1)]
+    for i, a in enumerate(arms):
+        dx, dy = pos[i]; half = len(a) * size * 0.235
+        if dx: px, py = cx + dx * rx, y + dy * ry + (6 if dy < 0 else 16); st = (cx + dx * chalf * 0.74, y + dy * 31); en = (px - dx * (half + 14), py - 14 + (4 if dy > 0 else 0))
+        else: px, py = cx, y + dy * (ry + 20) + (6 if dy < 0 else 16); st = (cx, y + dy * 44); en = (px, py - 34 if dy < 0 else py - size * 0.8)
+        out += [LN(st, en, cols[i % 6], width=4), W(a, px, py, s=size, c=cols[i % 6], k='center')]
+    return out
+

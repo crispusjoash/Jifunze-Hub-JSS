@@ -17,7 +17,7 @@ def cards(pages, gloss, guide='amani'):
     for pg in pages:
         steps = []
         for b in pg['beats']:
-            sents = [x.strip() for x in _re.split(r'(?<=[.?!])\s+', b['say']) if x.strip()]
+            sents = [x.strip() for x in _re.split(r'(?<=[.?!])\s+', b.get('full', b['say'])) if x.strip()]
             for i in range(0, len(sents), 2):
                 t = ' '.join(sents[i:i + 2])
                 for term in terms: t = _re.sub(r'(?<![\w>])(%s)(?![\w<])' % _re.escape(term), lambda m: '<b>' + m.group(1) + '</b>', t, count=1, flags=_re.I)

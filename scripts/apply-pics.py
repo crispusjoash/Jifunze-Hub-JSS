@@ -6,7 +6,7 @@ import json, os, sys, glob
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from mathboard import W, B, IM, head, Y, GY
 R = os.path.join(HERE, '..'); PLAN = json.load(open(os.path.join(R, 'art', 'pic-plan.json'), encoding='utf-8'))
-DIRS = {'math': 'mathematics', 'arts': 'creative-arts', 'sci': 'integrated-science'}
+DIRS = {'math': 'mathematics', 'arts': 'creative-arts', 'sci': 'integrated-science', 'agri': 'agriculture-nutrition', 'ss': 'social-studies'}
 HAVE = lambda k: os.path.exists(os.path.join(R, 'art', 'web', 'cut', 'x_%s.png' % k))
 LAY = {1: [(110, 30, 420)], 2: [(20, 70, 290), (330, 70, 290)], 3: [(20, 20, 290), (330, 20, 290), (175, 240, 290)], 4: [(30, 26, 260), (350, 14, 260), (30, 247, 260), (350, 240, 260)]}
 

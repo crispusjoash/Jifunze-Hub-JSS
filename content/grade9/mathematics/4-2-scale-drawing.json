@@ -1644,6 +1644,2645 @@
   },
   {
    "id": "t4",
+   "title": "Change compass bearings into true bearings and back",
+   "outcome": "+",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Compass and true bearings",
+       "beats": [
+        {
+         "say": "A compass bearing is an acute angle measured from north or from south, towards east or west, like N 35 degrees W. A true bearing is measured clockwise from north, with three figures. We need to change from one to the other.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Two ways to give a bearing",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            682,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ci",
+           "x": 320,
+           "y": 320,
+           "r": 115,
+           "c": "white"
+          },
+          {
+           "o": "ln",
+           "a": [
+            320,
+            193
+           ],
+           "b": [
+            320,
+            447
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            193,
+            320
+           ],
+           "b": [
+            447,
+            320
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "w",
+           "t": "N",
+           "x": 320,
+           "y": 187,
+           "s": 40,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "S",
+           "x": 320,
+           "y": 485,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "E",
+           "x": 469,
+           "y": 334,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "W",
+           "x": 171,
+           "y": 334,
+           "s": 40,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "N 35° W",
+           "x": 880,
+           "y": 250,
+           "s": 60,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "= 325°",
+           "x": 880,
+           "y": 350,
+           "s": 64,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            320,
+            320
+           ],
+           "b": [
+            254.03870981962967,
+            225.79751490676597
+           ],
+           "c": "blue",
+           "width": 6
+          },
+          {
+           "o": "arc",
+           "x": 320,
+           "y": 320,
+           "r": 60,
+           "a0": 4.101523742186674,
+           "a1": 4.71238898038469,
+           "c": "orange"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Look at which quarter the direction is in. North-east: the true bearing equals the angle. South-east: 180 minus the angle. South-west: 180 plus the angle. North-west: 360 minus the angle.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "The four rules",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            394,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "N θ E  →  true = θ",
+           "x": 140,
+           "y": 215,
+           "s": 54,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "S θ E  →  true = 180° − θ",
+           "x": 140,
+           "y": 303,
+           "s": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "S θ W  →  true = 180° + θ",
+           "x": 140,
+           "y": 391,
+           "s": 54,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "N θ W  →  true = 360° − θ",
+           "x": 140,
+           "y": 479,
+           "s": 54,
+           "c": "pink"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Example 1. N 35 degrees W is in the north-west quarter, so the true bearing is 360 minus 35, which is 325 degrees. Example 2. S 50 degrees E is south-east: 180 minus 50 is 130 degrees.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Compass → true",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            394,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "N 35° W:  360° − 35° = 325°",
+           "x": 160,
+           "y": 215,
+           "s": 52,
+           "c": "pink"
+          },
+          {
+           "o": "w",
+           "t": "S 50° E:  180° − 50° = 130°",
+           "x": 160,
+           "y": 303,
+           "s": 52,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "S 20° W:  180° + 20° = 200°",
+           "x": 160,
+           "y": 391,
+           "s": 52,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "N 70° E:  = 070°",
+           "x": 160,
+           "y": 479,
+           "s": 52,
+           "c": "blue"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Now go back. For a true bearing of 250 degrees, it is between 180 and 270, so it is in the south-west quarter. Subtract 180: 250 minus 180 is 70. The compass bearing is S 70 degrees W.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "True → compass",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            394,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ci",
+           "x": 320,
+           "y": 320,
+           "r": 115,
+           "c": "white"
+          },
+          {
+           "o": "ln",
+           "a": [
+            320,
+            193
+           ],
+           "b": [
+            320,
+            447
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            193,
+            320
+           ],
+           "b": [
+            447,
+            320
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "w",
+           "t": "N",
+           "x": 320,
+           "y": 187,
+           "s": 40,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "S",
+           "x": 320,
+           "y": 485,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "E",
+           "x": 469,
+           "y": 334,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "W",
+           "x": 171,
+           "y": 334,
+           "s": 40,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            320,
+            320
+           ],
+           "b": [
+            211.93534860962052,
+            359.33231648245186
+           ],
+           "c": "orange",
+           "width": 6
+          },
+          {
+           "o": "arc",
+           "x": 320,
+           "y": 320,
+           "r": 60,
+           "a0": 1.5707963267948966,
+           "a1": 2.792526803190927,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "250° is between",
+           "x": 880,
+           "y": 230,
+           "s": 44,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "180° and 270°",
+           "x": 880,
+           "y": 290,
+           "s": 44,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "250° − 180° = 70°",
+           "x": 880,
+           "y": 370,
+           "s": 50,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "= S 70° W",
+           "x": 880,
+           "y": 450,
+           "s": 60,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Check 308 degrees. It is between 270 and 360, the north-west quarter. 360 minus 308 is 52. So the compass bearing is N 52 degrees W. Always draw a quick sketch to check that your answer points the right way.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Check 308°",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            298,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ci",
+           "x": 320,
+           "y": 320,
+           "r": 115,
+           "c": "white"
+          },
+          {
+           "o": "ln",
+           "a": [
+            320,
+            193
+           ],
+           "b": [
+            320,
+            447
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            193,
+            320
+           ],
+           "b": [
+            447,
+            320
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "w",
+           "t": "N",
+           "x": 320,
+           "y": 187,
+           "s": 40,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "S",
+           "x": 320,
+           "y": 485,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "E",
+           "x": 469,
+           "y": 334,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "W",
+           "x": 171,
+           "y": 334,
+           "s": 40,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            320,
+            320
+           ],
+           "b": [
+            229.378763335227,
+            249.19893033754926
+           ],
+           "c": "green",
+           "width": 6
+          },
+          {
+           "o": "arc",
+           "x": 320,
+           "y": 320,
+           "r": 60,
+           "a0": 3.8048177693476384,
+           "a1": 4.71238898038469,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "360° − 308° = 52°",
+           "x": 880,
+           "y": 300,
+           "s": 52,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "= N 52° W",
+           "x": 880,
+           "y": 400,
+           "s": 60,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Compass and true bearings",
+       "problems": [
+        {
+         "q": "Change N 35° W into a true bearing (number only).",
+         "a": [
+          "325"
+         ],
+         "hint": "360° − 35°.",
+         "work": [
+          "360 − 35 = 325"
+         ]
+        },
+        {
+         "q": "Change S 50° E into a true bearing.",
+         "a": [
+          "130"
+         ],
+         "hint": "180° − 50°.",
+         "work": [
+          "180 − 50 = 130"
+         ]
+        },
+        {
+         "q": "Change S 20° W into a true bearing.",
+         "a": [
+          "200"
+         ],
+         "hint": "180° + 20°.",
+         "work": [
+          "180 + 20 = 200"
+         ]
+        },
+        {
+         "q": "Change N 70° E into a true bearing.",
+         "a": [
+          "70"
+         ],
+         "hint": "It is just the angle (070°).",
+         "work": [
+          "070"
+         ]
+        },
+        {
+         "q": "A true bearing is 250°. Give the angle θ in S θ W.",
+         "a": [
+          "70"
+         ],
+         "hint": "250° − 180°.",
+         "work": [
+          "250 − 180 = 70"
+         ]
+        },
+        {
+         "q": "A true bearing is 308°. Give the angle θ in N θ W.",
+         "a": [
+          "52"
+         ],
+         "hint": "360° − 308°.",
+         "work": [
+          "360 − 308 = 52"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Change compass bearings into true bearings and back",
+       "outcome": "Change compass bearings into true bearings and back",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we change a compass bearing into a true bearing, and back?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "dia",
+           "cap": "Quarters of the compass",
+           "d": {
+            "type": "shapes",
+            "h": 230,
+            "items": [
+             {
+              "k": "line",
+              "a": [
+               220,
+               20
+              ],
+              "b": [
+               220,
+               200
+              ],
+              "c": "b"
+             },
+             {
+              "k": "line",
+              "a": [
+               130,
+               110
+              ],
+              "b": [
+               310,
+               110
+              ],
+              "c": "b"
+             },
+             {
+              "k": "text",
+              "x": 270,
+              "y": 55,
+              "t": "N θ E = θ",
+              "fs": 13
+             },
+             {
+              "k": "text",
+              "x": 170,
+              "y": 55,
+              "t": "N θ W = 360° − θ",
+              "fs": 13
+             },
+             {
+              "k": "text",
+              "x": 270,
+              "y": 170,
+              "t": "S θ E = 180° − θ",
+              "fs": 13
+             },
+             {
+              "k": "text",
+              "x": 170,
+              "y": 170,
+              "t": "S θ W = 180° + θ",
+              "fs": 13
+             }
+            ]
+           }
+          },
+          {
+           "k": "table",
+           "cols": [
+            "Compass bearing",
+            "Working",
+            "True bearing"
+           ],
+           "rows": [
+            [
+             "N 35° W",
+             "360° − 35°",
+             "325°"
+            ],
+            [
+             "S 50° E",
+             "180° − 50°",
+             "130°"
+            ],
+            [
+             "S 20° W",
+             "180° + 20°",
+             "200°"
+            ]
+           ]
+          },
+          {
+           "k": "p",
+           "p": "To go back, find the quarter of the true bearing, then subtract from 360° or 180°. Example: 250° is S 70° W."
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "Change N 40° W to a three-figure bearing. (2 marks)",
+         "a": "360° − 40° = 320°."
+        },
+        {
+         "q": "Express 215° as a compass bearing. (2 marks)",
+         "a": "215° − 180° = 35°, so S 35° W."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t4q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
+     "questions": [
+      {
+       "topic": "Change compass bearings into true bearings and back",
+       "q": "N 35° W as a true bearing is:",
+       "options": [
+        {
+         "text": "325°",
+         "correct": true
+        },
+        {
+         "text": "035°",
+         "correct": false
+        },
+        {
+         "text": "145°",
+         "correct": false
+        },
+        {
+         "text": "215°",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Change compass bearings into true bearings and back",
+       "q": "S 50° E as a true bearing is:",
+       "options": [
+        {
+         "text": "130°",
+         "correct": true
+        },
+        {
+         "text": "050°",
+         "correct": false
+        },
+        {
+         "text": "230°",
+         "correct": false
+        },
+        {
+         "text": "310°",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Change compass bearings into true bearings and back",
+       "q": "S 20° W as a true bearing is:",
+       "options": [
+        {
+         "text": "200°",
+         "correct": true
+        },
+        {
+         "text": "160°",
+         "correct": false
+        },
+        {
+         "text": "020°",
+         "correct": false
+        },
+        {
+         "text": "340°",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Change compass bearings into true bearings and back",
+       "q": "250° as a compass bearing is:",
+       "options": [
+        {
+         "text": "S 70° W",
+         "correct": true
+        },
+        {
+         "text": "N 70° W",
+         "correct": false
+        },
+        {
+         "text": "S 70° E",
+         "correct": false
+        },
+        {
+         "text": "S 20° W",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Change compass bearings into true bearings and back",
+       "type": "tf",
+       "q": "A true bearing is measured clockwise from north.",
+       "answer": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t5",
+   "title": "Find the bearing of one point from another using angles on a sketch",
+   "outcome": "+",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Bearing of one point from another",
+       "beats": [
+        {
+         "say": "Step 1: sketch both points and draw a north line through each. All the north lines are parallel. The bearing of B from A is 065 degrees, the angle at A, measured clockwise from north to the line AB.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Sketch with north lines",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            610,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            300,
+            440
+           ],
+           "b": [
+            300,
+            160
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            508.4507910184295,
+            342.7977997996391
+           ],
+           "b": [
+            508.4507910184295,
+            192.7977997996391
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            300,
+            440
+           ],
+           "b": [
+            508.4507910184295,
+            342.7977997996391
+           ],
+           "c": "blue",
+           "width": 6
+          },
+          {
+           "o": "arc",
+           "x": 300,
+           "y": 440,
+           "r": 90,
+           "a0": -1.5707963267948966,
+           "a1": -0.4363323129985824,
+           "c": "orange"
+          },
+          {
+           "o": "dt",
+           "x": 300,
+           "y": 440,
+           "c": "white",
+           "r": 9
+          },
+          {
+           "o": "dt",
+           "x": 508.4507910184295,
+           "y": 342.7977997996391,
+           "c": "white",
+           "r": 9
+          },
+          {
+           "o": "w",
+           "t": "A",
+           "x": 270,
+           "y": 470,
+           "s": 44,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "B",
+           "x": 532.4507910184295,
+           "y": 350.7977997996391,
+           "s": 44,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "N",
+           "x": 300,
+           "y": 150,
+           "s": 40,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "N",
+           "x": 508.4507910184295,
+           "y": 182.7977997996391,
+           "s": 40,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "65°",
+           "x": 385,
+           "y": 385,
+           "s": 38,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "bearing of B from A = 065°",
+           "x": 920,
+           "y": 270,
+           "s": 40,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2: the two north lines are parallel, so the angles between them inside are co-interior and add up to 180. The angle at B, between the north line and BA, is 180 minus 65, which is 115 degrees.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Co-interior angles",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            490,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            300,
+            440
+           ],
+           "b": [
+            300,
+            160
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            508.4507910184295,
+            342.7977997996391
+           ],
+           "b": [
+            508.4507910184295,
+            192.7977997996391
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            300,
+            440
+           ],
+           "b": [
+            508.4507910184295,
+            342.7977997996391
+           ],
+           "c": "blue",
+           "width": 6
+          },
+          {
+           "o": "arc",
+           "x": 300,
+           "y": 440,
+           "r": 90,
+           "a0": -1.5707963267948966,
+           "a1": -0.4363323129985824,
+           "c": "orange"
+          },
+          {
+           "o": "arc",
+           "x": 508.4507910184295,
+           "y": 342.7977997996391,
+           "r": 70,
+           "a0": 1.5707963267948966,
+           "a1": 2.705260340591211,
+           "c": "green"
+          },
+          {
+           "o": "dt",
+           "x": 300,
+           "y": 440,
+           "c": "white",
+           "r": 9
+          },
+          {
+           "o": "dt",
+           "x": 508.4507910184295,
+           "y": 342.7977997996391,
+           "c": "white",
+           "r": 9
+          },
+          {
+           "o": "w",
+           "t": "A",
+           "x": 270,
+           "y": 470,
+           "s": 44,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "B",
+           "x": 532.4507910184295,
+           "y": 350.7977997996391,
+           "s": 44,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "65°",
+           "x": 335,
+           "y": 340,
+           "s": 38,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "115°",
+           "x": 468.4507910184295,
+           "y": 437.7977997996391,
+           "s": 38,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "65° + 115° = 180°",
+           "x": 920,
+           "y": 270,
+           "s": 44,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 3: the bearing of A from B is measured clockwise from north at B, all the way round to BA. That is 180 plus 65, which is 245 degrees. So the back bearing is the bearing plus 180.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Bearing of A from B",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            514,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "bearing of B from A = 065°",
+           "x": 140,
+           "y": 235,
+           "s": 54,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "bearing of A from B = 065° + 180°",
+           "x": 140,
+           "y": 335,
+           "s": 54,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "= 245°",
+           "x": 140,
+           "y": 435,
+           "s": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "back bearing = bearing ± 180°",
+           "x": 640,
+           "y": 470,
+           "s": 44,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Example with a right angle. Ship B is 8 kilometres north of port A, and ship C is 6 kilometres east of A. To find the bearing of C from B, use the tangent. Tan of the angle at B is 6 over 8, so the angle is 36.9 degrees.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Using tangent",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            370,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            300,
+            430
+           ],
+           "b": [
+            300,
+            190
+           ],
+           "c": "grey",
+           "width": 6
+          },
+          {
+           "o": "ln",
+           "a": [
+            300,
+            430
+           ],
+           "b": [
+            540,
+            430
+           ],
+           "c": "grey",
+           "width": 6
+          },
+          {
+           "o": "ln",
+           "a": [
+            300,
+            190
+           ],
+           "b": [
+            540,
+            430
+           ],
+           "c": "blue",
+           "width": 6
+          },
+          {
+           "o": "w",
+           "t": "A",
+           "x": 270,
+           "y": 460,
+           "s": 44,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "B",
+           "x": 270,
+           "y": 180,
+           "s": 44,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "C",
+           "x": 560,
+           "y": 450,
+           "s": 44,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "8 km",
+           "x": 235,
+           "y": 320,
+           "s": 38,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "6 km",
+           "x": 420,
+           "y": 470,
+           "s": 38,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            300,
+            190
+           ],
+           "b": [
+            300.0,
+            280.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "arc",
+           "x": 300,
+           "y": 190,
+           "r": 70,
+           "a0": 0.9250245035569946,
+           "a1": 1.5707963267948966,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "tan θ = \\f{6|8}",
+           "x": 900,
+           "y": 270,
+           "s": 54,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "θ = 36.9°",
+           "x": 900,
+           "y": 360,
+           "s": 58,
+           "c": "orange",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "The angle 36.9 is measured from south at B, towards the east. So the compass bearing of C from B is S 36.9 degrees E. As a true bearing, it is 180 minus 36.9, which is 143.1 degrees.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Answer",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            202,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "compass bearing: S 36.9° E",
+           "x": 140,
+           "y": 260,
+           "s": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "true bearing: 180° − 36.9° = 143.1°",
+           "x": 140,
+           "y": 370,
+           "s": 54,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Bearing of one point from another",
+       "problems": [
+        {
+         "q": "The bearing of B from A is 065°. Find the bearing of A from B.",
+         "a": [
+          "245"
+         ],
+         "hint": "Add 180°.",
+         "work": [
+          "065 + 180 = 245"
+         ]
+        },
+        {
+         "q": "The bearing of Q from P is 150°. Find the bearing of P from Q.",
+         "a": [
+          "330"
+         ],
+         "hint": "Add 180° (the answer is below 360°).",
+         "work": [
+          "150 + 180 = 330"
+         ]
+        },
+        {
+         "q": "The bearing of X from Y is 300°. Find the bearing of Y from X.",
+         "a": [
+          "120"
+         ],
+         "hint": "Subtract 180°.",
+         "work": [
+          "300 − 180 = 120"
+         ]
+        },
+        {
+         "q": "Co-interior angles between two parallel north lines add up to how many degrees?",
+         "a": [
+          "180"
+         ],
+         "hint": "Parallel lines.",
+         "work": [
+          "180"
+         ]
+        },
+        {
+         "q": "B is 8 km north of A and C is 6 km east of A. The angle at B in the triangle ABC is θ with tan θ = 6/8. Find θ to 1 d.p.",
+         "a": [
+          "36.9"
+         ],
+         "hint": "tan⁻¹(0.75).",
+         "work": [
+          "36.9°"
+         ],
+         "unit": "°"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Find the bearing of one point from another using angles on a sketch",
+       "outcome": "Find the bearing of one point from another using angles on a sketch",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we find the bearing of one point from another using a sketch?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ol",
+           "items": [
+            "Sketch both points and draw a <b>north line through each</b>.",
+            "Mark the bearing at the first point, clockwise from north.",
+            "North lines are parallel, so <b>co-interior angles add to 180°</b>.",
+            "The <b>back bearing</b> is the bearing ± 180°."
+           ]
+          },
+          {
+           "k": "table",
+           "cols": [
+            "Bearing of B from A",
+            "Bearing of A from B"
+           ],
+           "rows": [
+            [
+             "065°",
+             "065° + 180° = 245°"
+            ],
+            [
+             "300°",
+             "300° − 180° = 120°"
+            ]
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "The bearing of Q from P is 072°. Find the bearing of P from Q. (2 marks)",
+         "a": "072° + 180° = 252°."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t5q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 4 questions that follow.",
+     "questions": [
+      {
+       "topic": "Find the bearing of one point from another using angles on a sketch",
+       "q": "The bearing of B from A is 065°. The bearing of A from B is:",
+       "options": [
+        {
+         "text": "245°",
+         "correct": true
+        },
+        {
+         "text": "115°",
+         "correct": false
+        },
+        {
+         "text": "295°",
+         "correct": false
+        },
+        {
+         "text": "025°",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Find the bearing of one point from another using angles on a sketch",
+       "q": "The bearing of X from Y is 300°. The bearing of Y from X is:",
+       "options": [
+        {
+         "text": "120°",
+         "correct": true
+        },
+        {
+         "text": "060°",
+         "correct": false
+        },
+        {
+         "text": "240°",
+         "correct": false
+        },
+        {
+         "text": "030°",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Find the bearing of one point from another using angles on a sketch",
+       "q": "North lines at two points are:",
+       "options": [
+        {
+         "text": "Parallel",
+         "correct": true
+        },
+        {
+         "text": "Perpendicular",
+         "correct": false
+        },
+        {
+         "text": "Equal in length",
+         "correct": false
+        },
+        {
+         "text": "The same line",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Find the bearing of one point from another using angles on a sketch",
+       "type": "tf",
+       "q": "Back bearing = bearing ± 180°.",
+       "answer": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t6",
+   "title": "Solve bearing problems by scale drawing, step by step",
+   "outcome": "+",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Bearing problems by scale drawing",
+       "beats": [
+        {
+         "say": "Follow these steps for every bearing problem. One: choose a scale. Two: mark the start point and draw a north line. Three: measure the bearing clockwise from north with a protractor. Four: measure the distance with a ruler.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "The steps",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            274,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "1  choose a scale",
+           "x": 160,
+           "y": 215,
+           "s": 52,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "2  mark the start, draw North",
+           "x": 160,
+           "y": 297,
+           "s": 52,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "3  protractor: bearing from North",
+           "x": 160,
+           "y": 379,
+           "s": 52,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "4  ruler: mark the distance",
+           "x": 160,
+           "y": 461,
+           "s": 52,
+           "c": "orange"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Five: at each new point draw a new north line, parallel to the first, before measuring the next bearing. Six: join the points, then measure the answer and change it back with the scale.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "The steps (continued)",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "5  new point: new North line",
+           "x": 160,
+           "y": 235,
+           "s": 52,
+           "c": "pink"
+          },
+          {
+           "o": "w",
+           "t": "6  join up and measure the answer",
+           "x": 160,
+           "y": 330,
+           "s": 52,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "7  convert with the scale",
+           "x": 160,
+           "y": 425,
+           "s": 52,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Example. Q is 100 metres due east of P. From P the bearing of a house H is 060 degrees. From Q the bearing of H is 330 degrees. Use a scale of 1 centimetre to 25 metres. So PQ is 4 centimetres. Draw PQ along the east.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "House H",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            226,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            250,
+            440
+           ],
+           "b": [
+            650,
+            440
+           ],
+           "c": "white",
+           "width": 6
+          },
+          {
+           "o": "dt",
+           "x": 250,
+           "y": 440,
+           "c": "white",
+           "r": 9
+          },
+          {
+           "o": "dt",
+           "x": 650,
+           "y": 440,
+           "c": "white",
+           "r": 9
+          },
+          {
+           "o": "w",
+           "t": "P",
+           "x": 225,
+           "y": 470,
+           "s": 44,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "Q",
+           "x": 665,
+           "y": 470,
+           "s": 44,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "PQ = 100 m = 4 cm",
+           "x": 450,
+           "y": 490,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            250,
+            440
+           ],
+           "b": [
+            250,
+            140
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            650,
+            440
+           ],
+           "b": [
+            650,
+            140
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "w",
+           "t": "N",
+           "x": 250,
+           "y": 130,
+           "s": 36,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "N",
+           "x": 650,
+           "y": 130,
+           "s": 36,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "At P draw the line at 60 degrees clockwise from north. At Q draw the line at 330 degrees, which is 30 degrees to the left of north. The two lines cross at the house H.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw the two rays",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            466,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            250,
+            440
+           ],
+           "b": [
+            650,
+            440
+           ],
+           "c": "white",
+           "width": 6
+          },
+          {
+           "o": "ln",
+           "a": [
+            250,
+            440
+           ],
+           "b": [
+            250,
+            140
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            650,
+            440
+           ],
+           "b": [
+            650,
+            140
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            250,
+            440
+           ],
+           "b": [
+            613.7306695894642,
+            229.99999999999994
+           ],
+           "c": "blue",
+           "width": 6
+          },
+          {
+           "o": "ln",
+           "a": [
+            650,
+            440
+           ],
+           "b": [
+            529.9999999999999,
+            232.15390309173478
+           ],
+           "c": "green",
+           "width": 6
+          },
+          {
+           "o": "arc",
+           "x": 250,
+           "y": 440,
+           "r": 90,
+           "a0": -1.5707963267948966,
+           "a1": -0.5235987755982988,
+           "c": "orange"
+          },
+          {
+           "o": "arc",
+           "x": 650,
+           "y": 440,
+           "r": 90,
+           "a0": 4.1887902047863905,
+           "a1": 4.71238898038469,
+           "c": "orange"
+          },
+          {
+           "o": "dt",
+           "x": 549.6447897094158,
+           "y": 267.0,
+           "c": "yellow",
+           "r": 11
+          },
+          {
+           "o": "dt",
+           "x": 250,
+           "y": 440,
+           "c": "white",
+           "r": 9
+          },
+          {
+           "o": "dt",
+           "x": 650,
+           "y": 440,
+           "c": "white",
+           "r": 9
+          },
+          {
+           "o": "w",
+           "t": "P",
+           "x": 225,
+           "y": 470,
+           "s": 44,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "Q",
+           "x": 665,
+           "y": 470,
+           "s": 44,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "H",
+           "x": 569.6447897094158,
+           "y": 253.0,
+           "s": 48,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "60°",
+           "x": 305,
+           "y": 360,
+           "s": 36,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "30°",
+           "x": 600,
+           "y": 355,
+           "s": 36,
+           "c": "orange"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Measure PH as 3.5 centimetres and QH as 2 centimetres. With the scale, PH is 3.5 times 25, which is about 87 metres, and QH is 2 times 25, which is 50 metres. The house is 87 metres from P and 50 metres from Q.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Read the answers",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            442,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            250,
+            440
+           ],
+           "b": [
+            650,
+            440
+           ],
+           "c": "white",
+           "width": 5
+          },
+          {
+           "o": "ln",
+           "a": [
+            250,
+            440
+           ],
+           "b": [
+            549.6447897094158,
+            267.0
+           ],
+           "c": "blue",
+           "width": 6
+          },
+          {
+           "o": "ln",
+           "a": [
+            650,
+            440
+           ],
+           "b": [
+            549.6447897094158,
+            267.0
+           ],
+           "c": "green",
+           "width": 6
+          },
+          {
+           "o": "dt",
+           "x": 549.6447897094158,
+           "y": 267.0,
+           "c": "yellow",
+           "r": 11
+          },
+          {
+           "o": "dt",
+           "x": 250,
+           "y": 440,
+           "c": "white",
+           "r": 9
+          },
+          {
+           "o": "dt",
+           "x": 650,
+           "y": 440,
+           "c": "white",
+           "r": 9
+          },
+          {
+           "o": "w",
+           "t": "P",
+           "x": 225,
+           "y": 470,
+           "s": 44,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "Q",
+           "x": 665,
+           "y": 470,
+           "s": 44,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "H",
+           "x": 569.6447897094158,
+           "y": 253.0,
+           "s": 48,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "3.5 cm",
+           "x": 360,
+           "y": 300,
+           "s": 36,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "2 cm",
+           "x": 640,
+           "y": 330,
+           "s": 36,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "PH = 3.5 × 25 ≈ 87 m",
+           "x": 1010,
+           "y": 260,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "QH = 2 × 25 = 50 m",
+           "x": 1010,
+           "y": 340,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "A longer journey. A ship sails 40 kilometres on a bearing of 050 degrees to B, then 30 kilometres on a bearing of 140 degrees to C. Scale 1 centimetre to 10 kilometres: 4 centimetres, then 3. Draw the first leg, then a new north line at B.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "A two-leg journey",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            466,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            200,
+            440
+           ],
+           "b": [
+            322.5671108990365,
+            337.1539824501537
+           ],
+           "c": "blue",
+           "width": 6
+          },
+          {
+           "o": "ln",
+           "a": [
+            200,
+            440
+           ],
+           "b": [
+            200,
+            200
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            322.5671108990365,
+            337.1539824501537
+           ],
+           "b": [
+            322.5671108990365,
+            187.1539824501537
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "arc",
+           "x": 200,
+           "y": 440,
+           "r": 70,
+           "a0": -1.5707963267948966,
+           "a1": -0.6981317007977318,
+           "c": "orange"
+          },
+          {
+           "o": "dt",
+           "x": 200,
+           "y": 440,
+           "c": "white",
+           "r": 9
+          },
+          {
+           "o": "dt",
+           "x": 322.5671108990365,
+           "y": 337.1539824501537,
+           "c": "white",
+           "r": 9
+          },
+          {
+           "o": "w",
+           "t": "A",
+           "x": 170,
+           "y": 470,
+           "s": 44,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "B",
+           "x": 336.5671108990365,
+           "y": 317.1539824501537,
+           "s": 44,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "50°",
+           "x": 262,
+           "y": 380,
+           "s": 36,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "4 cm = 40 km",
+           "x": 830,
+           "y": 280,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "At B, measure 140 degrees clockwise from north and mark 3 centimetres to reach C. Join A to C. Measuring gives AC as 5 centimetres, which is 50 kilometres, and the bearing of C from A is about 087 degrees.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Finish the journey",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            490,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            200,
+            440
+           ],
+           "b": [
+            322.5671108990365,
+            337.1539824501537
+           ],
+           "c": "blue",
+           "width": 6
+          },
+          {
+           "o": "ln",
+           "a": [
+            322.5671108990365,
+            337.1539824501537
+           ],
+           "b": [
+            399.7016240614212,
+            429.07931562443105
+           ],
+           "c": "green",
+           "width": 6
+          },
+          {
+           "o": "ln",
+           "a": [
+            200,
+            440
+           ],
+           "b": [
+            399.7016240614212,
+            429.07931562443105
+           ],
+           "c": "yellow",
+           "width": 6
+          },
+          {
+           "o": "ln",
+           "a": [
+            200,
+            440
+           ],
+           "b": [
+            200,
+            200
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            322.5671108990365,
+            337.1539824501537
+           ],
+           "b": [
+            322.5671108990365,
+            187.1539824501537
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "arc",
+           "x": 322.5671108990365,
+           "y": 337.1539824501537,
+           "r": 70,
+           "a0": -1.5707963267948966,
+           "a1": 0.8726646259971648,
+           "c": "orange"
+          },
+          {
+           "o": "dt",
+           "x": 200,
+           "y": 440,
+           "c": "white",
+           "r": 9
+          },
+          {
+           "o": "dt",
+           "x": 322.5671108990365,
+           "y": 337.1539824501537,
+           "c": "white",
+           "r": 9
+          },
+          {
+           "o": "dt",
+           "x": 399.7016240614212,
+           "y": 429.07931562443105,
+           "c": "white",
+           "r": 9
+          },
+          {
+           "o": "w",
+           "t": "A",
+           "x": 170,
+           "y": 470,
+           "s": 44,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "C",
+           "x": 419.7016240614212,
+           "y": 453.07931562443105,
+           "s": 44,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "140°",
+           "x": 365,
+           "y": 285,
+           "s": 34,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "AC = 5 cm = 50 km",
+           "x": 960,
+           "y": 280,
+           "s": 40,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "bearing ≈ 087°",
+           "x": 960,
+           "y": 360,
+           "s": 44,
+           "c": "orange",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Bearings by scale drawing",
+       "problems": [
+        {
+         "q": "A scale is 1 cm to 25 m. A distance of 100 m is how many cm on paper?",
+         "a": [
+          "4"
+         ],
+         "hint": "100 ÷ 25.",
+         "work": [
+          "4"
+         ]
+        },
+        {
+         "q": "On the scale 1 cm to 25 m, a line measures 3.5 cm. How many metres is that? (nearest metre)",
+         "a": [
+          "88"
+         ],
+         "hint": "3.5 × 25 = 87.5.",
+         "work": [
+          "87.5 ≈ 88"
+         ]
+        },
+        {
+         "q": "Scale 1 cm to 10 km. A ship sails 40 km. How long is the line on paper (cm)?",
+         "a": [
+          "4"
+         ],
+         "hint": "40 ÷ 10.",
+         "work": [
+          "4"
+         ]
+        },
+        {
+         "q": "In scale drawing, which should you draw at every new point: a new ______ line? Type north.",
+         "a": [
+          "north"
+         ],
+         "hint": "A parallel line.",
+         "work": [
+          "north"
+         ]
+        },
+        {
+         "q": "Scale 1 cm to 10 km. A line AC measures 5 cm. Find the real distance in km.",
+         "a": [
+          "50"
+         ],
+         "hint": "5 × 10.",
+         "work": [
+          "50"
+         ],
+         "unit": "km"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Solve bearing problems by scale drawing, step by step",
+       "outcome": "Solve bearing problems by scale drawing, step by step",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we solve a bearing problem by scale drawing?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "dia",
+           "cap": "Scale drawing steps",
+           "d": {
+            "type": "flow",
+            "steps": [
+             "Choose a scale",
+             "Mark the start and draw a north line",
+             "Measure the bearing with a protractor, clockwise",
+             "Measure the distance with a ruler",
+             "New point: new parallel north line",
+             "Join, measure the answer, convert with the scale"
+            ],
+            "col": "b"
+           }
+          },
+          {
+           "k": "p",
+           "p": "Example: 100 m is 4 cm on a scale of 1 cm : 25 m. A line of 3.5 cm is 3.5 × 25 ≈ 87 m."
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "A ship sails 40 km on 050° then 30 km on 140°. Using 1 cm : 10 km, find its distance from the start and its bearing. (5 marks)",
+         "a": "About 50 km on a bearing of 087°."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t6q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 4 questions that follow.",
+     "questions": [
+      {
+       "topic": "Solve bearing problems by scale drawing, step by step",
+       "q": "On a scale of 1 cm : 25 m, 100 m is:",
+       "options": [
+        {
+         "text": "4 cm",
+         "correct": true
+        },
+        {
+         "text": "25 cm",
+         "correct": false
+        },
+        {
+         "text": "2.5 cm",
+         "correct": false
+        },
+        {
+         "text": "10 cm",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Solve bearing problems by scale drawing, step by step",
+       "q": "At every new point in a journey we draw:",
+       "options": [
+        {
+         "text": "A new north line",
+         "correct": true
+        },
+        {
+         "text": "Nothing",
+         "correct": false
+        },
+        {
+         "text": "An east line",
+         "correct": false
+        },
+        {
+         "text": "A circle",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Solve bearing problems by scale drawing, step by step",
+       "q": "A protractor measures a bearing from:",
+       "options": [
+        {
+         "text": "North, clockwise",
+         "correct": true
+        },
+        {
+         "text": "South, anticlockwise",
+         "correct": false
+        },
+        {
+         "text": "East",
+         "correct": false
+        },
+        {
+         "text": "West",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Solve bearing problems by scale drawing, step by step",
+       "type": "tf",
+       "q": "A line of 5 cm on a scale of 1 cm : 10 km stands for 50 km.",
+       "answer": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t7",
    "title": "Identify angles of elevation in real life situations",
    "outcome": "d",
    "items": [
@@ -1909,7 +4548,7 @@
      ]
     },
     {
-     "id": "t4q",
+     "id": "t7q",
      "type": "quiz",
      "title": "Quick questions",
      "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
@@ -1969,7 +4608,7 @@
    ]
   },
   {
-   "id": "t5",
+   "id": "t8",
    "title": "Determine angles of elevation in different situations",
    "outcome": "e",
    "items": [
@@ -2244,7 +4883,7 @@
      ]
     },
     {
-     "id": "t5q",
+     "id": "t8q",
      "type": "quiz",
      "title": "Quick questions",
      "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
@@ -2304,7 +4943,7 @@
    ]
   },
   {
-   "id": "t6",
+   "id": "t9",
    "title": "Identify angles of depression in real life situations",
    "outcome": "f",
    "items": [
@@ -2504,7 +5143,7 @@
      ]
     },
     {
-     "id": "t6q",
+     "id": "t9q",
      "type": "quiz",
      "title": "Quick questions",
      "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
@@ -2564,7 +5203,7 @@
    ]
   },
   {
-   "id": "t7",
+   "id": "t10",
    "title": "Determine angles of depression in different situations",
    "outcome": "g",
    "items": [
@@ -2949,7 +5588,7 @@
      ]
     },
     {
-     "id": "t7q",
+     "id": "t10q",
      "type": "quiz",
      "title": "Quick questions",
      "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
@@ -3009,7 +5648,7 @@
    ]
   },
   {
-   "id": "t8",
+   "id": "t11",
    "title": "Apply scale drawing in simple surveying",
    "outcome": "h",
    "items": [
@@ -3348,7 +5987,7 @@
      ]
     },
     {
-     "id": "t8q",
+     "id": "t11q",
      "type": "quiz",
      "title": "Quick questions",
      "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
@@ -3408,7 +6047,889 @@
    ]
   },
   {
-   "id": "t9",
+   "id": "t12",
+   "title": "Record a survey in a field book and find the area of the field",
+   "outcome": "+",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Survey with a baseline",
+       "beats": [
+        {
+         "say": "To survey a field we walk along a straight baseline from X to Y. At points along it we measure offsets: short lines at right angles to the baseline, out to the boundary. Everything is written in a field book.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Baseline and offsets",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            538,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            120.0,
+            330
+           ],
+           "b": [
+            624.0,
+            330
+           ],
+           "c": "white",
+           "width": 6
+          },
+          {
+           "o": "pg",
+           "pts": [
+            [
+             120.0,
+             330.0
+            ],
+            [
+             288.0,
+             246.0
+            ],
+            [
+             456.0,
+             204.0
+            ],
+            [
+             624.0,
+             330.0
+            ],
+            [
+             372.0,
+             470.0
+            ]
+           ],
+           "c": "blue",
+           "close": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            288.0,
+            330
+           ],
+           "b": [
+            288.0,
+            246.0
+           ],
+           "c": "orange"
+          },
+          {
+           "o": "ln",
+           "a": [
+            456.0,
+            330
+           ],
+           "b": [
+            456.0,
+            204.0
+           ],
+           "c": "orange"
+          },
+          {
+           "o": "ln",
+           "a": [
+            372.0,
+            330
+           ],
+           "b": [
+            372.0,
+            470.0
+           ],
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "X",
+           "x": 90.0,
+           "y": 336,
+           "s": 44,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "Y",
+           "x": 638.0,
+           "y": 336,
+           "s": 44,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "baseline",
+           "x": 330,
+           "y": 366,
+           "s": 34,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "offsets",
+           "x": 208.0,
+           "y": 290,
+           "s": 34,
+           "c": "orange"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "The field book has the distances along the baseline in the middle column. Offsets above the baseline go in the left column and offsets below go in the right column. We read it from X up to Y.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "The field book",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            394,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            280,
+            165
+           ],
+           "b": [
+            940,
+            165
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            280,
+            211
+           ],
+           "b": [
+            940,
+            211
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            280,
+            257
+           ],
+           "b": [
+            940,
+            257
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            280,
+            303
+           ],
+           "b": [
+            940,
+            303
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            280,
+            349
+           ],
+           "b": [
+            940,
+            349
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            280,
+            395
+           ],
+           "b": [
+            940,
+            395
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            280,
+            441
+           ],
+           "b": [
+            940,
+            441
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            280,
+            165
+           ],
+           "b": [
+            280,
+            441
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            490,
+            165
+           ],
+           "b": [
+            490,
+            441
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            730,
+            165
+           ],
+           "b": [
+            730,
+            441
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            940,
+            165
+           ],
+           "b": [
+            940,
+            441
+           ],
+           "c": "grey",
+           "width": 3
+          },
+          {
+           "o": "w",
+           "t": "above",
+           "x": 385.0,
+           "y": 196.28,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "along XY",
+           "x": 610.0,
+           "y": 196.28,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "below",
+           "x": 835.0,
+           "y": 196.28,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "",
+           "x": 385.0,
+           "y": 242.28,
+           "s": 34,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "360  Y",
+           "x": 610.0,
+           "y": 242.28,
+           "s": 34,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "",
+           "x": 835.0,
+           "y": 242.28,
+           "s": 34,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "90",
+           "x": 385.0,
+           "y": 288.28,
+           "s": 34,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "240",
+           "x": 610.0,
+           "y": 288.28,
+           "s": 34,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "",
+           "x": 835.0,
+           "y": 288.28,
+           "s": 34,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "",
+           "x": 385.0,
+           "y": 334.28,
+           "s": 34,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "180",
+           "x": 610.0,
+           "y": 334.28,
+           "s": 34,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "100",
+           "x": 835.0,
+           "y": 334.28,
+           "s": 34,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "60",
+           "x": 385.0,
+           "y": 380.28,
+           "s": 34,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "120",
+           "x": 610.0,
+           "y": 380.28,
+           "s": 34,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "",
+           "x": 835.0,
+           "y": 380.28,
+           "s": 34,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "",
+           "x": 385.0,
+           "y": 426.28,
+           "s": 34,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "0  X",
+           "x": 610.0,
+           "y": 426.28,
+           "s": 34,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "",
+           "x": 835.0,
+           "y": 426.28,
+           "s": 34,
+           "c": "white",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "To find the area, divide the field into triangles and trapezia. Above the baseline: triangle X to 120: half times 120 times 60 is 3 600. Trapezium: half of 60 plus 90, times 120, is 9 000. Last triangle: half times 120 times 90 is 5 400.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Above the baseline",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            490,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "triangle: ½ × 120 × 60 = 3 600",
+           "x": 130,
+           "y": 215,
+           "s": 48,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "trapezium: ½ (60 + 90) × 120 = 9 000",
+           "x": 130,
+           "y": 297,
+           "s": 48,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "triangle: ½ × 120 × 90 = 5 400",
+           "x": 130,
+           "y": 379,
+           "s": 48,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "sum above = 18 000 m²",
+           "x": 130,
+           "y": 461,
+           "s": 48,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Below the baseline there are two triangles, each with a base of 180 metres and a height of 100 metres: half times 180 times 100 is 9 000 each, so 18 000 square metres. The total area is 18 000 plus 18 000, which is 36 000 square metres.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Below, then the total",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "2 triangles: 2 × (½ × 180 × 100)",
+           "x": 130,
+           "y": 235,
+           "s": 48,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "= 18 000 m²",
+           "x": 130,
+           "y": 335,
+           "s": 48,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "total = 18 000 + 18 000 = 36 000 m²",
+           "x": 130,
+           "y": 435,
+           "s": 48,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Land is measured in hectares. One hectare is 10 000 square metres. So 36 000 square metres divided by 10 000 is 3.6 hectares. To draw the map, choose a scale such as 1 centimetre to 40 metres, so the baseline of 360 metres is 9 centimetres.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Hectares and the map",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            538,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "1 ha = 10 000 m²",
+           "x": 130,
+           "y": 235,
+           "s": 50,
+           "c": "grey"
+          },
+          {
+           "o": "w",
+           "t": "36 000 ÷ 10 000 = 3.6 ha",
+           "x": 130,
+           "y": 335,
+           "s": 50,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "scale 1 cm : 40 m → XY = 9 cm",
+           "x": 130,
+           "y": 435,
+           "s": 50,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "solve",
+       "title": "Survey and area",
+       "problems": [
+        {
+         "q": "Along a baseline an offset of 60 m is at 120 m from X. A triangle has base 120 m and height 60 m. Find its area (m²).",
+         "a": [
+          "3600"
+         ],
+         "hint": "½ × 120 × 60.",
+         "work": [
+          "3 600"
+         ]
+        },
+        {
+         "q": "A trapezium has parallel sides 60 m and 90 m, 120 m apart. Find its area (m²).",
+         "a": [
+          "9000"
+         ],
+         "hint": "½ (60 + 90) × 120.",
+         "work": [
+          "9 000"
+         ]
+        },
+        {
+         "q": "A field has area 36 000 m². Express this in hectares.",
+         "a": [
+          "3.6"
+         ],
+         "hint": "÷ 10 000.",
+         "work": [
+          "3.6"
+         ],
+         "unit": "ha"
+        },
+        {
+         "q": "A baseline of 360 m is drawn to a scale of 1 cm : 40 m. How many cm long is it?",
+         "a": [
+          "9"
+         ],
+         "hint": "360 ÷ 40.",
+         "work": [
+          "9"
+         ]
+        },
+        {
+         "q": "How many square metres are in 1 hectare?",
+         "a": [
+          "10000"
+         ],
+         "hint": "A square of side 100 m.",
+         "work": [
+          "10 000"
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Record a survey in a field book and find the area of the field",
+       "outcome": "Record a survey in a field book and find the area of the field",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How do we record a survey in a field book and find the area of the field?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ol",
+           "items": [
+            "Mark a <b>baseline</b> XY and measure distances along it.",
+            "At each point measure the <b>offset</b>, at right angles to the baseline.",
+            "Record distances in the middle and offsets on the left and right of the <b>field book</b>.",
+            "Divide the field into <b>triangles and trapezia</b> and add their areas.",
+            "<b>1 ha = 10 000 m²</b>."
+           ]
+          },
+          {
+           "k": "table",
+           "cols": [
+            "Shape",
+            "Area"
+           ],
+           "rows": [
+            [
+             "Triangle",
+             "½ × base × height"
+            ],
+            [
+             "Trapezium",
+             "½ (a + b) × h"
+            ],
+            [
+             "Field above the baseline",
+             "3 600 + 9 000 + 5 400 = 18 000 m²"
+            ],
+            [
+             "Whole field",
+             "36 000 m² = 3.6 ha"
+            ]
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "Convert 54 000 m² to hectares. (1 mark)",
+         "a": "5.4 ha."
+        },
+        {
+         "q": "A triangle has base 180 m and height 100 m. Find its area. (2 marks)",
+         "a": "9 000 m²."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t12q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
+     "questions": [
+      {
+       "topic": "Record a survey in a field book and find the area of the field",
+       "q": "An offset is measured:",
+       "options": [
+        {
+         "text": "At right angles to the baseline",
+         "correct": true
+        },
+        {
+         "text": "Along the baseline",
+         "correct": false
+        },
+        {
+         "text": "At 45° to it",
+         "correct": false
+        },
+        {
+         "text": "Anywhere",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Record a survey in a field book and find the area of the field",
+       "q": "1 hectare is:",
+       "options": [
+        {
+         "text": "10 000 m²",
+         "correct": true
+        },
+        {
+         "text": "100 m²",
+         "correct": false
+        },
+        {
+         "text": "1 000 m²",
+         "correct": false
+        },
+        {
+         "text": "100 000 m²",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Record a survey in a field book and find the area of the field",
+       "q": "The area of a trapezium with parallel sides 60 and 90, 120 apart, is:",
+       "options": [
+        {
+         "text": "9 000 m²",
+         "correct": true
+        },
+        {
+         "text": "18 000 m²",
+         "correct": false
+        },
+        {
+         "text": "4 500 m²",
+         "correct": false
+        },
+        {
+         "text": "7 200 m²",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Record a survey in a field book and find the area of the field",
+       "q": "A field of 36 000 m² is:",
+       "options": [
+        {
+         "text": "3.6 ha",
+         "correct": true
+        },
+        {
+         "text": "36 ha",
+         "correct": false
+        },
+        {
+         "text": "0.36 ha",
+         "correct": false
+        },
+        {
+         "text": "360 ha",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Record a survey in a field book and find the area of the field",
+       "type": "tf",
+       "q": "A field book records baseline distances and offsets.",
+       "answer": true
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "t13",
    "title": "Appreciate the use of scale drawing in real life situations",
    "outcome": "i",
    "items": [
@@ -3616,7 +7137,7 @@
      ]
     },
     {
-     "id": "t9q",
+     "id": "t13q",
      "type": "quiz",
      "title": "Quick questions",
      "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
@@ -3883,6 +7404,204 @@
     ]
    },
    {
+    "topic": "Change compass bearings into true bearings and back",
+    "q": "N 35° W as a true bearing is:",
+    "options": [
+     {
+      "text": "325°",
+      "correct": true
+     },
+     {
+      "text": "035°",
+      "correct": false
+     },
+     {
+      "text": "145°",
+      "correct": false
+     },
+     {
+      "text": "215°",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Change compass bearings into true bearings and back",
+    "q": "S 50° E as a true bearing is:",
+    "options": [
+     {
+      "text": "130°",
+      "correct": true
+     },
+     {
+      "text": "050°",
+      "correct": false
+     },
+     {
+      "text": "230°",
+      "correct": false
+     },
+     {
+      "text": "310°",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Change compass bearings into true bearings and back",
+    "q": "S 20° W as a true bearing is:",
+    "options": [
+     {
+      "text": "200°",
+      "correct": true
+     },
+     {
+      "text": "160°",
+      "correct": false
+     },
+     {
+      "text": "020°",
+      "correct": false
+     },
+     {
+      "text": "340°",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Find the bearing of one point from another using angles on a sketch",
+    "q": "The bearing of B from A is 065°. The bearing of A from B is:",
+    "options": [
+     {
+      "text": "245°",
+      "correct": true
+     },
+     {
+      "text": "115°",
+      "correct": false
+     },
+     {
+      "text": "295°",
+      "correct": false
+     },
+     {
+      "text": "025°",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Find the bearing of one point from another using angles on a sketch",
+    "q": "The bearing of X from Y is 300°. The bearing of Y from X is:",
+    "options": [
+     {
+      "text": "120°",
+      "correct": true
+     },
+     {
+      "text": "060°",
+      "correct": false
+     },
+     {
+      "text": "240°",
+      "correct": false
+     },
+     {
+      "text": "030°",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Find the bearing of one point from another using angles on a sketch",
+    "q": "North lines at two points are:",
+    "options": [
+     {
+      "text": "Parallel",
+      "correct": true
+     },
+     {
+      "text": "Perpendicular",
+      "correct": false
+     },
+     {
+      "text": "Equal in length",
+      "correct": false
+     },
+     {
+      "text": "The same line",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Solve bearing problems by scale drawing, step by step",
+    "q": "On a scale of 1 cm : 25 m, 100 m is:",
+    "options": [
+     {
+      "text": "4 cm",
+      "correct": true
+     },
+     {
+      "text": "25 cm",
+      "correct": false
+     },
+     {
+      "text": "2.5 cm",
+      "correct": false
+     },
+     {
+      "text": "10 cm",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Solve bearing problems by scale drawing, step by step",
+    "q": "At every new point in a journey we draw:",
+    "options": [
+     {
+      "text": "A new north line",
+      "correct": true
+     },
+     {
+      "text": "Nothing",
+      "correct": false
+     },
+     {
+      "text": "An east line",
+      "correct": false
+     },
+     {
+      "text": "A circle",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Solve bearing problems by scale drawing, step by step",
+    "q": "A protractor measures a bearing from:",
+    "options": [
+     {
+      "text": "North, clockwise",
+      "correct": true
+     },
+     {
+      "text": "South, anticlockwise",
+      "correct": false
+     },
+     {
+      "text": "East",
+      "correct": false
+     },
+     {
+      "text": "West",
+      "correct": false
+     }
+    ]
+   },
+   {
     "topic": "Identify angles of elevation in real life situations",
     "q": "The angle of elevation is measured:",
     "options": [
@@ -4098,6 +7817,72 @@
      },
      {
       "text": "70 m",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Record a survey in a field book and find the area of the field",
+    "q": "An offset is measured:",
+    "options": [
+     {
+      "text": "At right angles to the baseline",
+      "correct": true
+     },
+     {
+      "text": "Along the baseline",
+      "correct": false
+     },
+     {
+      "text": "At 45° to it",
+      "correct": false
+     },
+     {
+      "text": "Anywhere",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Record a survey in a field book and find the area of the field",
+    "q": "1 hectare is:",
+    "options": [
+     {
+      "text": "10 000 m²",
+      "correct": true
+     },
+     {
+      "text": "100 m²",
+      "correct": false
+     },
+     {
+      "text": "1 000 m²",
+      "correct": false
+     },
+     {
+      "text": "100 000 m²",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Record a survey in a field book and find the area of the field",
+    "q": "The area of a trapezium with parallel sides 60 and 90, 120 apart, is:",
+    "options": [
+     {
+      "text": "9 000 m²",
+      "correct": true
+     },
+     {
+      "text": "18 000 m²",
+      "correct": false
+     },
+     {
+      "text": "4 500 m²",
+      "correct": false
+     },
+     {
+      "text": "7 200 m²",
       "correct": false
      }
     ]

@@ -83,4 +83,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('The flat surface with an x axis and a y axis', 'cartesian'), ('Lines that never meet', 'parallel'), ('Lines that meet at a right angle', 'perpendicular'), ('The point where the axes cross', 'origin')])
+    import x_4_1a, x_4_1b
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, [x_4_1a, x_4_1b])
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('The flat surface with an x axis and a y axis', 'cartesian'), ('Lines that never meet', 'parallel'), ('Lines that meet at a right angle', 'perpendicular'), ('The point where the axes cross', 'origin')])

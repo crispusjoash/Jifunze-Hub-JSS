@@ -98,4 +98,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('A direction measured clockwise from north', 'bearing'), ('The ratio of drawing length to real length', 'scale'), ('The angle looking up from the horizontal', 'elevation'), ('The angle looking down from the horizontal', 'depression')])
+    import x_4_2a, x_4_2b
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, [x_4_2a, x_4_2b])
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('A direction measured clockwise from north', 'bearing'), ('The ratio of drawing length to real length', 'scale'), ('The angle looking up from the horizontal', 'elevation'), ('The angle looking down from the horizontal', 'depression')])

@@ -14,7 +14,7 @@ def assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EXAM, QZ, ROUNDS, hero='ama
     topics = []
     for i, (oid, otext) in enumerate(OUT):
         tid = 't%d' % (i + 1)
-        rv = {'type': 'revnotes', 'auto': True, 'v': 2, 'title': otext, 'outcome': '%s (KICD outcome %s)' % (otext, oid), 'sections': RV[tid], 'exam': [{'q': q, 'a': a} for q, a in EXAM.get(tid, [])]}
+        rv = {'type': 'revnotes', 'auto': True, 'v': 2, 'title': otext, 'outcome': otext if oid == '+' else '%s (KICD outcome %s)' % (otext, oid), 'sections': RV[tid], 'exam': [{'q': q, 'a': a} for q, a in EXAM.get(tid, [])]}
         topics.append({'id': tid, 'title': otext, 'outcome': oid, 'items': [
             {'id': 'nt', 'type': 'lesson', 'title': 'Watch and learn', 'pages': NT[tid]}, {'id': 'pr', 'type': 'lesson', 'title': 'Try it', 'pages': [PR[tid]]},
             {'id': 'rv', 'type': 'lesson', 'title': 'Revision notes', 'pages': [rv]},
@@ -24,5 +24,21 @@ def assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EXAM, QZ, ROUNDS, hero='ama
         n = 0
         for q in QZ[tid]:
             if 'options' in q and n < 3: A.append(dict(q)); n += 1
-    return {'id': 'g9-math-' + ID, 'title': TITLE, 'hero': hero, 'draft': True, 'kiq': KIQ, 'outcomes': [{'id': a, 'text': b, 'topic': b} for a, b in OUT], 'glossary': [{'term': a, 'def': b} for a, b in GLOSS], 'topics': topics,
+    return {'id': 'g9-math-' + ID, 'title': TITLE, 'hero': hero, 'draft': True, 'kiq': KIQ, 'outcomes': [{'id': a, 'text': b, 'topic': b} for a, b in OUT if a != '+'], 'glossary': [{'term': a, 'def': b} for a, b in GLOSS], 'topics': topics,
             'game': {'rounds': [{'clue': c, 'answer': a} for c, a in ROUNDS]}, 'assessment': {'intro': 'Answer all the questions. You will see your results at the end.', 'questions': A}}
+
+
+def combine(OUT, NT, PR, RV, EX, QZ, exts):
+    """Adds extra topics to a module. Each ext is a module with AFTER (the base topic id it follows, e.g. 't2'), OUT [('+', title)], notes(), practice(), revision(), quiz()
+    keyed e1, e2 ... Returns OUT, NT, PR, RV, EX, QZ renumbered t1..tn in the new order."""
+    base = ['t%d' % (i + 1) for i in range(len(OUT))]; seq = []
+    for i, k in enumerate(base):
+        seq.append((OUT[i], NT[k], PR[k], RV[k], EX.get(k, []), QZ[k]))
+        for x in exts:
+            if x.AFTER == k:
+                n, p, (r, e), q = x.notes(), x.practice(), x.revision(), x.quiz()
+                for j, o in enumerate(x.OUT): seq.append((o, n['e%d' % (j + 1)], p['e%d' % (j + 1)], r['e%d' % (j + 1)], e.get('e%d' % (j + 1), []), q['e%d' % (j + 1)]))
+    O2, N2, P2, R2, E2, Q2 = [], {}, {}, {}, {}, {}
+    for i, (o, n, p, r, e, q) in enumerate(seq):
+        k = 't%d' % (i + 1); O2.append(o); N2[k] = n; P2[k] = p; R2[k] = r; E2[k] = e; Q2[k] = q
+    return O2, N2, P2, R2, E2, Q2

@@ -19,15 +19,30 @@
     return out;
   };
   const glossPop = (root, mod) => root.addEventListener('click', (e) => { const s = e.target.closest('.gl'); if (!s) return; const g = ((mod && mod.glossary) || []).find((x) => (x.term || x.word || x[0]) === s.dataset.gl); if (!g) return; root.querySelectorAll('.gl-pop').forEach((n) => n.remove()); const pop = el('div', 'gl-pop', `<b>${esc(s.dataset.gl)}</b>${esc(g.def || g.meaning || g[1] || '')}`); const r = s.getBoundingClientRect(), b = root.getBoundingClientRect(), k = b.width / root.offsetWidth; pop.style.left = Math.min((r.left - b.left) / k, root.offsetWidth - 280) + 'px'; pop.style.top = ((r.bottom - b.top) / k + 6) + 'px'; root.append(pop); setTimeout(() => pop.remove(), 5000); });
-  const scene = (items, cls) => { const a = el('div', 'kp-area ' + (cls || '')); (items || []).forEach((it, i) => { const f = el('figure', 'kp-item', `<img src="${imgSrc(it.img)}" alt="" draggable="false">${it.label ? `<figcaption>${esc(it.label)}</figcaption>` : ''}<i class="kp-ring"></i><em class="kp-tag"></em>`); f.style.cssText = `left:${it.x}px;top:${it.y}px;width:${it.w}px`; f.dataset.i = i; a.append(f); }); return a; };
+  const scene = (items, cls) => { const a = el('div', 'kp-area ' + (cls || '')); (items || []).forEach((it, i) => { const f = el('figure', 'kp-item', `<img src="${imgSrc(it.img)}" alt="" draggable="false">${it.label ? `<figcaption>${esc(it.label)}</figcaption>` : ''}<i class="kp-ring"></i><em class="kp-tag"></em>`); f.style.cssText = `left:${it.x}px;top:${it.y}px;width:${it.w}px`; f.dataset.i = i; if (/^char:/.test(it.img || '')) f.classList.add('is-char'); a.append(f); }); return a; };
   const light = (area, on) => area.querySelectorAll('.kp-item').forEach((f, i) => { const lit = !on || on.includes(i); f.classList.toggle('dim', !lit); f.classList.toggle('lit', !!on && lit); });
   const ring = (area, rg, tag) => { area.querySelectorAll('.kp-ring').forEach((n) => n.classList.remove('on')); area.querySelectorAll('.kp-tag').forEach((n) => n.classList.remove('on')); if (!rg) return; const f = area.querySelectorAll('.kp-item')[rg.i]; if (!f) return; const r = f.querySelector('.kp-ring'), t = f.querySelector('.kp-tag'); r.style.cssText = `left:${rg.x * 100}%;top:${rg.y * 100}%;width:${(rg.r || 30) * 2}px;height:${(rg.r || 30) * 2}px`; void r.offsetWidth; r.classList.add('on'); if (tag) { t.textContent = tag; t.style.cssText = `left:${rg.x * 100}%;top:calc(${rg.y * 100}% + ${(rg.r || 30) + 6}px)`; t.classList.add('on'); } };
-  const pad = (title, cls) => el('div', 'kp-pad ' + (cls || ''), `<div class="kp-band"><span>${esc(title)}</span></div><div class="kp-body"></div><div class="kp-count"></div>`);
+  const pad0 = (title, cls) => el('div', 'kp-pad ' + (cls || ''), `<div class="kp-band"><span>${esc(title)}</span></div><div class="kp-body"></div><div class="kp-count"></div>`);
+  // heading bar: up to three lines, the font shrinks until the whole title fits (never chopped)
+  const fitBand = (np) => { const sp = np.querySelector('.kp-band span'); if (!sp) return; let fs = 17; const go = () => { sp.style.fontSize = 'calc(' + fs + 'px * var(--fs))'; while (fs > 10 && sp.scrollHeight > fs * 1.2 * 3 * (parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--fs')) || 1) + 2) { fs -= 1; sp.style.fontSize = 'calc(' + fs + 'px * var(--fs))'; } }; go(); requestAnimationFrame(go); };
+  const pad = (title, cls) => { const np = pad0(title, cls); setTimeout(() => fitBand(np), 0); return np; };
+  // pictures in the right panel: 1 to 4 pictures share the panel in a grid with gaps and a caption under each; the guide character is a small accent in the corner
+  const layoutPics = (area) => {
+    const all = [...area.querySelectorAll('.kp-item')]; if (!all.length || area.classList.contains('manual')) return;
+    const chars = all.filter((f) => f.classList.contains('is-char')); const pics = all.filter((f) => !chars.includes(f));
+    const AW = area.offsetWidth || 640, AH = area.offsetHeight || 452, gap = 16; let top = pics.length && chars.length ? AH - 118 : AH; if (!pics.length) return;
+    const n = Math.min(pics.length, 4), cols = n === 1 ? 1 : 2, rows = n <= 2 ? 1 : 2, H = (pics.length && chars.length ? top - gap : AH);
+    const cw = (AW - gap * (cols - 1)) / cols, ch = (H - gap * (rows - 1)) / rows;
+    pics.slice(0, 4).forEach((f, i) => { const r = Math.floor(i / cols), c = i % cols; const lastAlone = n === 3 && i === 2; const cx = lastAlone ? (AW - cw) / 2 : c * (cw + gap), cy = r * (ch + gap); const im = f.querySelector('img');
+      const put = () => { const asp = (im.naturalWidth || 1) / (im.naturalHeight || 1), cap = f.querySelector('figcaption') ? 30 : 0; let w = Math.min(cw, (ch - cap) * asp); w = Math.max(60, w); f.style.width = w + 'px'; f.style.left = (cx + (cw - w) / 2) + 'px'; f.style.top = (cy + Math.max(0, (ch - cap - w / asp) / 2)) + 'px'; };
+      put(); if (!im.complete) im.addEventListener('load', put); });
+    chars.forEach((f) => { if (pics.length) { f.style.width = '96px'; f.style.left = (AW - 100) + 'px'; f.style.top = (AH - 118) + 'px'; } });
+  };
   const strip = (sc, txt, ready) => { let b = sc.querySelector('.fsn-bar'); if (!b) { b = el('div', 'fsn-bar'); sc.append(b); } b.innerHTML = `<span>${txt}</span>`; b.classList.toggle('ready', !!ready); };
   const mod = () => (window.ictl && window.ictl.ctx && window.ictl.ctx.mod) || null;
   // typewriter: the text of an element is typed out character by character (bold and glossary words keep their markup), with a blinking cursor
   const typeIn = (root, cps = 60) => {
-    const nodes = []; const tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT); while (tw.nextNode()) nodes.push(tw.currentNode);
+    const nodes = []; const tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: (n) => (n.parentElement && n.parentElement.closest('.kp-prev')) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT }); while (tw.nextNode()) nodes.push(tw.currentNode);
     const full = nodes.map((n) => n.nodeValue), caret = el('span', 'kp-caret'), st = { done: false }; let i = 0, c = 0, timer = null;
     const finish = () => { clearTimeout(timer); nodes.forEach((n, j) => { n.nodeValue = full[j]; }); caret.remove(); st.done = true; };
     const tick = () => { while (i < nodes.length && c >= full[i].length) { i++; c = 0; } if (i >= nodes.length) return finish(); c = Math.min(full[i].length, c + 2); nodes[i].nodeValue = full[i].slice(0, c); nodes[i].parentNode.insertBefore(caret, nodes[i].nextSibling); timer = setTimeout(tick, 2000 / cps); };
@@ -41,9 +56,9 @@
   // ---------- npad: notepad + acting picture
   kinds.npad = (p, v, api) => {
     const sc = el('div', 'scene board kit'); v.append(sc); const S = p.steps, N = S.length; let k = 0;
-    const np = pad(p.title), area = scene(p.pics); sc.append(np, area); glossPop(sc, mod());
+    const np = pad(p.title, p.wide ? 'wk' : ''), area = scene(p.pics, p.wide ? 'wk' : ''); if (p.manual) area.classList.add('manual'); sc.append(np, area); layoutPics(area); glossPop(sc, mod());
     const body = np.querySelector('.kp-body'), cnt = np.querySelector('.kp-count'), ty = typer(), gimg = p.poses ? area.querySelector('.kp-item img') : null, gname = gimg ? p.pics[0].img.split(':')[1] : '';
-    const draw = () => { const s = S[k]; if (gimg) gimg.src = imgSrc('char:' + gname + ':' + p.poses[k % p.poses.length]); body.innerHTML = `<div class="kp-text">${gloss(s.t, mod())}</div>`; cnt.innerHTML = S.map((_, i) => `<i class="${i === k ? 'on' : i < k ? 'seen' : ''}"></i>`).join(''); light(area, s.on); ring(area, s.ring, s.tag); if (!fast()) sfx.play('click');
+    const draw = () => { const s = S[k]; if (gimg) gimg.src = imgSrc('char:' + gname + ':' + p.poses[k % p.poses.length]); if (s.pic) { const pim = area.querySelector('.kp-item:not(.is-char) img'); if (pim) pim.src = imgSrc(s.pic); } body.innerHTML = `<div class="kp-text">${gloss(s.t, mod())}</div>`; cnt.innerHTML = S.map((_, i) => `<i class="${i === k ? 'on' : i < k ? 'seen' : ''}"></i>`).join(''); light(area, s.on); ring(area, s.ring, s.tag); if (!fast()) sfx.play('click');
       ty.go(body.querySelector('.kp-text')); strip(sc, 'Click on Next to continue.', k === N - 1); };
     draw(); window.__kit = { kind: 'npad', steps: N, get k() { return k; } };
     return { advance: () => { if (ty.busy()) { ty.finish(); return true; } if (k < N - 1) { k++; draw(); return true; } return false; }, back: () => { if (k > 0) { k--; draw(); return true; } return false; } };

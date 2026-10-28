@@ -61,17 +61,18 @@ def worked_board(name, exs):
     return board(name + ': worked examples', beats)
 
 def _plain(t):
-    t = _re.sub(r'\f\{([^|]*)\|([^}]*)\}', r'/', t)
-    t = _re.sub(r'\^\{([^}]*)\}', r'<sup></sup>', t); return _re.sub(r'\^(-?\d+)', r'<sup></sup>', t)
+    t = _re.sub(r'\f\{([^|]*)\|([^}]*)\}', r'\1/\2', t)
+    t = _re.sub(r'\^\{([^}]*)\}', r'<sup>\1</sup>', t); return _re.sub(r'\^(-?\d+)', r'<sup>\1</sup>', t)
 
 def _say(t): return _plain(t).replace('<sup>', ' to the power ').replace('</sup>', '').replace('&nbsp;', ' ')
 
 def worked_rev(exs):
+    """one clear block per example: title, the question on separate lines, numbered steps with their reason on the next line, the answer on its own line (engine18 'wk' block)"""
+    import mathcard
     blocks = []
     for k, (q, steps, ans) in enumerate(exs):
-        blocks.append(P('<b>Example %d.</b> %s' % (k + 1, _plain(q))))
-        blocks.append(OL(*[_plain(st if isinstance(st, str) else st[0] + ' &nbsp;<i>(' + st[1] + ')</i>') for st in steps]))
-        blocks.append(P('<b>Answer:</b> %s' % _plain(ans)))
+        blocks.append({'k': 'wk', 'n': k + 1, 'q': [mathcard._esc(_plain(x)) for x in mathcard._qparts(q)],
+                       'steps': [[mathcard._esc(_plain(st if isinstance(st, str) else st[0])), '' if isinstance(st, str) else mathcard._esc(_plain(st[1]))] for st in steps], 'a': mathcard._esc(_plain(ans))})
     return Q('Worked examples', *blocks)
 
 def build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani'):
@@ -97,7 +98,8 @@ def build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani'):
             bb = B(short, head(hd), _lines(lines, bool(ops)), _flat(ops or []), clear=True)
             if short != say: bb['full'] = say
             bs.append(bb)
-        NT[k] = [board(t['name'], bs)] + ([worked_board(t['name'], t['worked'])] if t.get('worked') else [])
+        NT[k] = [board(t['name'], bs)]
+        if t.get('worked'): wb = worked_board(t['name'], t['worked']); WKREG[id(wb)] = t['worked']; NT[k].append(wb)
         PR[k] = solve(t['name'], [P_(q, a, h, w) for q, a, h, w in t['prac']])
         revs = t['revs'] if 'revs' in t else [t['rev']]
         sec = []
@@ -122,11 +124,12 @@ def build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani'):
             for bi, f in enumerate(fs):
                 bd = f(); NT['t%d' % ti].append(bd)
                 fr = frames(bd, 'g8m_%s_t%d_%d' % (ID.replace('-', '_'), ti, bi), cut)
+                FRAMES[bd['title']] = [n_ for n_, _, _ in fr]
                 imgs = []
                 for n_, short, say in fr:
                     m_ = _re.search(r'Step (\d+)', say); imgs.append((n_, ('Step %s' % m_.group(1)) if m_ else 'Result', say))
                 RV['t%d' % ti] = RV['t%d' % ti] + [Q('How it is drawn, step by step: ' + bd['title'], *[dict(FIG('Steps %d–%d' % (j + 1, min(j + 2, len(imgs))), *imgs[j:j + 2]), big=True) for j in range(0, len(imgs), 2)])]
     except ImportError: pass
-    mod = assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, GAME, hero)
+    mod = assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, GAME, hero, grade=8)
     mod['id'] = 'g8-math-' + ID
     return mod

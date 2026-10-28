@@ -11,10 +11,19 @@ from mathboard import *
 from revision import Q, P, UL, OL, TB, BOX, DIA
 
 import re as _re
-def cards(pages, gloss, guide='amani'):
-    """card-style notes (npad, like the Pre-Technical notepads) built from the written explanation of each board: one idea per card, glossary words in bold"""
+WKREG = {}      # id(worked board) -> (examples)   filled by mathspec.worked_board / add_worked, used to build one card set per example
+FRAMES = {}     # board title -> [step picture names] for the drawing boards
+
+def cards(pages, gloss, guide='amani', ctx=None):
+    """card-style notes (npad, like the Pre-Technical notepads) built from the written explanation of each board: one idea per card, glossary words in bold, a diagram of the topic in the right panel.
+    ctx = (grade, module id, topic number, topic name); a worked-example board gets one card set per example (see mathcard.py)"""
     terms = sorted([g[0] for g in gloss], key=len, reverse=True); out = []
+    try:
+        import mathcard; topic_img = mathcard.topic_pic(*ctx) if ctx else None
+    except Exception as e: mathcard = None; topic_img = None
     for pg in pages:
+        if mathcard and ctx and id(pg) in WKREG:
+            out += mathcard.worked_cards(ctx[3], WKREG[id(pg)], 'wk', guide, ctx[0], ctx[1], ctx[2]); continue
         steps = []
         for b in pg['beats']:
             sents = [x.strip() for x in _re.split(r'(?<=[.?!])\s+', b.get('full', b['say'])) if x.strip()]
@@ -23,7 +32,14 @@ def cards(pages, gloss, guide='amani'):
                 for term in terms: t = _re.sub(r'(?<![\w>])(%s)(?![\w<])' % _re.escape(term), lambda m: '<b>' + m.group(1) + '</b>', t, count=1, flags=_re.I)
                 t = _re.sub(r'^(Example\.?|Step \d+:|Remember:?)', lambda m: '<b>' + m.group(1) + '</b>', t)
                 steps.append({'t': '<p>' + t + '</p>'})
-        if steps: out.append({'type': 'npad', 'title': pg['title'], 'pics': [{'img': 'char:%s:point' % guide, 'label': '', 'x': 231, 'y': 11, 'w': 178}], 'poses': ['point', 'think', 'wave', 'point'], 'steps': steps})
+        if not steps: continue
+        fr = FRAMES.get(pg['title'])
+        if fr:   # drawing board: the card shows the step picture that goes with it (the whole drawing is built up frame by frame)
+            for j, st in enumerate(steps): st['pic'] = fr[min(len(fr) - 1, j * len(fr) // len(steps))]
+            pics = [{'img': fr[-1], 'label': '', 'x': 0, 'y': 0, 'w': 400}, {'img': 'char:%s:point' % guide, 'label': '', 'x': 0, 'y': 0, 'w': 96}]
+        elif topic_img: pics = [{'img': topic_img, 'label': '', 'x': 0, 'y': 0, 'w': 400}, {'img': 'char:%s:point' % guide, 'label': '', 'x': 0, 'y': 0, 'w': 96}]
+        else: pics = [{'img': 'char:%s:point' % guide, 'label': '', 'x': 231, 'y': 11, 'w': 178}]
+        out.append({'type': 'npad', 'title': pg['title'], 'pics': pics, 'steps': steps})
     return out
 
 def add_worked(ID, OUT, NT, RV):
@@ -35,16 +51,16 @@ def add_worked(ID, OUT, NT, RV):
     for i, (oid, otext) in enumerate(OUT):
         tid = 't%d' % (i + 1); wk = worked9.WORKED.get((ID, i + 1))
         if wk and not any('worked examples' in p.get('title', '') for p in NT[tid]):
-            NT[tid] = list(NT[tid]) + [worked_board(otext, wk)]; RV[tid] = list(RV[tid]) + [worked_rev(wk)]
+            wb = worked_board(otext, wk); WKREG[id(wb)] = wk; NT[tid] = list(NT[tid]) + [wb]; RV[tid] = list(RV[tid]) + [worked_rev(wk)]
 
-def assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EXAM, QZ, ROUNDS, hero='amani', groups=None):
+def assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EXAM, QZ, ROUNDS, hero='amani', groups=None, grade=9):
     add_worked(ID, OUT, NT, RV)
     topics = []
     for i, (oid, otext) in enumerate(OUT):
         tid = 't%d' % (i + 1)
         rv = {'type': 'revnotes', 'auto': True, 'v': 2, 'title': otext, 'outcome': otext if oid == '+' else '%s (KICD outcome %s)' % (otext, oid), 'sections': RV[tid], 'exam': [{'q': q, 'a': a} for q, a in EXAM.get(tid, [])]}
         topics.append({'id': tid, 'title': otext, 'outcome': oid, 'items': [
-            {'id': 'nt', 'type': 'lesson', 'title': 'Watch and learn', 'pages': NT[tid]}, {'id': 'nc', 'type': 'lesson', 'title': 'Notes cards', 'pages': cards(NT[tid], GLOSS, hero)}, {'id': 'pr', 'type': 'lesson', 'title': 'Try it', 'pages': PR[tid] if isinstance(PR[tid], list) else [PR[tid]]},
+            {'id': 'nt', 'type': 'lesson', 'title': 'Watch and learn', 'pages': NT[tid]}, {'id': 'nc', 'type': 'lesson', 'title': 'Notes cards', 'pages': cards(NT[tid], GLOSS, hero, (grade, ID, i + 1, otext))}, {'id': 'pr', 'type': 'lesson', 'title': 'Try it', 'pages': PR[tid] if isinstance(PR[tid], list) else [PR[tid]]},
             {'id': 'rv', 'type': 'lesson', 'title': 'Revision notes', 'pages': [rv]},
             {'id': tid + 'q', 'type': 'quiz', 'title': 'Quick questions', 'intro': 'Let us check what you learned in this topic. Try the %d questions that follow.' % len(QZ[tid]), 'questions': QZ[tid]}]})
     A = [dict(q) for tid in QZ for q in QZ[tid][:6] if 'options' in q][:0]

@@ -733,3 +733,29 @@ svg.ic { width:1em; height:1em; fill:currentColor; vertical-align:-0.14em; displ
 /* dense mind maps (more than 8 branches): two columns, tag inline, no avatars so nothing overlaps */
 .node.dense { width:340px; } .node.dense .pill { display:flex; align-items:center; justify-content:space-between; gap:8px; max-width:none; font-size:14px; padding:6px 12px 6px 22px; text-align:left; }
 .node.dense .tag { margin-top:0; flex:none; font-size:11px; }
+
+/* cards: heading bar grows (up to three lines, font fitted in JS) and the pad body takes the rest */
+.kit .kp-band { height:auto; min-height:46px; padding:6px 14px; }
+.kit .kp-band span { display:block; line-height:1.18; overflow-wrap:anywhere; }
+.kp-item figcaption { line-height:1.15; }
+.kp-area .kp-item img { max-width:100%; }
+/* worked-example cards: wider notepad, narrower picture panel */
+.kp-pad.wk { width:410px; } .kp-area.wk { left:452px; width:534px; }
+.kp-pad.wk .kp-body { padding:12px 16px 6px; overflow:auto; }
+.wk-q { background:#f6f1ff; border-left:6px solid #7b35d6; border-radius:4px; padding:7px 10px; margin:0 0 12px; font:400 calc(15px * var(--fs)) / 1.45 Arial; color:#1c1236; }
+.wk-q i { display:block; font-style:normal; font:700 calc(11px * var(--fs)) Arial; color:#e0218a; text-transform:uppercase; letter-spacing:.6px; margin-bottom:3px; }
+.wk-q span { display:block; margin:3px 0; }
+.wk-prev { margin:0 0 10px; } .wk-prev .wk-m { font-size:calc(16px * var(--fs)); color:#6a5a85; margin:0; padding:5px 0; border-bottom:1px dashed #d9c9ee; } .wk-prev .wk-m small { display:none; }
+.wk-cur { margin:2px 0 8px; padding:10px 12px 8px; background:#fff8e1; border:2px solid #e8a42b; border-radius:8px; }
+.wk-cur .wk-n { font:700 calc(12px * var(--fs)) Arial; color:#a05a00; text-transform:uppercase; letter-spacing:.6px; margin-bottom:4px; }
+.wk-m { font:700 calc(20px * var(--fs)) / 1.35 Arial; color:#1c1236; } .wk-w { font:400 calc(14px * var(--fs)) / 1.4 Arial; color:#4b3a6b; margin-top:5px; font-style:italic; }
+.wk-ans { margin:6px 0 4px; padding:10px 12px; background:#e6f7ec; border:2px solid #2e9e5b; border-radius:8px; font:700 calc(19px * var(--fs)) / 1.35 Arial; color:#0b5c2d; } .wk-ans i { display:block; font:700 calc(11px * var(--fs)) Arial; font-style:normal; letter-spacing:.6px; text-transform:uppercase; color:#2e7d4f; margin-bottom:2px; }
+
+/* revision notes: room to breathe */
+.rv-qs p, .rv-sec p { margin:0 0 14px; line-height:1.65; } .rv-qs ul, .rv-qs ol, .rv-sec ul, .rv-sec ol { margin:0 0 16px; padding-left:26px; line-height:1.6; } .rv-qs li, .rv-sec li { margin:0 0 9px; }
+.rv-qs table { margin:6px 0 18px; } .rv-qs figure, .rv-qs .rv-fig { margin:16px 0 20px; } .rv-qh { margin-bottom:14px !important; } .rv-qs { margin-top:26px; }
+.rv-wk { background:#fff; border:2px solid #d9c9ee; border-radius:10px; padding:12px 16px 14px; margin:20px 0; }
+.rv-wkh { font:800 calc(15px * var(--fs)) "Segoe UI"; color:#fff; background:#7b35d6; display:inline-block; padding:3px 14px; border-radius:14px; margin-bottom:12px; letter-spacing:.3px; }
+.rv-wkq { background:#f6f1ff; border-left:6px solid #7b35d6; border-radius:4px; padding:8px 14px 2px; margin-bottom:14px; } .rv-wkq p { margin:0 0 8px !important; font-weight:700; }
+.rv-wks { margin:0 0 12px !important; padding-left:30px !important; } .rv-wks li { margin:0 0 14px !important; } .rv-wks .m { font:700 calc(17px * var(--fs)) / 1.5 Arial; color:#1c1236; } .rv-wks .w { font:italic 400 calc(14px * var(--fs)) / 1.45 Arial; color:#5b4a7a; margin-top:2px; }
+.rv-wka { background:#e6f7ec; border:2px solid #2e9e5b; border-radius:8px; padding:8px 14px; font-weight:700; color:#0b5c2d; } .rv-wka b { display:block; font-size:11px; letter-spacing:.6px; text-transform:uppercase; color:#2e7d4f; }

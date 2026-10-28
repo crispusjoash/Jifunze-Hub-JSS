@@ -31,10 +31,10 @@
     let pen = null;
     const stroke = (pts, p, o = {}) => { if (p <= 0 || !pts.length) return; const n = Math.max(2, Math.ceil(pts.length * p)); g.strokeStyle = col(o.c); g.lineWidth = o.width || 4.5; g.lineCap = g.lineJoin = 'round'; g.beginPath(); g.moveTo(...pts[0]); for (let i = 1; i < n; i++) g.lineTo(...pts[i]); g.stroke(); if (p < 1) pen = pts[n - 1]; };
     // text with ^ _ and \f{a|b}: parsed into runs, widths measured once, letters uncovered in order
-    const parse = (str) => { const out = []; let i = 0, cur = ''; const flush = () => { if (cur) { out.push({ t: cur, k: 'n' }); cur = ''; } };
+    const parse = (str) => { str = window.ictlNorm ? window.ictlNorm(String(str)) : String(str); const out = []; let i = 0, cur = ''; const flush = () => { if (cur) { out.push({ t: cur, k: 'n' }); cur = ''; } };
       while (i < str.length) { const ch = str[i];
         if (ch === '\\' && str[i + 1] === 'f' && str[i + 2] === '{') { const e = str.indexOf('}', i), body = str.slice(i + 3, e).split('|'); flush(); out.push({ k: 'f', n: body[0], d: body[1] || '' }); i = e + 1; }
-        else if (ch === '^' || ch === '_') { flush(); let body; if (str[i + 1] === '{') { const e = str.indexOf('}', i); body = str.slice(i + 2, e); i = e + 1; } else { body = str[i + 1] || ''; i += 2; } out.push({ t: body, k: ch === '^' ? 'sup' : 'sub' }); }
+        else if ((ch === '^' || ch === '_') && i > 0 && /[A-Za-z0-9)\]}]/.test(str[i - 1]) && /[\dA-Za-z{−-]/.test(str[i + 1] || '') && str[i + 1] !== '_') { flush(); let body; if (str[i + 1] === '{') { const e = str.indexOf('}', i); body = str.slice(i + 2, e); i = e + 1; } else { body = str[i + 1] || ''; i += 2; } out.push({ t: body, k: ch === '^' ? 'sup' : 'sub' }); }
         else { cur += ch; i++; } }
       flush(); return out; };
     const write = (str, x, y, p, o = {}) => { if (p <= 0) return; const s = o.s || 40, runs = parse(String(str)), f = (sz, b) => `${b || 'bold'} ${sz}px ${FONT}`;

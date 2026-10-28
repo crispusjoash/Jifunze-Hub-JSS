@@ -1,7 +1,7 @@
 // Jifunze Hub lesson engine v2: Fusion-style mind-map menus, animated scene lessons, owl quizzes, game and assessment sections.
 // All content is JSON under /content; all art is generated from art.js. Fully offline.
 const $ = (s) => document.querySelector(s);
-const el = (t, c, h) => { const e = document.createElement(t); if (c) e.className = c; if (h != null) e.innerHTML = h; return e; };
+const el = (t, c, h) => { const e = document.createElement(t); if (c) e.className = c; if (h != null) { e.innerHTML = h; if (window.ictlTypeset) window.ictlTypeset(e); } return e; };
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 const put = (p, n) => (p.append(n), n);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));

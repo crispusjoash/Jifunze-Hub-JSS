@@ -27,6 +27,13 @@
   const fitBand = (np) => { const sp = np.querySelector('.kp-band span'); if (!sp) return; let fs = 17; const go = () => { sp.style.fontSize = 'calc(' + fs + 'px * var(--fs))'; while (fs > 10 && sp.scrollHeight > fs * 1.2 * 3 * (parseFloat(getComputedStyle(document.documentElement).getPropertyValue('--fs')) || 1) + 2) { fs -= 1; sp.style.fontSize = 'calc(' + fs + 'px * var(--fs))'; } }; go(); requestAnimationFrame(go); };
   const pad = (title, cls) => { const np = pad0(title, cls); setTimeout(() => fitBand(np), 0); return np; };
   // pictures in the right panel: 1 to 4 pictures share the panel in a grid with gaps and a caption under each; the guide character is a small accent in the corner
+  // worked-example panel (right side): the whole working at once, laid out and sized to fit without scrolling
+  const workPanel = (w, imgSrc) => {
+    const d = el('div', 'kp-work'); d.innerHTML = `<div class="kpw-head">${w.title || ''}</div>${w.diagram ? `<div class="kpw-dia"><img src="${imgSrc(w.diagram)}" alt=""></div>` : ''}<ol class="kpw-steps">${w.steps.map((st) => `<li><div class="m">${st.line}</div>${st.why ? `<div class="w">${st.why}</div>` : ''}</li>`).join('')}</ol><div class="kpw-ans"><b>${w.alabel || 'Answer'}</b>${w.answer}</div>`;
+    const fit = () => { let fs = 22, dh = w.diagram ? 170 : 0; const img = d.querySelector('.kpw-dia img'); const set = () => { d.style.setProperty('--wf', fs + 'px'); if (img) img.style.maxHeight = dh + 'px'; };
+      set(); while (d.scrollHeight > d.clientHeight + 1 && (fs > 11 || dh > 0)) { if (dh > 140) dh -= 10; else if (fs > 17) fs -= 1; else if (dh > 100) dh -= 10; else if (fs > 13) fs -= 1; else if (dh > 60) dh -= 10; else if (fs > 11) fs -= 1; else dh -= 10; set(); } };
+    setTimeout(fit, 0); const im = d.querySelector('.kpw-dia img'); if (im && !im.complete) im.addEventListener('load', fit); requestAnimationFrame(() => requestAnimationFrame(fit)); return d;
+  };
   const layoutPics = (area) => {
     const all = [...area.querySelectorAll('.kp-item')]; if (!all.length || area.classList.contains('manual')) return;
     const chars = all.filter((f) => f.classList.contains('is-char')); const pics = all.filter((f) => !chars.includes(f));
@@ -42,6 +49,7 @@
   const mod = () => (window.ictl && window.ictl.ctx && window.ictl.ctx.mod) || null;
   // typewriter: the text of an element is typed out character by character (bold and glossary words keep their markup), with a blinking cursor
   const typeIn = (root, cps = 60) => {
+    if (window.ictlTypeset) window.ictlTypeset(root);
     const nodes = []; const tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: (n) => (n.parentElement && n.parentElement.closest('.kp-prev')) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT }); while (tw.nextNode()) nodes.push(tw.currentNode);
     const full = nodes.map((n) => n.nodeValue), caret = el('span', 'kp-caret'), st = { done: false }; let i = 0, c = 0, timer = null;
     const finish = () => { clearTimeout(timer); nodes.forEach((n, j) => { n.nodeValue = full[j]; }); caret.remove(); st.done = true; };
@@ -56,7 +64,8 @@
   // ---------- npad: notepad + acting picture
   kinds.npad = (p, v, api) => {
     const sc = el('div', 'scene board kit'); v.append(sc); const S = p.steps, N = S.length; let k = 0;
-    const np = pad(p.title, p.wide ? 'wk' : ''), area = scene(p.pics, p.wide ? 'wk' : ''); if (p.manual) area.classList.add('manual'); sc.append(np, area); layoutPics(area); glossPop(sc, mod());
+    const np = pad(p.title, p.wide ? 'wk' : ''), area = scene(p.pics, p.wide ? 'wk' : ''); if (p.manual) area.classList.add('manual'); sc.append(np, area); layoutPics(area);
+    if (p.work) { area.remove(); sc.append(workPanel(p.work, imgSrc)); } glossPop(sc, mod());
     const body = np.querySelector('.kp-body'), cnt = np.querySelector('.kp-count'), ty = typer(), gimg = p.poses ? area.querySelector('.kp-item img') : null, gname = gimg ? p.pics[0].img.split(':')[1] : '';
     const draw = () => { const s = S[k]; if (gimg) gimg.src = imgSrc('char:' + gname + ':' + p.poses[k % p.poses.length]); if (s.pic) { const pim = area.querySelector('.kp-item:not(.is-char) img'); if (pim) pim.src = imgSrc(s.pic); } body.innerHTML = `<div class="kp-text">${gloss(s.t, mod())}</div>`; cnt.innerHTML = S.map((_, i) => `<i class="${i === k ? 'on' : i < k ? 'seen' : ''}"></i>`).join(''); light(area, s.on); ring(area, s.ring, s.tag); if (!fast()) sfx.play('click');
       ty.go(body.querySelector('.kp-text')); strip(sc, 'Click on Next to continue.', k === N - 1); };

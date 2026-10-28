@@ -164,7 +164,7 @@
     const sc = el('div', 'scene fz tw2'); v.append(sc); const fr = document.createElement('iframe'); fr.src = 'tower/index.html'; fr.className = 'tw-frame'; fr.title = 'Tower of Knowledge'; sc.append(fr);
     let finished = false, won = false;
     const on = (e) => { if (!fr.isConnected) { window.removeEventListener('message', on); return; } if (e.source !== fr.contentWindow) return; const d = e.data || {}; if (d.type !== 'tower') return;
-      if (d.ev === 'ready') fr.contentWindow.postMessage({ type: 'init', questions: p.questions, pass: p.pass || 6, sound: !sfx.muted }, '*');
+      if (d.ev === 'ready') fr.contentWindow.postMessage({ type: 'init', questions: (function fmt(o) { return typeof o === 'string' ? (window.ictlUni ? window.ictlUni(o) : o) : Array.isArray(o) ? o.map(fmt) : (o && typeof o === 'object') ? Object.fromEntries(Object.entries(o).map(([k, v]) => [k, fmt(v)])) : o; })(p.questions), pass: p.pass || 6, sound: !sfx.muted }, '*');
       else if (d.ev === 'pass' && !won) { won = true; api.record(true); sfx.play('cheer'); api.unlock(); bar(sc, 'Module game passed. Click on Next to continue.', true); }
       else if (d.ev === 'over') { finished = true; if (!won) pass(api, sc, false); } };
     window.addEventListener('message', on); bar(sc, 'Answer the question, then drop the block. Build 6 floors to pass.');

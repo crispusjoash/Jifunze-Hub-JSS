@@ -62,4 +62,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('The place a photograph is taken from', 'viewpoint'), ('A view from high above', 'birds eye'), ('A view from low down', 'worms eye'), ('Words that explain a photograph', 'caption'), ('Permission to take a picture', 'consent')], hero='zuri')
+    import artsx
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, artsx.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('The place a photograph is taken from', 'viewpoint'), ('A view from high above', 'birds eye'), ('A view from low down', 'worms eye'), ('Words that explain a photograph', 'caption'), ('Permission to take a picture', 'consent')], hero='zuri')

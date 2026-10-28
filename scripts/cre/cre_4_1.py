@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import crex
 
 ID, TITLE = "4-1", "The Early Church"
 KIQ = ["How can you grow spiritually as a Christian?", "How does the church today show the characteristics of the Early Church?"]
@@ -37,4 +38,5 @@ T = [
 GAME = [("The first community of Christians", "early church"), ("Togetherness among believers", "fellowship"), ("Mistreating people for their beliefs", "persecution"), ("One sent by Jesus to preach", "apostle")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    O2, T2 = crex.ext(ID, OUT, T)
+    return build(ID, TITLE, KIQ, O2, GLOSS, T2, GAME, hero='zuri')

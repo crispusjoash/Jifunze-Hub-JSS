@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import crex
 
 ID, TITLE = "5-1", "Courtship and Marriage"
 KIQ = ["Why is early marriage harmful to young people?", "How should a Christian approach courtship and marriage?"]
@@ -37,4 +38,5 @@ T = [
 GAME = [("Getting to know someone before marriage", "courtship"), ("Marriage before age 18", "early marriage"), ("Choosing not to have sex before marriage", "abstinence"), ("Faithfulness to one's spouse", "fidelity")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    O2, T2 = crex.ext(ID, OUT, T)
+    return build(ID, TITLE, KIQ, O2, GLOSS, T2, GAME, hero='zuri')

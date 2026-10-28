@@ -86,4 +86,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('A tune', 'melody'), ('A short musical sentence', 'phrase'), ('Changing a phrase a little', 'variation'), ('How loud or soft', 'dynamics'), ('The home note of a key', 'tonic')], hero='baraka')
+    import artsx
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, artsx.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('A tune', 'melody'), ('A short musical sentence', 'phrase'), ('Changing a phrase a little', 'variation'), ('How loud or soft', 'dynamics'), ('The home note of a key', 'tonic')], hero='baraka')

@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import crex
 
 ID, TITLE = "3-2", "Healing of the Ten Lepers"
 KIQ = ["How can we show gratitude to God in day-to-day life?", "What lessons do we learn from the healing of the ten lepers?"]
@@ -37,4 +38,5 @@ T = [
 GAME = [("Thankfulness", "gratitude"), ("A skin disease in Bible times", "leprosy"), ("A person from Samaria", "samaritan"), ("Trust in God", "faith")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    O2, T2 = crex.ext(ID, OUT, T)
+    return build(ID, TITLE, KIQ, O2, GLOSS, T2, GAME, hero='zuri')

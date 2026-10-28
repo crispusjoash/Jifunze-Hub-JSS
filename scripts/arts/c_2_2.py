@@ -73,4 +73,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('A pattern of long and short sounds', 'rhythm'), ('The steady pulse of music', 'beat'), ('A sign for silence', 'rest'), ('A group of beats between bar lines', 'bar'), ('Make up music on the spot', 'improvise')], hero='baraka')
+    import artsx
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, artsx.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('A pattern of long and short sounds', 'rhythm'), ('The steady pulse of music', 'beat'), ('A sign for silence', 'rest'), ('A group of beats between bar lines', 'bar'), ('Make up music on the spot', 'improvise')], hero='baraka')

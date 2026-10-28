@@ -58,4 +58,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('Killing germs on an article', 'disinfect'), ('Tiny living things that cause disease', 'germs'), ('A chemical that kills germs', 'disinfectant'), ('Pressing cloth with a hot iron', 'ironing')], hero='zuri')
+    import agrix
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, agrix.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('Killing germs on an article', 'disinfect'), ('Tiny living things that cause disease', 'germs'), ('A chemical that kills germs', 'disinfectant'), ('Pressing cloth with a hot iron', 'ironing')], hero='zuri')

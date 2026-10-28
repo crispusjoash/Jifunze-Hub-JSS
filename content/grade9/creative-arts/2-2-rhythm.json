@@ -839,7 +839,7 @@
      "pages": [
       {
        "type": "match",
-       "bg": "bright-8",
+       "bg": "bright-7",
        "char": "amani",
        "prompt": "Match each note or rest to its length in beats",
        "pairs": [
@@ -867,7 +867,7 @@
       },
       {
        "type": "scenario",
-       "bg": "bright-1",
+       "bg": "bright-8",
        "char": "amani",
        "title": "Count the bar",
        "story": "A bar in 4/4 time has a dotted minim only. How many beats are missing?",
@@ -1797,7 +1797,7 @@
      "pages": [
       {
        "type": "order",
-       "bg": "bright-2",
+       "bg": "bright-1",
        "char": "amani",
        "prompt": "Put the steps for composing a four-bar rhythm in order",
        "items": [
@@ -1810,7 +1810,7 @@
       },
       {
        "type": "sort",
-       "bg": "bright-3",
+       "bg": "bright-2",
        "char": "amani",
        "prompt": "Which part of the rhythm group does each action belong to?",
        "bins": [
@@ -2348,7 +2348,7 @@
      "pages": [
       {
        "type": "match",
-       "bg": "bright-4",
+       "bg": "bright-3",
        "char": "amani",
        "prompt": "Match each rhythm name to the note",
        "pairs": [
@@ -2372,7 +2372,7 @@
       },
       {
        "type": "order",
-       "bg": "bright-5",
+       "bg": "bright-4",
        "char": "amani",
        "prompt": "Put the dictation steps in order",
        "items": [
@@ -2734,6 +2734,365 @@
      ]
     }
    ]
+  },
+  {
+   "id": "t5",
+   "title": "Work out dotted note and rest values",
+   "outcome": "+",
+   "items": [
+    {
+     "id": "nt",
+     "type": "lesson",
+     "title": "Watch and learn",
+     "pages": [
+      {
+       "type": "board",
+       "title": "Dotted Notes and Rests",
+       "beats": [
+        {
+         "say": "In 4/4 time there are four crotchet beats in a bar. A note can be extended with a dot, which adds half its value, or a tie, which joins two notes of the same pitch into one long sound. A dotted minim lasts 3 beats (2 + 1).",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Dots and ties",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            370,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "a dot adds half the value",
+           "x": 160,
+           "y": 225,
+           "s": 44,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "a tie joins notes of the same pitch",
+           "x": 160,
+           "y": 305,
+           "s": 44,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "dotted minim: 3 beats",
+           "x": 160,
+           "y": 385,
+           "s": 44,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "dotted crotchet: 1.5; dotted quaver: 0.75",
+           "x": 160,
+           "y": 465,
+           "s": 44,
+           "c": "yellow"
+          }
+         ],
+         "clear": true,
+         "full": "In 4/4 time there are four crotchet beats in a bar. A note can be extended with a dot, which adds half its value, or a tie, which joins two notes of the same pitch into one long sound. A dotted minim lasts 3 beats (2 + 1). A dotted crotchet lasts 1.5 beats (1 + 0.5). A dotted quaver lasts three quarters of a beat (0.5 + 0.25)."
+        },
+        {
+         "say": "Rests can be dotted too: a dotted minim rest lasts 3 beats, a dotted crotchet rest 1.5 beats and a dotted quaver rest three quarters of a beat.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Dotted rests and grouping",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "dotted rests are extended the same way",
+           "x": 160,
+           "y": 225,
+           "s": 44,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "dotted crotchet + quaver = 2 beats",
+           "x": 160,
+           "y": 305,
+           "s": 44,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "dotted quaver + semiquaver = 1 beat",
+           "x": 160,
+           "y": 385,
+           "s": 44,
+           "c": "pink"
+          },
+          {
+           "o": "w",
+           "t": "fill every beat of the bar",
+           "x": 160,
+           "y": 465,
+           "s": 44,
+           "c": "yellow"
+          }
+         ],
+         "clear": true,
+         "full": "Rests can be dotted too: a dotted minim rest lasts 3 beats, a dotted crotchet rest 1.5 beats and a dotted quaver rest three quarters of a beat. In grouping, a dotted crotchet is usually followed by a quaver, and a dotted quaver by a semiquaver, so the beat is filled."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "nc",
+     "type": "lesson",
+     "title": "Notes cards",
+     "pages": [
+      {
+       "type": "npad",
+       "title": "Dotted Notes and Rests",
+       "pics": [
+        {
+         "img": "char:baraka:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p>In 4/4 time there are four crotchet beats in a <b>bar</b>. A note can be extended with a dot, which adds half its value, or a tie, which joins two notes of the same pitch into one long sound.</p>"
+        },
+        {
+         "t": "<p>A dotted minim lasts 3 beats (2 + 1). A dotted crotchet lasts 1.5 beats (1 + 0.5).</p>"
+        },
+        {
+         "t": "<p>A dotted quaver lasts three quarters of a <b>beat</b> (0.5 + 0.25).</p>"
+        },
+        {
+         "t": "<p>Rests can be dotted too: a dotted minim <b>rest</b> lasts 3 beats, a dotted crotchet rest 1.5 beats and a dotted quaver rest three quarters of a <b>beat</b>. In grouping, a dotted crotchet is usually followed by a quaver, and a dotted quaver by a semiquaver, so the beat is filled.</p>"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "pr",
+     "type": "lesson",
+     "title": "Try it",
+     "pages": [
+      {
+       "type": "match",
+       "bg": "bright-5",
+       "char": "amani",
+       "prompt": "Match the note to its length in 4/4",
+       "pairs": [
+        [
+         "Dotted minim",
+         "3 beats"
+        ],
+        [
+         "Dotted crotchet",
+         "1.5 beats"
+        ],
+        [
+         "Dotted quaver",
+         "0.75 of a beat"
+        ],
+        [
+         "Minim",
+         "2 beats"
+        ]
+       ]
+      },
+      {
+       "type": "sort",
+       "bg": "bright-6",
+       "char": "amani",
+       "prompt": "Does the pair fill exactly 2 beats or exactly 1 beat?",
+       "bins": [
+        {
+         "id": "a",
+         "label": "2 beats",
+         "icon": null
+        },
+        {
+         "id": "b",
+         "label": "1 beat",
+         "icon": null
+        }
+       ],
+       "items": [
+        {
+         "label": "Dotted crotchet + quaver",
+         "icon": null,
+         "bin": "a"
+        },
+        {
+         "label": "Dotted quaver + semiquaver",
+         "icon": null,
+         "bin": "b"
+        },
+        {
+         "label": "Minim",
+         "icon": null,
+         "bin": "a"
+        },
+        {
+         "label": "Two quavers",
+         "icon": null,
+         "bin": "b"
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "rv",
+     "type": "lesson",
+     "title": "Revision notes",
+     "pages": [
+      {
+       "type": "revnotes",
+       "auto": true,
+       "v": 2,
+       "title": "Work out dotted note and rest values",
+       "outcome": "Work out dotted note and rest values",
+       "sections": [
+        {
+         "t": "q",
+         "h": "How long are dotted notes in 4/4 time?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "table",
+           "cols": [
+            "Note",
+            "Normal, dotted"
+           ],
+           "rows": [
+            [
+             "Minim",
+             "2 beats, 3 beats"
+            ],
+            [
+             "Crotchet",
+             "1 beat, 1.5 beats"
+            ],
+            [
+             "Quaver",
+             "0.5 beat, 0.75 beat"
+            ]
+           ]
+          }
+         ]
+        }
+       ],
+       "exam": [
+        {
+         "q": "How long is a dotted crotchet? (1 mark)",
+         "a": "One and a half beats."
+        }
+       ]
+      }
+     ]
+    },
+    {
+     "id": "t5q",
+     "type": "quiz",
+     "title": "Quick questions",
+     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "questions": [
+      {
+       "topic": "Work out dotted note and rest values",
+       "q": "A dot adds:",
+       "options": [
+        {
+         "text": "half the note's value",
+         "correct": true
+        },
+        {
+         "text": "double the value",
+         "correct": false
+        },
+        {
+         "text": "nothing",
+         "correct": false
+        },
+        {
+         "text": "one whole beat",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Work out dotted note and rest values",
+       "q": "A tie joins notes of the:",
+       "options": [
+        {
+         "text": "same pitch",
+         "correct": true
+        },
+        {
+         "text": "different pitch",
+         "correct": false
+        },
+        {
+         "text": "different rhythm",
+         "correct": false
+        },
+        {
+         "text": "different key",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Work out dotted note and rest values",
+       "type": "tf",
+       "q": "A dotted quaver lasts three quarters of a beat.",
+       "answer": true
+      }
+     ]
+    }
+   ]
   }
  ],
  "game": {
@@ -2979,6 +3338,50 @@
      },
      {
       "text": "Shorter",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Work out dotted note and rest values",
+    "q": "A dot adds:",
+    "options": [
+     {
+      "text": "half the note's value",
+      "correct": true
+     },
+     {
+      "text": "double the value",
+      "correct": false
+     },
+     {
+      "text": "nothing",
+      "correct": false
+     },
+     {
+      "text": "one whole beat",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Work out dotted note and rest values",
+    "q": "A tie joins notes of the:",
+    "options": [
+     {
+      "text": "same pitch",
+      "correct": true
+     },
+     {
+      "text": "different pitch",
+      "correct": false
+     },
+     {
+      "text": "different rhythm",
+      "correct": false
+     },
+     {
+      "text": "different key",
       "correct": false
      }
     ]

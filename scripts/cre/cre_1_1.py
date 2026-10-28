@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import crex
 
 ID, TITLE = "1-1", "Work: God Worked"
 KIQ = ["Why is it important to work hard at home, school and in the community?", "How does the Bible guide us on work?"]
@@ -45,4 +46,5 @@ T = [
 GAME = [("A day of rest", "sabbath"), ("A natural ability", "talent"), ("Steady effort in work", "diligence"), ("A job a person trains for", "career")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    O2, T2 = crex.ext(ID, OUT, T)
+    return build(ID, TITLE, KIQ, O2, GLOSS, T2, GAME, hero='zuri')

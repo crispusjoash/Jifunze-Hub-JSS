@@ -87,6 +87,51 @@
        "title": "The format of a play script",
        "beats": [
         {
+         "say": "Look at the picture: Clapperboard. It shows something from real life that connects to this topic.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "The format of a play script",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            706,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_clapper",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Clapperboard",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "A script is the written text of a play. It starts with the title and the name of the playwright. Next it lists the characters, then the setting. The play is divided into acts, and the acts into scenes.",
          "ops": [
           {
@@ -285,18 +330,12 @@
        "title": "The format of a play script",
        "pics": [
         {
-         "img": "char:zuri:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_clapper",
+         "label": "Clapperboard",
+         "x": 110,
+         "y": 30,
+         "w": 420
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -317,7 +356,8 @@
         {
          "t": "<p>Stage directions describe the scenery and the actions.</p>"
         }
-       ]
+       ],
+       "photo": true
       }
      ]
     },
@@ -328,7 +368,7 @@
      "pages": [
       {
        "type": "match",
-       "bg": "bright-1",
+       "bg": "bright-6",
        "char": "amani",
        "prompt": "Match each part of a script to its purpose",
        "pairs": [
@@ -356,7 +396,7 @@
       },
       {
        "type": "sort",
-       "bg": "bright-2",
+       "bg": "bright-7",
        "char": "amani",
        "prompt": "Is it dialogue or a stage direction?",
        "bins": [
@@ -874,7 +914,7 @@
      "pages": [
       {
        "type": "order",
-       "bg": "bright-3",
+       "bg": "bright-8",
        "char": "amani",
        "prompt": "Put the steps of creating a play in order",
        "items": [
@@ -887,7 +927,7 @@
       },
       {
        "type": "scenario",
-       "bg": "bright-4",
+       "bg": "bright-1",
        "char": "amani",
        "title": "Whose script?",
        "story": "Your group is short of time and one member says: \"Let us copy a play we found online.\" What should the group do?",
@@ -1627,7 +1667,7 @@
      "pages": [
       {
        "type": "sort",
-       "bg": "bright-5",
+       "bg": "bright-2",
        "char": "amani",
        "prompt": "Is it a vocal or a physical warm-up?",
        "bins": [
@@ -1672,7 +1712,7 @@
       },
       {
        "type": "match",
-       "bg": "bright-6",
+       "bg": "bright-3",
        "char": "amani",
        "prompt": "Match each stage area to its meaning",
        "pairs": [
@@ -2003,7 +2043,7 @@
      "pages": [
       {
        "type": "scenario",
-       "bg": "bright-7",
+       "bg": "bright-4",
        "char": "amani",
        "title": "A play for change",
        "story": "Your school has a littering problem. How could a play help?",

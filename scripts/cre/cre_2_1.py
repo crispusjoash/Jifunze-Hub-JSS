@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import crex
 
 ID, TITLE = "2-1", "Christian Moral Values: Sexual Purity"
 KIQ = ["How can you live a morally upright life?", "Why should you maintain sexual purity as a Christian youth?"]
@@ -45,4 +46,5 @@ T = [
 GAME = [("Keeping free from sexual immorality", "sexual purity"), ("Choosing not to have sex before marriage", "abstinence"), ("A strong pull to do wrong", "temptation"), ("Saying no firmly and politely", "assertiveness")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    O2, T2 = crex.ext(ID, OUT, T)
+    return build(ID, TITLE, KIQ, O2, GLOSS, T2, GAME, hero='zuri')

@@ -94,4 +94,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('Three connected jumps', 'triple jump'), ('Running races of 3 000 m and more', 'long distance'), ('A picture of many small pieces', 'mosaic'), ('The surface a mosaic is stuck on', 'support'), ('Spreading effort evenly', 'pacing')], hero='amani')
+    import artsx
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, artsx.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('Three connected jumps', 'triple jump'), ('Running races of 3 000 m and more', 'long distance'), ('A picture of many small pieces', 'mosaic'), ('The surface a mosaic is stuck on', 'support'), ('Spreading effort evenly', 'pacing')], hero='amani')

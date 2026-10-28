@@ -73,4 +73,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('A pass at chest height', 'chest pass'), ('Bouncing the ball while moving', 'dribbling'), ('A symbol for a team', 'logo'), ('A large notice with picture and words', 'poster')], hero='amani')
+    import artsx
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, artsx.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('A pass at chest height', 'chest pass'), ('Bouncing the ball while moving', 'dribbling'), ('A symbol for a team', 'logo'), ('A large notice with picture and words', 'poster')], hero='amani')

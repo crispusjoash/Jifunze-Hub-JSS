@@ -74,4 +74,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('The written text of a play', 'script'), ('The person who writes a play', 'playwright'), ('Objects actors use', 'props'), ('Practising before the show', 'rehearsal'), ('The words characters say', 'dialogue')], hero='zuri')
+    import artsx
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, artsx.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('The written text of a play', 'script'), ('The person who writes a play', 'playwright'), ('Objects actors use', 'props'), ('Practising before the show', 'rehearsal'), ('The words characters say', 'dialogue')], hero='zuri')

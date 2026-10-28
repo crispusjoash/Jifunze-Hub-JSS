@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import crex
 
 ID, TITLE = "3-5", "Jesus' Ministry in Jerusalem"
 KIQ = ["Why was Jesus in conflict with the Jewish leaders?", "How can we avoid conflicts today?"]
@@ -37,4 +38,5 @@ T = [
 GAME = [("Jesus' ride into Jerusalem", "triumphant entry"), ("A cry of praise meaning save us", "hosanna"), ("House of God in Jerusalem", "temple"), ("A serious disagreement", "conflict")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    O2, T2 = crex.ext(ID, OUT, T)
+    return build(ID, TITLE, KIQ, O2, GLOSS, T2, GAME, hero='zuri')

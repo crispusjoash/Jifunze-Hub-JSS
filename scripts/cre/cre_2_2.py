@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import crex
 
 ID, TITLE = "2-2", "Woman Judge: Deborah"
 KIQ = ["What qualities make a good leader?", "How can we support those in leadership?"]
@@ -37,4 +38,5 @@ T = [
 GAME = [("A leader raised by God to rule Israel", "judge"), ("A woman who speaks God's message", "prophetess"), ("Trust in God", "faith"), ("Bravery to face danger", "courage")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    O2, T2 = crex.ext(ID, OUT, T)
+    return build(ID, TITLE, KIQ, O2, GLOSS, T2, GAME, hero='zuri')

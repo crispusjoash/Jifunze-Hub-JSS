@@ -77,4 +77,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('Studying something carefully, part by part', 'analysis'), ('A careful, fair judgement of a work', 'critique'), ('Rules against banned substances in sport', 'anti-doping'), ('The material an artwork is made of', 'medium'), ('Two numbers showing beats in a bar', 'time signature')], hero='zuri')
+    import artsx
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, artsx.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('Studying something carefully, part by part', 'analysis'), ('A careful, fair judgement of a work', 'critique'), ('Rules against banned substances in sport', 'anti-doping'), ('The material an artwork is made of', 'medium'), ('Two numbers showing beats in a bar', 'time signature')], hero='zuri')

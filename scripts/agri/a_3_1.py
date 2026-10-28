@@ -56,4 +56,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('Keeping clean to stay healthy', 'hygiene'), ('A container for rubbish', 'dustbin'), ('A channel for dirty water', 'drain'), ('A liquid that kills germs', 'disinfectant')], hero='baraka')
+    import agrix
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, agrix.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('Keeping clean to stay healthy', 'hygiene'), ('A container for rubbish', 'dustbin'), ('A channel for dirty water', 'drain'), ('A liquid that kills germs', 'disinfectant')], hero='baraka')

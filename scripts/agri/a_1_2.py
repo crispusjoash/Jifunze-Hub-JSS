@@ -52,4 +52,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('Cooked food not eaten', 'leftover'), ('Throwing away food that could be eaten', 'wastage'), ('Heating food again', 'reheating'), ('Food made unsafe by germs or dirt', 'contamination')], hero='zuri')
+    import agrix
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, agrix.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('Cooked food not eaten', 'leftover'), ('Throwing away food that could be eaten', 'wastage'), ('Heating food again', 'reheating'), ('Food made unsafe by germs or dirt', 'contamination')], hero='zuri')

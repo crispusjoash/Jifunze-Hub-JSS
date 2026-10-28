@@ -71,4 +71,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('A long pass in which the ball spins', 'spin pass'), ('A short quick flick pass', 'pop pass'), ('A kick at a ball set on the ground', 'place kick'), ('A pass ahead of the passer', 'forward pass')], hero='amani')
+    import artsx
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, artsx.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('A long pass in which the ball spins', 'spin pass'), ('A short quick flick pass', 'pop pass'), ('A kick at a ball set on the ground', 'place kick'), ('A pass ahead of the passer', 'forward pass')], hero='amani')

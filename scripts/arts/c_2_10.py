@@ -98,4 +98,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('A fine earth used for pots', 'clay'), ('A rope of clay', 'coil'), ('Threads running up and down', 'warp'), ('Thread going across', 'weft'), ('A weave with diagonal lines', 'twill')], hero='zuri')
+    import artsx
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, artsx.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('A fine earth used for pots', 'clay'), ('A rope of clay', 'coil'), ('Threads running up and down', 'warp'), ('Thread going across', 'weft'), ('A weave with diagonal lines', 'twill')], hero='zuri')

@@ -74,4 +74,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('Belonging to a place and its people', 'indigenous'), ('A Luhya game with three pieces each', 'shisima'), ('A Swahili coast game of pits and seeds', 'bao'), ('A plan for winning', 'strategy')], hero='baraka')
+    import artsx
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, artsx.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('Belonging to a place and its people', 'indigenous'), ('A Luhya game with three pieces each', 'shisima'), ('A Swahili coast game of pits and seeds', 'bao'), ('A plan for winning', 'strategy')], hero='baraka')

@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import crex
 
 ID, TITLE = "5-2", "Responsible Parenthood"
 KIQ = ["How is responsible parenthood shown?", "What is the role of parents in shaping children's character?"]
@@ -37,4 +38,5 @@ T = [
 GAME = [("Caring for children's needs", "responsible parenting"), ("Training that teaches right behaviour", "discipline"), ("Failing to give proper care", "neglect"), ("A person whose behaviour others copy", "role model")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    O2, T2 = crex.ext(ID, OUT, T)
+    return build(ID, TITLE, KIQ, O2, GLOSS, T2, GAME, hero='zuri')

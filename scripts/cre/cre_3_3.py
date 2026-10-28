@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import crex
 
 ID, TITLE = "3-3", "Parable on Prayer: A Friend at Midnight"
 KIQ = ["Why should we pray persistently?", "How does the parable of a friend at midnight guide our prayer life?"]
@@ -37,4 +38,5 @@ T = [
 GAME = [("A story Jesus told with a spiritual meaning", "parable"), ("Talking and listening to God", "prayer"), ("Not giving up; continuing to ask", "persistence"), ("Praying for others", "intercession")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    O2, T2 = crex.ext(ID, OUT, T)
+    return build(ID, TITLE, KIQ, O2, GLOSS, T2, GAME, hero='zuri')

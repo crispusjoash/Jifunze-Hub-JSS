@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import crex
 
 ID, TITLE = "4-2", "The Gifts of the Holy Spirit"
 KIQ = ["What is the role of the Holy Spirit in the life of a Christian?", "How should the gifts of the Holy Spirit be used?"]
@@ -37,4 +38,5 @@ T = [
 GAME = [("God's Spirit living in believers", "holy spirit"), ("A helper and counsellor", "advocate"), ("An ability given by the Spirit", "spiritual gift"), ("Speaking a message from God", "prophecy")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    O2, T2 = crex.ext(ID, OUT, T)
+    return build(ID, TITLE, KIQ, O2, GLOSS, T2, GAME, hero='zuri')

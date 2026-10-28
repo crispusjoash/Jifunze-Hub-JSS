@@ -67,4 +67,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('A thin pourable flour mixture', 'batter'), ('A thick flour mixture shaped by hand', 'dough'), ('Pressing and folding dough', 'kneading'), ('Makes a mixture rise', 'raising agent')], hero='zuri')
+    import agrix
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, agrix.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('A thin pourable flour mixture', 'batter'), ('A thick flour mixture shaped by hand', 'dough'), ('Pressing and folding dough', 'kneading'), ('Makes a mixture rise', 'raising agent')], hero='zuri')

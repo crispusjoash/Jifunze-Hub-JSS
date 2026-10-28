@@ -58,4 +58,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('Work a person trains for', 'career'), ('A person who starts a business', 'entrepreneur'), ('Art we can look at', 'visual'), ('A natural gift', 'talent')], hero='zuri')
+    import artsx
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, artsx.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('Work a person trains for', 'career'), ('A person who starts a business', 'entrepreneur'), ('Art we can look at', 'visual'), ('A natural gift', 'talent')], hero='zuri')

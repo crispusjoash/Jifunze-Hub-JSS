@@ -91,4 +91,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('The main message of a play', 'theme'), ('The events of a story', 'plot'), ('Strength used quickly', 'power'), ('A treble and bass stave joined', 'grand stave'), ('A curve joining two notes', 'tie')], hero='baraka')
+    import artsx
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, artsx.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('The main message of a play', 'theme'), ('The events of a story', 'plot'), ('Strength used quickly', 'power'), ('A treble and bass stave joined', 'grand stave'), ('A curve joining two notes', 'tie')], hero='baraka')

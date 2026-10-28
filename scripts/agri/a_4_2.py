@@ -62,4 +62,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('A box that uses the Sun to dry food', 'sun dryer'), ('Making food keep a long time', 'preservation'), ('A flat frame with a mesh base', 'tray'), ('A short dip in boiling water before drying', 'blanching')], hero='baraka')
+    import agrix
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, agrix.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('A box that uses the Sun to dry food', 'sun dryer'), ('Making food keep a long time', 'preservation'), ('A flat frame with a mesh base', 'tray'), ('A short dip in boiling water before drying', 'blanching')], hero='baraka')

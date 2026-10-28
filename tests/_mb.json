@@ -1,1 +1,30 @@
-[{"eval": "window.ictlFast=false; window.W=ms=>new Promise(r=>setTimeout(r,ms)); window.Q=s=>[...document.querySelectorAll(s)]; (async()=>{ ictl.setSubject(ictl.SUBJECTS[1]); await ictl.courseMenu(); await W(700); Q('.node:not(.locked)')[3].click(); await W(700); Q('.node:not(.locked)')[1].click(); for(let t=0;t<50&&!ictl.ctx.mod;t++) await W(100); })(); 'ok'", "wait": 4500}, {"eval": "(()=>{ const m=ictl.ctx.mod,t=m.topics[5],it=t.items.find(x=>x.id==='nt'); ictl.runItem(m,t,Object.assign({},it,{id:'x',pages:[it.pages[0]]})); return 1 })()", "wait": 900}, {"eval": "(()=>{ const tr=document.querySelector('.bd-ctrl .vb-track'), r=tr.getBoundingClientRect(); const ev=(t,x)=>tr.dispatchEvent(new PointerEvent(t,{clientX:x,clientY:r.top+3,pointerId:1,bubbles:true})); ev('pointerdown',r.left+r.width*0.6); ev('pointerup',r.left+r.width*0.6); return JSON.stringify({k:__board.k,steps:__board.steps,t:__board.t}) })()", "wait": 600, "shot": "sk_drag"}, {"eval": "(()=>{ const k0=__board.k,t0=__board.t; document.querySelector('.bd-ctrl .vb-f5').click(); const a=[__board.k,__board.t]; document.querySelector('.bd-ctrl .vb-b5').click(); document.querySelector('.bd-ctrl .vb-b5').click(); return JSON.stringify({before:[k0,t0],fwd:a,back2:[__board.k,__board.t]}) })()", "wait": 400, "shot": "sk_jump"}]
+[
+ {
+  "eval": "window.ictlFast=false; window.W=ms=>new Promise(r=>setTimeout(r,ms)); window.Q=s=>[...document.querySelectorAll(s)]; (async()=>{ ictl.setSubject(ictl.SUBJECTS[3]); await ictl.courseMenu(); await W(700); Q('.node:not(.locked)')[2].click(); await W(700); Q('.node:not(.locked)')[0].click(); for(let t=0;t<50&&!ictl.ctx.mod;t++) await W(100); })(); 'ok'",
+  "wait": 4500
+ },
+ {
+  "eval": "(()=>{ const m=ictl.ctx.mod,t=m.topics[1],it=t.items.find(x=>x.id==='nt'); ictl.runItem(m,t,Object.assign({},it,{id:'x',pages:[it.pages[0]]})); return 1 })()",
+  "wait": 900
+ },
+ {
+  "eval": "(()=>{ __board.seek(1,1); return 1 })()",
+  "wait": 350,
+  "shot": "mi_1_0_1"
+ },
+ {
+  "eval": "(()=>{ __board.seek(2,1); return 1 })()",
+  "wait": 350,
+  "shot": "mi_1_0_2"
+ },
+ {
+  "eval": "(()=>{ __board.seek(3,1); return 1 })()",
+  "wait": 350,
+  "shot": "mi_1_0_3"
+ },
+ {
+  "eval": "(()=>{ __board.seek(4,1); return 1 })()",
+  "wait": 350,
+  "shot": "mi_1_0_4"
+ }
+]

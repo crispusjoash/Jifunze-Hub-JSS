@@ -220,6 +220,562 @@
          "clear": true
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing the Cartesian plane",
+       "beats": [
+        {
+         "say": "Step 1. Draw a straight horizontal line with a ruler. This is the x-axis. Put an arrow on the right end.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Drawing the Cartesian plane",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            706,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ar",
+           "a": [
+            160,
+            300
+           ],
+           "b": [
+            1144,
+            300
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "x",
+           "x": 1164,
+           "y": 308,
+           "s": 34,
+           "c": "white"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Draw a vertical line that crosses the x-axis at a right angle. This is the y-axis. Put an arrow at the top.",
+         "ops": [
+          {
+           "o": "ar",
+           "a": [
+            640,
+            480
+           ],
+           "b": [
+            640,
+            96
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "y",
+           "x": 662,
+           "y": 90,
+           "s": 34,
+           "c": "white"
+          },
+          {
+           "o": "pg",
+           "pts": [
+            [
+             664,
+             300
+            ],
+            [
+             664,
+             276
+            ],
+            [
+             640,
+             276
+            ]
+           ],
+           "c": "pink",
+           "close": false
+          }
+         ]
+        },
+        {
+         "say": "Step 3. The two axes cross at the origin. Write O there. Its coordinates are (0, 0).",
+         "ops": [
+          {
+           "o": "w",
+           "t": "O",
+           "x": 618,
+           "y": 330,
+           "s": 28,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "dt",
+           "x": 640,
+           "y": 300,
+           "c": "yellow",
+           "r": 8
+          },
+          {
+           "o": "w",
+           "t": "(0, 0)",
+           "x": 710,
+           "y": 340,
+           "s": 30,
+           "c": "yellow",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 4. Choose a scale. Mark equal spaces on the x-axis. Numbers to the right of O are positive and to the left are negative.",
+         "ops": [
+          {
+           "o": "ln",
+           "a": [
+            160,
+            294
+           ],
+           "b": [
+            160,
+            306
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "−6",
+           "x": 160,
+           "y": 338,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            240,
+            294
+           ],
+           "b": [
+            240,
+            306
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "−5",
+           "x": 240,
+           "y": 338,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            320,
+            294
+           ],
+           "b": [
+            320,
+            306
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "−4",
+           "x": 320,
+           "y": 338,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            400,
+            294
+           ],
+           "b": [
+            400,
+            306
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "−3",
+           "x": 400,
+           "y": 338,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            480,
+            294
+           ],
+           "b": [
+            480,
+            306
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "−2",
+           "x": 480,
+           "y": 338,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            560,
+            294
+           ],
+           "b": [
+            560,
+            306
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "−1",
+           "x": 560,
+           "y": 338,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            720,
+            294
+           ],
+           "b": [
+            720,
+            306
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "1",
+           "x": 720,
+           "y": 338,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            800,
+            294
+           ],
+           "b": [
+            800,
+            306
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "2",
+           "x": 800,
+           "y": 338,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            880,
+            294
+           ],
+           "b": [
+            880,
+            306
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "3",
+           "x": 880,
+           "y": 338,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            960,
+            294
+           ],
+           "b": [
+            960,
+            306
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "4",
+           "x": 960,
+           "y": 338,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            1040,
+            294
+           ],
+           "b": [
+            1040,
+            306
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "5",
+           "x": 1040,
+           "y": 338,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            1120,
+            294
+           ],
+           "b": [
+            1120,
+            306
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "6",
+           "x": 1120,
+           "y": 338,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 5. Mark equal spaces on the y-axis. Numbers above O are positive and numbers below O are negative. Use the same care with the spacing.",
+         "ops": [
+          {
+           "o": "ln",
+           "a": [
+            634,
+            480
+           ],
+           "b": [
+            646,
+            480
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "−3",
+           "x": 612,
+           "y": 489,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            634,
+            420
+           ],
+           "b": [
+            646,
+            420
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "−2",
+           "x": 612,
+           "y": 429,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            634,
+            360
+           ],
+           "b": [
+            646,
+            360
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "−1",
+           "x": 612,
+           "y": 369,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            634,
+            240
+           ],
+           "b": [
+            646,
+            240
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "1",
+           "x": 612,
+           "y": 249,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            634,
+            180
+           ],
+           "b": [
+            646,
+            180
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "2",
+           "x": 612,
+           "y": 189,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            634,
+            120
+           ],
+           "b": [
+            646,
+            120
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "3",
+           "x": 612,
+           "y": 129,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "The axes divide the plane into four quadrants. The first has x and y positive, the second has x negative and y positive, the third has both negative and the fourth has x positive and y negative.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "1st (+, +)",
+           "x": 960,
+           "y": 180,
+           "s": 34,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "2nd (−, +)",
+           "x": 320,
+           "y": 180,
+           "s": 34,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "3rd (−, −)",
+           "x": 320,
+           "y": 440,
+           "s": 34,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "4th (+, −)",
+           "x": 960,
+           "y": 440,
+           "s": 34,
+           "c": "orange",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -261,6 +817,60 @@
         },
         {
          "t": "<p>Always go across before up.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing the Cartesian plane",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. Draw a straight horizontal line with a ruler.</p>"
+        },
+        {
+         "t": "<p>This is the <b>x-axis</b>. Put an arrow on the right end.</p>"
+        },
+        {
+         "t": "<p>Step 2. Draw a vertical line that crosses the <b>x-axis</b> at a right angle.</p>"
+        },
+        {
+         "t": "<p>This is the <b>y-axis</b>. Put an arrow at the top.</p>"
+        },
+        {
+         "t": "<p>Step 3. The two axes cross at the <b>origin</b>.</p>"
+        },
+        {
+         "t": "<p>Write O there. Its <b>coordinates</b> are (0, 0).</p>"
+        },
+        {
+         "t": "<p>Step 4. Choose a <b>scale</b>.</p>"
+        },
+        {
+         "t": "<p>Mark equal spaces on the <b>x-axis</b>. Numbers to the right of O are positive and to the left are negative.</p>"
+        },
+        {
+         "t": "<p>Step 5. Mark equal spaces on the <b>y-axis</b>.</p>"
+        },
+        {
+         "t": "<p>Numbers above O are positive and numbers below O are negative. Use the same care with the spacing.</p>"
+        },
+        {
+         "t": "<p>The axes divide the plane into four quadrants. The first has x and y positive, the second has x negative and y positive, the third has both negative and the fourth has x positive and y negative.</p>"
         }
        ]
       }
@@ -558,6 +1168,713 @@
          "clear": true
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Plotting points",
+       "beats": [
+        {
+         "say": "We plot four points on a plane that has been drawn already. The rule is: go across first (x), then up or down (y). Always start from the origin O.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Plotting points",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            418,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ar",
+           "a": [
+            160,
+            300
+           ],
+           "b": [
+            1144,
+            300
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "x",
+           "x": 1164,
+           "y": 308,
+           "s": 34,
+           "c": "white"
+          },
+          {
+           "o": "ar",
+           "a": [
+            640,
+            480
+           ],
+           "b": [
+            640,
+            96
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "y",
+           "x": 662,
+           "y": 90,
+           "s": 34,
+           "c": "white"
+          },
+          {
+           "o": "ln",
+           "a": [
+            160,
+            294
+           ],
+           "b": [
+            160,
+            306
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "−6",
+           "x": 160,
+           "y": 338,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            240,
+            294
+           ],
+           "b": [
+            240,
+            306
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "−5",
+           "x": 240,
+           "y": 338,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            320,
+            294
+           ],
+           "b": [
+            320,
+            306
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "−4",
+           "x": 320,
+           "y": 338,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            400,
+            294
+           ],
+           "b": [
+            400,
+            306
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "−3",
+           "x": 400,
+           "y": 338,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            480,
+            294
+           ],
+           "b": [
+            480,
+            306
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "−2",
+           "x": 480,
+           "y": 338,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            560,
+            294
+           ],
+           "b": [
+            560,
+            306
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "−1",
+           "x": 560,
+           "y": 338,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            720,
+            294
+           ],
+           "b": [
+            720,
+            306
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "1",
+           "x": 720,
+           "y": 338,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            800,
+            294
+           ],
+           "b": [
+            800,
+            306
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "2",
+           "x": 800,
+           "y": 338,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            880,
+            294
+           ],
+           "b": [
+            880,
+            306
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "3",
+           "x": 880,
+           "y": 338,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            960,
+            294
+           ],
+           "b": [
+            960,
+            306
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "4",
+           "x": 960,
+           "y": 338,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            1040,
+            294
+           ],
+           "b": [
+            1040,
+            306
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "5",
+           "x": 1040,
+           "y": 338,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            1120,
+            294
+           ],
+           "b": [
+            1120,
+            306
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "6",
+           "x": 1120,
+           "y": 338,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            634,
+            480
+           ],
+           "b": [
+            646,
+            480
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "−3",
+           "x": 612,
+           "y": 489,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            634,
+            420
+           ],
+           "b": [
+            646,
+            420
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "−2",
+           "x": 612,
+           "y": 429,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            634,
+            360
+           ],
+           "b": [
+            646,
+            360
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "−1",
+           "x": 612,
+           "y": 369,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            634,
+            240
+           ],
+           "b": [
+            646,
+            240
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "1",
+           "x": 612,
+           "y": 249,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            634,
+            180
+           ],
+           "b": [
+            646,
+            180
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "2",
+           "x": 612,
+           "y": 189,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            634,
+            120
+           ],
+           "b": [
+            646,
+            120
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "3",
+           "x": 612,
+           "y": 129,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "O",
+           "x": 618,
+           "y": 330,
+           "s": 28,
+           "c": "grey",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Plot A(3, 2). Start at O. The first number is 3, so move 3 spaces right along the x-axis. The second number is 2, so move 2 spaces up. Mark the point and label it A.",
+         "ops": [
+          {
+           "o": "ar",
+           "a": [
+            640,
+            300
+           ],
+           "b": [
+            880,
+            300
+           ],
+           "c": "green",
+           "width": 3
+          },
+          {
+           "o": "ar",
+           "a": [
+            880,
+            300
+           ],
+           "b": [
+            880,
+            180
+           ],
+           "c": "green",
+           "width": 3
+          },
+          {
+           "o": "dt",
+           "x": 880,
+           "y": 180,
+           "c": "green",
+           "r": 8
+          },
+          {
+           "o": "w",
+           "t": "A",
+           "x": 904,
+           "y": 162,
+           "s": 34,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "(3, 2)",
+           "x": 904,
+           "y": 194,
+           "s": 28,
+           "c": "green",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Plot B(−2, 2). Start at O. The first number is −2, so move 2 spaces to the left. Then move 2 spaces up. Mark the point and label it B.",
+         "ops": [
+          {
+           "o": "ar",
+           "a": [
+            640,
+            300
+           ],
+           "b": [
+            480,
+            300
+           ],
+           "c": "blue",
+           "width": 3
+          },
+          {
+           "o": "ar",
+           "a": [
+            480,
+            300
+           ],
+           "b": [
+            480,
+            180
+           ],
+           "c": "blue",
+           "width": 3
+          },
+          {
+           "o": "dt",
+           "x": 480,
+           "y": 180,
+           "c": "blue",
+           "r": 8
+          },
+          {
+           "o": "w",
+           "t": "B",
+           "x": 456,
+           "y": 162,
+           "s": 34,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "(−2, 2)",
+           "x": 456,
+           "y": 194,
+           "s": 28,
+           "c": "blue",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Plot C(−3, −2). Start at O. Move 3 spaces to the left, then 2 spaces down because the y value is negative. Mark C.",
+         "ops": [
+          {
+           "o": "ar",
+           "a": [
+            640,
+            300
+           ],
+           "b": [
+            400,
+            300
+           ],
+           "c": "pink",
+           "width": 3
+          },
+          {
+           "o": "ar",
+           "a": [
+            400,
+            300
+           ],
+           "b": [
+            400,
+            420
+           ],
+           "c": "pink",
+           "width": 3
+          },
+          {
+           "o": "dt",
+           "x": 400,
+           "y": 420,
+           "c": "pink",
+           "r": 8
+          },
+          {
+           "o": "w",
+           "t": "C",
+           "x": 376,
+           "y": 402,
+           "s": 34,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "(−3, −2)",
+           "x": 376,
+           "y": 476,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Plot D(2, −3). Start at O. Move 2 spaces to the right, then 3 spaces down. Mark D.",
+         "ops": [
+          {
+           "o": "ar",
+           "a": [
+            640,
+            300
+           ],
+           "b": [
+            800,
+            300
+           ],
+           "c": "orange",
+           "width": 3
+          },
+          {
+           "o": "ar",
+           "a": [
+            800,
+            300
+           ],
+           "b": [
+            800,
+            480
+           ],
+           "c": "orange",
+           "width": 3
+          },
+          {
+           "o": "dt",
+           "x": 800,
+           "y": 480,
+           "c": "orange",
+           "r": 8
+          },
+          {
+           "o": "w",
+           "t": "D",
+           "x": 824,
+           "y": 466,
+           "s": 34,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "(2, −3)",
+           "x": 884,
+           "y": 486,
+           "s": 28,
+           "c": "orange",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "To read the coordinates of a point do the same journey: how far across, then how far up or down. A is (3, 2). B is (−2, 2). C is (−3, −2). D is (2, −3). Each point lies in its own quadrant.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "A: quadrant 1,  B: quadrant 2",
+           "x": 230,
+           "y": 150,
+           "s": 30,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "C: quadrant 3,  D: quadrant 4",
+           "x": 230,
+           "y": 192,
+           "s": 30,
+           "c": "yellow",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -599,6 +1916,72 @@
         },
         {
          "t": "<p>Fourth: x positive, y negative. The point (−3, 2) is in the second quadrant.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Plotting points",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p>We plot four points on a plane that has been drawn already. The rule is: go across first (x), then up or down (y).</p>"
+        },
+        {
+         "t": "<p>Always start from the <b>origin</b> O.</p>"
+        },
+        {
+         "t": "<p>Plot A(3, 2). Start at O.</p>"
+        },
+        {
+         "t": "<p>The first number is 3, so move 3 spaces right along the <b>x-axis</b>. The second number is 2, so move 2 spaces up.</p>"
+        },
+        {
+         "t": "<p>Mark the point and label it A.</p>"
+        },
+        {
+         "t": "<p>Plot B(−2, 2). Start at O.</p>"
+        },
+        {
+         "t": "<p>The first number is −2, so move 2 spaces to the left. Then move 2 spaces up.</p>"
+        },
+        {
+         "t": "<p>Mark the point and label it B.</p>"
+        },
+        {
+         "t": "<p>Plot C(−3, −2). Start at O.</p>"
+        },
+        {
+         "t": "<p>Move 3 spaces to the left, then 2 spaces down because the y value is negative. Mark C.</p>"
+        },
+        {
+         "t": "<p>Plot D(2, −3). Start at O.</p>"
+        },
+        {
+         "t": "<p>Move 2 spaces to the right, then 3 spaces down. Mark D.</p>"
+        },
+        {
+         "t": "<p>To read the <b>coordinates</b> of a point do the same journey: how far across, then how far up or down. A is (3, 2).</p>"
+        },
+        {
+         "t": "<p>B is (−2, 2). C is (−3, −2).</p>"
+        },
+        {
+         "t": "<p>D is (2, −3). Each point lies in its own quadrant.</p>"
         }
        ]
       }
@@ -1256,6 +2639,1554 @@
          "clear": true
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing a linear graph",
+       "beats": [
+        {
+         "say": "We draw the graph of y = 2x + 1. First draw the axes and mark an even scale on each. Here each step on the x-axis is 1 unit and each step on the y-axis is 2 units.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Drawing a linear graph",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ar",
+           "a": [
+            550,
+            400
+           ],
+           "b": [
+            1064,
+            400
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "x",
+           "x": 1084,
+           "y": 408,
+           "s": 34,
+           "c": "white"
+          },
+          {
+           "o": "ar",
+           "a": [
+            760,
+            464
+           ],
+           "b": [
+            760,
+            120
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "y",
+           "x": 782,
+           "y": 114,
+           "s": 34,
+           "c": "white"
+          },
+          {
+           "o": "ln",
+           "a": [
+            550,
+            394
+           ],
+           "b": [
+            550,
+            406
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "−3",
+           "x": 550,
+           "y": 436,
+           "s": 24,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            620,
+            394
+           ],
+           "b": [
+            620,
+            406
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "−2",
+           "x": 620,
+           "y": 436,
+           "s": 24,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            690,
+            394
+           ],
+           "b": [
+            690,
+            406
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "−1",
+           "x": 690,
+           "y": 436,
+           "s": 24,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            830,
+            394
+           ],
+           "b": [
+            830,
+            406
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "1",
+           "x": 830,
+           "y": 436,
+           "s": 24,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            900,
+            394
+           ],
+           "b": [
+            900,
+            406
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "2",
+           "x": 900,
+           "y": 436,
+           "s": 24,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            970,
+            394
+           ],
+           "b": [
+            970,
+            406
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "3",
+           "x": 970,
+           "y": 436,
+           "s": 24,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            1040,
+            394
+           ],
+           "b": [
+            1040,
+            406
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "4",
+           "x": 1040,
+           "y": 436,
+           "s": 24,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            754,
+            464
+           ],
+           "b": [
+            766,
+            464
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "−2",
+           "x": 732,
+           "y": 473,
+           "s": 24,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            754,
+            336
+           ],
+           "b": [
+            766,
+            336
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "2",
+           "x": 732,
+           "y": 345,
+           "s": 24,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            754,
+            272
+           ],
+           "b": [
+            766,
+            272
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "4",
+           "x": 732,
+           "y": 281,
+           "s": 24,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            754,
+            208
+           ],
+           "b": [
+            766,
+            208
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "6",
+           "x": 732,
+           "y": 217,
+           "s": 24,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            754,
+            144
+           ],
+           "b": [
+            766,
+            144
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "8",
+           "x": 732,
+           "y": 153,
+           "s": 24,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "O",
+           "x": 738,
+           "y": 430,
+           "s": 28,
+           "c": "grey",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Choose x = −1. Put it in the equation: y = 2(−1) + 1 = −1. So the point is (−1, −1). Plot it: go 1 left along the x-axis, then down 1 the y-axis.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "y = 2x + 1",
+           "x": 270,
+           "y": 150,
+           "s": 44,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "x = −1:  y = 2(−1) + 1 = −1",
+           "x": 60,
+           "y": 215,
+           "s": 32,
+           "c": "blue"
+          },
+          {
+           "o": "ln",
+           "a": [
+            690.0,
+            400.384
+           ],
+           "b": [
+            690.0,
+            402.2
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            690.0,
+            404.384
+           ],
+           "b": [
+            690.0,
+            406.2
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            690.0,
+            408.384
+           ],
+           "b": [
+            690.0,
+            410.2
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            690.0,
+            412.384
+           ],
+           "b": [
+            690.0,
+            414.2
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            690.0,
+            416.384
+           ],
+           "b": [
+            690.0,
+            418.2
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            690.0,
+            420.384
+           ],
+           "b": [
+            690.0,
+            422.2
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            690.0,
+            424.384
+           ],
+           "b": [
+            690.0,
+            426.2
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            690.0,
+            428.384
+           ],
+           "b": [
+            690.0,
+            430.2
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            759.16,
+            432.0
+           ],
+           "b": [
+            755.1875,
+            432.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            750.41,
+            432.0
+           ],
+           "b": [
+            746.4375,
+            432.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            741.66,
+            432.0
+           ],
+           "b": [
+            737.6875,
+            432.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            732.91,
+            432.0
+           ],
+           "b": [
+            728.9375,
+            432.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            724.16,
+            432.0
+           ],
+           "b": [
+            720.1875,
+            432.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            715.41,
+            432.0
+           ],
+           "b": [
+            711.4375,
+            432.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            706.66,
+            432.0
+           ],
+           "b": [
+            702.6875,
+            432.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            697.91,
+            432.0
+           ],
+           "b": [
+            693.9375,
+            432.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "dt",
+           "x": 690,
+           "y": 432,
+           "c": "blue",
+           "r": 8
+          },
+          {
+           "o": "w",
+           "t": "",
+           "x": 690,
+           "y": 432,
+           "s": 34,
+           "c": "blue",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Choose x = 0. Put it in the equation: y = 2(0) + 1 = 1. So the point is (0, 1). Plot it: go nowhere along the x-axis, then up 1 the y-axis.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "y = 2x + 1",
+           "x": 270,
+           "y": 150,
+           "s": 44,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "x = 0:  y = 2(0) + 1 = 1",
+           "x": 60,
+           "y": 271,
+           "s": 32,
+           "c": "orange"
+          },
+          {
+           "o": "ln",
+           "a": [
+            760.0,
+            399.616
+           ],
+           "b": [
+            760.0,
+            397.8
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            760.0,
+            395.616
+           ],
+           "b": [
+            760.0,
+            393.8
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            760.0,
+            391.616
+           ],
+           "b": [
+            760.0,
+            389.8
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            760.0,
+            387.616
+           ],
+           "b": [
+            760.0,
+            385.8
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            760.0,
+            383.616
+           ],
+           "b": [
+            760.0,
+            381.8
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            760.0,
+            379.616
+           ],
+           "b": [
+            760.0,
+            377.8
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            760.0,
+            375.616
+           ],
+           "b": [
+            760.0,
+            373.8
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            760.0,
+            371.616
+           ],
+           "b": [
+            760.0,
+            369.8
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            760.0,
+            368.0
+           ],
+           "b": [
+            760.0,
+            368.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            760.0,
+            368.0
+           ],
+           "b": [
+            760.0,
+            368.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            760.0,
+            368.0
+           ],
+           "b": [
+            760.0,
+            368.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            760.0,
+            368.0
+           ],
+           "b": [
+            760.0,
+            368.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            760.0,
+            368.0
+           ],
+           "b": [
+            760.0,
+            368.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            760.0,
+            368.0
+           ],
+           "b": [
+            760.0,
+            368.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            760.0,
+            368.0
+           ],
+           "b": [
+            760.0,
+            368.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            760.0,
+            368.0
+           ],
+           "b": [
+            760.0,
+            368.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "dt",
+           "x": 760,
+           "y": 368,
+           "c": "orange",
+           "r": 8
+          },
+          {
+           "o": "w",
+           "t": "",
+           "x": 760,
+           "y": 368,
+           "s": 34,
+           "c": "orange",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Choose x = 1. Put it in the equation: y = 2(1) + 1 = 3. So the point is (1, 3). Plot it: go 1 right along the x-axis, then up 3 the y-axis.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "y = 2x + 1",
+           "x": 270,
+           "y": 150,
+           "s": 44,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "x = 1:  y = 2(1) + 1 = 3",
+           "x": 60,
+           "y": 327,
+           "s": 32,
+           "c": "green"
+          },
+          {
+           "o": "ln",
+           "a": [
+            830.0,
+            398.848
+           ],
+           "b": [
+            830.0,
+            393.4
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            830.0,
+            386.848
+           ],
+           "b": [
+            830.0,
+            381.4
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            830.0,
+            374.848
+           ],
+           "b": [
+            830.0,
+            369.4
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            830.0,
+            362.848
+           ],
+           "b": [
+            830.0,
+            357.4
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            830.0,
+            350.848
+           ],
+           "b": [
+            830.0,
+            345.4
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            830.0,
+            338.848
+           ],
+           "b": [
+            830.0,
+            333.4
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            830.0,
+            326.848
+           ],
+           "b": [
+            830.0,
+            321.4
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            830.0,
+            314.848
+           ],
+           "b": [
+            830.0,
+            309.4
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            760.84,
+            304.0
+           ],
+           "b": [
+            764.8125,
+            304.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            769.59,
+            304.0
+           ],
+           "b": [
+            773.5625,
+            304.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            778.34,
+            304.0
+           ],
+           "b": [
+            782.3125,
+            304.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            787.09,
+            304.0
+           ],
+           "b": [
+            791.0625,
+            304.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            795.84,
+            304.0
+           ],
+           "b": [
+            799.8125,
+            304.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            804.59,
+            304.0
+           ],
+           "b": [
+            808.5625,
+            304.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            813.34,
+            304.0
+           ],
+           "b": [
+            817.3125,
+            304.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            822.09,
+            304.0
+           ],
+           "b": [
+            826.0625,
+            304.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "dt",
+           "x": 830,
+           "y": 304,
+           "c": "green",
+           "r": 8
+          },
+          {
+           "o": "w",
+           "t": "",
+           "x": 830,
+           "y": 304,
+           "s": 34,
+           "c": "green",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Choose x = 2. Put it in the equation: y = 2(2) + 1 = 5. So the point is (2, 5). Plot it: go 2 right along the x-axis, then up 5 the y-axis.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "y = 2x + 1",
+           "x": 270,
+           "y": 150,
+           "s": 44,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "x = 2:  y = 2(2) + 1 = 5",
+           "x": 60,
+           "y": 383,
+           "s": 32,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            900.0,
+            398.08
+           ],
+           "b": [
+            900.0,
+            389.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            900.0,
+            378.08
+           ],
+           "b": [
+            900.0,
+            369.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            900.0,
+            358.08
+           ],
+           "b": [
+            900.0,
+            349.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            900.0,
+            338.08
+           ],
+           "b": [
+            900.0,
+            329.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            900.0,
+            318.08
+           ],
+           "b": [
+            900.0,
+            309.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            900.0,
+            298.08
+           ],
+           "b": [
+            900.0,
+            289.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            900.0,
+            278.08
+           ],
+           "b": [
+            900.0,
+            269.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            900.0,
+            258.08
+           ],
+           "b": [
+            900.0,
+            249.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            761.68,
+            240.0
+           ],
+           "b": [
+            769.625,
+            240.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            779.18,
+            240.0
+           ],
+           "b": [
+            787.125,
+            240.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            796.68,
+            240.0
+           ],
+           "b": [
+            804.625,
+            240.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            814.18,
+            240.0
+           ],
+           "b": [
+            822.125,
+            240.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            831.6800000000001,
+            240.0
+           ],
+           "b": [
+            839.625,
+            240.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            849.1800000000001,
+            240.0
+           ],
+           "b": [
+            857.125,
+            240.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            866.6800000000001,
+            240.0
+           ],
+           "b": [
+            874.625,
+            240.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            884.1800000000001,
+            240.0
+           ],
+           "b": [
+            892.125,
+            240.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "dt",
+           "x": 900,
+           "y": 240,
+           "c": "pink",
+           "r": 8
+          },
+          {
+           "o": "w",
+           "t": "",
+           "x": 900,
+           "y": 240,
+           "s": 34,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Choose x = 3. Put it in the equation: y = 2(3) + 1 = 7. So the point is (3, 7). Plot it: go 3 right along the x-axis, then up 7 the y-axis.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "y = 2x + 1",
+           "x": 270,
+           "y": 150,
+           "s": 44,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "x = 3:  y = 2(3) + 1 = 7",
+           "x": 60,
+           "y": 439,
+           "s": 32,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            970.0,
+            397.312
+           ],
+           "b": [
+            970.0,
+            384.6
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            970.0,
+            369.312
+           ],
+           "b": [
+            970.0,
+            356.6
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            970.0,
+            341.312
+           ],
+           "b": [
+            970.0,
+            328.6
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            970.0,
+            313.312
+           ],
+           "b": [
+            970.0,
+            300.6
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            970.0,
+            285.312
+           ],
+           "b": [
+            970.0,
+            272.6
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            970.0,
+            257.312
+           ],
+           "b": [
+            970.0,
+            244.6
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            970.0,
+            229.312
+           ],
+           "b": [
+            970.0,
+            216.6
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            970.0,
+            201.312
+           ],
+           "b": [
+            970.0,
+            188.6
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            762.52,
+            176.0
+           ],
+           "b": [
+            774.4375,
+            176.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            788.77,
+            176.0
+           ],
+           "b": [
+            800.6875,
+            176.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            815.02,
+            176.0
+           ],
+           "b": [
+            826.9375,
+            176.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            841.27,
+            176.0
+           ],
+           "b": [
+            853.1875,
+            176.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            867.52,
+            176.0
+           ],
+           "b": [
+            879.4375,
+            176.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            893.77,
+            176.0
+           ],
+           "b": [
+            905.6875,
+            176.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            920.02,
+            176.0
+           ],
+           "b": [
+            931.9375,
+            176.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            946.27,
+            176.0
+           ],
+           "b": [
+            958.1875,
+            176.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "dt",
+           "x": 970,
+           "y": 176,
+           "c": "yellow",
+           "r": 8
+          },
+          {
+           "o": "w",
+           "t": "",
+           "x": 970,
+           "y": 176,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "The points lie in a straight line. Put the ruler against them and draw a line through all of them, extending it in both directions with arrows. Label the line y = 2x + 1.",
+         "ops": [
+          {
+           "o": "ar",
+           "a": [
+            655.0,
+            464
+           ],
+           "b": [
+            1005.0,
+            144
+           ],
+           "c": "orange",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "y = 2x + 1",
+           "x": 1069.0,
+           "y": 164,
+           "s": 36,
+           "c": "orange",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Every point on the line fits the equation. Check: x = 2 gives y = 5, and the line passes through (2, 5). The line crosses the y-axis at (0, 1), where x is 0.",
+         "ops": [
+          {
+           "o": "dt",
+           "x": 900,
+           "y": 240,
+           "c": "yellow",
+           "r": 10
+          },
+          {
+           "o": "w",
+           "t": "(2, 5) is on the line",
+           "x": 610,
+           "y": 170,
+           "s": 28,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "dt",
+           "x": 760,
+           "y": 368,
+           "c": "pink",
+           "r": 10
+          },
+          {
+           "o": "w",
+           "t": "crosses the y-axis at 1",
+           "x": 610,
+           "y": 215,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -1294,6 +4225,75 @@
         },
         {
          "t": "<p>For example (3, 4) is on y = x + 1 because 3 + 1 = 4. Where the line crosses the <b>y-axis</b> is the y-intercept, which is 1 for this line.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing a linear graph",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p>We draw the graph of y = 2x + 1. First draw the axes and mark an even <b>scale</b> on each.</p>"
+        },
+        {
+         "t": "<p>Here each step on the <b>x-axis</b> is 1 unit and each step on the <b>y-axis</b> is 2 units.</p>"
+        },
+        {
+         "t": "<p>Choose x = −1. Put it in the equation: y = 2(−1) + 1 = −1.</p>"
+        },
+        {
+         "t": "<p>So the point is (−1, −1). Plot it: go 1 left along the <b>x-axis</b>, then down 1 the <b>y-axis</b>.</p>"
+        },
+        {
+         "t": "<p>Choose x = 0. Put it in the equation: y = 2(0) + 1 = 1.</p>"
+        },
+        {
+         "t": "<p>So the point is (0, 1). Plot it: go nowhere along the <b>x-axis</b>, then up 1 the <b>y-axis</b>.</p>"
+        },
+        {
+         "t": "<p>Choose x = 1. Put it in the equation: y = 2(1) + 1 = 3.</p>"
+        },
+        {
+         "t": "<p>So the point is (1, 3). Plot it: go 1 right along the <b>x-axis</b>, then up 3 the <b>y-axis</b>.</p>"
+        },
+        {
+         "t": "<p>Choose x = 2. Put it in the equation: y = 2(2) + 1 = 5.</p>"
+        },
+        {
+         "t": "<p>So the point is (2, 5). Plot it: go 2 right along the <b>x-axis</b>, then up 5 the <b>y-axis</b>.</p>"
+        },
+        {
+         "t": "<p>Choose x = 3. Put it in the equation: y = 2(3) + 1 = 7.</p>"
+        },
+        {
+         "t": "<p>So the point is (3, 7). Plot it: go 3 right along the <b>x-axis</b>, then up 7 the <b>y-axis</b>.</p>"
+        },
+        {
+         "t": "<p>The points lie in a straight line. Put the ruler against them and draw a line through all of them, extending it in both directions with arrows.</p>"
+        },
+        {
+         "t": "<p>Label the line y = 2x + 1.</p>"
+        },
+        {
+         "t": "<p>Every point on the line fits the equation. Check: x = 2 gives y = 5, and the line passes through (2, 5).</p>"
+        },
+        {
+         "t": "<p>The line crosses the <b>y-axis</b> at (0, 1), where x is 0.</p>"
         }
        ]
       }
@@ -1593,6 +4593,1057 @@
          "full": "Another graph shows water in a tank filling at a steady rate. The line rises 20 litres every minute, so after 5 minutes there are 100 litres. A steeper line means a faster rate. A flat line means no change. We use graphs to see patterns and to make predictions."
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Reading a graph",
+       "beats": [
+        {
+         "say": "A taxi charges a fixed Ksh 100 plus Ksh 50 for every kilometre. We draw a graph of the fare against distance. Draw the axes: distance in kilometres across, fare in shillings up.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Reading a graph",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            418,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ar",
+           "a": [
+            200,
+            430.0
+           ],
+           "b": [
+            824,
+            430
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "x",
+           "x": 844,
+           "y": 438,
+           "s": 34,
+           "c": "white"
+          },
+          {
+           "o": "ar",
+           "a": [
+            200,
+            430.0
+           ],
+           "b": [
+            200,
+            86.0
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "y",
+           "x": 222,
+           "y": 80.0,
+           "s": 34,
+           "c": "white"
+          },
+          {
+           "o": "ln",
+           "a": [
+            300,
+            424
+           ],
+           "b": [
+            300,
+            436
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "1",
+           "x": 300,
+           "y": 468,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            400,
+            424
+           ],
+           "b": [
+            400,
+            436
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "2",
+           "x": 400,
+           "y": 468,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            500,
+            424
+           ],
+           "b": [
+            500,
+            436
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "3",
+           "x": 500,
+           "y": 468,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            600,
+            424
+           ],
+           "b": [
+            600,
+            436
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "4",
+           "x": 600,
+           "y": 468,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            700,
+            424
+           ],
+           "b": [
+            700,
+            436
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "5",
+           "x": 700,
+           "y": 468,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            800,
+            424
+           ],
+           "b": [
+            800,
+            436
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "6",
+           "x": 800,
+           "y": 468,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            194,
+            350.0
+           ],
+           "b": [
+            206,
+            350.0
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "100",
+           "x": 172,
+           "y": 359.0,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            194,
+            270.0
+           ],
+           "b": [
+            206,
+            270.0
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "200",
+           "x": 172,
+           "y": 279.0,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            194,
+            190.0
+           ],
+           "b": [
+            206,
+            190.0
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "300",
+           "x": 172,
+           "y": 199.0,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            194,
+            110.0
+           ],
+           "b": [
+            206,
+            110.0
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "400",
+           "x": 172,
+           "y": 119.0,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "O",
+           "x": 178,
+           "y": 460,
+           "s": 28,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "distance (km)",
+           "x": 600,
+           "y": 482,
+           "s": 30,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "fare (Ksh)",
+           "x": 340,
+           "y": 125,
+           "s": 30,
+           "c": "grey",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "At 0 km the fare is already Ksh 100 because of the fixed charge. Plot (0, 100).",
+         "ops": [
+          {
+           "o": "dt",
+           "x": 200,
+           "y": 350.0,
+           "c": "yellow",
+           "r": 8
+          },
+          {
+           "o": "w",
+           "t": "",
+           "x": 200,
+           "y": 350.0,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "fixed charge",
+           "x": 330,
+           "y": 344.0,
+           "s": 30,
+           "c": "yellow",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "At 2 km the fare is 100 + 2 × 50 = Ksh 200. Plot (2, 200). At 4 km it is 100 + 4 × 50 = Ksh 300. Plot (4, 300).",
+         "ops": [
+          {
+           "o": "dt",
+           "x": 400,
+           "y": 270.0,
+           "c": "green",
+           "r": 8
+          },
+          {
+           "o": "w",
+           "t": "",
+           "x": 400,
+           "y": 270.0,
+           "s": 34,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "dt",
+           "x": 600,
+           "y": 190.0,
+           "c": "green",
+           "r": 8
+          },
+          {
+           "o": "w",
+           "t": "",
+           "x": 600,
+           "y": 190.0,
+           "s": 34,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            400.0,
+            428.08
+           ],
+           "b": [
+            400.0,
+            419.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            400.0,
+            408.08
+           ],
+           "b": [
+            400.0,
+            399.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            400.0,
+            388.08
+           ],
+           "b": [
+            400.0,
+            379.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            400.0,
+            368.08
+           ],
+           "b": [
+            400.0,
+            359.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            400.0,
+            348.08
+           ],
+           "b": [
+            400.0,
+            339.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            400.0,
+            328.08
+           ],
+           "b": [
+            400.0,
+            319.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            400.0,
+            308.08
+           ],
+           "b": [
+            400.0,
+            299.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            400.0,
+            288.08
+           ],
+           "b": [
+            400.0,
+            279.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            202.4,
+            270.0
+           ],
+           "b": [
+            213.75,
+            270.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            227.4,
+            270.0
+           ],
+           "b": [
+            238.75,
+            270.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            252.4,
+            270.0
+           ],
+           "b": [
+            263.75,
+            270.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            277.4,
+            270.0
+           ],
+           "b": [
+            288.75,
+            270.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            302.4,
+            270.0
+           ],
+           "b": [
+            313.75,
+            270.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            327.4,
+            270.0
+           ],
+           "b": [
+            338.75,
+            270.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            352.4,
+            270.0
+           ],
+           "b": [
+            363.75,
+            270.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            377.4,
+            270.0
+           ],
+           "b": [
+            388.75,
+            270.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            600.0,
+            427.12
+           ],
+           "b": [
+            600.0,
+            413.5
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            600.0,
+            397.12
+           ],
+           "b": [
+            600.0,
+            383.5
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            600.0,
+            367.12
+           ],
+           "b": [
+            600.0,
+            353.5
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            600.0,
+            337.12
+           ],
+           "b": [
+            600.0,
+            323.5
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            600.0,
+            307.12
+           ],
+           "b": [
+            600.0,
+            293.5
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            600.0,
+            277.12
+           ],
+           "b": [
+            600.0,
+            263.5
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            600.0,
+            247.12
+           ],
+           "b": [
+            600.0,
+            233.5
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            600.0,
+            217.12
+           ],
+           "b": [
+            600.0,
+            203.5
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            204.8,
+            190.0
+           ],
+           "b": [
+            227.5,
+            190.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            254.8,
+            190.0
+           ],
+           "b": [
+            277.5,
+            190.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            304.8,
+            190.0
+           ],
+           "b": [
+            327.5,
+            190.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            354.8,
+            190.0
+           ],
+           "b": [
+            377.5,
+            190.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            404.8,
+            190.0
+           ],
+           "b": [
+            427.5,
+            190.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            454.8,
+            190.0
+           ],
+           "b": [
+            477.5,
+            190.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            504.8,
+            190.0
+           ],
+           "b": [
+            527.5,
+            190.0
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "ln",
+           "a": [
+            554.8,
+            190.0
+           ],
+           "b": [
+            577.5,
+            190.0
+           ],
+           "c": "grey"
+          }
+         ]
+        },
+        {
+         "say": "Join the points with a ruler. The line rises by Ksh 50 for every 1 km, so it is a straight line.",
+         "ops": [
+          {
+           "o": "ln",
+           "a": [
+            200,
+            350.0
+           ],
+           "b": [
+            800,
+            110.0
+           ],
+           "c": "orange",
+           "width": 4
+          },
+          {
+           "o": "dt",
+           "x": 800,
+           "y": 110.0,
+           "c": "orange",
+           "r": 9
+          }
+         ]
+        },
+        {
+         "say": "To read the graph, start at 3 km on the x-axis. Go straight up to the line, then go across to the y-axis. You reach Ksh 250. So the fare for 3 km is Ksh 250.",
+         "ops": [
+          {
+           "o": "ln",
+           "a": [
+            500.0,
+            427.6
+           ],
+           "b": [
+            500.0,
+            419.0
+           ],
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            500.0,
+            407.6
+           ],
+           "b": [
+            500.0,
+            399.0
+           ],
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            500.0,
+            387.6
+           ],
+           "b": [
+            500.0,
+            379.0
+           ],
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            500.0,
+            367.6
+           ],
+           "b": [
+            500.0,
+            359.0
+           ],
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            500.0,
+            347.6
+           ],
+           "b": [
+            500.0,
+            339.0
+           ],
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            500.0,
+            327.6
+           ],
+           "b": [
+            500.0,
+            319.0
+           ],
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            500.0,
+            307.6
+           ],
+           "b": [
+            500.0,
+            299.0
+           ],
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            500.0,
+            287.6
+           ],
+           "b": [
+            500.0,
+            279.0
+           ],
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            500.0,
+            267.6
+           ],
+           "b": [
+            500.0,
+            259.0
+           ],
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            500.0,
+            247.6
+           ],
+           "b": [
+            500.0,
+            239.0
+           ],
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            496.4,
+            230.0
+           ],
+           "b": [
+            483.5,
+            230.0
+           ],
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            466.4,
+            230.0
+           ],
+           "b": [
+            453.5,
+            230.0
+           ],
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            436.4,
+            230.0
+           ],
+           "b": [
+            423.5,
+            230.0
+           ],
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            406.4,
+            230.0
+           ],
+           "b": [
+            393.5,
+            230.0
+           ],
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            376.4,
+            230.0
+           ],
+           "b": [
+            363.5,
+            230.0
+           ],
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            346.4,
+            230.0
+           ],
+           "b": [
+            333.5,
+            230.0
+           ],
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            316.4,
+            230.0
+           ],
+           "b": [
+            303.5,
+            230.0
+           ],
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            286.4,
+            230.0
+           ],
+           "b": [
+            273.5,
+            230.0
+           ],
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            256.4,
+            230.0
+           ],
+           "b": [
+            243.5,
+            230.0
+           ],
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            226.39999999999998,
+            230.0
+           ],
+           "b": [
+            213.5,
+            230.0
+           ],
+           "c": "pink"
+          },
+          {
+           "o": "dt",
+           "x": 500,
+           "y": 230.0,
+           "c": "pink",
+           "r": 10
+          },
+          {
+           "o": "w",
+           "t": "3 km  →  Ksh 250",
+           "x": 650.0,
+           "y": 310.0,
+           "s": 38,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "The steeper the line, the faster the fare rises. A flat line would mean the quantity does not change. Graphs help us read values and predict.",
+         "ops": []
+        }
+       ]
       }
      ]
     },
@@ -1634,6 +5685,57 @@
         },
         {
          "t": "<p>We use graphs to see patterns and to make predictions.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Reading a graph",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p>A taxi charges a fixed Ksh 100 plus Ksh 50 for every kilometre. We draw a graph of the fare against distance.</p>"
+        },
+        {
+         "t": "<p>Draw the axes: distance in kilometres across, fare in shillings up.</p>"
+        },
+        {
+         "t": "<p>At 0 km the fare is already Ksh 100 because of the fixed charge. Plot (0, 100).</p>"
+        },
+        {
+         "t": "<p>At 2 km the fare is 100 + 2 × 50 = Ksh 200. Plot (2, 200).</p>"
+        },
+        {
+         "t": "<p>At 4 km it is 100 + 4 × 50 = Ksh 300. Plot (4, 300).</p>"
+        },
+        {
+         "t": "<p>Join the points with a ruler. The line rises by Ksh 50 for every 1 km, so it is a straight line.</p>"
+        },
+        {
+         "t": "<p>To read the graph, start at 3 km on the <b>x-axis</b>. Go straight up to the line, then go across to the <b>y-axis</b>.</p>"
+        },
+        {
+         "t": "<p>You reach Ksh 250. So the fare for 3 km is Ksh 250.</p>"
+        },
+        {
+         "t": "<p>The steeper the line, the faster the fare rises. A flat line would mean the quantity does not change.</p>"
+        },
+        {
+         "t": "<p>Graphs help us read values and predict.</p>"
         }
        ]
       }

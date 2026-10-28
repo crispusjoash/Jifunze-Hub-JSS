@@ -72,6 +72,10 @@ def build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani'):
             if q[0] == 'm': qs.append(mcq(t['name'], q[1], q[2], q[3]))
             else: qs.append(tf(t['name'], q[1], q[2]))
         QZ[k] = qs
+    try:
+        import drawreg
+        for ti, fs in drawreg.REG.get(ID, {}).items(): NT['t%d' % ti] = NT['t%d' % ti] + [f() for f in fs]
+    except ImportError: pass
     mod = assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, GAME, hero)
     mod['id'] = 'g8-math-' + ID
     return mod

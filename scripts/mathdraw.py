@@ -1,0 +1,117 @@
+"""Step-by-step drawing toolkit for the maths board (compass and ruler constructions, axes and graphs, nets).
+A drawing is a list of steps (say, [ops]); seq() turns it into a board where every step is one beat and the ink of earlier steps stays on the board.
+Board is 1280 x 640; keep all ink above y = 488 (the explanation strip starts at y = 498).
+Run  python scripts/mathdraw.py  to render every drawing board to scratchpad PNGs for checking."""
+import sys, os, math
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from mathboard import *
+
+def D(a, b): return math.hypot(a[0] - b[0], a[1] - b[1])
+def pol(c, r, a): return (c[0] + r * math.cos(math.radians(a)), c[1] - r * math.sin(math.radians(a)))      # a = paper angle (anticlockwise from the right)
+def ang(c, p): return math.degrees(math.atan2(-(p[1] - c[1]), p[0] - c[0]))
+def mid(a, b): return ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2)
+def arc(c, r, a0, a1, col=OR): return ANG(c[0], c[1], r, a0, a1, col)
+def thru(c, r, p, span=20, col=OR):
+    """a short compass arc centred c that passes through p"""
+    a = ang(c, p); return arc(c, r, a - span, a + span, col)
+def cc(c1, r1, c2, r2):
+    """the two points where circles meet, upper one first"""
+    d = D(c1, c2); a = (r1 * r1 - r2 * r2 + d * d) / (2 * d); h = math.sqrt(max(r1 * r1 - a * a, 0)); ux, uy = (c2[0] - c1[0]) / d, (c2[1] - c1[1]) / d
+    mx, my = c1[0] + a * ux, c1[1] + a * uy
+    return sorted([(mx + h * uy, my - h * ux), (mx - h * uy, my + h * ux)], key=lambda p: p[1])
+def dot(p, col=Y, r=7): return DT(p[0], p[1], col, r)
+def lab(t, p, dx=0, dy=0, col=WH, s=40): return W(t, p[0] + dx, p[1] + dy, s=s, c=col, k='center')
+def named(t, p, dx=0, dy=0, col=Y, s=40): return [dot(p, col), lab(t, p, dx, dy, col, s)]
+def seg(a, b, col=WH, w=None): return LN(a, b, col, width=w)
+def ext(a, b, k=1.0):
+    """the point on line a-b a fraction k past b"""
+    return (b[0] + (b[0] - a[0]) * k, b[1] + (b[1] - a[1]) * k)
+def tick(p, a, col=PK, l=11):
+    """a short cross-mark through p on a line of paper angle a (marks equal lengths)"""
+    q = pol(p, l, a + 90); r = pol(p, l, a - 90); return LN(q, r, col, width=4)
+def pencil(c, r, a=35, col=GY):
+    """dashed radius showing where the compass point and pencil are"""
+    return DASH(c, pol(c, r, a), col, n=12)
+def foot(p, a, b):
+    """foot of the perpendicular from p to line a-b"""
+    ax, ay = a; bx, by = b; t = ((p[0] - ax) * (bx - ax) + (p[1] - ay) * (by - ay)) / ((bx - ax) ** 2 + (by - ay) ** 2); return (ax + t * (bx - ax), ay + t * (by - ay))
+def line_x(p1, p2, p3, p4):
+    """intersection of line p1-p2 with line p3-p4"""
+    x1, y1 = p1; x2, y2 = p2; x3, y3 = p3; x4, y4 = p4; d = (x1 - x2) * (y3 - y4) - (y1 - y2) * (x3 - x4)
+    t = ((x1 - x3) * (y3 - y4) - (y1 - y3) * (x3 - x4)) / d; return (x1 + t * (x2 - x1), y1 + t * (y2 - y1))
+
+def flat(x):
+    out = []
+    for o in x:
+        if isinstance(o, list): out.extend(flat(o))
+        elif o: out.append(o)
+    return out
+
+def seq(title, steps, hd=None):
+    """steps: [(say, [ops])]. Ink accumulates from step to step; the first step wipes the board."""
+    beats = []
+    for i, (say, ops) in enumerate(steps):
+        assert len(say) <= 245, (title, i, len(say))
+        beats.append(B(say, head(hd or title) if i == 0 else None, flat(ops), clear=(i == 0)))
+    return board(title, beats)
+
+class Ax:
+    """a Cartesian plane drawn with ink.  ox, oy = pixel of the origin; ux, uy = pixels per unit"""
+    def __init__(self, ox, oy, ux, uy, xmin, xmax, ymin, ymax, xs=1, ys=1, ls=26):
+        self.ox, self.oy, self.ux, self.uy, self.xmin, self.xmax, self.ymin, self.ymax, self.xs, self.ys, self.ls = ox, oy, ux, uy, xmin, xmax, ymin, ymax, xs, ys, ls
+    def p(self, x, y): return (self.ox + x * self.ux, self.oy - y * self.uy)
+    def xaxis(self): return [AR(self.p(self.xmin, 0), (self.p(self.xmax, 0)[0] + 24, self.oy), WH), W('x', self.p(self.xmax, 0)[0] + 44, self.oy + 8, s=34, c=WH)]
+    def yaxis(self): return [AR(self.p(0, self.ymin), (self.ox, self.p(0, self.ymax)[1] - 24), WH), W('y', self.ox + 22, self.p(0, self.ymax)[1] - 30, s=34, c=WH)]
+    def xticks(self):
+        o = []
+        for x in range(self.xmin, self.xmax + 1, self.xs):
+            if x: o += [LN((self.p(x, 0)[0], self.oy - 6), (self.p(x, 0)[0], self.oy + 6), WH), W(n(x), self.p(x, 0)[0], self.oy + 12 + self.ls, s=self.ls, c=GY, k='center')]
+        return o
+    def yticks(self):
+        o = []
+        for y in range(self.ymin, self.ymax + 1, self.ys):
+            if y: o += [LN((self.ox - 6, self.p(0, y)[1]), (self.ox + 6, self.p(0, y)[1]), WH), W(n(y), self.ox - 28, self.p(0, y)[1] + 9, s=self.ls, c=GY, k='center')]
+        return o
+    def origin(self): return [W('O', self.ox - 22, self.oy + 30, s=28, c=GY, k='center')]
+    def grid(self):
+        o = []
+        for x in range(self.xmin, self.xmax + 1, self.xs):
+            if x: o.append(LN((self.p(x, self.ymin)[0], self.p(x, self.ymin)[1]), (self.p(x, self.ymax)[0], self.p(x, self.ymax)[1]), GY, width=1))
+        for y in range(self.ymin, self.ymax + 1, self.ys):
+            if y: o.append(LN(self.p(self.xmin, y), self.p(self.xmax, y), GY, width=1))
+        return o
+    def guide(self, x, y, col=GY):
+        """dashed lines from the axes to the point (x, y)"""
+        return DASH(self.p(x, 0), self.p(x, y), col, n=8) + DASH(self.p(0, y), self.p(x, y), col, n=8)
+    def pt(self, x, y, name, dx=18, dy=-18, col=Y): return [dot(self.p(x, y), col, 8), lab(name, self.p(x, y), dx, dy, col, 34)]
+
+# ================================================================ rendering for checking (a rough picture of what the board will show)
+def render(bd, path_prefix):
+    from PIL import Image, ImageDraw, ImageFont
+    f = lambda s: ImageFont.truetype('C:/Windows/Fonts/arial.ttf', int(s))
+    cols = {'yellow': (250, 225, 80), 'blue': (110, 170, 255), 'orange': (255, 160, 60), 'pink': (255, 130, 190), 'green': (110, 220, 130), 'red': (255, 90, 90), 'purple': (190, 140, 255), 'white': (245, 245, 245), 'grey': (150, 150, 150)}
+    ops_all = []
+    for i, b in enumerate(bd['beats']):
+        if b.get('clear'): ops_all = []
+        ops_all = ops_all + b['ops']
+        im = Image.new('RGB', (1280, 640), (30, 50, 40)); dr = ImageDraw.Draw(im); dr.line([(0, 498), (1280, 498)], fill=(90, 90, 90), width=1)
+        for o in ops_all:
+            c = cols.get(o.get('c'), (240, 240, 240)); k = o['o']; w = int(o.get('width') or 3)
+            if k == 'ln' or k == 'ar': dr.line([tuple(o['a']), tuple(o['b'])], fill=c, width=w)
+            elif k == 'ci' and False: pass
+            elif k == 'ci': dr.ellipse([o['x'] - o['r'], o['y'] - o['r'], o['x'] + o['r'], o['y'] + o['r']], outline=c, width=w)
+            elif k == 'arc':
+                rx = o.get('rx') or o.get('r'); ry = o.get('ry') or o.get('r'); pts = [(o['x'] + rx * math.cos(o['a0'] + (o['a1'] - o['a0']) * t / 30), o['y'] + ry * math.sin(o['a0'] + (o['a1'] - o['a0']) * t / 30)) for t in range(31)]; dr.line(pts, fill=c, width=w)
+            elif k == 'ov': dr.ellipse([o['x'] - o['rx'], o['y'] - o['ry'], o['x'] + o['rx'], o['y'] + o['ry']], outline=c, width=w)
+            elif k == 'dt': dr.ellipse([o['x'] - o['r'], o['y'] - o['r'], o['x'] + o['r'], o['y'] + o['r']], fill=c)
+            elif k == 'pg':
+                pts = [tuple(p) for p in o['pts']]
+                if o.get('fill'): dr.polygon(pts, fill=(60, 80, 100))
+                dr.line(pts + ([pts[0]] if o.get('close', True) else []), fill=c, width=w)
+            elif k == 'bx': dr.rectangle([o['x'], o['y'], o['x'] + o['w'], o['y'] + o['h']], outline=c, width=w)
+            elif k == 'w':
+                t = o['t'].replace('\\f{', '').replace('|', '/').replace('}', ''); s = o.get('s', 42); fnt = f(s * 0.8); tw = dr.textlength(t, font=fnt)
+                x = o['x'] - (tw / 2 if o.get('k') == 'center' else 0); dr.text((x, o['y'] - s * 0.75), t, fill=c, font=fnt)
+        dr.text((20, 505), b['say'][:120], fill=(255, 255, 255), font=f(20))
+        im.save('%s_%02d.png' % (path_prefix, i))
+    return len(bd['beats'])

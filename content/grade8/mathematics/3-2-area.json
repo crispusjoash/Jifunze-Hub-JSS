@@ -209,6 +209,193 @@
          "clear": true
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Area of a circle",
+       "beats": [
+        {
+         "say": "Draw a circle of radius r. We want its area, the amount of surface inside it.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Area of a circle",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            442,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ci",
+           "x": 300,
+           "y": 280,
+           "r": 120,
+           "c": "blue"
+          },
+          {
+           "o": "ln",
+           "a": [
+            300,
+            280
+           ],
+           "b": [
+            403.92304845413264,
+            220.0
+           ],
+           "c": "green",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "r",
+           "x": 363.15767664977295,
+           "y": 231.0,
+           "s": 34,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Cut the circle into 8 equal sectors, like slices of a pizza, by drawing four diameters.",
+         "ops": [
+          {
+           "o": "ln",
+           "a": [
+            420.0,
+            280.0
+           ],
+           "b": [
+            180.0,
+            280.0
+           ],
+           "c": "orange",
+           "width": 2
+          },
+          {
+           "o": "ln",
+           "a": [
+            384.8528137423857,
+            195.1471862576143
+           ],
+           "b": [
+            215.1471862576143,
+            364.8528137423857
+           ],
+           "c": "orange",
+           "width": 2
+          },
+          {
+           "o": "ln",
+           "a": [
+            300.0,
+            160.0
+           ],
+           "b": [
+            300.0,
+            400.0
+           ],
+           "c": "orange",
+           "width": 2
+          },
+          {
+           "o": "ln",
+           "a": [
+            215.1471862576143,
+            195.1471862576143
+           ],
+           "b": [
+            384.8528137423857,
+            364.8528137423857
+           ],
+           "c": "orange",
+           "width": 2
+          }
+         ]
+        },
+        {
+         "say": "Now open the slices out and fit them together point to tail in a row. They make a shape that looks nearly like a rectangle.",
+         "ops": [
+          {
+           "o": "pg",
+           "pts": [
+            [
+             560,
+             250
+            ],
+            [
+             980,
+             250
+            ],
+            [
+             980,
+             370
+            ],
+            [
+             560,
+             370
+            ]
+           ],
+           "c": "pink",
+           "close": true
+          }
+         ]
+        },
+        {
+         "say": "The two long sides together make up the whole circumference, so each is half the circumference. Half of 2πr is πr. So the length of the rectangle is πr.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "length = πr",
+           "x": 770,
+           "y": 235,
+           "s": 36,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "The width of the rectangle is the height of a slice, which is the radius r.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "width = r",
+           "x": 1010,
+           "y": 320,
+           "s": 36,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Area of a rectangle = length × width = πr × r = πr². So the area of a circle is A = πr². For r = 7 cm: A = 22/7 × 7 × 7 = 154 cm².",
+         "ops": [
+          {
+           "o": "w",
+           "t": "A = πr²",
+           "x": 770,
+           "y": 440,
+           "s": 48,
+           "c": "yellow",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -247,6 +434,51 @@
         },
         {
          "t": "<p>Using pi as 3.14, A equals 3.14 times 5 times 5, which is 78.5 square centimetres. <b>Area</b> is in square units.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Area of a circle",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p>Draw a circle of radius r. We want its <b>area</b>, the amount of surface inside it.</p>"
+        },
+        {
+         "t": "<p>Cut the circle into 8 equal sectors, like slices of a pizza, by drawing four diameters.</p>"
+        },
+        {
+         "t": "<p>Now open the slices out and fit them together point to tail in a row. They make a shape that looks nearly like a rectangle.</p>"
+        },
+        {
+         "t": "<p>The two long sides together make up the whole circumference, so each is half the circumference. Half of 2πr is πr.</p>"
+        },
+        {
+         "t": "<p>So the length of the rectangle is πr.</p>"
+        },
+        {
+         "t": "<p>The width of the rectangle is the height of a slice, which is the radius r.</p>"
+        },
+        {
+         "t": "<p><b>Area</b> of a rectangle = length × width = πr × r = πr². So the <b>area of a circle</b> is A = πr².</p>"
+        },
+        {
+         "t": "<p>For r = 7 cm: A = 22/7 × 7 × 7 = 154 cm².</p>"
         }
        ]
       }
@@ -881,6 +1113,346 @@
          "clear": true
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Net of a cuboid and its surface area",
+       "beats": [
+        {
+         "say": "A cuboid 6 cm long, 4 cm wide and 3 cm high opens out into a net of six rectangles. Draw the bottom face first: 6 cm by 4 cm. Its area is 24 square centimetres.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Net of a cuboid and its surface area",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            922,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "pg",
+           "pts": [
+            [
+             198,
+             294
+            ],
+            [
+             354,
+             294
+            ],
+            [
+             354,
+             398
+            ],
+            [
+             198,
+             398
+            ]
+           ],
+           "c": "blue",
+           "close": true
+          },
+          {
+           "o": "w",
+           "t": "bottom",
+           "x": 276.0,
+           "y": 356.0,
+           "s": 30,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "6 × 4",
+           "x": 276.0,
+           "y": 390.0,
+           "s": 30,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Attach the front face below the bottom, along the 6 cm edge. It is 6 cm by 3 cm, so its area is 18 square centimetres.",
+         "ops": [
+          {
+           "o": "pg",
+           "pts": [
+            [
+             198,
+             398
+            ],
+            [
+             354,
+             398
+            ],
+            [
+             354,
+             476
+            ],
+            [
+             198,
+             476
+            ]
+           ],
+           "c": "blue",
+           "close": true
+          },
+          {
+           "o": "w",
+           "t": "front",
+           "x": 276.0,
+           "y": 447.0,
+           "s": 30,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "6 × 3",
+           "x": 276.0,
+           "y": 479.0,
+           "s": 30,
+           "c": "orange",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Attach the back face above the bottom. It is also 6 cm by 3 cm, area 18 square centimetres. Opposite faces are equal.",
+         "ops": [
+          {
+           "o": "pg",
+           "pts": [
+            [
+             198,
+             216
+            ],
+            [
+             354,
+             216
+            ],
+            [
+             354,
+             294
+            ],
+            [
+             198,
+             294
+            ]
+           ],
+           "c": "blue",
+           "close": true
+          },
+          {
+           "o": "w",
+           "t": "back",
+           "x": 276.0,
+           "y": 265.0,
+           "s": 30,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "6 × 3",
+           "x": 276.0,
+           "y": 297.0,
+           "s": 30,
+           "c": "orange",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Attach the top face above the back. It is 6 cm by 4 cm, area 24 square centimetres. It is equal to the bottom.",
+         "ops": [
+          {
+           "o": "pg",
+           "pts": [
+            [
+             198,
+             112
+            ],
+            [
+             354,
+             112
+            ],
+            [
+             354,
+             216
+            ],
+            [
+             198,
+             216
+            ]
+           ],
+           "c": "blue",
+           "close": true
+          },
+          {
+           "o": "w",
+           "t": "top",
+           "x": 276.0,
+           "y": 174.0,
+           "s": 30,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "6 × 4",
+           "x": 276.0,
+           "y": 208.0,
+           "s": 30,
+           "c": "green",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Attach the two side faces to the left and right of the bottom. Each is 4 cm by 3 cm, area 12 square centimetres.",
+         "ops": [
+          {
+           "o": "pg",
+           "pts": [
+            [
+             120,
+             294
+            ],
+            [
+             198,
+             294
+            ],
+            [
+             198,
+             398
+            ],
+            [
+             120,
+             398
+            ]
+           ],
+           "c": "blue",
+           "close": true
+          },
+          {
+           "o": "w",
+           "t": "side",
+           "x": 159.0,
+           "y": 354.0,
+           "s": 30,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "4 × 3",
+           "x": 159.0,
+           "y": 386.0,
+           "s": 30,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "pg",
+           "pts": [
+            [
+             354,
+             294
+            ],
+            [
+             432,
+             294
+            ],
+            [
+             432,
+             398
+            ],
+            [
+             354,
+             398
+            ]
+           ],
+           "c": "blue",
+           "close": true
+          },
+          {
+           "o": "w",
+           "t": "side",
+           "x": 393.0,
+           "y": 354.0,
+           "s": 30,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "4 × 3",
+           "x": 393.0,
+           "y": 386.0,
+           "s": 30,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Fold the net back into a box. Add the areas of all six faces to get the surface area.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "top + bottom = 2 × 24 = 48",
+           "x": 880,
+           "y": 190,
+           "s": 38,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "front + back = 2 × 18 = 36",
+           "x": 880,
+           "y": 250,
+           "s": 38,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "two sides = 2 × 12 = 24",
+           "x": 880,
+           "y": 310,
+           "s": 38,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "total = 108 cm²",
+           "x": 880,
+           "y": 390,
+           "s": 44,
+           "c": "yellow",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -919,6 +1491,54 @@
         },
         {
          "t": "<p>Total = 2 × (24 + 18 + 12) = 108 square centimetres.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Net of a cuboid and its surface area",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p>A <b>cuboid</b> 6 cm long, 4 cm wide and 3 cm high opens out into a <b>net</b> of six rectangles. Draw the bottom <b>face</b> first: 6 cm by 4 cm.</p>"
+        },
+        {
+         "t": "<p>Its <b>area</b> is 24 square centimetres.</p>"
+        },
+        {
+         "t": "<p>Attach the front <b>face</b> below the bottom, along the 6 cm edge. It is 6 cm by 3 cm, so its <b>area</b> is 18 square centimetres.</p>"
+        },
+        {
+         "t": "<p>Attach the back <b>face</b> above the bottom. It is also 6 cm by 3 cm, <b>area</b> 18 square centimetres.</p>"
+        },
+        {
+         "t": "<p>Opposite faces are equal.</p>"
+        },
+        {
+         "t": "<p>Attach the top <b>face</b> above the back. It is 6 cm by 4 cm, <b>area</b> 24 square centimetres.</p>"
+        },
+        {
+         "t": "<p>It is equal to the bottom.</p>"
+        },
+        {
+         "t": "<p>Attach the two side faces to the left and right of the bottom. Each is 4 cm by 3 cm, <b>area</b> 12 square centimetres.</p>"
+        },
+        {
+         "t": "<p>Fold the <b>net</b> back into a box. Add the areas of all six faces to get the <b>surface area</b>.</p>"
         }
        ]
       }
@@ -1255,6 +1875,210 @@
          "full": "So the curved surface area equals 2 pi r h, and the total surface area equals 2 pi r squared plus 2 pi r h. For r = 7 and h = 10 with pi as twenty-two sevenths: circles 2 × 154 = 308, curved 2 × 22/7 × 7 × 10 = 440. Total = 748 square centimetres."
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Net of a cylinder",
+       "beats": [
+        {
+         "say": "A cylinder has two circular faces and one curved face. Here is a tin: a top circle, a bottom circle and a curved wall.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Net of a cylinder",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            466,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ov",
+           "x": 260,
+           "y": 190,
+           "rx": 90,
+           "ry": 28,
+           "c": "green"
+          },
+          {
+           "o": "ln",
+           "a": [
+            170,
+            190
+           ],
+           "b": [
+            170,
+            390
+           ],
+           "c": "green"
+          },
+          {
+           "o": "ln",
+           "a": [
+            350,
+            190
+           ],
+           "b": [
+            350,
+            390
+           ],
+           "c": "green"
+          },
+          {
+           "o": "arc",
+           "x": 260,
+           "y": 390,
+           "rx": 90,
+           "ry": 28,
+           "a0": 0,
+           "a1": 3.141592653589793,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Cut along the height of the curved wall and flatten it. The curved surface opens out into a rectangle.",
+         "ops": [
+          {
+           "o": "pg",
+           "pts": [
+            [
+             520,
+             190
+            ],
+            [
+             834,
+             190
+            ],
+            [
+             834,
+             300
+            ],
+            [
+             520,
+             300
+            ]
+           ],
+           "c": "green",
+           "close": true
+          }
+         ]
+        },
+        {
+         "say": "The height of the rectangle is the height of the cylinder, h. Its length is the distance round the circle, the circumference, 2πr. So the rectangle is 2πr long and h high.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "h",
+           "x": 496,
+           "y": 255.0,
+           "s": 34,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "2πr",
+           "x": 590,
+           "y": 340,
+           "s": 34,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "curved area = 2πr × h = 2πrh",
+           "x": 1000,
+           "y": 130,
+           "s": 36,
+           "c": "green",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Draw one circle of radius r touching the top edge of the rectangle, and another touching the bottom edge. These are the two ends.",
+         "ops": [
+          {
+           "o": "ci",
+           "x": 600,
+           "y": 140,
+           "r": 50,
+           "c": "blue"
+          },
+          {
+           "o": "ci",
+           "x": 754,
+           "y": 350,
+           "r": 50,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "πr²",
+           "x": 600,
+           "y": 150,
+           "s": 30,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "πr²",
+           "x": 754,
+           "y": 360,
+           "s": 30,
+           "c": "blue",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "The net has one rectangle and two circles. Total surface area = two circles + curved surface = 2πr² + 2πrh.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "total = 2πr² + 2πrh",
+           "x": 1000,
+           "y": 200,
+           "s": 40,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "r = 7, h = 10:",
+           "x": 1000,
+           "y": 260,
+           "s": 32,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "308 + 440 = 748 cm²",
+           "x": 1000,
+           "y": 305,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -1293,6 +2117,45 @@
         },
         {
          "t": "<p>Total = 748 square centimetres.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Net of a cylinder",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p>A <b>cylinder</b> has two circular faces and one curved <b>face</b>. Here is a tin: a top circle, a bottom circle and a curved wall.</p>"
+        },
+        {
+         "t": "<p>Cut along the height of the curved wall and flatten it. The curved surface opens out into a rectangle.</p>"
+        },
+        {
+         "t": "<p>The height of the rectangle is the height of the <b>cylinder</b>, h. Its length is the distance round the circle, the circumference, 2πr.</p>"
+        },
+        {
+         "t": "<p>So the rectangle is 2πr long and h high.</p>"
+        },
+        {
+         "t": "<p>Draw one circle of radius r touching the top edge of the rectangle, and another touching the bottom edge. These are the two ends.</p>"
+        },
+        {
+         "t": "<p>The <b>net</b> has one rectangle and two circles. Total <b>surface area</b> = two circles + curved surface = 2πr² + 2πrh.</p>"
         }
        ]
       }

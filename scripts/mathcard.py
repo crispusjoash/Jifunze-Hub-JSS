@@ -6,8 +6,8 @@ import os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(HERE, 'maths'))
 import carddia
 
-LBL = {'en': dict(ex='Worked example %d of %d', q='Question', step='Step', ans='Answer', read='Read the question carefully, then follow each step.', intro='Now let us solve problems'),
-       'sw': dict(ex='Mfano %d kati ya %d', q='Swali', step='Hatua', ans='Jibu', read='Soma swali kwa makini, kisha fuata kila hatua.', intro='Sasa tutatue maswali')}
+LBL = {'en': dict(ex='Worked example %d of %d', q='Question', step='Step', ans='Answer', read='Read the question carefully, then follow each step.', study='Study the working on the right.', intro='Now let us solve problems'),
+       'sw': dict(ex='Mfano %d%.0s', q='Swali', step='Hatua', ans='Jibu', read='Soma swali kwa makini, kisha fuata kila hatua.', study='Soma hatua za utatuzi upande wa kulia.', intro='Sasa tutatue maswali')}
 
 def _plain(t):
     t = re.sub(r'\\f\{([^|]*)\|([^}]*)\}', r'\1/\2', t)
@@ -28,21 +28,13 @@ def qblock(q, lab):
     return '<div class="wk-q"><i>%s</i>%s</div>' % (lab['q'], ''.join('<span>%s</span>' % _esc(_plain(p)) for p in _qparts(q)))
 
 def worked_cards(name, exs, key, guide='amani', grade=9, mid='', tidx=0, lang='en', pic=None):
+    """ONE card per example: the left card holds only the question (and a short prompt); the right panel (p.work, see engine26 workPanel) shows the diagram and the whole working at once"""
     lab = LBL[lang]; pages = []; n = len(exs)
     for k, (q, steps, ans) in enumerate(exs):
-        sp = carddia.example_spec(grade, mid, tidx, q, ans, name); img = carddia.make(sp, grade) if pic is None else pic
-        pics = [{'img': img, 'label': '', 'x': 0, 'y': 0, 'w': 400}, {'img': 'char:%s:point' % guide, 'label': '', 'x': 0, 'y': 0, 'w': 96}]
-        title = lab['ex'] % (k + 1, n)
-        qb = qblock(q, lab); S = [{'t': qb + '<p><b>%s</b></p>' % lab['read']}]
+        sp = carddia.example_spec(grade, mid, tidx, q, ans, name); img = carddia.make(sp, grade) if pic is None else (pic or None)
         st = [(s, '') if isinstance(s, str) else (s[0], s[1]) for s in steps]
-        for i, (line, why) in enumerate(st):
-            done = ''.join('<div class="wk-m">%s</div>' % _esc(_plain(l)) for l, _ in st[:i])
-            prev = '<div class="kp-prev">%s%s</div>' % (qb, ('<div class="wk-prev">%s</div>' % done) if done else '')
-            cur = '<div class="wk-cur"><div class="wk-n">%s %d</div><div class="wk-m">%s</div>%s</div>' % (lab['step'], i + 1, _esc(_plain(line)), ('<div class="wk-w">%s</div>' % _esc(_plain(why))) if why else '')
-            S.append({'t': prev + cur})
-        done = ''.join('<div class="wk-m">%s</div>' % _esc(_plain(l)) for l, _ in st)
-        S.append({'t': '<div class="kp-prev">%s<div class="wk-prev">%s</div></div><div class="wk-ans"><i>%s</i>%s</div>' % (qb, done, lab['ans'], _esc(_plain(ans)))})
-        pages.append({'type': 'npad', 'title': title, 'wide': True, 'pics': pics, 'steps': S})
+        work = {'title': lab['ex'] % (k + 1, n), **({'diagram': img} if img else {}), 'alabel': lab['ans'], 'steps': [{'line': _esc(_plain(l)), 'why': _esc(_plain(w))} for l, w in st], 'answer': _esc(_plain(ans))}
+        pages.append({'type': 'npad', 'title': lab['ex'] % (k + 1, n), 'wide': True, 'pics': [], 'work': work, 'steps': [{'t': qblock(q, lab) + '<p class="wk-go"><b>%s</b></p>' % lab['study']}]})
     return pages
 
 def topic_pic(grade, mid, tidx, name=''):

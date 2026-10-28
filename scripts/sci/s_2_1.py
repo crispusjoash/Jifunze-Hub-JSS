@@ -90,4 +90,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('How green plants make food', 'photosynthesis'), ('The green pigment in plants', 'chlorophyll'), ('A tiny pore in a leaf', 'stoma'), ('Tubes that carry water up', 'xylem'), ('A food store made from glucose', 'starch')], hero='zuri')
+    import scix
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, scix.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('How green plants make food', 'photosynthesis'), ('The green pigment in plants', 'chlorophyll'), ('A tiny pore in a leaf', 'stoma'), ('Tubes that carry water up', 'xylem'), ('A food store made from glucose', 'starch')], hero='zuri')

@@ -92,4 +92,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('A disturbance that carries energy', 'wave'), ('Distance between two neighbouring crests', 'wavelength'), ('Waves per second', 'frequency'), ('Largest distance from the rest position', 'amplitude'), ('Collecting information from a distance', 'remote sensing')], hero='amani')
+    import scix
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, scix.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('A disturbance that carries energy', 'wave'), ('Distance between two neighbouring crests', 'wavelength'), ('Waves per second', 'frequency'), ('Largest distance from the rest position', 'amplitude'), ('Collecting information from a distance', 'remote sensing')], hero='amani')

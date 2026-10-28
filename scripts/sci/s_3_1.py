@@ -87,4 +87,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('A mirror that curves inwards', 'concave'), ('A mirror that curves outwards', 'convex'), ('The point where parallel rays meet', 'focus'), ('An image that can be caught on a screen', 'real'), ('The centre of a mirror', 'pole')], hero='zuri')
+    import scix
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, scix.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('A mirror that curves inwards', 'concave'), ('A mirror that curves outwards', 'convex'), ('The point where parallel rays meet', 'focus'), ('An image that can be caught on a screen', 'real'), ('The centre of a mirror', 'pole')], hero='zuri')

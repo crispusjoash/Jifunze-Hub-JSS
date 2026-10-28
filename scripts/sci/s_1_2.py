@@ -83,4 +83,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('Can be drawn into wire', 'ductile'), ('Can be hammered into sheets', 'malleable'), ('A mixture of a metal with other elements', 'alloy'), ('Iron plus carbon', 'steel'), ('Reddish-brown coating on iron', 'rust')], hero='amani')
+    import scix
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, scix.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('Can be drawn into wire', 'ductile'), ('Can be hammered into sheets', 'malleable'), ('A mixture of a metal with other elements', 'alloy'), ('Iron plus carbon', 'steel'), ('Reddish-brown coating on iron', 'rust')], hero='amani')

@@ -79,4 +79,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('Smallest particle of an element', 'atom'), ('Positive particle in the nucleus', 'proton'), ('Number of protons', 'atomic number'), ('Protons plus neutrons', 'mass number'), ('Particle with a negative charge', 'electron')], hero='amani')
+    import scix
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, scix.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('Smallest particle of an element', 'atom'), ('Positive particle in the nucleus', 'proton'), ('Number of protons', 'atomic number'), ('Protons plus neutrons', 'mass number'), ('Particle with a negative charge', 'electron')], hero='amani')

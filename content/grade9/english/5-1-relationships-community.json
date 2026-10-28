@@ -1481,6 +1481,51 @@
        "title": "Letter of Application",
        "beats": [
         {
+         "say": "Look at the picture: Envelope. It shows something from real life that connects to this topic.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Letter of Application",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_envelope",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Envelope",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "A letter of application is a formal letter asking for a job, a place or a position.",
          "ops": [
           {
@@ -1614,18 +1659,12 @@
        "title": "Letter of Application",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_envelope",
+         "label": "Envelope",
+         "x": 110,
+         "y": 30,
+         "w": 420
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -1637,7 +1676,8 @@
         {
          "t": "<p>Yours faithfully (when you used Dear Sir or Madam). Keep the language formal, brief and correct.</p>"
         }
-       ]
+       ],
+       "photo": true
       }
      ]
     },

@@ -89,4 +89,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('Feeding on dead matter', 'saprophytic'), ('Feeding on a host and harming it', 'parasitic'), ('The type and arrangement of teeth', 'dentition'), ('Hard covering of the tooth crown', 'enamel'), ('Wave-like movement of the gut', 'peristalsis')], hero='amani')
+    import scix
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, scix.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('Feeding on dead matter', 'saprophytic'), ('Feeding on a host and harming it', 'parasitic'), ('The type and arrangement of teeth', 'dentition'), ('Hard covering of the tooth crown', 'enamel'), ('Wave-like movement of the gut', 'peristalsis')], hero='amani')

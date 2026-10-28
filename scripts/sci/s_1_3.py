@@ -80,4 +80,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('Water that lathers poorly', 'hard water'), ('Water that lathers easily', 'soft water'), ('Chalky layer in a kettle', 'scale'), ('Boiling and cooling the steam', 'distillation'), ('Foam made by soap', 'lather')], hero='zuri')
+    import scix
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, scix.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('Water that lathers poorly', 'hard water'), ('Water that lathers easily', 'soft water'), ('Chalky layer in a kettle', 'scale'), ('Boiling and cooling the steam', 'distillation'), ('Foam made by soap', 'lather')], hero='zuri')

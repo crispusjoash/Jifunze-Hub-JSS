@@ -89,4 +89,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('Moving pollen from anther to stigma', 'pollination'), ('Joining of male and female cells', 'fertilisation'), ('Makes pollen', 'anther'), ('Becomes a fruit', 'ovary'), ('Spreading of seeds', 'dispersal')], hero='zuri')
+    import scix
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, scix.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('Moving pollen from anther to stigma', 'pollination'), ('Joining of male and female cells', 'fertilisation'), ('Makes pollen', 'anther'), ('Becomes a fruit', 'ovary'), ('Spreading of seeds', 'dispersal')], hero='zuri')

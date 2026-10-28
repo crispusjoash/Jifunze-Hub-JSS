@@ -74,4 +74,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('Living things in an environment', 'biotic'), ('Non-living things in an environment', 'abiotic'), ('A green plant that makes food', 'producer'), ('Breaks down dead matter', 'decomposer'), ('A line showing who eats whom', 'food chain')], hero='amani')
+    import scix
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, scix.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('Living things in an environment', 'biotic'), ('Non-living things in an environment', 'abiotic'), ('A green plant that makes food', 'producer'), ('Breaks down dead matter', 'decomposer'), ('A line showing who eats whom', 'food chain')], hero='amani')

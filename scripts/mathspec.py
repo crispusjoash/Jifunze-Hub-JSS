@@ -10,6 +10,7 @@ Topic dict:
 import sys, os, re as _re
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from mathmod import *
+from revision import FIG
 
 COLS = [BL, OR, GR, PK, Y, BL]
 
@@ -38,11 +39,49 @@ def _lines(lines, has_ops):
     if has_ops: return steps(lines, 90, 165, dy=44, s=36, colors=COLS)
     return steps(lines, 640, y0, dy=dy, s=s, colors=COLS, k='center')
 
+def worked_board(name, exs):
+    """exs = [(question, [step, ...], answer)] where a step is a line of working or (line, explanation). Every example is its own run of beats:
+    the question, then one beat per step with its line written on the board, then the answer. At least three examples are expected for each case."""
+    beats = []
+    for k, (q, steps, ans) in enumerate(exs):
+        qs = [q] if len(q) <= 58 else [q[:q.rfind(' ', 0, 58)], q[q.rfind(' ', 0, 58) + 1:]]
+        qo = [W(l, 60, 135 + 36 * j, s=32, c=Y) for j, l in enumerate(qs)]
+        base = 135 + 36 * len(qs) + 40
+        say = ('Worked example %d. %s' % (k + 1, _say(q)))[:240]
+        beats.append(B(say, head('Worked example %d of %d' % (k + 1, len(exs)), PK), qo, clear=True))
+        dy = min(50, int((432 - base) / max(1, len(steps))))
+        for i, st in enumerate(steps):
+            line, why = (st, '') if isinstance(st, str) else st
+            ex = ('Step %d. %s. %s' % (i + 1, _say(line).rstrip('.'), why)).strip()
+            line = _sup(line); sz = 34 if len(line) <= 46 else 28
+            beats.append(B(ex[:240], W(line, 90, base + i * dy + 30, s=sz, c=COLS[i % len(COLS)])))
+        beats.append(B(('So the answer is: %s' % _say(ans))[:240], BX(70, base + len(steps) * dy - 4, 1000, 54, GR), W('Answer: ' + _sup(ans), 90, base + len(steps) * dy + 36, s=36, c=GR)))
+    return board(name + ': worked examples', beats)
+
+def _plain(t):
+    t = _re.sub(r'\f\{([^|]*)\|([^}]*)\}', r'/', t)
+    t = _re.sub(r'\^\{([^}]*)\}', r'<sup></sup>', t); return _re.sub(r'\^(-?\d+)', r'<sup></sup>', t)
+
+def _say(t): return _plain(t).replace('<sup>', ' to the power ').replace('</sup>', '').replace('&nbsp;', ' ')
+
+def worked_rev(exs):
+    blocks = []
+    for k, (q, steps, ans) in enumerate(exs):
+        blocks.append(P('<b>Example %d.</b> %s' % (k + 1, _plain(q))))
+        blocks.append(OL(*[_plain(st if isinstance(st, str) else st[0] + ' &nbsp;<i>(' + st[1] + ')</i>') for st in steps]))
+        blocks.append(P('<b>Answer:</b> %s' % _plain(ans)))
+    return Q('Worked examples', *blocks)
+
 def build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani'):
     assert len(OUT) == len(T), (ID, len(OUT), len(T))
     NT, PR, RV, EX, QZ = {}, {}, {}, {}, {}
+    try:
+        import worked8
+        WK = worked8.WORKED
+    except ImportError: WK = {}
     for i, t in enumerate(T):
         k = 't%d' % (i + 1)
+        if not t.get('worked') and (ID, i + 1) in WK: t['worked'] = WK[(ID, i + 1)]
         bs = []
         for j, bt in enumerate(t['beats']):
             say, hd, lines = bt[0], bt[1], bt[2]; ops = bt[3] if len(bt) > 3 else None
@@ -56,7 +95,7 @@ def build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani'):
             bb = B(short, head(hd), _lines(lines, bool(ops)), _flat(ops or []), clear=True)
             if short != say: bb['full'] = say
             bs.append(bb)
-        NT[k] = [board(t['name'], bs)]
+        NT[k] = [board(t['name'], bs)] + ([worked_board(t['name'], t['worked'])] if t.get('worked') else [])
         PR[k] = solve(t['name'], [P_(q, a, h, w) for q, a, h, w in t['prac']])
         revs = t['revs'] if 'revs' in t else [t['rev']]
         sec = []
@@ -65,6 +104,7 @@ def build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani'):
             if r[0] == 'ul': sec.append(Q(r[1], UL(*r[2]), kiq=kiq))
             elif r[0] == 'ol': sec.append(Q(r[1], OL(*r[2]), kiq=kiq))
             else: sec.append(Q(r[1], TB(r[2], *r[3]), kiq=kiq))
+        if t.get('worked'): sec = sec + [worked_rev(t['worked'])]
         RV[k] = sec
         EX[k] = [t['ex']] if isinstance(t['ex'], tuple) else t['ex']
         qs = []
@@ -74,7 +114,16 @@ def build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani'):
         QZ[k] = qs
     try:
         import drawreg
-        for ti, fs in drawreg.REG.get(ID, {}).items(): NT['t%d' % ti] = NT['t%d' % ti] + [f() for f in fs]
+        from mathdraw import frames
+        cut = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'art', 'web', 'cut')
+        for ti, fs in drawreg.REG.get(ID, {}).items():
+            for bi, f in enumerate(fs):
+                bd = f(); NT['t%d' % ti].append(bd)
+                fr = frames(bd, 'g8m_%s_t%d_%d' % (ID.replace('-', '_'), ti, bi), cut)
+                imgs = []
+                for n_, short, say in fr:
+                    m_ = _re.search(r'Step (\d+)', say); imgs.append((n_, ('Step %s' % m_.group(1)) if m_ else 'Result', say))
+                RV['t%d' % ti] = RV['t%d' % ti] + [Q('How it is drawn, step by step: ' + bd['title'], FIG(bd['title'], *imgs))]
     except ImportError: pass
     mod = assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, GAME, hero)
     mod['id'] = 'g8-math-' + ID

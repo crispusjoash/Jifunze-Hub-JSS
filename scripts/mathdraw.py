@@ -85,6 +85,42 @@ class Ax:
         return DASH(self.p(x, 0), self.p(x, y), col, n=8) + DASH(self.p(0, y), self.p(x, y), col, n=8)
     def pt(self, x, y, name, dx=18, dy=-18, col=Y): return [dot(self.p(x, y), col, 8), lab(name, self.p(x, y), dx, dy, col, 34)]
 
+# ---- keeping a figure on the board: shift all of its ink so that it sits inside the drawing area
+def _bounds(o):
+    k = o['o']
+    if k in ('ln', 'ar'): return [tuple(o['a']), tuple(o['b'])]
+    if k == 'ci': return [(o['x'] - o['r'], o['y'] - o['r']), (o['x'] + o['r'], o['y'] + o['r'])]
+    if k == 'arc':
+        rx = o.get('rx') or o.get('r'); ry = o.get('ry') or o.get('r'); return [(o['x'] + rx * math.cos(o['a0'] + (o['a1'] - o['a0']) * t / 20), o['y'] + ry * math.sin(o['a0'] + (o['a1'] - o['a0']) * t / 20)) for t in range(21)]
+    if k == 'dt': return [(o['x'], o['y'])]
+    if k == 'w':
+        sz = o.get('s', 42); w = len(o['t']) * sz * 0.5; x = o['x'] - (w / 2 if o.get('k') == 'center' else 0); return [(x, o['y'] - sz * 0.8), (x + w, o['y'] + sz * 0.2)]
+    if k == 'pg': return [tuple(p) for p in o['pts']]
+    if k in ('bx',): return [(o['x'], o['y']), (o['x'] + o['w'], o['y'] + o['h'])]
+    if k == 'ov': return [(o['x'] - o['rx'], o['y'] - o['ry']), (o['x'] + o['rx'], o['y'] + o['ry'])]
+    return []
+
+def _shift(o, dx, dy):
+    k = o['o']
+    if k in ('ln', 'ar'):
+        o['a'] = [o['a'][0] + dx, o['a'][1] + dy]; o['b'] = [o['b'][0] + dx, o['b'][1] + dy]
+        if o.get('ctrl'): o['ctrl'] = [o['ctrl'][0] + dx, o['ctrl'][1] + dy]
+    elif k == 'pg': o['pts'] = [[p[0] + dx, p[1] + dy] for p in o['pts']]
+    elif 'x' in o: o['x'] += dx; o['y'] += dy
+
+def autofit(bd, y0=112, y1=482, x0=30, x1=1250):
+    """shift the whole drawing (all beats together) so that its ink lies inside the drawing area; fails loudly if it is simply too big"""
+    is_title = lambda o: _bounds(o) and max(p[1] for p in _bounds(o)) < 104 and o['o'] in ('w', 'ln')
+    pts = [p for b in bd['beats'] for o in b['ops'] if not is_title(o) for p in _bounds(o)]
+    mnx, mxx = min(p[0] for p in pts), max(p[0] for p in pts); mny, mxy = min(p[1] for p in pts), max(p[1] for p in pts)
+    assert mxy - mny <= y1 - y0 and mxx - mnx <= x1 - x0, ('figure too big', bd['title'], round(mxx - mnx), round(mxy - mny))
+    dy = y0 - mny if mny < y0 else (y1 - mxy if mxy > y1 else 0); dx = x0 - mnx if mnx < x0 else (x1 - mxx if mxx > x1 else 0)
+    if dx or dy:
+        for b in bd['beats']:
+            for o in b['ops']:
+                if not is_title(o): _shift(o, dx, dy)
+    return bd
+
 # ================================================================ rendering for checking (a rough picture of what the board will show)
 def render(bd, path_prefix):
     from PIL import Image, ImageDraw, ImageFont
@@ -115,3 +151,39 @@ def render(bd, path_prefix):
         dr.text((20, 505), b['say'][:120], fill=(255, 255, 255), font=f(20))
         im.save('%s_%02d.png' % (path_prefix, i))
     return len(bd['beats'])
+
+
+# ================================================================ pictures of every step for the revision notes
+def frames(bd, prefix, outdir, maxw=560):
+    """Renders the board beat by beat on a light background (ink accumulates, as on the board), crops all frames to the same box, saves PNGs
+    outdir/<prefix>_<n>.png and returns [(name, short caption, longer caption)]"""
+    from PIL import Image, ImageDraw, ImageFont
+    f = lambda sz: ImageFont.truetype('C:/Windows/Fonts/arial.ttf', int(sz))
+    cols = {'yellow': (200, 140, 0), 'blue': (30, 90, 200), 'orange': (225, 110, 10), 'pink': (200, 40, 120), 'green': (20, 140, 60), 'red': (200, 30, 30), 'purple': (120, 60, 190), 'white': (40, 40, 40), 'grey': (140, 140, 140)}
+    ops_all = []; per = []
+    for b in bd['beats']:
+        if b.get('clear'): ops_all = []
+        ops_all = ops_all + [o for o in b['ops'] if not (_bounds(o) and max(p[1] for p in _bounds(o)) < 104 and o['o'] in ('w', 'ln'))]
+        per.append(list(ops_all))
+    pts = [p for o in per[-1] for p in _bounds(o)]; pad = 24
+    box = (max(0, min(p[0] for p in pts) - pad), max(0, min(p[1] for p in pts) - pad), min(1280, max(p[0] for p in pts) + pad), min(640, max(p[1] for p in pts) + pad)); out = []
+    for i, ops in enumerate(per):
+        im = Image.new('RGB', (1280, 640), (255, 255, 255)); dr = ImageDraw.Draw(im)
+        for o in ops:
+            c = cols.get(o.get('c'), (40, 40, 40)); k = o['o']; w = max(2, int(o.get('width') or 3))
+            if k in ('ln', 'ar'): dr.line([tuple(o['a']), tuple(o['b'])], fill=c, width=w)
+            elif k == 'ci': dr.ellipse([o['x'] - o['r'], o['y'] - o['r'], o['x'] + o['r'], o['y'] + o['r']], outline=c, width=w)
+            elif k == 'arc':
+                rx = o.get('rx') or o.get('r'); ry = o.get('ry') or o.get('r'); dr.line([(o['x'] + rx * math.cos(o['a0'] + (o['a1'] - o['a0']) * t / 30), o['y'] + ry * math.sin(o['a0'] + (o['a1'] - o['a0']) * t / 30)) for t in range(31)], fill=c, width=w)
+            elif k == 'ov': dr.ellipse([o['x'] - o['rx'], o['y'] - o['ry'], o['x'] + o['rx'], o['y'] + o['ry']], outline=c, width=w)
+            elif k == 'dt': dr.ellipse([o['x'] - o['r'], o['y'] - o['r'], o['x'] + o['r'], o['y'] + o['r']], fill=c)
+            elif k == 'pg':
+                pp = [tuple(q) for q in o['pts']]; dr.line(pp + ([pp[0]] if o.get('close', True) else []), fill=c, width=w)
+            elif k == 'bx': dr.rectangle([o['x'], o['y'], o['x'] + o['w'], o['y'] + o['h']], outline=c, width=w)
+            elif k == 'w':
+                t = o['t'].replace(chr(92) + 'f{', '').replace('|', '/').replace('}', ''); sz = o.get('s', 42); fnt = f(sz * 0.85); tw = dr.textlength(t, font=fnt)
+                dr.text((o['x'] - (tw / 2 if o.get('k') == 'center' else 0), o['y'] - sz * 0.75), t, fill=c, font=fnt)
+        im = im.crop(tuple(int(v) for v in box)); sc = min(1.0, maxw / im.width); im = im.resize((int(im.width * sc), int(im.height * sc)), Image.LANCZOS)
+        name = '%s_%d' % (prefix, i); im.save(os.path.join(outdir, name + '.png'), optimize=True)
+        say = bd['beats'][i]['say']; short = say.split('. ')[0][:60].rstrip('.') ; out.append((name, short, say))
+    return out

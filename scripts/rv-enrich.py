@@ -17,7 +17,7 @@ def enrich(t):
     if not pg or not pg.get('sections'): return 0
     sec = pg['sections'][0]
     sec['b'] = [b for b in sec['b'] if not b.get('auto')]
-    ps, labels = [], []
+    ps, dias = [], []
     for bd in boards:
         for b in bd['beats']:
             if b.get('photo'): continue
@@ -27,11 +27,15 @@ def enrich(t):
             say = b.get('full', b['say'])
             h2 = head.rstrip('.:;, ')
             ps.append({'k': 'p', 'auto': 1, 'p': ('<b>%s</b> %s' if h2.endswith(('?', '!')) else '<b>%s.</b> %s') % (h2, say)})
-            labels += [x for x in rest if x not in labels and len(x) <= 46]
+            # one labelled diagram per board beat: the beat heading is the centre, so every point says what it belongs to
+            items = []
+            for x in rest:
+                if x not in items and len(x) <= 46: items.append(x)
+            if len(items) >= 2 and len(h2) >= 3:
+                ct = h2 if len(h2) <= 34 else h2[:34].rsplit(' ', 1)[0]
+                dias.append({'k': 'dia', 'auto': 1, 'cap': 'Key points: ' + h2.rstrip('?!'), 'd': {'type': 'hub', 'centre': ct, 'items': items[:8]}})
     if not ps: return 0
-    centre = boards[0]['title']
-    blocks = ps
-    if len(labels) >= 3: blocks = blocks + [{'k': 'dia', 'auto': 1, 'cap': 'Key points: ' + centre, 'd': {'type': 'hub', 'centre': centre[:34], 'items': labels[:8]}}]
+    blocks = ps + dias
     sec['b'] = sec['b'] + blocks; sec['full'] = 1
     return 1
 
@@ -42,3 +46,4 @@ for d in DIRS:
         m = json.load(open(f, encoding='utf-8')); c = sum(enrich(t) for t in m['topics'])
         if c: json.dump(m, open(f, 'w', encoding='utf-8'), indent=1, ensure_ascii=False); n += c
 print(n, 'revision notes completed')
+__import__('runpy').run_path(os.path.join(os.path.dirname(os.path.abspath(__file__)), 'swlabels.py'), run_name='__main__')  # Kiswahili modules: Swahili labels and captions

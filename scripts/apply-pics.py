@@ -10,12 +10,13 @@ DIRS = {'math': 'mathematics', 'arts': 'creative-arts', 'sci': 'integrated-scien
 HAVE = lambda k: os.path.exists(os.path.join(R, 'art', 'web', 'cut', 'x_%s.png' % k))
 LAY = {1: [(110, 30, 420)], 2: [(20, 70, 290), (330, 70, 290)], 3: [(20, 20, 290), (330, 20, 290), (175, 240, 290)], 4: [(30, 26, 260), (350, 14, 260), (30, 247, 260), (350, 240, 260)]}
 
-def card_pics(keys): return [{'img': 'x_' + k, 'label': PLAN['pics'][k]['label'], 'x': x, 'y': y, 'w': w} for k, (x, y, w) in zip(keys, LAY[len(keys)])]
+def card_pics(keys, sub=None): return [{'img': 'x_' + k, 'label': (__import__('swlabels').sw(PLAN['pics'][k]['label']) if sub == 'sw' else PLAN['pics'][k]['label']), 'x': x, 'y': y, 'w': w} for k, (x, y, w) in zip(keys, LAY[len(keys)])]
+def _L(label, sub): return __import__('swlabels').sw(label) if sub == 'sw' else label
 def board_beat(title, keys, sub=''):
     n = len(keys); w = min(560, (1240 - (n - 1) * 20) // n); ops = [head(title)]
     for i, k in enumerate(keys):
-        x = 20 + i * (w + 20) + (1240 - n * w - (n - 1) * 20) // 2; ops += [IM('x_' + k, x, 140, w, 290), W(PLAN['pics'][k]['label'], x + w / 2, 470, s=34, c=Y, k='center')]
-    labels = [PLAN['pics'][k]['label'] for k in keys]
+        x = 20 + i * (w + 20) + (1240 - n * w - (n - 1) * 20) // 2; ops += [IM('x_' + k, x, 140, w, 290), W(_L(PLAN['pics'][k]['label'], sub), x + w / 2, 470, s=34, c=Y, k='center')]
+    labels = [_L(PLAN['pics'][k]['label'], sub) for k in keys]
     say = ('Look at the picture: %s. It shows something from real life that connects to this topic.' % labels[0]) if n == 1 else 'Look at these pictures: %s. They show real examples that connect to this topic.' % ', '.join(labels)
     if sub == 'sw': say = ('Tazama picha: %s. Inaonyesha kitu halisi kinachohusiana na mada hii.' % labels[0]) if n == 1 else 'Tazama picha hizi: %s. Zinaonyesha mifano halisi inayohusiana na mada hii.' % ', '.join(labels)
     b = B(say, *ops, clear=True); b['photo'] = True; return b
@@ -32,7 +33,7 @@ for sub, mods in PLAN['place'].items():
             if not keys or not t: continue
             nc = next((i for i in t['items'] if i['id'] == 'nc'), None); nt = next((i for i in t['items'] if i['id'] == 'nt'), None)
             for p in (nc['pages'] if nc else []):
-                if p['type'] == 'npad' and not p.get('photo'): p['pics'] = card_pics(keys); p.pop('poses', None); p['photo'] = True; changed = True; total += 1
+                if p['type'] == 'npad' and not p.get('photo'): p['pics'] = card_pics(keys, sub); p.pop('poses', None); p['photo'] = True; changed = True; total += 1
             if nt and nt['pages'] and nt['pages'][0]['type'] == 'board' and not nt['pages'][0]['beats'][0].get('photo'):
                 nt['pages'][0]['beats'].insert(0, board_beat(nt['pages'][0]['title'], keys, sub)); changed = True; total += 1
         if changed: json.dump(m, open(fs[0], 'w', encoding='utf-8'), indent=1, ensure_ascii=False); print('patched', os.path.basename(fs[0]))

@@ -40,8 +40,23 @@ def build(ID, TITLE, KIQ, OUT, GLOSS, T, game, hero='amani'):
         beats = [B(say, head(h), _steps(st, i + j), clear=True) for j, (say, h, st) in enumerate(t['beats'])]
         NT[k] = [board(t['name'], beats)]
         PR[k] = [_prac(p) for p in t['prac']]
+        _extra_boards = t.get('boards') or []
         RV[k] = [_rev(t['rev'])]
+        if t.get('worked'):
+            from mathspec import worked_board, worked_rev
+            NT[k] = NT[k] + [worked_board(t['name'], t['worked'])]; RV[k] = RV[k] + [worked_rev(t['worked'])]
         EX[k] = [t['ex']]
+        if _extra_boards:
+            import re as _r
+            from mathdraw import frames
+            from revision import FIG
+            cut = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'art', 'web', 'cut')
+            for bi, bd in enumerate(_extra_boards):
+                NT[k] = NT[k] + [bd]
+                imgs = []
+                for n_, short, say in frames(bd, 'g8x_%s_%s_t%d_%d' % (ID.replace('-', '_'), TITLE[:4].lower().replace(' ', ''), i + 1, bi), cut):
+                    m_ = _r.search(r'Step (\d+)', say); imgs.append((n_, ('Step %s' % m_.group(1)) if m_ else 'Result', say))
+                RV[k] = RV[k] + [Q('How it is drawn, step by step: ' + bd['title'], FIG(bd['title'], *imgs))]
         o = OUT[min(i, len(OUT) - 1)][1]
         QZ[k] = [mcq(o, q[1], q[2], q[3]) if q[0] == 'm' else tf(o, q[1], q[2]) for q in t['quiz']]
     return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, game, hero=hero)

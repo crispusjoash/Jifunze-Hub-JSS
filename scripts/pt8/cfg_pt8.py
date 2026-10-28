@@ -1,0 +1,4 @@
+DIR = 'pre-technical'; AREA = 'Pre-Technical Studies'; GRADE = 8; SOURCE = 'KICD Pre-Technical Studies Grade 8 curriculum design (2024). Outcomes are paraphrased.'
+MAP = [('1', 'Foundations of Pre-Technical Studies', [('1.1', 'Fire and Data Safety', 7), ('1.2', 'Computer Hardware', 11), ('1.3', 'Consumer and Investor Protection', 4)]), ('2', 'Communication', [('2.1', 'Business Communication', 7), ('2.2', 'Plain Scale Drawing', 6), ('2.3', 'Visual Programming', 14)]),
+       ('3', 'Materials for Production', [('3.1', 'Composite Materials', 7), ('3.2', 'Ceramics', 7)]), ('4', 'Tools and Production', [('4.1', 'Cutting Tools', 15), ('4.2', 'Production Unit', 6)]),
+       ('5', 'Entrepreneurship', [('5.1', 'Bookkeeping', 12), ('5.2', 'Income and Budgeting', 9), ('5.3', 'Marketing Goods and Services', 8), ('5.4', 'Saving and Investment', 7)])]

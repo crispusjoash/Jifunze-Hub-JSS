@@ -44,9 +44,10 @@ def worked_board(name, exs):
     the question, then one beat per step with its line written on the board, then the answer. At least three examples are expected for each case."""
     beats = []
     for k, (q, steps, ans) in enumerate(exs):
-        qs = [q] if len(q) <= 58 else [q[:q.rfind(' ', 0, 58)], q[q.rfind(' ', 0, 58) + 1:]]
-        qo = [W(l, 60, 135 + 36 * j, s=32, c=Y) for j, l in enumerate(qs)]
-        base = 135 + 36 * len(qs) + 40
+        import textwrap as _tw
+        qs = _tw.wrap(q, 62)[:3]
+        qo = [W(l, 60, 135 + 34 * j, s=30, c=Y) for j, l in enumerate(qs)]
+        base = 135 + 34 * len(qs) + 30
         say = ('Worked example %d. %s' % (k + 1, _say(q)))[:240]
         beats.append(B(say, head('Worked example %d of %d' % (k + 1, len(exs)), PK), qo, clear=True))
         dy = min(50, int((432 - base) / max(1, len(steps))))

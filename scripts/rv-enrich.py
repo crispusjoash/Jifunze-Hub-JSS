@@ -3,7 +3,7 @@ and a diagram of the topic's key points, after the existing KICD-question block.
 Usage: python scripts/rv-enrich.py"""
 import json, os, glob, sys
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content', 'grade9')
-DIRS = ['creative-arts', 'integrated-science', 'agriculture-nutrition', 'social-studies', 'kiswahili', 'english', 'christian-religious-education', 'hindu-religious-education', 'islamic-religious-education']
+DIRS = ['creative-arts', 'integrated-science', 'agriculture-nutrition', 'social-studies', 'kiswahili', 'english', 'christian-religious-education', 'hindu-religious-education', 'islamic-religious-education', '../grade8/english', '../grade8/kiswahili']
 
 def texts(beat):
     return [o['t'] for o in beat['ops'] if o.get('o') == 'w' and o.get('t')]

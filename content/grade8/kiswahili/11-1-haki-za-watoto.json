@@ -330,11 +330,11 @@
        "title": "Kuzungumza kwa kutumia vidokezo vya hoja: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Kidokezo ni nini? (alama 1)",
+         "say": "Mfano \u0001. Kidokezo ni nini? (alama 1)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -365,11 +365,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Neno au kifungu kifupi kinachokukumbusha hoja.",
+         "say": "Hatua ya \u0001. Neno au kifungu kifupi kinachokukumbusha hoja.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -404,7 +404,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -443,11 +443,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Vidokezo vya hoja husaidiaje katika kuzungumza?",
+         "say": "Mfano \u0001. Vidokezo vya hoja husaidiaje katika kuzungumza?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -478,11 +478,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Hukukumbusha hoja bila kusoma hotuba nzima.",
+         "say": "Hatua ya \u0001. Hukukumbusha hoja bila kusoma hotuba nzima.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -513,11 +513,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Huongoza mpangilio wa mwanzo, hoja na mwisho.",
+         "say": "Hatua ya \u0001. Huongoza mpangilio wa mwanzo, hoja na mwisho.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -548,11 +548,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Hukuwezesha kuzungumza kwa uhuru na kuzingatia muda.",
+         "say": "Hatua ya \u0001. Hukuwezesha kuzungumza kwa uhuru na kuzingatia muda.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -595,7 +595,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -718,51 +718,59 @@
       },
       {
        "type": "npad",
-       "title": "Kuzungumza kwa kutumia vidokezo vya hoja: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_checklist",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Neno au kifungu kifupi kinachokukumbusha hoja.",
+          "why": ""
+         }
+        ],
+        "answer": "Neno au kifungu kifupi kinachokukumbusha hoja."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. <b>Kidokezo</b> ni nini?</p>"
-        },
-        {
-         "t": "<p>(alama 1)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Neno au kifungu kifupi kinachokukumbusha <b>hoja</b>.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Neno au kifungu kifupi kinachokukumbusha <b>hoja</b>.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Vidokezo vya <b>hoja</b> husaidiaje katika kuzungumza?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Hukukumbusha <b>hoja</b> bila kusoma hotuba nzima.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Huongoza mpangilio wa mwanzo, <b>hoja</b> na mwisho.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Hukuwezesha kuzungumza kwa uhuru na kuzingatia muda.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Hukukumbusha <b>hoja</b> bila kusoma hotuba nzima.; Huongoza mpangilio wa mwanzo, hoja na mwisho.; Hukuwezesha kuzungumza kwa uhuru na kuzingatia muda.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Kidokezo ni nini? (alama 1)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_checklist",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Hukukumbusha hoja bila kusoma hotuba nzima.",
+          "why": ""
+         },
+         {
+          "line": "Huongoza mpangilio wa mwanzo, hoja na mwisho.",
+          "why": ""
+         },
+         {
+          "line": "Hukuwezesha kuzungumza kwa uhuru na kuzingatia muda.",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Hukukumbusha hoja bila kusoma hotuba nzima.; Huongoza mpangilio wa mwanzo, hoja na mwisho.; Hukuwezesha kuzungumza kwa uhuru na kuzingatia muda."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Vidokezo vya hoja husaidiaje katika kuzungumza?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -885,63 +893,6 @@
             "sauti wazi; tazama wasikilizaji",
             "zingatia muda"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Kidokezo ni nini? (alama 1)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Neno au kifungu kifupi kinachokukumbusha hoja."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Neno au kifungu kifupi kinachokukumbusha hoja."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Vidokezo vya hoja husaidiaje katika kuzungumza?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Hatua ya 1. Hukukumbusha hoja bila kusoma hotuba nzima."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Hatua ya 2. Huongoza mpangilio wa mwanzo, hoja na mwisho."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Hatua ya 3. Hukuwezesha kuzungumza kwa uhuru na kuzingatia muda."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Hukuwezesha kuzungumza kwa uhuru na kuzingatia",
-            "muda."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Hukukumbusha hoja bila kusoma hotuba nzima.; Huongoza mpangilio wa mwanzo, hoja na mwisho.; Hukuwezesha kuzungumza kwa uhuru na kuzingatia muda."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "nzima.; Huongoza mpangilio wa mwanzo, hoja na",
-            "mwisho.; Hukuwezesha kuzungumza kwa uhuru na",
-            "kuzingatia muda."
-           ]
           }
          ],
          "full": 1
@@ -952,34 +903,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Kidokezo ni nini? (alama 1)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Kidokezo ni nini? (alama 1)"
+           ],
+           "steps": [
+            [
+             "Neno au kifungu kifupi kinachokukumbusha hoja.",
+             ""
+            ]
+           ],
+           "a": "Neno au kifungu kifupi kinachokukumbusha hoja."
           },
           {
-           "k": "ol",
-           "items": [
-            "Neno au kifungu kifupi kinachokukumbusha hoja."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Neno au kifungu kifupi kinachokukumbusha hoja."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Vidokezo vya hoja husaidiaje katika kuzungumza?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Hukukumbusha hoja bila kusoma hotuba nzima.",
-            "Huongoza mpangilio wa mwanzo, hoja na mwisho.",
-            "Hukuwezesha kuzungumza kwa uhuru na kuzingatia muda."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Hukukumbusha hoja bila kusoma hotuba nzima.; Huongoza mpangilio wa mwanzo, hoja na mwisho.; Hukuwezesha kuzungumza kwa uhuru na kuzingatia muda."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Vidokezo vya hoja husaidiaje katika kuzungumza?"
+           ],
+           "steps": [
+            [
+             "Hukukumbusha hoja bila kusoma hotuba nzima.",
+             ""
+            ],
+            [
+             "Huongoza mpangilio wa mwanzo, hoja na mwisho.",
+             ""
+            ],
+            [
+             "Hukuwezesha kuzungumza kwa uhuru na kuzingatia muda.",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Hukukumbusha hoja bila kusoma hotuba nzima.; Huongoza mpangilio wa mwanzo, hoja na mwisho.; Hukuwezesha kuzungumza kwa uhuru na kuzingatia muda."
           }
          ]
         }
@@ -1316,11 +1273,11 @@
        "title": "Kusoma kwa mapana matini kuhusu haki za watoto: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Taja haki mbili za watoto. (alama 2)",
+         "say": "Mfano \u0001. Taja haki mbili za watoto. (alama 2)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1351,11 +1308,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Haki ya kusoma na haki ya kuishi.",
+         "say": "Hatua ya \u0001. Haki ya kusoma na haki ya kuishi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1390,7 +1347,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1429,11 +1386,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Unazingatia nini unaposoma matini kuhusu haki za watoto?",
+         "say": "Mfano \u0001. Unazingatia nini unaposoma matini kuhusu haki za watoto?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1472,11 +1429,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Haki zinazotajwa.",
+         "say": "Hatua ya \u0001. Haki zinazotajwa.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1507,11 +1464,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Nani anazikiuka na jamii inazilindaje.",
+         "say": "Hatua ya \u0001. Nani anazikiuka na jamii inazilindaje.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1542,11 +1499,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Maneno mapya na ujumbe wa mwandishi.",
+         "say": "Hatua ya \u0001. Maneno mapya na ujumbe wa mwandishi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1581,7 +1538,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1696,51 +1653,59 @@
       },
       {
        "type": "npad",
-       "title": "Kusoma kwa mapana matini kuhusu haki za watoto: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_books",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Haki ya kusoma na haki ya kuishi.",
+          "why": ""
+         }
+        ],
+        "answer": "Haki ya kusoma na haki ya kuishi."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Taja haki mbili za watoto.</p>"
-        },
-        {
-         "t": "<p>(alama 2)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Haki ya kusoma na haki ya kuishi.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Haki ya kusoma na haki ya kuishi.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Unazingatia nini unaposoma matini kuhusu <b>haki za watoto</b>?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Haki zinazotajwa.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Nani anazikiuka na jamii inazilindaje.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Maneno mapya na ujumbe wa mwandishi.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Haki zinazotajwa.; Nani anazikiuka na jamii inazilindaje.; Maneno mapya na ujumbe wa mwandishi.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Taja haki mbili za watoto. (alama 2)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_books",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Haki zinazotajwa.",
+          "why": ""
+         },
+         {
+          "line": "Nani anazikiuka na jamii inazilindaje.",
+          "why": ""
+         },
+         {
+          "line": "Maneno mapya na ujumbe wa mwandishi.",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Haki zinazotajwa.; Nani anazikiuka na jamii inazilindaje.; Maneno mapya na ujumbe wa mwandishi."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Unazingatia nini unaposoma matini kuhusu haki za watoto?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -1874,54 +1839,6 @@
             "jamii inazilindaje?",
             "pendekeza kwa wenzako"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Taja haki mbili za watoto. (alama 2)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Haki ya kusoma na haki ya kuishi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Haki ya kusoma na haki ya kuishi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Unazingatia nini unaposoma matini kuhusu haki za watoto?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Hatua ya 1. Haki zinazotajwa."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Hatua ya 2. Nani anazikiuka na jamii inazilindaje."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Hatua ya 3. Maneno mapya na ujumbe wa mwandishi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Haki zinazotajwa.; Nani anazikiuka na jamii inazilindaje.; Maneno mapya na ujumbe wa mwandishi."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "jamii inazilindaje.; Maneno mapya na ujumbe wa",
-            "mwandishi."
-           ]
           }
          ],
          "full": 1
@@ -1932,34 +1849,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Taja haki mbili za watoto. (alama 2)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Taja haki mbili za watoto. (alama 2)"
+           ],
+           "steps": [
+            [
+             "Haki ya kusoma na haki ya kuishi.",
+             ""
+            ]
+           ],
+           "a": "Haki ya kusoma na haki ya kuishi."
           },
           {
-           "k": "ol",
-           "items": [
-            "Haki ya kusoma na haki ya kuishi."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Haki ya kusoma na haki ya kuishi."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Unazingatia nini unaposoma matini kuhusu haki za watoto?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Haki zinazotajwa.",
-            "Nani anazikiuka na jamii inazilindaje.",
-            "Maneno mapya na ujumbe wa mwandishi."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Haki zinazotajwa.; Nani anazikiuka na jamii inazilindaje.; Maneno mapya na ujumbe wa mwandishi."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Unazingatia nini unaposoma matini kuhusu haki za watoto?"
+           ],
+           "steps": [
+            [
+             "Haki zinazotajwa.",
+             ""
+            ],
+            [
+             "Nani anazikiuka na jamii inazilindaje.",
+             ""
+            ],
+            [
+             "Maneno mapya na ujumbe wa mwandishi.",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Haki zinazotajwa.; Nani anazikiuka na jamii inazilindaje.; Maneno mapya na ujumbe wa mwandishi."
           }
          ]
         }
@@ -2296,11 +2219,11 @@
        "title": "Kuandika insha ya maelezo kuhusu haki za watoto: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Taja sehemu tatu za insha ya maelezo. (alama 3)",
+         "say": "Mfano \u0001. Taja sehemu tatu za insha ya maelezo. (alama 3)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2331,11 +2254,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Utangulizi, kiini na hitimisho.",
+         "say": "Hatua ya \u0001. Utangulizi, kiini na hitimisho.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2370,7 +2293,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2409,11 +2332,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Insha ya maelezo huandikwaje?",
+         "say": "Mfano \u0001. Insha ya maelezo huandikwaje?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2444,11 +2367,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Utangulizi, kiini na hitimisho.",
+         "say": "Hatua ya \u0001. Utangulizi, kiini na hitimisho.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2479,11 +2402,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Maelezo ya undani kwa mpangilio.",
+         "say": "Hatua ya \u0001. Maelezo ya undani kwa mpangilio.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2514,11 +2437,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Lugha fasaha, vivumishi na uakifishaji sahihi.",
+         "say": "Hatua ya \u0001. Lugha fasaha, vivumishi na uakifishaji sahihi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2553,7 +2476,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2668,51 +2591,59 @@
       },
       {
        "type": "npad",
-       "title": "Kuandika insha ya maelezo kuhusu haki za watoto: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_notebook",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Utangulizi, kiini na hitimisho.",
+          "why": ""
+         }
+        ],
+        "answer": "Utangulizi, kiini na hitimisho."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Taja sehemu tatu za insha ya maelezo.</p>"
-        },
-        {
-         "t": "<p>(alama 3)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Utangulizi, kiini na hitimisho.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Utangulizi, kiini na hitimisho.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Insha ya maelezo huandikwaje?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Utangulizi, kiini na hitimisho.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Maelezo ya undani kwa mpangilio.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Lugha fasaha, vivumishi na uakifishaji sahihi.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Utangulizi, kiini na hitimisho.; Maelezo ya undani kwa mpangilio.; Lugha fasaha, vivumishi na uakifishaji sahihi.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Taja sehemu tatu za insha ya maelezo. (alama 3)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_notebook",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Utangulizi, kiini na hitimisho.",
+          "why": ""
+         },
+         {
+          "line": "Maelezo ya undani kwa mpangilio.",
+          "why": ""
+         },
+         {
+          "line": "Lugha fasaha, vivumishi na uakifishaji sahihi.",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Utangulizi, kiini na hitimisho.; Maelezo ya undani kwa mpangilio.; Lugha fasaha, vivumishi na uakifishaji sahihi."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Insha ya maelezo huandikwaje?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -2827,54 +2758,6 @@
            ]
           },
           {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Taja sehemu tatu za insha ya maelezo. (alama 3)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Utangulizi, kiini na hitimisho."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Utangulizi, kiini na hitimisho."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Insha ya maelezo huandikwaje?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Hatua ya 1. Utangulizi, kiini na hitimisho."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Hatua ya 2. Maelezo ya undani kwa mpangilio."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Hatua ya 3. Lugha fasaha, vivumishi na uakifishaji sahihi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Utangulizi, kiini na hitimisho.; Maelezo ya undani kwa mpangilio.; Lugha fasaha, vivumishi na uakifishaji sahihi."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Muhtasari: Utangulizi, kiini na hitimisho.;",
-            "vivumishi na uakifishaji sahihi."
-           ]
-          },
-          {
            "k": "dia",
            "auto": 1,
            "cap": "Mambo muhimu: Kupanga insha",
@@ -2898,34 +2781,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Taja sehemu tatu za insha ya maelezo. (alama 3)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Taja sehemu tatu za insha ya maelezo. (alama 3)"
+           ],
+           "steps": [
+            [
+             "Utangulizi, kiini na hitimisho.",
+             ""
+            ]
+           ],
+           "a": "Utangulizi, kiini na hitimisho."
           },
           {
-           "k": "ol",
-           "items": [
-            "Utangulizi, kiini na hitimisho."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Utangulizi, kiini na hitimisho."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Insha ya maelezo huandikwaje?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Utangulizi, kiini na hitimisho.",
-            "Maelezo ya undani kwa mpangilio.",
-            "Lugha fasaha, vivumishi na uakifishaji sahihi."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Utangulizi, kiini na hitimisho.; Maelezo ya undani kwa mpangilio.; Lugha fasaha, vivumishi na uakifishaji sahihi."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Insha ya maelezo huandikwaje?"
+           ],
+           "steps": [
+            [
+             "Utangulizi, kiini na hitimisho.",
+             ""
+            ],
+            [
+             "Maelezo ya undani kwa mpangilio.",
+             ""
+            ],
+            [
+             "Lugha fasaha, vivumishi na uakifishaji sahihi.",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Utangulizi, kiini na hitimisho.; Maelezo ya undani kwa mpangilio.; Lugha fasaha, vivumishi na uakifishaji sahihi."
           }
          ]
         }
@@ -3263,11 +3152,11 @@
        "title": "Kunyambua vitenzi katika kauli za kutendeka, kutendewa na kutendatenda: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Nyambua kitenzi linda katika kauli ya kutendewa. (alama 1)",
+         "say": "Mfano \u0001. Nyambua kitenzi linda katika kauli ya kutendewa. (alama 1)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3306,11 +3195,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Lindwa.",
+         "say": "Hatua ya \u0001. Lindwa.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3345,7 +3234,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3384,11 +3273,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Kauli za kutendeka, kutendewa na kutendatenda huundwaje?",
+         "say": "Mfano \u0001. Kauli za kutendeka, kutendewa na kutendatenda huundwaje?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3427,11 +3316,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Kutendeka (-ika/-eka): soma → someka; vunja → vunjika.",
+         "say": "Hatua ya \u0001. Kutendeka (-ika/-eka): soma → someka; vunja → vunjika.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3470,11 +3359,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Kutendewa (-wa): piga → pigwa; linda → lindwa.",
+         "say": "Hatua ya \u0001. Kutendewa (-wa): piga → pigwa; linda → lindwa.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3505,11 +3394,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Kutendatenda: piga → pigapiga; kimbia → kimbiakimbia.",
+         "say": "Hatua ya \u0001. Kutendatenda: piga → pigapiga; kimbia → kimbiakimbia.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3552,7 +3441,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3678,51 +3567,59 @@
       },
       {
        "type": "npad",
-       "title": "Kunyambua vitenzi katika kauli za kutendeka, kutendewa na kutendatenda: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_runner",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Lindwa.",
+          "why": ""
+         }
+        ],
+        "answer": "Lindwa."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Nyambua kitenzi linda katika kauli ya <b>kutendewa</b>.</p>"
-        },
-        {
-         "t": "<p>(alama 1)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Lindwa.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Lindwa.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Kauli za <b>kutendeka</b>, <b>kutendewa</b> na <b>kutendatenda</b> huundwaje?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. <b>Kutendeka</b> (-ika/-eka): soma → someka; vunja → vunjika.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. <b>Kutendewa</b> (-wa): piga → pigwa; linda → lindwa.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. <b>Kutendatenda</b>: piga → pigapiga; kimbia → kimbiakimbia.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: <b>Kutendeka</b> (-ika/-eka): soma → someka; vunja → vunjika; <b>Kutendewa</b> (-wa): piga → pigwa; linda → lindwa; <b>Kutendatenda</b>: piga → pigapiga; kimbia → kimbiakimbia</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Nyambua kitenzi linda katika kauli ya kutendewa. (alama 1)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_runner",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Kutendeka (-ika/-eka): soma → someka; vunja → vunjika",
+          "why": ""
+         },
+         {
+          "line": "Kutendewa (-wa): piga → pigwa; linda → lindwa",
+          "why": ""
+         },
+         {
+          "line": "Kutendatenda: piga → pigapiga; kimbia → kimbiakimbia",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Kutendeka (-ika/-eka): soma → someka; vunja → vunjika; Kutendewa (-wa): piga → pigwa; linda → lindwa; Kutendatenda: piga → pigapiga; kimbia → kimbiakimbia"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Kauli za kutendeka, kutendewa na kutendatenda huundwaje?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -3906,78 +3803,6 @@
             "kitendo kinachorudiwa: pigapiga",
             "kimbiakimbia, semasema"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Nyambua kitenzi linda katika kauli ya kutendewa. (alama 1)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Lindwa."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Lindwa."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Kauli za kutendeka, kutendewa na kutendatenda huundwaje?"
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Kauli za kutendeka, kutendewa na kutendatenda",
-            "huundwaje?"
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Hatua ya 1. Kutendeka (-ika/-eka): soma → someka; vunja → vunjika."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Kutendeka (-ika/-eka): soma → someka; vunja →",
-            "vunjika"
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Hatua ya 2. Kutendewa (-wa): piga → pigwa; linda → lindwa."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Hatua ya 3. Kutendatenda: piga → pigapiga; kimbia → kimbiakimbia."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Kutendatenda: piga → pigapiga; kimbia →",
-            "kimbiakimbia"
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Kutendeka (-ika/-eka): soma → someka; vunja → vunjika; Kutendewa (-wa): piga → pigwa; linda → lindwa; Kutendatenda: piga → pigapiga; kimbia → kimbiakimbia"
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "linda → lindwa; Kutendatenda: piga → pigapiga;",
-            "kimbia → kimbiakimbia"
-           ]
           }
          ],
          "full": 1
@@ -3988,34 +3813,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Nyambua kitenzi linda katika kauli ya kutendewa. (alama 1)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Nyambua kitenzi linda katika kauli ya kutendewa. (alama 1)"
+           ],
+           "steps": [
+            [
+             "Lindwa.",
+             ""
+            ]
+           ],
+           "a": "Lindwa."
           },
           {
-           "k": "ol",
-           "items": [
-            "Lindwa."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Lindwa."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Kauli za kutendeka, kutendewa na kutendatenda huundwaje?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Kutendeka (-ika/-eka): soma → someka; vunja → vunjika",
-            "Kutendewa (-wa): piga → pigwa; linda → lindwa",
-            "Kutendatenda: piga → pigapiga; kimbia → kimbiakimbia"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Kutendeka (-ika/-eka): soma → someka; vunja → vunjika; Kutendewa (-wa): piga → pigwa; linda → lindwa; Kutendatenda: piga → pigapiga; kimbia → kimbiakimbia"
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Kauli za kutendeka, kutendewa na kutendatenda huundwaje?"
+           ],
+           "steps": [
+            [
+             "Kutendeka (-ika/-eka): soma → someka; vunja → vunjika",
+             ""
+            ],
+            [
+             "Kutendewa (-wa): piga → pigwa; linda → lindwa",
+             ""
+            ],
+            [
+             "Kutendatenda: piga → pigapiga; kimbia → kimbiakimbia",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Kutendeka (-ika/-eka): soma → someka; vunja → vunjika; Kutendewa (-wa): piga → pigwa; linda → lindwa; Kutendatenda: piga → pigapiga; kimbia → kimbiakimbia"
           }
          ]
         }

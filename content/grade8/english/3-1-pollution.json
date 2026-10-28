@@ -663,32 +663,25 @@
        "title": "Listening Comprehension",
        "pics": [
         {
-         "img": "x_lightbulb",
-         "label": "Idea",
-         "x": 30,
-         "y": 26,
-         "w": 260
-        },
-        {
-         "img": "x_newspaper",
-         "label": "Newspaper",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
          "img": "x_bible",
          "label": "Bible",
-         "x": 30,
-         "y": 247,
-         "w": 260
+         "x": 20,
+         "y": 20,
+         "w": 290
         },
         {
          "img": "x_ear",
          "label": "Listening",
-         "x": 350,
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_abc",
+         "label": "Letters",
+         "x": 175,
          "y": 240,
-         "w": 260
+         "w": 290
         }
        ],
        "steps": [
@@ -706,51 +699,59 @@
       },
       {
        "type": "npad",
-       "title": "Identify the main idea and details in a listening text: worked examples",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_bible",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "The most important point of a text.",
+          "why": ""
+         }
+        ],
+        "answer": "The most important point of a text."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. What is a <b>main idea</b>?</p>"
-        },
-        {
-         "t": "<p>(1 mark)</p>"
-        },
-        {
-         "t": "<p>Step 1. The most important point of a text.</p>"
-        },
-        {
-         "t": "<p>So the answer is: The most important point of a text.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. Why is it important to listen for the <b>main idea</b>?</p>"
-        },
-        {
-         "t": "<p>Step 1. It tells us the central point of a talk.</p>"
-        },
-        {
-         "t": "<p>Step 2. Details support the <b>main idea</b>.</p>"
-        },
-        {
-         "t": "<p>Step 3. Notes help us to answer questions.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Summary: It tells us the central point of a talk.; Details support the <b>main idea</b>.; Notes help us to answer questions.</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>What is a main idea? (1 mark)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_bible",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "It tells us the central point of a talk.",
+          "why": ""
+         },
+         {
+          "line": "Details support the main idea.",
+          "why": ""
+         },
+         {
+          "line": "Notes help us to answer questions.",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: It tells us the central point of a talk.; Details support the main idea.; Notes help us to answer questions."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Why is it important to listen for the main idea?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -900,46 +901,6 @@
             "find the speaker's message",
             "call to action"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. What is a main idea? (1 mark)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. The most important point of a text."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: The most important point of a text."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. Why is it important to listen for the main idea?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Step 1. It tells us the central point of a talk."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Step 2. Details support the main idea."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Step 3. Notes help us to answer questions."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: It tells us the central point of a talk.; Details support the main idea.; Notes help us to answer questions."
           }
          ],
          "full": 1
@@ -950,34 +911,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> What is a main idea? (1 mark)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "What is a main idea? (1 mark)"
+           ],
+           "steps": [
+            [
+             "The most important point of a text.",
+             ""
+            ]
+           ],
+           "a": "The most important point of a text."
           },
           {
-           "k": "ol",
-           "items": [
-            "The most important point of a text."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> The most important point of a text."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> Why is it important to listen for the main idea?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "It tells us the central point of a talk.",
-            "Details support the main idea.",
-            "Notes help us to answer questions."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: It tells us the central point of a talk.; Details support the main idea.; Notes help us to answer questions."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Why is it important to listen for the main idea?"
+           ],
+           "steps": [
+            [
+             "It tells us the central point of a talk.",
+             ""
+            ],
+            [
+             "Details support the main idea.",
+             ""
+            ],
+            [
+             "Notes help us to answer questions.",
+             ""
+            ]
+           ],
+           "a": "Summary: It tells us the central point of a talk.; Details support the main idea.; Notes help us to answer questions."
           }
          ]
         }
@@ -1677,30 +1644,23 @@
         {
          "img": "x_magnifier",
          "label": "Magnifying glass",
-         "x": 30,
-         "y": 26,
-         "w": 260
+         "x": 20,
+         "y": 20,
+         "w": 290
         },
         {
-         "img": "x_books",
-         "label": "Books",
-         "x": 350,
-         "y": 14,
-         "w": 260
+         "img": "x_bible",
+         "label": "Bible",
+         "x": 330,
+         "y": 20,
+         "w": 290
         },
         {
          "img": "x_qmark",
          "label": "Question",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_abc",
-         "label": "Letters",
-         "x": 350,
+         "x": 175,
          "y": 240,
-         "w": 260
+         "w": 290
         }
        ],
        "steps": [
@@ -1721,54 +1681,63 @@
       },
       {
        "type": "npad",
-       "title": "Read a given text intensively and answer questions: worked examples",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_magnifier",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Reading twice and underlining key words.",
+          "why": ""
+         }
+        ],
+        "answer": "Reading twice and underlining key words."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. Give two steps of <b>intensive reading</b>.</p>"
-        },
-        {
-         "t": "<p>(2 marks)</p>"
-        },
-        {
-         "t": "<p>Step 1. Reading twice and underlining key words.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Reading twice and underlining key words.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. How do we read a text intensively?</p>"
-        },
-        {
-         "t": "<p>Step 1. Read the title.</p>"
-        },
-        {
-         "t": "<p>Step 2. Read the text twice.</p>"
-        },
-        {
-         "t": "<p>Step 3. Underline key words.</p>"
-        },
-        {
-         "t": "<p>Step 4. Answer the questions in complete sentences.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Summary: Read the title.; Read the text twice.; Underline key words.; Answer the questions in complete sentences.</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Give two steps of intensive reading. (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_magnifier",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Read the title.",
+          "why": ""
+         },
+         {
+          "line": "Read the text twice.",
+          "why": ""
+         },
+         {
+          "line": "Underline key words.",
+          "why": ""
+         },
+         {
+          "line": "Answer the questions in complete sentences.",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: Read the title.; Read the text twice.; Underline key words.; Answer the questions in complete sentences."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>How do we read a text intensively?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -1892,59 +1861,6 @@
             "complete sentences, own words",
             "causes, effects, solutions"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. Give two steps of intensive reading. (2 marks)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. Reading twice and underlining key words."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: Reading twice and underlining key words."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. How do we read a text intensively?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 4.</b> Step 1. Read the title."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 4.</b> Step 2. Read the text twice."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 4.</b> Step 3. Underline key words."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 4 of 4.</b> Step 4. Answer the questions in complete sentences."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: Read the title.; Read the text twice.; Underline key words.; Answer the questions in complete sentences."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Underline key words.; Answer the questions in",
-            "complete sentences."
-           ]
           }
          ],
          "full": 1
@@ -1955,35 +1871,44 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> Give two steps of intensive reading. (2 marks)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Give two steps of intensive reading. (2 marks)"
+           ],
+           "steps": [
+            [
+             "Reading twice and underlining key words.",
+             ""
+            ]
+           ],
+           "a": "Reading twice and underlining key words."
           },
           {
-           "k": "ol",
-           "items": [
-            "Reading twice and underlining key words."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Reading twice and underlining key words."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> How do we read a text intensively?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Read the title.",
-            "Read the text twice.",
-            "Underline key words.",
-            "Answer the questions in complete sentences."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: Read the title.; Read the text twice.; Underline key words.; Answer the questions in complete sentences."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "How do we read a text intensively?"
+           ],
+           "steps": [
+            [
+             "Read the title.",
+             ""
+            ],
+            [
+             "Read the text twice.",
+             ""
+            ],
+            [
+             "Underline key words.",
+             ""
+            ],
+            [
+             "Answer the questions in complete sentences.",
+             ""
+            ]
+           ],
+           "a": "Summary: Read the title.; Read the text twice.; Underline key words.; Answer the questions in complete sentences."
           }
          ]
         }
@@ -3035,96 +2960,99 @@
       },
       {
        "type": "npad",
-       "title": "Use primary auxiliary verbs correctly: worked examples",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 3",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 3",
+        "diagram": "x_clock",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "The subject \"she\" is singular",
+          "why": "Match the verb to the subject."
+         },
+         {
+          "line": "The sentence is happening now: present continuous",
+          "why": "Uses am/is/are + -ing."
+         },
+         {
+          "line": "is",
+          "why": "Test: \"She is reading a book.\""
+         }
+        ],
+        "answer": "She is reading a book."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. Choose the correct <b>auxiliary verb</b>: \"She ___ reading a book.\" (is, are, have)</p>"
-        },
-        {
-         "t": "<p>Step 1. The subject \"she\" is singular.</p>"
-        },
-        {
-         "t": "<p>Match the verb to the subject.</p>"
-        },
-        {
-         "t": "<p>Step 2. The sentence is happening now: present continuous.</p>"
-        },
-        {
-         "t": "<p>Uses am/is/are + -ing.</p>"
-        },
-        {
-         "t": "<p>Step 3. is.</p>"
-        },
-        {
-         "t": "<p>Test: \"She is reading a book.\"</p>"
-        },
-        {
-         "t": "<p>So the answer is: She is reading a book.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. Fill in: \"They ___ finished their homework.\" (has, have, had)</p>"
-        },
-        {
-         "t": "<p>Step 1. Subject \"they\" is plural.</p>"
-        },
-        {
-         "t": "<p>Plural.</p>"
-        },
-        {
-         "t": "<p>Step 2. The action is finished: present perfect.</p>"
-        },
-        {
-         "t": "<p>have/has + past participle.</p>"
-        },
-        {
-         "t": "<p>Step 3. have.</p>"
-        },
-        {
-         "t": "<p>Plural uses have.</p>"
-        },
-        {
-         "t": "<p>So the answer is: They have finished their homework.</p>"
-        },
-        {
-         "t": "<p>Worked example 3. Make this a question using an auxiliary: \"He can swim.\"</p>"
-        },
-        {
-         "t": "<p>Step 1. The auxiliary is \"can\".</p>"
-        },
-        {
-         "t": "<p>Find it.</p>"
-        },
-        {
-         "t": "<p>Step 2. Move it before the subject.</p>"
-        },
-        {
-         "t": "<p>Can he</p>"
-        },
-        {
-         "t": "<p>Step 3. Add the main verb and a question mark.</p>"
-        },
-        {
-         "t": "<p>\"Can he swim?\"</p>"
-        },
-        {
-         "t": "<p>So the answer is: Can he swim?</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Choose the correct auxiliary verb: \"She ___ reading a book.\" (is, are, have)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 3",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 3",
+        "diagram": "x_clock",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Subject \"they\" is plural",
+          "why": "Plural."
+         },
+         {
+          "line": "The action is finished: present perfect",
+          "why": "have/has + past participle."
+         },
+         {
+          "line": "have",
+          "why": "Plural uses have."
+         }
+        ],
+        "answer": "They have finished their homework."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Fill in: \"They ___ finished their homework.\" (has, have, had)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 3 of 3",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 3 of 3",
+        "diagram": "x_clock",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "The auxiliary is \"can\"",
+          "why": "Find it."
+         },
+         {
+          "line": "Move it before the subject",
+          "why": "Can he"
+         },
+         {
+          "line": "Add the main verb and a question mark",
+          "why": "\"Can he swim?\""
+         }
+        ],
+        "answer": "Can he swim?"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Make this a question using an auxiliary: \"He can swim.\"</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -3295,154 +3223,6 @@
            ]
           },
           {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 3.</b> Worked example 1. Choose the correct auxiliary verb: \"She ___ reading a book.\" (is, are, have)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 3.</b> Step 1. The subject \"she\" is singular. Match the verb to the subject."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "The subject \"she\" is singular",
-            "Match the verb to the subject."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 2 of 3.</b> Step 2. The sentence is happening now: present continuous. Uses am/is/are + -ing."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "The sentence is happening now: present",
-            "continuous",
-            "Uses am/is/are + -ing."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 3 of 3.</b> Step 3. is. Test: \"She is reading a book.\""
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "is",
-            "Test: \"She is reading a book.\""
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: She is reading a book."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 3.</b> Worked example 2. Fill in: \"They ___ finished their homework.\" (has, have, had)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Step 1. Subject \"they\" is plural. Plural."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Subject \"they\" is plural",
-            "Plural."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Step 2. The action is finished: present perfect. have/has + past participle."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "The action is finished: present perfect",
-            "have/has + past participle."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Step 3. have. Plural uses have."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "have",
-            "Plural uses have."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: They have finished their homework."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 3 of 3.</b> Worked example 3. Make this a question using an auxiliary: \"He can swim.\""
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 3: step 1 of 3.</b> Step 1. The auxiliary is \"can\". Find it."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "The auxiliary is \"can\"",
-            "Find it."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 3: step 2 of 3.</b> Step 2. Move it before the subject. Can he"
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Move it before the subject",
-            "Can he"
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 3: step 3 of 3.</b> Step 3. Add the main verb and a question mark. \"Can he swim?\""
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Add the main verb and a question mark",
-            "\"Can he swim?\""
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 3: answer.</b> So the answer is: Can he swim?"
-          },
-          {
            "k": "dia",
            "auto": 1,
            "cap": "Key points: The primary auxiliaries",
@@ -3481,52 +3261,70 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> Choose the correct auxiliary verb: \"She ___ reading a book.\" (is, are, have)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Choose the correct auxiliary verb: \"She ___ reading a book.\" (is, are, have)"
+           ],
+           "steps": [
+            [
+             "The subject \"she\" is singular",
+             "Match the verb to the subject."
+            ],
+            [
+             "The sentence is happening now: present continuous",
+             "Uses am/is/are + -ing."
+            ],
+            [
+             "is",
+             "Test: \"She is reading a book.\""
+            ]
+           ],
+           "a": "She is reading a book."
           },
           {
-           "k": "ol",
-           "items": [
-            "The subject \"she\" is singular &nbsp;<i>(Match the verb to the subject.)</i>",
-            "The sentence is happening now: present continuous &nbsp;<i>(Uses am/is/are + -ing.)</i>",
-            "is &nbsp;<i>(Test: \"She is reading a book.\")</i>"
-           ]
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Fill in: \"They ___ finished their homework.\" (has, have, had)"
+           ],
+           "steps": [
+            [
+             "Subject \"they\" is plural",
+             "Plural."
+            ],
+            [
+             "The action is finished: present perfect",
+             "have/has + past participle."
+            ],
+            [
+             "have",
+             "Plural uses have."
+            ]
+           ],
+           "a": "They have finished their homework."
           },
           {
-           "k": "p",
-           "p": "<b>Answer:</b> She is reading a book."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> Fill in: \"They ___ finished their homework.\" (has, have, had)"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Subject \"they\" is plural &nbsp;<i>(Plural.)</i>",
-            "The action is finished: present perfect &nbsp;<i>(have/has + past participle.)</i>",
-            "have &nbsp;<i>(Plural uses have.)</i>"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> They have finished their homework."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 3.</b> Make this a question using an auxiliary: \"He can swim.\""
-          },
-          {
-           "k": "ol",
-           "items": [
-            "The auxiliary is \"can\" &nbsp;<i>(Find it.)</i>",
-            "Move it before the subject &nbsp;<i>(Can he)</i>",
-            "Add the main verb and a question mark &nbsp;<i>(\"Can he swim?\")</i>"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Can he swim?"
+           "k": "wk",
+           "n": 3,
+           "q": [
+            "Make this a question using an auxiliary: \"He can swim.\""
+           ],
+           "steps": [
+            [
+             "The auxiliary is \"can\"",
+             "Find it."
+            ],
+            [
+             "Move it before the subject",
+             "Can he"
+            ],
+            [
+             "Add the main verb and a question mark",
+             "\"Can he swim?\""
+            ]
+           ],
+           "a": "Can he swim?"
           }
          ]
         }
@@ -4207,32 +4005,25 @@
        "title": "Intensive Reading: Poetry",
        "pics": [
         {
-         "img": "x_tree",
-         "label": "Tree",
-         "x": 30,
-         "y": 26,
-         "w": 260
-        },
-        {
          "img": "x_scroll",
          "label": "Poem",
-         "x": 350,
-         "y": 14,
-         "w": 260
+         "x": 20,
+         "y": 20,
+         "w": 290
         },
         {
          "img": "x_bible",
          "label": "Bible",
-         "x": 30,
-         "y": 247,
-         "w": 260
+         "x": 330,
+         "y": 20,
+         "w": 290
         },
         {
-         "img": "x_abc",
-         "label": "Letters",
-         "x": 350,
+         "img": "x_magnifier",
+         "label": "Magnifying glass",
+         "x": 175,
          "y": 240,
-         "w": 260
+         "w": 290
         }
        ],
        "steps": [
@@ -4253,51 +4044,59 @@
       },
       {
        "type": "npad",
-       "title": "Interpret a poem about the environment: worked examples",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_scroll",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Words that create pictures in the mind.",
+          "why": ""
+         }
+        ],
+        "answer": "Words that create pictures in the mind."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. What is imagery?</p>"
-        },
-        {
-         "t": "<p>(1 mark)</p>"
-        },
-        {
-         "t": "<p>Step 1. Words that create pictures in the mind.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Words that create pictures in the mind.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. How do poets use words to share ideas about <b>pollution</b>?</p>"
-        },
-        {
-         "t": "<p>Step 1. Imagery creates pictures.</p>"
-        },
-        {
-         "t": "<p>Step 2. <b>Tone</b> shows the poet's feelings.</p>"
-        },
-        {
-         "t": "<p>Step 3. The poem gives a message about protecting nature.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Summary: Imagery creates pictures.; <b>Tone</b> shows the poet's feelings.; The poem gives a message about protecting nature.</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>What is imagery? (1 mark)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_scroll",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Imagery creates pictures.",
+          "why": ""
+         },
+         {
+          "line": "Tone shows the poet's feelings.",
+          "why": ""
+         },
+         {
+          "line": "The poem gives a message about protecting nature.",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: Imagery creates pictures.; Tone shows the poet's feelings.; The poem gives a message about protecting nature."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>How do poets use words to share ideas about pollution?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -4452,62 +4251,6 @@
             "explain the message",
             "write your own poem"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. What is imagery? (1 mark)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. Words that create pictures in the mind."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: Words that create pictures in the mind."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. How do poets use words to share ideas about pollution?"
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "How do poets use words to share ideas about",
-            "pollution?"
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Step 1. Imagery creates pictures."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Step 2. Tone shows the poet's feelings."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Step 3. The poem gives a message about protecting nature."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "The poem gives a message about protecting",
-            "nature."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: Imagery creates pictures.; Tone shows the poet's feelings.; The poem gives a message about protecting nature."
           }
          ],
          "full": 1
@@ -4518,34 +4261,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> What is imagery? (1 mark)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "What is imagery? (1 mark)"
+           ],
+           "steps": [
+            [
+             "Words that create pictures in the mind.",
+             ""
+            ]
+           ],
+           "a": "Words that create pictures in the mind."
           },
           {
-           "k": "ol",
-           "items": [
-            "Words that create pictures in the mind."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Words that create pictures in the mind."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> How do poets use words to share ideas about pollution?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Imagery creates pictures.",
-            "Tone shows the poet's feelings.",
-            "The poem gives a message about protecting nature."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: Imagery creates pictures.; Tone shows the poet's feelings.; The poem gives a message about protecting nature."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "How do poets use words to share ideas about pollution?"
+           ],
+           "steps": [
+            [
+             "Imagery creates pictures.",
+             ""
+            ],
+            [
+             "Tone shows the poet's feelings.",
+             ""
+            ],
+            [
+             "The poem gives a message about protecting nature.",
+             ""
+            ]
+           ],
+           "a": "Summary: Imagery creates pictures.; Tone shows the poet's feelings.; The poem gives a message about protecting nature."
           }
          ]
         }
@@ -5226,32 +4975,25 @@
        "title": "Narrative Paragraphs",
        "pics": [
         {
-         "img": "x_notebook",
-         "label": "Exercise book",
-         "x": 30,
-         "y": 26,
-         "w": 260
-        },
-        {
-         "img": "x_pen",
-         "label": "Pen",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
          "img": "x_clock",
          "label": "Clock",
-         "x": 30,
-         "y": 247,
-         "w": 260
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_pencil",
+         "label": "Pencil",
+         "x": 330,
+         "y": 20,
+         "w": 290
         },
         {
          "img": "x_apple",
          "label": "Apple",
-         "x": 350,
+         "x": 175,
          "y": 240,
-         "w": 260
+         "w": 290
         }
        ],
        "steps": [
@@ -5275,51 +5017,59 @@
       },
       {
        "type": "npad",
-       "title": "Write a narrative paragraph: worked examples",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_clock",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "First and finally.",
+          "why": ""
+         }
+        ],
+        "answer": "First and finally."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. Give two time words used in <b>narrative</b> writing.</p>"
-        },
-        {
-         "t": "<p>(2 marks)</p>"
-        },
-        {
-         "t": "<p>Step 1. First and finally.</p>"
-        },
-        {
-         "t": "<p>So the answer is: First and finally.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. How is a <b>narrative</b> paragraph written?</p>"
-        },
-        {
-         "t": "<p>Step 1. Start with a <b>topic sentence</b>.</p>"
-        },
-        {
-         "t": "<p>Step 2. Tell events in order, in the past tense.</p>"
-        },
-        {
-         "t": "<p>Step 3. Use time words and end with a closing sentence.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Summary: Start with a <b>topic sentence</b>.; Tell events in order, in the past tense.; Use time words and end with a closing sentence.</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Give two time words used in narrative writing. (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_clock",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Start with a topic sentence.",
+          "why": ""
+         },
+         {
+          "line": "Tell events in order, in the past tense.",
+          "why": ""
+         },
+         {
+          "line": "Use time words and end with a closing sentence.",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: Start with a topic sentence.; Tell events in order, in the past tense.; Use time words and end with a closing sentence."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>How is a narrative paragraph written?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -5441,54 +5191,6 @@
             "past tense throughout",
             "write your own"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. Give two time words used in narrative writing. (2 marks)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. First and finally."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: First and finally."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. How is a narrative paragraph written?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Step 1. Start with a topic sentence."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Step 2. Tell events in order, in the past tense."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Step 3. Use time words and end with a closing sentence."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Use time words and end with a closing",
-            "sentence."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: Start with a topic sentence.; Tell events in order, in the past tense.; Use time words and end with a closing sentence."
           }
          ],
          "full": 1
@@ -5499,34 +5201,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> Give two time words used in narrative writing. (2 marks)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Give two time words used in narrative writing. (2 marks)"
+           ],
+           "steps": [
+            [
+             "First and finally.",
+             ""
+            ]
+           ],
+           "a": "First and finally."
           },
           {
-           "k": "ol",
-           "items": [
-            "First and finally."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> First and finally."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> How is a narrative paragraph written?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Start with a topic sentence.",
-            "Tell events in order, in the past tense.",
-            "Use time words and end with a closing sentence."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: Start with a topic sentence.; Tell events in order, in the past tense.; Use time words and end with a closing sentence."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "How is a narrative paragraph written?"
+           ],
+           "steps": [
+            [
+             "Start with a topic sentence.",
+             ""
+            ],
+            [
+             "Tell events in order, in the past tense.",
+             ""
+            ],
+            [
+             "Use time words and end with a closing sentence.",
+             ""
+            ]
+           ],
+           "a": "Summary: Start with a topic sentence.; Tell events in order, in the past tense.; Use time words and end with a closing sentence."
           }
          ]
         }

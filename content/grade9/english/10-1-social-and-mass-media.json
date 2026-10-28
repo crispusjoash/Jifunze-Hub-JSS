@@ -636,17 +636,24 @@
        "title": "Impromptu Speeches",
        "pics": [
         {
-         "img": "x_microphone",
-         "label": "Microphone",
+         "img": "x_bible",
+         "label": "Bible",
          "x": 20,
-         "y": 70,
+         "y": 20,
          "w": 290
         },
         {
-         "img": "x_megaphone",
-         "label": "Megaphone",
+         "img": "x_mouth",
+         "label": "Speaking",
          "x": 330,
-         "y": 70,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_abc",
+         "label": "Letters",
+         "x": 175,
+         "y": 240,
          "w": 290
         }
        ],
@@ -668,54 +675,63 @@
       },
       {
        "type": "npad",
-       "title": "Deliver an impromptu speech with confidence: worked examples",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_bible",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "A speech given with little or no preparation.",
+          "why": ""
+         }
+        ],
+        "answer": "A speech given with little or no preparation."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. What is an <b>impromptu speech</b>?</p>"
-        },
-        {
-         "t": "<p>(1 mark)</p>"
-        },
-        {
-         "t": "<p>Step 1. A speech given with little or no preparation.</p>"
-        },
-        {
-         "t": "<p>So the answer is: A speech given with little or no preparation.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. How do we give an <b>impromptu speech</b>?</p>"
-        },
-        {
-         "t": "<p>Step 1. Stay calm and think briefly.</p>"
-        },
-        {
-         "t": "<p>Step 2. Choose two or three points.</p>"
-        },
-        {
-         "t": "<p>Step 3. Use introduction, points, conclusion.</p>"
-        },
-        {
-         "t": "<p>Step 4. Speak clearly and avoid filler words.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Summary: Stay calm and think briefly.; Choose two or three points.; Use introduction, points, conclusion.; Speak clearly and avoid filler words.</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>What is an impromptu speech? (1 mark)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_bible",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Stay calm and think briefly.",
+          "why": ""
+         },
+         {
+          "line": "Choose two or three points.",
+          "why": ""
+         },
+         {
+          "line": "Use introduction, points, conclusion.",
+          "why": ""
+         },
+         {
+          "line": "Speak clearly and avoid filler words.",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: Stay calm and think briefly.; Choose two or three points.; Use introduction, points, conclusion.; Speak clearly and avoid filler words."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>How do we give an impromptu speech?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -807,51 +823,6 @@
             "look at the audience",
             "avoid um and you know"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. What is an impromptu speech? (1 mark)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. A speech given with little or no preparation."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: A speech given with little or no preparation."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. How do we give an impromptu speech?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 4.</b> Step 1. Stay calm and think briefly."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 4.</b> Step 2. Choose two or three points."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 4.</b> Step 3. Use introduction, points, conclusion."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 4 of 4.</b> Step 4. Speak clearly and avoid filler words."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: Stay calm and think briefly.; Choose two or three points.; Use introduction, points, conclusion.; Speak clearly and avoid filler words."
           }
          ],
          "full": 1
@@ -862,35 +833,44 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> What is an impromptu speech? (1 mark)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "What is an impromptu speech? (1 mark)"
+           ],
+           "steps": [
+            [
+             "A speech given with little or no preparation.",
+             ""
+            ]
+           ],
+           "a": "A speech given with little or no preparation."
           },
           {
-           "k": "ol",
-           "items": [
-            "A speech given with little or no preparation."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> A speech given with little or no preparation."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> How do we give an impromptu speech?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Stay calm and think briefly.",
-            "Choose two or three points.",
-            "Use introduction, points, conclusion.",
-            "Speak clearly and avoid filler words."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: Stay calm and think briefly.; Choose two or three points.; Use introduction, points, conclusion.; Speak clearly and avoid filler words."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "How do we give an impromptu speech?"
+           ],
+           "steps": [
+            [
+             "Stay calm and think briefly.",
+             ""
+            ],
+            [
+             "Choose two or three points.",
+             ""
+            ],
+            [
+             "Use introduction, points, conclusion.",
+             ""
+            ],
+            [
+             "Speak clearly and avoid filler words.",
+             ""
+            ]
+           ],
+           "a": "Summary: Stay calm and think briefly.; Choose two or three points.; Use introduction, points, conclusion.; Speak clearly and avoid filler words."
           }
          ]
         }
@@ -1474,11 +1454,25 @@
        "title": "Note Making",
        "pics": [
         {
-         "img": "x_tablet",
-         "label": "Tablet",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "img": "x_notebook",
+         "label": "Exercise book",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_bible",
+         "label": "Bible",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_openbook",
+         "label": "Open book",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
        ],
        "steps": [
@@ -1499,51 +1493,59 @@
       },
       {
        "type": "npad",
-       "title": "Make notes from a text using suitable procedures: worked examples",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_notebook",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "They are brief and organised.",
+          "why": ""
+         }
+        ],
+        "answer": "They are brief and organised."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. Give two features of good notes.</p>"
-        },
-        {
-         "t": "<p>(2 marks)</p>"
-        },
-        {
-         "t": "<p>Step 1. They are brief and organised.</p>"
-        },
-        {
-         "t": "<p>So the answer is: They are brief and organised.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. Why do we make notes?</p>"
-        },
-        {
-         "t": "<p>Step 1. To record key points in short form.</p>"
-        },
-        {
-         "t": "<p>Step 2. To help us revise and summarise.</p>"
-        },
-        {
-         "t": "<p>Step 3. Use headings, bullets and abbreviations.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Summary: To record key points in short form.; To help us revise and summarise.; Use headings, bullets and abbreviations.</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Give two features of good notes. (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_notebook",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "To record key points in short form.",
+          "why": ""
+         },
+         {
+          "line": "To help us revise and summarise.",
+          "why": ""
+         },
+         {
+          "line": "Use headings, bullets and abbreviations.",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: To record key points in short form.; To help us revise and summarise.; Use headings, bullets and abbreviations."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Why do we make notes?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -1661,54 +1663,6 @@
             "leave out repetition",
             "use for summaries and revision"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. Give two features of good notes. (2 marks)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. They are brief and organised."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: They are brief and organised."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. Why do we make notes?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Step 1. To record key points in short form."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Step 2. To help us revise and summarise."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Step 3. Use headings, bullets and abbreviations."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: To record key points in short form.; To help us revise and summarise.; Use headings, bullets and abbreviations."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "help us revise and summarise.; Use headings,",
-            "bullets and abbreviations."
-           ]
           }
          ],
          "full": 1
@@ -1719,34 +1673,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> Give two features of good notes. (2 marks)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Give two features of good notes. (2 marks)"
+           ],
+           "steps": [
+            [
+             "They are brief and organised.",
+             ""
+            ]
+           ],
+           "a": "They are brief and organised."
           },
           {
-           "k": "ol",
-           "items": [
-            "They are brief and organised."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> They are brief and organised."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> Why do we make notes?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "To record key points in short form.",
-            "To help us revise and summarise.",
-            "Use headings, bullets and abbreviations."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: To record key points in short form.; To help us revise and summarise.; Use headings, bullets and abbreviations."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Why do we make notes?"
+           ],
+           "steps": [
+            [
+             "To record key points in short form.",
+             ""
+            ],
+            [
+             "To help us revise and summarise.",
+             ""
+            ],
+            [
+             "Use headings, bullets and abbreviations.",
+             ""
+            ]
+           ],
+           "a": "Summary: To record key points in short form.; To help us revise and summarise.; Use headings, bullets and abbreviations."
           }
          ]
         }
@@ -2244,18 +2204,26 @@
        "title": "Determiners: Numerals and Ordinals",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_calculator",
+         "label": "Scientific calculator",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_apple",
+         "label": "Apple",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_car",
+         "label": "Car",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -2273,52 +2241,60 @@
         {
          "t": "<p>Use the before ordinals: the second channel. Use numerals without the: two channels.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Use numerals and ordinals as determiners: worked examples",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_calculator",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Twelfth.",
+          "why": ""
+         }
+        ],
+        "answer": "Twelfth."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. Write the <b>ordinal</b> for twelve.</p>"
-        },
-        {
-         "t": "<p>(1 mark)</p>"
-        },
-        {
-         "t": "<p>Step 1. Twelfth.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Twelfth.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. How do numerals and ordinals work as determiners?</p>"
-        },
-        {
-         "t": "<p>Step 1. <b>Numeral</b>: one, two, three newspapers.</p>"
-        },
-        {
-         "t": "<p>Step 2. <b>Ordinal</b>: first, second, third page.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Summary: <b>Numeral</b>: one, two, three newspapers; <b>Ordinal</b>: first, second, third page</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Write the ordinal for twelve. (1 mark)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_calculator",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Numeral: one, two, three newspapers",
+          "why": ""
+         },
+         {
+          "line": "Ordinal: first, second, third page",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: Numeral: one, two, three newspapers; Ordinal: first, second, third page"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>How do numerals and ordinals work as determiners?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -2466,49 +2442,6 @@
             "five → fifth; nine → ninth",
             "the + ordinal"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. Write the ordinal for twelve. (1 mark)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. Twelfth."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: Twelfth."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. How do numerals and ordinals work as determiners?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 2.</b> Step 1. Numeral: one, two, three newspapers."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 2.</b> Step 2. Ordinal: first, second, third page."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: Numeral: one, two, three newspapers; Ordinal: first, second, third page"
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Summary: Numeral: one, two, three newspapers;",
-            "Ordinal: first, second, third page"
-           ]
           }
          ],
          "full": 1
@@ -2519,33 +2452,36 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> Write the ordinal for twelve. (1 mark)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Write the ordinal for twelve. (1 mark)"
+           ],
+           "steps": [
+            [
+             "Twelfth.",
+             ""
+            ]
+           ],
+           "a": "Twelfth."
           },
           {
-           "k": "ol",
-           "items": [
-            "Twelfth."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Twelfth."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> How do numerals and ordinals work as determiners?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Numeral: one, two, three newspapers",
-            "Ordinal: first, second, third page"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: Numeral: one, two, three newspapers; Ordinal: first, second, third page"
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "How do numerals and ordinals work as determiners?"
+           ],
+           "steps": [
+            [
+             "Numeral: one, two, three newspapers",
+             ""
+            ],
+            [
+             "Ordinal: first, second, third page",
+             ""
+            ]
+           ],
+           "a": "Summary: Numeral: one, two, three newspapers; Ordinal: first, second, third page"
           }
          ]
         }
@@ -3102,18 +3038,26 @@
        "title": "Play: Project Outcomes",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_curtains",
+         "label": "Stage",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_actors",
+         "label": "Theatre",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_mask",
+         "label": "Mask",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -3128,55 +3072,64 @@
         {
          "t": "<p>Respect others' work and do not share clips without permission.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Discuss the outcomes of a play project: worked examples",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_curtains",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Speaking clearly and teamwork.",
+          "why": ""
+         }
+        ],
+        "answer": "Speaking clearly and teamwork."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. Name two skills gained in a play project.</p>"
-        },
-        {
-         "t": "<p>(2 marks)</p>"
-        },
-        {
-         "t": "<p>Step 1. Speaking clearly and teamwork.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Speaking clearly and teamwork.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. What do we learn from the outcomes of a play project?</p>"
-        },
-        {
-         "t": "<p>Step 1. Skills: speaking, teamwork, understanding characters.</p>"
-        },
-        {
-         "t": "<p>Step 2. The message of the play.</p>"
-        },
-        {
-         "t": "<p>Step 3. How to improve next time.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Summary: Skills: speaking, teamwork, understanding characters.; The message of the play.; How to improve next time.</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Name two skills gained in a play project. (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_curtains",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Skills: speaking, teamwork, understanding characters.",
+          "why": ""
+         },
+         {
+          "line": "The message of the play.",
+          "why": ""
+         },
+         {
+          "line": "How to improve next time.",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: Skills: speaking, teamwork, understanding characters.; The message of the play.; How to improve next time."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>What do we learn from the outcomes of a play project?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -3267,70 +3220,6 @@
             "share clips with permission",
             "ask for feedback"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. Name two skills gained in a play project. (2 marks)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. Speaking clearly and teamwork."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: Speaking clearly and teamwork."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. What do we learn from the outcomes of a play project?"
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "What do we learn from the outcomes of a play",
-            "project?"
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Step 1. Skills: speaking, teamwork, understanding characters."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Skills: speaking, teamwork, understanding",
-            "characters."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Step 2. The message of the play."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Step 3. How to improve next time."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: Skills: speaking, teamwork, understanding characters.; The message of the play.; How to improve next time."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "characters.; The message of the play.; How to",
-            "improve next time."
-           ]
           }
          ],
          "full": 1
@@ -3341,34 +3230,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> Name two skills gained in a play project. (2 marks)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Name two skills gained in a play project. (2 marks)"
+           ],
+           "steps": [
+            [
+             "Speaking clearly and teamwork.",
+             ""
+            ]
+           ],
+           "a": "Speaking clearly and teamwork."
           },
           {
-           "k": "ol",
-           "items": [
-            "Speaking clearly and teamwork."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Speaking clearly and teamwork."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> What do we learn from the outcomes of a play project?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Skills: speaking, teamwork, understanding characters.",
-            "The message of the play.",
-            "How to improve next time."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: Skills: speaking, teamwork, understanding characters.; The message of the play.; How to improve next time."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "What do we learn from the outcomes of a play project?"
+           ],
+           "steps": [
+            [
+             "Skills: speaking, teamwork, understanding characters.",
+             ""
+            ],
+            [
+             "The message of the play.",
+             ""
+            ],
+            [
+             "How to improve next time.",
+             ""
+            ]
+           ],
+           "a": "Summary: Skills: speaking, teamwork, understanding characters.; The message of the play.; How to improve next time."
           }
          ]
         }
@@ -3943,18 +3838,26 @@
        "title": "Filling Forms: Application Forms",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_blocks",
+         "label": "Coding blocks",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_calculator",
+         "label": "Scientific calculator",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_envelope",
+         "label": "Envelope",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -3969,58 +3872,68 @@
         {
          "t": "<p>Check your form, sign and date it, and attach any documents required.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Fill in application forms accurately: worked examples",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_blocks",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Not applicable.",
+          "why": ""
+         }
+        ],
+        "answer": "Not applicable."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. What does N/A mean?</p>"
-        },
-        {
-         "t": "<p>(1 mark)</p>"
-        },
-        {
-         "t": "<p>Step 1. Not applicable.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Not applicable.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. How do we fill in application forms?</p>"
-        },
-        {
-         "t": "<p>Step 1. Read the instructions first.</p>"
-        },
-        {
-         "t": "<p>Step 2. Give accurate and honest information.</p>"
-        },
-        {
-         "t": "<p>Step 3. Write N/A if not applicable; no blanks.</p>"
-        },
-        {
-         "t": "<p>Step 4. Check, sign and date.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Summary: Read the instructions first.; Give accurate and honest information.; Write N/A if not applicable; no blanks.; Check, sign and date.</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>What does N/A mean? (1 mark)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_blocks",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Read the instructions first.",
+          "why": ""
+         },
+         {
+          "line": "Give accurate and honest information.",
+          "why": ""
+         },
+         {
+          "line": "Write N/A if not applicable; no blanks.",
+          "why": ""
+         },
+         {
+          "line": "Check, sign and date.",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: Read the instructions first.; Give accurate and honest information.; Write N/A if not applicable; no blanks.; Check, sign and date."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>How do we fill in application forms?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -4144,59 +4057,6 @@
             "write N/A when not applicable",
             "check, sign and date"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. What does N/A mean? (1 mark)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. Not applicable."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: Not applicable."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. How do we fill in application forms?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 4.</b> Step 1. Read the instructions first."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 4.</b> Step 2. Give accurate and honest information."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 4.</b> Step 3. Write N/A if not applicable; no blanks."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 4 of 4.</b> Step 4. Check, sign and date."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: Read the instructions first.; Give accurate and honest information.; Write N/A if not applicable; no blanks.; Check, sign and date."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Summary: Read the instructions first.; Give",
-            "applicable; no blanks.; Check, sign and date."
-           ]
           }
          ],
          "full": 1
@@ -4207,35 +4067,44 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> What does N/A mean? (1 mark)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "What does N/A mean? (1 mark)"
+           ],
+           "steps": [
+            [
+             "Not applicable.",
+             ""
+            ]
+           ],
+           "a": "Not applicable."
           },
           {
-           "k": "ol",
-           "items": [
-            "Not applicable."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Not applicable."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> How do we fill in application forms?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Read the instructions first.",
-            "Give accurate and honest information.",
-            "Write N/A if not applicable; no blanks.",
-            "Check, sign and date."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: Read the instructions first.; Give accurate and honest information.; Write N/A if not applicable; no blanks.; Check, sign and date."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "How do we fill in application forms?"
+           ],
+           "steps": [
+            [
+             "Read the instructions first.",
+             ""
+            ],
+            [
+             "Give accurate and honest information.",
+             ""
+            ],
+            [
+             "Write N/A if not applicable; no blanks.",
+             ""
+            ],
+            [
+             "Check, sign and date.",
+             ""
+            ]
+           ],
+           "a": "Summary: Read the instructions first.; Give accurate and honest information.; Write N/A if not applicable; no blanks.; Check, sign and date."
           }
          ]
         }

@@ -6,6 +6,14 @@ import json, os, sys, glob, importlib
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(HERE, 'workedx'))
 from workedboard import worked_board, worked_rev as _wr0, _say, _sup, B, W, BX, head, board, PK, Y, GR, COLS
 from mathmod import cards
+sys.path.insert(0, os.path.join(HERE, 'maths'))
+import mathcard
+def worked_cards(name, exs, pics, lang, hero):
+    """one card per example: the question on the card, the whole working in the right-hand panel (maths worker's layout, scripts/mathcard.py); the panel's picture is the topic's own picture"""
+    pic = pics[0]['img'] if pics else ''
+    pg = mathcard.worked_cards(name, exs, '', guide=hero, grade=9, lang=lang, pic=pic)
+    for p in pg: p['worked'] = 1
+    return pg
 _wr = _wr0
 def worked_rev(ex):
     """the revision-note section; steps without an explanation get no empty brackets"""
@@ -13,19 +21,55 @@ def worked_rev(ex):
 R = os.path.join(HERE, '..', 'content')
 import re
 def sw_fix(o):
-    """Kiswahili modules: the fixed words of the worked-example pages in Swahili"""
+    """Kiswahili modules: the fixed words of the worked-example pages in Swahili ('Mfano', never 'Example')"""
     if isinstance(o, dict): return {k: sw_fix(v) for k, v in o.items()}
     if isinstance(o, list): return [sw_fix(v) for v in o]
     if isinstance(o, str):
-        o = re.sub(r'^Worked example (\d+) of (\d+)$', r'Mfano wa \1 kati ya \2', o)
-        o = re.sub(r'^Worked example (\d+)\.', r'Mfano wa \1.', o)
-        o = re.sub(r'^Step (\d+)\.', r'Hatua ya \1.', o)
+        o = re.sub(r'^Now let us solve problems\. Here are (\d+) worked problems about this topic\..*$', r'Sasa tutatatua mifano. Hapa kuna mifano  ya mada hii. Tunaanza na rahisi kisha magumu zaidi. Kila hatua imeandikwa ubaoni.', o)
+        o = o.replace('Now let us solve problems', 'Sasa tutatatua mifano')
+        o = re.sub(r'^(\d+) worked problems$', r'Mifano ', o).replace('easy first, trickier later', 'rahisi kwanza, magumu baadaye').replace('every step is shown', 'kila hatua inaonyeshwa')
+        o = re.sub(r'^Worked example (\d+) of (\d+)$', r'Mfano ', o)
+        o = re.sub(r'^Worked example (\d+)\.', r'Mfano .', o)
+        o = re.sub(r'^Example (\d+): step (\d+) of (\d+)$', r'Mfano : hatua ya ', o)
+        o = re.sub(r'^Example (\d+): answer$', r'Mfano : jibu', o)
+        o = re.sub(r'^Step (\d+)\.', r'Hatua ya .', o)
         o = o.replace('So the answer is:', 'Basi jibu ni:').replace(': worked examples', ': mifano iliyotatuliwa')
-        o = re.sub(r'^Answer: ', 'Jibu: ', o); o = re.sub(r'^<b>Example (\d+)\.</b>', r'<b>Mfano wa \1.</b>', o)
+        o = re.sub(r'^Answer: ', 'Jibu: ', o); o = re.sub(r'^<b>Example (\d+)\.</b>', r'<b>Mfano .</b>', o)
         o = o.replace('<b>Answer:</b>', '<b>Jibu:</b>')
         return 'Mifano iliyotatuliwa' if o == 'Worked examples' else o
     return o
+
+def parse_board(bd):
+    """reads (question, [(line, why)], answer) back out of a worked-example board (numeric or wrapped layout), for topics whose examples were built into the module"""
+    exs = []; cur = None
+    def tx(b): return [(o['t'], o.get('s', 0), o.get('c')) for o in b.get('ops', []) if o.get('o') == 'w' and o.get('t')]
+    for b in bd['beats']:
+        t = tx(b)
+        if not t: continue
+        h = t[0][0]
+        if re.match(r'^(Worked example|Mfano) \d+( of \d+)?$', h) or re.match(r'^Worked example \d+ of \d+$', h):
+            cur = [' '.join(x[0] for x in t[1:]), [], '']; exs.append(cur)
+        elif cur is None: continue
+        elif re.match(r'^(Example|Mfano) \d+: (step|hatua)', h):
+            body = t[1:]; line = ' '.join(x[0] for x in body if x[1] != 28); why = ' '.join(x[0] for x in body if x[1] == 28)
+            cur[1].append((line, why))
+        elif re.match(r'^(Example|Mfano) \d+: (answer|jibu)', h): cur[2] = ' '.join(x[0] for x in t[1:])
+        elif h.startswith(('Answer: ', 'Jibu: ')): cur[2] = h.split(': ', 1)[1]
+        elif b['say'].startswith(('Step ', 'Hatua ')):
+            line = h; rest = re.sub(r'^(Step|Hatua ya) \d+\.\s*', '', b['say']); why = ''
+            m = re.search(r'\.\s+([^.]+\.)$', rest)
+            if m:
+                cand = m.group(1); a = set(re.findall(r'\w+', cand.lower())); bb = set(re.findall(r'\w+', line.lower()))
+                if len(a & bb) < 0.6 * max(1, len(a)): why = cand
+            cur[1].append((line, why))
+    return [(q, st, a) for q, st, a in exs if q and st]
 TTLS = (': worked examples', ': mifano iliyotatuliwa')
+def keep_cards(nc): return [p for p in nc['pages'] if not p.get('worked') and not p.get('title', '').endswith(TTLS)]
+def topic_pics(nc):
+    """the picture area of the topic's own notes cards (first card with real pictures); the worked-example cards show the same pictures"""
+    for p in nc['pages']:
+        if p.get('type') == 'npad' and not p.get('worked') and p.get('photo') and p.get('pics') and not all(x['img'].startswith('char:') for x in p['pics']): return p['pics']
+    return None
 WORKED = {}
 for f in sorted(glob.glob(os.path.join(HERE, 'workedx', 'x*.py'))):
     w = importlib.import_module(os.path.basename(f)[:-3]).WORKED
@@ -44,7 +88,7 @@ for (d, mod), topics in by.items():
         sw = 'kiswahili' in d; fix = sw_fix if sw else (lambda x: x); ttls = [name + x for x in TTLS]
         bd = fix(worked_board(name, ex))
         nt = items['nt']; nt['pages'] = [p for p in nt['pages'] if p.get('title') not in ttls] + [bd]
-        if 'nc' in items: items['nc']['pages'] = [p for p in items['nc']['pages'] if p.get('title') not in ttls] + fix(cards([bd], gl, m.get('hero', 'amani')))
+        if 'nc' in items: items['nc']['pages'] = keep_cards(items['nc']) + fix(worked_cards(name, ex, topic_pics(items['nc']), 'sw' if sw else 'en', m.get('hero', 'amani')))
         if 'rv' in items:
             pg = next((p for p in items['rv']['pages'] if p.get('type') == 'revnotes'), None)
             if pg: pg['sections'] = [s for s in pg['sections'] if s.get('h') not in ('Worked examples', 'Mifano iliyotatuliwa')] + [fix(worked_rev(ex))]
@@ -86,13 +130,18 @@ for g in ('grade8', 'grade9'):
                 items = {i['id']: i for i in t['items']}
                 if 'nt' not in items or 'rv' not in items: continue
                 nt = items['nt']; has = [p for p in nt['pages'] if p.get('title', '').endswith(TTLS)]
-                if any(not p.get('auto') for p in has): continue
+                if any(not p.get('auto') for p in has):          # examples built into the module: rebuild their Notes cards in the one-example-per-card layout
+                    bds = [p for p in has if p.get('type') == 'board']
+                    if bds and 'nc' in items:
+                        exs = parse_board(bds[0])
+                        if exs: items['nc']['pages'] = keep_cards(items['nc']) + fix(worked_cards(t['title'], exs, topic_pics(items['nc']), 'sw' if sw else 'en', m.get('hero', 'amani'))); ch = True
+                    continue
                 rv = next((p for p in items['rv']['pages'] if p.get('type') == 'revnotes'), None)
                 ex = auto_examples(rv, sw) if rv else []
                 if not ex: skipped += 1; continue
                 name = t['title']; bd = fix(worked_board(name, ex)); bd['auto'] = 1
                 nt['pages'] = [p for p in nt['pages'] if not p.get('title', '').endswith(TTLS)] + [bd]
-                if 'nc' in items: items['nc']['pages'] = [p for p in items['nc']['pages'] if not p.get('title', '').endswith(TTLS)] + fix(cards([bd], gl, m.get('hero', 'amani')))
+                if 'nc' in items: items['nc']['pages'] = keep_cards(items['nc']) + fix(worked_cards(name, ex, topic_pics(items['nc']), 'sw' if sw else 'en', m.get('hero', 'amani')))
                 rv['sections'] = [s for s in rv['sections'] if s.get('h') not in ('Worked examples', 'Mifano iliyotatuliwa')] + [fix(worked_rev(ex))]
                 made += 1; ch = True
             if ch: json.dump(m, open(f, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)

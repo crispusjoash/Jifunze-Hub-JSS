@@ -11,7 +11,7 @@ def texts(beat):
 def enrich(t):
     nt = next((i for i in t['items'] if i['id'] == 'nt'), None); rv = next((i for i in t['items'] if i['id'] == 'rv'), None)
     if not nt or not rv: return 0
-    boards = [p for p in nt['pages'] if p['type'] == 'board']
+    boards = [p for p in nt['pages'] if p['type'] == 'board' and not p.get('title', '').endswith(('worked examples', 'mifano iliyotatuliwa'))]   # worked examples have their own section
     if not boards: return 0
     pg = next((p for p in rv['pages'] if p['type'] == 'revnotes'), None)
     if not pg or not pg.get('sections'): return 0

@@ -21,6 +21,8 @@ def cards(pages, gloss, guide='amani', ctx=None):
     try:
         import mathcard; topic_img = mathcard.topic_pic(*ctx) if ctx else None
     except Exception as e: mathcard = None; topic_img = None
+    dimg = next((FRAMES[pg['title']][-1] for pg in pages if pg['title'] in FRAMES), None)   # a topic with drawing boards: its concept cards show the finished drawing
+    if dimg: topic_img = dimg
     for pg in pages:
         if mathcard and ctx and id(pg) in WKREG:
             out += mathcard.worked_cards(ctx[3], WKREG[id(pg)], 'wk', guide, ctx[0], ctx[1], ctx[2]); continue

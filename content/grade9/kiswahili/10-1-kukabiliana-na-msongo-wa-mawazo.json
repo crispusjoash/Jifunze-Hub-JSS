@@ -250,11 +250,11 @@
        "title": "Kushiriki malumbano ya utani kwa kuzingatia adabu na ucheshi: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Taja umuhimu mmoja wa malumbano ya utani. (alama 1)",
+         "say": "Mfano \u0001. Taja umuhimu mmoja wa malumbano ya utani. (alama 1)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -285,11 +285,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Hupunguza msongo wa mawazo.",
+         "say": "Hatua ya \u0001. Hupunguza msongo wa mawazo.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -324,7 +324,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -363,11 +363,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Malumbano ya utani yana umuhimu gani katika jamii?",
+         "say": "Mfano \u0001. Malumbano ya utani yana umuhimu gani katika jamii?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -398,11 +398,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Hupunguza msongo wa mawazo.",
+         "say": "Hatua ya \u0001. Hupunguza msongo wa mawazo.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -433,11 +433,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Hujenga urafiki na amani.",
+         "say": "Hatua ya \u0001. Hujenga urafiki na amani.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -468,11 +468,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Hudumisha utamaduni.",
+         "say": "Hatua ya \u0001. Hudumisha utamaduni.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -503,11 +503,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 4. Yazingatie adabu: usidhalilishe wala kutukana.",
+         "say": "Hatua ya \u0001. Yazingatie adabu: usidhalilishe wala kutukana.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 4 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -542,7 +542,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -630,54 +630,63 @@
       },
       {
        "type": "npad",
-       "title": "Kushiriki malumbano ya utani kwa kuzingatia adabu na ucheshi: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_headphones",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Hupunguza msongo wa mawazo.",
+          "why": ""
+         }
+        ],
+        "answer": "Hupunguza msongo wa mawazo."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Taja umuhimu mmoja wa <b>malumbano ya utani</b>.</p>"
-        },
-        {
-         "t": "<p>(alama 1)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Hupunguza <b>msongo wa mawazo</b>.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Hupunguza <b>msongo wa mawazo</b>.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. <b>Malumbano ya utani</b> yana umuhimu gani katika jamii?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Hupunguza <b>msongo wa mawazo</b>.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Hujenga urafiki na amani.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Hudumisha utamaduni.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 4. Yazingatie adabu: usidhalilishe wala kutukana.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Hupunguza <b>msongo wa mawazo</b>.; Hujenga urafiki na amani.; Hudumisha utamaduni.; Yazingatie adabu: usidhalilishe wala kutukana.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Taja umuhimu mmoja wa malumbano ya utani. (alama 1)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_headphones",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Hupunguza msongo wa mawazo.",
+          "why": ""
+         },
+         {
+          "line": "Hujenga urafiki na amani.",
+          "why": ""
+         },
+         {
+          "line": "Hudumisha utamaduni.",
+          "why": ""
+         },
+         {
+          "line": "Yazingatie adabu: usidhalilishe wala kutukana.",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Hupunguza msongo wa mawazo.; Hujenga urafiki na amani.; Hudumisha utamaduni.; Yazingatie adabu: usidhalilishe wala kutukana."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Malumbano ya utani yana umuhimu gani katika jamii?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -801,59 +810,6 @@
             "epuka mambo ya kuumiza",
             "cheka pamoja"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Taja umuhimu mmoja wa malumbano ya utani. (alama 1)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Hupunguza msongo wa mawazo."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Hupunguza msongo wa mawazo."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Malumbano ya utani yana umuhimu gani katika jamii?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 4.</b> Hatua ya 1. Hupunguza msongo wa mawazo."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 4.</b> Hatua ya 2. Hujenga urafiki na amani."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 4.</b> Hatua ya 3. Hudumisha utamaduni."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 4 of 4.</b> Hatua ya 4. Yazingatie adabu: usidhalilishe wala kutukana."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Hupunguza msongo wa mawazo.; Hujenga urafiki na amani.; Hudumisha utamaduni.; Yazingatie adabu: usidhalilishe wala kutukana."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "urafiki na amani.; Hudumisha utamaduni.;",
-            "Yazingatie adabu: usidhalilishe wala kutukana."
-           ]
           }
          ],
          "full": 1
@@ -864,35 +820,44 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Taja umuhimu mmoja wa malumbano ya utani. (alama 1)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Taja umuhimu mmoja wa malumbano ya utani. (alama 1)"
+           ],
+           "steps": [
+            [
+             "Hupunguza msongo wa mawazo.",
+             ""
+            ]
+           ],
+           "a": "Hupunguza msongo wa mawazo."
           },
           {
-           "k": "ol",
-           "items": [
-            "Hupunguza msongo wa mawazo."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Hupunguza msongo wa mawazo."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Malumbano ya utani yana umuhimu gani katika jamii?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Hupunguza msongo wa mawazo.",
-            "Hujenga urafiki na amani.",
-            "Hudumisha utamaduni.",
-            "Yazingatie adabu: usidhalilishe wala kutukana."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Hupunguza msongo wa mawazo.; Hujenga urafiki na amani.; Hudumisha utamaduni.; Yazingatie adabu: usidhalilishe wala kutukana."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Malumbano ya utani yana umuhimu gani katika jamii?"
+           ],
+           "steps": [
+            [
+             "Hupunguza msongo wa mawazo.",
+             ""
+            ],
+            [
+             "Hujenga urafiki na amani.",
+             ""
+            ],
+            [
+             "Hudumisha utamaduni.",
+             ""
+            ],
+            [
+             "Yazingatie adabu: usidhalilishe wala kutukana.",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Hupunguza msongo wa mawazo.; Hujenga urafiki na amani.; Hudumisha utamaduni.; Yazingatie adabu: usidhalilishe wala kutukana."
           }
          ]
         }
@@ -1105,11 +1070,11 @@
        "title": "Kusoma shairi kuhusu msongo wa mawazo kwa kina na kueleza ujumbe wake: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Nafsi neni ni nini katika shairi? (alama 1)",
+         "say": "Mfano \u0001. Nafsi neni ni nini katika shairi? (alama 1)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1140,11 +1105,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Anayezungumza katika shairi.",
+         "say": "Hatua ya \u0001. Anayezungumza katika shairi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1179,7 +1144,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1218,11 +1183,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Ni wahusika gani wanaojitokeza katika shairi la msongo wa mawazo?",
+         "say": "Mfano \u0001. Ni wahusika gani wanaojitokeza katika shairi la msongo wa mawazo?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1261,11 +1226,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Mzungumzaji (nafsi neni).",
+         "say": "Hatua ya \u0001. Mzungumzaji (nafsi neni).",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1296,11 +1261,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Anayeshauriwa (nafsi nenewa).",
+         "say": "Hatua ya \u0001. Anayeshauriwa (nafsi nenewa).",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1331,11 +1296,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Marafiki, familia na mshauri.",
+         "say": "Hatua ya \u0001. Marafiki, familia na mshauri.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1366,11 +1331,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 4. Funzo: tafuta msaada na ongea na wengine.",
+         "say": "Hatua ya \u0001. Funzo: tafuta msaada na ongea na wengine.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 4 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1405,7 +1370,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1482,18 +1447,26 @@
        "title": "Kusoma kwa Kina: Ushairi",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_magnifier",
+         "label": "Kioo cha kukuzia",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_mouth",
+         "label": "Kuzungumza",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_brain",
+         "label": "Ubongo",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -1508,58 +1481,68 @@
         {
          "t": "<p>Soma shairi kwa sauti inayoonyesha hisia.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Kusoma shairi kuhusu msongo wa mawazo kwa kina na kueleza ujumbe wake: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_magnifier",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Anayezungumza katika shairi.",
+          "why": ""
+         }
+        ],
+        "answer": "Anayezungumza katika shairi."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Nafsi neni ni nini katika shairi?</p>"
-        },
-        {
-         "t": "<p>(alama 1)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Anayezungumza katika shairi.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Anayezungumza katika shairi.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Ni wahusika gani wanaojitokeza katika shairi la <b>msongo wa mawazo</b>?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Mzungumzaji (nafsi neni).</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Anayeshauriwa (nafsi nenewa).</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Marafiki, familia na mshauri.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 4. Funzo: tafuta msaada na ongea na wengine.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Mzungumzaji (nafsi neni).; Anayeshauriwa (nafsi nenewa).; Marafiki, familia na mshauri.; Funzo: tafuta msaada na ongea na wengine.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Nafsi neni ni nini katika shairi? (alama 1)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_magnifier",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Mzungumzaji (nafsi neni).",
+          "why": ""
+         },
+         {
+          "line": "Anayeshauriwa (nafsi nenewa).",
+          "why": ""
+         },
+         {
+          "line": "Marafiki, familia na mshauri.",
+          "why": ""
+         },
+         {
+          "line": "Funzo: tafuta msaada na ongea na wengine.",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Mzungumzaji (nafsi neni).; Anayeshauriwa (nafsi nenewa).; Marafiki, familia na mshauri.; Funzo: tafuta msaada na ongea na wengine."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Ni wahusika gani wanaojitokeza katika shairi la msongo wa mawazo?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -1662,60 +1645,6 @@
             "tafuta ushauri",
             "soma kwa hisia"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Nafsi neni ni nini katika shairi? (alama 1)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Anayezungumza katika shairi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Anayezungumza katika shairi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Ni wahusika gani wanaojitokeza katika shairi la msongo wa mawazo?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 4.</b> Hatua ya 1. Mzungumzaji (nafsi neni)."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 4.</b> Hatua ya 2. Anayeshauriwa (nafsi nenewa)."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 4.</b> Hatua ya 3. Marafiki, familia na mshauri."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 4 of 4.</b> Hatua ya 4. Funzo: tafuta msaada na ongea na wengine."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Mzungumzaji (nafsi neni).; Anayeshauriwa (nafsi nenewa).; Marafiki, familia na mshauri.; Funzo: tafuta msaada na ongea na wengine."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Muhtasari: Mzungumzaji (nafsi neni).;",
-            "na mshauri.; Funzo: tafuta msaada na ongea na",
-            "wengine."
-           ]
           }
          ],
          "full": 1
@@ -1726,35 +1655,44 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Nafsi neni ni nini katika shairi? (alama 1)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Nafsi neni ni nini katika shairi? (alama 1)"
+           ],
+           "steps": [
+            [
+             "Anayezungumza katika shairi.",
+             ""
+            ]
+           ],
+           "a": "Anayezungumza katika shairi."
           },
           {
-           "k": "ol",
-           "items": [
-            "Anayezungumza katika shairi."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Anayezungumza katika shairi."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Ni wahusika gani wanaojitokeza katika shairi la msongo wa mawazo?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Mzungumzaji (nafsi neni).",
-            "Anayeshauriwa (nafsi nenewa).",
-            "Marafiki, familia na mshauri.",
-            "Funzo: tafuta msaada na ongea na wengine."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Mzungumzaji (nafsi neni).; Anayeshauriwa (nafsi nenewa).; Marafiki, familia na mshauri.; Funzo: tafuta msaada na ongea na wengine."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Ni wahusika gani wanaojitokeza katika shairi la msongo wa mawazo?"
+           ],
+           "steps": [
+            [
+             "Mzungumzaji (nafsi neni).",
+             ""
+            ],
+            [
+             "Anayeshauriwa (nafsi nenewa).",
+             ""
+            ],
+            [
+             "Marafiki, familia na mshauri.",
+             ""
+            ],
+            [
+             "Funzo: tafuta msaada na ongea na wengine.",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Mzungumzaji (nafsi neni).; Anayeshauriwa (nafsi nenewa).; Marafiki, familia na mshauri.; Funzo: tafuta msaada na ongea na wengine."
           }
          ]
         }
@@ -1967,11 +1905,11 @@
        "title": "Kuandika barua ya kuomba kazi kwa kuzingatia sehemu zake: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Taja sehemu tatu za barua ya kuomba kazi. (alama 3)",
+         "say": "Mfano \u0001. Taja sehemu tatu za barua ya kuomba kazi. (alama 3)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2002,11 +1940,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Anwani, salamu na kichwa cha barua.",
+         "say": "Hatua ya \u0001. Anwani, salamu na kichwa cha barua.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2041,7 +1979,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2080,11 +2018,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Unazingatia nini unapoandika barua ya kuomba kazi?",
+         "say": "Mfano \u0001. Unazingatia nini unapoandika barua ya kuomba kazi?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2115,11 +2053,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Anwani mbili na tarehe.",
+         "say": "Hatua ya \u0001. Anwani mbili na tarehe.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2150,11 +2088,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Salamu rasmi na kichwa cha barua.",
+         "say": "Hatua ya \u0001. Salamu rasmi na kichwa cha barua.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2185,11 +2123,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Kiini: elimu na ujuzi.",
+         "say": "Hatua ya \u0001. Kiini: elimu na ujuzi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2220,11 +2158,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 4. Kimalizio: Wako mwaminifu, saini na jina.",
+         "say": "Hatua ya \u0001. Kimalizio: Wako mwaminifu, saini na jina.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 4 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2259,7 +2197,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2328,18 +2266,26 @@
        "title": "Barua ya Kuomba Kazi",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_bubble",
+         "label": "Mazungumzo",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_calendar",
+         "label": "Kalenda",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_careers",
+         "label": "Kazi",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -2351,58 +2297,68 @@
         {
          "t": "<p>Maliza kwa Wako mwaminifu na saini, jina na waraka wa <b>wasifu</b>. Epuka makosa ya tahajia na uakifishaji.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Kuandika barua ya kuomba kazi kwa kuzingatia sehemu zake: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_bubble",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Anwani, salamu na kichwa cha barua.",
+          "why": ""
+         }
+        ],
+        "answer": "Anwani, salamu na kichwa cha barua."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Taja sehemu tatu za <b>barua ya kuomba kazi</b>.</p>"
-        },
-        {
-         "t": "<p>(alama 3)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Anwani, salamu na kichwa cha barua.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Anwani, salamu na kichwa cha barua.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Unazingatia nini unapoandika <b>barua ya kuomba kazi</b>?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Anwani mbili na tarehe.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Salamu rasmi na kichwa cha barua.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Kiini: elimu na ujuzi.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 4. Kimalizio: Wako mwaminifu, saini na jina.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Anwani mbili na tarehe.; Salamu rasmi na kichwa cha barua.; Kiini: elimu na ujuzi.; Kimalizio: Wako mwaminifu, saini na jina.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Taja sehemu tatu za barua ya kuomba kazi. (alama 3)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_bubble",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Anwani mbili na tarehe.",
+          "why": ""
+         },
+         {
+          "line": "Salamu rasmi na kichwa cha barua.",
+          "why": ""
+         },
+         {
+          "line": "Kiini: elimu na ujuzi.",
+          "why": ""
+         },
+         {
+          "line": "Kimalizio: Wako mwaminifu, saini na jina.",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Anwani mbili na tarehe.; Salamu rasmi na kichwa cha barua.; Kiini: elimu na ujuzi.; Kimalizio: Wako mwaminifu, saini na jina."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Unazingatia nini unapoandika barua ya kuomba kazi?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -2495,59 +2451,6 @@
             "lugha rasmi, sentensi wazi",
             "Wako mwaminifu, saini, jina"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Taja sehemu tatu za barua ya kuomba kazi. (alama 3)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Anwani, salamu na kichwa cha barua."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Anwani, salamu na kichwa cha barua."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Unazingatia nini unapoandika barua ya kuomba kazi?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 4.</b> Hatua ya 1. Anwani mbili na tarehe."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 4.</b> Hatua ya 2. Salamu rasmi na kichwa cha barua."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 4.</b> Hatua ya 3. Kiini: elimu na ujuzi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 4 of 4.</b> Hatua ya 4. Kimalizio: Wako mwaminifu, saini na jina."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Anwani mbili na tarehe.; Salamu rasmi na kichwa cha barua.; Kiini: elimu na ujuzi.; Kimalizio: Wako mwaminifu, saini na jina."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "na kichwa cha barua.; Kiini: elimu na ujuzi.;",
-            "Kimalizio: Wako mwaminifu, saini na jina."
-           ]
           }
          ],
          "full": 1
@@ -2558,35 +2461,44 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Taja sehemu tatu za barua ya kuomba kazi. (alama 3)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Taja sehemu tatu za barua ya kuomba kazi. (alama 3)"
+           ],
+           "steps": [
+            [
+             "Anwani, salamu na kichwa cha barua.",
+             ""
+            ]
+           ],
+           "a": "Anwani, salamu na kichwa cha barua."
           },
           {
-           "k": "ol",
-           "items": [
-            "Anwani, salamu na kichwa cha barua."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Anwani, salamu na kichwa cha barua."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Unazingatia nini unapoandika barua ya kuomba kazi?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Anwani mbili na tarehe.",
-            "Salamu rasmi na kichwa cha barua.",
-            "Kiini: elimu na ujuzi.",
-            "Kimalizio: Wako mwaminifu, saini na jina."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Anwani mbili na tarehe.; Salamu rasmi na kichwa cha barua.; Kiini: elimu na ujuzi.; Kimalizio: Wako mwaminifu, saini na jina."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Unazingatia nini unapoandika barua ya kuomba kazi?"
+           ],
+           "steps": [
+            [
+             "Anwani mbili na tarehe.",
+             ""
+            ],
+            [
+             "Salamu rasmi na kichwa cha barua.",
+             ""
+            ],
+            [
+             "Kiini: elimu na ujuzi.",
+             ""
+            ],
+            [
+             "Kimalizio: Wako mwaminifu, saini na jina.",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Anwani mbili na tarehe.; Salamu rasmi na kichwa cha barua.; Kiini: elimu na ujuzi.; Kimalizio: Wako mwaminifu, saini na jina."
           }
          ]
         }
@@ -2799,11 +2711,11 @@
        "title": "Kutumia vinyume vya vihusishi ipasavyo: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Andika kinyume cha kihusishi ndani ya. (alama 1)",
+         "say": "Mfano \u0001. Andika kinyume cha kihusishi ndani ya. (alama 1)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2834,11 +2746,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Nje ya.",
+         "say": "Hatua ya \u0001. Nje ya.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2873,7 +2785,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2912,11 +2824,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Kwa nini tunatumia vinyume vya vihusishi?",
+         "say": "Mfano \u0001. Kwa nini tunatumia vinyume vya vihusishi?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2947,11 +2859,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Juu ya: Chini ya.",
+         "say": "Hatua ya \u0001. Juu ya: Chini ya.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 5",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2982,11 +2894,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Mbele ya: Nyuma ya.",
+         "say": "Hatua ya \u0001. Mbele ya: Nyuma ya.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 5",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3017,11 +2929,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Ndani ya: Nje ya.",
+         "say": "Hatua ya \u0001. Ndani ya: Nje ya.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 5",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3052,11 +2964,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 4. Kabla ya: Baada ya.",
+         "say": "Hatua ya \u0001. Kabla ya: Baada ya.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 4 of 5",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3087,11 +2999,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 5. Karibu na: Mbali na.",
+         "say": "Hatua ya \u0001. Karibu na: Mbali na.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 5 of 5",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3126,7 +3038,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3195,18 +3107,26 @@
        "title": "Vinyume vya Vihusishi",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_box",
+         "label": "Mpira juu ya sanduku",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_careers",
+         "label": "Kazi",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_school",
+         "label": "Shule",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -3221,61 +3141,72 @@
         {
          "t": "<p>Kituo cha ushauri kiko karibu na shule, si mbali na shule. Zingatia kuchagua <b>kinyume</b> sahihi.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Kutumia vinyume vya vihusishi ipasavyo: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_box",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Nje ya.",
+          "why": ""
+         }
+        ],
+        "answer": "Nje ya."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Andika <b>kinyume</b> cha <b>kihusishi</b> ndani ya.</p>"
-        },
-        {
-         "t": "<p>(alama 1)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Nje ya.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Nje ya.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Kwa nini tunatumia vinyume vya vihusishi?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Juu ya: Chini ya.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Mbele ya: Nyuma ya.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Ndani ya: Nje ya.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 4. Kabla ya: Baada ya.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 5. Karibu na: Mbali na.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Juu ya: Chini ya; Mbele ya: Nyuma ya; Ndani ya: Nje ya; Kabla ya: Baada ya; Karibu na: Mbali na</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Andika kinyume cha kihusishi ndani ya. (alama 1)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_box",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Juu ya: Chini ya",
+          "why": ""
+         },
+         {
+          "line": "Mbele ya: Nyuma ya",
+          "why": ""
+         },
+         {
+          "line": "Ndani ya: Nje ya",
+          "why": ""
+         },
+         {
+          "line": "Kabla ya: Baada ya",
+          "why": ""
+         },
+         {
+          "line": "Karibu na: Mbali na",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Juu ya: Chini ya; Mbele ya: Nyuma ya; Ndani ya: Nje ya; Kabla ya: Baada ya; Karibu na: Mbali na"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Kwa nini tunatumia vinyume vya vihusishi?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -3425,56 +3356,6 @@
             "kufanya lugha iwe wazi",
             "karibu na – mbali na"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Andika kinyume cha kihusishi ndani ya. (alama 1)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Nje ya."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Nje ya."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Kwa nini tunatumia vinyume vya vihusishi?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 5.</b> Hatua ya 1. Juu ya: Chini ya."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 5.</b> Hatua ya 2. Mbele ya: Nyuma ya."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 5.</b> Hatua ya 3. Ndani ya: Nje ya."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 4 of 5.</b> Hatua ya 4. Kabla ya: Baada ya."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 5 of 5.</b> Hatua ya 5. Karibu na: Mbali na."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Juu ya: Chini ya; Mbele ya: Nyuma ya; Ndani ya: Nje ya; Kabla ya: Baada ya; Karibu na: Mbali na"
           }
          ],
          "full": 1
@@ -3485,36 +3366,48 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Andika kinyume cha kihusishi ndani ya. (alama 1)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Andika kinyume cha kihusishi ndani ya. (alama 1)"
+           ],
+           "steps": [
+            [
+             "Nje ya.",
+             ""
+            ]
+           ],
+           "a": "Nje ya."
           },
           {
-           "k": "ol",
-           "items": [
-            "Nje ya."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Nje ya."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Kwa nini tunatumia vinyume vya vihusishi?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Juu ya: Chini ya",
-            "Mbele ya: Nyuma ya",
-            "Ndani ya: Nje ya",
-            "Kabla ya: Baada ya",
-            "Karibu na: Mbali na"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Juu ya: Chini ya; Mbele ya: Nyuma ya; Ndani ya: Nje ya; Kabla ya: Baada ya; Karibu na: Mbali na"
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Kwa nini tunatumia vinyume vya vihusishi?"
+           ],
+           "steps": [
+            [
+             "Juu ya: Chini ya",
+             ""
+            ],
+            [
+             "Mbele ya: Nyuma ya",
+             ""
+            ],
+            [
+             "Ndani ya: Nje ya",
+             ""
+            ],
+            [
+             "Kabla ya: Baada ya",
+             ""
+            ],
+            [
+             "Karibu na: Mbali na",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Juu ya: Chini ya; Mbele ya: Nyuma ya; Ndani ya: Nje ya; Kabla ya: Baada ya; Karibu na: Mbali na"
           }
          ]
         }

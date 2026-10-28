@@ -205,11 +205,11 @@
        "title": "Kutamka kwa usahihi sauti /j/ na /nj/ katika maneno na sentensi: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Andika maneno mawili yenye sauti /nj/. (alama 2)",
+         "say": "Mfano \u0001. Andika maneno mawili yenye sauti /nj/. (alama 2)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -240,11 +240,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Njia na njaa.",
+         "say": "Hatua ya \u0001. Njia na njaa.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -279,7 +279,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -318,11 +318,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Kutamka sauti /j/ na /nj/ kwa usahihi kuna umuhimu gani?",
+         "say": "Mfano \u0001. Kutamka sauti /j/ na /nj/ kwa usahihi kuna umuhimu gani?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -361,11 +361,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. /j/: jina, jiko, jicho, jino.",
+         "say": "Hatua ya \u0001. /j/: jina, jiko, jicho, jino.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 2",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -396,11 +396,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. /nj/: njia, njaa, njiwa, njoo.",
+         "say": "Hatua ya \u0001. /nj/: njia, njaa, njiwa, njoo.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 2",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -435,7 +435,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -496,18 +496,26 @@
        "title": "Kusikiliza kwa Kina: Sauti /j/ na /nj/",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_mouth",
+         "label": "Kuzungumza",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_shop",
+         "label": "Duka",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_ear",
+         "label": "Kusikiliza",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -522,52 +530,60 @@
         {
          "t": "<p>Jina la duka letu linajulikana. Njia ya <b>kidijitali</b> ni rahisi.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Kutamka kwa usahihi sauti /j/ na /nj/ katika maneno na sentensi: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_mouth",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Njia na njaa.",
+          "why": ""
+         }
+        ],
+        "answer": "Njia na njaa."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Andika maneno mawili yenye sauti /nj/.</p>"
-        },
-        {
-         "t": "<p>(alama 2)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Njia na njaa.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Njia na njaa.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Kutamka sauti /j/ na /nj/ kwa usahihi kuna umuhimu gani?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. /j/: jina, jiko, jicho, jino.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. /nj/: njia, njaa, njiwa, njoo.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: /j/: jina, jiko, jicho, jino; /nj/: njia, njaa, njiwa, njoo</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Andika maneno mawili yenye sauti /nj/. (alama 2)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_mouth",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "/j/: jina, jiko, jicho, jino",
+          "why": ""
+         },
+         {
+          "line": "/nj/: njia, njaa, njiwa, njoo",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: /j/: jina, jiko, jicho, jino; /nj/: njia, njaa, njiwa, njoo"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Kutamka sauti /j/ na /nj/ kwa usahihi kuna umuhimu gani?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -704,49 +720,6 @@
             "jina la duka",
             "njia ya kidijitali"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Andika maneno mawili yenye sauti /nj/. (alama 2)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Njia na njaa."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Njia na njaa."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Kutamka sauti /j/ na /nj/ kwa usahihi kuna umuhimu gani?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 2.</b> Hatua ya 1. /j/: jina, jiko, jicho, jino."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 2.</b> Hatua ya 2. /nj/: njia, njaa, njiwa, njoo."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: /j/: jina, jiko, jicho, jino; /nj/: njia, njaa, njiwa, njoo"
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Muhtasari: /j/: jina, jiko, jicho, jino; /nj/:",
-            "njia, njaa, njiwa, njoo"
-           ]
           }
          ],
          "full": 1
@@ -757,33 +730,36 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Andika maneno mawili yenye sauti /nj/. (alama 2)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Andika maneno mawili yenye sauti /nj/. (alama 2)"
+           ],
+           "steps": [
+            [
+             "Njia na njaa.",
+             ""
+            ]
+           ],
+           "a": "Njia na njaa."
           },
           {
-           "k": "ol",
-           "items": [
-            "Njia na njaa."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Njia na njaa."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Kutamka sauti /j/ na /nj/ kwa usahihi kuna umuhimu gani?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "/j/: jina, jiko, jicho, jino",
-            "/nj/: njia, njaa, njiwa, njoo"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: /j/: jina, jiko, jicho, jino; /nj/: njia, njaa, njiwa, njoo"
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Kutamka sauti /j/ na /nj/ kwa usahihi kuna umuhimu gani?"
+           ],
+           "steps": [
+            [
+             "/j/: jina, jiko, jicho, jino",
+             ""
+            ],
+            [
+             "/nj/: njia, njaa, njiwa, njoo",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: /j/: jina, jiko, jicho, jino; /nj/: njia, njaa, njiwa, njoo"
           }
          ]
         }
@@ -1041,11 +1017,11 @@
        "title": "Kusoma kifungu cha kushawishi na kutambua mbinu za ushawishi: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Taja mbinu mbili za kushawishi katika kifungu. (alama 2)",
+         "say": "Mfano \u0001. Taja mbinu mbili za kushawishi katika kifungu. (alama 2)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1084,11 +1060,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Hoja zenye mifano na maswali ya balagha.",
+         "say": "Hatua ya \u0001. Hoja zenye mifano na maswali ya balagha.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1123,7 +1099,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1162,11 +1138,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Unazingatia nini unaposoma kifungu cha kushawishi?",
+         "say": "Mfano \u0001. Unazingatia nini unaposoma kifungu cha kushawishi?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1197,11 +1173,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Jambo ambalo mwandishi anataka kushawishi.",
+         "say": "Hatua ya \u0001. Jambo ambalo mwandishi anataka kushawishi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1232,11 +1208,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Mbinu anazotumia: hoja, mifano, takwimu, maswali ya balagha.",
+         "say": "Hatua ya \u0001. Mbinu anazotumia: hoja, mifano, takwimu, maswali ya balagha.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1275,11 +1251,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Kama hoja zina ushahidi.",
+         "say": "Hatua ya \u0001. Kama hoja zina ushahidi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1310,11 +1286,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 4. Ujumbe mkuu na wito.",
+         "say": "Hatua ya \u0001. Ujumbe mkuu na wito.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 4 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1349,7 +1325,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1451,54 +1427,63 @@
       },
       {
        "type": "npad",
-       "title": "Kusoma kifungu cha kushawishi na kutambua mbinu za ushawishi: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_tablet",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Hoja zenye mifano na maswali ya balagha.",
+          "why": ""
+         }
+        ],
+        "answer": "Hoja zenye mifano na maswali ya balagha."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Taja mbinu mbili za kushawishi katika kifungu.</p>"
-        },
-        {
-         "t": "<p>(alama 2)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Hoja zenye mifano na maswali ya balagha.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Hoja zenye mifano na maswali ya balagha.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Unazingatia nini unaposoma kifungu cha kushawishi?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Jambo ambalo mwandishi anataka kushawishi.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Mbinu anazotumia: hoja, mifano, takwimu, maswali ya balagha.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Kama hoja zina ushahidi.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 4. Ujumbe mkuu na wito.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Jambo ambalo mwandishi anataka kushawishi.; Mbinu anazotumia: hoja, mifano, takwimu, maswali ya balagha.; Kama hoja zina ushahidi.; Ujumbe mkuu na wito.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Taja mbinu mbili za kushawishi katika kifungu. (alama 2)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_tablet",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Jambo ambalo mwandishi anataka kushawishi.",
+          "why": ""
+         },
+         {
+          "line": "Mbinu anazotumia: hoja, mifano, takwimu, maswali ya balagha.",
+          "why": ""
+         },
+         {
+          "line": "Kama hoja zina ushahidi.",
+          "why": ""
+         },
+         {
+          "line": "Ujumbe mkuu na wito.",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Jambo ambalo mwandishi anataka kushawishi.; Mbinu anazotumia: hoja, mifano, takwimu, maswali ya balagha.; Kama hoja zina ushahidi.; Ujumbe mkuu na wito."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Unazingatia nini unaposoma kifungu cha kushawishi?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -1633,77 +1618,6 @@
             "eleza ujumbe mkuu",
             "eleza msamiati wa biashara"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Taja mbinu mbili za kushawishi katika kifungu. (alama 2)"
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Taja mbinu mbili za kushawishi katika kifungu.",
-            "(alama 2)"
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Hoja zenye mifano na maswali ya balagha."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Hoja zenye mifano na maswali ya balagha."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Unazingatia nini unaposoma kifungu cha kushawishi?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 4.</b> Hatua ya 1. Jambo ambalo mwandishi anataka kushawishi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 4.</b> Hatua ya 2. Mbinu anazotumia: hoja, mifano, takwimu, maswali ya balagha."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Mbinu anazotumia: hoja, mifano, takwimu,",
-            "maswali ya balagha."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 4.</b> Hatua ya 3. Kama hoja zina ushahidi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 4 of 4.</b> Hatua ya 4. Ujumbe mkuu na wito."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Jambo ambalo mwandishi anataka kushawishi.; Mbinu anazotumia: hoja, mifano, takwimu, maswali ya balagha.; Kama hoja zina ushahidi.; Ujumbe mkuu na wito."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Muhtasari: Jambo ambalo mwandishi anataka",
-            "kushawishi.; Mbinu anazotumia: hoja, mifano,",
-            "takwimu, maswali ya balagha.; Kama hoja zina",
-            "ushahidi.; Ujumbe mkuu na wito."
-           ]
           }
          ],
          "full": 1
@@ -1714,35 +1628,44 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Taja mbinu mbili za kushawishi katika kifungu. (alama 2)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Taja mbinu mbili za kushawishi katika kifungu. (alama 2)"
+           ],
+           "steps": [
+            [
+             "Hoja zenye mifano na maswali ya balagha.",
+             ""
+            ]
+           ],
+           "a": "Hoja zenye mifano na maswali ya balagha."
           },
           {
-           "k": "ol",
-           "items": [
-            "Hoja zenye mifano na maswali ya balagha."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Hoja zenye mifano na maswali ya balagha."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Unazingatia nini unaposoma kifungu cha kushawishi?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Jambo ambalo mwandishi anataka kushawishi.",
-            "Mbinu anazotumia: hoja, mifano, takwimu, maswali ya balagha.",
-            "Kama hoja zina ushahidi.",
-            "Ujumbe mkuu na wito."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Jambo ambalo mwandishi anataka kushawishi.; Mbinu anazotumia: hoja, mifano, takwimu, maswali ya balagha.; Kama hoja zina ushahidi.; Ujumbe mkuu na wito."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Unazingatia nini unaposoma kifungu cha kushawishi?"
+           ],
+           "steps": [
+            [
+             "Jambo ambalo mwandishi anataka kushawishi.",
+             ""
+            ],
+            [
+             "Mbinu anazotumia: hoja, mifano, takwimu, maswali ya balagha.",
+             ""
+            ],
+            [
+             "Kama hoja zina ushahidi.",
+             ""
+            ],
+            [
+             "Ujumbe mkuu na wito.",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Jambo ambalo mwandishi anataka kushawishi.; Mbinu anazotumia: hoja, mifano, takwimu, maswali ya balagha.; Kama hoja zina ushahidi.; Ujumbe mkuu na wito."
           }
          ]
         }
@@ -1955,11 +1878,11 @@
        "title": "Kuandika insha ya masimulizi kuhusu biashara ya kidijitali: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Taja hatua mbili katika kisa cha biashara. (alama 2)",
+         "say": "Mfano \u0001. Taja hatua mbili katika kisa cha biashara. (alama 2)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1990,11 +1913,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Kutambulisha mhusika na kueleza changamoto.",
+         "say": "Hatua ya \u0001. Kutambulisha mhusika na kueleza changamoto.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2029,7 +1952,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2068,11 +1991,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Unazingatia nini unapoandika insha ya masimulizi?",
+         "say": "Mfano \u0001. Unazingatia nini unapoandika insha ya masimulizi?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2103,11 +2026,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Utangulizi, kiini na hitimisho.",
+         "say": "Hatua ya \u0001. Utangulizi, kiini na hitimisho.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2138,11 +2061,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Matukio kwa mfuatano, wakati uliopita.",
+         "say": "Hatua ya \u0001. Matukio kwa mfuatano, wakati uliopita.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2173,11 +2096,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Msamiati wa kidijitali na mazungumzo mafupi.",
+         "say": "Hatua ya \u0001. Msamiati wa kidijitali na mazungumzo mafupi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2208,11 +2131,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 4. Funzo mwishoni.",
+         "say": "Hatua ya \u0001. Funzo mwishoni.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 4 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2247,7 +2170,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2324,18 +2247,26 @@
        "title": "Insha za Kubuni: Masimulizi",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_pencil",
+         "label": "Penseli",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_abc",
+         "label": "Herufi",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_banknote",
+         "label": "Noti ya pesa",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -2347,58 +2278,68 @@
         {
          "t": "<p>Tumia msamiati wa <b>kidijitali</b>: simu, programu, <b>pesa kwa simu</b>, <b>mtandao</b>, <b>matangazo</b>.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Kuandika insha ya masimulizi kuhusu biashara ya kidijitali: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_pencil",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Kutambulisha mhusika na kueleza changamoto.",
+          "why": ""
+         }
+        ],
+        "answer": "Kutambulisha mhusika na kueleza changamoto."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Taja hatua mbili katika kisa cha <b>biashara</b>.</p>"
-        },
-        {
-         "t": "<p>(alama 2)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Kutambulisha mhusika na kueleza changamoto.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Kutambulisha mhusika na kueleza changamoto.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Unazingatia nini unapoandika insha ya masimulizi?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Utangulizi, kiini na hitimisho.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Matukio kwa mfuatano, wakati uliopita.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Msamiati wa <b>kidijitali</b> na mazungumzo mafupi.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 4. Funzo mwishoni.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Utangulizi, kiini na hitimisho.; Matukio kwa mfuatano, wakati uliopita.; Msamiati wa <b>kidijitali</b> na mazungumzo mafupi.; Funzo mwishoni.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Taja hatua mbili katika kisa cha biashara. (alama 2)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_pencil",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Utangulizi, kiini na hitimisho.",
+          "why": ""
+         },
+         {
+          "line": "Matukio kwa mfuatano, wakati uliopita.",
+          "why": ""
+         },
+         {
+          "line": "Msamiati wa kidijitali na mazungumzo mafupi.",
+          "why": ""
+         },
+         {
+          "line": "Funzo mwishoni.",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Utangulizi, kiini na hitimisho.; Matukio kwa mfuatano, wakati uliopita.; Msamiati wa kidijitali na mazungumzo mafupi.; Funzo mwishoni."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Unazingatia nini unapoandika insha ya masimulizi?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -2490,60 +2431,6 @@
             "msamiati wa kidijitali",
             "funzo mwishoni"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Taja hatua mbili katika kisa cha biashara. (alama 2)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Kutambulisha mhusika na kueleza changamoto."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Kutambulisha mhusika na kueleza changamoto."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Unazingatia nini unapoandika insha ya masimulizi?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 4.</b> Hatua ya 1. Utangulizi, kiini na hitimisho."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 4.</b> Hatua ya 2. Matukio kwa mfuatano, wakati uliopita."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 4.</b> Hatua ya 3. Msamiati wa kidijitali na mazungumzo mafupi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 4 of 4.</b> Hatua ya 4. Funzo mwishoni."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Utangulizi, kiini na hitimisho.; Matukio kwa mfuatano, wakati uliopita.; Msamiati wa kidijitali na mazungumzo mafupi.; Funzo mwishoni."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Muhtasari: Utangulizi, kiini na hitimisho.;",
-            "wa kidijitali na mazungumzo mafupi.; Funzo",
-            "mwishoni."
-           ]
           }
          ],
          "full": 1
@@ -2554,35 +2441,44 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Taja hatua mbili katika kisa cha biashara. (alama 2)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Taja hatua mbili katika kisa cha biashara. (alama 2)"
+           ],
+           "steps": [
+            [
+             "Kutambulisha mhusika na kueleza changamoto.",
+             ""
+            ]
+           ],
+           "a": "Kutambulisha mhusika na kueleza changamoto."
           },
           {
-           "k": "ol",
-           "items": [
-            "Kutambulisha mhusika na kueleza changamoto."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Kutambulisha mhusika na kueleza changamoto."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Unazingatia nini unapoandika insha ya masimulizi?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Utangulizi, kiini na hitimisho.",
-            "Matukio kwa mfuatano, wakati uliopita.",
-            "Msamiati wa kidijitali na mazungumzo mafupi.",
-            "Funzo mwishoni."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Utangulizi, kiini na hitimisho.; Matukio kwa mfuatano, wakati uliopita.; Msamiati wa kidijitali na mazungumzo mafupi.; Funzo mwishoni."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Unazingatia nini unapoandika insha ya masimulizi?"
+           ],
+           "steps": [
+            [
+             "Utangulizi, kiini na hitimisho.",
+             ""
+            ],
+            [
+             "Matukio kwa mfuatano, wakati uliopita.",
+             ""
+            ],
+            [
+             "Msamiati wa kidijitali na mazungumzo mafupi.",
+             ""
+            ],
+            [
+             "Funzo mwishoni.",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Utangulizi, kiini na hitimisho.; Matukio kwa mfuatano, wakati uliopita.; Msamiati wa kidijitali na mazungumzo mafupi.; Funzo mwishoni."
           }
          ]
         }
@@ -2796,11 +2692,11 @@
        "title": "Kutumia ngeli za LI, KU na PA-KU-MU na kufanya upatanisho wa kisarufi: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Andika wingi wa jiwe. (alama 1)",
+         "say": "Mfano \u0001. Andika wingi wa jiwe. (alama 1)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2831,11 +2727,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Mawe.",
+         "say": "Hatua ya \u0001. Mawe.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2870,7 +2766,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2909,11 +2805,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Ngeli ya LI, KU na PA-KU-MU hupatana vipi?",
+         "say": "Mfano \u0001. Ngeli ya LI, KU na PA-KU-MU hupatana vipi?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2944,11 +2840,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. LI-YA: duka letu limefunguliwa; maduka yetu yamefunguliwa.",
+         "say": "Hatua ya \u0001. LI-YA: duka letu limefunguliwa; maduka yetu yamefunguliwa.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2987,11 +2883,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. KU: kuuza kunaleta pesa.",
+         "say": "Hatua ya \u0001. KU: kuuza kunaleta pesa.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3022,11 +2918,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. PA-KU-MU: mahali pale pamefungwa.",
+         "say": "Hatua ya \u0001. PA-KU-MU: mahali pale pamefungwa.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3061,7 +2957,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3130,18 +3026,26 @@
        "title": "Ngeli ya LI, KU na PA-KU-MU",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_fruit",
+         "label": "Matunda",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_abc",
+         "label": "Herufi",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_banknote",
+         "label": "Noti ya pesa",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -3156,55 +3060,64 @@
         {
          "t": "<p>Ngeli ya PA-KU-MU ni ya mahali: pahali pazuri, kuna duka; mahali pale pamefungwa. PA ni mahali maalum, KU ni mahali pa jumla, MU ni ndani.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Kutumia ngeli za LI, KU na PA-KU-MU na kufanya upatanisho wa kisarufi: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_fruit",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Mawe.",
+          "why": ""
+         }
+        ],
+        "answer": "Mawe."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Andika wingi wa jiwe.</p>"
-        },
-        {
-         "t": "<p>(alama 1)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Mawe.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Mawe.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. <b>Ngeli ya LI</b>, KU na PA-KU-MU hupatana vipi?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. LI-YA: duka letu limefunguliwa; maduka yetu yamefunguliwa.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. KU: kuuza kunaleta pesa.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. PA-KU-MU: mahali pale pamefungwa.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: LI-YA: duka letu limefunguliwa; maduka yetu yamefunguliwa; KU: kuuza kunaleta pesa; PA-KU-MU: mahali pale pamefungwa</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Andika wingi wa jiwe. (alama 1)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_fruit",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "LI-YA: duka letu limefunguliwa; maduka yetu yamefunguliwa",
+          "why": ""
+         },
+         {
+          "line": "KU: kuuza kunaleta pesa",
+          "why": ""
+         },
+         {
+          "line": "PA-KU-MU: mahali pale pamefungwa",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: LI-YA: duka letu limefunguliwa; maduka yetu yamefunguliwa; KU: kuuza kunaleta pesa; PA-KU-MU: mahali pale pamefungwa"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Ngeli ya LI, KU na PA-KU-MU hupatana vipi?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -3348,54 +3261,6 @@
            "p": "<b>Ngeli ya KU na PA-KU-MU.</b> Ngeli ya KU ina nomino za vitenzi vilivyofanywa nomino: kusoma, kulima, kuuza. Upatanisho: Kuuza kunaleta pesa. Ngeli ya PA-KU-MU ni ya mahali: pahali pazuri, kuna duka; mahali pale pamefungwa. PA ni mahali maalum, KU ni mahali pa jumla, MU ni ndani."
           },
           {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Andika wingi wa jiwe. (alama 1)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Mawe."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Mawe."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Ngeli ya LI, KU na PA-KU-MU hupatana vipi?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Hatua ya 1. LI-YA: duka letu limefunguliwa; maduka yetu yamefunguliwa."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "LI-YA: duka letu limefunguliwa; maduka yetu",
-            "yamefunguliwa"
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Hatua ya 2. KU: kuuza kunaleta pesa."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Hatua ya 3. PA-KU-MU: mahali pale pamefungwa."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: LI-YA: duka letu limefunguliwa; maduka yetu yamefunguliwa; KU: kuuza kunaleta pesa; PA-KU-MU: mahali pale pamefungwa"
-          },
-          {
            "k": "dia",
            "auto": 1,
            "cap": "Mambo muhimu: Ngeli ya KU na PA-KU-MU",
@@ -3419,34 +3284,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Andika wingi wa jiwe. (alama 1)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Andika wingi wa jiwe. (alama 1)"
+           ],
+           "steps": [
+            [
+             "Mawe.",
+             ""
+            ]
+           ],
+           "a": "Mawe."
           },
           {
-           "k": "ol",
-           "items": [
-            "Mawe."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Mawe."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Ngeli ya LI, KU na PA-KU-MU hupatana vipi?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "LI-YA: duka letu limefunguliwa; maduka yetu yamefunguliwa",
-            "KU: kuuza kunaleta pesa",
-            "PA-KU-MU: mahali pale pamefungwa"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: LI-YA: duka letu limefunguliwa; maduka yetu yamefunguliwa; KU: kuuza kunaleta pesa; PA-KU-MU: mahali pale pamefungwa"
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Ngeli ya LI, KU na PA-KU-MU hupatana vipi?"
+           ],
+           "steps": [
+            [
+             "LI-YA: duka letu limefunguliwa; maduka yetu yamefunguliwa",
+             ""
+            ],
+            [
+             "KU: kuuza kunaleta pesa",
+             ""
+            ],
+            [
+             "PA-KU-MU: mahali pale pamefungwa",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: LI-YA: duka letu limefunguliwa; maduka yetu yamefunguliwa; KU: kuuza kunaleta pesa; PA-KU-MU: mahali pale pamefungwa"
           }
          ]
         }

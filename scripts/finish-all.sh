@@ -7,6 +7,7 @@
 #   2. rv-enrich        completes every revision note and adds the labelled key-point diagrams (Kiswahili gets Swahili captions)
 #   3. apply-pics       pictures (Grade 9 plan, then Grade 8); it needs the revision paragraphs from step 2 and leaves worked-example boards alone
 #   4. add-worked       worked examples and model answers (boards, cards, revision notes); after the pictures so no picture beat lands inside them
+#   4b. apply-pics-cards  every notes card (including the worked-example cards) gets pictures beside the notepad
 #   5. swlabels         Swahili names for picture labels, captions, titles and intros in the Kiswahili modules
 #   6. mathcheck        layout check of every content folder (text or lines off the board, unreadable beats)
 cd "$(dirname "$0")/.." || exit 1
@@ -24,6 +25,8 @@ python scripts/rv-enrich.py
 python scripts/apply-pics.py
 python scripts/apply-pics.py 8
 python scripts/add-worked.py
+python scripts/scidia.py
+python scripts/apply-pics-cards.py
 python scripts/swlabels.py
 set +e
 bad=0

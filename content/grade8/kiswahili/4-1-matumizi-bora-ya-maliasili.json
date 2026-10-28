@@ -329,11 +329,11 @@
        "title": "Kueleza sifa za visasili na kuvisimulia: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Kisasili ni nini? (alama 1)",
+         "say": "Mfano \u0001. Kisasili ni nini? (alama 1)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -364,11 +364,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Hadithi inayoeleza asili ya vitu.",
+         "say": "Hatua ya \u0001. Hadithi inayoeleza asili ya vitu.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -403,7 +403,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -442,11 +442,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Visasili ni nini na vina umuhimu gani?",
+         "say": "Mfano \u0001. Visasili ni nini na vina umuhimu gani?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -477,11 +477,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Ni hadithi zinazoeleza asili ya vitu.",
+         "say": "Hatua ya \u0001. Ni hadithi zinazoeleza asili ya vitu.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -512,11 +512,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Hubeba imani na maarifa ya jamii.",
+         "say": "Hatua ya \u0001. Hubeba imani na maarifa ya jamii.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -547,11 +547,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Hufundisha kutunza maliasili.",
+         "say": "Hatua ya \u0001. Hufundisha kutunza maliasili.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -586,7 +586,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -701,51 +701,59 @@
       },
       {
        "type": "npad",
-       "title": "Kueleza sifa za visasili na kuvisimulia: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_baobab",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Hadithi inayoeleza asili ya vitu.",
+          "why": ""
+         }
+        ],
+        "answer": "Hadithi inayoeleza asili ya vitu."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. <b>Kisasili</b> ni nini?</p>"
-        },
-        {
-         "t": "<p>(alama 1)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Hadithi inayoeleza asili ya vitu.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Hadithi inayoeleza asili ya vitu.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Visasili ni nini na vina umuhimu gani?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Ni hadithi zinazoeleza asili ya vitu.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Hubeba imani na maarifa ya jamii.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Hufundisha kutunza <b>maliasili</b>.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Ni hadithi zinazoeleza asili ya vitu.; Hubeba imani na maarifa ya jamii.; Hufundisha kutunza <b>maliasili</b>.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Kisasili ni nini? (alama 1)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_baobab",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Ni hadithi zinazoeleza asili ya vitu.",
+          "why": ""
+         },
+         {
+          "line": "Hubeba imani na maarifa ya jamii.",
+          "why": ""
+         },
+         {
+          "line": "Hufundisha kutunza maliasili.",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Ni hadithi zinazoeleza asili ya vitu.; Hubeba imani na maarifa ya jamii.; Hufundisha kutunza maliasili."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Visasili ni nini na vina umuhimu gani?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -900,54 +908,6 @@
             "maelezo ya mwisho",
             "funzo: tunza maliasili"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Kisasili ni nini? (alama 1)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Hadithi inayoeleza asili ya vitu."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Hadithi inayoeleza asili ya vitu."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Visasili ni nini na vina umuhimu gani?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Hatua ya 1. Ni hadithi zinazoeleza asili ya vitu."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Hatua ya 2. Hubeba imani na maarifa ya jamii."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Hatua ya 3. Hufundisha kutunza maliasili."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Ni hadithi zinazoeleza asili ya vitu.; Hubeba imani na maarifa ya jamii.; Hufundisha kutunza maliasili."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Hubeba imani na maarifa ya jamii.; Hufundisha",
-            "kutunza maliasili."
-           ]
           }
          ],
          "full": 1
@@ -958,34 +918,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Kisasili ni nini? (alama 1)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Kisasili ni nini? (alama 1)"
+           ],
+           "steps": [
+            [
+             "Hadithi inayoeleza asili ya vitu.",
+             ""
+            ]
+           ],
+           "a": "Hadithi inayoeleza asili ya vitu."
           },
           {
-           "k": "ol",
-           "items": [
-            "Hadithi inayoeleza asili ya vitu."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Hadithi inayoeleza asili ya vitu."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Visasili ni nini na vina umuhimu gani?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Ni hadithi zinazoeleza asili ya vitu.",
-            "Hubeba imani na maarifa ya jamii.",
-            "Hufundisha kutunza maliasili."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Ni hadithi zinazoeleza asili ya vitu.; Hubeba imani na maarifa ya jamii.; Hufundisha kutunza maliasili."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Visasili ni nini na vina umuhimu gani?"
+           ],
+           "steps": [
+            [
+             "Ni hadithi zinazoeleza asili ya vitu.",
+             ""
+            ],
+            [
+             "Hubeba imani na maarifa ya jamii.",
+             ""
+            ],
+            [
+             "Hufundisha kutunza maliasili.",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Ni hadithi zinazoeleza asili ya vitu.; Hubeba imani na maarifa ya jamii.; Hufundisha kutunza maliasili."
           }
          ]
         }
@@ -1323,11 +1289,11 @@
        "title": "Kusoma matini kwa ufasaha: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Taja mambo mawili ya kusoma kwa ufasaha. (alama 2)",
+         "say": "Mfano \u0001. Taja mambo mawili ya kusoma kwa ufasaha. (alama 2)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1358,11 +1324,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Kasi ifaayo na matamshi sahihi.",
+         "say": "Hatua ya \u0001. Kasi ifaayo na matamshi sahihi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1397,7 +1363,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1436,11 +1402,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Unafanya nini ili kusoma kwa ufasaha?",
+         "say": "Mfano \u0001. Unafanya nini ili kusoma kwa ufasaha?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1471,11 +1437,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Soma kwa kasi ifaayo na matamshi sahihi.",
+         "say": "Hatua ya \u0001. Soma kwa kasi ifaayo na matamshi sahihi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1506,11 +1472,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Tumia kiimbo na sauti inayosikika.",
+         "say": "Hatua ya \u0001. Tumia kiimbo na sauti inayosikika.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1541,11 +1507,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Simama kwenye alama za uakifishaji na fanya mazoezi.",
+         "say": "Hatua ya \u0001. Simama kwenye alama za uakifishaji na fanya mazoezi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1588,7 +1554,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1711,51 +1677,59 @@
       },
       {
        "type": "npad",
-       "title": "Kusoma matini kwa ufasaha: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_openbook",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Kasi ifaayo na matamshi sahihi.",
+          "why": ""
+         }
+        ],
+        "answer": "Kasi ifaayo na matamshi sahihi."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Taja mambo mawili ya kusoma kwa <b>ufasaha</b>.</p>"
-        },
-        {
-         "t": "<p>(alama 2)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Kasi ifaayo na matamshi sahihi.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Kasi ifaayo na matamshi sahihi.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Unafanya nini ili kusoma kwa <b>ufasaha</b>?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Soma kwa kasi ifaayo na matamshi sahihi.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Tumia <b>kiimbo</b> na sauti inayosikika.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Simama kwenye alama za uakifishaji na fanya mazoezi.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Soma kwa kasi ifaayo na matamshi sahihi.; Tumia <b>kiimbo</b> na sauti inayosikika.; Simama kwenye alama za uakifishaji na fanya mazoezi.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Taja mambo mawili ya kusoma kwa ufasaha. (alama 2)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_openbook",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Soma kwa kasi ifaayo na matamshi sahihi.",
+          "why": ""
+         },
+         {
+          "line": "Tumia kiimbo na sauti inayosikika.",
+          "why": ""
+         },
+         {
+          "line": "Simama kwenye alama za uakifishaji na fanya mazoezi.",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Soma kwa kasi ifaayo na matamshi sahihi.; Tumia kiimbo na sauti inayosikika.; Simama kwenye alama za uakifishaji na fanya mazoezi."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Unafanya nini ili kusoma kwa ufasaha?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -1878,64 +1852,6 @@
             "soma mbele ya mwenzako",
             "pima maneno kwa dakika"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Taja mambo mawili ya kusoma kwa ufasaha. (alama 2)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Kasi ifaayo na matamshi sahihi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Kasi ifaayo na matamshi sahihi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Unafanya nini ili kusoma kwa ufasaha?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Hatua ya 1. Soma kwa kasi ifaayo na matamshi sahihi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Hatua ya 2. Tumia kiimbo na sauti inayosikika."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Hatua ya 3. Simama kwenye alama za uakifishaji na fanya mazoezi."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Simama kwenye alama za uakifishaji na fanya",
-            "mazoezi."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Soma kwa kasi ifaayo na matamshi sahihi.; Tumia kiimbo na sauti inayosikika.; Simama kwenye alama za uakifishaji na fanya mazoezi."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Muhtasari: Soma kwa kasi ifaayo na matamshi",
-            "sahihi.; Tumia kiimbo na sauti inayosikika.;",
-            "Simama kwenye alama za uakifishaji na fanya",
-            "mazoezi."
-           ]
           }
          ],
          "full": 1
@@ -1946,34 +1862,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Taja mambo mawili ya kusoma kwa ufasaha. (alama 2)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Taja mambo mawili ya kusoma kwa ufasaha. (alama 2)"
+           ],
+           "steps": [
+            [
+             "Kasi ifaayo na matamshi sahihi.",
+             ""
+            ]
+           ],
+           "a": "Kasi ifaayo na matamshi sahihi."
           },
           {
-           "k": "ol",
-           "items": [
-            "Kasi ifaayo na matamshi sahihi."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Kasi ifaayo na matamshi sahihi."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Unafanya nini ili kusoma kwa ufasaha?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Soma kwa kasi ifaayo na matamshi sahihi.",
-            "Tumia kiimbo na sauti inayosikika.",
-            "Simama kwenye alama za uakifishaji na fanya mazoezi."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Soma kwa kasi ifaayo na matamshi sahihi.; Tumia kiimbo na sauti inayosikika.; Simama kwenye alama za uakifishaji na fanya mazoezi."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Unafanya nini ili kusoma kwa ufasaha?"
+           ],
+           "steps": [
+            [
+             "Soma kwa kasi ifaayo na matamshi sahihi.",
+             ""
+            ],
+            [
+             "Tumia kiimbo na sauti inayosikika.",
+             ""
+            ],
+            [
+             "Simama kwenye alama za uakifishaji na fanya mazoezi.",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Soma kwa kasi ifaayo na matamshi sahihi.; Tumia kiimbo na sauti inayosikika.; Simama kwenye alama za uakifishaji na fanya mazoezi."
           }
          ]
         }
@@ -2311,11 +2233,11 @@
        "title": "Kuandika insha ya masimulizi kuhusu maliasili: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Eleza umuhimu wa hitimisho katika masimulizi. (alama 2)",
+         "say": "Mfano \u0001. Eleza umuhimu wa hitimisho katika masimulizi. (alama 2)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2354,11 +2276,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Hutoa funzo na kumaliza hadithi.",
+         "say": "Hatua ya \u0001. Hutoa funzo na kumaliza hadithi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2393,7 +2315,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2432,11 +2354,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Unazingatia nini unapoandika insha ya masimulizi?",
+         "say": "Mfano \u0001. Unazingatia nini unapoandika insha ya masimulizi?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2467,11 +2389,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Utangulizi, kiini na hitimisho.",
+         "say": "Hatua ya \u0001. Utangulizi, kiini na hitimisho.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2502,11 +2424,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Matukio kwa mfuatano, wakati uliopita.",
+         "say": "Hatua ya \u0001. Matukio kwa mfuatano, wakati uliopita.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2537,11 +2459,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Semi, methali na funzo; soma tena na usahihishe.",
+         "say": "Hatua ya \u0001. Semi, methali na funzo; soma tena na usahihishe.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2584,7 +2506,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2696,51 +2618,59 @@
       },
       {
        "type": "npad",
-       "title": "Kuandika insha ya masimulizi kuhusu maliasili: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_notebook",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Hutoa funzo na kumaliza hadithi.",
+          "why": ""
+         }
+        ],
+        "answer": "Hutoa funzo na kumaliza hadithi."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Eleza umuhimu wa hitimisho katika masimulizi.</p>"
-        },
-        {
-         "t": "<p>(alama 2)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Hutoa funzo na kumaliza hadithi.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Hutoa funzo na kumaliza hadithi.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Unazingatia nini unapoandika insha ya masimulizi?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Utangulizi, kiini na hitimisho.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Matukio kwa <b>mfuatano</b>, wakati uliopita.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Semi, methali na funzo; soma tena na usahihishe.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Utangulizi, kiini na hitimisho.; Matukio kwa <b>mfuatano</b>, wakati uliopita.; Semi, methali na funzo; soma tena na usahihishe.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Eleza umuhimu wa hitimisho katika masimulizi. (alama 2)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_notebook",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Utangulizi, kiini na hitimisho.",
+          "why": ""
+         },
+         {
+          "line": "Matukio kwa mfuatano, wakati uliopita.",
+          "why": ""
+         },
+         {
+          "line": "Semi, methali na funzo; soma tena na usahihishe.",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Utangulizi, kiini na hitimisho.; Matukio kwa mfuatano, wakati uliopita.; Semi, methali na funzo; soma tena na usahihishe."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Unazingatia nini unapoandika insha ya masimulizi?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -2864,63 +2794,6 @@
             "semi, methali, mazungumzo",
             "soma tena na usahihishe"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Eleza umuhimu wa hitimisho katika masimulizi. (alama 2)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Hutoa funzo na kumaliza hadithi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Hutoa funzo na kumaliza hadithi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Unazingatia nini unapoandika insha ya masimulizi?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Hatua ya 1. Utangulizi, kiini na hitimisho."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Hatua ya 2. Matukio kwa mfuatano, wakati uliopita."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Hatua ya 3. Semi, methali na funzo; soma tena na usahihishe."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Semi, methali na funzo; soma tena na",
-            "usahihishe."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Utangulizi, kiini na hitimisho.; Matukio kwa mfuatano, wakati uliopita.; Semi, methali na funzo; soma tena na usahihishe."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Muhtasari: Utangulizi, kiini na hitimisho.;",
-            "Matukio kwa mfuatano, wakati uliopita.; Semi,",
-            "methali na funzo; soma tena na usahihishe."
-           ]
           }
          ],
          "full": 1
@@ -2931,34 +2804,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Eleza umuhimu wa hitimisho katika masimulizi. (alama 2)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Eleza umuhimu wa hitimisho katika masimulizi. (alama 2)"
+           ],
+           "steps": [
+            [
+             "Hutoa funzo na kumaliza hadithi.",
+             ""
+            ]
+           ],
+           "a": "Hutoa funzo na kumaliza hadithi."
           },
           {
-           "k": "ol",
-           "items": [
-            "Hutoa funzo na kumaliza hadithi."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Hutoa funzo na kumaliza hadithi."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Unazingatia nini unapoandika insha ya masimulizi?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Utangulizi, kiini na hitimisho.",
-            "Matukio kwa mfuatano, wakati uliopita.",
-            "Semi, methali na funzo; soma tena na usahihishe."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Utangulizi, kiini na hitimisho.; Matukio kwa mfuatano, wakati uliopita.; Semi, methali na funzo; soma tena na usahihishe."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Unazingatia nini unapoandika insha ya masimulizi?"
+           ],
+           "steps": [
+            [
+             "Utangulizi, kiini na hitimisho.",
+             ""
+            ],
+            [
+             "Matukio kwa mfuatano, wakati uliopita.",
+             ""
+            ],
+            [
+             "Semi, methali na funzo; soma tena na usahihishe.",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Utangulizi, kiini na hitimisho.; Matukio kwa mfuatano, wakati uliopita.; Semi, methali na funzo; soma tena na usahihishe."
           }
          ]
         }
@@ -3295,11 +3174,11 @@
        "title": "Kutumia hali ya mazoea na hali timilifu ipasavyo: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Tunga sentensi katika hali ya mazoea: \"Yeye hupanda miti kila mwaka.\"",
+         "say": "Mfano \u0001. Tunga sentensi katika hali ya mazoea: \"Yeye hupanda miti kila mwaka.\"",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 3",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3338,11 +3217,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Hali ya mazoea hutumia kiambishi \"hu-\". Inaonyesha jambo la kila wakati.",
+         "say": "Hatua ya \u0001. Hali ya mazoea hutumia kiambishi \"hu-\". Inaonyesha jambo la kila wakati.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3381,11 +3260,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Kitenzi: hu- + panda = hupanda. Hakina kiambishi cha nafsi.",
+         "say": "Hatua ya \u0001. Kitenzi: hu- + panda = hupanda. Hakina kiambishi cha nafsi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 2 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3424,11 +3303,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Weka kielezi cha wakati. kila mwaka",
+         "say": "Hatua ya \u0001. Weka kielezi cha wakati. kila mwaka",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 3 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3471,7 +3350,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3510,11 +3389,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Badilisha kuwa hali timilifu: \"Alipanda miti.\"",
+         "say": "Mfano \u0001. Badilisha kuwa hali timilifu: \"Alipanda miti.\"",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 3",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3545,11 +3424,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Hali timilifu hutumia kiambishi \"-me-\". Inaonyesha jambo lililokamilika.",
+         "say": "Hatua ya \u0001. Hali timilifu hutumia kiambishi \"-me-\". Inaonyesha jambo lililokamilika.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3588,11 +3467,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. a- + me- + panda = amepanda. Nafsi ya tatu umoja.",
+         "say": "Hatua ya \u0001. a- + me- + panda = amepanda. Nafsi ya tatu umoja.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3631,11 +3510,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Andika. Amepanda miti.",
+         "say": "Hatua ya \u0001. Andika. Amepanda miti.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3678,7 +3557,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3717,11 +3596,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 3. Tofautisha: \"Mimi hufagia\" na \"Nimefagia\".",
+         "say": "Mfano \u0001. Tofautisha: \"Mimi hufagia\" na \"Nimefagia\".",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 3 kati ya 3",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3752,11 +3631,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. \"Hufagia\" ni hali ya mazoea. Hufanya mara kwa mara.",
+         "say": "Hatua ya \u0001. \"Hufagia\" ni hali ya mazoea. Hufanya mara kwa mara.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 3: step 1 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3795,11 +3674,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. \"Nimefagia\" ni hali timilifu. Kazi imekwisha.",
+         "say": "Hatua ya \u0001. \"Nimefagia\" ni hali timilifu. Kazi imekwisha.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 3: step 2 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3838,11 +3717,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Maana. Mimi hufagia kila siku; nimefagia uwanja sasa hivi.",
+         "say": "Hatua ya \u0001. Maana. Mimi hufagia kila siku; nimefagia uwanja sasa hivi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 3: step 3 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3885,7 +3764,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 3: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3997,96 +3876,99 @@
       },
       {
        "type": "npad",
-       "title": "Kutumia hali ya mazoea na hali timilifu ipasavyo: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_clock",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Hali ya mazoea hutumia kiambishi \"hu-\"",
+          "why": "Inaonyesha jambo la kila wakati."
+         },
+         {
+          "line": "Kitenzi: hu- + panda = hupanda",
+          "why": "Hakina kiambishi cha nafsi."
+         },
+         {
+          "line": "Weka kielezi cha wakati",
+          "why": "kila mwaka"
+         }
+        ],
+        "answer": "Yeye hupanda miti kila mwaka."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Tunga sentensi katika <b>hali ya mazoea</b>: \"Yeye hupanda miti kila mwaka.\"</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. <b>Hali ya mazoea</b> hutumia kiambishi \"hu-\".</p>"
-        },
-        {
-         "t": "<p>Inaonyesha jambo la kila wakati.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Kitenzi: hu- + panda = hupanda.</p>"
-        },
-        {
-         "t": "<p>Hakina kiambishi cha nafsi.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Weka kielezi cha wakati.</p>"
-        },
-        {
-         "t": "<p>kila mwaka</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Yeye hupanda miti kila mwaka.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Badilisha kuwa <b>hali timilifu</b>: \"Alipanda miti.\"</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. <b>Hali timilifu</b> hutumia kiambishi \"-me-\".</p>"
-        },
-        {
-         "t": "<p>Inaonyesha jambo lililokamilika.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. a- + me- + panda = amepanda.</p>"
-        },
-        {
-         "t": "<p>Nafsi ya tatu umoja.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Andika.</p>"
-        },
-        {
-         "t": "<p>Amepanda miti.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Amepanda miti.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 3. Tofautisha: \"Mimi hufagia\" na \"Nimefagia\".</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. \"Hufagia\" ni <b>hali ya mazoea</b>.</p>"
-        },
-        {
-         "t": "<p>Hufanya mara kwa mara.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. \"Nimefagia\" ni <b>hali timilifu</b>.</p>"
-        },
-        {
-         "t": "<p>Kazi imekwisha.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Maana.</p>"
-        },
-        {
-         "t": "<p>Mimi hufagia kila siku; nimefagia uwanja sasa hivi.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Mazoea ni kila wakati; timilifu ni jambo lililokwisha.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Tunga sentensi katika hali ya mazoea: \"Yeye hupanda miti kila mwaka.\"</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_clock",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Hali timilifu hutumia kiambishi \"-me-\"",
+          "why": "Inaonyesha jambo lililokamilika."
+         },
+         {
+          "line": "a- + me- + panda = amepanda",
+          "why": "Nafsi ya tatu umoja."
+         },
+         {
+          "line": "Andika",
+          "why": "Amepanda miti."
+         }
+        ],
+        "answer": "Amepanda miti."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Badilisha kuwa hali timilifu: \"Alipanda miti.\"</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 3",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 3",
+        "diagram": "x_clock",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "\"Hufagia\" ni hali ya mazoea",
+          "why": "Hufanya mara kwa mara."
+         },
+         {
+          "line": "\"Nimefagia\" ni hali timilifu",
+          "why": "Kazi imekwisha."
+         },
+         {
+          "line": "Maana",
+          "why": "Mimi hufagia kila siku; nimefagia uwanja sasa hivi."
+         }
+        ],
+        "answer": "Mazoea ni kila wakati; timilifu ni jambo lililokwisha."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Tofautisha: \"Mimi hufagia\" na \"Nimefagia\".</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -4266,153 +4148,6 @@
             "Nimepanda miti",
             "Hupanda ni mazoea; amepanda ni timilifu"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 3.</b> Mfano wa 1. Tunga sentensi katika hali ya mazoea: \"Yeye hupanda miti kila mwaka.\""
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 3.</b> Hatua ya 1. Hali ya mazoea hutumia kiambishi \"hu-\". Inaonyesha jambo la kila wakati."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Hali ya mazoea hutumia kiambishi \"hu-\"",
-            "Inaonyesha jambo la kila wakati."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 2 of 3.</b> Hatua ya 2. Kitenzi: hu- + panda = hupanda. Hakina kiambishi cha nafsi."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Kitenzi: hu- + panda = hupanda",
-            "Hakina kiambishi cha nafsi."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 3 of 3.</b> Hatua ya 3. Weka kielezi cha wakati. kila mwaka"
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Weka kielezi cha wakati",
-            "kila mwaka"
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Yeye hupanda miti kila mwaka."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 3.</b> Mfano wa 2. Badilisha kuwa hali timilifu: \"Alipanda miti.\""
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Hatua ya 1. Hali timilifu hutumia kiambishi \"-me-\". Inaonyesha jambo lililokamilika."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Hali timilifu hutumia kiambishi \"-me-\"",
-            "Inaonyesha jambo lililokamilika."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Hatua ya 2. a- + me- + panda = amepanda. Nafsi ya tatu umoja."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "a- + me- + panda = amepanda",
-            "Nafsi ya tatu umoja."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Hatua ya 3. Andika. Amepanda miti."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Andika",
-            "Amepanda miti."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Amepanda miti."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 3 kati ya 3.</b> Mfano wa 3. Tofautisha: \"Mimi hufagia\" na \"Nimefagia\"."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 3: step 1 of 3.</b> Hatua ya 1. \"Hufagia\" ni hali ya mazoea. Hufanya mara kwa mara."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "\"Hufagia\" ni hali ya mazoea",
-            "Hufanya mara kwa mara."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 3: step 2 of 3.</b> Hatua ya 2. \"Nimefagia\" ni hali timilifu. Kazi imekwisha."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "\"Nimefagia\" ni hali timilifu",
-            "Kazi imekwisha."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 3: step 3 of 3.</b> Hatua ya 3. Maana. Mimi hufagia kila siku; nimefagia uwanja sasa hivi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 3: answer.</b> Basi jibu ni: Mazoea ni kila wakati; timilifu ni jambo lililokwisha."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Mazoea ni kila wakati; timilifu ni jambo",
-            "lililokwisha."
-           ]
           }
          ],
          "full": 1
@@ -4423,52 +4158,70 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Tunga sentensi katika hali ya mazoea: \"Yeye hupanda miti kila mwaka.\""
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Tunga sentensi katika hali ya mazoea: \"Yeye hupanda miti kila mwaka.\""
+           ],
+           "steps": [
+            [
+             "Hali ya mazoea hutumia kiambishi \"hu-\"",
+             "Inaonyesha jambo la kila wakati."
+            ],
+            [
+             "Kitenzi: hu- + panda = hupanda",
+             "Hakina kiambishi cha nafsi."
+            ],
+            [
+             "Weka kielezi cha wakati",
+             "kila mwaka"
+            ]
+           ],
+           "a": "Yeye hupanda miti kila mwaka."
           },
           {
-           "k": "ol",
-           "items": [
-            "Hali ya mazoea hutumia kiambishi \"hu-\" &nbsp;<i>(Inaonyesha jambo la kila wakati.)</i>",
-            "Kitenzi: hu- + panda = hupanda &nbsp;<i>(Hakina kiambishi cha nafsi.)</i>",
-            "Weka kielezi cha wakati &nbsp;<i>(kila mwaka)</i>"
-           ]
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Badilisha kuwa hali timilifu: \"Alipanda miti.\""
+           ],
+           "steps": [
+            [
+             "Hali timilifu hutumia kiambishi \"-me-\"",
+             "Inaonyesha jambo lililokamilika."
+            ],
+            [
+             "a- + me- + panda = amepanda",
+             "Nafsi ya tatu umoja."
+            ],
+            [
+             "Andika",
+             "Amepanda miti."
+            ]
+           ],
+           "a": "Amepanda miti."
           },
           {
-           "k": "p",
-           "p": "<b>Jibu:</b> Yeye hupanda miti kila mwaka."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Badilisha kuwa hali timilifu: \"Alipanda miti.\""
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Hali timilifu hutumia kiambishi \"-me-\" &nbsp;<i>(Inaonyesha jambo lililokamilika.)</i>",
-            "a- + me- + panda = amepanda &nbsp;<i>(Nafsi ya tatu umoja.)</i>",
-            "Andika &nbsp;<i>(Amepanda miti.)</i>"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Amepanda miti."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 3.</b> Tofautisha: \"Mimi hufagia\" na \"Nimefagia\"."
-          },
-          {
-           "k": "ol",
-           "items": [
-            "\"Hufagia\" ni hali ya mazoea &nbsp;<i>(Hufanya mara kwa mara.)</i>",
-            "\"Nimefagia\" ni hali timilifu &nbsp;<i>(Kazi imekwisha.)</i>",
-            "Maana &nbsp;<i>(Mimi hufagia kila siku; nimefagia uwanja sasa hivi.)</i>"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Mazoea ni kila wakati; timilifu ni jambo lililokwisha."
+           "k": "wk",
+           "n": 3,
+           "q": [
+            "Tofautisha: \"Mimi hufagia\" na \"Nimefagia\"."
+           ],
+           "steps": [
+            [
+             "\"Hufagia\" ni hali ya mazoea",
+             "Hufanya mara kwa mara."
+            ],
+            [
+             "\"Nimefagia\" ni hali timilifu",
+             "Kazi imekwisha."
+            ],
+            [
+             "Maana",
+             "Mimi hufagia kila siku; nimefagia uwanja sasa hivi."
+            ]
+           ],
+           "a": "Mazoea ni kila wakati; timilifu ni jambo lililokwisha."
           }
          ]
         }

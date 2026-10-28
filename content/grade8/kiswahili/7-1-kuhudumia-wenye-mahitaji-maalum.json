@@ -331,11 +331,11 @@
        "title": "Kusikiliza kifungu na kuhusisha habari na maisha halisi: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Taja njia mbili za kumhudumia mtu mwenye mahitaji maalum. (alama 2)",
+         "say": "Mfano \u0001. Taja njia mbili za kumhudumia mtu mwenye mahitaji maalum. (alama 2)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -374,11 +374,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Kumsaidia kuvuka barabara na kumheshimu.",
+         "say": "Hatua ya \u0001. Kumsaidia kuvuka barabara na kumheshimu.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -413,7 +413,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -452,11 +452,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Usikilizaji husishi ni nini?",
+         "say": "Mfano \u0001. Usikilizaji husishi ni nini?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -487,11 +487,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Ni kusikiliza na kuunganisha habari na maisha yako.",
+         "say": "Hatua ya \u0001. Ni kusikiliza na kuunganisha habari na maisha yako.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -530,11 +530,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Jiulize kama umewahi kukutana na hali kama hiyo.",
+         "say": "Hatua ya \u0001. Jiulize kama umewahi kukutana na hali kama hiyo.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -573,11 +573,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Tunawahudumia wenye mahitaji maalum kwa utu na heshima.",
+         "say": "Hatua ya \u0001. Tunawahudumia wenye mahitaji maalum kwa utu na heshima.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -620,7 +620,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -743,51 +743,59 @@
       },
       {
        "type": "npad",
-       "title": "Kusikiliza kifungu na kuhusisha habari na maisha halisi: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_ear",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Kumsaidia kuvuka barabara na kumheshimu.",
+          "why": ""
+         }
+        ],
+        "answer": "Kumsaidia kuvuka barabara na kumheshimu."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Taja njia mbili za kumhudumia mtu mwenye <b>mahitaji maalum</b>.</p>"
-        },
-        {
-         "t": "<p>(alama 2)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Kumsaidia kuvuka barabara na kumheshimu.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Kumsaidia kuvuka barabara na kumheshimu.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. <b>Usikilizaji husishi</b> ni nini?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Ni kusikiliza na kuunganisha habari na maisha yako.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Jiulize kama umewahi kukutana na hali kama hiyo.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Tunawahudumia wenye <b>mahitaji maalum</b> kwa <b>utu</b> na heshima.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Ni kusikiliza na kuunganisha habari na maisha yako.; Jiulize kama umewahi kukutana na hali kama hiyo.; Tunawahudumia wenye <b>mahitaji maalum</b> kwa <b>utu</b> na heshima.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Taja njia mbili za kumhudumia mtu mwenye mahitaji maalum. (alama 2)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_ear",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Ni kusikiliza na kuunganisha habari na maisha yako.",
+          "why": ""
+         },
+         {
+          "line": "Jiulize kama umewahi kukutana na hali kama hiyo.",
+          "why": ""
+         },
+         {
+          "line": "Tunawahudumia wenye mahitaji maalum kwa utu na heshima.",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Ni kusikiliza na kuunganisha habari na maisha yako.; Jiulize kama umewahi kukutana na hali kama hiyo.; Tunawahudumia wenye mahitaji maalum kwa utu na heshima."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Usikilizaji husishi ni nini?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -942,79 +950,6 @@
             "njia zinazofaa",
             "mheshimu"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Taja njia mbili za kumhudumia mtu mwenye mahitaji maalum. (alama 2)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Kumsaidia kuvuka barabara na kumheshimu."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Kumsaidia kuvuka barabara na kumheshimu."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Usikilizaji husishi ni nini?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Hatua ya 1. Ni kusikiliza na kuunganisha habari na maisha yako."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Ni kusikiliza na kuunganisha habari na maisha",
-            "yako."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Hatua ya 2. Jiulize kama umewahi kukutana na hali kama hiyo."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Jiulize kama umewahi kukutana na hali kama",
-            "hiyo."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Hatua ya 3. Tunawahudumia wenye mahitaji maalum kwa utu na heshima."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Tunawahudumia wenye mahitaji maalum kwa utu na",
-            "heshima."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Ni kusikiliza na kuunganisha habari na maisha yako.; Jiulize kama umewahi kukutana na hali kama hiyo.; Tunawahudumia wenye mahitaji maalum kwa utu na heshima."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "maisha yako.; Jiulize kama umewahi kukutana na",
-            "hali kama hiyo.; Tunawahudumia wenye mahitaji",
-            "maalum kwa utu na heshima."
-           ]
           }
          ],
          "full": 1
@@ -1025,34 +960,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Taja njia mbili za kumhudumia mtu mwenye mahitaji maalum. (alama 2)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Taja njia mbili za kumhudumia mtu mwenye mahitaji maalum. (alama 2)"
+           ],
+           "steps": [
+            [
+             "Kumsaidia kuvuka barabara na kumheshimu.",
+             ""
+            ]
+           ],
+           "a": "Kumsaidia kuvuka barabara na kumheshimu."
           },
           {
-           "k": "ol",
-           "items": [
-            "Kumsaidia kuvuka barabara na kumheshimu."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Kumsaidia kuvuka barabara na kumheshimu."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Usikilizaji husishi ni nini?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Ni kusikiliza na kuunganisha habari na maisha yako.",
-            "Jiulize kama umewahi kukutana na hali kama hiyo.",
-            "Tunawahudumia wenye mahitaji maalum kwa utu na heshima."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Ni kusikiliza na kuunganisha habari na maisha yako.; Jiulize kama umewahi kukutana na hali kama hiyo.; Tunawahudumia wenye mahitaji maalum kwa utu na heshima."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Usikilizaji husishi ni nini?"
+           ],
+           "steps": [
+            [
+             "Ni kusikiliza na kuunganisha habari na maisha yako.",
+             ""
+            ],
+            [
+             "Jiulize kama umewahi kukutana na hali kama hiyo.",
+             ""
+            ],
+            [
+             "Tunawahudumia wenye mahitaji maalum kwa utu na heshima.",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Ni kusikiliza na kuunganisha habari na maisha yako.; Jiulize kama umewahi kukutana na hali kama hiyo.; Tunawahudumia wenye mahitaji maalum kwa utu na heshima."
           }
          ]
         }
@@ -1389,11 +1330,11 @@
        "title": "Kuandika ufupisho wa kifungu: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Taja hatua mbili za ufupisho. (alama 2)",
+         "say": "Mfano \u0001. Taja hatua mbili za ufupisho. (alama 2)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1424,11 +1365,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Kusoma mara mbili na kupigia mstari mambo makuu.",
+         "say": "Hatua ya \u0001. Kusoma mara mbili na kupigia mstari mambo makuu.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1471,7 +1412,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1510,11 +1451,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Unazingatia nini unapoandika ufupisho?",
+         "say": "Mfano \u0001. Unazingatia nini unapoandika ufupisho?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1545,11 +1486,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Soma na upigie mstari mambo makuu.",
+         "say": "Hatua ya \u0001. Soma na upigie mstari mambo makuu.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1580,11 +1521,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Ondoa mifano na marudio.",
+         "say": "Hatua ya \u0001. Ondoa mifano na marudio.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1615,11 +1556,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Andika kwa maneno yako, sentensi kamili, kwa idadi ya maneno inayotakiwa.",
+         "say": "Hatua ya \u0001. Andika kwa maneno yako, sentensi kamili, kwa idadi ya maneno inayotakiwa.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1662,7 +1603,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1774,51 +1715,59 @@
       },
       {
        "type": "npad",
-       "title": "Kuandika ufupisho wa kifungu: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_notebook",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Kusoma mara mbili na kupigia mstari mambo makuu.",
+          "why": ""
+         }
+        ],
+        "answer": "Kusoma mara mbili na kupigia mstari mambo makuu."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Taja hatua mbili za <b>ufupisho</b>.</p>"
-        },
-        {
-         "t": "<p>(alama 2)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Kusoma mara mbili na kupigia mstari mambo makuu.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Kusoma mara mbili na kupigia mstari mambo makuu.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Unazingatia nini unapoandika <b>ufupisho</b>?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Soma na upigie mstari mambo makuu.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Ondoa mifano na marudio.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Andika kwa maneno yako, sentensi kamili, kwa idadi ya maneno inayotakiwa.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Soma na upigie mstari mambo makuu.; Ondoa mifano na marudio.; Andika kwa maneno yako, sentensi kamili, kwa idadi ya...</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Taja hatua mbili za ufupisho. (alama 2)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_notebook",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Soma na upigie mstari mambo makuu.",
+          "why": ""
+         },
+         {
+          "line": "Ondoa mifano na marudio.",
+          "why": ""
+         },
+         {
+          "line": "Andika kwa maneno yako, sentensi kamili, kwa idadi ya maneno inayotakiwa.",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Soma na upigie mstari mambo makuu.; Ondoa mifano na marudio.; Andika kwa maneno yako, sentensi kamili, kwa idadi ya..."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Unazingatia nini unapoandika ufupisho?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -1968,70 +1917,6 @@
             "idadi ya maneno inayotakiwa",
             "uweze kueleweka peke yake"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Taja hatua mbili za ufupisho. (alama 2)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Kusoma mara mbili na kupigia mstari mambo makuu."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Kusoma mara mbili na kupigia mstari mambo",
-            "makuu."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Kusoma mara mbili na kupigia mstari mambo makuu."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Unazingatia nini unapoandika ufupisho?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Hatua ya 1. Soma na upigie mstari mambo makuu."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Hatua ya 2. Ondoa mifano na marudio."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Hatua ya 3. Andika kwa maneno yako, sentensi kamili, kwa idadi ya maneno inayotakiwa."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Andika kwa maneno yako, sentensi kamili, kwa",
-            "idadi ya maneno inayotakiwa."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Soma na upigie mstari mambo makuu.; Ondoa mifano na marudio.; Andika kwa maneno yako, sentensi kamili, kwa idadi ya..."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Muhtasari: Soma na upigie mstari mambo makuu.;",
-            "sentensi kamili, kwa idadi ya..."
-           ]
           }
          ],
          "full": 1
@@ -2042,34 +1927,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Taja hatua mbili za ufupisho. (alama 2)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Taja hatua mbili za ufupisho. (alama 2)"
+           ],
+           "steps": [
+            [
+             "Kusoma mara mbili na kupigia mstari mambo makuu.",
+             ""
+            ]
+           ],
+           "a": "Kusoma mara mbili na kupigia mstari mambo makuu."
           },
           {
-           "k": "ol",
-           "items": [
-            "Kusoma mara mbili na kupigia mstari mambo makuu."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Kusoma mara mbili na kupigia mstari mambo makuu."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Unazingatia nini unapoandika ufupisho?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Soma na upigie mstari mambo makuu.",
-            "Ondoa mifano na marudio.",
-            "Andika kwa maneno yako, sentensi kamili, kwa idadi ya maneno inayotakiwa."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Soma na upigie mstari mambo makuu.; Ondoa mifano na marudio.; Andika kwa maneno yako, sentensi kamili, kwa idadi ya..."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Unazingatia nini unapoandika ufupisho?"
+           ],
+           "steps": [
+            [
+             "Soma na upigie mstari mambo makuu.",
+             ""
+            ],
+            [
+             "Ondoa mifano na marudio.",
+             ""
+            ],
+            [
+             "Andika kwa maneno yako, sentensi kamili, kwa idadi ya maneno inayotakiwa.",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Soma na upigie mstari mambo makuu.; Ondoa mifano na marudio.; Andika kwa maneno yako, sentensi kamili, kwa idadi ya..."
           }
          ]
         }
@@ -2406,11 +2297,11 @@
        "title": "Kuandika insha ya maelezo kuhusu mtu mwenye mahitaji maalum: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Taja sehemu tatu za insha ya maelezo. (alama 3)",
+         "say": "Mfano \u0001. Taja sehemu tatu za insha ya maelezo. (alama 3)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2441,11 +2332,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Utangulizi, kiini na hitimisho.",
+         "say": "Hatua ya \u0001. Utangulizi, kiini na hitimisho.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2480,7 +2371,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2519,11 +2410,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Insha ya maelezo huandikwaje?",
+         "say": "Mfano \u0001. Insha ya maelezo huandikwaje?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2554,11 +2445,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Utangulizi, kiini na hitimisho.",
+         "say": "Hatua ya \u0001. Utangulizi, kiini na hitimisho.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2589,11 +2480,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Maelezo ya undani kwa mpangilio.",
+         "say": "Hatua ya \u0001. Maelezo ya undani kwa mpangilio.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2624,11 +2515,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Vivumishi na vielezi vinavyochora picha.",
+         "say": "Hatua ya \u0001. Vivumishi na vielezi vinavyochora picha.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2663,7 +2554,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2778,51 +2669,59 @@
       },
       {
        "type": "npad",
-       "title": "Kuandika insha ya maelezo kuhusu mtu mwenye mahitaji maalum: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_eye",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Utangulizi, kiini na hitimisho.",
+          "why": ""
+         }
+        ],
+        "answer": "Utangulizi, kiini na hitimisho."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Taja sehemu tatu za <b>insha ya maelezo</b>.</p>"
-        },
-        {
-         "t": "<p>(alama 3)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Utangulizi, kiini na hitimisho.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Utangulizi, kiini na hitimisho.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. <b>Insha ya maelezo</b> huandikwaje?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Utangulizi, kiini na hitimisho.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Maelezo ya undani kwa mpangilio.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Vivumishi na vielezi vinavyochora picha.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Utangulizi, kiini na hitimisho.; Maelezo ya undani kwa mpangilio.; Vivumishi na vielezi vinavyochora picha.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Taja sehemu tatu za insha ya maelezo. (alama 3)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_eye",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Utangulizi, kiini na hitimisho.",
+          "why": ""
+         },
+         {
+          "line": "Maelezo ya undani kwa mpangilio.",
+          "why": ""
+         },
+         {
+          "line": "Vivumishi na vielezi vinavyochora picha.",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Utangulizi, kiini na hitimisho.; Maelezo ya undani kwa mpangilio.; Vivumishi na vielezi vinavyochora picha."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Insha ya maelezo huandikwaje?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -2937,55 +2836,6 @@
            ]
           },
           {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Taja sehemu tatu za insha ya maelezo. (alama 3)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Utangulizi, kiini na hitimisho."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Utangulizi, kiini na hitimisho."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Insha ya maelezo huandikwaje?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Hatua ya 1. Utangulizi, kiini na hitimisho."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Hatua ya 2. Maelezo ya undani kwa mpangilio."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Hatua ya 3. Vivumishi na vielezi vinavyochora picha."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Utangulizi, kiini na hitimisho.; Maelezo ya undani kwa mpangilio.; Vivumishi na vielezi vinavyochora picha."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Muhtasari: Utangulizi, kiini na hitimisho.;",
-            "Maelezo ya undani kwa mpangilio.; Vivumishi na",
-            "vielezi vinavyochora picha."
-           ]
-          },
-          {
            "k": "dia",
            "auto": 1,
            "cap": "Mambo muhimu: Kupanga maelezo",
@@ -3009,34 +2859,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Taja sehemu tatu za insha ya maelezo. (alama 3)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Taja sehemu tatu za insha ya maelezo. (alama 3)"
+           ],
+           "steps": [
+            [
+             "Utangulizi, kiini na hitimisho.",
+             ""
+            ]
+           ],
+           "a": "Utangulizi, kiini na hitimisho."
           },
           {
-           "k": "ol",
-           "items": [
-            "Utangulizi, kiini na hitimisho."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Utangulizi, kiini na hitimisho."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Insha ya maelezo huandikwaje?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Utangulizi, kiini na hitimisho.",
-            "Maelezo ya undani kwa mpangilio.",
-            "Vivumishi na vielezi vinavyochora picha."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Utangulizi, kiini na hitimisho.; Maelezo ya undani kwa mpangilio.; Vivumishi na vielezi vinavyochora picha."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Insha ya maelezo huandikwaje?"
+           ],
+           "steps": [
+            [
+             "Utangulizi, kiini na hitimisho.",
+             ""
+            ],
+            [
+             "Maelezo ya undani kwa mpangilio.",
+             ""
+            ],
+            [
+             "Vivumishi na vielezi vinavyochora picha.",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Utangulizi, kiini na hitimisho.; Maelezo ya undani kwa mpangilio.; Vivumishi na vielezi vinavyochora picha."
           }
          ]
         }
@@ -3374,11 +3230,11 @@
        "title": "Kutumia vivumishi vimilikishi na vya idadi ipasavyo: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Andika kivumishi kimoja cha idadi. (alama 1)",
+         "say": "Mfano \u0001. Andika kivumishi kimoja cha idadi. (alama 1)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3409,11 +3265,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Wawili.",
+         "say": "Hatua ya \u0001. Wawili.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3448,7 +3304,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3487,11 +3343,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Vivumishi vimilikishi na vya idadi hutumiwaje?",
+         "say": "Mfano \u0001. Vivumishi vimilikishi na vya idadi hutumiwaje?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3522,11 +3378,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Vimilikishi: wangu, wako, wake, wetu, wenu, wao.",
+         "say": "Hatua ya \u0001. Vimilikishi: wangu, wako, wake, wetu, wenu, wao.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 2",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3565,11 +3421,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Vya idadi: moja, mbili, tatu; wengi, wachache; kila, wote.",
+         "say": "Hatua ya \u0001. Vya idadi: moja, mbili, tatu; wengi, wachache; kila, wote.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 2",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3612,7 +3468,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3724,48 +3580,55 @@
       },
       {
        "type": "npad",
-       "title": "Kutumia vivumishi vimilikishi na vya idadi ipasavyo: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_house",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Wawili.",
+          "why": ""
+         }
+        ],
+        "answer": "Wawili."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Andika kivumishi kimoja cha idadi.</p>"
-        },
-        {
-         "t": "<p>(alama 1)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Wawili.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Wawili.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Vivumishi vimilikishi na vya idadi hutumiwaje?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Vimilikishi: wangu, wako, wake, wetu, wenu, wao.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Vya idadi: moja, mbili, tatu; wengi, wachache; kila, wote.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Vimilikishi: wangu, wako, wake, wetu, wenu, wao; Vya idadi: moja, mbili, tatu; wengi, wachache; kila, wote</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Andika kivumishi kimoja cha idadi. (alama 1)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_house",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Vimilikishi: wangu, wako, wake, wetu, wenu, wao",
+          "why": ""
+         },
+         {
+          "line": "Vya idadi: moja, mbili, tatu; wengi, wachache; kila, wote",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Vimilikishi: wangu, wako, wake, wetu, wenu, wao; Vya idadi: moja, mbili, tatu; wengi, wachache; kila, wote"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Vivumishi vimilikishi na vya idadi hutumiwaje?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -3945,57 +3808,6 @@
             "kila, -ote",
             "kiti kimoja; viti viwili"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Andika kivumishi kimoja cha idadi. (alama 1)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Wawili."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Wawili."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Vivumishi vimilikishi na vya idadi hutumiwaje?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 2.</b> Hatua ya 1. Vimilikishi: wangu, wako, wake, wetu, wenu, wao."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Vimilikishi: wangu, wako, wake, wetu, wenu,",
-            "wao"
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 2.</b> Hatua ya 2. Vya idadi: moja, mbili, tatu; wengi, wachache; kila, wote."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Vya idadi: moja, mbili, tatu; wengi, wachache;",
-            "kila, wote"
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Vimilikishi: wangu, wako, wake, wetu, wenu, wao; Vya idadi: moja, mbili, tatu; wengi, wachache; kila, wote"
           }
          ],
          "full": 1
@@ -4006,33 +3818,36 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Andika kivumishi kimoja cha idadi. (alama 1)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Andika kivumishi kimoja cha idadi. (alama 1)"
+           ],
+           "steps": [
+            [
+             "Wawili.",
+             ""
+            ]
+           ],
+           "a": "Wawili."
           },
           {
-           "k": "ol",
-           "items": [
-            "Wawili."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Wawili."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Vivumishi vimilikishi na vya idadi hutumiwaje?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Vimilikishi: wangu, wako, wake, wetu, wenu, wao",
-            "Vya idadi: moja, mbili, tatu; wengi, wachache; kila, wote"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Vimilikishi: wangu, wako, wake, wetu, wenu, wao; Vya idadi: moja, mbili, tatu; wengi, wachache; kila, wote"
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Vivumishi vimilikishi na vya idadi hutumiwaje?"
+           ],
+           "steps": [
+            [
+             "Vimilikishi: wangu, wako, wake, wetu, wenu, wao",
+             ""
+            ],
+            [
+             "Vya idadi: moja, mbili, tatu; wengi, wachache; kila, wote",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Vimilikishi: wangu, wako, wake, wetu, wenu, wao; Vya idadi: moja, mbili, tatu; wengi, wachache; kila, wote"
           }
          ]
         }

@@ -332,6 +332,60 @@
        "title": "Classify computer hardware into input, output, processing and storage devices: worked examples",
        "beats": [
         {
+         "say": "Now let us solve problems. Here are 3 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Now let us solve problems",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "3 worked problems",
+           "x": 640,
+           "y": 230,
+           "s": 48,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "easy first, trickier later",
+           "x": 640,
+           "y": 310,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "every step is shown",
+           "x": 640,
+           "y": 380,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
          "say": "Worked example 1. A phone holds photographs of 5 MB each. How many fit on a 2 GB memory card? (1 GB = 1 000 MB)",
          "ops": [
           {
@@ -641,32 +695,25 @@
        "title": "Input and Output Devices",
        "pics": [
         {
-         "img": "x_cpu",
-         "label": "Computer unit",
-         "x": 30,
-         "y": 26,
-         "w": 260
-        },
-        {
-         "img": "x_keyboard",
-         "label": "Keyboard",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
          "img": "x_monitor",
          "label": "Monitor",
-         "x": 30,
-         "y": 247,
-         "w": 260
+         "x": 20,
+         "y": 20,
+         "w": 290
         },
         {
          "img": "x_printer",
          "label": "Printer",
-         "x": 350,
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_graph",
+         "label": "Bar graph",
+         "x": 175,
          "y": 240,
-         "w": 260
+         "w": 290
         }
        ],
        "steps": [
@@ -687,99 +734,95 @@
       },
       {
        "type": "npad",
-       "title": "Classify computer hardware into input, output, processing and storage devices: worked examples",
-       "pics": [
-        {
-         "img": "char:zuri:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 3",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 3",
+        "diagram": "x_monitor",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "2 GB = 2 × 1 000 = 2 000 MB",
+          "why": "Convert."
+         },
+         {
+          "line": "Photos = 2 000 ÷ 5",
+          "why": "Divide."
+         },
+         {
+          "line": "= 400",
+          "why": "Result."
+         }
+        ],
+        "answer": "400 photographs"
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. A phone holds photographs of 5 MB each.</p>"
-        },
-        {
-         "t": "<p>How many fit on a 2 GB memory card? (1 GB = 1 000 MB)</p>"
-        },
-        {
-         "t": "<p>Step 1. 2 GB = 2 × 1 000 = 2 000 MB.</p>"
-        },
-        {
-         "t": "<p>Convert.</p>"
-        },
-        {
-         "t": "<p>Step 2. Photos = 2 000 ÷ 5.</p>"
-        },
-        {
-         "t": "<p>Divide.</p>"
-        },
-        {
-         "t": "<p>Step 3. = 400.</p>"
-        },
-        {
-         "t": "<p>Result.</p>"
-        },
-        {
-         "t": "<p>So the answer is: 400 photographs</p>"
-        },
-        {
-         "t": "<p>Worked example 2. A 16 GB flash disk is used to store 4 GB movies.</p>"
-        },
-        {
-         "t": "<p>How many movies fit?</p>"
-        },
-        {
-         "t": "<p>Step 1. Movies = 16 ÷ 4.</p>"
-        },
-        {
-         "t": "<p>Divide.</p>"
-        },
-        {
-         "t": "<p>Step 2. = 4.</p>"
-        },
-        {
-         "t": "<p>Result.</p>"
-        },
-        {
-         "t": "<p>So the answer is: 4 movies</p>"
-        },
-        {
-         "t": "<p>Worked example 3. A 600 MB file is downloaded at 5 MB per second.</p>"
-        },
-        {
-         "t": "<p>How long does it take?</p>"
-        },
-        {
-         "t": "<p>Step 1. Time = size ÷ speed.</p>"
-        },
-        {
-         "t": "<p>Formula.</p>"
-        },
-        {
-         "t": "<p>Step 2. = 600 ÷ 5 = 120 seconds.</p>"
-        },
-        {
-         "t": "<p>Divide.</p>"
-        },
-        {
-         "t": "<p>Step 3. = 2 minutes.</p>"
-        },
-        {
-         "t": "<p>Convert.</p>"
-        },
-        {
-         "t": "<p>So the answer is: 2 minutes</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A phone holds photographs of 5 MB each.</span><span>How many fit on a 2 GB memory card? (1 GB = 1 000 MB)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 3",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 3",
+        "diagram": "x_monitor",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Movies = 16 ÷ 4",
+          "why": "Divide."
+         },
+         {
+          "line": "= 4",
+          "why": "Result."
+         }
+        ],
+        "answer": "4 movies"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A 16 GB flash disk is used to store 4 GB movies.</span><span>How many movies fit?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 3 of 3",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 3 of 3",
+        "diagram": "x_monitor",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Time = size ÷ speed",
+          "why": "Formula."
+         },
+         {
+          "line": "= 600 ÷ 5 = 120 seconds",
+          "why": "Divide."
+         },
+         {
+          "line": "= 2 minutes",
+          "why": "Convert."
+         }
+        ],
+        "answer": "2 minutes"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A 600 MB file is downloaded at 5 MB per second.</span><span>How long does it take?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -943,76 +986,6 @@
            ]
           },
           {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 3.</b> Worked example 1. A phone holds photographs of 5 MB each. How many fit on a 2 GB memory card? (1 GB = 1 000 MB)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>2 GB = 2 × 1 000 = 2 000 MB.</b> Step 1. 2 GB = 2 × 1 000 = 2 000 MB. Convert."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Photos = 2 000 ÷ 5.</b> Step 2. Photos = 2 000 ÷ 5. Divide."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>= 400.</b> Step 3. = 400. Result."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Answer: 400 photographs.</b> So the answer is: 400 photographs"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 3.</b> Worked example 2. A 16 GB flash disk is used to store 4 GB movies. How many movies fit?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Movies = 16 ÷ 4.</b> Step 1. Movies = 16 ÷ 4. Divide."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>= 4.</b> Step 2. = 4. Result."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Answer: 4 movies.</b> So the answer is: 4 movies"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 3 of 3.</b> Worked example 3. A 600 MB file is downloaded at 5 MB per second. How long does it take?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Time = size ÷ speed.</b> Step 1. Time = size ÷ speed. Formula."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>= 600 ÷ 5 = 120 seconds.</b> Step 2. = 600 ÷ 5 = 120 seconds. Divide."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>= 2 minutes.</b> Step 3. = 2 minutes. Convert."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Answer: 2 minutes.</b> So the answer is: 2 minutes"
-          },
-          {
            "k": "dia",
            "auto": 1,
            "cap": "Key points: Output devices",
@@ -1036,51 +1009,69 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> A phone holds photographs of 5 MB each. How many fit on a 2 GB memory card? (1 GB = 1 000 MB)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "A phone holds photographs of 5 MB each.",
+            "How many fit on a 2 GB memory card? (1 GB = 1 000 MB)"
+           ],
+           "steps": [
+            [
+             "2 GB = 2 × 1 000 = 2 000 MB",
+             "Convert."
+            ],
+            [
+             "Photos = 2 000 ÷ 5",
+             "Divide."
+            ],
+            [
+             "= 400",
+             "Result."
+            ]
+           ],
+           "a": "400 photographs"
           },
           {
-           "k": "ol",
-           "items": [
-            "2 GB = 2 × 1 000 = 2 000 MB &nbsp;<i>(Convert.)</i>",
-            "Photos = 2 000 ÷ 5 &nbsp;<i>(Divide.)</i>",
-            "= 400 &nbsp;<i>(Result.)</i>"
-           ]
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "A 16 GB flash disk is used to store 4 GB movies.",
+            "How many movies fit?"
+           ],
+           "steps": [
+            [
+             "Movies = 16 ÷ 4",
+             "Divide."
+            ],
+            [
+             "= 4",
+             "Result."
+            ]
+           ],
+           "a": "4 movies"
           },
           {
-           "k": "p",
-           "p": "<b>Answer:</b> 400 photographs"
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> A 16 GB flash disk is used to store 4 GB movies. How many movies fit?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Movies = 16 ÷ 4 &nbsp;<i>(Divide.)</i>",
-            "= 4 &nbsp;<i>(Result.)</i>"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> 4 movies"
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 3.</b> A 600 MB file is downloaded at 5 MB per second. How long does it take?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Time = size ÷ speed &nbsp;<i>(Formula.)</i>",
-            "= 600 ÷ 5 = 120 seconds &nbsp;<i>(Divide.)</i>",
-            "= 2 minutes &nbsp;<i>(Convert.)</i>"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> 2 minutes"
+           "k": "wk",
+           "n": 3,
+           "q": [
+            "A 600 MB file is downloaded at 5 MB per second.",
+            "How long does it take?"
+           ],
+           "steps": [
+            [
+             "Time = size ÷ speed",
+             "Formula."
+            ],
+            [
+             "= 600 ÷ 5 = 120 seconds",
+             "Divide."
+            ],
+            [
+             "= 2 minutes",
+             "Convert."
+            ]
+           ],
+           "a": "2 minutes"
           }
          ]
         }
@@ -1828,32 +1819,25 @@
        "title": "Processing and Storage Devices",
        "pics": [
         {
-         "img": "x_laptop",
-         "label": "Laptop",
-         "x": 30,
-         "y": 26,
-         "w": 260
-        },
-        {
-         "img": "x_printer",
-         "label": "Printer",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
          "img": "x_cpu",
          "label": "Computer unit",
-         "x": 30,
-         "y": 247,
-         "w": 260
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_box",
+         "label": "Ball above a box",
+         "x": 330,
+         "y": 20,
+         "w": 290
         },
         {
          "img": "x_chain",
          "label": "Link",
-         "x": 350,
+         "x": 175,
          "y": 240,
-         "w": 260
+         "w": 290
         }
        ],
        "steps": [
@@ -1874,54 +1858,63 @@
       },
       {
        "type": "npad",
-       "title": "Use computer hardware devices correctly: worked examples",
-       "pics": [
-        {
-         "img": "char:zuri:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_cpu",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "RAM holds data temporarily while the computer is on;",
+          "why": ""
+         },
+         {
+          "line": "a hard disk stores data permanently.",
+          "why": ""
+         }
+        ],
+        "answer": "RAM holds data temporarily while the computer is on; a hard disk stores data permanently."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. State the difference between RAM and a hard disk.</p>"
-        },
-        {
-         "t": "<p>(2 marks)</p>"
-        },
-        {
-         "t": "<p>Step 1. RAM holds data temporarily while the computer is on;.</p>"
-        },
-        {
-         "t": "<p>Step 2. a hard disk stores data permanently.</p>"
-        },
-        {
-         "t": "<p>So the answer is: RAM holds data temporarily while the computer is on; a hard disk stores data permanently.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. What are the processing and storage devices?</p>"
-        },
-        {
-         "t": "<p>Step 1. <b>CPU</b>: the brain; RAM: temporary memory; ROM: permanent start-up instructions.</p>"
-        },
-        {
-         "t": "<p>Step 2. Storage: hard disk, SSD, flash disk, memory card, CD/DVD.</p>"
-        },
-        {
-         "t": "<p>Step 3. Capacity: KB, MB, GB, TB.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Summary: <b>CPU</b>: the brain; RAM: temporary memory; ROM: permanent...; Storage: hard disk, SSD, flash disk, memory card, CD/DVD.; Capacity: KB, MB, GB, TB.</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>State the difference between RAM and a hard disk. (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_cpu",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "CPU: the brain; RAM: temporary memory; ROM: permanent start-up instructions.",
+          "why": ""
+         },
+         {
+          "line": "Storage: hard disk, SSD, flash disk, memory card, CD/DVD.",
+          "why": ""
+         },
+         {
+          "line": "Capacity: KB, MB, GB, TB.",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: CPU: the brain; RAM: temporary memory; ROM: permanent...; Storage: hard disk, SSD, flash disk, memory card, CD/DVD.; Capacity: KB, MB, GB, TB."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>What are the processing and storage devices?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -2079,75 +2072,6 @@
            ]
           },
           {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. State the difference between RAM and a hard disk. (2 marks)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 2.</b> Step 1. RAM holds data temporarily while the computer is on;."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "RAM holds data temporarily while the computer",
-            "is on;"
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 2 of 2.</b> Step 2. a hard disk stores data permanently."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: RAM holds data temporarily while the computer is on; a hard disk stores data permanently."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. What are the processing and storage devices?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Step 1. CPU: the brain; RAM: temporary memory; ROM: permanent start-up instructions."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "CPU: the brain; RAM: temporary memory; ROM:",
-            "permanent start-up instructions."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Step 2. Storage: hard disk, SSD, flash disk, memory card, CD/DVD."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Storage: hard disk, SSD, flash disk, memory",
-            "card, CD/DVD."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Step 3. Capacity: KB, MB, GB, TB."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: CPU: the brain; RAM: temporary memory; ROM: permanent...; Storage: hard disk, SSD, flash disk, memory card, CD/DVD.; Capacity: KB, MB, GB, TB."
-          },
-          {
            "k": "dia",
            "auto": 1,
            "cap": "Key points: CPU and memory",
@@ -2171,35 +2095,44 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> State the difference between RAM and a hard disk. (2 marks)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "State the difference between RAM and a hard disk. (2 marks)"
+           ],
+           "steps": [
+            [
+             "RAM holds data temporarily while the computer is on;",
+             ""
+            ],
+            [
+             "a hard disk stores data permanently.",
+             ""
+            ]
+           ],
+           "a": "RAM holds data temporarily while the computer is on; a hard disk stores data permanently."
           },
           {
-           "k": "ol",
-           "items": [
-            "RAM holds data temporarily while the computer is on;",
-            "a hard disk stores data permanently."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> RAM holds data temporarily while the computer is on; a hard disk stores data permanently."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> What are the processing and storage devices?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "CPU: the brain; RAM: temporary memory; ROM: permanent start-up instructions.",
-            "Storage: hard disk, SSD, flash disk, memory card, CD/DVD.",
-            "Capacity: KB, MB, GB, TB."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: CPU: the brain; RAM: temporary memory; ROM: permanent...; Storage: hard disk, SSD, flash disk, memory card, CD/DVD.; Capacity: KB, MB, GB, TB."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "What are the processing and storage devices?"
+           ],
+           "steps": [
+            [
+             "CPU: the brain; RAM: temporary memory; ROM: permanent start-up instructions.",
+             ""
+            ],
+            [
+             "Storage: hard disk, SSD, flash disk, memory card, CD/DVD.",
+             ""
+            ],
+            [
+             "Capacity: KB, MB, GB, TB.",
+             ""
+            ]
+           ],
+           "a": "Summary: CPU: the brain; RAM: temporary memory; ROM: permanent...; Storage: hard disk, SSD, flash disk, memory card, CD/DVD.; Capacity: KB, MB, GB, TB."
           }
          ]
         }
@@ -2971,32 +2904,25 @@
        "title": "Using Hardware Correctly and Its Importance",
        "pics": [
         {
-         "img": "x_cpu",
-         "label": "Computer unit",
-         "x": 30,
-         "y": 26,
-         "w": 260
-        },
-        {
-         "img": "x_shield",
-         "label": "Shield",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
          "img": "x_monitor",
          "label": "Monitor",
-         "x": 30,
-         "y": 247,
-         "w": 260
+         "x": 20,
+         "y": 20,
+         "w": 290
         },
         {
          "img": "x_school",
          "label": "School",
-         "x": 350,
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_chain",
+         "label": "Link",
+         "x": 175,
          "y": 240,
-         "w": 260
+         "w": 290
         }
        ],
        "steps": [
@@ -3014,54 +2940,63 @@
       },
       {
        "type": "npad",
-       "title": "Value the importance of computer hardware in daily life: worked examples",
-       "pics": [
-        {
-         "img": "char:zuri:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_monitor",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Keeping food and drink away and shutting down properly.",
+          "why": ""
+         }
+        ],
+        "answer": "Keeping food and drink away and shutting down properly."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. State two rules for taking care of a computer.</p>"
-        },
-        {
-         "t": "<p>(2 marks)</p>"
-        },
-        {
-         "t": "<p>Step 1. Keeping food and drink away and shutting down properly.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Keeping food and drink away and shutting down properly.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. How do we use and care for computer <b>hardware</b>?</p>"
-        },
-        {
-         "t": "<p>Step 1. Connect to the correct ports; shut down properly.</p>"
-        },
-        {
-         "t": "<p>Step 2. Eject flash disks safely; keep food and drink away.</p>"
-        },
-        {
-         "t": "<p>Step 3. Keep devices clean, cool and dry; use a surge protector.</p>"
-        },
-        {
-         "t": "<p>Step 4. <b>Hardware</b> is important for learning, work, communication and inclusion.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Summary: Connect to the correct ports; shut down properly.; Eject flash disks safely; keep food and drink away.; Keep devices clean, cool and dry; use a surge protector.; <b>Hardware</b> is important for learning...</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>State two rules for taking care of a computer. (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_monitor",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Connect to the correct ports; shut down properly.",
+          "why": ""
+         },
+         {
+          "line": "Eject flash disks safely; keep food and drink away.",
+          "why": ""
+         },
+         {
+          "line": "Keep devices clean, cool and dry; use a surge protector.",
+          "why": ""
+         },
+         {
+          "line": "Hardware is important for learning, work, communication and inclusion.",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: Connect to the correct ports; shut down properly.; Eject flash disks safely; keep food and drink away.; Keep devices clean, cool and dry; use a surge protector.; Hardware is important for learning..."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>How do we use and care for computer hardware?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -3185,107 +3120,6 @@
             "help people with disabilities",
             "run businesses and hospitals"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. State two rules for taking care of a computer. (2 marks)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. Keeping food and drink away and shutting down properly."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Keeping food and drink away and shutting down",
-            "properly."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: Keeping food and drink away and shutting down properly."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Keeping food and drink away and shutting down",
-            "properly."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. How do we use and care for computer hardware?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 4.</b> Step 1. Connect to the correct ports; shut down properly."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Connect to the correct ports; shut down",
-            "properly."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 4.</b> Step 2. Eject flash disks safely; keep food and drink away."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Eject flash disks safely; keep food and drink",
-            "away."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 4.</b> Step 3. Keep devices clean, cool and dry; use a surge protector."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Keep devices clean, cool and dry; use a surge",
-            "protector."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 4 of 4.</b> Step 4. Hardware is important for learning, work, communication and inclusion."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Hardware is important for learning, work,",
-            "communication and inclusion."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: Connect to the correct ports; shut down properly.; Eject flash disks safely; keep food and drink away.; Keep devices clean, cool and dry; use a surge protector.; Hardware is important for learning..."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "a surge protector.; Hardware is important for",
-            "learning..."
-           ]
           }
          ],
          "full": 1
@@ -3296,35 +3130,44 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> State two rules for taking care of a computer. (2 marks)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "State two rules for taking care of a computer. (2 marks)"
+           ],
+           "steps": [
+            [
+             "Keeping food and drink away and shutting down properly.",
+             ""
+            ]
+           ],
+           "a": "Keeping food and drink away and shutting down properly."
           },
           {
-           "k": "ol",
-           "items": [
-            "Keeping food and drink away and shutting down properly."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Keeping food and drink away and shutting down properly."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> How do we use and care for computer hardware?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Connect to the correct ports; shut down properly.",
-            "Eject flash disks safely; keep food and drink away.",
-            "Keep devices clean, cool and dry; use a surge protector.",
-            "Hardware is important for learning, work, communication and inclusion."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: Connect to the correct ports; shut down properly.; Eject flash disks safely; keep food and drink away.; Keep devices clean, cool and dry; use a surge protector.; Hardware is important for learning..."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "How do we use and care for computer hardware?"
+           ],
+           "steps": [
+            [
+             "Connect to the correct ports; shut down properly.",
+             ""
+            ],
+            [
+             "Eject flash disks safely; keep food and drink away.",
+             ""
+            ],
+            [
+             "Keep devices clean, cool and dry; use a surge protector.",
+             ""
+            ],
+            [
+             "Hardware is important for learning, work, communication and inclusion.",
+             ""
+            ]
+           ],
+           "a": "Summary: Connect to the correct ports; shut down properly.; Eject flash disks safely; keep food and drink away.; Keep devices clean, cool and dry; use a surge protector.; Hardware is important for learning..."
           }
          ]
         }

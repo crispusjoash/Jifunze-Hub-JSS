@@ -539,18 +539,26 @@
        "title": "Extensive Listening: Speeches",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_notebook",
+         "label": "Exercise book",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_bubble",
+         "label": "Conversation",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_mouth",
+         "label": "Speaking",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -571,55 +579,64 @@
         {
          "t": "<p>Search online for recorded speeches and discuss them.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Listen to speeches and identify the issue and the speaker's attitude: worked examples",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_notebook",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "A formal talk given to an audience.",
+          "why": ""
+         }
+        ],
+        "answer": "A formal talk given to an audience."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. What is a <b>speech</b>?</p>"
-        },
-        {
-         "t": "<p>(1 mark)</p>"
-        },
-        {
-         "t": "<p>Step 1. A formal talk given to an audience.</p>"
-        },
-        {
-         "t": "<p>So the answer is: A formal talk given to an audience.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. How can we listen to a <b>speech</b> critically?</p>"
-        },
-        {
-         "t": "<p>Step 1. Identify the issue and the speaker's position.</p>"
-        },
-        {
-         "t": "<p>Step 2. Note the arguments and evidence.</p>"
-        },
-        {
-         "t": "<p>Step 3. Judge whether it is logical and accurate.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Summary: Identify the issue and the speaker's position.; Note the arguments and evidence.; Judge whether it is logical and accurate.</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>What is a speech? (1 mark)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_notebook",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Identify the issue and the speaker's position.",
+          "why": ""
+         },
+         {
+          "line": "Note the arguments and evidence.",
+          "why": ""
+         },
+         {
+          "line": "Judge whether it is logical and accurate.",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: Identify the issue and the speaker's position.; Note the arguments and evidence.; Judge whether it is logical and accurate."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>How can we listen to a speech critically?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -721,54 +738,6 @@
             "tone and repetition",
             "summarise and give your view"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. What is a speech? (1 mark)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. A formal talk given to an audience."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: A formal talk given to an audience."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. How can we listen to a speech critically?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Step 1. Identify the issue and the speaker's position."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Step 2. Note the arguments and evidence."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Step 3. Judge whether it is logical and accurate."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: Identify the issue and the speaker's position.; Note the arguments and evidence.; Judge whether it is logical and accurate."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Summary: Identify the issue and the speaker's",
-            "whether it is logical and accurate."
-           ]
           }
          ],
          "full": 1
@@ -779,34 +748,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> What is a speech? (1 mark)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "What is a speech? (1 mark)"
+           ],
+           "steps": [
+            [
+             "A formal talk given to an audience.",
+             ""
+            ]
+           ],
+           "a": "A formal talk given to an audience."
           },
           {
-           "k": "ol",
-           "items": [
-            "A formal talk given to an audience."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> A formal talk given to an audience."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> How can we listen to a speech critically?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Identify the issue and the speaker's position.",
-            "Note the arguments and evidence.",
-            "Judge whether it is logical and accurate."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: Identify the issue and the speaker's position.; Note the arguments and evidence.; Judge whether it is logical and accurate."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "How can we listen to a speech critically?"
+           ],
+           "steps": [
+            [
+             "Identify the issue and the speaker's position.",
+             ""
+            ],
+            [
+             "Note the arguments and evidence.",
+             ""
+            ],
+            [
+             "Judge whether it is logical and accurate.",
+             ""
+            ]
+           ],
+           "a": "Summary: Identify the issue and the speaker's position.; Note the arguments and evidence.; Judge whether it is logical and accurate."
           }
          ]
         }
@@ -1391,11 +1366,25 @@
        "title": "Intensive Reading: Visualising",
        "pics": [
         {
-         "img": "x_dhow",
-         "label": "Dhow",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "img": "x_eye",
+         "label": "Observing",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_bible",
+         "label": "Bible",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_boat",
+         "label": "Boat on the waves",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
        ],
        "steps": [
@@ -1416,51 +1405,59 @@
       },
       {
        "type": "npad",
-       "title": "Visualise the setting, characters and events while reading: worked examples",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_eye",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "To form a picture in your mind.",
+          "why": ""
+         }
+        ],
+        "answer": "To form a picture in your mind."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. What does <b>visualise</b> mean?</p>"
-        },
-        {
-         "t": "<p>(1 mark)</p>"
-        },
-        {
-         "t": "<p>Step 1. To form a picture in your mind.</p>"
-        },
-        {
-         "t": "<p>So the answer is: To form a picture in your mind.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. How does visualising help us to read?</p>"
-        },
-        {
-         "t": "<p>Step 1. We form pictures from words.</p>"
-        },
-        {
-         "t": "<p>Step 2. It helps us understand the setting and events.</p>"
-        },
-        {
-         "t": "<p>Step 3. Look for sensory words.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Summary: We form pictures from words.; It helps us understand the setting and events.; Look for sensory words.</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>What does visualise mean? (1 mark)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_eye",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "We form pictures from words.",
+          "why": ""
+         },
+         {
+          "line": "It helps us understand the setting and events.",
+          "why": ""
+         },
+         {
+          "line": "Look for sensory words.",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: We form pictures from words.; It helps us understand the setting and events.; Look for sensory words."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>How does visualising help us to read?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -1583,54 +1580,6 @@
             "answer questions",
             "remember what you read"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. What does visualise mean? (1 mark)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. To form a picture in your mind."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: To form a picture in your mind."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. How does visualising help us to read?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Step 1. We form pictures from words."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Step 2. It helps us understand the setting and events."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Step 3. Look for sensory words."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: We form pictures from words.; It helps us understand the setting and events.; Look for sensory words."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "understand the setting and events.; Look for",
-            "sensory words."
-           ]
           }
          ],
          "full": 1
@@ -1641,34 +1590,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> What does visualise mean? (1 mark)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "What does visualise mean? (1 mark)"
+           ],
+           "steps": [
+            [
+             "To form a picture in your mind.",
+             ""
+            ]
+           ],
+           "a": "To form a picture in your mind."
           },
           {
-           "k": "ol",
-           "items": [
-            "To form a picture in your mind."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> To form a picture in your mind."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> How does visualising help us to read?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "We form pictures from words.",
-            "It helps us understand the setting and events.",
-            "Look for sensory words."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: We form pictures from words.; It helps us understand the setting and events.; Look for sensory words."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "How does visualising help us to read?"
+           ],
+           "steps": [
+            [
+             "We form pictures from words.",
+             ""
+            ],
+            [
+             "It helps us understand the setting and events.",
+             ""
+            ],
+            [
+             "Look for sensory words.",
+             ""
+            ]
+           ],
+           "a": "Summary: We form pictures from words.; It helps us understand the setting and events.; Look for sensory words."
           }
          ]
         }
@@ -2208,18 +2163,26 @@
        "title": "Sentences: Types and Roles",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_chain",
+         "label": "Link",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_pencil",
+         "label": "Pencil",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_qmark",
+         "label": "Question",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -2240,55 +2203,64 @@
         {
          "t": "<p>Writers mix types for variety.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Identify and use different types of sentences: worked examples",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_chain",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "The ship sailed, and we waved.",
+          "why": ""
+         }
+        ],
+        "answer": "The ship sailed, and we waved."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. Give a <b>compound sentence</b>.</p>"
-        },
-        {
-         "t": "<p>(2 marks)</p>"
-        },
-        {
-         "t": "<p>Step 1. The ship sailed, and we waved.</p>"
-        },
-        {
-         "t": "<p>So the answer is: The ship sailed, and we waved.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. What is the role of different sentence types?</p>"
-        },
-        {
-         "t": "<p>Step 1. Simple: The ship sailed.</p>"
-        },
-        {
-         "t": "<p>Step 2. Compound: The ship sailed, and we waved.</p>"
-        },
-        {
-         "t": "<p>Step 3. Complex: When the ship sailed, we waved.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Summary: Simple: The ship sailed.; Compound: The ship sailed, and we waved.; Complex: When the ship sailed, we waved.</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Give a compound sentence. (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_chain",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Simple: The ship sailed.",
+          "why": ""
+         },
+         {
+          "line": "Compound: The ship sailed, and we waved.",
+          "why": ""
+         },
+         {
+          "line": "Complex: When the ship sailed, we waved.",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: Simple: The ship sailed.; Compound: The ship sailed, and we waved.; Complex: When the ship sailed, we waved."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>What is the role of different sentence types?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -2427,46 +2399,6 @@
            "p": "<b>By purpose.</b> Sentences also differ in purpose. A statement tells; a question asks; a command orders; an exclamation shows strong feeling. Example: The sea is calm. Is the sea calm? Watch the sea. How calm the sea is! Writers mix types for variety."
           },
           {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. Give a compound sentence. (2 marks)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. The ship sailed, and we waved."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: The ship sailed, and we waved."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. What is the role of different sentence types?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Step 1. Simple: The ship sailed."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Step 2. Compound: The ship sailed, and we waved."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Step 3. Complex: When the ship sailed, we waved."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: Simple: The ship sailed.; Compound: The ship sailed, and we waved.; Complex: When the ship sailed, we waved."
-          },
-          {
            "k": "dia",
            "auto": 1,
            "cap": "Key points: By structure",
@@ -2505,34 +2437,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> Give a compound sentence. (2 marks)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Give a compound sentence. (2 marks)"
+           ],
+           "steps": [
+            [
+             "The ship sailed, and we waved.",
+             ""
+            ]
+           ],
+           "a": "The ship sailed, and we waved."
           },
           {
-           "k": "ol",
-           "items": [
-            "The ship sailed, and we waved."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> The ship sailed, and we waved."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> What is the role of different sentence types?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Simple: The ship sailed.",
-            "Compound: The ship sailed, and we waved.",
-            "Complex: When the ship sailed, we waved."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: Simple: The ship sailed.; Compound: The ship sailed, and we waved.; Complex: When the ship sailed, we waved."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "What is the role of different sentence types?"
+           ],
+           "steps": [
+            [
+             "Simple: The ship sailed.",
+             ""
+            ],
+            [
+             "Compound: The ship sailed, and we waved.",
+             ""
+            ],
+            [
+             "Complex: When the ship sailed, we waved.",
+             ""
+            ]
+           ],
+           "a": "Summary: Simple: The ship sailed.; Compound: The ship sailed, and we waved.; Complex: When the ship sailed, we waved."
           }
          ]
         }
@@ -3081,18 +3019,26 @@
        "title": "Play: Style and Humour",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_mask",
+         "label": "Mask",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_actors",
+         "label": "Theatre",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_curtains",
+         "label": "Stage",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -3107,55 +3053,64 @@
         {
          "t": "<p>Say what is funny and why. Perform a short comic scene with suitable voice, timing and gestures.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Recognise humour and style in a play: worked examples",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_mask",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Puns and exaggeration.",
+          "why": ""
+         }
+        ],
+        "answer": "Puns and exaggeration."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. Name two <b>humour</b> techniques.</p>"
-        },
-        {
-         "t": "<p>(2 marks)</p>"
-        },
-        {
-         "t": "<p>Step 1. Puns and exaggeration.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Puns and exaggeration.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. How does <b>humour</b> work in a play?</p>"
-        },
-        {
-         "t": "<p>Step 1. Through puns, exaggeration, irony and silly actions.</p>"
-        },
-        {
-         "t": "<p>Step 2. It entertains and can criticise.</p>"
-        },
-        {
-         "t": "<p>Step 3. Timing and gestures matter.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Summary: Through puns, exaggeration, irony and silly actions.; It entertains and can criticise.; Timing and gestures matter.</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Name two humour techniques. (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_mask",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Through puns, exaggeration, irony and silly actions.",
+          "why": ""
+         },
+         {
+          "line": "It entertains and can criticise.",
+          "why": ""
+         },
+         {
+          "line": "Timing and gestures matter.",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: Through puns, exaggeration, irony and silly actions.; It entertains and can criticise.; Timing and gestures matter."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>How does humour work in a play?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -3257,62 +3212,6 @@
             "what is funny and why",
             "perform with timing"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. Name two humour techniques. (2 marks)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. Puns and exaggeration."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: Puns and exaggeration."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. How does humour work in a play?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Step 1. Through puns, exaggeration, irony and silly actions."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Through puns, exaggeration, irony and silly",
-            "actions."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Step 2. It entertains and can criticise."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Step 3. Timing and gestures matter."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: Through puns, exaggeration, irony and silly actions.; It entertains and can criticise.; Timing and gestures matter."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Summary: Through puns, exaggeration, irony and",
-            "Timing and gestures matter."
-           ]
           }
          ],
          "full": 1
@@ -3323,34 +3222,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> Name two humour techniques. (2 marks)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Name two humour techniques. (2 marks)"
+           ],
+           "steps": [
+            [
+             "Puns and exaggeration.",
+             ""
+            ]
+           ],
+           "a": "Puns and exaggeration."
           },
           {
-           "k": "ol",
-           "items": [
-            "Puns and exaggeration."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Puns and exaggeration."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> How does humour work in a play?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Through puns, exaggeration, irony and silly actions.",
-            "It entertains and can criticise.",
-            "Timing and gestures matter."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: Through puns, exaggeration, irony and silly actions.; It entertains and can criticise.; Timing and gestures matter."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "How does humour work in a play?"
+           ],
+           "steps": [
+            [
+             "Through puns, exaggeration, irony and silly actions.",
+             ""
+            ],
+            [
+             "It entertains and can criticise.",
+             ""
+            ],
+            [
+             "Timing and gestures matter.",
+             ""
+            ]
+           ],
+           "a": "Summary: Through puns, exaggeration, irony and silly actions.; It entertains and can criticise.; Timing and gestures matter."
           }
          ]
         }
@@ -3934,18 +3839,26 @@
        "title": "Creative Writing: Idioms",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_bible",
+         "label": "Bible",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_boat",
+         "label": "Boat on the waves",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_books",
+         "label": "Books",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -3960,58 +3873,68 @@
         {
          "t": "<p>Do not overuse idioms; one or two per paragraph are enough.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Use idioms creatively in writing: worked examples",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_bible",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Confused.",
+          "why": ""
+         }
+        ],
+        "answer": "Confused."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. What does all at sea mean?</p>"
-        },
-        {
-         "t": "<p>(1 mark)</p>"
-        },
-        {
-         "t": "<p>Step 1. Confused.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Confused.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. How do idioms make writing creative?</p>"
-        },
-        {
-         "t": "<p>Step 1. break the ice: start a friendly conversation.</p>"
-        },
-        {
-         "t": "<p>Step 2. in the same boat: in the same situation.</p>"
-        },
-        {
-         "t": "<p>Step 3. rock the boat: cause trouble.</p>"
-        },
-        {
-         "t": "<p>Step 4. all at sea: confused.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Summary: break the ice: start a friendly conversation; in the same boat: in the same situation; rock the boat: cause trouble; all at sea: confused</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>What does all at sea mean? (1 mark)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_bible",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "break the ice: start a friendly conversation",
+          "why": ""
+         },
+         {
+          "line": "in the same boat: in the same situation",
+          "why": ""
+         },
+         {
+          "line": "rock the boat: cause trouble",
+          "why": ""
+         },
+         {
+          "line": "all at sea: confused",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: break the ice: start a friendly conversation; in the same boat: in the same situation; rock the boat: cause trouble; all at sea: confused"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>How do idioms make writing creative?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -4130,65 +4053,6 @@
             "use in a sentence or story",
             "one or two per paragraph"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. What does all at sea mean? (1 mark)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. Confused."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: Confused."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. How do idioms make writing creative?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 4.</b> Step 1. break the ice: start a friendly conversation."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 4.</b> Step 2. in the same boat: in the same situation."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 4.</b> Step 3. rock the boat: cause trouble."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 4 of 4.</b> Step 4. all at sea: confused."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: break the ice: start a friendly conversation; in the same boat: in the same situation; rock the boat: cause trouble; all at sea: confused"
-          },
-          {
-           "k": "dia",
-           "auto": 1,
-           "cap": "Key points: Example 2: answer",
-           "d": {
-            "type": "hub",
-            "centre": "Example 2: answer",
-            "items": [
-             "Summary: break the ice: start a friendly",
-             "conversation; in the same boat: in the same",
-             "sea: confused"
-            ]
-           }
           }
          ],
          "full": 1
@@ -4199,35 +4063,44 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> What does all at sea mean? (1 mark)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "What does all at sea mean? (1 mark)"
+           ],
+           "steps": [
+            [
+             "Confused.",
+             ""
+            ]
+           ],
+           "a": "Confused."
           },
           {
-           "k": "ol",
-           "items": [
-            "Confused."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Confused."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> How do idioms make writing creative?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "break the ice: start a friendly conversation",
-            "in the same boat: in the same situation",
-            "rock the boat: cause trouble",
-            "all at sea: confused"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: break the ice: start a friendly conversation; in the same boat: in the same situation; rock the boat: cause trouble; all at sea: confused"
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "How do idioms make writing creative?"
+           ],
+           "steps": [
+            [
+             "break the ice: start a friendly conversation",
+             ""
+            ],
+            [
+             "in the same boat: in the same situation",
+             ""
+            ],
+            [
+             "rock the boat: cause trouble",
+             ""
+            ],
+            [
+             "all at sea: confused",
+             ""
+            ]
+           ],
+           "a": "Summary: break the ice: start a friendly conversation; in the same boat: in the same situation; rock the boat: cause trouble; all at sea: confused"
           }
          ]
         }

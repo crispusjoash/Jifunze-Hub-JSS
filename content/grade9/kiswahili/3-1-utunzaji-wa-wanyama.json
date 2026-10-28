@@ -250,11 +250,11 @@
        "title": "Kueleza maana na matumizi ya tashbihi, sitiari na methali: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Toa mfano mmoja wa tashbihi. (alama 1)",
+         "say": "Mfano \u0001. Toa mfano mmoja wa tashbihi. (alama 1)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -285,11 +285,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Ana kasi kama duma.",
+         "say": "Hatua ya \u0001. Ana kasi kama duma.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -324,7 +324,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -363,11 +363,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Tunatumia semi katika mazungumzo kwa nini?",
+         "say": "Mfano \u0001. Tunatumia semi katika mazungumzo kwa nini?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -398,11 +398,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Tashbihi: Hulinganisha vitu viwili kwa kutumia kama, mithili ya.",
+         "say": "Hatua ya \u0001. Tashbihi: Hulinganisha vitu viwili kwa kutumia kama, mithili ya.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -441,11 +441,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Sitiari: Husema kitu ni kingine moja kwa moja.",
+         "say": "Hatua ya \u0001. Sitiari: Husema kitu ni kingine moja kwa moja.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -476,11 +476,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Methali: Msemo mfupi wenye hekima na funzo.",
+         "say": "Hatua ya \u0001. Methali: Msemo mfupi wenye hekima na funzo.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -515,7 +515,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -617,51 +617,59 @@
       },
       {
        "type": "npad",
-       "title": "Kueleza maana na matumizi ya tashbihi, sitiari na methali: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_goat",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Ana kasi kama duma.",
+          "why": ""
+         }
+        ],
+        "answer": "Ana kasi kama duma."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Toa mfano mmoja wa <b>tashbihi</b>.</p>"
-        },
-        {
-         "t": "<p>(alama 1)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Ana kasi kama duma.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Ana kasi kama duma.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Tunatumia <b>semi</b> katika mazungumzo kwa nini?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. <b>Tashbihi</b>: Hulinganisha vitu viwili kwa kutumia kama, mithili ya.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. <b>Sitiari</b>: Husema kitu ni kingine moja kwa moja.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. <b>Methali</b>: Msemo mfupi wenye hekima na funzo.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: <b>Tashbihi</b>: Hulinganisha vitu viwili kwa kutumia kama...; <b>Sitiari</b>: Husema kitu ni kingine moja kwa moja; <b>Methali</b>: Msemo mfupi wenye hekima na funzo</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Toa mfano mmoja wa tashbihi. (alama 1)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_goat",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Tashbihi: Hulinganisha vitu viwili kwa kutumia kama, mithili ya",
+          "why": ""
+         },
+         {
+          "line": "Sitiari: Husema kitu ni kingine moja kwa moja",
+          "why": ""
+         },
+         {
+          "line": "Methali: Msemo mfupi wenye hekima na funzo",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Tashbihi: Hulinganisha vitu viwili kwa kutumia kama...; Sitiari: Husema kitu ni kingine moja kwa moja; Methali: Msemo mfupi wenye hekima na funzo"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Tunatumia semi katika mazungumzo kwa nini?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -795,54 +803,6 @@
            ]
           },
           {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Toa mfano mmoja wa tashbihi. (alama 1)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Ana kasi kama duma."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Ana kasi kama duma."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Tunatumia semi katika mazungumzo kwa nini?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Hatua ya 1. Tashbihi: Hulinganisha vitu viwili kwa kutumia kama, mithili ya."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Tashbihi: Hulinganisha vitu viwili kwa kutumia",
-            "kama, mithili ya"
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Hatua ya 2. Sitiari: Husema kitu ni kingine moja kwa moja."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Hatua ya 3. Methali: Msemo mfupi wenye hekima na funzo."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Tashbihi: Hulinganisha vitu viwili kwa kutumia kama...; Sitiari: Husema kitu ni kingine moja kwa moja; Methali: Msemo mfupi wenye hekima na funzo"
-          },
-          {
            "k": "dia",
            "auto": 1,
            "cap": "Mambo muhimu: Tashbihi na sitiari",
@@ -866,34 +826,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Toa mfano mmoja wa tashbihi. (alama 1)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Toa mfano mmoja wa tashbihi. (alama 1)"
+           ],
+           "steps": [
+            [
+             "Ana kasi kama duma.",
+             ""
+            ]
+           ],
+           "a": "Ana kasi kama duma."
           },
           {
-           "k": "ol",
-           "items": [
-            "Ana kasi kama duma."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Ana kasi kama duma."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Tunatumia semi katika mazungumzo kwa nini?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Tashbihi: Hulinganisha vitu viwili kwa kutumia kama, mithili ya",
-            "Sitiari: Husema kitu ni kingine moja kwa moja",
-            "Methali: Msemo mfupi wenye hekima na funzo"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Tashbihi: Hulinganisha vitu viwili kwa kutumia kama...; Sitiari: Husema kitu ni kingine moja kwa moja; Methali: Msemo mfupi wenye hekima na funzo"
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Tunatumia semi katika mazungumzo kwa nini?"
+           ],
+           "steps": [
+            [
+             "Tashbihi: Hulinganisha vitu viwili kwa kutumia kama, mithili ya",
+             ""
+            ],
+            [
+             "Sitiari: Husema kitu ni kingine moja kwa moja",
+             ""
+            ],
+            [
+             "Methali: Msemo mfupi wenye hekima na funzo",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Tashbihi: Hulinganisha vitu viwili kwa kutumia kama...; Sitiari: Husema kitu ni kingine moja kwa moja; Methali: Msemo mfupi wenye hekima na funzo"
           }
          ]
         }
@@ -1106,11 +1072,11 @@
        "title": "Kusoma shairi kwa kina na kueleza ujumbe, mtindo na maudhui: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Mizani ni nini katika shairi? (alama 1)",
+         "say": "Mfano \u0001. Mizani ni nini katika shairi? (alama 1)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1141,11 +1107,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Idadi ya silabi katika mstari.",
+         "say": "Hatua ya \u0001. Idadi ya silabi katika mstari.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1180,7 +1146,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1219,11 +1185,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Je, shairi huwasilisha ujumbe vipi?",
+         "say": "Mfano \u0001. Je, shairi huwasilisha ujumbe vipi?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1254,11 +1220,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Kupitia ubeti, mistari, mizani na vina.",
+         "say": "Hatua ya \u0001. Kupitia ubeti, mistari, mizani na vina.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1289,11 +1255,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Kupitia semi na taswira.",
+         "say": "Hatua ya \u0001. Kupitia semi na taswira.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1324,11 +1290,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Mada ya shairi la wanyama: huruma na utunzaji.",
+         "say": "Hatua ya \u0001. Mada ya shairi la wanyama: huruma na utunzaji.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1363,7 +1329,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1432,18 +1398,26 @@
        "title": "Kusoma kwa Kina: Ushairi",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_magnifier",
+         "label": "Kioo cha kukuzia",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_scroll",
+         "label": "Shairi",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_abc",
+         "label": "Herufi",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -1455,55 +1429,64 @@
         {
          "t": "<p>Baada ya kusoma, eleza mada ya shairi, ujumbe wake, toni na hisia za mwandishi, na <b>semi</b> zilizotumika. Shairi kuhusu utunzaji wa wanyama hufundisha huruma, kuwalisha, kuwapa makazi na kuwatibu wanyama wetu.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Kusoma shairi kwa kina na kueleza ujumbe, mtindo na maudhui: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_magnifier",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Idadi ya silabi katika mstari.",
+          "why": ""
+         }
+        ],
+        "answer": "Idadi ya silabi katika mstari."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Mizani ni nini katika shairi?</p>"
-        },
-        {
-         "t": "<p>(alama 1)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Idadi ya silabi katika mstari.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Idadi ya silabi katika mstari.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Je, shairi huwasilisha ujumbe vipi?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Kupitia <b>ubeti</b>, mistari, mizani na vina.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Kupitia <b>semi</b> na taswira.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Mada ya shairi la wanyama: huruma na utunzaji.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Kupitia <b>ubeti</b>, mistari, mizani na vina.; Kupitia <b>semi</b> na taswira.; Mada ya shairi la wanyama: huruma na utunzaji.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Mizani ni nini katika shairi? (alama 1)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_magnifier",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Kupitia ubeti, mistari, mizani na vina.",
+          "why": ""
+         },
+         {
+          "line": "Kupitia semi na taswira.",
+          "why": ""
+         },
+         {
+          "line": "Mada ya shairi la wanyama: huruma na utunzaji.",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Kupitia ubeti, mistari, mizani na vina.; Kupitia semi na taswira.; Mada ya shairi la wanyama: huruma na utunzaji."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Je, shairi huwasilisha ujumbe vipi?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -1597,54 +1580,6 @@
            ]
           },
           {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Mizani ni nini katika shairi? (alama 1)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Idadi ya silabi katika mstari."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Idadi ya silabi katika mstari."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Je, shairi huwasilisha ujumbe vipi?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Hatua ya 1. Kupitia ubeti, mistari, mizani na vina."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Hatua ya 2. Kupitia semi na taswira."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Hatua ya 3. Mada ya shairi la wanyama: huruma na utunzaji."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Kupitia ubeti, mistari, mizani na vina.; Kupitia semi na taswira.; Mada ya shairi la wanyama: huruma na utunzaji."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Muhtasari: Kupitia ubeti, mistari, mizani na",
-            "wanyama: huruma na utunzaji."
-           ]
-          },
-          {
            "k": "dia",
            "auto": 1,
            "cap": "Mambo muhimu: Muundo wa shairi",
@@ -1668,34 +1603,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Mizani ni nini katika shairi? (alama 1)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Mizani ni nini katika shairi? (alama 1)"
+           ],
+           "steps": [
+            [
+             "Idadi ya silabi katika mstari.",
+             ""
+            ]
+           ],
+           "a": "Idadi ya silabi katika mstari."
           },
           {
-           "k": "ol",
-           "items": [
-            "Idadi ya silabi katika mstari."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Idadi ya silabi katika mstari."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Je, shairi huwasilisha ujumbe vipi?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Kupitia ubeti, mistari, mizani na vina.",
-            "Kupitia semi na taswira.",
-            "Mada ya shairi la wanyama: huruma na utunzaji."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Kupitia ubeti, mistari, mizani na vina.; Kupitia semi na taswira.; Mada ya shairi la wanyama: huruma na utunzaji."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Je, shairi huwasilisha ujumbe vipi?"
+           ],
+           "steps": [
+            [
+             "Kupitia ubeti, mistari, mizani na vina.",
+             ""
+            ],
+            [
+             "Kupitia semi na taswira.",
+             ""
+            ],
+            [
+             "Mada ya shairi la wanyama: huruma na utunzaji.",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Kupitia ubeti, mistari, mizani na vina.; Kupitia semi na taswira.; Mada ya shairi la wanyama: huruma na utunzaji."
           }
          ]
         }
@@ -1908,11 +1849,11 @@
        "title": "Kuandika insha ya masimulizi kwa kuzingatia sehemu zake: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Taja sehemu tatu za insha ya masimulizi. (alama 3)",
+         "say": "Mfano \u0001. Taja sehemu tatu za insha ya masimulizi. (alama 3)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1943,11 +1884,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Utangulizi, kiini na hitimisho.",
+         "say": "Hatua ya \u0001. Utangulizi, kiini na hitimisho.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1982,7 +1923,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2021,11 +1962,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Unazingatia nini unapoandika insha ya masimulizi?",
+         "say": "Mfano \u0001. Unazingatia nini unapoandika insha ya masimulizi?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2056,11 +1997,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Kichwa kinachovutia.",
+         "say": "Hatua ya \u0001. Kichwa kinachovutia.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2091,11 +2032,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Utangulizi, kiini na hitimisho.",
+         "say": "Hatua ya \u0001. Utangulizi, kiini na hitimisho.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2126,11 +2067,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Matukio kwa mfuatano, wakati uliopita.",
+         "say": "Hatua ya \u0001. Matukio kwa mfuatano, wakati uliopita.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2161,11 +2102,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 4. Semi, methali na funzo.",
+         "say": "Hatua ya \u0001. Semi, methali na funzo.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 4 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2200,7 +2141,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2269,18 +2210,26 @@
        "title": "Insha za Kubuni: Masimulizi",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_pencil",
+         "label": "Penseli",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_abc",
+         "label": "Herufi",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_calendar",
+         "label": "Kalenda",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -2292,58 +2241,68 @@
         {
          "t": "<p>Tumia wakati uliopita, sentensi zenye mtiririko, maneno ya mfuatano kama kwanza, kisha, baadaye na mwishowe, pamoja na <b>semi</b> na <b>methali</b>. Mwanzo ukivutia na mwisho ukiwa na funzo, insha huwa nzuri.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Kuandika insha ya masimulizi kwa kuzingatia sehemu zake: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_pencil",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Utangulizi, kiini na hitimisho.",
+          "why": ""
+         }
+        ],
+        "answer": "Utangulizi, kiini na hitimisho."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Taja sehemu tatu za insha ya <b>masimulizi</b>.</p>"
-        },
-        {
-         "t": "<p>(alama 3)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Utangulizi, kiini na hitimisho.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Utangulizi, kiini na hitimisho.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Unazingatia nini unapoandika insha ya <b>masimulizi</b>?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Kichwa kinachovutia.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Utangulizi, kiini na hitimisho.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Matukio kwa mfuatano, wakati uliopita.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 4. <b>Semi</b>, <b>methali</b> na funzo.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Kichwa kinachovutia.; Utangulizi, kiini na hitimisho.; Matukio kwa mfuatano, wakati uliopita.; <b>Semi</b>, <b>methali</b> na funzo.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Taja sehemu tatu za insha ya masimulizi. (alama 3)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_pencil",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Kichwa kinachovutia.",
+          "why": ""
+         },
+         {
+          "line": "Utangulizi, kiini na hitimisho.",
+          "why": ""
+         },
+         {
+          "line": "Matukio kwa mfuatano, wakati uliopita.",
+          "why": ""
+         },
+         {
+          "line": "Semi, methali na funzo.",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Kichwa kinachovutia.; Utangulizi, kiini na hitimisho.; Matukio kwa mfuatano, wakati uliopita.; Semi, methali na funzo."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Unazingatia nini unapoandika insha ya masimulizi?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -2426,59 +2385,6 @@
            ]
           },
           {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Taja sehemu tatu za insha ya masimulizi. (alama 3)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Utangulizi, kiini na hitimisho."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Utangulizi, kiini na hitimisho."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Unazingatia nini unapoandika insha ya masimulizi?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 4.</b> Hatua ya 1. Kichwa kinachovutia."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 4.</b> Hatua ya 2. Utangulizi, kiini na hitimisho."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 4.</b> Hatua ya 3. Matukio kwa mfuatano, wakati uliopita."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 4 of 4.</b> Hatua ya 4. Semi, methali na funzo."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Kichwa kinachovutia.; Utangulizi, kiini na hitimisho.; Matukio kwa mfuatano, wakati uliopita.; Semi, methali na funzo."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "na hitimisho.; Matukio kwa mfuatano, wakati",
-            "uliopita.; Semi, methali na funzo."
-           ]
-          },
-          {
            "k": "dia",
            "auto": 1,
            "cap": "Mambo muhimu: Sehemu za masimulizi",
@@ -2502,35 +2408,44 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Taja sehemu tatu za insha ya masimulizi. (alama 3)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Taja sehemu tatu za insha ya masimulizi. (alama 3)"
+           ],
+           "steps": [
+            [
+             "Utangulizi, kiini na hitimisho.",
+             ""
+            ]
+           ],
+           "a": "Utangulizi, kiini na hitimisho."
           },
           {
-           "k": "ol",
-           "items": [
-            "Utangulizi, kiini na hitimisho."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Utangulizi, kiini na hitimisho."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Unazingatia nini unapoandika insha ya masimulizi?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Kichwa kinachovutia.",
-            "Utangulizi, kiini na hitimisho.",
-            "Matukio kwa mfuatano, wakati uliopita.",
-            "Semi, methali na funzo."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Kichwa kinachovutia.; Utangulizi, kiini na hitimisho.; Matukio kwa mfuatano, wakati uliopita.; Semi, methali na funzo."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Unazingatia nini unapoandika insha ya masimulizi?"
+           ],
+           "steps": [
+            [
+             "Kichwa kinachovutia.",
+             ""
+            ],
+            [
+             "Utangulizi, kiini na hitimisho.",
+             ""
+            ],
+            [
+             "Matukio kwa mfuatano, wakati uliopita.",
+             ""
+            ],
+            [
+             "Semi, methali na funzo.",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Kichwa kinachovutia.; Utangulizi, kiini na hitimisho.; Matukio kwa mfuatano, wakati uliopita.; Semi, methali na funzo."
           }
          ]
         }
@@ -2743,11 +2658,11 @@
        "title": "Kutumia vihusishi vilinganishi na kihusishi na ipasavyo: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Andika sentensi moja yenye kihusishi kuliko. (alama 2)",
+         "say": "Mfano \u0001. Andika sentensi moja yenye kihusishi kuliko. (alama 2)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2786,11 +2701,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Farasi ni mkubwa kuliko punda.",
+         "say": "Hatua ya \u0001. Farasi ni mkubwa kuliko punda.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2825,7 +2740,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2864,11 +2779,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Vihusishi vya ulinganisho hutumiwaje?",
+         "say": "Mfano \u0001. Vihusishi vya ulinganisho hutumiwaje?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2899,11 +2814,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Kuliko: Ng'ombe ana nguvu kuliko mbuzi.",
+         "say": "Hatua ya \u0001. Kuliko: Ng'ombe ana nguvu kuliko mbuzi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2934,11 +2849,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Kama: Mwerevu kama mbweha.",
+         "say": "Hatua ya \u0001. Kama: Mwerevu kama mbweha.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2969,11 +2884,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Mithili ya: Anakimbia mithili ya upepo.",
+         "say": "Hatua ya \u0001. Mithili ya: Anakimbia mithili ya upepo.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3004,11 +2919,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 4. Na: Nilitembea na mbwa wangu.",
+         "say": "Hatua ya \u0001. Na: Nilitembea na mbwa wangu.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 4 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3043,7 +2958,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3112,18 +3027,26 @@
        "title": "Vihusishi Vilinganishi na Kihusishi na",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_chain",
+         "label": "Kiunganishi",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_checklist",
+         "label": "Orodha",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_cow",
+         "label": "Ng'ombe",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -3141,58 +3064,68 @@
         {
          "t": "<p>Hutofautiana na kihusishi kwa, kinachoonyesha kifaa.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Kutumia vihusishi vilinganishi na kihusishi na ipasavyo: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_chain",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Farasi ni mkubwa kuliko punda.",
+          "why": ""
+         }
+        ],
+        "answer": "Farasi ni mkubwa kuliko punda."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Andika sentensi moja yenye kihusishi kuliko.</p>"
-        },
-        {
-         "t": "<p>(alama 2)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Farasi ni mkubwa kuliko punda.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Farasi ni mkubwa kuliko punda.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Vihusishi vya ulinganisho hutumiwaje?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Kuliko: Ng'ombe ana nguvu kuliko mbuzi.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Kama: Mwerevu kama mbweha.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Mithili ya: Anakimbia mithili ya upepo.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 4. Na: Nilitembea na mbwa wangu.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Kuliko: Ng'ombe ana nguvu kuliko mbuzi; Kama: Mwerevu kama mbweha; Mithili ya: Anakimbia mithili ya upepo; Na: Nilitembea na mbwa wangu</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Andika sentensi moja yenye kihusishi kuliko. (alama 2)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_chain",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Kuliko: Ng'ombe ana nguvu kuliko mbuzi",
+          "why": ""
+         },
+         {
+          "line": "Kama: Mwerevu kama mbweha",
+          "why": ""
+         },
+         {
+          "line": "Mithili ya: Anakimbia mithili ya upepo",
+          "why": ""
+         },
+         {
+          "line": "Na: Nilitembea na mbwa wangu",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Kuliko: Ng'ombe ana nguvu kuliko mbuzi; Kama: Mwerevu kama mbweha; Mithili ya: Anakimbia mithili ya upepo; Na: Nilitembea na mbwa wangu"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Vihusishi vya ulinganisho hutumiwaje?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -3325,51 +3258,6 @@
            "p": "<b>Kihusishi na.</b> Kihusishi na hutumika kwa njia tatu. Kuonyesha pamoja: nilitembea na mbwa wangu. Kuonyesha mtendaji: ng'ombe aliumwa na nzi. Kuunganisha vitu viwili: mbuzi na kondoo. Hutofautiana na kihusishi kwa, kinachoonyesha kifaa."
           },
           {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Andika sentensi moja yenye kihusishi kuliko. (alama 2)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Farasi ni mkubwa kuliko punda."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Farasi ni mkubwa kuliko punda."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Vihusishi vya ulinganisho hutumiwaje?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 4.</b> Hatua ya 1. Kuliko: Ng'ombe ana nguvu kuliko mbuzi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 4.</b> Hatua ya 2. Kama: Mwerevu kama mbweha."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 4.</b> Hatua ya 3. Mithili ya: Anakimbia mithili ya upepo."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 4 of 4.</b> Hatua ya 4. Na: Nilitembea na mbwa wangu."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Kuliko: Ng'ombe ana nguvu kuliko mbuzi; Kama: Mwerevu kama mbweha; Mithili ya: Anakimbia mithili ya upepo; Na: Nilitembea na mbwa wangu"
-          },
-          {
            "k": "dia",
            "auto": 1,
            "cap": "Mambo muhimu: Vilinganishi",
@@ -3408,35 +3296,44 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Andika sentensi moja yenye kihusishi kuliko. (alama 2)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Andika sentensi moja yenye kihusishi kuliko. (alama 2)"
+           ],
+           "steps": [
+            [
+             "Farasi ni mkubwa kuliko punda.",
+             ""
+            ]
+           ],
+           "a": "Farasi ni mkubwa kuliko punda."
           },
           {
-           "k": "ol",
-           "items": [
-            "Farasi ni mkubwa kuliko punda."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Farasi ni mkubwa kuliko punda."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Vihusishi vya ulinganisho hutumiwaje?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Kuliko: Ng'ombe ana nguvu kuliko mbuzi",
-            "Kama: Mwerevu kama mbweha",
-            "Mithili ya: Anakimbia mithili ya upepo",
-            "Na: Nilitembea na mbwa wangu"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Kuliko: Ng'ombe ana nguvu kuliko mbuzi; Kama: Mwerevu kama mbweha; Mithili ya: Anakimbia mithili ya upepo; Na: Nilitembea na mbwa wangu"
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Vihusishi vya ulinganisho hutumiwaje?"
+           ],
+           "steps": [
+            [
+             "Kuliko: Ng'ombe ana nguvu kuliko mbuzi",
+             ""
+            ],
+            [
+             "Kama: Mwerevu kama mbweha",
+             ""
+            ],
+            [
+             "Mithili ya: Anakimbia mithili ya upepo",
+             ""
+            ],
+            [
+             "Na: Nilitembea na mbwa wangu",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Kuliko: Ng'ombe ana nguvu kuliko mbuzi; Kama: Mwerevu kama mbweha; Mithili ya: Anakimbia mithili ya upepo; Na: Nilitembea na mbwa wangu"
           }
          ]
         }

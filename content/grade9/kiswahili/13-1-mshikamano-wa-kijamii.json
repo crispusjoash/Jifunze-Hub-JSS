@@ -250,11 +250,11 @@
        "title": "Kutoa na kupokea mawaidha kwa kuzingatia adabu: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Taja jambo moja la kuzingatia unapotoa mawaidha. (alama 1)",
+         "say": "Mfano \u0001. Taja jambo moja la kuzingatia unapotoa mawaidha. (alama 1)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -293,11 +293,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Kuzungumza kwa heshima.",
+         "say": "Hatua ya \u0001. Kuzungumza kwa heshima.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -332,7 +332,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -371,11 +371,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Mawaidha yana umuhimu gani katika jamii?",
+         "say": "Mfano \u0001. Mawaidha yana umuhimu gani katika jamii?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -406,11 +406,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Hushauri na kufundisha tabia njema.",
+         "say": "Hatua ya \u0001. Hushauri na kufundisha tabia njema.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -441,11 +441,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Hujenga mshikamano na amani.",
+         "say": "Hatua ya \u0001. Hujenga mshikamano na amani.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -476,11 +476,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Hutumia methali na mifano.",
+         "say": "Hatua ya \u0001. Hutumia methali na mifano.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -511,11 +511,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 4. Hutolewa kwa heshima na utulivu.",
+         "say": "Hatua ya \u0001. Hutolewa kwa heshima na utulivu.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 4 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -550,7 +550,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -641,54 +641,63 @@
       },
       {
        "type": "npad",
-       "title": "Kutoa na kupokea mawaidha kwa kuzingatia adabu: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_handshake",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Kuzungumza kwa heshima.",
+          "why": ""
+         }
+        ],
+        "answer": "Kuzungumza kwa heshima."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Taja jambo moja la kuzingatia unapotoa <b>mawaidha</b>.</p>"
-        },
-        {
-         "t": "<p>(alama 1)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Kuzungumza kwa heshima.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Kuzungumza kwa heshima.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. <b>Mawaidha</b> yana umuhimu gani katika jamii?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Hushauri na kufundisha tabia njema.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Hujenga <b>mshikamano</b> na amani.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Hutumia methali na mifano.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 4. Hutolewa kwa heshima na utulivu.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Hushauri na kufundisha tabia njema.; Hujenga <b>mshikamano</b> na amani.; Hutumia methali na mifano.; Hutolewa kwa heshima na utulivu.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Taja jambo moja la kuzingatia unapotoa mawaidha. (alama 1)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_handshake",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Hushauri na kufundisha tabia njema.",
+          "why": ""
+         },
+         {
+          "line": "Hujenga mshikamano na amani.",
+          "why": ""
+         },
+         {
+          "line": "Hutumia methali na mifano.",
+          "why": ""
+         },
+         {
+          "line": "Hutolewa kwa heshima na utulivu.",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Hushauri na kufundisha tabia njema.; Hujenga mshikamano na amani.; Hutumia methali na mifano.; Hutolewa kwa heshima na utulivu."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Mawaidha yana umuhimu gani katika jamii?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -791,51 +800,6 @@
             "sikiliza kwa makini",
             "uliza kwa adabu"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Taja jambo moja la kuzingatia unapotoa mawaidha. (alama 1)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Kuzungumza kwa heshima."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Kuzungumza kwa heshima."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Mawaidha yana umuhimu gani katika jamii?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 4.</b> Hatua ya 1. Hushauri na kufundisha tabia njema."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 4.</b> Hatua ya 2. Hujenga mshikamano na amani."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 4.</b> Hatua ya 3. Hutumia methali na mifano."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 4 of 4.</b> Hatua ya 4. Hutolewa kwa heshima na utulivu."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Hushauri na kufundisha tabia njema.; Hujenga mshikamano na amani.; Hutumia methali na mifano.; Hutolewa kwa heshima na utulivu."
           }
          ],
          "full": 1
@@ -846,35 +810,44 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Taja jambo moja la kuzingatia unapotoa mawaidha. (alama 1)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Taja jambo moja la kuzingatia unapotoa mawaidha. (alama 1)"
+           ],
+           "steps": [
+            [
+             "Kuzungumza kwa heshima.",
+             ""
+            ]
+           ],
+           "a": "Kuzungumza kwa heshima."
           },
           {
-           "k": "ol",
-           "items": [
-            "Kuzungumza kwa heshima."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Kuzungumza kwa heshima."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Mawaidha yana umuhimu gani katika jamii?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Hushauri na kufundisha tabia njema.",
-            "Hujenga mshikamano na amani.",
-            "Hutumia methali na mifano.",
-            "Hutolewa kwa heshima na utulivu."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Hushauri na kufundisha tabia njema.; Hujenga mshikamano na amani.; Hutumia methali na mifano.; Hutolewa kwa heshima na utulivu."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Mawaidha yana umuhimu gani katika jamii?"
+           ],
+           "steps": [
+            [
+             "Hushauri na kufundisha tabia njema.",
+             ""
+            ],
+            [
+             "Hujenga mshikamano na amani.",
+             ""
+            ],
+            [
+             "Hutumia methali na mifano.",
+             ""
+            ],
+            [
+             "Hutolewa kwa heshima na utulivu.",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Hushauri na kufundisha tabia njema.; Hujenga mshikamano na amani.; Hutumia methali na mifano.; Hutolewa kwa heshima na utulivu."
           }
          ]
         }
@@ -1087,11 +1060,11 @@
        "title": "Kusoma shairi kuhusu mshikamano wa kijamii kwa kina: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Tashihisi ni nini? (alama 2)",
+         "say": "Mfano \u0001. Tashihisi ni nini? (alama 2)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1122,11 +1095,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Kupa kitu kisicho na uhai sifa za binadamu.",
+         "say": "Hatua ya \u0001. Kupa kitu kisicho na uhai sifa za binadamu.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1161,7 +1134,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1200,11 +1173,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Matumizi ya lugha katika shairi yana nafasi gani?",
+         "say": "Mfano \u0001. Matumizi ya lugha katika shairi yana nafasi gani?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1235,11 +1208,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Hupamba shairi kwa tamathali za semi.",
+         "say": "Hatua ya \u0001. Hupamba shairi kwa tamathali za semi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1270,11 +1243,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Huonyesha hisia za mshairi.",
+         "say": "Hatua ya \u0001. Huonyesha hisia za mshairi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1305,11 +1278,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Hufikisha ujumbe kwa urahisi.",
+         "say": "Hatua ya \u0001. Hufikisha ujumbe kwa urahisi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1340,11 +1313,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 4. Huvutia msomaji.",
+         "say": "Hatua ya \u0001. Huvutia msomaji.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 4 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1379,7 +1352,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1448,18 +1421,26 @@
        "title": "Kusoma kwa Kina: Ushairi",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_magnifier",
+         "label": "Kioo cha kukuzia",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_scroll",
+         "label": "Shairi",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_brain",
+         "label": "Ubongo",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -1474,58 +1455,68 @@
         {
          "t": "<p>Tunga ubeti mmoja wa <b>mshikamano</b>.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Kusoma shairi kuhusu mshikamano wa kijamii kwa kina: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_magnifier",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Kupa kitu kisicho na uhai sifa za binadamu.",
+          "why": ""
+         }
+        ],
+        "answer": "Kupa kitu kisicho na uhai sifa za binadamu."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Tashihisi ni nini?</p>"
-        },
-        {
-         "t": "<p>(alama 2)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Kupa kitu kisicho na uhai sifa za binadamu.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Kupa kitu kisicho na uhai sifa za binadamu.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Matumizi ya lugha katika shairi yana nafasi gani?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Hupamba shairi kwa tamathali za semi.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Huonyesha hisia za mshairi.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Hufikisha ujumbe kwa urahisi.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 4. Huvutia msomaji.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Hupamba shairi kwa tamathali za semi.; Huonyesha hisia za mshairi.; Hufikisha ujumbe kwa urahisi.; Huvutia msomaji.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Tashihisi ni nini? (alama 2)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_magnifier",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Hupamba shairi kwa tamathali za semi.",
+          "why": ""
+         },
+         {
+          "line": "Huonyesha hisia za mshairi.",
+          "why": ""
+         },
+         {
+          "line": "Hufikisha ujumbe kwa urahisi.",
+          "why": ""
+         },
+         {
+          "line": "Huvutia msomaji.",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Hupamba shairi kwa tamathali za semi.; Huonyesha hisia za mshairi.; Hufikisha ujumbe kwa urahisi.; Huvutia msomaji."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Matumizi ya lugha katika shairi yana nafasi gani?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -1628,51 +1619,6 @@
             "funzo la shairi",
             "tunga ubeti wa mshikamano"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Tashihisi ni nini? (alama 2)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Kupa kitu kisicho na uhai sifa za binadamu."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Kupa kitu kisicho na uhai sifa za binadamu."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Matumizi ya lugha katika shairi yana nafasi gani?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 4.</b> Hatua ya 1. Hupamba shairi kwa tamathali za semi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 4.</b> Hatua ya 2. Huonyesha hisia za mshairi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 4.</b> Hatua ya 3. Hufikisha ujumbe kwa urahisi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 4 of 4.</b> Hatua ya 4. Huvutia msomaji."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Hupamba shairi kwa tamathali za semi.; Huonyesha hisia za mshairi.; Hufikisha ujumbe kwa urahisi.; Huvutia msomaji."
           }
          ],
          "full": 1
@@ -1683,35 +1629,44 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Tashihisi ni nini? (alama 2)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Tashihisi ni nini? (alama 2)"
+           ],
+           "steps": [
+            [
+             "Kupa kitu kisicho na uhai sifa za binadamu.",
+             ""
+            ]
+           ],
+           "a": "Kupa kitu kisicho na uhai sifa za binadamu."
           },
           {
-           "k": "ol",
-           "items": [
-            "Kupa kitu kisicho na uhai sifa za binadamu."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Kupa kitu kisicho na uhai sifa za binadamu."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Matumizi ya lugha katika shairi yana nafasi gani?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Hupamba shairi kwa tamathali za semi.",
-            "Huonyesha hisia za mshairi.",
-            "Hufikisha ujumbe kwa urahisi.",
-            "Huvutia msomaji."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Hupamba shairi kwa tamathali za semi.; Huonyesha hisia za mshairi.; Hufikisha ujumbe kwa urahisi.; Huvutia msomaji."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Matumizi ya lugha katika shairi yana nafasi gani?"
+           ],
+           "steps": [
+            [
+             "Hupamba shairi kwa tamathali za semi.",
+             ""
+            ],
+            [
+             "Huonyesha hisia za mshairi.",
+             ""
+            ],
+            [
+             "Hufikisha ujumbe kwa urahisi.",
+             ""
+            ],
+            [
+             "Huvutia msomaji.",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Hupamba shairi kwa tamathali za semi.; Huonyesha hisia za mshairi.; Hufikisha ujumbe kwa urahisi.; Huvutia msomaji."
           }
          ]
         }
@@ -1924,11 +1879,11 @@
        "title": "Kuandika insha ya maelezo kuhusu mshikamano wa kijamii: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Taja sifa mbili za insha nzuri. (alama 2)",
+         "say": "Mfano \u0001. Taja sifa mbili za insha nzuri. (alama 2)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1959,11 +1914,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Lugha fasaha na uakifishaji sahihi.",
+         "say": "Hatua ya \u0001. Lugha fasaha na uakifishaji sahihi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1998,7 +1953,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2037,11 +1992,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Ni mambo gani hufanya insha ya maelezo kuwa nzuri?",
+         "say": "Mfano \u0001. Ni mambo gani hufanya insha ya maelezo kuwa nzuri?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2072,11 +2027,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Utangulizi, kiini, hitimisho.",
+         "say": "Hatua ya \u0001. Utangulizi, kiini, hitimisho.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2107,11 +2062,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Maelezo ya undani kwa mpangilio.",
+         "say": "Hatua ya \u0001. Maelezo ya undani kwa mpangilio.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2142,11 +2097,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Lugha fasaha na uakifishaji sahihi.",
+         "say": "Hatua ya \u0001. Lugha fasaha na uakifishaji sahihi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2177,11 +2132,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 4. Kusoma tena na kusahihisha.",
+         "say": "Hatua ya \u0001. Kusoma tena na kusahihisha.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 4 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2216,7 +2171,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2285,18 +2240,26 @@
        "title": "Insha za Kubuni: Maelezo",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_magnifier",
+         "label": "Kioo cha kukuzia",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_pencil",
+         "label": "Penseli",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_flower",
+         "label": "Ua",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -2311,58 +2274,68 @@
         {
          "t": "<p>Soma tena na usahihishe makosa.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Kuandika insha ya maelezo kuhusu mshikamano wa kijamii: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_magnifier",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Lugha fasaha na uakifishaji sahihi.",
+          "why": ""
+         }
+        ],
+        "answer": "Lugha fasaha na uakifishaji sahihi."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Taja sifa mbili za insha nzuri.</p>"
-        },
-        {
-         "t": "<p>(alama 2)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Lugha fasaha na uakifishaji sahihi.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Lugha fasaha na uakifishaji sahihi.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Ni mambo gani hufanya insha ya maelezo kuwa nzuri?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Utangulizi, kiini, hitimisho.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Maelezo ya undani kwa mpangilio.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Lugha fasaha na uakifishaji sahihi.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 4. Kusoma tena na kusahihisha.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Utangulizi, kiini, hitimisho.; Maelezo ya undani kwa mpangilio.; Lugha fasaha na uakifishaji sahihi.; Kusoma tena na kusahihisha.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Taja sifa mbili za insha nzuri. (alama 2)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_magnifier",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Utangulizi, kiini, hitimisho.",
+          "why": ""
+         },
+         {
+          "line": "Maelezo ya undani kwa mpangilio.",
+          "why": ""
+         },
+         {
+          "line": "Lugha fasaha na uakifishaji sahihi.",
+          "why": ""
+         },
+         {
+          "line": "Kusoma tena na kusahihisha.",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Utangulizi, kiini, hitimisho.; Maelezo ya undani kwa mpangilio.; Lugha fasaha na uakifishaji sahihi.; Kusoma tena na kusahihisha."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Ni mambo gani hufanya insha ya maelezo kuwa nzuri?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -2455,51 +2428,6 @@
             "lugha fasaha na msamiati",
             "uakifishaji sahihi"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Taja sifa mbili za insha nzuri. (alama 2)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Lugha fasaha na uakifishaji sahihi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Lugha fasaha na uakifishaji sahihi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Ni mambo gani hufanya insha ya maelezo kuwa nzuri?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 4.</b> Hatua ya 1. Utangulizi, kiini, hitimisho."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 4.</b> Hatua ya 2. Maelezo ya undani kwa mpangilio."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 4.</b> Hatua ya 3. Lugha fasaha na uakifishaji sahihi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 4 of 4.</b> Hatua ya 4. Kusoma tena na kusahihisha."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Utangulizi, kiini, hitimisho.; Maelezo ya undani kwa mpangilio.; Lugha fasaha na uakifishaji sahihi.; Kusoma tena na kusahihisha."
           }
          ],
          "full": 1
@@ -2510,35 +2438,44 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Taja sifa mbili za insha nzuri. (alama 2)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Taja sifa mbili za insha nzuri. (alama 2)"
+           ],
+           "steps": [
+            [
+             "Lugha fasaha na uakifishaji sahihi.",
+             ""
+            ]
+           ],
+           "a": "Lugha fasaha na uakifishaji sahihi."
           },
           {
-           "k": "ol",
-           "items": [
-            "Lugha fasaha na uakifishaji sahihi."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Lugha fasaha na uakifishaji sahihi."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Ni mambo gani hufanya insha ya maelezo kuwa nzuri?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Utangulizi, kiini, hitimisho.",
-            "Maelezo ya undani kwa mpangilio.",
-            "Lugha fasaha na uakifishaji sahihi.",
-            "Kusoma tena na kusahihisha."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Utangulizi, kiini, hitimisho.; Maelezo ya undani kwa mpangilio.; Lugha fasaha na uakifishaji sahihi.; Kusoma tena na kusahihisha."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Ni mambo gani hufanya insha ya maelezo kuwa nzuri?"
+           ],
+           "steps": [
+            [
+             "Utangulizi, kiini, hitimisho.",
+             ""
+            ],
+            [
+             "Maelezo ya undani kwa mpangilio.",
+             ""
+            ],
+            [
+             "Lugha fasaha na uakifishaji sahihi.",
+             ""
+            ],
+            [
+             "Kusoma tena na kusahihisha.",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Utangulizi, kiini, hitimisho.; Maelezo ya undani kwa mpangilio.; Lugha fasaha na uakifishaji sahihi.; Kusoma tena na kusahihisha."
           }
          ]
         }
@@ -2751,11 +2688,11 @@
        "title": "Kukanusha sentensi za hali ya masharti -nge-, -ngali- na -ki-: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Kanusha: Ningejua. (alama 1)",
+         "say": "Mfano \u0001. Kanusha: Ningejua. (alama 1)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2786,11 +2723,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Nisingejua.",
+         "say": "Hatua ya \u0001. Nisingejua.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2825,7 +2762,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2864,11 +2801,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Ukanushaji wa hali ya masharti hufanywaje?",
+         "say": "Mfano \u0001. Ukanushaji wa hali ya masharti hufanywaje?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2899,11 +2836,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. -nge-: angesoma → asingesoma.",
+         "say": "Hatua ya \u0001. -nge-: angesoma → asingesoma.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2934,11 +2871,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. -ngali-: angalikuwepo → asingalikuwepo.",
+         "say": "Hatua ya \u0001. -ngali-: angalikuwepo → asingalikuwepo.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2969,11 +2906,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. -ki-: ukisoma → usiposoma.",
+         "say": "Hatua ya \u0001. -ki-: ukisoma → usiposoma.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3008,7 +2945,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3077,18 +3014,26 @@
        "title": "Ukanushaji: Hali ya Masharti -nge-, -ngali- na -ki-",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_apple",
+         "label": "Tufaha",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_checklist",
+         "label": "Orodha",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_magnifier",
+         "label": "Kioo cha kukuzia",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -3103,55 +3048,64 @@
         {
          "t": "<p>Kumbuka: Usiposoma hutafaulu.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Kukanusha sentensi za hali ya masharti -nge-, -ngali- na -ki-: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_apple",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Nisingejua.",
+          "why": ""
+         }
+        ],
+        "answer": "Nisingejua."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Kanusha: Ningejua.</p>"
-        },
-        {
-         "t": "<p>(alama 1)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Nisingejua.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Nisingejua.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. <b>Ukanushaji</b> wa <b>hali ya masharti</b> hufanywaje?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. -nge-: angesoma → asingesoma.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. -ngali-: angalikuwepo → asingalikuwepo.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. -ki-: ukisoma → usiposoma.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: -nge-: angesoma → asingesoma; -ngali-: angalikuwepo → asingalikuwepo; -ki-: ukisoma → usiposoma</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Kanusha: Ningejua. (alama 1)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_apple",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "-nge-: angesoma → asingesoma",
+          "why": ""
+         },
+         {
+          "line": "-ngali-: angalikuwepo → asingalikuwepo",
+          "why": ""
+         },
+         {
+          "line": "-ki-: ukisoma → usiposoma",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: -nge-: angesoma → asingesoma; -ngali-: angalikuwepo → asingalikuwepo; -ki-: ukisoma → usiposoma"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Ukanushaji wa hali ya masharti hufanywaje?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -3280,54 +3234,6 @@
            "p": "<b>Ukanushaji wa -ngali- na -ki-.</b> Ukanushaji wa -ngali- ni -singali-: Angalikuwepo → Asingalikuwepo. Ukanushaji wa -ki- ni -sipo-, au -sipo- kwenye kitenzi: Ukisoma → Usiposoma; Tukipanda → Tusipopanda. Kumbuka: Usiposoma hutafaulu."
           },
           {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Kanusha: Ningejua. (alama 1)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Nisingejua."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Nisingejua."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Ukanushaji wa hali ya masharti hufanywaje?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Hatua ya 1. -nge-: angesoma → asingesoma."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Hatua ya 2. -ngali-: angalikuwepo → asingalikuwepo."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Hatua ya 3. -ki-: ukisoma → usiposoma."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: -nge-: angesoma → asingesoma; -ngali-: angalikuwepo → asingalikuwepo; -ki-: ukisoma → usiposoma"
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "angalikuwepo → asingalikuwepo; -ki-: ukisoma →",
-            "usiposoma"
-           ]
-          },
-          {
            "k": "dia",
            "auto": 1,
            "cap": "Mambo muhimu: Ukanushaji wa -nge-",
@@ -3366,34 +3272,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Kanusha: Ningejua. (alama 1)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Kanusha: Ningejua. (alama 1)"
+           ],
+           "steps": [
+            [
+             "Nisingejua.",
+             ""
+            ]
+           ],
+           "a": "Nisingejua."
           },
           {
-           "k": "ol",
-           "items": [
-            "Nisingejua."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Nisingejua."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Ukanushaji wa hali ya masharti hufanywaje?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "-nge-: angesoma → asingesoma",
-            "-ngali-: angalikuwepo → asingalikuwepo",
-            "-ki-: ukisoma → usiposoma"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: -nge-: angesoma → asingesoma; -ngali-: angalikuwepo → asingalikuwepo; -ki-: ukisoma → usiposoma"
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Ukanushaji wa hali ya masharti hufanywaje?"
+           ],
+           "steps": [
+            [
+             "-nge-: angesoma → asingesoma",
+             ""
+            ],
+            [
+             "-ngali-: angalikuwepo → asingalikuwepo",
+             ""
+            ],
+            [
+             "-ki-: ukisoma → usiposoma",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: -nge-: angesoma → asingesoma; -ngali-: angalikuwepo → asingalikuwepo; -ki-: ukisoma → usiposoma"
           }
          ]
         }

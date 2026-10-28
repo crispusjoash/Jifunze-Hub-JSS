@@ -329,11 +329,11 @@
        "title": "Kutambua matumizi ya lugha katika hadithi: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Eleza maana ya nahau kukaza mkanda. (alama 1)",
+         "say": "Mfano \u0001. Eleza maana ya nahau kukaza mkanda. (alama 1)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -364,11 +364,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Kupunguza matumizi.",
+         "say": "Hatua ya \u0001. Kupunguza matumizi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -403,7 +403,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -442,11 +442,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Matumizi ya lugha katika hadithi yana nafasi gani?",
+         "say": "Mfano \u0001. Matumizi ya lugha katika hadithi yana nafasi gani?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -477,11 +477,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Akiba haiozi: Kilichowekwa kando hakipotei.",
+         "say": "Hatua ya \u0001. Akiba haiozi: Kilichowekwa kando hakipotei.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -512,11 +512,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Haba na haba hujaza kibaba: Vitu vidogo vikiongezwa hujaa.",
+         "say": "Hatua ya \u0001. Haba na haba hujaza kibaba: Vitu vidogo vikiongezwa hujaa.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -555,11 +555,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Kukaza mkanda: Kupunguza matumizi.",
+         "say": "Hatua ya \u0001. Kukaza mkanda: Kupunguza matumizi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -590,11 +590,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 4. Kuvunja kibubu: Kutumia akiba iliyowekwa.",
+         "say": "Hatua ya \u0001. Kuvunja kibubu: Kutumia akiba iliyowekwa.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 4 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -629,7 +629,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -752,54 +752,63 @@
       },
       {
        "type": "npad",
-       "title": "Kutambua matumizi ya lugha katika hadithi: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_bubble",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Kupunguza matumizi.",
+          "why": ""
+         }
+        ],
+        "answer": "Kupunguza matumizi."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Eleza maana ya nahau kukaza mkanda.</p>"
-        },
-        {
-         "t": "<p>(alama 1)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Kupunguza matumizi.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Kupunguza matumizi.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. <b>Matumizi ya lugha</b> katika hadithi yana nafasi gani?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. <b>Akiba</b> haiozi: Kilichowekwa kando hakipotei.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Haba na haba hujaza kibaba: Vitu vidogo vikiongezwa hujaa.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Kukaza mkanda: Kupunguza matumizi.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 4. Kuvunja kibubu: Kutumia <b>akiba</b> iliyowekwa.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: <b>Akiba</b> haiozi: Kilichowekwa kando hakipotei; Haba na haba hujaza kibaba: Vitu vidogo vikiongezwa hujaa; Kukaza mkanda: Kupunguza matumizi; Kuvunja kibubu: Kutumia akiba iliyowekwa</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Eleza maana ya nahau kukaza mkanda. (alama 1)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_bubble",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Akiba haiozi: Kilichowekwa kando hakipotei",
+          "why": ""
+         },
+         {
+          "line": "Haba na haba hujaza kibaba: Vitu vidogo vikiongezwa hujaa",
+          "why": ""
+         },
+         {
+          "line": "Kukaza mkanda: Kupunguza matumizi",
+          "why": ""
+         },
+         {
+          "line": "Kuvunja kibubu: Kutumia akiba iliyowekwa",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Akiba haiozi: Kilichowekwa kando hakipotei; Haba na haba hujaza kibaba: Vitu vidogo vikiongezwa hujaa; Kukaza mkanda: Kupunguza matumizi; Kuvunja kibubu: Kutumia akiba iliyowekwa"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Matumizi ya lugha katika hadithi yana nafasi gani?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -950,67 +959,6 @@
             "tafuta katika hadithi",
             "tumia katika sentensi"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Eleza maana ya nahau kukaza mkanda. (alama 1)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Kupunguza matumizi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Kupunguza matumizi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Matumizi ya lugha katika hadithi yana nafasi gani?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 4.</b> Hatua ya 1. Akiba haiozi: Kilichowekwa kando hakipotei."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 4.</b> Hatua ya 2. Haba na haba hujaza kibaba: Vitu vidogo vikiongezwa hujaa."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Haba na haba hujaza kibaba: Vitu vidogo",
-            "vikiongezwa hujaa"
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 4.</b> Hatua ya 3. Kukaza mkanda: Kupunguza matumizi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 4 of 4.</b> Hatua ya 4. Kuvunja kibubu: Kutumia akiba iliyowekwa."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Akiba haiozi: Kilichowekwa kando hakipotei; Haba na haba hujaza kibaba: Vitu vidogo vikiongezwa hujaa; Kukaza mkanda: Kupunguza matumizi; Kuvunja kibubu: Kutumia akiba iliyowekwa"
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Muhtasari: Akiba haiozi: Kilichowekwa kando",
-            "vikiongezwa hujaa; Kukaza mkanda: Kupunguza"
-           ]
           }
          ],
          "full": 1
@@ -1021,35 +969,44 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Eleza maana ya nahau kukaza mkanda. (alama 1)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Eleza maana ya nahau kukaza mkanda. (alama 1)"
+           ],
+           "steps": [
+            [
+             "Kupunguza matumizi.",
+             ""
+            ]
+           ],
+           "a": "Kupunguza matumizi."
           },
           {
-           "k": "ol",
-           "items": [
-            "Kupunguza matumizi."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Kupunguza matumizi."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Matumizi ya lugha katika hadithi yana nafasi gani?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Akiba haiozi: Kilichowekwa kando hakipotei",
-            "Haba na haba hujaza kibaba: Vitu vidogo vikiongezwa hujaa",
-            "Kukaza mkanda: Kupunguza matumizi",
-            "Kuvunja kibubu: Kutumia akiba iliyowekwa"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Akiba haiozi: Kilichowekwa kando hakipotei; Haba na haba hujaza kibaba: Vitu vidogo vikiongezwa hujaa; Kukaza mkanda: Kupunguza matumizi; Kuvunja kibubu: Kutumia akiba iliyowekwa"
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Matumizi ya lugha katika hadithi yana nafasi gani?"
+           ],
+           "steps": [
+            [
+             "Akiba haiozi: Kilichowekwa kando hakipotei",
+             ""
+            ],
+            [
+             "Haba na haba hujaza kibaba: Vitu vidogo vikiongezwa hujaa",
+             ""
+            ],
+            [
+             "Kukaza mkanda: Kupunguza matumizi",
+             ""
+            ],
+            [
+             "Kuvunja kibubu: Kutumia akiba iliyowekwa",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Akiba haiozi: Kilichowekwa kando hakipotei; Haba na haba hujaza kibaba: Vitu vidogo vikiongezwa hujaa; Kukaza mkanda: Kupunguza matumizi; Kuvunja kibubu: Kutumia akiba iliyowekwa"
           }
          ]
         }
@@ -1387,11 +1344,11 @@
        "title": "Kusoma kwa ufahamu kifungu kuhusu akiba: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Taja aina mbili za maswali ya ufahamu. (alama 2)",
+         "say": "Mfano \u0001. Taja aina mbili za maswali ya ufahamu. (alama 2)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1422,11 +1379,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Maswali ya moja kwa moja na ya maoni.",
+         "say": "Hatua ya \u0001. Maswali ya moja kwa moja na ya maoni.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1461,7 +1418,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1500,11 +1457,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Unazingatia nini unaposoma kwa ufahamu?",
+         "say": "Mfano \u0001. Unazingatia nini unaposoma kwa ufahamu?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1535,11 +1492,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Soma kifungu mara mbili kabla ya kujibu.",
+         "say": "Hatua ya \u0001. Soma kifungu mara mbili kabla ya kujibu.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1570,11 +1527,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Tofautisha maswali ya moja kwa moja, kukisia na maoni.",
+         "say": "Hatua ya \u0001. Tofautisha maswali ya moja kwa moja, kukisia na maoni.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1613,11 +1570,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Andika majibu kamili kwa maneno yako.",
+         "say": "Hatua ya \u0001. Andika majibu kamili kwa maneno yako.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1652,7 +1609,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1775,51 +1732,59 @@
       },
       {
        "type": "npad",
-       "title": "Kusoma kwa ufahamu kifungu kuhusu akiba: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_magnifier",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Maswali ya moja kwa moja na ya maoni.",
+          "why": ""
+         }
+        ],
+        "answer": "Maswali ya moja kwa moja na ya maoni."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Taja aina mbili za maswali ya ufahamu.</p>"
-        },
-        {
-         "t": "<p>(alama 2)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Maswali ya moja kwa moja na ya maoni.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Maswali ya moja kwa moja na ya maoni.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Unazingatia nini unaposoma kwa ufahamu?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Soma kifungu mara mbili kabla ya kujibu.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Tofautisha maswali ya moja kwa moja, kukisia na maoni.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Andika majibu kamili kwa maneno yako.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Soma kifungu mara mbili kabla ya kujibu.; Tofautisha maswali ya moja kwa moja, kukisia na maoni.; Andika majibu kamili kwa maneno yako.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Taja aina mbili za maswali ya ufahamu. (alama 2)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_magnifier",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Soma kifungu mara mbili kabla ya kujibu.",
+          "why": ""
+         },
+         {
+          "line": "Tofautisha maswali ya moja kwa moja, kukisia na maoni.",
+          "why": ""
+         },
+         {
+          "line": "Andika majibu kamili kwa maneno yako.",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Soma kifungu mara mbili kabla ya kujibu.; Tofautisha maswali ya moja kwa moja, kukisia na maoni.; Andika majibu kamili kwa maneno yako."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Unazingatia nini unaposoma kwa ufahamu?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -1980,63 +1945,6 @@
             "maswali ya maoni",
             "andika sentensi kamili"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Taja aina mbili za maswali ya ufahamu. (alama 2)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Maswali ya moja kwa moja na ya maoni."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Maswali ya moja kwa moja na ya maoni."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Unazingatia nini unaposoma kwa ufahamu?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Hatua ya 1. Soma kifungu mara mbili kabla ya kujibu."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Hatua ya 2. Tofautisha maswali ya moja kwa moja, kukisia na maoni."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Tofautisha maswali ya moja kwa moja, kukisia",
-            "na maoni."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Hatua ya 3. Andika majibu kamili kwa maneno yako."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Soma kifungu mara mbili kabla ya kujibu.; Tofautisha maswali ya moja kwa moja, kukisia na maoni.; Andika majibu kamili kwa maneno yako."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Muhtasari: Soma kifungu mara mbili kabla ya",
-            "kujibu.; Tofautisha maswali ya moja kwa moja,",
-            "yako."
-           ]
           }
          ],
          "full": 1
@@ -2047,34 +1955,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Taja aina mbili za maswali ya ufahamu. (alama 2)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Taja aina mbili za maswali ya ufahamu. (alama 2)"
+           ],
+           "steps": [
+            [
+             "Maswali ya moja kwa moja na ya maoni.",
+             ""
+            ]
+           ],
+           "a": "Maswali ya moja kwa moja na ya maoni."
           },
           {
-           "k": "ol",
-           "items": [
-            "Maswali ya moja kwa moja na ya maoni."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Maswali ya moja kwa moja na ya maoni."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Unazingatia nini unaposoma kwa ufahamu?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Soma kifungu mara mbili kabla ya kujibu.",
-            "Tofautisha maswali ya moja kwa moja, kukisia na maoni.",
-            "Andika majibu kamili kwa maneno yako."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Soma kifungu mara mbili kabla ya kujibu.; Tofautisha maswali ya moja kwa moja, kukisia na maoni.; Andika majibu kamili kwa maneno yako."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Unazingatia nini unaposoma kwa ufahamu?"
+           ],
+           "steps": [
+            [
+             "Soma kifungu mara mbili kabla ya kujibu.",
+             ""
+            ],
+            [
+             "Tofautisha maswali ya moja kwa moja, kukisia na maoni.",
+             ""
+            ],
+            [
+             "Andika majibu kamili kwa maneno yako.",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Soma kifungu mara mbili kabla ya kujibu.; Tofautisha maswali ya moja kwa moja, kukisia na maoni.; Andika majibu kamili kwa maneno yako."
           }
          ]
         }
@@ -2412,11 +2326,11 @@
        "title": "Kuandika insha ya maelekezo: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Taja maneno mawili ya mfuatano. (alama 2)",
+         "say": "Mfano \u0001. Taja maneno mawili ya mfuatano. (alama 2)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2447,11 +2361,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Kwanza na kisha.",
+         "say": "Hatua ya \u0001. Kwanza na kisha.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2486,7 +2400,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2525,11 +2439,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Insha ya maelekezo huandikwaje?",
+         "say": "Mfano \u0001. Insha ya maelekezo huandikwaje?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2560,11 +2474,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Kichwa na utangulizi mfupi.",
+         "say": "Hatua ya \u0001. Kichwa na utangulizi mfupi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2595,11 +2509,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Mahitaji kisha hatua zilizohesabiwa kwa mpangilio.",
+         "say": "Hatua ya \u0001. Mahitaji kisha hatua zilizohesabiwa kwa mpangilio.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2638,11 +2552,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Tumia vitenzi vya amri na maneno ya mfuatano.",
+         "say": "Hatua ya \u0001. Tumia vitenzi vya amri na maneno ya mfuatano.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2677,7 +2591,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2798,51 +2712,59 @@
       },
       {
        "type": "npad",
-       "title": "Kuandika insha ya maelekezo: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_checklist",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Kwanza na kisha.",
+          "why": ""
+         }
+        ],
+        "answer": "Kwanza na kisha."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Taja maneno mawili ya mfuatano.</p>"
-        },
-        {
-         "t": "<p>(alama 2)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Kwanza na kisha.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Kwanza na kisha.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Insha ya <b>maelekezo</b> huandikwaje?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Kichwa na utangulizi mfupi.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Mahitaji kisha hatua zilizohesabiwa kwa mpangilio.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Tumia vitenzi vya amri na maneno ya mfuatano.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Kichwa na utangulizi mfupi.; Mahitaji kisha hatua zilizohesabiwa kwa mpangilio.; Tumia vitenzi vya amri na maneno ya mfuatano.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Taja maneno mawili ya mfuatano. (alama 2)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_checklist",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Kichwa na utangulizi mfupi.",
+          "why": ""
+         },
+         {
+          "line": "Mahitaji kisha hatua zilizohesabiwa kwa mpangilio.",
+          "why": ""
+         },
+         {
+          "line": "Tumia vitenzi vya amri na maneno ya mfuatano.",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Kichwa na utangulizi mfupi.; Mahitaji kisha hatua zilizohesabiwa kwa mpangilio.; Tumia vitenzi vya amri na maneno ya mfuatano."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Insha ya maelekezo huandikwaje?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -2965,54 +2887,6 @@
             "weka pesa za kwanza",
             "pokea kitabu cha akiba"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Taja maneno mawili ya mfuatano. (alama 2)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Kwanza na kisha."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Kwanza na kisha."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Insha ya maelekezo huandikwaje?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Hatua ya 1. Kichwa na utangulizi mfupi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Hatua ya 2. Mahitaji kisha hatua zilizohesabiwa kwa mpangilio."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Mahitaji kisha hatua zilizohesabiwa kwa",
-            "mpangilio."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Hatua ya 3. Tumia vitenzi vya amri na maneno ya mfuatano."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Kichwa na utangulizi mfupi.; Mahitaji kisha hatua zilizohesabiwa kwa mpangilio.; Tumia vitenzi vya amri na maneno ya mfuatano."
           }
          ],
          "full": 1
@@ -3023,34 +2897,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Taja maneno mawili ya mfuatano. (alama 2)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Taja maneno mawili ya mfuatano. (alama 2)"
+           ],
+           "steps": [
+            [
+             "Kwanza na kisha.",
+             ""
+            ]
+           ],
+           "a": "Kwanza na kisha."
           },
           {
-           "k": "ol",
-           "items": [
-            "Kwanza na kisha."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Kwanza na kisha."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Insha ya maelekezo huandikwaje?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Kichwa na utangulizi mfupi.",
-            "Mahitaji kisha hatua zilizohesabiwa kwa mpangilio.",
-            "Tumia vitenzi vya amri na maneno ya mfuatano."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Kichwa na utangulizi mfupi.; Mahitaji kisha hatua zilizohesabiwa kwa mpangilio.; Tumia vitenzi vya amri na maneno ya mfuatano."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Insha ya maelekezo huandikwaje?"
+           ],
+           "steps": [
+            [
+             "Kichwa na utangulizi mfupi.",
+             ""
+            ],
+            [
+             "Mahitaji kisha hatua zilizohesabiwa kwa mpangilio.",
+             ""
+            ],
+            [
+             "Tumia vitenzi vya amri na maneno ya mfuatano.",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Kichwa na utangulizi mfupi.; Mahitaji kisha hatua zilizohesabiwa kwa mpangilio.; Tumia vitenzi vya amri na maneno ya mfuatano."
           }
          ]
         }
@@ -3387,11 +3267,65 @@
        "title": "Kuunda nomino katika hali ya udogo: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Unda umbo la udogo wa \"kitabu\".",
+         "say": "Sasa tutatatua mifano. Hapa kuna mifano \u0001 ya mada hii. Tunaanza na rahisi kisha magumu zaidi. Kila hatua imeandikwa ubaoni.",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 3",
+           "t": "Sasa tutatatua mifano",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Mifano \u0001",
+           "x": 640,
+           "y": 230,
+           "s": 48,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "rahisi kwanza, magumu baadaye",
+           "x": 640,
+           "y": 310,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "kila hatua inaonyeshwa",
+           "x": 640,
+           "y": 380,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Mfano \u0001. Unda umbo la udogo wa \"kitabu\".",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3422,7 +3356,7 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Kitabu ni ngeli ya KI-VI. Tafuta ngeli.",
+         "say": "Hatua ya \u0001. Kitabu ni ngeli ya KI-VI. Tafuta ngeli.",
          "ops": [
           {
            "o": "w",
@@ -3435,7 +3369,7 @@
          ]
         },
         {
-         "say": "Hatua ya 2. Udogo hutumia \"ki-\" au \"kiji-\". kijitabu",
+         "say": "Hatua ya \u0001. Udogo hutumia \"ki-\" au \"kiji-\". kijitabu",
          "ops": [
           {
            "o": "w",
@@ -3448,7 +3382,7 @@
          ]
         },
         {
-         "say": "Hatua ya 3. Wingi. vijitabu",
+         "say": "Hatua ya \u0001. Wingi. vijitabu",
          "ops": [
           {
            "o": "w",
@@ -3482,11 +3416,11 @@
          ]
         },
         {
-         "say": "Mfano wa 2. Unda udogo wa \"nyumba\" na \"mtoto\".",
+         "say": "Mfano \u0001. Unda udogo wa \"nyumba\" na \"mtoto\".",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 3",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3517,7 +3451,7 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. nyumba → kijumba. ki- + jumba.",
+         "say": "Hatua ya \u0001. nyumba → kijumba. ki- + jumba.",
          "ops": [
           {
            "o": "w",
@@ -3530,7 +3464,7 @@
          ]
         },
         {
-         "say": "Hatua ya 2. mtoto → kitoto. ki- + toto.",
+         "say": "Hatua ya \u0001. mtoto → kitoto. ki- + toto.",
          "ops": [
           {
            "o": "w",
@@ -3543,7 +3477,7 @@
          ]
         },
         {
-         "say": "Hatua ya 3. Tunga sentensi. Kijumba kile ni cha mvuvi. Kitoto kinacheza.",
+         "say": "Hatua ya \u0001. Tunga sentensi. Kijumba kile ni cha mvuvi. Kitoto kinacheza.",
          "ops": [
           {
            "o": "w",
@@ -3577,11 +3511,11 @@
          ]
         },
         {
-         "say": "Mfano wa 3. Andika katika udogo: \"Kitabu kikubwa kiko mezani.\"",
+         "say": "Mfano \u0001. Andika katika udogo: \"Kitabu kikubwa kiko mezani.\"",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 3 kati ya 3",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3612,7 +3546,7 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. kitabu kikubwa → kijitabu kidogo. Nomino na kivumishi vyote vinabadilika.",
+         "say": "Hatua ya \u0001. kitabu kikubwa → kijitabu kidogo. Nomino na kivumishi vyote vinabadilika.",
          "ops": [
           {
            "o": "w",
@@ -3625,7 +3559,7 @@
          ]
         },
         {
-         "say": "Hatua ya 2. kiko mezani hubaki. Hakuna mabadiliko.",
+         "say": "Hatua ya \u0001. kiko mezani hubaki. Hakuna mabadiliko.",
          "ops": [
           {
            "o": "w",
@@ -3638,7 +3572,7 @@
          ]
         },
         {
-         "say": "Hatua ya 3. Andika. Kijitabu kidogo kiko mezani.",
+         "say": "Hatua ya \u0001. Andika. Kijitabu kidogo kiko mezani.",
          "ops": [
           {
            "o": "w",
@@ -3731,96 +3665,99 @@
       },
       {
        "type": "npad",
-       "title": "Kuunda nomino katika hali ya udogo: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_abc",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Kitabu ni ngeli ya KI-VI",
+          "why": "Tafuta ngeli."
+         },
+         {
+          "line": "Udogo hutumia \"ki-\" au \"kiji-\"",
+          "why": "kijitabu"
+         },
+         {
+          "line": "Wingi",
+          "why": "vijitabu"
+         }
+        ],
+        "answer": "kijitabu (wingi: vijitabu)"
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Unda umbo la udogo wa \"kitabu\".</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Kitabu ni ngeli ya KI-VI.</p>"
-        },
-        {
-         "t": "<p>Tafuta ngeli.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Udogo hutumia \"ki-\" au \"kiji-\".</p>"
-        },
-        {
-         "t": "<p>kijitabu</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Wingi.</p>"
-        },
-        {
-         "t": "<p>vijitabu</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: kijitabu (wingi: vijitabu)</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Unda udogo wa \"nyumba\" na \"mtoto\".</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. nyumba → kijumba.</p>"
-        },
-        {
-         "t": "<p>ki- + jumba.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. mtoto → kitoto.</p>"
-        },
-        {
-         "t": "<p>ki- + toto.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Tunga sentensi.</p>"
-        },
-        {
-         "t": "<p>Kijumba kile ni cha mvuvi. Kitoto kinacheza.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: kijumba na kitoto</p>"
-        },
-        {
-         "t": "<p>Mfano wa 3. Andika katika udogo: \"Kitabu kikubwa kiko mezani.\"</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. kitabu kikubwa → kijitabu kidogo.</p>"
-        },
-        {
-         "t": "<p>Nomino na kivumishi vyote vinabadilika.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. kiko mezani hubaki.</p>"
-        },
-        {
-         "t": "<p>Hakuna mabadiliko.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Andika.</p>"
-        },
-        {
-         "t": "<p>Kijitabu kidogo kiko mezani.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Kijitabu kidogo kiko mezani.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Unda umbo la udogo wa \"kitabu\".</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_abc",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "nyumba → kijumba",
+          "why": "ki- + jumba."
+         },
+         {
+          "line": "mtoto → kitoto",
+          "why": "ki- + toto."
+         },
+         {
+          "line": "Tunga sentensi",
+          "why": "Kijumba kile ni cha mvuvi. Kitoto kinacheza."
+         }
+        ],
+        "answer": "kijumba na kitoto"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Unda udogo wa \"nyumba\" na \"mtoto\".</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 3",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 3",
+        "diagram": "x_abc",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "kitabu kikubwa → kijitabu kidogo",
+          "why": "Nomino na kivumishi vyote vinabadilika."
+         },
+         {
+          "line": "kiko mezani hubaki",
+          "why": "Hakuna mabadiliko."
+         },
+         {
+          "line": "Andika",
+          "why": "Kijitabu kidogo kiko mezani."
+         }
+        ],
+        "answer": "Kijitabu kidogo kiko mezani."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Andika katika udogo: \"Kitabu kikubwa kiko mezani.\"</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -3995,81 +3932,6 @@
            ]
           },
           {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 3.</b> Mfano wa 1. Unda umbo la udogo wa \"kitabu\"."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Kitabu ni ngeli ya KI-VI.</b> Hatua ya 1. Kitabu ni ngeli ya KI-VI. Tafuta ngeli."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Udogo hutumia \"ki-\" au \"kiji-\".</b> Hatua ya 2. Udogo hutumia \"ki-\" au \"kiji-\". kijitabu"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Wingi.</b> Hatua ya 3. Wingi. vijitabu"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Jibu: kijitabu (wingi: vijitabu).</b> Basi jibu ni: kijitabu (wingi: vijitabu)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 3.</b> Mfano wa 2. Unda udogo wa \"nyumba\" na \"mtoto\"."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>nyumba → kijumba.</b> Hatua ya 1. nyumba → kijumba. ki- + jumba."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>mtoto → kitoto.</b> Hatua ya 2. mtoto → kitoto. ki- + toto."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Tunga sentensi.</b> Hatua ya 3. Tunga sentensi. Kijumba kile ni cha mvuvi. Kitoto kinacheza."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Jibu: kijumba na kitoto.</b> Basi jibu ni: kijumba na kitoto"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 3 kati ya 3.</b> Mfano wa 3. Andika katika udogo: \"Kitabu kikubwa kiko mezani.\""
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>kitabu kikubwa → kijitabu kidogo.</b> Hatua ya 1. kitabu kikubwa → kijitabu kidogo. Nomino na kivumishi vyote vinabadilika."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>kiko mezani hubaki.</b> Hatua ya 2. kiko mezani hubaki. Hakuna mabadiliko."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Andika.</b> Hatua ya 3. Andika. Kijitabu kidogo kiko mezani."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Jibu: Kijitabu kidogo kiko mezani.</b> Basi jibu ni: Kijitabu kidogo kiko mezani."
-          },
-          {
            "k": "dia",
            "auto": 1,
            "cap": "Mambo muhimu: Udogo",
@@ -4093,52 +3955,70 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Unda umbo la udogo wa \"kitabu\"."
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Unda umbo la udogo wa \"kitabu\"."
+           ],
+           "steps": [
+            [
+             "Kitabu ni ngeli ya KI-VI",
+             "Tafuta ngeli."
+            ],
+            [
+             "Udogo hutumia \"ki-\" au \"kiji-\"",
+             "kijitabu"
+            ],
+            [
+             "Wingi",
+             "vijitabu"
+            ]
+           ],
+           "a": "kijitabu (wingi: vijitabu)"
           },
           {
-           "k": "ol",
-           "items": [
-            "Kitabu ni ngeli ya KI-VI &nbsp;<i>(Tafuta ngeli.)</i>",
-            "Udogo hutumia \"ki-\" au \"kiji-\" &nbsp;<i>(kijitabu)</i>",
-            "Wingi &nbsp;<i>(vijitabu)</i>"
-           ]
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Unda udogo wa \"nyumba\" na \"mtoto\"."
+           ],
+           "steps": [
+            [
+             "nyumba → kijumba",
+             "ki- + jumba."
+            ],
+            [
+             "mtoto → kitoto",
+             "ki- + toto."
+            ],
+            [
+             "Tunga sentensi",
+             "Kijumba kile ni cha mvuvi. Kitoto kinacheza."
+            ]
+           ],
+           "a": "kijumba na kitoto"
           },
           {
-           "k": "p",
-           "p": "<b>Jibu:</b> kijitabu (wingi: vijitabu)"
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Unda udogo wa \"nyumba\" na \"mtoto\"."
-          },
-          {
-           "k": "ol",
-           "items": [
-            "nyumba → kijumba &nbsp;<i>(ki- + jumba.)</i>",
-            "mtoto → kitoto &nbsp;<i>(ki- + toto.)</i>",
-            "Tunga sentensi &nbsp;<i>(Kijumba kile ni cha mvuvi. Kitoto kinacheza.)</i>"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> kijumba na kitoto"
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 3.</b> Andika katika udogo: \"Kitabu kikubwa kiko mezani.\""
-          },
-          {
-           "k": "ol",
-           "items": [
-            "kitabu kikubwa → kijitabu kidogo &nbsp;<i>(Nomino na kivumishi vyote vinabadilika.)</i>",
-            "kiko mezani hubaki &nbsp;<i>(Hakuna mabadiliko.)</i>",
-            "Andika &nbsp;<i>(Kijitabu kidogo kiko mezani.)</i>"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Kijitabu kidogo kiko mezani."
+           "k": "wk",
+           "n": 3,
+           "q": [
+            "Andika katika udogo: \"Kitabu kikubwa kiko mezani.\""
+           ],
+           "steps": [
+            [
+             "kitabu kikubwa → kijitabu kidogo",
+             "Nomino na kivumishi vyote vinabadilika."
+            ],
+            [
+             "kiko mezani hubaki",
+             "Hakuna mabadiliko."
+            ],
+            [
+             "Andika",
+             "Kijitabu kidogo kiko mezani."
+            ]
+           ],
+           "a": "Kijitabu kidogo kiko mezani."
           }
          ]
         }

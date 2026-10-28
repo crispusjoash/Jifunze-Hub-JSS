@@ -76,7 +76,7 @@ for sub, mods in G8['place'].items():
             first = boards[0]; first['beats'].insert(0, pic_beat(first['title'], base[:3], sub, True)); total['lead'] += 1
             # Notes cards: one card per board; pictures that suit that board
             for pg in (nc['pages'] if nc else []):
-                if pg['type'] != 'npad' or pg['title'].endswith(('worked examples', 'mifano iliyotatuliwa')): continue
+                if pg['type'] != 'npad' or pg.get('worked') or pg['title'].endswith(('worked examples', 'mifano iliyotatuliwa')): continue
                 bd = next((x for x in boards if x['title'] == pg['title']), boards[0])
                 text = ' '.join(' '.join(texts(b) + [b.get('full', b['say'])]) for b in bd['beats'] if not b.get('photo'))
                 ks = list(dict.fromkeys(base[:2] + pick(text, base, set(base[:2]), sub, 2)))[:4]

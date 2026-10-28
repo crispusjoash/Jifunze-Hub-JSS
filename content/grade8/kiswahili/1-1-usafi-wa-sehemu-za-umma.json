@@ -330,11 +330,11 @@
        "title": "Kushiriki mahojiano kwa kuuliza na kujibu maswali ipasavyo: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Taja watu wawili katika mahojiano. (alama 2)",
+         "say": "Mfano \u0001. Taja watu wawili katika mahojiano. (alama 2)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -365,11 +365,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Mhoji na mhojiwa.",
+         "say": "Hatua ya \u0001. Mhoji na mhojiwa.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -404,7 +404,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -443,11 +443,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Mahojiano yana umuhimu gani?",
+         "say": "Mfano \u0001. Mahojiano yana umuhimu gani?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -478,11 +478,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Husaidia kupata habari kutoka kwa mtu.",
+         "say": "Hatua ya \u0001. Husaidia kupata habari kutoka kwa mtu.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -513,11 +513,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Mhoji huuliza maswali kwa adabu na husikiliza.",
+         "say": "Hatua ya \u0001. Mhoji huuliza maswali kwa adabu na husikiliza.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -548,11 +548,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Mhojiwa hujibu kwa ukweli na kwa sauti inayosikika.",
+         "say": "Hatua ya \u0001. Mhojiwa hujibu kwa ukweli na kwa sauti inayosikika.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -595,7 +595,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -718,51 +718,59 @@
       },
       {
        "type": "npad",
-       "title": "Kushiriki mahojiano kwa kuuliza na kujibu maswali ipasavyo: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_microphone",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Mhoji na mhojiwa.",
+          "why": ""
+         }
+        ],
+        "answer": "Mhoji na mhojiwa."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Taja watu wawili katika <b>mahojiano</b>.</p>"
-        },
-        {
-         "t": "<p>(alama 2)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. <b>Mhoji</b> na <b>mhojiwa</b>.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: <b>Mhoji</b> na <b>mhojiwa</b>.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. <b>Mahojiano</b> yana umuhimu gani?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Husaidia kupata habari kutoka kwa mtu.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. <b>Mhoji</b> huuliza maswali kwa adabu na husikiliza.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. <b>Mhojiwa</b> hujibu kwa ukweli na kwa sauti inayosikika.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Husaidia kupata habari kutoka kwa mtu.; <b>Mhoji</b> huuliza maswali kwa adabu na husikiliza.; <b>Mhojiwa</b> hujibu kwa ukweli na kwa sauti inayosikika.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Taja watu wawili katika mahojiano. (alama 2)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_microphone",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Husaidia kupata habari kutoka kwa mtu.",
+          "why": ""
+         },
+         {
+          "line": "Mhoji huuliza maswali kwa adabu na husikiliza.",
+          "why": ""
+         },
+         {
+          "line": "Mhojiwa hujibu kwa ukweli na kwa sauti inayosikika.",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Husaidia kupata habari kutoka kwa mtu.; Mhoji huuliza maswali kwa adabu na husikiliza.; Mhojiwa hujibu kwa ukweli na kwa sauti inayosikika."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Mahojiano yana umuhimu gani?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -912,62 +920,6 @@
             "sauti inayosikika",
             "mshukuru mhojiwa"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Taja watu wawili katika mahojiano. (alama 2)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Mhoji na mhojiwa."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Mhoji na mhojiwa."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Mahojiano yana umuhimu gani?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Hatua ya 1. Husaidia kupata habari kutoka kwa mtu."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Hatua ya 2. Mhoji huuliza maswali kwa adabu na husikiliza."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Hatua ya 3. Mhojiwa hujibu kwa ukweli na kwa sauti inayosikika."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Mhojiwa hujibu kwa ukweli na kwa sauti",
-            "inayosikika."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Husaidia kupata habari kutoka kwa mtu.; Mhoji huuliza maswali kwa adabu na husikiliza.; Mhojiwa hujibu kwa ukweli na kwa sauti inayosikika."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Mhojiwa hujibu kwa ukweli na kwa sauti",
-            "inayosikika."
-           ]
           }
          ],
          "full": 1
@@ -978,34 +930,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Taja watu wawili katika mahojiano. (alama 2)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Taja watu wawili katika mahojiano. (alama 2)"
+           ],
+           "steps": [
+            [
+             "Mhoji na mhojiwa.",
+             ""
+            ]
+           ],
+           "a": "Mhoji na mhojiwa."
           },
           {
-           "k": "ol",
-           "items": [
-            "Mhoji na mhojiwa."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Mhoji na mhojiwa."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Mahojiano yana umuhimu gani?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Husaidia kupata habari kutoka kwa mtu.",
-            "Mhoji huuliza maswali kwa adabu na husikiliza.",
-            "Mhojiwa hujibu kwa ukweli na kwa sauti inayosikika."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Husaidia kupata habari kutoka kwa mtu.; Mhoji huuliza maswali kwa adabu na husikiliza.; Mhojiwa hujibu kwa ukweli na kwa sauti inayosikika."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Mahojiano yana umuhimu gani?"
+           ],
+           "steps": [
+            [
+             "Husaidia kupata habari kutoka kwa mtu.",
+             ""
+            ],
+            [
+             "Mhoji huuliza maswali kwa adabu na husikiliza.",
+             ""
+            ],
+            [
+             "Mhojiwa hujibu kwa ukweli na kwa sauti inayosikika.",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Husaidia kupata habari kutoka kwa mtu.; Mhoji huuliza maswali kwa adabu na husikiliza.; Mhojiwa hujibu kwa ukweli na kwa sauti inayosikika."
           }
          ]
         }
@@ -1343,11 +1301,11 @@
        "title": "Kusoma kifungu cha simulizi na kujibu maswali ya ufahamu: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Taja hatua mbili za kusoma kwa ufahamu. (alama 2)",
+         "say": "Mfano \u0001. Taja hatua mbili za kusoma kwa ufahamu. (alama 2)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1378,11 +1336,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Kusoma kifungu kizima na kutafuta majibu.",
+         "say": "Hatua ya \u0001. Kusoma kifungu kizima na kutafuta majibu.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1417,7 +1375,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1456,11 +1414,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Unafanya nini ili kupata habari katika kifungu cha simulizi?",
+         "say": "Mfano \u0001. Unafanya nini ili kupata habari katika kifungu cha simulizi?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1499,11 +1457,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Soma kifungu kizima na maswali.",
+         "say": "Hatua ya \u0001. Soma kifungu kizima na maswali.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1534,11 +1492,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Dondoa nani, wapi, lini na nini.",
+         "say": "Hatua ya \u0001. Dondoa nani, wapi, lini na nini.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1569,11 +1527,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Panga matukio na ueleze maana ya msamiati.",
+         "say": "Hatua ya \u0001. Panga matukio na ueleze maana ya msamiati.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1608,7 +1566,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1720,51 +1678,59 @@
       },
       {
        "type": "npad",
-       "title": "Kusoma kifungu cha simulizi na kujibu maswali ya ufahamu: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_openbook",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Kusoma kifungu kizima na kutafuta majibu.",
+          "why": ""
+         }
+        ],
+        "answer": "Kusoma kifungu kizima na kutafuta majibu."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Taja hatua mbili za kusoma kwa ufahamu.</p>"
-        },
-        {
-         "t": "<p>(alama 2)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Kusoma kifungu kizima na kutafuta majibu.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Kusoma kifungu kizima na kutafuta majibu.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Unafanya nini ili kupata habari katika kifungu cha simulizi?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Soma kifungu kizima na maswali.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Dondoa nani, wapi, lini na nini.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Panga matukio na ueleze maana ya msamiati.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Soma kifungu kizima na maswali.; Dondoa nani, wapi, lini na nini.; Panga matukio na ueleze maana ya msamiati.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Taja hatua mbili za kusoma kwa ufahamu. (alama 2)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_openbook",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Soma kifungu kizima na maswali.",
+          "why": ""
+         },
+         {
+          "line": "Dondoa nani, wapi, lini na nini.",
+          "why": ""
+         },
+         {
+          "line": "Panga matukio na ueleze maana ya msamiati.",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Soma kifungu kizima na maswali.; Dondoa nani, wapi, lini na nini.; Panga matukio na ueleze maana ya msamiati."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Unafanya nini ili kupata habari katika kifungu cha simulizi?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -1898,46 +1864,6 @@
             "eleza maana kimuktadha",
             "tunga sentensi za msamiati"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Taja hatua mbili za kusoma kwa ufahamu. (alama 2)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Kusoma kifungu kizima na kutafuta majibu."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Kusoma kifungu kizima na kutafuta majibu."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Unafanya nini ili kupata habari katika kifungu cha simulizi?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Hatua ya 1. Soma kifungu kizima na maswali."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Hatua ya 2. Dondoa nani, wapi, lini na nini."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Hatua ya 3. Panga matukio na ueleze maana ya msamiati."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Soma kifungu kizima na maswali.; Dondoa nani, wapi, lini na nini.; Panga matukio na ueleze maana ya msamiati."
           }
          ],
          "full": 1
@@ -1948,34 +1874,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Taja hatua mbili za kusoma kwa ufahamu. (alama 2)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Taja hatua mbili za kusoma kwa ufahamu. (alama 2)"
+           ],
+           "steps": [
+            [
+             "Kusoma kifungu kizima na kutafuta majibu.",
+             ""
+            ]
+           ],
+           "a": "Kusoma kifungu kizima na kutafuta majibu."
           },
           {
-           "k": "ol",
-           "items": [
-            "Kusoma kifungu kizima na kutafuta majibu."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Kusoma kifungu kizima na kutafuta majibu."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Unafanya nini ili kupata habari katika kifungu cha simulizi?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Soma kifungu kizima na maswali.",
-            "Dondoa nani, wapi, lini na nini.",
-            "Panga matukio na ueleze maana ya msamiati."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Soma kifungu kizima na maswali.; Dondoa nani, wapi, lini na nini.; Panga matukio na ueleze maana ya msamiati."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Unafanya nini ili kupata habari katika kifungu cha simulizi?"
+           ],
+           "steps": [
+            [
+             "Soma kifungu kizima na maswali.",
+             ""
+            ],
+            [
+             "Dondoa nani, wapi, lini na nini.",
+             ""
+            ],
+            [
+             "Panga matukio na ueleze maana ya msamiati.",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Soma kifungu kizima na maswali.; Dondoa nani, wapi, lini na nini.; Panga matukio na ueleze maana ya msamiati."
           }
          ]
         }
@@ -2313,11 +2245,11 @@
        "title": "Kutumia alama ya hisi na ritifaa ipasavyo: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Andika sentensi moja yenye alama ya hisi. (alama 1)",
+         "say": "Mfano \u0001. Andika sentensi moja yenye alama ya hisi. (alama 1)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2348,11 +2280,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Safi sana!.",
+         "say": "Hatua ya \u0001. Safi sana!.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2387,7 +2319,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2426,11 +2358,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Alama ya hisi na ritifaa hutumiwa wapi?",
+         "say": "Mfano \u0001. Alama ya hisi na ritifaa hutumiwa wapi?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2461,11 +2393,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Alama ya hisi ( ! ): Mshangao, furaha, hasira, amri kali.",
+         "say": "Hatua ya \u0001. Alama ya hisi ( ! ): Mshangao, furaha, hasira, amri kali.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 2",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2504,11 +2436,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Ritifaa ( ' ): Herufi iliyoachwa, kama ng'ombe.",
+         "say": "Hatua ya \u0001. Ritifaa ( ' ): Herufi iliyoachwa, kama ng'ombe.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 2",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2543,7 +2475,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2664,51 +2596,55 @@
       },
       {
        "type": "npad",
-       "title": "Kutumia alama ya hisi na ritifaa ipasavyo: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_bubble",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Safi sana!",
+          "why": ""
+         }
+        ],
+        "answer": "Safi sana!"
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Andika sentensi moja yenye <b>alama ya hisi</b>.</p>"
-        },
-        {
-         "t": "<p>(alama 1)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Safi sana!.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Safi sana!</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. <b>Alama ya hisi</b> na <b>ritifaa</b> hutumiwa wapi?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. <b>Alama ya hisi</b> ( !</p>"
-        },
-        {
-         "t": "<p>): Mshangao, furaha, hasira, amri kali.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. <b>Ritifaa</b> ( ' ): Herufi iliyoachwa, kama ng'ombe.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: <b>Alama ya hisi</b> ( ! ): Mshangao, furaha, hasira, amri kali; <b>Ritifaa</b> ( ' ): Herufi iliyoachwa, kama ng'ombe</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Andika sentensi moja yenye alama ya hisi. (alama 1)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_bubble",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Alama ya hisi ( ! ): Mshangao, furaha, hasira, amri kali",
+          "why": ""
+         },
+         {
+          "line": "Ritifaa ( ' ): Herufi iliyoachwa, kama ng'ombe",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Alama ya hisi ( ! ): Mshangao, furaha, hasira, amri kali; Ritifaa ( ' ): Herufi iliyoachwa, kama ng'ombe"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Alama ya hisi na ritifaa hutumiwa wapi?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -2866,57 +2802,6 @@
             "tofauti na ng: ngoma",
             "Ng'ombe hawali taka"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Andika sentensi moja yenye alama ya hisi. (alama 1)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Safi sana!."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Safi sana!"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Alama ya hisi na ritifaa hutumiwa wapi?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 2.</b> Hatua ya 1. Alama ya hisi ( ! ): Mshangao, furaha, hasira, amri kali."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Alama ya hisi ( ! ): Mshangao, furaha, hasira,",
-            "amri kali"
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 2.</b> Hatua ya 2. Ritifaa ( ' ): Herufi iliyoachwa, kama ng'ombe."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Alama ya hisi ( ! ): Mshangao, furaha, hasira, amri kali; Ritifaa ( ' ): Herufi iliyoachwa, kama ng'ombe"
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "hasira, amri kali; Ritifaa ( ' ): Herufi",
-            "iliyoachwa, kama ng'ombe"
-           ]
           }
          ],
          "full": 1
@@ -2927,33 +2812,36 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Andika sentensi moja yenye alama ya hisi. (alama 1)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Andika sentensi moja yenye alama ya hisi. (alama 1)"
+           ],
+           "steps": [
+            [
+             "Safi sana!",
+             ""
+            ]
+           ],
+           "a": "Safi sana!"
           },
           {
-           "k": "ol",
-           "items": [
-            "Safi sana!"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Safi sana!"
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Alama ya hisi na ritifaa hutumiwa wapi?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Alama ya hisi ( ! ): Mshangao, furaha, hasira, amri kali",
-            "Ritifaa ( ' ): Herufi iliyoachwa, kama ng'ombe"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Alama ya hisi ( ! ): Mshangao, furaha, hasira, amri kali; Ritifaa ( ' ): Herufi iliyoachwa, kama ng'ombe"
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Alama ya hisi na ritifaa hutumiwa wapi?"
+           ],
+           "steps": [
+            [
+             "Alama ya hisi ( ! ): Mshangao, furaha, hasira, amri kali",
+             ""
+            ],
+            [
+             "Ritifaa ( ' ): Herufi iliyoachwa, kama ng'ombe",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Alama ya hisi ( ! ): Mshangao, furaha, hasira, amri kali; Ritifaa ( ' ): Herufi iliyoachwa, kama ng'ombe"
           }
          ]
         }
@@ -3274,11 +3162,11 @@
        "title": "Kutumia viwakilishi vya nafsi, vionyeshi na vya idadi ipasavyo: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Jaza nafasi kwa kiwakilishi cha nafsi: \"___ ninasoma kitabu.\"",
+         "say": "Mfano \u0001. Jaza nafasi kwa kiwakilishi cha nafsi: \"___ ninasoma kitabu.\"",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 3",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3317,11 +3205,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Tazama kiambishi cha nafsi katika kitenzi: ni-. ni- inaonyesha nafsi ya kwanza umoja.",
+         "say": "Hatua ya \u0001. Tazama kiambishi cha nafsi katika kitenzi: ni-. ni- inaonyesha nafsi ya kwanza umoja.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3360,11 +3248,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Kiwakilishi cha nafsi ya kwanza umoja ni \"mimi\". Nafsi ya kwanza.",
+         "say": "Hatua ya \u0001. Kiwakilishi cha nafsi ya kwanza umoja ni \"mimi\". Nafsi ya kwanza.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 2 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3411,11 +3299,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Andika sentensi kamili. Mimi ninasoma kitabu.",
+         "say": "Hatua ya \u0001. Andika sentensi kamili. Mimi ninasoma kitabu.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 3 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3458,7 +3346,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3497,11 +3385,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Chagua kionyeshi sahihi: \"___ (karibu) mtoto anacheza.\"",
+         "say": "Mfano \u0001. Chagua kionyeshi sahihi: \"___ (karibu) mtoto anacheza.\"",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 3",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3540,11 +3428,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Mtoto ni jina la ngeli ya A-WA. Tafuta ngeli kwanza.",
+         "say": "Hatua ya \u0001. Mtoto ni jina la ngeli ya A-WA. Tafuta ngeli kwanza.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3583,11 +3471,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Kitu kiko karibu, kwa hivyo tunatumia \"huyu\". Huyu = karibu; huyo = mbali kidogo; yule = mbali.",
+         "say": "Hatua ya \u0001. Kitu kiko karibu, kwa hivyo tunatumia \"huyu\". Huyu = karibu; huyo = mbali kidogo; yule = mbali.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3626,11 +3514,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Andika sentensi. Huyu mtoto anacheza.",
+         "say": "Hatua ya \u0001. Andika sentensi. Huyu mtoto anacheza.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3673,7 +3561,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3712,11 +3600,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 3. Andika sentensi hii katika wingi: \"Yule mwalimu ni mkarimu.\"",
+         "say": "Mfano \u0001. Andika sentensi hii katika wingi: \"Yule mwalimu ni mkarimu.\"",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 3 kati ya 3",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3755,11 +3643,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Badilisha \"mwalimu\" kuwa \"walimu\". Wingi wa ngeli ya A-WA.",
+         "say": "Hatua ya \u0001. Badilisha \"mwalimu\" kuwa \"walimu\". Wingi wa ngeli ya A-WA.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 3: step 1 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3798,11 +3686,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Badilisha \"yule\" kuwa \"wale\". Kionyeshi cha wingi.",
+         "say": "Hatua ya \u0001. Badilisha \"yule\" kuwa \"wale\". Kionyeshi cha wingi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 3: step 2 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3841,11 +3729,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Badilisha \"ni mkarimu\" kuwa \"ni wakarimu\". Kivumishi kinakubaliana na nomino.",
+         "say": "Hatua ya \u0001. Badilisha \"ni mkarimu\" kuwa \"ni wakarimu\". Kivumishi kinakubaliana na nomino.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 3: step 3 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3888,7 +3776,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 3: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3992,96 +3880,99 @@
       },
       {
        "type": "npad",
-       "title": "Kutumia viwakilishi vya nafsi, vionyeshi na vya idadi ipasavyo: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_people",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Tazama kiambishi cha nafsi katika kitenzi: ni-",
+          "why": "ni- inaonyesha nafsi ya kwanza umoja."
+         },
+         {
+          "line": "Kiwakilishi cha nafsi ya kwanza umoja ni \"mimi\"",
+          "why": "Nafsi ya kwanza."
+         },
+         {
+          "line": "Andika sentensi kamili",
+          "why": "Mimi ninasoma kitabu."
+         }
+        ],
+        "answer": "Mimi ninasoma kitabu."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Jaza nafasi kwa <b>kiwakilishi cha nafsi</b>: \"___ ninasoma kitabu.\"</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Tazama kiambishi cha nafsi katika kitenzi: ni-.</p>"
-        },
-        {
-         "t": "<p>ni- inaonyesha nafsi ya kwanza umoja.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. <b>Kiwakilishi cha nafsi</b> ya kwanza umoja ni \"mimi\".</p>"
-        },
-        {
-         "t": "<p>Nafsi ya kwanza.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Andika sentensi kamili.</p>"
-        },
-        {
-         "t": "<p>Mimi ninasoma kitabu.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Mimi ninasoma kitabu.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Chagua kionyeshi sahihi: \"___ (karibu) mtoto anacheza.\"</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Mtoto ni jina la ngeli ya A-WA.</p>"
-        },
-        {
-         "t": "<p>Tafuta ngeli kwanza.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Kitu kiko karibu, kwa hivyo tunatumia \"huyu\".</p>"
-        },
-        {
-         "t": "<p>Huyu = karibu; huyo = mbali kidogo; yule = mbali.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Andika sentensi.</p>"
-        },
-        {
-         "t": "<p>Huyu mtoto anacheza.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Huyu mtoto anacheza.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 3. Andika sentensi hii katika wingi: \"Yule mwalimu ni mkarimu.\"</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Badilisha \"mwalimu\" kuwa \"walimu\".</p>"
-        },
-        {
-         "t": "<p>Wingi wa ngeli ya A-WA.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Badilisha \"yule\" kuwa \"wale\".</p>"
-        },
-        {
-         "t": "<p>Kionyeshi cha wingi.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Badilisha \"ni mkarimu\" kuwa \"ni wakarimu\".</p>"
-        },
-        {
-         "t": "<p>Kivumishi kinakubaliana na nomino.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Wale walimu ni wakarimu.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Jaza nafasi kwa kiwakilishi cha nafsi: \"___ ninasoma kitabu.\"</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_people",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Mtoto ni jina la ngeli ya A-WA",
+          "why": "Tafuta ngeli kwanza."
+         },
+         {
+          "line": "Kitu kiko karibu, kwa hivyo tunatumia \"huyu\"",
+          "why": "Huyu = karibu; huyo = mbali kidogo; yule = mbali."
+         },
+         {
+          "line": "Andika sentensi",
+          "why": "Huyu mtoto anacheza."
+         }
+        ],
+        "answer": "Huyu mtoto anacheza."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Chagua kionyeshi sahihi: \"___ (karibu) mtoto anacheza.\"</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 3",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 3",
+        "diagram": "x_people",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Badilisha \"mwalimu\" kuwa \"walimu\"",
+          "why": "Wingi wa ngeli ya A-WA."
+         },
+         {
+          "line": "Badilisha \"yule\" kuwa \"wale\"",
+          "why": "Kionyeshi cha wingi."
+         },
+         {
+          "line": "Badilisha \"ni mkarimu\" kuwa \"ni wakarimu\"",
+          "why": "Kivumishi kinakubaliana na nomino."
+         }
+        ],
+        "answer": "Wale walimu ni wakarimu."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Andika sentensi hii katika wingi: \"Yule mwalimu ni mkarimu.\"</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -4266,154 +4157,6 @@
             "mmoja, wawili, wote",
             "wengi, wachache"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 3.</b> Mfano wa 1. Jaza nafasi kwa kiwakilishi cha nafsi: \"___ ninasoma kitabu.\""
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 3.</b> Hatua ya 1. Tazama kiambishi cha nafsi katika kitenzi: ni-. ni- inaonyesha nafsi ya kwanza umoja."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Tazama kiambishi cha nafsi katika kitenzi: ni-",
-            "ni- inaonyesha nafsi ya kwanza umoja."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 2 of 3.</b> Hatua ya 2. Kiwakilishi cha nafsi ya kwanza umoja ni \"mimi\". Nafsi ya kwanza."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Kiwakilishi cha nafsi ya kwanza umoja ni",
-            "\"mimi\"",
-            "Nafsi ya kwanza."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 3 of 3.</b> Hatua ya 3. Andika sentensi kamili. Mimi ninasoma kitabu."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Andika sentensi kamili",
-            "Mimi ninasoma kitabu."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Mimi ninasoma kitabu."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 3.</b> Mfano wa 2. Chagua kionyeshi sahihi: \"___ (karibu) mtoto anacheza.\""
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Chagua kionyeshi sahihi: \"___ (karibu) mtoto",
-            "anacheza.\""
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Hatua ya 1. Mtoto ni jina la ngeli ya A-WA. Tafuta ngeli kwanza."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Mtoto ni jina la ngeli ya A-WA",
-            "Tafuta ngeli kwanza."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Hatua ya 2. Kitu kiko karibu, kwa hivyo tunatumia \"huyu\". Huyu = karibu; huyo = mbali kidogo; yule = mbali."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Hatua ya 3. Andika sentensi. Huyu mtoto anacheza."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Andika sentensi",
-            "Huyu mtoto anacheza."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Huyu mtoto anacheza."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 3 kati ya 3.</b> Mfano wa 3. Andika sentensi hii katika wingi: \"Yule mwalimu ni mkarimu.\""
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 3: step 1 of 3.</b> Hatua ya 1. Badilisha \"mwalimu\" kuwa \"walimu\". Wingi wa ngeli ya A-WA."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Badilisha \"mwalimu\" kuwa \"walimu\"",
-            "Wingi wa ngeli ya A-WA."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 3: step 2 of 3.</b> Hatua ya 2. Badilisha \"yule\" kuwa \"wale\". Kionyeshi cha wingi."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Badilisha \"yule\" kuwa \"wale\"",
-            "Kionyeshi cha wingi."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 3: step 3 of 3.</b> Hatua ya 3. Badilisha \"ni mkarimu\" kuwa \"ni wakarimu\". Kivumishi kinakubaliana na nomino."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Badilisha \"ni mkarimu\" kuwa \"ni wakarimu\"",
-            "Kivumishi kinakubaliana na nomino."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 3: answer.</b> Basi jibu ni: Wale walimu ni wakarimu."
           }
          ],
          "full": 1
@@ -4424,52 +4167,70 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Jaza nafasi kwa kiwakilishi cha nafsi: \"___ ninasoma kitabu.\""
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Jaza nafasi kwa kiwakilishi cha nafsi: \"___ ninasoma kitabu.\""
+           ],
+           "steps": [
+            [
+             "Tazama kiambishi cha nafsi katika kitenzi: ni-",
+             "ni- inaonyesha nafsi ya kwanza umoja."
+            ],
+            [
+             "Kiwakilishi cha nafsi ya kwanza umoja ni \"mimi\"",
+             "Nafsi ya kwanza."
+            ],
+            [
+             "Andika sentensi kamili",
+             "Mimi ninasoma kitabu."
+            ]
+           ],
+           "a": "Mimi ninasoma kitabu."
           },
           {
-           "k": "ol",
-           "items": [
-            "Tazama kiambishi cha nafsi katika kitenzi: ni- &nbsp;<i>(ni- inaonyesha nafsi ya kwanza umoja.)</i>",
-            "Kiwakilishi cha nafsi ya kwanza umoja ni \"mimi\" &nbsp;<i>(Nafsi ya kwanza.)</i>",
-            "Andika sentensi kamili &nbsp;<i>(Mimi ninasoma kitabu.)</i>"
-           ]
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Chagua kionyeshi sahihi: \"___ (karibu) mtoto anacheza.\""
+           ],
+           "steps": [
+            [
+             "Mtoto ni jina la ngeli ya A-WA",
+             "Tafuta ngeli kwanza."
+            ],
+            [
+             "Kitu kiko karibu, kwa hivyo tunatumia \"huyu\"",
+             "Huyu = karibu; huyo = mbali kidogo; yule = mbali."
+            ],
+            [
+             "Andika sentensi",
+             "Huyu mtoto anacheza."
+            ]
+           ],
+           "a": "Huyu mtoto anacheza."
           },
           {
-           "k": "p",
-           "p": "<b>Jibu:</b> Mimi ninasoma kitabu."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Chagua kionyeshi sahihi: \"___ (karibu) mtoto anacheza.\""
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Mtoto ni jina la ngeli ya A-WA &nbsp;<i>(Tafuta ngeli kwanza.)</i>",
-            "Kitu kiko karibu, kwa hivyo tunatumia \"huyu\" &nbsp;<i>(Huyu = karibu; huyo = mbali kidogo; yule = mbali.)</i>",
-            "Andika sentensi &nbsp;<i>(Huyu mtoto anacheza.)</i>"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Huyu mtoto anacheza."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 3.</b> Andika sentensi hii katika wingi: \"Yule mwalimu ni mkarimu.\""
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Badilisha \"mwalimu\" kuwa \"walimu\" &nbsp;<i>(Wingi wa ngeli ya A-WA.)</i>",
-            "Badilisha \"yule\" kuwa \"wale\" &nbsp;<i>(Kionyeshi cha wingi.)</i>",
-            "Badilisha \"ni mkarimu\" kuwa \"ni wakarimu\" &nbsp;<i>(Kivumishi kinakubaliana na nomino.)</i>"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Wale walimu ni wakarimu."
+           "k": "wk",
+           "n": 3,
+           "q": [
+            "Andika sentensi hii katika wingi: \"Yule mwalimu ni mkarimu.\""
+           ],
+           "steps": [
+            [
+             "Badilisha \"mwalimu\" kuwa \"walimu\"",
+             "Wingi wa ngeli ya A-WA."
+            ],
+            [
+             "Badilisha \"yule\" kuwa \"wale\"",
+             "Kionyeshi cha wingi."
+            ],
+            [
+             "Badilisha \"ni mkarimu\" kuwa \"ni wakarimu\"",
+             "Kivumishi kinakubaliana na nomino."
+            ]
+           ],
+           "a": "Wale walimu ni wakarimu."
           }
          ]
         }

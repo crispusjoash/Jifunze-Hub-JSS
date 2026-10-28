@@ -205,11 +205,11 @@
        "title": "Kushiriki mjadala kwa kuzingatia vipengele vifaavyo vya kusikiliza na kuchangia: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Taja vipengele viwili vya kuzingatia unaposikiliza mjadala. (alama 2)",
+         "say": "Mfano \u0001. Taja vipengele viwili vya kuzingatia unaposikiliza mjadala. (alama 2)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -248,11 +248,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Kutega sikio na kuandika mambo muhimu.",
+         "say": "Hatua ya \u0001. Kutega sikio na kuandika mambo muhimu.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -287,7 +287,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -326,11 +326,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Je, unazingatia nini wakati wa kusikiliza na kuchangia mjadala?",
+         "say": "Mfano \u0001. Je, unazingatia nini wakati wa kusikiliza na kuchangia mjadala?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -369,11 +369,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Kusikiliza: tega sikio, usikatize, andika mambo muhimu.",
+         "say": "Hatua ya \u0001. Kusikiliza: tega sikio, usikatize, andika mambo muhimu.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -412,11 +412,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Kuchangia: subiri zamu, toa hoja kwa utaratibu, tetea kwa mifano.",
+         "say": "Hatua ya \u0001. Kuchangia: subiri zamu, toa hoja kwa utaratibu, tetea kwa mifano.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -455,11 +455,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Heshimu maoni ya wengine na utumie lugha ya adabu.",
+         "say": "Hatua ya \u0001. Heshimu maoni ya wengine na utumie lugha ya adabu.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -502,7 +502,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -579,18 +579,26 @@
        "title": "Kusikiliza na Kujibu Mjadala",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_bubble",
+         "label": "Mazungumzo",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_ear",
+         "label": "Kusikiliza",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_mouth",
+         "label": "Kuzungumza",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -599,55 +607,64 @@
         {
          "t": "<p>Unapochangia <b>mjadala</b>, subiri zamu yako, tumia sauti inayosikika, toa hoja zako kwa utaratibu na uzitetee kwa mifano. Heshimu maoni ya wengine hata kama hukubaliani nao, na utumie lugha ya adabu.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Kushiriki mjadala kwa kuzingatia vipengele vifaavyo vya kusikiliza na kuchangia: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_bubble",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Kutega sikio na kuandika mambo muhimu.",
+          "why": ""
+         }
+        ],
+        "answer": "Kutega sikio na kuandika mambo muhimu."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Taja vipengele viwili vya kuzingatia unaposikiliza <b>mjadala</b>.</p>"
-        },
-        {
-         "t": "<p>(alama 2)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Kutega sikio na kuandika mambo muhimu.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Kutega sikio na kuandika mambo muhimu.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Je, unazingatia nini wakati wa kusikiliza na kuchangia <b>mjadala</b>?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Kusikiliza: tega sikio, usikatize, andika mambo muhimu.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Kuchangia: subiri zamu, toa hoja kwa utaratibu, tetea kwa mifano.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Heshimu maoni ya wengine na utumie lugha ya adabu.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Kusikiliza: tega sikio, usikatize, andika mambo muhimu.; Kuchangia: subiri zamu, toa hoja kwa utaratibu, tetea kwa...; Heshimu maoni ya wengine na utumie lugha ya adabu.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Taja vipengele viwili vya kuzingatia unaposikiliza mjadala. (alama 2)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_bubble",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Kusikiliza: tega sikio, usikatize, andika mambo muhimu.",
+          "why": ""
+         },
+         {
+          "line": "Kuchangia: subiri zamu, toa hoja kwa utaratibu, tetea kwa mifano.",
+          "why": ""
+         },
+         {
+          "line": "Heshimu maoni ya wengine na utumie lugha ya adabu.",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Kusikiliza: tega sikio, usikatize, andika mambo muhimu.; Kuchangia: subiri zamu, toa hoja kwa utaratibu, tetea kwa...; Heshimu maoni ya wengine na utumie lugha ya adabu."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Je, unazingatia nini wakati wa kusikiliza na kuchangia mjadala?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -770,86 +787,6 @@
             "tetea hoja kwa mifano",
             "tumia lugha ya adabu"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Taja vipengele viwili vya kuzingatia unaposikiliza mjadala. (alama 2)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Kutega sikio na kuandika mambo muhimu."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Kutega sikio na kuandika mambo muhimu."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Je, unazingatia nini wakati wa kusikiliza na kuchangia mjadala?"
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Je, unazingatia nini wakati wa kusikiliza na",
-            "kuchangia mjadala?"
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Hatua ya 1. Kusikiliza: tega sikio, usikatize, andika mambo muhimu."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Kusikiliza: tega sikio, usikatize, andika",
-            "mambo muhimu."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Hatua ya 2. Kuchangia: subiri zamu, toa hoja kwa utaratibu, tetea kwa mifano."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Kuchangia: subiri zamu, toa hoja kwa",
-            "utaratibu, tetea kwa mifano."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Hatua ya 3. Heshimu maoni ya wengine na utumie lugha ya adabu."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Heshimu maoni ya wengine na utumie lugha ya",
-            "adabu."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Kusikiliza: tega sikio, usikatize, andika mambo muhimu.; Kuchangia: subiri zamu, toa hoja kwa utaratibu, tetea kwa...; Heshimu maoni ya wengine na utumie lugha ya adabu."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Muhtasari: Kusikiliza: tega sikio, usikatize,",
-            "wengine na utumie lugha ya adabu."
-           ]
           }
          ],
          "full": 1
@@ -860,34 +797,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Taja vipengele viwili vya kuzingatia unaposikiliza mjadala. (alama 2)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Taja vipengele viwili vya kuzingatia unaposikiliza mjadala. (alama 2)"
+           ],
+           "steps": [
+            [
+             "Kutega sikio na kuandika mambo muhimu.",
+             ""
+            ]
+           ],
+           "a": "Kutega sikio na kuandika mambo muhimu."
           },
           {
-           "k": "ol",
-           "items": [
-            "Kutega sikio na kuandika mambo muhimu."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Kutega sikio na kuandika mambo muhimu."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Je, unazingatia nini wakati wa kusikiliza na kuchangia mjadala?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Kusikiliza: tega sikio, usikatize, andika mambo muhimu.",
-            "Kuchangia: subiri zamu, toa hoja kwa utaratibu, tetea kwa mifano.",
-            "Heshimu maoni ya wengine na utumie lugha ya adabu."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Kusikiliza: tega sikio, usikatize, andika mambo muhimu.; Kuchangia: subiri zamu, toa hoja kwa utaratibu, tetea kwa...; Heshimu maoni ya wengine na utumie lugha ya adabu."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Je, unazingatia nini wakati wa kusikiliza na kuchangia mjadala?"
+           ],
+           "steps": [
+            [
+             "Kusikiliza: tega sikio, usikatize, andika mambo muhimu.",
+             ""
+            ],
+            [
+             "Kuchangia: subiri zamu, toa hoja kwa utaratibu, tetea kwa mifano.",
+             ""
+            ],
+            [
+             "Heshimu maoni ya wengine na utumie lugha ya adabu.",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Kusikiliza: tega sikio, usikatize, andika mambo muhimu.; Kuchangia: subiri zamu, toa hoja kwa utaratibu, tetea kwa...; Heshimu maoni ya wengine na utumie lugha ya adabu."
           }
          ]
         }
@@ -1162,11 +1105,11 @@
        "title": "Kudondoa habari mahususi, kupanga matukio na kufasiri kifungu cha simulizi: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Eleza hatua mbili za kupata habari katika kifungu cha simulizi. (alama 2)",
+         "say": "Mfano \u0001. Eleza hatua mbili za kupata habari katika kifungu cha simulizi. (alama 2)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1205,11 +1148,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Kusoma kifungu kizima na kudondoa habari mahususi.",
+         "say": "Hatua ya \u0001. Kusoma kifungu kizima na kudondoa habari mahususi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1252,7 +1195,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1291,11 +1234,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Unafanya nini ili kupata habari zilizo katika kifungu cha simulizi kwa usahihi?",
+         "say": "Mfano \u0001. Unafanya nini ili kupata habari zilizo katika kifungu cha simulizi kwa usahihi?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1334,11 +1277,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Soma kifungu kizima kisha usome swali kwa makini.",
+         "say": "Hatua ya \u0001. Soma kifungu kizima kisha usome swali kwa makini.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1377,11 +1320,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Dondoa habari mahususi: nani, wapi, lini, nini.",
+         "say": "Hatua ya \u0001. Dondoa habari mahususi: nani, wapi, lini, nini.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1420,11 +1363,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Panga matukio kwa mfuatano na tabiri yatakayofuata.",
+         "say": "Hatua ya \u0001. Panga matukio kwa mfuatano na tabiri yatakayofuata.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1463,11 +1406,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 4. Eleza maana ya maneno kulingana na matumizi yake.",
+         "say": "Hatua ya \u0001. Eleza maana ya maneno kulingana na matumizi yake.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 4 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1510,7 +1453,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1624,54 +1567,63 @@
       },
       {
        "type": "npad",
-       "title": "Kudondoa habari mahususi, kupanga matukio na kufasiri kifungu cha simulizi: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_dustbin",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Kusoma kifungu kizima na kudondoa habari mahususi.",
+          "why": ""
+         }
+        ],
+        "answer": "Kusoma kifungu kizima na kudondoa habari mahususi."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Eleza hatua mbili za kupata habari katika kifungu cha <b>simulizi</b>.</p>"
-        },
-        {
-         "t": "<p>(alama 2)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Kusoma kifungu kizima na kudondoa habari mahususi.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Kusoma kifungu kizima na kudondoa habari mahususi.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Unafanya nini ili kupata habari zilizo katika kifungu cha <b>simulizi</b> kwa usahihi?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Soma kifungu kizima kisha usome swali kwa makini.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Dondoa habari mahususi: nani, wapi, lini, nini.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Panga matukio kwa mfuatano na tabiri yatakayofuata.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 4. Eleza maana ya maneno kulingana na matumizi yake.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Soma kifungu kizima kisha usome swali kwa makini.; Dondoa habari mahususi: nani, wapi, lini, nini.; Panga matukio kwa mfuatano na tabiri yatakayofuata.; Eleza maana ya maneno kulingana na matumizi...</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Eleza hatua mbili za kupata habari katika kifungu cha simulizi. (alama 2)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_dustbin",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Soma kifungu kizima kisha usome swali kwa makini.",
+          "why": ""
+         },
+         {
+          "line": "Dondoa habari mahususi: nani, wapi, lini, nini.",
+          "why": ""
+         },
+         {
+          "line": "Panga matukio kwa mfuatano na tabiri yatakayofuata.",
+          "why": ""
+         },
+         {
+          "line": "Eleza maana ya maneno kulingana na matumizi yake.",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Soma kifungu kizima kisha usome swali kwa makini.; Dondoa habari mahususi: nani, wapi, lini, nini.; Panga matukio kwa mfuatano na tabiri yatakayofuata.; Eleza maana ya maneno kulingana na matumizi..."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Unafanya nini ili kupata habari zilizo katika kifungu cha simulizi kwa usahihi?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -1774,99 +1726,6 @@
             "eleza maana kimuktadha",
             "tunga sentensi kwa msamiati mpya"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Eleza hatua mbili za kupata habari katika kifungu cha simulizi. (alama 2)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Kusoma kifungu kizima na kudondoa habari mahususi."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Kusoma kifungu kizima na kudondoa habari",
-            "mahususi."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Kusoma kifungu kizima na kudondoa habari mahususi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Unafanya nini ili kupata habari zilizo katika kifungu cha simulizi kwa usahihi?"
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Unafanya nini ili kupata habari zilizo katika",
-            "kifungu cha simulizi kwa usahihi?"
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 4.</b> Hatua ya 1. Soma kifungu kizima kisha usome swali kwa makini."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Soma kifungu kizima kisha usome swali kwa",
-            "makini."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 4.</b> Hatua ya 2. Dondoa habari mahususi: nani, wapi, lini, nini."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Dondoa habari mahususi: nani, wapi, lini,",
-            "nini."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 4.</b> Hatua ya 3. Panga matukio kwa mfuatano na tabiri yatakayofuata."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Panga matukio kwa mfuatano na tabiri",
-            "yatakayofuata."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 4 of 4.</b> Hatua ya 4. Eleza maana ya maneno kulingana na matumizi yake."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Eleza maana ya maneno kulingana na matumizi",
-            "yake."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Soma kifungu kizima kisha usome swali kwa makini.; Dondoa habari mahususi: nani, wapi, lini, nini.; Panga matukio kwa mfuatano na tabiri yatakayofuata.; Eleza maana ya maneno kulingana na matumizi..."
           }
          ],
          "full": 1
@@ -1877,35 +1736,44 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Eleza hatua mbili za kupata habari katika kifungu cha simulizi. (alama 2)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Eleza hatua mbili za kupata habari katika kifungu cha simulizi. (alama 2)"
+           ],
+           "steps": [
+            [
+             "Kusoma kifungu kizima na kudondoa habari mahususi.",
+             ""
+            ]
+           ],
+           "a": "Kusoma kifungu kizima na kudondoa habari mahususi."
           },
           {
-           "k": "ol",
-           "items": [
-            "Kusoma kifungu kizima na kudondoa habari mahususi."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Kusoma kifungu kizima na kudondoa habari mahususi."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Unafanya nini ili kupata habari zilizo katika kifungu cha simulizi kwa usahihi?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Soma kifungu kizima kisha usome swali kwa makini.",
-            "Dondoa habari mahususi: nani, wapi, lini, nini.",
-            "Panga matukio kwa mfuatano na tabiri yatakayofuata.",
-            "Eleza maana ya maneno kulingana na matumizi yake."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Soma kifungu kizima kisha usome swali kwa makini.; Dondoa habari mahususi: nani, wapi, lini, nini.; Panga matukio kwa mfuatano na tabiri yatakayofuata.; Eleza maana ya maneno kulingana na matumizi..."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Unafanya nini ili kupata habari zilizo katika kifungu cha simulizi kwa usahihi?"
+           ],
+           "steps": [
+            [
+             "Soma kifungu kizima kisha usome swali kwa makini.",
+             ""
+            ],
+            [
+             "Dondoa habari mahususi: nani, wapi, lini, nini.",
+             ""
+            ],
+            [
+             "Panga matukio kwa mfuatano na tabiri yatakayofuata.",
+             ""
+            ],
+            [
+             "Eleza maana ya maneno kulingana na matumizi yake.",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Soma kifungu kizima kisha usome swali kwa makini.; Dondoa habari mahususi: nani, wapi, lini, nini.; Panga matukio kwa mfuatano na tabiri yatakayofuata.; Eleza maana ya maneno kulingana na matumizi..."
           }
          ]
         }
@@ -2118,11 +1986,11 @@
        "title": "Kutumia alama ya koloni na semi koloni ipasavyo katika matini: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Andika sentensi moja yenye koloni. (alama 2)",
+         "say": "Mfano \u0001. Andika sentensi moja yenye koloni. (alama 2)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2153,11 +2021,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Nilibeba vifaa hivi: ufagio, reki na mfuko.",
+         "say": "Hatua ya \u0001. Nilibeba vifaa hivi: ufagio, reki na mfuko.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2192,7 +2060,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2231,11 +2099,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Je, alama ya koloni na semi koloni hutumiwa wapi katika maandishi?",
+         "say": "Mfano \u0001. Je, alama ya koloni na semi koloni hutumiwa wapi katika maandishi?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2274,11 +2142,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Koloni ( : ): Kabla ya orodha, maelezo, baada ya salamu ya barua rasmi, kati ya saa na dakika.",
+         "say": "Hatua ya \u0001. Koloni ( : ): Kabla ya orodha, maelezo, baada ya salamu ya barua rasmi, kati ya saa na dakika.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 2",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2325,11 +2193,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Semi koloni ( ; ): Kutenganisha sehemu zinazohusiana za sentensi na vipengee virefu.",
+         "say": "Hatua ya \u0001. Semi koloni ( ; ): Kutenganisha sehemu zinazohusiana za sentensi na vipengee virefu.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 2",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2372,7 +2240,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2441,18 +2309,26 @@
        "title": "Viakifishi: Koloni na Semi Koloni",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_checklist",
+         "label": "Orodha",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_punct",
+         "label": "Alama za uandishi",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_bubble",
+         "label": "Mazungumzo",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -2467,52 +2343,60 @@
         {
          "t": "<p>Mfano: Tulisafisha darasa; tulipanga madawati; kisha tukaenda nyumbani.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Kutumia alama ya koloni na semi koloni ipasavyo katika matini: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_checklist",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Nilibeba vifaa hivi: ufagio, reki na mfuko.",
+          "why": ""
+         }
+        ],
+        "answer": "Nilibeba vifaa hivi: ufagio, reki na mfuko."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Andika sentensi moja yenye <b>koloni</b>.</p>"
-        },
-        {
-         "t": "<p>(alama 2)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Nilibeba vifaa hivi: ufagio, reki na mfuko.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Nilibeba vifaa hivi: ufagio, reki na mfuko.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Je, alama ya <b>koloni</b> na <b>semi koloni</b> hutumiwa wapi katika maandishi?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. <b>Koloni</b> ( : ): Kabla ya orodha, maelezo, baada ya salamu ya barua rasmi, kati ya saa na dakika.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. <b>Semi koloni</b> ( ; ): Kutenganisha sehemu zinazohusiana za sentensi na vipengee virefu.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: <b>Koloni</b> ( : ): Kabla ya orodha, maelezo, baada ya salamu ya...; <b>Semi koloni</b> ( ; ): Kutenganisha sehemu zinazohusiana za...</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Andika sentensi moja yenye koloni. (alama 2)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_checklist",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Koloni ( : ): Kabla ya orodha, maelezo, baada ya salamu ya barua rasmi, kati ya saa na dakika",
+          "why": ""
+         },
+         {
+          "line": "Semi koloni ( ; ): Kutenganisha sehemu zinazohusiana za sentensi na vipengee virefu",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Koloni ( : ): Kabla ya orodha, maelezo, baada ya salamu ya...; Semi koloni ( ; ): Kutenganisha sehemu zinazohusiana za..."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Je, alama ya koloni na semi koloni hutumiwa wapi katika maandishi?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -2638,66 +2522,6 @@
             "ni kubwa kuliko koma",
             "ni ndogo kuliko kikomo"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Andika sentensi moja yenye koloni. (alama 2)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Nilibeba vifaa hivi: ufagio, reki na mfuko."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Nilibeba vifaa hivi: ufagio, reki na mfuko."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Je, alama ya koloni na semi koloni hutumiwa wapi katika maandishi?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 2.</b> Hatua ya 1. Koloni ( : ): Kabla ya orodha, maelezo, baada ya salamu ya barua rasmi, kati ya saa na dakika."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Koloni ( : ): Kabla ya orodha, maelezo, baada",
-            "ya salamu ya barua rasmi, kati ya saa na",
-            "dakika"
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 2.</b> Hatua ya 2. Semi koloni ( ; ): Kutenganisha sehemu zinazohusiana za sentensi na vipengee virefu."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Semi koloni ( ; ): Kutenganisha sehemu",
-            "zinazohusiana za sentensi na vipengee virefu"
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Koloni ( : ): Kabla ya orodha, maelezo, baada ya salamu ya...; Semi koloni ( ; ): Kutenganisha sehemu zinazohusiana za..."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "baada ya salamu ya...; Semi koloni ( ; ):",
-            "Kutenganisha sehemu zinazohusiana za..."
-           ]
           }
          ],
          "full": 1
@@ -2708,33 +2532,36 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Andika sentensi moja yenye koloni. (alama 2)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Andika sentensi moja yenye koloni. (alama 2)"
+           ],
+           "steps": [
+            [
+             "Nilibeba vifaa hivi: ufagio, reki na mfuko.",
+             ""
+            ]
+           ],
+           "a": "Nilibeba vifaa hivi: ufagio, reki na mfuko."
           },
           {
-           "k": "ol",
-           "items": [
-            "Nilibeba vifaa hivi: ufagio, reki na mfuko."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Nilibeba vifaa hivi: ufagio, reki na mfuko."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Je, alama ya koloni na semi koloni hutumiwa wapi katika maandishi?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Koloni ( : ): Kabla ya orodha, maelezo, baada ya salamu ya barua rasmi, kati ya saa na dakika",
-            "Semi koloni ( ; ): Kutenganisha sehemu zinazohusiana za sentensi na vipengee virefu"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Koloni ( : ): Kabla ya orodha, maelezo, baada ya salamu ya...; Semi koloni ( ; ): Kutenganisha sehemu zinazohusiana za..."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Je, alama ya koloni na semi koloni hutumiwa wapi katika maandishi?"
+           ],
+           "steps": [
+            [
+             "Koloni ( : ): Kabla ya orodha, maelezo, baada ya salamu ya barua rasmi, kati ya saa na dakika",
+             ""
+            ],
+            [
+             "Semi koloni ( ; ): Kutenganisha sehemu zinazohusiana za sentensi na vipengee virefu",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Koloni ( : ): Kabla ya orodha, maelezo, baada ya salamu ya...; Semi koloni ( ; ): Kutenganisha sehemu zinazohusiana za..."
           }
          ]
         }
@@ -2947,11 +2774,11 @@
        "title": "Kutumia vihusishi vya mahali na vya wakati ipasavyo katika matini: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Taja vihusishi viwili vya mahali. (alama 2)",
+         "say": "Mfano \u0001. Taja vihusishi viwili vya mahali. (alama 2)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2982,11 +2809,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Juu ya na ndani ya.",
+         "say": "Hatua ya \u0001. Juu ya na ndani ya.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3021,7 +2848,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3060,11 +2887,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Je, ni wakati gani tunatumia vihusishi vya mahali na vya wakati?",
+         "say": "Mfano \u0001. Je, ni wakati gani tunatumia vihusishi vya mahali na vya wakati?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3103,11 +2930,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Vya mahali: juu ya, chini ya, ndani ya, nje ya, karibu na, mbele ya.",
+         "say": "Hatua ya \u0001. Vya mahali: juu ya, chini ya, ndani ya, nje ya, karibu na, mbele ya.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3146,11 +2973,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Vya wakati: kabla ya, baada ya, wakati wa, tangu, hadi.",
+         "say": "Hatua ya \u0001. Vya wakati: kabla ya, baada ya, wakati wa, tangu, hadi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3189,11 +3016,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Tunavitumia kuonyesha mahali au wakati wa jambo.",
+         "say": "Hatua ya \u0001. Tunavitumia kuonyesha mahali au wakati wa jambo.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3236,7 +3063,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3313,18 +3140,26 @@
        "title": "Vihusishi vya Mahali na Wakati",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_box",
+         "label": "Mpira juu ya sanduku",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_abc",
+         "label": "Herufi",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_clock",
+         "label": "Saa",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -3339,55 +3174,64 @@
         {
          "t": "<p>Kabla ya kula, osha mikono yako.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Kutumia vihusishi vya mahali na vya wakati ipasavyo katika matini: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_box",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Juu ya na ndani ya.",
+          "why": ""
+         }
+        ],
+        "answer": "Juu ya na ndani ya."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Taja vihusishi viwili vya mahali.</p>"
-        },
-        {
-         "t": "<p>(alama 2)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Juu ya na ndani ya.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Juu ya na ndani ya.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Je, ni wakati gani tunatumia vihusishi vya mahali na vya wakati?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Vya mahali: juu ya, chini ya, ndani ya, nje ya, karibu na, mbele ya.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Vya wakati: kabla ya, baada ya, wakati wa, tangu, hadi.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Tunavitumia kuonyesha mahali au wakati wa jambo.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Vya mahali: juu ya, chini ya, ndani ya, nje ya, karibu na...; Vya wakati: kabla ya, baada ya, wakati wa, tangu, hadi.; Tunavitumia kuonyesha mahali au wakati wa jambo.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Taja vihusishi viwili vya mahali. (alama 2)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_box",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Vya mahali: juu ya, chini ya, ndani ya, nje ya, karibu na, mbele ya.",
+          "why": ""
+         },
+         {
+          "line": "Vya wakati: kabla ya, baada ya, wakati wa, tangu, hadi.",
+          "why": ""
+         },
+         {
+          "line": "Tunavitumia kuonyesha mahali au wakati wa jambo.",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Vya mahali: juu ya, chini ya, ndani ya, nje ya, karibu na...; Vya wakati: kabla ya, baada ya, wakati wa, tangu, hadi.; Tunavitumia kuonyesha mahali au wakati wa jambo."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Je, ni wakati gani tunatumia vihusishi vya mahali na vya wakati?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -3526,70 +3370,6 @@
             "tangu, mpaka, hadi",
             "baada ya masomo"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Taja vihusishi viwili vya mahali. (alama 2)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Juu ya na ndani ya."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Juu ya na ndani ya."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Je, ni wakati gani tunatumia vihusishi vya mahali na vya wakati?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Hatua ya 1. Vya mahali: juu ya, chini ya, ndani ya, nje ya, karibu na, mbele ya."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Vya mahali: juu ya, chini ya, ndani ya, nje",
-            "ya, karibu na, mbele ya."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Hatua ya 2. Vya wakati: kabla ya, baada ya, wakati wa, tangu, hadi."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Vya wakati: kabla ya, baada ya, wakati wa,",
-            "tangu, hadi."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Hatua ya 3. Tunavitumia kuonyesha mahali au wakati wa jambo."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Tunavitumia kuonyesha mahali au wakati wa",
-            "jambo."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Vya mahali: juu ya, chini ya, ndani ya, nje ya, karibu na...; Vya wakati: kabla ya, baada ya, wakati wa, tangu, hadi.; Tunavitumia kuonyesha mahali au wakati wa jambo."
           }
          ],
          "full": 1
@@ -3600,34 +3380,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Taja vihusishi viwili vya mahali. (alama 2)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Taja vihusishi viwili vya mahali. (alama 2)"
+           ],
+           "steps": [
+            [
+             "Juu ya na ndani ya.",
+             ""
+            ]
+           ],
+           "a": "Juu ya na ndani ya."
           },
           {
-           "k": "ol",
-           "items": [
-            "Juu ya na ndani ya."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Juu ya na ndani ya."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Je, ni wakati gani tunatumia vihusishi vya mahali na vya wakati?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Vya mahali: juu ya, chini ya, ndani ya, nje ya, karibu na, mbele ya.",
-            "Vya wakati: kabla ya, baada ya, wakati wa, tangu, hadi.",
-            "Tunavitumia kuonyesha mahali au wakati wa jambo."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Vya mahali: juu ya, chini ya, ndani ya, nje ya, karibu na...; Vya wakati: kabla ya, baada ya, wakati wa, tangu, hadi.; Tunavitumia kuonyesha mahali au wakati wa jambo."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Je, ni wakati gani tunatumia vihusishi vya mahali na vya wakati?"
+           ],
+           "steps": [
+            [
+             "Vya mahali: juu ya, chini ya, ndani ya, nje ya, karibu na, mbele ya.",
+             ""
+            ],
+            [
+             "Vya wakati: kabla ya, baada ya, wakati wa, tangu, hadi.",
+             ""
+            ],
+            [
+             "Tunavitumia kuonyesha mahali au wakati wa jambo.",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Vya mahali: juu ya, chini ya, ndani ya, nje ya, karibu na...; Vya wakati: kabla ya, baada ya, wakati wa, tangu, hadi.; Tunavitumia kuonyesha mahali au wakati wa jambo."
           }
          ]
         }

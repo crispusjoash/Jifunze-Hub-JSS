@@ -296,7 +296,38 @@ def dtgraph(points=((0, 0), (2, 100), (3, 100), (5, 0)), xl='time (h)', yl='dist
 def freqtable(labels, freq, title=''):
     return bars(labels, freq, title)
 
-GEN = dict(numberline=numberline, grid=grid, bars=bars, fractionbar=fractionbar, ratiobar=ratiobar, formula=formula, rect=rect, triangle=triangle, circle=circle, cuboid=cuboid, cylinder=cylinder,
+
+def polygon(n=6, side=6, unit='cm', title=''):
+    c = Cv(); cx, cy, R = 500, 350, 215
+    if title: c.title(title)
+    pts = [(cx + R * math.sin(2 * math.pi * i / n), cy - R * math.cos(2 * math.pi * i / n)) for i in range(n)]
+    c.poly(pts, BL, 8, (225, 236, 255))
+    for p_ in pts: c.line((cx, cy), p_, GY, 4)
+    c.dot((cx, cy), INK, 9); mid = ((pts[0][0] + pts[1][0]) / 2, (pts[0][1] + pts[1][1]) / 2)
+    c.line((cx, cy), mid, OR, 7); c.text((mid[0] + 20, mid[1] - 30), 'side %g %s' % (side, unit), 32, OR, 'lm'); c.text((cx - 10, cy + 60), '%d equal triangles' % n, 32, PU)
+    return c.im
+
+def sector(r=6, theta=60, title=''):
+    c = Cv(); cx, cy, R = 380, 420, 250
+    if title: c.title(title)
+    c.d.pieslice([cx - R, cy - R, cx + R, cy + R], -theta, 0, fill=(255, 225, 190), outline=OR, width=8)
+    a = math.radians(theta); p1 = (cx + R, cy); p2 = (cx + R * math.cos(a), cy - R * math.sin(a))
+    c.poly([(cx, cy), p1, p2], BL, 6, None); c.dot((cx, cy), INK, 9)
+    c.text((cx + 90, cy - 30), '%d°' % theta, 36, PK); c.text((cx + R / 2, cy + 44), 'r = %g' % r, 34, OR)
+    c.text((760, 300), 'sector', 36, OR); c.text((760, 360), 'triangle', 36, BL); c.text((760, 420), 'segment = sector − triangle', 30, PU, 'mm')
+    return c.im
+
+def trio(top='M', left='D', right='V', title='Cover the one you want'):
+    c = Cv(); c.title(title); c.poly([(500, 130), (230, 540), (770, 540)], PU, 8, (246, 241, 255)); c.line((300, 400), (700, 400), PU, 6); c.line((500, 400), (500, 540), PU, 6)
+    c.text((500, 300), top, 90, BL); c.text((380, 475), left, 90, OR); c.text((620, 475), right, 90, GR)
+    return c.im
+
+def simtri(k=2, title='Similar shapes: same angles, sides in the same ratio'):
+    c = Cv(); c.title(title); c.poly([(90, 520), (330, 520), (200, 340)], BL, 8, (225, 236, 255)); c.poly([(430, 520), (910, 520), (650, 160)], OR, 8, (255, 232, 205))
+    c.text((210, 565), 'a', 36, BL); c.text((670, 565), 'ka', 36, OR); c.text((500, 150), 'scale factor k = %g' % k, 38, PU, 'mm')
+    return c.im
+
+GEN = dict(polygon=polygon, sector=sector, trio=trio, simtri=simtri, numberline=numberline, grid=grid, bars=bars, fractionbar=fractionbar, ratiobar=ratiobar, formula=formula, rect=rect, triangle=triangle, circle=circle, cuboid=cuboid, cylinder=cylinder,
            cone=cone, sphere=sphere, pyramid=pyramid, righttri=righttri, compass=compass, probscale=probscale, matrix=matrix, balance=balance, table=table, clock=clock, worldstrip=worldstrip, dtgraph=dtgraph)
 
 def make(spec, grade=9):
@@ -358,6 +389,19 @@ FORM = {
     ('5-2', 1): ('formula', dict(title='Probability', lines=['P(event) = favourable \u00f7 total', 'die: P(4) = 1/6', 'coin: P(head) = 1/2'])),
 }
 
+
+FORM.update({
+    ('1-2', 1): ('cuboid', dict(l=3, w=3, h=3, title='A cube: 3³ = 27 small cubes')),
+    ('1-2', 5): ('cuboid', dict(l=3, w=3, h=3, title='A cube: all edges equal')),
+    ('3-1', 1): ('polygon', dict(n=6, side=6, title='Regular hexagon: 6 equal triangles')),
+    ('3-1', 4): ('sector', dict(r=6, theta=60, title='Sector = θ/360 × πr²')),
+    ('3-3', 3): ('trio', dict(top='M', left='D', right='V', title='Density = mass ÷ volume')),
+    ('3-3', 4): ('trio', dict(top='M', left='D', right='V', title='Density triangle')),
+    ('3-4', 1): ('trio', dict(top='D', left='S', right='T', title='Speed = distance ÷ time')),
+    ('3-5', 9): ('table', dict(cols=['item', 'price (Ksh)'], rows=[['bread', '60'], ['milk', '55'], ['sugar', '170']], title='Prices and budgets')),
+    ('4-3', 5): ('simtri', dict(k=2)),
+})
+
 def spec(grade, mid, t, q='', ans='', name=''):
     """the diagram for one worked example (or, with q='', for the topic)"""
     txt = q + ' ' + ans
@@ -386,6 +430,7 @@ def spec(grade, mid, t, q='', ans='', name=''):
         if mid == '3-4' and t in (8, 9, 10): return ('worldstrip', dict())
         if mid == '3-4' and t == 7: return ('numberline', dict(lo=0, hi=300, jumps=[(0, 240, 'one car'), (300, 60, 'other car')], title='Moving towards each other'))
         if mid == '3-4' and t in (2, 3): return ('dtgraph', dict(points=[(0, 0), (1, 60), (3, 150)], title='Total distance \u00f7 total time'))
+        if mid == '3-5' and t == 9: return ('table', dict(cols=['item', 'price (Ksh)'], rows=[['bread', '60'], ['milk', '55'], ['sugar', '170']], title='Prices and budgets'))
         if mid == '3-5' and t in (2, 3, 4): return ('table', dict(cols=['currency', 'in Ksh'], rows=[['1 US dollar', '130'], ['1 pound', '165'], ['1 euro', '140']], title='Exchange rates'))
         if mid == '3-6': return ('numberline', dict(lo=0, hi=10, points=[(4.6, '4.6'), (5.0, '5')], title='Rounding and errors'))
         if mid == '4-2' and t in (1, 2, 3, 4, 5, 6):

@@ -250,11 +250,11 @@
        "title": "Kutamka kwa usahihi sauti /b/ na /mb/ katika maneno na sentensi: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Andika maneno mawili yenye sauti /mb/. (alama 2)",
+         "say": "Mfano \u0001. Andika maneno mawili yenye sauti /mb/. (alama 2)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -285,11 +285,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Mbwa na mbuzi.",
+         "say": "Hatua ya \u0001. Mbwa na mbuzi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -324,7 +324,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -363,11 +363,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Kutamka maneno yenye sauti /b/ na /mb/ kwa usahihi kunasaidiaje mawasiliano?",
+         "say": "Mfano \u0001. Kutamka maneno yenye sauti /b/ na /mb/ kwa usahihi kunasaidiaje mawasiliano?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -406,11 +406,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. /b/: baba, bata, boga, bahati.",
+         "say": "Hatua ya \u0001. /b/: baba, bata, boga, bahati.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 2",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -441,11 +441,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. /mb/: mbwa, mbuzi, mbegu, mbele.",
+         "say": "Hatua ya \u0001. /mb/: mbwa, mbuzi, mbegu, mbele.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 2",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -480,7 +480,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -563,48 +563,55 @@
       },
       {
        "type": "npad",
-       "title": "Kutamka kwa usahihi sauti /b/ na /mb/ katika maneno na sentensi: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_football",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Mbwa na mbuzi.",
+          "why": ""
+         }
+        ],
+        "answer": "Mbwa na mbuzi."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Andika maneno mawili yenye <b>sauti</b> /mb/.</p>"
-        },
-        {
-         "t": "<p>(alama 2)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Mbwa na mbuzi.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Mbwa na mbuzi.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Kutamka maneno yenye <b>sauti</b> /b/ na /mb/ kwa usahihi kunasaidiaje mawasiliano?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. /b/: baba, bata, boga, bahati.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. /mb/: mbwa, mbuzi, mbegu, mbele.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: /b/: baba, bata, boga, bahati; /mb/: mbwa, mbuzi, mbegu, mbele</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Andika maneno mawili yenye sauti /mb/. (alama 2)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_football",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "/b/: baba, bata, boga, bahati",
+          "why": ""
+         },
+         {
+          "line": "/mb/: mbwa, mbuzi, mbegu, mbele",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: /b/: baba, bata, boga, bahati; /mb/: mbwa, mbuzi, mbegu, mbele"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Kutamka maneno yenye sauti /b/ na /mb/ kwa usahihi kunasaidiaje mawasiliano?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -741,41 +748,6 @@
             "linganisha: boga na mboga",
             "tunga sentensi kuhusu mazoezi"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Andika maneno mawili yenye sauti /mb/. (alama 2)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Mbwa na mbuzi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Mbwa na mbuzi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Kutamka maneno yenye sauti /b/ na /mb/ kwa usahihi kunasaidiaje mawasiliano?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 2.</b> Hatua ya 1. /b/: baba, bata, boga, bahati."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 2.</b> Hatua ya 2. /mb/: mbwa, mbuzi, mbegu, mbele."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: /b/: baba, bata, boga, bahati; /mb/: mbwa, mbuzi, mbegu, mbele"
           }
          ],
          "full": 1
@@ -786,33 +758,36 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Andika maneno mawili yenye sauti /mb/. (alama 2)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Andika maneno mawili yenye sauti /mb/. (alama 2)"
+           ],
+           "steps": [
+            [
+             "Mbwa na mbuzi.",
+             ""
+            ]
+           ],
+           "a": "Mbwa na mbuzi."
           },
           {
-           "k": "ol",
-           "items": [
-            "Mbwa na mbuzi."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Mbwa na mbuzi."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Kutamka maneno yenye sauti /b/ na /mb/ kwa usahihi kunasaidiaje mawasiliano?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "/b/: baba, bata, boga, bahati",
-            "/mb/: mbwa, mbuzi, mbegu, mbele"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: /b/: baba, bata, boga, bahati; /mb/: mbwa, mbuzi, mbegu, mbele"
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Kutamka maneno yenye sauti /b/ na /mb/ kwa usahihi kunasaidiaje mawasiliano?"
+           ],
+           "steps": [
+            [
+             "/b/: baba, bata, boga, bahati",
+             ""
+            ],
+            [
+             "/mb/: mbwa, mbuzi, mbegu, mbele",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: /b/: baba, bata, boga, bahati; /mb/: mbwa, mbuzi, mbegu, mbele"
           }
          ]
         }
@@ -1025,11 +1000,11 @@
        "title": "Kusoma kwa mapana matini ya kujichagulia na kueleza ujumbe wake: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Eleza faida mbili za kusoma kwa mapana. (alama 2)",
+         "say": "Mfano \u0001. Eleza faida mbili za kusoma kwa mapana. (alama 2)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1060,11 +1035,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Hukuza msamiati na ufahamu.",
+         "say": "Hatua ya \u0001. Hukuza msamiati na ufahamu.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1099,7 +1074,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1138,11 +1113,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Unazingatia nini unaposoma matini uliyojichagulia?",
+         "say": "Mfano \u0001. Unazingatia nini unaposoma matini uliyojichagulia?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1173,11 +1148,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Chagua matini inayokuvutia.",
+         "say": "Hatua ya \u0001. Chagua matini inayokuvutia.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1208,11 +1183,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Soma kwa utulivu na uandike maneno mapya.",
+         "say": "Hatua ya \u0001. Soma kwa utulivu na uandike maneno mapya.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1243,11 +1218,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Eleza ujumbe mkuu wa matini.",
+         "say": "Hatua ya \u0001. Eleza ujumbe mkuu wa matini.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1278,11 +1253,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 4. Pendekeza matini kwa wenzako.",
+         "say": "Hatua ya \u0001. Pendekeza matini kwa wenzako.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 4 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1317,7 +1292,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1386,18 +1361,26 @@
        "title": "Kusoma kwa Mapana: Matini ya Kujichagulia",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_magnifier",
+         "label": "Kioo cha kukuzia",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_abc",
+         "label": "Herufi",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_books",
+         "label": "Vitabu",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -1409,58 +1392,68 @@
         {
          "t": "<p><b>Kusoma kwa mapana</b> kunakuza msamiati, ufahamu na mazoea ya kusoma.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Kusoma kwa mapana matini ya kujichagulia na kueleza ujumbe wake: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_magnifier",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Hukuza msamiati na ufahamu.",
+          "why": ""
+         }
+        ],
+        "answer": "Hukuza msamiati na ufahamu."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Eleza faida mbili za <b>kusoma kwa mapana</b>.</p>"
-        },
-        {
-         "t": "<p>(alama 2)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Hukuza msamiati na ufahamu.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Hukuza msamiati na ufahamu.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Unazingatia nini unaposoma matini uliyojichagulia?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Chagua matini inayokuvutia.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Soma kwa utulivu na uandike maneno mapya.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Eleza ujumbe mkuu wa matini.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 4. Pendekeza matini kwa wenzako.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Chagua matini inayokuvutia.; Soma kwa utulivu na uandike maneno mapya.; Eleza ujumbe mkuu wa matini.; Pendekeza matini kwa wenzako.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Eleza faida mbili za kusoma kwa mapana. (alama 2)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_magnifier",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Chagua matini inayokuvutia.",
+          "why": ""
+         },
+         {
+          "line": "Soma kwa utulivu na uandike maneno mapya.",
+          "why": ""
+         },
+         {
+          "line": "Eleza ujumbe mkuu wa matini.",
+          "why": ""
+         },
+         {
+          "line": "Pendekeza matini kwa wenzako.",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Chagua matini inayokuvutia.; Soma kwa utulivu na uandike maneno mapya.; Eleza ujumbe mkuu wa matini.; Pendekeza matini kwa wenzako."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Unazingatia nini unaposoma matini uliyojichagulia?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -1552,59 +1545,6 @@
             "msamiati mpya",
             "pendekeza kwa wenzako"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Eleza faida mbili za kusoma kwa mapana. (alama 2)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Hukuza msamiati na ufahamu."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Hukuza msamiati na ufahamu."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Unazingatia nini unaposoma matini uliyojichagulia?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 4.</b> Hatua ya 1. Chagua matini inayokuvutia."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 4.</b> Hatua ya 2. Soma kwa utulivu na uandike maneno mapya."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 4.</b> Hatua ya 3. Eleza ujumbe mkuu wa matini."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 4 of 4.</b> Hatua ya 4. Pendekeza matini kwa wenzako."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Chagua matini inayokuvutia.; Soma kwa utulivu na uandike maneno mapya.; Eleza ujumbe mkuu wa matini.; Pendekeza matini kwa wenzako."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "utulivu na uandike maneno mapya.; Eleza ujumbe",
-            "mkuu wa matini.; Pendekeza matini kwa wenzako."
-           ]
           }
          ],
          "full": 1
@@ -1615,35 +1555,44 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Eleza faida mbili za kusoma kwa mapana. (alama 2)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Eleza faida mbili za kusoma kwa mapana. (alama 2)"
+           ],
+           "steps": [
+            [
+             "Hukuza msamiati na ufahamu.",
+             ""
+            ]
+           ],
+           "a": "Hukuza msamiati na ufahamu."
           },
           {
-           "k": "ol",
-           "items": [
-            "Hukuza msamiati na ufahamu."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Hukuza msamiati na ufahamu."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Unazingatia nini unaposoma matini uliyojichagulia?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Chagua matini inayokuvutia.",
-            "Soma kwa utulivu na uandike maneno mapya.",
-            "Eleza ujumbe mkuu wa matini.",
-            "Pendekeza matini kwa wenzako."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Chagua matini inayokuvutia.; Soma kwa utulivu na uandike maneno mapya.; Eleza ujumbe mkuu wa matini.; Pendekeza matini kwa wenzako."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Unazingatia nini unaposoma matini uliyojichagulia?"
+           ],
+           "steps": [
+            [
+             "Chagua matini inayokuvutia.",
+             ""
+            ],
+            [
+             "Soma kwa utulivu na uandike maneno mapya.",
+             ""
+            ],
+            [
+             "Eleza ujumbe mkuu wa matini.",
+             ""
+            ],
+            [
+             "Pendekeza matini kwa wenzako.",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Chagua matini inayokuvutia.; Soma kwa utulivu na uandike maneno mapya.; Eleza ujumbe mkuu wa matini.; Pendekeza matini kwa wenzako."
           }
          ]
         }
@@ -1856,11 +1805,11 @@
        "title": "Kuandika barua ya kirafiki kwa kuzingatia sehemu zake: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Taja sehemu tatu za barua ya kirafiki. (alama 3)",
+         "say": "Mfano \u0001. Taja sehemu tatu za barua ya kirafiki. (alama 3)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1891,11 +1840,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Anwani, salamu na kimalizio.",
+         "say": "Hatua ya \u0001. Anwani, salamu na kimalizio.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1930,7 +1879,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1969,11 +1918,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Unazingatia nini unapoandika barua ya kirafiki?",
+         "say": "Mfano \u0001. Unazingatia nini unapoandika barua ya kirafiki?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2004,11 +1953,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Anwani na tarehe juu kulia.",
+         "say": "Hatua ya \u0001. Anwani na tarehe juu kulia.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 5",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2039,11 +1988,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Salamu na utangulizi.",
+         "say": "Hatua ya \u0001. Salamu na utangulizi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 5",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2074,11 +2023,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Kiini chenye ujumbe.",
+         "say": "Hatua ya \u0001. Kiini chenye ujumbe.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 5",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2109,11 +2058,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 4. Hitimisho, kimalizio na jina la mwandishi.",
+         "say": "Hatua ya \u0001. Hitimisho, kimalizio na jina la mwandishi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 4 of 5",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2144,11 +2093,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 5. Lugha ya urafiki na viakifishi sahihi.",
+         "say": "Hatua ya \u0001. Lugha ya urafiki na viakifishi sahihi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 5 of 5",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2183,7 +2132,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2260,18 +2209,26 @@
        "title": "Insha za Kiuamilifu: Barua ya Kirafiki",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_pencil",
+         "label": "Penseli",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_abc",
+         "label": "Herufi",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_notebook",
+         "label": "Daftari",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -2283,61 +2240,72 @@
         {
          "t": "<p>Maliza kwa maneno kama Wako akupendaye, kisha jina lako.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Kuandika barua ya kirafiki kwa kuzingatia sehemu zake: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_pencil",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Anwani, salamu na kimalizio.",
+          "why": ""
+         }
+        ],
+        "answer": "Anwani, salamu na kimalizio."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Taja sehemu tatu za <b>barua ya kirafiki</b>.</p>"
-        },
-        {
-         "t": "<p>(alama 3)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. <b>Anwani</b>, <b>salamu</b> na kimalizio.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: <b>Anwani</b>, <b>salamu</b> na kimalizio.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Unazingatia nini unapoandika <b>barua ya kirafiki</b>?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. <b>Anwani</b> na tarehe juu kulia.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. <b>Salamu</b> na utangulizi.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Kiini chenye ujumbe.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 4. Hitimisho, kimalizio na jina la mwandishi.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 5. Lugha ya urafiki na viakifishi sahihi.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: <b>Anwani</b> na tarehe juu kulia.; <b>Salamu</b> na utangulizi.; Kiini chenye ujumbe.; Hitimisho, kimalizio na jina la mwandishi.; Lugha ya urafiki na viakifishi sahihi.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Taja sehemu tatu za barua ya kirafiki. (alama 3)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_pencil",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Anwani na tarehe juu kulia.",
+          "why": ""
+         },
+         {
+          "line": "Salamu na utangulizi.",
+          "why": ""
+         },
+         {
+          "line": "Kiini chenye ujumbe.",
+          "why": ""
+         },
+         {
+          "line": "Hitimisho, kimalizio na jina la mwandishi.",
+          "why": ""
+         },
+         {
+          "line": "Lugha ya urafiki na viakifishi sahihi.",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Anwani na tarehe juu kulia.; Salamu na utangulizi.; Kiini chenye ujumbe.; Hitimisho, kimalizio na jina la mwandishi.; Lugha ya urafiki na viakifishi sahihi."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Unazingatia nini unapoandika barua ya kirafiki?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -2431,64 +2399,6 @@
             "viakifishi sahihi",
             "kimalizio: Wako akupendaye"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Taja sehemu tatu za barua ya kirafiki. (alama 3)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Anwani, salamu na kimalizio."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Anwani, salamu na kimalizio."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Unazingatia nini unapoandika barua ya kirafiki?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 5.</b> Hatua ya 1. Anwani na tarehe juu kulia."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 5.</b> Hatua ya 2. Salamu na utangulizi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 5.</b> Hatua ya 3. Kiini chenye ujumbe."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 4 of 5.</b> Hatua ya 4. Hitimisho, kimalizio na jina la mwandishi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 5 of 5.</b> Hatua ya 5. Lugha ya urafiki na viakifishi sahihi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Anwani na tarehe juu kulia.; Salamu na utangulizi.; Kiini chenye ujumbe.; Hitimisho, kimalizio na jina la mwandishi.; Lugha ya urafiki na viakifishi sahihi."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "utangulizi.; Kiini chenye ujumbe.; Hitimisho,",
-            "na viakifishi sahihi."
-           ]
           }
          ],
          "full": 1
@@ -2499,36 +2409,48 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Taja sehemu tatu za barua ya kirafiki. (alama 3)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Taja sehemu tatu za barua ya kirafiki. (alama 3)"
+           ],
+           "steps": [
+            [
+             "Anwani, salamu na kimalizio.",
+             ""
+            ]
+           ],
+           "a": "Anwani, salamu na kimalizio."
           },
           {
-           "k": "ol",
-           "items": [
-            "Anwani, salamu na kimalizio."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Anwani, salamu na kimalizio."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Unazingatia nini unapoandika barua ya kirafiki?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Anwani na tarehe juu kulia.",
-            "Salamu na utangulizi.",
-            "Kiini chenye ujumbe.",
-            "Hitimisho, kimalizio na jina la mwandishi.",
-            "Lugha ya urafiki na viakifishi sahihi."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Anwani na tarehe juu kulia.; Salamu na utangulizi.; Kiini chenye ujumbe.; Hitimisho, kimalizio na jina la mwandishi.; Lugha ya urafiki na viakifishi sahihi."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Unazingatia nini unapoandika barua ya kirafiki?"
+           ],
+           "steps": [
+            [
+             "Anwani na tarehe juu kulia.",
+             ""
+            ],
+            [
+             "Salamu na utangulizi.",
+             ""
+            ],
+            [
+             "Kiini chenye ujumbe.",
+             ""
+            ],
+            [
+             "Hitimisho, kimalizio na jina la mwandishi.",
+             ""
+            ],
+            [
+             "Lugha ya urafiki na viakifishi sahihi.",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Anwani na tarehe juu kulia.; Salamu na utangulizi.; Kiini chenye ujumbe.; Hitimisho, kimalizio na jina la mwandishi.; Lugha ya urafiki na viakifishi sahihi."
           }
          ]
         }
@@ -2741,11 +2663,11 @@
        "title": "Kutumia vihusishi vya -a unganifu na vya sababu ipasavyo: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Andika kihusishi cha sababu kimoja. (alama 1)",
+         "say": "Mfano \u0001. Andika kihusishi cha sababu kimoja. (alama 1)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2776,11 +2698,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Kwa ajili ya.",
+         "say": "Hatua ya \u0001. Kwa ajili ya.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2815,7 +2737,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2854,11 +2776,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Vihusishi vya -a unganifu na vya sababu hutumiwaje?",
+         "say": "Mfano \u0001. Vihusishi vya -a unganifu na vya sababu hutumiwaje?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2889,11 +2811,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. -a unganifu: mchezo wa mpira, shindano la riadha, viatu vya michezo.",
+         "say": "Hatua ya \u0001. -a unganifu: mchezo wa mpira, shindano la riadha, viatu vya michezo.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 2",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2932,11 +2854,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Sababu: kwa sababu ya, kwa ajili ya, kutokana na, kwa kuwa.",
+         "say": "Hatua ya \u0001. Sababu: kwa sababu ya, kwa ajili ya, kutokana na, kwa kuwa.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 2",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2979,7 +2901,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3048,18 +2970,26 @@
        "title": "Vihusishi vya -a Unganifu na vya Sababu",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_chain",
+         "label": "Kiunganishi",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_abc",
+         "label": "Herufi",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_football",
+         "label": "Mpira wa miguu",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -3071,52 +3001,60 @@
         {
          "t": "<p>Alichoka kutokana na mbio ndefu.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Kutumia vihusishi vya -a unganifu na vya sababu ipasavyo: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_chain",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Kwa ajili ya.",
+          "why": ""
+         }
+        ],
+        "answer": "Kwa ajili ya."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Andika <b>kihusishi cha sababu</b> kimoja.</p>"
-        },
-        {
-         "t": "<p>(alama 1)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Kwa ajili ya.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Kwa ajili ya.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Vihusishi vya <b>-a unganifu</b> na vya sababu hutumiwaje?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. <b>-a unganifu</b>: mchezo wa mpira, shindano la riadha, viatu vya michezo.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Sababu: kwa sababu ya, kwa ajili ya, kutokana na, kwa kuwa.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: <b>-a unganifu</b>: mchezo wa mpira, shindano la riadha, viatu...; Sababu: kwa sababu ya, kwa ajili ya, kutokana na, kwa kuwa</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Andika kihusishi cha sababu kimoja. (alama 1)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_chain",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "-a unganifu: mchezo wa mpira, shindano la riadha, viatu vya michezo",
+          "why": ""
+         },
+         {
+          "line": "Sababu: kwa sababu ya, kwa ajili ya, kutokana na, kwa kuwa",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: -a unganifu: mchezo wa mpira, shindano la riadha, viatu...; Sababu: kwa sababu ya, kwa ajili ya, kutokana na, kwa kuwa"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Vihusishi vya -a unganifu na vya sababu hutumiwaje?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -3251,57 +3189,6 @@
            ]
           },
           {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Andika kihusishi cha sababu kimoja. (alama 1)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Kwa ajili ya."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Kwa ajili ya."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Vihusishi vya -a unganifu na vya sababu hutumiwaje?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 2.</b> Hatua ya 1. -a unganifu: mchezo wa mpira, shindano la riadha, viatu vya michezo."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "-a unganifu: mchezo wa mpira, shindano la",
-            "riadha, viatu vya michezo"
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 2.</b> Hatua ya 2. Sababu: kwa sababu ya, kwa ajili ya, kutokana na, kwa kuwa."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Sababu: kwa sababu ya, kwa ajili ya, kutokana",
-            "na, kwa kuwa"
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: -a unganifu: mchezo wa mpira, shindano la riadha, viatu...; Sababu: kwa sababu ya, kwa ajili ya, kutokana na, kwa kuwa"
-          },
-          {
            "k": "dia",
            "auto": 1,
            "cap": "Mambo muhimu: -a unganifu",
@@ -3325,33 +3212,36 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Andika kihusishi cha sababu kimoja. (alama 1)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Andika kihusishi cha sababu kimoja. (alama 1)"
+           ],
+           "steps": [
+            [
+             "Kwa ajili ya.",
+             ""
+            ]
+           ],
+           "a": "Kwa ajili ya."
           },
           {
-           "k": "ol",
-           "items": [
-            "Kwa ajili ya."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Kwa ajili ya."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Vihusishi vya -a unganifu na vya sababu hutumiwaje?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "-a unganifu: mchezo wa mpira, shindano la riadha, viatu vya michezo",
-            "Sababu: kwa sababu ya, kwa ajili ya, kutokana na, kwa kuwa"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: -a unganifu: mchezo wa mpira, shindano la riadha, viatu...; Sababu: kwa sababu ya, kwa ajili ya, kutokana na, kwa kuwa"
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Vihusishi vya -a unganifu na vya sababu hutumiwaje?"
+           ],
+           "steps": [
+            [
+             "-a unganifu: mchezo wa mpira, shindano la riadha, viatu vya michezo",
+             ""
+            ],
+            [
+             "Sababu: kwa sababu ya, kwa ajili ya, kutokana na, kwa kuwa",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: -a unganifu: mchezo wa mpira, shindano la riadha, viatu...; Sababu: kwa sababu ya, kwa ajili ya, kutokana na, kwa kuwa"
           }
          ]
         }

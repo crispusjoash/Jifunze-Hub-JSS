@@ -589,9 +589,23 @@
         {
          "img": "x_dove2",
          "label": "Dove",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_apple",
+         "label": "Apple",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_globe",
+         "label": "A globe",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
        ],
        "steps": [
@@ -609,51 +623,59 @@
       },
       {
        "type": "npad",
-       "title": "Discuss the teachings of Jesus Christ on the role of the Holy Spirit: worked examples",
-       "pics": [
-        {
-         "img": "char:zuri:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_dove2",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Teaching and guiding into truth.",
+          "why": ""
+         }
+        ],
+        "answer": "Teaching and guiding into truth."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. Name two roles of the <b>Holy Spirit</b>.</p>"
-        },
-        {
-         "t": "<p>(2 marks)</p>"
-        },
-        {
-         "t": "<p>Step 1. Teaching and guiding into truth.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Teaching and guiding into truth.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. What is the role of the <b>Holy Spirit</b> in the life of a Christian?</p>"
-        },
-        {
-         "t": "<p>Step 1. Teaches and reminds (John 14:26).</p>"
-        },
-        {
-         "t": "<p>Step 2. Guides into truth and convicts of sin (John 16).</p>"
-        },
-        {
-         "t": "<p>Step 3. Gives power to witness (Acts 1:8).</p>"
-        },
-        {
-         "t": "<p>So the answer is: Summary: Teaches and reminds (John 14:26).; Guides into truth and convicts of sin (John 16).; Gives power to witness (Acts 1:8).</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Name two roles of the Holy Spirit. (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_dove2",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Teaches and reminds (John 14:26).",
+          "why": ""
+         },
+         {
+          "line": "Guides into truth and convicts of sin (John 16).",
+          "why": ""
+         },
+         {
+          "line": "Gives power to witness (Acts 1:8).",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: Teaches and reminds (John 14:26).; Guides into truth and convicts of sin (John 16).; Gives power to witness (Acts 1:8)."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>What is the role of the Holy Spirit in the life of a Christian?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -755,54 +777,6 @@
             "glorifies Jesus",
             "gives power to witness"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. Name two roles of the Holy Spirit. (2 marks)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. Teaching and guiding into truth."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: Teaching and guiding into truth."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. What is the role of the Holy Spirit in the life of a Christian?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Step 1. Teaches and reminds (John 14:26)."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Step 2. Guides into truth and convicts of sin (John 16)."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Guides into truth and convicts of sin (John",
-            "16)."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Step 3. Gives power to witness (Acts 1:8)."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: Teaches and reminds (John 14:26).; Guides into truth and convicts of sin (John 16).; Gives power to witness (Acts 1:8)."
           }
          ],
          "full": 1
@@ -813,34 +787,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> Name two roles of the Holy Spirit. (2 marks)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Name two roles of the Holy Spirit. (2 marks)"
+           ],
+           "steps": [
+            [
+             "Teaching and guiding into truth.",
+             ""
+            ]
+           ],
+           "a": "Teaching and guiding into truth."
           },
           {
-           "k": "ol",
-           "items": [
-            "Teaching and guiding into truth."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Teaching and guiding into truth."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> What is the role of the Holy Spirit in the life of a Christian?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Teaches and reminds (John 14:26).",
-            "Guides into truth and convicts of sin (John 16).",
-            "Gives power to witness (Acts 1:8)."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: Teaches and reminds (John 14:26).; Guides into truth and convicts of sin (John 16).; Gives power to witness (Acts 1:8)."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "What is the role of the Holy Spirit in the life of a Christian?"
+           ],
+           "steps": [
+            [
+             "Teaches and reminds (John 14:26).",
+             ""
+            ],
+            [
+             "Guides into truth and convicts of sin (John 16).",
+             ""
+            ],
+            [
+             "Gives power to witness (Acts 1:8).",
+             ""
+            ]
+           ],
+           "a": "Summary: Teaches and reminds (John 14:26).; Guides into truth and convicts of sin (John 16).; Gives power to witness (Acts 1:8)."
           }
          ]
         }
@@ -1416,18 +1396,26 @@
        "title": "The Nine Gifts",
        "pics": [
         {
-         "img": "char:zuri:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_apple",
+         "label": "Apple",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_dove2",
+         "label": "Dove",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_bandage",
+         "label": "Bandage",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -1439,58 +1427,68 @@
         {
          "t": "<p>Different gifts form one body, the church, as the parts of a body work together (1 Corinthians 12:12-31). All gifts are needed.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Identify the nine gifts of the Holy Spirit: worked examples",
-       "pics": [
-        {
-         "img": "char:zuri:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_apple",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Wisdom, faith and healing.",
+          "why": ""
+         }
+        ],
+        "answer": "Wisdom, faith and healing."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. Name three gifts of the <b>Holy Spirit</b>.</p>"
-        },
-        {
-         "t": "<p>(3 marks)</p>"
-        },
-        {
-         "t": "<p>Step 1. Wisdom, faith and healing.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Wisdom, faith and healing.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. What are the nine gifts of the <b>Holy Spirit</b>?</p>"
-        },
-        {
-         "t": "<p>Step 1. Wisdom and knowledge.</p>"
-        },
-        {
-         "t": "<p>Step 2. Faith and healing.</p>"
-        },
-        {
-         "t": "<p>Step 3. Miracles and <b>prophecy</b>.</p>"
-        },
-        {
-         "t": "<p>Step 4. <b>Discernment</b>, <b>tongues</b> and interpretation.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Summary: Wisdom and knowledge.; Faith and healing.; Miracles and <b>prophecy</b>.; <b>Discernment</b>, <b>tongues</b> and interpretation.</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Name three gifts of the Holy Spirit. (3 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_apple",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Wisdom and knowledge.",
+          "why": ""
+         },
+         {
+          "line": "Faith and healing.",
+          "why": ""
+         },
+         {
+          "line": "Miracles and prophecy.",
+          "why": ""
+         },
+         {
+          "line": "Discernment, tongues and interpretation.",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: Wisdom and knowledge.; Faith and healing.; Miracles and prophecy.; Discernment, tongues and interpretation."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>What are the nine gifts of the Holy Spirit?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -1619,60 +1617,6 @@
             "not for pride",
             "one body, many parts"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. Name three gifts of the Holy Spirit. (3 marks)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. Wisdom, faith and healing."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: Wisdom, faith and healing."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. What are the nine gifts of the Holy Spirit?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 4.</b> Step 1. Wisdom and knowledge."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 4.</b> Step 2. Faith and healing."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 4.</b> Step 3. Miracles and prophecy."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 4 of 4.</b> Step 4. Discernment, tongues and interpretation."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: Wisdom and knowledge.; Faith and healing.; Miracles and prophecy.; Discernment, tongues and interpretation."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Summary: Wisdom and knowledge.; Faith and",
-            "healing.; Miracles and prophecy.; Discernment,",
-            "tongues and interpretation."
-           ]
           }
          ],
          "full": 1
@@ -1683,35 +1627,44 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> Name three gifts of the Holy Spirit. (3 marks)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Name three gifts of the Holy Spirit. (3 marks)"
+           ],
+           "steps": [
+            [
+             "Wisdom, faith and healing.",
+             ""
+            ]
+           ],
+           "a": "Wisdom, faith and healing."
           },
           {
-           "k": "ol",
-           "items": [
-            "Wisdom, faith and healing."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Wisdom, faith and healing."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> What are the nine gifts of the Holy Spirit?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Wisdom and knowledge.",
-            "Faith and healing.",
-            "Miracles and prophecy.",
-            "Discernment, tongues and interpretation."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: Wisdom and knowledge.; Faith and healing.; Miracles and prophecy.; Discernment, tongues and interpretation."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "What are the nine gifts of the Holy Spirit?"
+           ],
+           "steps": [
+            [
+             "Wisdom and knowledge.",
+             ""
+            ],
+            [
+             "Faith and healing.",
+             ""
+            ],
+            [
+             "Miracles and prophecy.",
+             ""
+            ],
+            [
+             "Discernment, tongues and interpretation.",
+             ""
+            ]
+           ],
+           "a": "Summary: Wisdom and knowledge.; Faith and healing.; Miracles and prophecy.; Discernment, tongues and interpretation."
           }
          ]
         }
@@ -2252,18 +2205,26 @@
        "title": "Classifying and Using the Gifts",
        "pics": [
         {
-         "img": "char:zuri:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_apple",
+         "label": "Apple",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_dove2",
+         "label": "Dove",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_church",
+         "label": "Church",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -2278,55 +2239,64 @@
         {
          "t": "<p>Discover your gifts, develop them, work with others, and respect leaders. The gifts are different from the <b>fruit of the Spirit</b> (love, joy, peace and others in Galatians 5:22-23), which show Christian character.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Classify the gifts of the Holy Spirit and explain how to use them: worked examples",
-       "pics": [
-        {
-         "img": "char:zuri:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_apple",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Utterance.",
+          "why": ""
+         }
+        ],
+        "answer": "Utterance."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. Which category does <b>prophecy</b> belong to?</p>"
-        },
-        {
-         "t": "<p>(1 mark)</p>"
-        },
-        {
-         "t": "<p>Step 1. Utterance.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Utterance.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. How are the gifts classified?</p>"
-        },
-        {
-         "t": "<p>Step 1. Revelation: wisdom, knowledge, <b>discernment</b>.</p>"
-        },
-        {
-         "t": "<p>Step 2. Power: faith, healing, miracles.</p>"
-        },
-        {
-         "t": "<p>Step 3. Utterance: <b>prophecy</b>, <b>tongues</b>, interpretation.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Summary: Revelation: wisdom, knowledge, <b>discernment</b>; Power: faith, healing, miracles; Utterance: <b>prophecy</b>, <b>tongues</b>, interpretation</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Which category does prophecy belong to? (1 mark)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_apple",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Revelation: wisdom, knowledge, discernment",
+          "why": ""
+         },
+         {
+          "line": "Power: faith, healing, miracles",
+          "why": ""
+         },
+         {
+          "line": "Utterance: prophecy, tongues, interpretation",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: Revelation: wisdom, knowledge, discernment; Power: faith, healing, miracles; Utterance: prophecy, tongues, interpretation"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>How are the gifts classified?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -2464,46 +2434,6 @@
            ]
           },
           {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. Which category does prophecy belong to? (1 mark)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. Utterance."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: Utterance."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. How are the gifts classified?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Step 1. Revelation: wisdom, knowledge, discernment."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Step 2. Power: faith, healing, miracles."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Step 3. Utterance: prophecy, tongues, interpretation."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: Revelation: wisdom, knowledge, discernment; Power: faith, healing, miracles; Utterance: prophecy, tongues, interpretation"
-          },
-          {
            "k": "dia",
            "auto": 1,
            "cap": "Key points: Three groups",
@@ -2517,20 +2447,6 @@
              "each has a purpose"
             ]
            }
-          },
-          {
-           "k": "dia",
-           "auto": 1,
-           "cap": "Key points: Example 2: answer",
-           "d": {
-            "type": "hub",
-            "centre": "Example 2: answer",
-            "items": [
-             "Summary: Revelation: wisdom, knowledge,",
-             "discernment; Power: faith, healing, miracles;",
-             "Utterance: prophecy, tongues, interpretation"
-            ]
-           }
           }
          ],
          "full": 1
@@ -2541,34 +2457,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> Which category does prophecy belong to? (1 mark)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Which category does prophecy belong to? (1 mark)"
+           ],
+           "steps": [
+            [
+             "Utterance.",
+             ""
+            ]
+           ],
+           "a": "Utterance."
           },
           {
-           "k": "ol",
-           "items": [
-            "Utterance."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Utterance."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> How are the gifts classified?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Revelation: wisdom, knowledge, discernment",
-            "Power: faith, healing, miracles",
-            "Utterance: prophecy, tongues, interpretation"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: Revelation: wisdom, knowledge, discernment; Power: faith, healing, miracles; Utterance: prophecy, tongues, interpretation"
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "How are the gifts classified?"
+           ],
+           "steps": [
+            [
+             "Revelation: wisdom, knowledge, discernment",
+             ""
+            ],
+            [
+             "Power: faith, healing, miracles",
+             ""
+            ],
+            [
+             "Utterance: prophecy, tongues, interpretation",
+             ""
+            ]
+           ],
+           "a": "Summary: Revelation: wisdom, knowledge, discernment; Power: faith, healing, miracles; Utterance: prophecy, tongues, interpretation"
           }
          ]
         }
@@ -3149,18 +3071,26 @@
        "title": "Love, the Fruit of the Spirit and Discerning the Gifts",
        "pics": [
         {
-         "img": "char:zuri:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_apple",
+         "label": "Apple",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_dove2",
+         "label": "Dove",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_heart",
+         "label": "Heart",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -3178,55 +3108,64 @@
         {
          "t": "<p>The gifts are manifested today in healing, <b>prophecy</b>, wisdom, bold preaching, generosity and unity, and they are misused when used for pride, show or money.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Explain love as the greatest gift and the fruits of the Spirit: worked examples",
-       "pics": [
-        {
-         "img": "char:zuri:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_apple",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Love, joy and peace.",
+          "why": ""
+         }
+        ],
+        "answer": "Love, joy and peace."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. Name three fruits of the Spirit.</p>"
-        },
-        {
-         "t": "<p>(3 marks)</p>"
-        },
-        {
-         "t": "<p>Step 1. Love, joy and peace.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Love, joy and peace.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. Why is love the greatest gift, and how do we know the Spirit is at work?</p>"
-        },
-        {
-         "t": "<p>Step 1. Gifts without love are useless (1 Corinthians 13).</p>"
-        },
-        {
-         "t": "<p>Step 2. The <b>fruit of the Spirit</b>: love, joy, peace, patience and others (Galatians 5:22-23).</p>"
-        },
-        {
-         "t": "<p>Step 3. Those led by the Spirit say Jesus is Lord and live in unity.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Summary: Gifts without love are useless (1 Corinthians 13).; The <b>fruit of the Spirit</b>: love, joy, peace, patience and...; Those led by the Spirit say Jesus is Lord and live in unity.</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Name three fruits of the Spirit. (3 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_apple",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Gifts without love are useless (1 Corinthians 13).",
+          "why": ""
+         },
+         {
+          "line": "The fruit of the Spirit: love, joy, peace, patience and others (Galatians 5:22-23).",
+          "why": ""
+         },
+         {
+          "line": "Those led by the Spirit say Jesus is Lord and live in unity.",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: Gifts without love are useless (1 Corinthians 13).; The fruit of the Spirit: love, joy, peace, patience and...; Those led by the Spirit say Jesus is Lord and live in unity."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Why is love the greatest gift, and how do we know the Spirit is at work?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -3354,79 +3293,6 @@
             "led by the Spirit: Jesus is Lord",
             "misuse: pride, show, money"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. Name three fruits of the Spirit. (3 marks)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. Love, joy and peace."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: Love, joy and peace."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. Why is love the greatest gift, and how do we know the Spirit is at work?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Step 1. Gifts without love are useless (1 Corinthians 13)."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Gifts without love are useless (1 Corinthians",
-            "13)."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Step 2. The fruit of the Spirit: love, joy, peace, patience and others (Galatians 5:22-23)."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "The fruit of the Spirit: love, joy, peace,",
-            "patience and others (Galatians 5:22-23)."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Step 3. Those led by the Spirit say Jesus is Lord and live in unity."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Those led by the Spirit say Jesus is Lord and",
-            "live in unity."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: Gifts without love are useless (1 Corinthians 13).; The fruit of the Spirit: love, joy, peace, patience and...; Those led by the Spirit say Jesus is Lord and live in unity."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Summary: Gifts without love are useless (1",
-            "joy, peace, patience and...; Those led by the",
-            "Spirit say Jesus is Lord and live in unity."
-           ]
           }
          ],
          "full": 1
@@ -3437,34 +3303,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> Name three fruits of the Spirit. (3 marks)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Name three fruits of the Spirit. (3 marks)"
+           ],
+           "steps": [
+            [
+             "Love, joy and peace.",
+             ""
+            ]
+           ],
+           "a": "Love, joy and peace."
           },
           {
-           "k": "ol",
-           "items": [
-            "Love, joy and peace."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Love, joy and peace."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> Why is love the greatest gift, and how do we know the Spirit is at work?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Gifts without love are useless (1 Corinthians 13).",
-            "The fruit of the Spirit: love, joy, peace, patience and others (Galatians 5:22-23).",
-            "Those led by the Spirit say Jesus is Lord and live in unity."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: Gifts without love are useless (1 Corinthians 13).; The fruit of the Spirit: love, joy, peace, patience and...; Those led by the Spirit say Jesus is Lord and live in unity."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Why is love the greatest gift, and how do we know the Spirit is at work?"
+           ],
+           "steps": [
+            [
+             "Gifts without love are useless (1 Corinthians 13).",
+             ""
+            ],
+            [
+             "The fruit of the Spirit: love, joy, peace, patience and others (Galatians 5:22-23).",
+             ""
+            ],
+            [
+             "Those led by the Spirit say Jesus is Lord and live in unity.",
+             ""
+            ]
+           ],
+           "a": "Summary: Gifts without love are useless (1 Corinthians 13).; The fruit of the Spirit: love, joy, peace, patience and...; Those led by the Spirit say Jesus is Lord and live in unity."
           }
          ]
         }

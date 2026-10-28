@@ -577,18 +577,26 @@
        "title": "Civic engagement",
        "pics": [
         {
-         "img": "char:baraka:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_people",
+         "label": "A group of people",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_ballotbox",
+         "label": "Ballot box",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_apple",
+         "label": "Apple",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -600,52 +608,60 @@
         {
          "t": "<p>Slogans and posters can spread the message.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Identify individual and collective civic engagement activities in Kenya: worked examples",
-       "pics": [
-        {
-         "img": "char:baraka:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_people",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Community clean-up and public meetings.",
+          "why": ""
+         }
+        ],
+        "answer": "Community clean-up and public meetings."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. Give two examples of collective <b>civic engagement</b>.</p>"
-        },
-        {
-         "t": "<p>(2 marks)</p>"
-        },
-        {
-         "t": "<p>Step 1. Community clean-up and public meetings.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Community clean-up and public meetings.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. What are the <b>civic engagement</b> activities in Kenya?</p>"
-        },
-        {
-         "t": "<p>Step 1. Individual: Voting, paying taxes, obeying the law.</p>"
-        },
-        {
-         "t": "<p>Step 2. Collective: Clean-ups, peace committees, public meetings, joining a party.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Summary: Individual: Voting, paying taxes, obeying the law; Collective: Clean-ups, peace committees, public meetings...</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Give two examples of collective civic engagement. (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_people",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Individual: Voting, paying taxes, obeying the law",
+          "why": ""
+         },
+         {
+          "line": "Collective: Clean-ups, peace committees, public meetings, joining a party",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: Individual: Voting, paying taxes, obeying the law; Collective: Clean-ups, peace committees, public meetings..."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>What are the civic engagement activities in Kenya?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -785,57 +801,6 @@
             "less corruption",
             "stronger peace and democracy"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. Give two examples of collective civic engagement. (2 marks)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. Community clean-up and public meetings."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: Community clean-up and public meetings."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. What are the civic engagement activities in Kenya?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 2.</b> Step 1. Individual: Voting, paying taxes, obeying the law."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Individual: Voting, paying taxes, obeying the",
-            "law"
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 2.</b> Step 2. Collective: Clean-ups, peace committees, public meetings, joining a party."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Collective: Clean-ups, peace committees,",
-            "public meetings, joining a party"
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: Individual: Voting, paying taxes, obeying the law; Collective: Clean-ups, peace committees, public meetings..."
           }
          ],
          "full": 1
@@ -846,33 +811,36 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> Give two examples of collective civic engagement. (2 marks)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Give two examples of collective civic engagement. (2 marks)"
+           ],
+           "steps": [
+            [
+             "Community clean-up and public meetings.",
+             ""
+            ]
+           ],
+           "a": "Community clean-up and public meetings."
           },
           {
-           "k": "ol",
-           "items": [
-            "Community clean-up and public meetings."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Community clean-up and public meetings."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> What are the civic engagement activities in Kenya?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Individual: Voting, paying taxes, obeying the law",
-            "Collective: Clean-ups, peace committees, public meetings, joining a party"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: Individual: Voting, paying taxes, obeying the law; Collective: Clean-ups, peace committees, public meetings..."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "What are the civic engagement activities in Kenya?"
+           ],
+           "steps": [
+            [
+             "Individual: Voting, paying taxes, obeying the law",
+             ""
+            ],
+            [
+             "Collective: Clean-ups, peace committees, public meetings, joining a party",
+             ""
+            ]
+           ],
+           "a": "Summary: Individual: Voting, paying taxes, obeying the law; Collective: Clean-ups, peace committees, public meetings..."
           }
          ]
         }
@@ -1464,18 +1432,26 @@
        "title": "Political parties",
        "pics": [
         {
-         "img": "char:baraka:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_ballotbox",
+         "label": "Ballot box",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_mask",
+         "label": "Mask",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_parliament",
+         "label": "Parliament building",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -1487,58 +1463,68 @@
         {
          "t": "<p>They also take citizens' views to Parliament.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Illustrate the role of political parties in democratic governance: worked examples",
-       "pics": [
-        {
-         "img": "char:baraka:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_ballotbox",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Presenting candidates and educating voters.",
+          "why": ""
+         }
+        ],
+        "answer": "Presenting candidates and educating voters."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. State two roles of political parties.</p>"
-        },
-        {
-         "t": "<p>(2 marks)</p>"
-        },
-        {
-         "t": "<p>Step 1. Presenting candidates and educating voters.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Presenting candidates and educating voters.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. What is the role of political parties in democratic <b>governance</b>?</p>"
-        },
-        {
-         "t": "<p>Step 1. Present candidates and manifestos.</p>"
-        },
-        {
-         "t": "<p>Step 2. Educate voters and give a choice.</p>"
-        },
-        {
-         "t": "<p>Step 3. Form the government if they win.</p>"
-        },
-        {
-         "t": "<p>Step 4. Act as the opposition if they lose.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Summary: Present candidates and manifestos.; Educate voters and give a choice.; Form the government if they win.; Act as the opposition if they lose.</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>State two roles of political parties. (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_ballotbox",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Present candidates and manifestos.",
+          "why": ""
+         },
+         {
+          "line": "Educate voters and give a choice.",
+          "why": ""
+         },
+         {
+          "line": "Form the government if they win.",
+          "why": ""
+         },
+         {
+          "line": "Act as the opposition if they lose.",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: Present candidates and manifestos.; Educate voters and give a choice.; Form the government if they win.; Act as the opposition if they lose."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>What is the role of political parties in democratic governance?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -1655,60 +1641,6 @@
             "form the government if they win",
             "opposition checks the government"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. State two roles of political parties. (2 marks)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. Presenting candidates and educating voters."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: Presenting candidates and educating voters."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. What is the role of political parties in democratic governance?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 4.</b> Step 1. Present candidates and manifestos."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 4.</b> Step 2. Educate voters and give a choice."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 4.</b> Step 3. Form the government if they win."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 4 of 4.</b> Step 4. Act as the opposition if they lose."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: Present candidates and manifestos.; Educate voters and give a choice.; Form the government if they win.; Act as the opposition if they lose."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Summary: Present candidates and manifestos.;",
-            "Educate voters and give a choice.; Form the",
-            "they lose."
-           ]
           }
          ],
          "full": 1
@@ -1719,35 +1651,44 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> State two roles of political parties. (2 marks)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "State two roles of political parties. (2 marks)"
+           ],
+           "steps": [
+            [
+             "Presenting candidates and educating voters.",
+             ""
+            ]
+           ],
+           "a": "Presenting candidates and educating voters."
           },
           {
-           "k": "ol",
-           "items": [
-            "Presenting candidates and educating voters."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Presenting candidates and educating voters."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> What is the role of political parties in democratic governance?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Present candidates and manifestos.",
-            "Educate voters and give a choice.",
-            "Form the government if they win.",
-            "Act as the opposition if they lose."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: Present candidates and manifestos.; Educate voters and give a choice.; Form the government if they win.; Act as the opposition if they lose."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "What is the role of political parties in democratic governance?"
+           ],
+           "steps": [
+            [
+             "Present candidates and manifestos.",
+             ""
+            ],
+            [
+             "Educate voters and give a choice.",
+             ""
+            ],
+            [
+             "Form the government if they win.",
+             ""
+            ],
+            [
+             "Act as the opposition if they lose.",
+             ""
+            ]
+           ],
+           "a": "Summary: Present candidates and manifestos.; Educate voters and give a choice.; Form the government if they win.; Act as the opposition if they lose."
           }
          ]
         }
@@ -2345,9 +2286,23 @@
         {
          "img": "x_ballotbox",
          "label": "Ballot box",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_kenyaflag",
+         "label": "Kenyan flag",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_parliament",
+         "label": "Parliament building",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
        ],
        "steps": [
@@ -2365,48 +2320,55 @@
       },
       {
        "type": "npad",
-       "title": "Outline positions vied for in a general election in Kenya: worked examples",
-       "pics": [
-        {
-         "img": "char:baraka:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_ballotbox",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "President, Governor, MCA.",
+          "why": ""
+         }
+        ],
+        "answer": "President, Governor, MCA."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. List three elective positions in Kenya.</p>"
-        },
-        {
-         "t": "<p>(3 marks)</p>"
-        },
-        {
-         "t": "<p>Step 1. President, Governor, MCA.</p>"
-        },
-        {
-         "t": "<p>So the answer is: President, Governor, MCA.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. What positions are vied for in a <b>general election</b> in Kenya?</p>"
-        },
-        {
-         "t": "<p>Step 1. National: President, Member of the National Assembly, Senator, Women Representative.</p>"
-        },
-        {
-         "t": "<p>Step 2. County: Governor, Member of the County Assembly (MCA).</p>"
-        },
-        {
-         "t": "<p>So the answer is: Summary: National: President, Member of the National Assembly...; County: Governor, Member of the County Assembly (MCA)</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>List three elective positions in Kenya. (3 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_ballotbox",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "National: President, Member of the National Assembly, Senator, Women Representative",
+          "why": ""
+         },
+         {
+          "line": "County: Governor, Member of the County Assembly (MCA)",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: National: President, Member of the National Assembly...; County: Governor, Member of the County Assembly (MCA)"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>What positions are vied for in a general election in Kenya?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -2542,65 +2504,6 @@
             "one MCA for each ward",
             "duties set out in the Constitution"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. List three elective positions in Kenya. (3 marks)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. President, Governor, MCA."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: President, Governor, MCA."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. What positions are vied for in a general election in Kenya?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 2.</b> Step 1. National: President, Member of the National Assembly, Senator, Women Representative."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "National: President, Member of the National",
-            "Assembly, Senator, Women Representative"
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 2.</b> Step 2. County: Governor, Member of the County Assembly (MCA)."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "County: Governor, Member of the County",
-            "Assembly (MCA)"
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: National: President, Member of the National Assembly...; County: Governor, Member of the County Assembly (MCA)"
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Summary: National: President, Member of the",
-            "the County Assembly (MCA)"
-           ]
           }
          ],
          "full": 1
@@ -2611,33 +2514,36 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> List three elective positions in Kenya. (3 marks)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "List three elective positions in Kenya. (3 marks)"
+           ],
+           "steps": [
+            [
+             "President, Governor, MCA.",
+             ""
+            ]
+           ],
+           "a": "President, Governor, MCA."
           },
           {
-           "k": "ol",
-           "items": [
-            "President, Governor, MCA."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> President, Governor, MCA."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> What positions are vied for in a general election in Kenya?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "National: President, Member of the National Assembly, Senator, Women Representative",
-            "County: Governor, Member of the County Assembly (MCA)"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: National: President, Member of the National Assembly...; County: Governor, Member of the County Assembly (MCA)"
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "What positions are vied for in a general election in Kenya?"
+           ],
+           "steps": [
+            [
+             "National: President, Member of the National Assembly, Senator, Women Representative",
+             ""
+            ],
+            [
+             "County: Governor, Member of the County Assembly (MCA)",
+             ""
+            ]
+           ],
+           "a": "Summary: National: President, Member of the National Assembly...; County: Governor, Member of the County Assembly (MCA)"
           }
          ]
         }
@@ -3242,18 +3148,26 @@
        "title": "Ethical civic engagement",
        "pics": [
         {
-         "img": "char:baraka:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_ballotbox",
+         "label": "Ballot box",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_chain",
+         "label": "Link",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_justice",
+         "label": "Scales of justice",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -3271,58 +3185,68 @@
         {
          "t": "<p>Role play a school election to practise the values.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Exhibit values that promote ethical civic engagement in the community: worked examples",
-       "pics": [
-        {
-         "img": "char:baraka:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_ballotbox",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Honesty and peace.",
+          "why": ""
+         }
+        ],
+        "answer": "Honesty and peace."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. Name two values that promote <b>ethical</b> <b>civic engagement</b>.</p>"
-        },
-        {
-         "t": "<p>(2 marks)</p>"
-        },
-        {
-         "t": "<p>Step 1. Honesty and peace.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Honesty and peace.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. What values promote <b>ethical</b> <b>civic engagement</b>?</p>"
-        },
-        {
-         "t": "<p>Step 1. Honesty and integrity.</p>"
-        },
-        {
-         "t": "<p>Step 2. Social justice and fairness.</p>"
-        },
-        {
-         "t": "<p>Step 3. Peace and respect.</p>"
-        },
-        {
-         "t": "<p>Step 4. Responsibility: obey the law and take part.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Summary: Honesty and integrity.; Social justice and fairness.; Peace and respect.; Responsibility: obey the law and take part.</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Name two values that promote ethical civic engagement. (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_ballotbox",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Honesty and integrity.",
+          "why": ""
+         },
+         {
+          "line": "Social justice and fairness.",
+          "why": ""
+         },
+         {
+          "line": "Peace and respect.",
+          "why": ""
+         },
+         {
+          "line": "Responsibility: obey the law and take part.",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: Honesty and integrity.; Social justice and fairness.; Peace and respect.; Responsibility: obey the law and take part."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>What values promote ethical civic engagement?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -3424,59 +3348,6 @@
             "accept results peacefully",
             "role play a school election"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. Name two values that promote ethical civic engagement. (2 marks)"
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Name two values that promote ethical civic",
-            "engagement. (2 marks)"
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. Honesty and peace."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: Honesty and peace."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. What values promote ethical civic engagement?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 4.</b> Step 1. Honesty and integrity."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 4.</b> Step 2. Social justice and fairness."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 4.</b> Step 3. Peace and respect."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 4 of 4.</b> Step 4. Responsibility: obey the law and take part."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: Honesty and integrity.; Social justice and fairness.; Peace and respect.; Responsibility: obey the law and take part."
           }
          ],
          "full": 1
@@ -3487,35 +3358,44 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> Name two values that promote ethical civic engagement. (2 marks)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Name two values that promote ethical civic engagement. (2 marks)"
+           ],
+           "steps": [
+            [
+             "Honesty and peace.",
+             ""
+            ]
+           ],
+           "a": "Honesty and peace."
           },
           {
-           "k": "ol",
-           "items": [
-            "Honesty and peace."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Honesty and peace."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> What values promote ethical civic engagement?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Honesty and integrity.",
-            "Social justice and fairness.",
-            "Peace and respect.",
-            "Responsibility: obey the law and take part."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: Honesty and integrity.; Social justice and fairness.; Peace and respect.; Responsibility: obey the law and take part."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "What values promote ethical civic engagement?"
+           ],
+           "steps": [
+            [
+             "Honesty and integrity.",
+             ""
+            ],
+            [
+             "Social justice and fairness.",
+             ""
+            ],
+            [
+             "Peace and respect.",
+             ""
+            ],
+            [
+             "Responsibility: obey the law and take part.",
+             ""
+            ]
+           ],
+           "a": "Summary: Honesty and integrity.; Social justice and fairness.; Peace and respect.; Responsibility: obey the law and take part."
           }
          ]
         }

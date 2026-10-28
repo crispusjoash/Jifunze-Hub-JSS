@@ -1030,11 +1030,25 @@
        "title": "Preparing a store",
        "pics": [
         {
-         "img": "x_granary",
-         "label": "A granary",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "img": "x_drop",
+         "label": "Water drop",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_watertank",
+         "label": "A water tank",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_tank2",
+         "label": "A water tank",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
        ],
        "steps": [
@@ -1064,96 +1078,95 @@
       },
       {
        "type": "npad",
-       "title": "Explain ways of preparing storage structures before storing crop produce: worked examples",
-       "pics": [
-        {
-         "img": "char:baraka:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 3",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 3",
+        "diagram": "x_drop",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Floor = 4 × 3 = 12 m<sup>2</sup>; usable = 70% of 12 = 8.4 m<sup>2</sup>",
+          "why": "Leave room to walk and ventilate."
+         },
+         {
+          "line": "Bag base = 0.9 × 0.5 = 0.45 m<sup>2</sup>",
+          "why": "Area of one bag."
+         },
+         {
+          "line": "Bags per layer = 8.4 ÷ 0.45 = 18 (whole bags)",
+          "why": "Round down."
+         },
+         {
+          "line": "Total = 18 × 6 = 108 bags",
+          "why": "Six layers."
+         }
+        ],
+        "answer": "108 bags"
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. A store has a floor of 4 m by 3 m.</p>"
-        },
-        {
-         "t": "<p>Maize bags 0.9 m by 0.5 m are stacked on pallets, using 70% of the floor and 6 bags high. How many bags are stored?</p>"
-        },
-        {
-         "t": "<p>Step 1. Floor = 4 × 3 = 12 m²; usable = 70% of 12 = 8.4 m².</p>"
-        },
-        {
-         "t": "<p>Leave room to walk and ventilate.</p>"
-        },
-        {
-         "t": "<p>Step 2. Bag base = 0.9 × 0.5 = 0.45 m².</p>"
-        },
-        {
-         "t": "<p>Area of one bag.</p>"
-        },
-        {
-         "t": "<p>Step 3. Bags per layer = 8.4 ÷ 0.45 = 18 (whole bags).</p>"
-        },
-        {
-         "t": "<p>Round down.</p>"
-        },
-        {
-         "t": "<p>Step 4. Total = 18 × 6 = 108 bags.</p>"
-        },
-        {
-         "t": "<p>Six layers.</p>"
-        },
-        {
-         "t": "<p>So the answer is: 108 bags</p>"
-        },
-        {
-         "t": "<p>Worked example 2. Each bag holds 90 kg.</p>"
-        },
-        {
-         "t": "<p>Find the mass stored in the 108 bags and its value at Ksh 3 000 a bag.</p>"
-        },
-        {
-         "t": "<p>Step 1. Mass = 108 × 90 = 9 720 kg.</p>"
-        },
-        {
-         "t": "<p>Multiply.</p>"
-        },
-        {
-         "t": "<p>Step 2. Value = 108 × 3 000 = 324 000.</p>"
-        },
-        {
-         "t": "<p>Multiply.</p>"
-        },
-        {
-         "t": "<p>So the answer is: 9 720 kg worth Ksh 324 000</p>"
-        },
-        {
-         "t": "<p>Worked example 3. How many more bags would fit if the stack were 8 bags high?</p>"
-        },
-        {
-         "t": "<p>Step 1. Layers = 8, so bags = 18 × 8 = 144.</p>"
-        },
-        {
-         "t": "<p>Multiply.</p>"
-        },
-        {
-         "t": "<p>Step 2. Extra = 144 − 108 = 36.</p>"
-        },
-        {
-         "t": "<p>Subtract. Keep stacks stable and away from the walls.</p>"
-        },
-        {
-         "t": "<p>So the answer is: 36 more bags</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A store has a floor of 4 m by 3 m.</span><span>Maize bags 0.9 m by 0.5 m are stacked on pallets, using 70% of the floor and 6 bags high.</span><span>How many bags are stored?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 3",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 3",
+        "diagram": "x_drop",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Mass = 108 × 90 = 9 720 kg",
+          "why": "Multiply."
+         },
+         {
+          "line": "Value = 108 × 3 000 = 324 000",
+          "why": "Multiply."
+         }
+        ],
+        "answer": "9 720 kg worth Ksh 324 000"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Each bag holds 90 kg.</span><span>Find the mass stored in the 108 bags and its value at Ksh 3 000 a bag.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 3 of 3",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 3 of 3",
+        "diagram": "x_drop",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Layers = 8, so bags = 18 × 8 = 144",
+          "why": "Multiply."
+         },
+         {
+          "line": "Extra = 144 − 108 = 36",
+          "why": "Subtract. Keep stacks stable and away from the walls."
+         }
+        ],
+        "answer": "36 more bags"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>How many more bags would fit if the stack were 8 bags high?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -1294,133 +1307,6 @@
             "use only safe, recommended treatments",
             "keep chemicals away from food"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 3.</b> Worked example 1. A store has a floor of 4 m by 3 m. Maize bags 0.9 m by 0.5 m are stacked on pallets, using 70% of the floor and 6 bags high. How many bags are stored?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 4.</b> Step 1. Floor = 4 × 3 = 12 m²; usable = 70% of 12 = 8.4 m². Leave room to walk and ventilate."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Floor = 4 × 3 = 12 m^2; usable = 70% of 12 =",
-            "8.4 m^2",
-            "Leave room to walk and ventilate."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 2 of 4.</b> Step 2. Bag base = 0.9 × 0.5 = 0.45 m². Area of one bag."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Bag base = 0.9 × 0.5 = 0.45 m^2",
-            "Area of one bag."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 3 of 4.</b> Step 3. Bags per layer = 8.4 ÷ 0.45 = 18 (whole bags). Round down."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Bags per layer = 8.4 ÷ 0.45 = 18 (whole bags)",
-            "Round down."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 4 of 4.</b> Step 4. Total = 18 × 6 = 108 bags. Six layers."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Total = 18 × 6 = 108 bags",
-            "Six layers."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: 108 bags"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 3.</b> Worked example 2. Each bag holds 90 kg. Find the mass stored in the 108 bags and its value at Ksh 3 000 a bag."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 2.</b> Step 1. Mass = 108 × 90 = 9 720 kg. Multiply."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Mass = 108 × 90 = 9 720 kg",
-            "Multiply."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 2.</b> Step 2. Value = 108 × 3 000 = 324 000. Multiply."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Value = 108 × 3 000 = 324 000",
-            "Multiply."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: 9 720 kg worth Ksh 324 000"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 3 of 3.</b> Worked example 3. How many more bags would fit if the stack were 8 bags high?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 3: step 1 of 2.</b> Step 1. Layers = 8, so bags = 18 × 8 = 144. Multiply."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Layers = 8, so bags = 18 × 8 = 144",
-            "Multiply."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 3: step 2 of 2.</b> Step 2. Extra = 144 − 108 = 36. Subtract. Keep stacks stable and away from the walls."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 3: answer.</b> So the answer is: 36 more bags"
           }
          ],
          "full": 1
@@ -1431,51 +1317,69 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> A store has a floor of 4 m by 3 m. Maize bags 0.9 m by 0.5 m are stacked on pallets, using 70% of the floor and 6 bags high. How many bags are stored?"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "A store has a floor of 4 m by 3 m.",
+            "Maize bags 0.9 m by 0.5 m are stacked on pallets, using 70% of the floor and 6 bags high.",
+            "How many bags are stored?"
+           ],
+           "steps": [
+            [
+             "Floor = 4 × 3 = 12 m²; usable = 70% of 12 = 8.4 m²",
+             "Leave room to walk and ventilate."
+            ],
+            [
+             "Bag base = 0.9 × 0.5 = 0.45 m²",
+             "Area of one bag."
+            ],
+            [
+             "Bags per layer = 8.4 ÷ 0.45 = 18 (whole bags)",
+             "Round down."
+            ],
+            [
+             "Total = 18 × 6 = 108 bags",
+             "Six layers."
+            ]
+           ],
+           "a": "108 bags"
           },
           {
-           "k": "ol",
-           "items": [
-            "Floor = 4 × 3 = 12 m²; usable = 70% of 12 = 8.4 m² &nbsp;<i>(Leave room to walk and ventilate.)</i>",
-            "Bag base = 0.9 × 0.5 = 0.45 m² &nbsp;<i>(Area of one bag.)</i>",
-            "Bags per layer = 8.4 ÷ 0.45 = 18 (whole bags) &nbsp;<i>(Round down.)</i>",
-            "Total = 18 × 6 = 108 bags &nbsp;<i>(Six layers.)</i>"
-           ]
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Each bag holds 90 kg.",
+            "Find the mass stored in the 108 bags and its value at Ksh 3 000 a bag."
+           ],
+           "steps": [
+            [
+             "Mass = 108 × 90 = 9 720 kg",
+             "Multiply."
+            ],
+            [
+             "Value = 108 × 3 000 = 324 000",
+             "Multiply."
+            ]
+           ],
+           "a": "9 720 kg worth Ksh 324 000"
           },
           {
-           "k": "p",
-           "p": "<b>Answer:</b> 108 bags"
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> Each bag holds 90 kg. Find the mass stored in the 108 bags and its value at Ksh 3 000 a bag."
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Mass = 108 × 90 = 9 720 kg &nbsp;<i>(Multiply.)</i>",
-            "Value = 108 × 3 000 = 324 000 &nbsp;<i>(Multiply.)</i>"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> 9 720 kg worth Ksh 324 000"
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 3.</b> How many more bags would fit if the stack were 8 bags high?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Layers = 8, so bags = 18 × 8 = 144 &nbsp;<i>(Multiply.)</i>",
-            "Extra = 144 − 108 = 36 &nbsp;<i>(Subtract. Keep stacks stable and away from the walls.)</i>"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> 36 more bags"
+           "k": "wk",
+           "n": 3,
+           "q": [
+            "How many more bags would fit if the stack were 8 bags high?"
+           ],
+           "steps": [
+            [
+             "Layers = 8, so bags = 18 × 8 = 144",
+             "Multiply."
+            ],
+            [
+             "Extra = 144 − 108 = 36",
+             "Subtract. Keep stacks stable and away from the walls."
+            ]
+           ],
+           "a": "36 more bags"
           }
          ]
         }
@@ -2095,18 +1999,26 @@
        "title": "Preparing an existing store",
        "pics": [
         {
-         "img": "char:baraka:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_drop",
+         "label": "Water drop",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_insect",
+         "label": "Insect pest",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_workers",
+         "label": "Workers sharing a job",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -2124,58 +2036,68 @@
         {
          "t": "<p>Check the finished store.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Prepare an existing storage structure in readiness for storing crop produce: worked examples",
-       "pics": [
-        {
-         "img": "char:baraka:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_drop",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Cracks and leaks;",
+          "why": ""
+         },
+         {
+          "line": "signs of rodents.",
+          "why": ""
+         }
+        ],
+        "answer": "Cracks and leaks; signs of rodents."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. State two things to check when inspecting a store.</p>"
-        },
-        {
-         "t": "<p>(2 marks)</p>"
-        },
-        {
-         "t": "<p>Step 1. Cracks and leaks;.</p>"
-        },
-        {
-         "t": "<p>Step 2. signs of <b>rodents</b>.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Cracks and leaks; signs of <b>rodents</b>.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. How do we prepare an existing <b>storage structure</b>?</p>"
-        },
-        {
-         "t": "<p>Step 1. Inspect for cracks, leaks and signs of pests.</p>"
-        },
-        {
-         "t": "<p>Step 2. Clean, dry, seal and repair it, and fit rat guards.</p>"
-        },
-        {
-         "t": "<p>Step 3. Check the finished work and share the jobs fairly.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Summary: Inspect for cracks, leaks and signs of pests.; Clean, dry, seal and repair it, and fit rat guards.; Check the finished work and share the jobs fairly.</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>State two things to check when inspecting a store. (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_drop",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Inspect for cracks, leaks and signs of pests.",
+          "why": ""
+         },
+         {
+          "line": "Clean, dry, seal and repair it, and fit rat guards.",
+          "why": ""
+         },
+         {
+          "line": "Check the finished work and share the jobs fairly.",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: Inspect for cracks, leaks and signs of pests.; Clean, dry, seal and repair it, and fit rat guards.; Check the finished work and share the jobs fairly."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>How do we prepare an existing storage structure?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -2253,67 +2175,6 @@
             "seal cracks, fix the roof",
             "rat guards and a tight door"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. State two things to check when inspecting a store. (2 marks)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 2.</b> Step 1. Cracks and leaks;."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 2 of 2.</b> Step 2. signs of rodents."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: Cracks and leaks; signs of rodents."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. How do we prepare an existing storage structure?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Step 1. Inspect for cracks, leaks and signs of pests."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Step 2. Clean, dry, seal and repair it, and fit rat guards."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Clean, dry, seal and repair it, and fit rat",
-            "guards."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Step 3. Check the finished work and share the jobs fairly."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Check the finished work and share the jobs",
-            "fairly."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: Inspect for cracks, leaks and signs of pests.; Clean, dry, seal and repair it, and fit rat guards.; Check the finished work and share the jobs fairly."
           }
          ],
          "full": 1
@@ -2324,35 +2185,44 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> State two things to check when inspecting a store. (2 marks)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "State two things to check when inspecting a store. (2 marks)"
+           ],
+           "steps": [
+            [
+             "Cracks and leaks;",
+             ""
+            ],
+            [
+             "signs of rodents.",
+             ""
+            ]
+           ],
+           "a": "Cracks and leaks; signs of rodents."
           },
           {
-           "k": "ol",
-           "items": [
-            "Cracks and leaks;",
-            "signs of rodents."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Cracks and leaks; signs of rodents."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> How do we prepare an existing storage structure?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Inspect for cracks, leaks and signs of pests.",
-            "Clean, dry, seal and repair it, and fit rat guards.",
-            "Check the finished work and share the jobs fairly."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: Inspect for cracks, leaks and signs of pests.; Clean, dry, seal and repair it, and fit rat guards.; Check the finished work and share the jobs fairly."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "How do we prepare an existing storage structure?"
+           ],
+           "steps": [
+            [
+             "Inspect for cracks, leaks and signs of pests.",
+             ""
+            ],
+            [
+             "Clean, dry, seal and repair it, and fit rat guards.",
+             ""
+            ],
+            [
+             "Check the finished work and share the jobs fairly.",
+             ""
+            ]
+           ],
+           "a": "Summary: Inspect for cracks, leaks and signs of pests.; Clean, dry, seal and repair it, and fit rat guards.; Check the finished work and share the jobs fairly."
           }
          ]
         }
@@ -2601,6 +2471,60 @@
        "type": "board",
        "title": "Manage stored crop produce to reduce spoilage: worked examples",
        "beats": [
+        {
+         "say": "Now let us solve problems. Here are 3 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Now let us solve problems",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "3 worked problems",
+           "x": 640,
+           "y": 230,
+           "s": 48,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "easy first, trickier later",
+           "x": 640,
+           "y": 310,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "every step is shown",
+           "x": 640,
+           "y": 380,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
         {
          "say": "Worked example 1. A grain sample weighs 100 g wet and 87.5 g after drying completely. Find its moisture content and say whether it is safe (below 13.5%).",
          "ops": [
@@ -2932,18 +2856,26 @@
        "title": "Managing stored produce",
        "pics": [
         {
-         "img": "char:baraka:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_ledger",
+         "label": "Ledger book",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_drop",
+         "label": "Water drop",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_eye",
+         "label": "Observing",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -2964,109 +2896,104 @@
         {
          "t": "<p>Keep records of what you store, and use the oldest produce first.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Manage stored crop produce to reduce spoilage: worked examples",
-       "pics": [
-        {
-         "img": "char:baraka:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 3",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 3",
+        "diagram": "x_ledger",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Water lost = 100 − 87.5 = 12.5 g",
+          "why": "Subtract."
+         },
+         {
+          "line": "Moisture = 12.5 ÷ 100 × 100 = 12.5%",
+          "why": "Percentage of the wet mass."
+         },
+         {
+          "line": "12.5% is below 13.5%, so it is safe to store",
+          "why": "Compare."
+         }
+        ],
+        "answer": "12.5%, safe"
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. A grain sample weighs 100 g wet and 87.5 g after drying completely.</p>"
-        },
-        {
-         "t": "<p>Find its <b>moisture content</b> and say whether it is safe (below 13.5%).</p>"
-        },
-        {
-         "t": "<p>Step 1. Water lost = 100 − 87.5 = 12.5 g.</p>"
-        },
-        {
-         "t": "<p>Subtract.</p>"
-        },
-        {
-         "t": "<p>Step 2. Moisture = 12.5 ÷ 100 × 100 = 12.5%.</p>"
-        },
-        {
-         "t": "<p>Percentage of the wet mass.</p>"
-        },
-        {
-         "t": "<p>Step 3. 12.5% is below 13.5%, so it is safe to store.</p>"
-        },
-        {
-         "t": "<p>Compare.</p>"
-        },
-        {
-         "t": "<p>So the answer is: 12.5%, safe</p>"
-        },
-        {
-         "t": "<p>Worked example 2. 200 kg of maize at 18% moisture is dried to 13%.</p>"
-        },
-        {
-         "t": "<p>Find the mass after drying.</p>"
-        },
-        {
-         "t": "<p>Step 1. Dry matter = 82% of 200 = 164 kg.</p>"
-        },
-        {
-         "t": "<p>100% − 18%.</p>"
-        },
-        {
-         "t": "<p>Step 2. Dried maize is 87% dry matter.</p>"
-        },
-        {
-         "t": "<p>100% − 13%.</p>"
-        },
-        {
-         "t": "<p>Step 3. Mass = 164 ÷ 0.87 = 188.5 kg.</p>"
-        },
-        {
-         "t": "<p>Divide.</p>"
-        },
-        {
-         "t": "<p>So the answer is: About 188.5 kg</p>"
-        },
-        {
-         "t": "<p>Worked example 3. A farmer stores 50 bags worth Ksh 3 000 each.</p>"
-        },
-        {
-         "t": "<p>Pests spoil 4% of them. Find the loss.</p>"
-        },
-        {
-         "t": "<p>Step 1. Spoiled bags = 4% of 50 = 2.</p>"
-        },
-        {
-         "t": "<p>Percentage.</p>"
-        },
-        {
-         "t": "<p>Step 2. Loss = 2 × 3 000.</p>"
-        },
-        {
-         "t": "<p>Value.</p>"
-        },
-        {
-         "t": "<p>Step 3. = 6 000.</p>"
-        },
-        {
-         "t": "<p>Multiply. Clean stores and treated bags would prevent it.</p>"
-        },
-        {
-         "t": "<p>So the answer is: 2 bags; Ksh 6 000</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A grain sample weighs 100 g wet and 87.5 g after drying completely.</span><span>Find its moisture content and say whether it is safe (below 13.5%).</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 3",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 3",
+        "diagram": "x_ledger",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Dry matter = 82% of 200 = 164 kg",
+          "why": "100% − 18%."
+         },
+         {
+          "line": "Dried maize is 87% dry matter",
+          "why": "100% − 13%."
+         },
+         {
+          "line": "Mass = 164 ÷ 0.87 = 188.5 kg",
+          "why": "Divide."
+         }
+        ],
+        "answer": "About 188.5 kg"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>200 kg of maize at 18% moisture is dried to 13%.</span><span>Find the mass after drying.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 3 of 3",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 3 of 3",
+        "diagram": "x_ledger",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Spoiled bags = 4% of 50 = 2",
+          "why": "Percentage."
+         },
+         {
+          "line": "Loss = 2 × 3 000",
+          "why": "Value."
+         },
+         {
+          "line": "= 6 000",
+          "why": "Clean stores and treated bags would prevent it."
+         }
+        ],
+        "answer": "2 bags; Ksh 6 000"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A farmer stores 50 bags worth Ksh 3 000 each.</span><span>Pests spoil 4% of them.</span><span>Find the loss.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -3217,81 +3144,6 @@
             "keep records",
             "use the oldest produce first"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 3.</b> Worked example 1. A grain sample weighs 100 g wet and 87.5 g after drying completely. Find its moisture content and say whether it is safe (below 13.5%)."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Water lost = 100 − 87.5 = 12.5 g.</b> Step 1. Water lost = 100 − 87.5 = 12.5 g. Subtract."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Moisture = 12.5 ÷ 100 × 100 = 12.5%.</b> Step 2. Moisture = 12.5 ÷ 100 × 100 = 12.5%. Percentage of the wet mass."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>12.5% is below 13.5%, so it is safe to store.</b> Step 3. 12.5% is below 13.5%, so it is safe to store. Compare."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Answer: 12.5%, safe.</b> So the answer is: 12.5%, safe"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 3.</b> Worked example 2. 200 kg of maize at 18% moisture is dried to 13%. Find the mass after drying."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Dry matter = 82% of 200 = 164 kg.</b> Step 1. Dry matter = 82% of 200 = 164 kg. 100% − 18%."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Dried maize is 87% dry matter.</b> Step 2. Dried maize is 87% dry matter. 100% − 13%."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mass = 164 ÷ 0.87 = 188.5 kg.</b> Step 3. Mass = 164 ÷ 0.87 = 188.5 kg. Divide."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Answer: About 188.5 kg.</b> So the answer is: About 188.5 kg"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 3 of 3.</b> Worked example 3. A farmer stores 50 bags worth Ksh 3 000 each. Pests spoil 4% of them. Find the loss."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Spoiled bags = 4% of 50 = 2.</b> Step 1. Spoiled bags = 4% of 50 = 2. Percentage."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Loss = 2 × 3 000.</b> Step 2. Loss = 2 × 3 000. Value."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>= 6 000.</b> Step 3. = 6 000. Multiply. Clean stores and treated bags would prevent it."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Answer: 2 bags; Ksh 6 000.</b> So the answer is: 2 bags; Ksh 6 000"
           }
          ],
          "full": 1
@@ -3302,52 +3154,74 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> A grain sample weighs 100 g wet and 87.5 g after drying completely. Find its moisture content and say whether it is safe (below 13.5%)."
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "A grain sample weighs 100 g wet and 87.5 g after drying completely.",
+            "Find its moisture content and say whether it is safe (below 13.5%)."
+           ],
+           "steps": [
+            [
+             "Water lost = 100 − 87.5 = 12.5 g",
+             "Subtract."
+            ],
+            [
+             "Moisture = 12.5 ÷ 100 × 100 = 12.5%",
+             "Percentage of the wet mass."
+            ],
+            [
+             "12.5% is below 13.5%, so it is safe to store",
+             "Compare."
+            ]
+           ],
+           "a": "12.5%, safe"
           },
           {
-           "k": "ol",
-           "items": [
-            "Water lost = 100 − 87.5 = 12.5 g &nbsp;<i>(Subtract.)</i>",
-            "Moisture = 12.5 ÷ 100 × 100 = 12.5% &nbsp;<i>(Percentage of the wet mass.)</i>",
-            "12.5% is below 13.5%, so it is safe to store &nbsp;<i>(Compare.)</i>"
-           ]
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "200 kg of maize at 18% moisture is dried to 13%.",
+            "Find the mass after drying."
+           ],
+           "steps": [
+            [
+             "Dry matter = 82% of 200 = 164 kg",
+             "100% − 18%."
+            ],
+            [
+             "Dried maize is 87% dry matter",
+             "100% − 13%."
+            ],
+            [
+             "Mass = 164 ÷ 0.87 = 188.5 kg",
+             "Divide."
+            ]
+           ],
+           "a": "About 188.5 kg"
           },
           {
-           "k": "p",
-           "p": "<b>Answer:</b> 12.5%, safe"
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> 200 kg of maize at 18% moisture is dried to 13%. Find the mass after drying."
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Dry matter = 82% of 200 = 164 kg &nbsp;<i>(100% − 18%.)</i>",
-            "Dried maize is 87% dry matter &nbsp;<i>(100% − 13%.)</i>",
-            "Mass = 164 ÷ 0.87 = 188.5 kg &nbsp;<i>(Divide.)</i>"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> About 188.5 kg"
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 3.</b> A farmer stores 50 bags worth Ksh 3 000 each. Pests spoil 4% of them. Find the loss."
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Spoiled bags = 4% of 50 = 2 &nbsp;<i>(Percentage.)</i>",
-            "Loss = 2 × 3 000 &nbsp;<i>(Value.)</i>",
-            "= 6 000 &nbsp;<i>(Multiply. Clean stores and treated bags would prevent it.)</i>"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> 2 bags; Ksh 6 000"
+           "k": "wk",
+           "n": 3,
+           "q": [
+            "A farmer stores 50 bags worth Ksh 3 000 each.",
+            "Pests spoil 4% of them.",
+            "Find the loss."
+           ],
+           "steps": [
+            [
+             "Spoiled bags = 4% of 50 = 2",
+             "Percentage."
+            ],
+            [
+             "Loss = 2 × 3 000",
+             "Value."
+            ],
+            [
+             "= 6 000",
+             "Multiply. Clean stores and treated bags would prevent it."
+            ]
+           ],
+           "a": "2 bags; Ksh 6 000"
           }
          ]
         }
@@ -3940,18 +3814,26 @@
        "title": "Taking responsibility",
        "pics": [
         {
-         "img": "char:baraka:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_shield",
+         "label": "Shield",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_drop",
+         "label": "Water drop",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_people",
+         "label": "A group of people",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -3966,55 +3848,64 @@
         {
          "t": "<p>By storing dry grain, keeping the store clean and well ventilated, and removing spoilt produce, we protect everyone's health.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Show responsibility in managing stored crop produce to reduce spoilage: worked examples",
-       "pics": [
-        {
-         "img": "char:baraka:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_shield",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "It prevents losses and keeps food safe.",
+          "why": ""
+         }
+        ],
+        "answer": "It prevents losses and keeps food safe."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. Explain why proper storage is important.</p>"
-        },
-        {
-         "t": "<p>(2 marks)</p>"
-        },
-        {
-         "t": "<p>Step 1. It prevents losses and keeps food safe.</p>"
-        },
-        {
-         "t": "<p>So the answer is: It prevents losses and keeps food safe.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. Why should we show responsibility in managing stored produce?</p>"
-        },
-        {
-         "t": "<p>Step 1. It prevents post-harvest losses and saves food and money.</p>"
-        },
-        {
-         "t": "<p>Step 2. It protects food safety and prevents <b>aflatoxin</b> poisoning.</p>"
-        },
-        {
-         "t": "<p>Step 3. It supports food security and teamwork.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Summary: It prevents post-harvest losses and saves food and money.; It protects food safety and prevents <b>aflatoxin</b> poisoning.; It supports food security and teamwork.</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Explain why proper storage is important. (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_shield",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "It prevents post-harvest losses and saves food and money.",
+          "why": ""
+         },
+         {
+          "line": "It protects food safety and prevents aflatoxin poisoning.",
+          "why": ""
+         },
+         {
+          "line": "It supports food security and teamwork.",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: It prevents post-harvest losses and saves food and money.; It protects food safety and prevents aflatoxin poisoning.; It supports food security and teamwork."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Why should we show responsibility in managing stored produce?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -4103,70 +3994,6 @@
             "remove spoilt produce",
             "protect everyone's health"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. Explain why proper storage is important. (2 marks)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. It prevents losses and keeps food safe."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: It prevents losses and keeps food safe."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. Why should we show responsibility in managing stored produce?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Step 1. It prevents post-harvest losses and saves food and money."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "It prevents post-harvest losses and saves food",
-            "and money."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Step 2. It protects food safety and prevents aflatoxin poisoning."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "It protects food safety and prevents aflatoxin",
-            "poisoning."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Step 3. It supports food security and teamwork."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: It prevents post-harvest losses and saves food and money.; It protects food safety and prevents aflatoxin poisoning.; It supports food security and teamwork."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "food and money.; It protects food safety and",
-            "security and teamwork."
-           ]
           }
          ],
          "full": 1
@@ -4177,34 +4004,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> Explain why proper storage is important. (2 marks)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Explain why proper storage is important. (2 marks)"
+           ],
+           "steps": [
+            [
+             "It prevents losses and keeps food safe.",
+             ""
+            ]
+           ],
+           "a": "It prevents losses and keeps food safe."
           },
           {
-           "k": "ol",
-           "items": [
-            "It prevents losses and keeps food safe."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> It prevents losses and keeps food safe."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> Why should we show responsibility in managing stored produce?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "It prevents post-harvest losses and saves food and money.",
-            "It protects food safety and prevents aflatoxin poisoning.",
-            "It supports food security and teamwork."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: It prevents post-harvest losses and saves food and money.; It protects food safety and prevents aflatoxin poisoning.; It supports food security and teamwork."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Why should we show responsibility in managing stored produce?"
+           ],
+           "steps": [
+            [
+             "It prevents post-harvest losses and saves food and money.",
+             ""
+            ],
+            [
+             "It protects food safety and prevents aflatoxin poisoning.",
+             ""
+            ],
+            [
+             "It supports food security and teamwork.",
+             ""
+            ]
+           ],
+           "a": "Summary: It prevents post-harvest losses and saves food and money.; It protects food safety and prevents aflatoxin poisoning.; It supports food security and teamwork."
           }
          ]
         }
@@ -4723,18 +4556,26 @@
        "title": "Storage Structures and Their Preparation",
        "pics": [
         {
-         "img": "char:baraka:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_drop",
+         "label": "Water drop",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_soap",
+         "label": "Soap",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_gourd",
+         "label": "Calabash",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -4752,55 +4593,64 @@
         {
          "t": "<p>A good store room is well ventilated, leak-proof, raised, has rodent guards, is easy to clean and is secure. Wash containers with warm soapy water and dry them in the sun.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Storage structures and how to prepare them: worked examples",
-       "pics": [
-        {
-         "img": "char:baraka:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_drop",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Well ventilated and leak-proof.",
+          "why": ""
+         }
+        ],
+        "answer": "Well ventilated and leak-proof."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. Give two features of a good store room.</p>"
-        },
-        {
-         "t": "<p>(2 marks)</p>"
-        },
-        {
-         "t": "<p>Step 1. Well ventilated and leak-proof.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Well ventilated and leak-proof.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. How are storage structures prepared?</p>"
-        },
-        {
-         "t": "<p>Step 1. Clean and dust; remove old produce.</p>"
-        },
-        {
-         "t": "<p>Step 2. Seal cracks and repair leakages.</p>"
-        },
-        {
-         "t": "<p>Step 3. Control <b>rodents</b> with rat guards or repellents.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Summary: Clean and dust; remove old produce.; Seal cracks and repair leakages.; Control <b>rodents</b> with rat guards or repellents.</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Give two features of a good store room. (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_drop",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Clean and dust; remove old produce.",
+          "why": ""
+         },
+         {
+          "line": "Seal cracks and repair leakages.",
+          "why": ""
+         },
+         {
+          "line": "Control rodents with rat guards or repellents.",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: Clean and dust; remove old produce.; Seal cracks and repair leakages.; Control rodents with rat guards or repellents."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>How are storage structures prepared?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -4934,46 +4784,6 @@
             "emptying old produce",
             "controlling rodents with guards or repellents"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. Give two features of a good store room. (2 marks)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. Well ventilated and leak-proof."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: Well ventilated and leak-proof."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. How are storage structures prepared?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Step 1. Clean and dust; remove old produce."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Step 2. Seal cracks and repair leakages."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Step 3. Control rodents with rat guards or repellents."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: Clean and dust; remove old produce.; Seal cracks and repair leakages.; Control rodents with rat guards or repellents."
           }
          ],
          "full": 1
@@ -4984,34 +4794,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> Give two features of a good store room. (2 marks)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Give two features of a good store room. (2 marks)"
+           ],
+           "steps": [
+            [
+             "Well ventilated and leak-proof.",
+             ""
+            ]
+           ],
+           "a": "Well ventilated and leak-proof."
           },
           {
-           "k": "ol",
-           "items": [
-            "Well ventilated and leak-proof."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Well ventilated and leak-proof."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> How are storage structures prepared?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Clean and dust; remove old produce.",
-            "Seal cracks and repair leakages.",
-            "Control rodents with rat guards or repellents."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: Clean and dust; remove old produce.; Seal cracks and repair leakages.; Control rodents with rat guards or repellents."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "How are storage structures prepared?"
+           ],
+           "steps": [
+            [
+             "Clean and dust; remove old produce.",
+             ""
+            ],
+            [
+             "Seal cracks and repair leakages.",
+             ""
+            ],
+            [
+             "Control rodents with rat guards or repellents.",
+             ""
+            ]
+           ],
+           "a": "Summary: Clean and dust; remove old produce.; Seal cracks and repair leakages.; Control rodents with rat guards or repellents."
           }
          ]
         }
@@ -5592,18 +5408,26 @@
        "title": "Managing Stored Produce",
        "pics": [
         {
-         "img": "char:baraka:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_bowl",
+         "label": "Bowl of food",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_hands",
+         "label": "Helping hands",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_shield",
+         "label": "Shield",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -5615,55 +5439,64 @@
         {
          "t": "<p>Properly stored crop produce stays safe, avoids contamination and supports food safety.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Managing stored produce: worked examples",
-       "pics": [
-        {
-         "img": "char:baraka:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_bowl",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Poisonous substances produced by fungi in damp produce.",
+          "why": ""
+         }
+        ],
+        "answer": "Poisonous substances produced by fungi in damp produce."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. What are aflatoxins?</p>"
-        },
-        {
-         "t": "<p>(1 mark)</p>"
-        },
-        {
-         "t": "<p>Step 1. Poisonous substances produced by fungi in damp produce.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Poisonous substances produced by fungi in damp produce.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. How is stored produce managed to reduce spoilage?</p>"
-        },
-        {
-         "t": "<p>Step 1. Keep correct moisture and good <b>ventilation</b>.</p>"
-        },
-        {
-         "t": "<p>Step 2. Turn produce, control <b>rodents</b> and dispose of spoilt produce.</p>"
-        },
-        {
-         "t": "<p>Step 3. Dampness causes aflatoxins, which are poisonous.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Summary: Keep correct moisture and good <b>ventilation</b>.; Turn produce, control <b>rodents</b> and dispose of spoilt produce.; Dampness causes aflatoxins, which are poisonous.</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>What are aflatoxins? (1 mark)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_bowl",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Keep correct moisture and good ventilation.",
+          "why": ""
+         },
+         {
+          "line": "Turn produce, control rodents and dispose of spoilt produce.",
+          "why": ""
+         },
+         {
+          "line": "Dampness causes aflatoxins, which are poisonous.",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: Keep correct moisture and good ventilation.; Turn produce, control rodents and dispose of spoilt produce.; Dampness causes aflatoxins, which are poisonous."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>How is stored produce managed to reduce spoilage?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -5786,87 +5619,6 @@
             "aflatoxins are poisonous",
             "keep stores dry"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. What are aflatoxins? (1 mark)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. Poisonous substances produced by fungi in damp produce."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Poisonous substances produced by fungi in damp",
-            "produce."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: Poisonous substances produced by fungi in damp produce."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Poisonous substances produced by fungi in damp",
-            "produce."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. How is stored produce managed to reduce spoilage?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Step 1. Keep correct moisture and good ventilation."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Step 2. Turn produce, control rodents and dispose of spoilt produce."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Turn produce, control rodents and dispose of",
-            "spoilt produce."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Step 3. Dampness causes aflatoxins, which are poisonous."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Dampness causes aflatoxins, which are",
-            "poisonous."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: Keep correct moisture and good ventilation.; Turn produce, control rodents and dispose of spoilt produce.; Dampness causes aflatoxins, which are poisonous."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Summary: Keep correct moisture and good",
-            "dispose of spoilt produce.; Dampness causes",
-            "aflatoxins, which are poisonous."
-           ]
           }
          ],
          "full": 1
@@ -5877,34 +5629,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> What are aflatoxins? (1 mark)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "What are aflatoxins? (1 mark)"
+           ],
+           "steps": [
+            [
+             "Poisonous substances produced by fungi in damp produce.",
+             ""
+            ]
+           ],
+           "a": "Poisonous substances produced by fungi in damp produce."
           },
           {
-           "k": "ol",
-           "items": [
-            "Poisonous substances produced by fungi in damp produce."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Poisonous substances produced by fungi in damp produce."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> How is stored produce managed to reduce spoilage?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Keep correct moisture and good ventilation.",
-            "Turn produce, control rodents and dispose of spoilt produce.",
-            "Dampness causes aflatoxins, which are poisonous."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: Keep correct moisture and good ventilation.; Turn produce, control rodents and dispose of spoilt produce.; Dampness causes aflatoxins, which are poisonous."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "How is stored produce managed to reduce spoilage?"
+           ],
+           "steps": [
+            [
+             "Keep correct moisture and good ventilation.",
+             ""
+            ],
+            [
+             "Turn produce, control rodents and dispose of spoilt produce.",
+             ""
+            ],
+            [
+             "Dampness causes aflatoxins, which are poisonous.",
+             ""
+            ]
+           ],
+           "a": "Summary: Keep correct moisture and good ventilation.; Turn produce, control rodents and dispose of spoilt produce.; Dampness causes aflatoxins, which are poisonous."
           }
          ]
         }

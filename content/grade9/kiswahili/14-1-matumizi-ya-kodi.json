@@ -250,11 +250,11 @@
        "title": "Kutoa na kupokea mawaidha kuhusu matumizi mazuri ya kodi: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Taja matumizi mawili ya kodi. (alama 2)",
+         "say": "Mfano \u0001. Taja matumizi mawili ya kodi. (alama 2)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -285,11 +285,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Kujenga shule na barabara.",
+         "say": "Hatua ya \u0001. Kujenga shule na barabara.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -324,7 +324,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -363,11 +363,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Unazingatia nini katika kutoa na kupokea mawaidha?",
+         "say": "Mfano \u0001. Unazingatia nini katika kutoa na kupokea mawaidha?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -398,11 +398,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Kuzungumza kwa heshima na utulivu.",
+         "say": "Hatua ya \u0001. Kuzungumza kwa heshima na utulivu.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -433,11 +433,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Kutoa mifano na methali.",
+         "say": "Hatua ya \u0001. Kutoa mifano na methali.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -468,11 +468,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Kusikiliza kwa makini na kuuliza kwa adabu.",
+         "say": "Hatua ya \u0001. Kusikiliza kwa makini na kuuliza kwa adabu.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -503,11 +503,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 4. Kuweka mawaidha katika vitendo.",
+         "say": "Hatua ya \u0001. Kuweka mawaidha katika vitendo.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 4 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -542,7 +542,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -644,54 +644,63 @@
       },
       {
        "type": "npad",
-       "title": "Kutoa na kupokea mawaidha kuhusu matumizi mazuri ya kodi: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_coin",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Kujenga shule na barabara.",
+          "why": ""
+         }
+        ],
+        "answer": "Kujenga shule na barabara."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Taja matumizi mawili ya <b>kodi</b>.</p>"
-        },
-        {
-         "t": "<p>(alama 2)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Kujenga shule na barabara.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Kujenga shule na barabara.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Unazingatia nini katika kutoa na kupokea mawaidha?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Kuzungumza kwa heshima na utulivu.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Kutoa mifano na methali.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Kusikiliza kwa makini na kuuliza kwa adabu.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 4. Kuweka mawaidha katika vitendo.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Kuzungumza kwa heshima na utulivu.; Kutoa mifano na methali.; Kusikiliza kwa makini na kuuliza kwa adabu.; Kuweka mawaidha katika vitendo.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Taja matumizi mawili ya kodi. (alama 2)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_coin",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Kuzungumza kwa heshima na utulivu.",
+          "why": ""
+         },
+         {
+          "line": "Kutoa mifano na methali.",
+          "why": ""
+         },
+         {
+          "line": "Kusikiliza kwa makini na kuuliza kwa adabu.",
+          "why": ""
+         },
+         {
+          "line": "Kuweka mawaidha katika vitendo.",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Kuzungumza kwa heshima na utulivu.; Kutoa mifano na methali.; Kusikiliza kwa makini na kuuliza kwa adabu.; Kuweka mawaidha katika vitendo."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Unazingatia nini katika kutoa na kupokea mawaidha?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -815,60 +824,6 @@
             "sikiliza na uulize kwa adabu",
             "haba na haba hujaza kibaba"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Taja matumizi mawili ya kodi. (alama 2)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Kujenga shule na barabara."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Kujenga shule na barabara."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Unazingatia nini katika kutoa na kupokea mawaidha?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 4.</b> Hatua ya 1. Kuzungumza kwa heshima na utulivu."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 4.</b> Hatua ya 2. Kutoa mifano na methali."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 4.</b> Hatua ya 3. Kusikiliza kwa makini na kuuliza kwa adabu."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 4 of 4.</b> Hatua ya 4. Kuweka mawaidha katika vitendo."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Kuzungumza kwa heshima na utulivu.; Kutoa mifano na methali.; Kusikiliza kwa makini na kuuliza kwa adabu.; Kuweka mawaidha katika vitendo."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Muhtasari: Kuzungumza kwa heshima na utulivu.;",
-            "kuuliza kwa adabu.; Kuweka mawaidha katika",
-            "vitendo."
-           ]
           }
          ],
          "full": 1
@@ -879,35 +834,44 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Taja matumizi mawili ya kodi. (alama 2)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Taja matumizi mawili ya kodi. (alama 2)"
+           ],
+           "steps": [
+            [
+             "Kujenga shule na barabara.",
+             ""
+            ]
+           ],
+           "a": "Kujenga shule na barabara."
           },
           {
-           "k": "ol",
-           "items": [
-            "Kujenga shule na barabara."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Kujenga shule na barabara."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Unazingatia nini katika kutoa na kupokea mawaidha?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Kuzungumza kwa heshima na utulivu.",
-            "Kutoa mifano na methali.",
-            "Kusikiliza kwa makini na kuuliza kwa adabu.",
-            "Kuweka mawaidha katika vitendo."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Kuzungumza kwa heshima na utulivu.; Kutoa mifano na methali.; Kusikiliza kwa makini na kuuliza kwa adabu.; Kuweka mawaidha katika vitendo."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Unazingatia nini katika kutoa na kupokea mawaidha?"
+           ],
+           "steps": [
+            [
+             "Kuzungumza kwa heshima na utulivu.",
+             ""
+            ],
+            [
+             "Kutoa mifano na methali.",
+             ""
+            ],
+            [
+             "Kusikiliza kwa makini na kuuliza kwa adabu.",
+             ""
+            ],
+            [
+             "Kuweka mawaidha katika vitendo.",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Kuzungumza kwa heshima na utulivu.; Kutoa mifano na methali.; Kusikiliza kwa makini na kuuliza kwa adabu.; Kuweka mawaidha katika vitendo."
           }
          ]
         }
@@ -1120,11 +1084,11 @@
        "title": "Kusoma kifungu kuhusu kodi kwa ufahamu na kujibu maswali: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Taja hatua mbili za kusoma kwa ufahamu. (alama 2)",
+         "say": "Mfano \u0001. Taja hatua mbili za kusoma kwa ufahamu. (alama 2)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1155,11 +1119,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Kusoma mara mbili na kutafuta majibu.",
+         "say": "Hatua ya \u0001. Kusoma mara mbili na kutafuta majibu.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1194,7 +1158,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1233,11 +1197,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Unazingatia nini unaposoma kwa ufahamu?",
+         "say": "Mfano \u0001. Unazingatia nini unaposoma kwa ufahamu?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1268,11 +1232,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Soma mara mbili.",
+         "say": "Hatua ya \u0001. Soma mara mbili.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1303,11 +1267,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Tambua wazo kuu na habari mahususi.",
+         "say": "Hatua ya \u0001. Tambua wazo kuu na habari mahususi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1338,11 +1302,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Eleza maana ya msamiati kimuktadha.",
+         "say": "Hatua ya \u0001. Eleza maana ya msamiati kimuktadha.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1373,11 +1337,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 4. Jibu kwa majibu kamili.",
+         "say": "Hatua ya \u0001. Jibu kwa majibu kamili.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 4 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1412,7 +1376,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1481,18 +1445,26 @@
        "title": "Kusoma kwa Ufahamu",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_magnifier",
+         "label": "Kioo cha kukuzia",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_abc",
+         "label": "Herufi",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_lightbulb",
+         "label": "Balbu",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -1504,58 +1476,68 @@
         {
          "t": "<p>Tambua funzo: <b>kodi</b> ni mchango wa kila mtu kwa <b>maendeleo</b> ya nchi, na tunapaswa kuhakikisha inatumika vyema.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Kusoma kifungu kuhusu kodi kwa ufahamu na kujibu maswali: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_magnifier",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Kusoma mara mbili na kutafuta majibu.",
+          "why": ""
+         }
+        ],
+        "answer": "Kusoma mara mbili na kutafuta majibu."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Taja hatua mbili za kusoma kwa ufahamu.</p>"
-        },
-        {
-         "t": "<p>(alama 2)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Kusoma mara mbili na kutafuta majibu.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Kusoma mara mbili na kutafuta majibu.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Unazingatia nini unaposoma kwa ufahamu?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Soma mara mbili.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Tambua wazo kuu na habari mahususi.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Eleza maana ya msamiati kimuktadha.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 4. Jibu kwa majibu kamili.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Soma mara mbili.; Tambua wazo kuu na habari mahususi.; Eleza maana ya msamiati kimuktadha.; Jibu kwa majibu kamili.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Taja hatua mbili za kusoma kwa ufahamu. (alama 2)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_magnifier",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Soma mara mbili.",
+          "why": ""
+         },
+         {
+          "line": "Tambua wazo kuu na habari mahususi.",
+          "why": ""
+         },
+         {
+          "line": "Eleza maana ya msamiati kimuktadha.",
+          "why": ""
+         },
+         {
+          "line": "Jibu kwa majibu kamili.",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Soma mara mbili.; Tambua wazo kuu na habari mahususi.; Eleza maana ya msamiati kimuktadha.; Jibu kwa majibu kamili."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Unazingatia nini unaposoma kwa ufahamu?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -1658,59 +1640,6 @@
             "tazama muktadha wa neno",
             "funzo la kifungu"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Taja hatua mbili za kusoma kwa ufahamu. (alama 2)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Kusoma mara mbili na kutafuta majibu."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Kusoma mara mbili na kutafuta majibu."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Unazingatia nini unaposoma kwa ufahamu?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 4.</b> Hatua ya 1. Soma mara mbili."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 4.</b> Hatua ya 2. Tambua wazo kuu na habari mahususi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 4.</b> Hatua ya 3. Eleza maana ya msamiati kimuktadha."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 4 of 4.</b> Hatua ya 4. Jibu kwa majibu kamili."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Soma mara mbili.; Tambua wazo kuu na habari mahususi.; Eleza maana ya msamiati kimuktadha.; Jibu kwa majibu kamili."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "habari mahususi.; Eleza maana ya msamiati",
-            "kimuktadha.; Jibu kwa majibu kamili."
-           ]
           }
          ],
          "full": 1
@@ -1721,35 +1650,44 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Taja hatua mbili za kusoma kwa ufahamu. (alama 2)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Taja hatua mbili za kusoma kwa ufahamu. (alama 2)"
+           ],
+           "steps": [
+            [
+             "Kusoma mara mbili na kutafuta majibu.",
+             ""
+            ]
+           ],
+           "a": "Kusoma mara mbili na kutafuta majibu."
           },
           {
-           "k": "ol",
-           "items": [
-            "Kusoma mara mbili na kutafuta majibu."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Kusoma mara mbili na kutafuta majibu."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Unazingatia nini unaposoma kwa ufahamu?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Soma mara mbili.",
-            "Tambua wazo kuu na habari mahususi.",
-            "Eleza maana ya msamiati kimuktadha.",
-            "Jibu kwa majibu kamili."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Soma mara mbili.; Tambua wazo kuu na habari mahususi.; Eleza maana ya msamiati kimuktadha.; Jibu kwa majibu kamili."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Unazingatia nini unaposoma kwa ufahamu?"
+           ],
+           "steps": [
+            [
+             "Soma mara mbili.",
+             ""
+            ],
+            [
+             "Tambua wazo kuu na habari mahususi.",
+             ""
+            ],
+            [
+             "Eleza maana ya msamiati kimuktadha.",
+             ""
+            ],
+            [
+             "Jibu kwa majibu kamili.",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Soma mara mbili.; Tambua wazo kuu na habari mahususi.; Eleza maana ya msamiati kimuktadha.; Jibu kwa majibu kamili."
           }
          ]
         }
@@ -1962,11 +1900,11 @@
        "title": "Kuandika shajara kuhusu kodi na maendeleo: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Taja sifa mbili za shajara. (alama 2)",
+         "say": "Mfano \u0001. Taja sifa mbili za shajara. (alama 2)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1997,11 +1935,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Tarehe na nafsi ya kwanza.",
+         "say": "Hatua ya \u0001. Tarehe na nafsi ya kwanza.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2036,7 +1974,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2075,11 +2013,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Unazingatia nini unapoandika shajara?",
+         "say": "Mfano \u0001. Unazingatia nini unapoandika shajara?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2110,11 +2048,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Tarehe na siku.",
+         "say": "Hatua ya \u0001. Tarehe na siku.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2145,11 +2083,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Nafsi ya kwanza na wakati uliopita.",
+         "say": "Hatua ya \u0001. Nafsi ya kwanza na wakati uliopita.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2180,11 +2118,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Matukio ya siku na hisia zako.",
+         "say": "Hatua ya \u0001. Matukio ya siku na hisia zako.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2215,11 +2153,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 4. Funzo ulilopata.",
+         "say": "Hatua ya \u0001. Funzo ulilopata.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 4 of 4",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2254,7 +2192,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2323,18 +2261,26 @@
        "title": "Insha za Kiuamilifu: Shajara",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_calendar",
+         "label": "Kalenda",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_brain",
+         "label": "Ubongo",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_clock",
+         "label": "Saa",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -2352,58 +2298,68 @@
         {
          "t": "<p>Nitawaambia wenzangu wajue umuhimu wa <b>kodi</b>. <b>Shajara</b> iwe fupi, ya kweli na ya siri, ikionyesha hisia zako.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Kuandika shajara kuhusu kodi na maendeleo: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_calendar",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Tarehe na nafsi ya kwanza.",
+          "why": ""
+         }
+        ],
+        "answer": "Tarehe na nafsi ya kwanza."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Taja sifa mbili za <b>shajara</b>.</p>"
-        },
-        {
-         "t": "<p>(alama 2)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Tarehe na nafsi ya kwanza.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Tarehe na nafsi ya kwanza.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Unazingatia nini unapoandika <b>shajara</b>?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Tarehe na siku.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Nafsi ya kwanza na wakati uliopita.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Matukio ya siku na hisia zako.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 4. Funzo ulilopata.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Tarehe na siku.; Nafsi ya kwanza na wakati uliopita.; Matukio ya siku na hisia zako.; Funzo ulilopata.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Taja sifa mbili za shajara. (alama 2)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_calendar",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Tarehe na siku.",
+          "why": ""
+         },
+         {
+          "line": "Nafsi ya kwanza na wakati uliopita.",
+          "why": ""
+         },
+         {
+          "line": "Matukio ya siku na hisia zako.",
+          "why": ""
+         },
+         {
+          "line": "Funzo ulilopata.",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Tarehe na siku.; Nafsi ya kwanza na wakati uliopita.; Matukio ya siku na hisia zako.; Funzo ulilopata."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Unazingatia nini unapoandika shajara?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -2527,59 +2483,6 @@
             "nilijifunza na nilifurahi",
             "nitawaambia wenzangu"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Taja sifa mbili za shajara. (alama 2)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Tarehe na nafsi ya kwanza."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Tarehe na nafsi ya kwanza."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Unazingatia nini unapoandika shajara?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 4.</b> Hatua ya 1. Tarehe na siku."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 4.</b> Hatua ya 2. Nafsi ya kwanza na wakati uliopita."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 4.</b> Hatua ya 3. Matukio ya siku na hisia zako."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 4 of 4.</b> Hatua ya 4. Funzo ulilopata."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Tarehe na siku.; Nafsi ya kwanza na wakati uliopita.; Matukio ya siku na hisia zako.; Funzo ulilopata."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Muhtasari: Tarehe na siku.; Nafsi ya kwanza na",
-            "Funzo ulilopata."
-           ]
           }
          ],
          "full": 1
@@ -2590,35 +2493,44 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Taja sifa mbili za shajara. (alama 2)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Taja sifa mbili za shajara. (alama 2)"
+           ],
+           "steps": [
+            [
+             "Tarehe na nafsi ya kwanza.",
+             ""
+            ]
+           ],
+           "a": "Tarehe na nafsi ya kwanza."
           },
           {
-           "k": "ol",
-           "items": [
-            "Tarehe na nafsi ya kwanza."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Tarehe na nafsi ya kwanza."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Unazingatia nini unapoandika shajara?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Tarehe na siku.",
-            "Nafsi ya kwanza na wakati uliopita.",
-            "Matukio ya siku na hisia zako.",
-            "Funzo ulilopata."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Tarehe na siku.; Nafsi ya kwanza na wakati uliopita.; Matukio ya siku na hisia zako.; Funzo ulilopata."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Unazingatia nini unapoandika shajara?"
+           ],
+           "steps": [
+            [
+             "Tarehe na siku.",
+             ""
+            ],
+            [
+             "Nafsi ya kwanza na wakati uliopita.",
+             ""
+            ],
+            [
+             "Matukio ya siku na hisia zako.",
+             ""
+            ],
+            [
+             "Funzo ulilopata.",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Tarehe na siku.; Nafsi ya kwanza na wakati uliopita.; Matukio ya siku na hisia zako.; Funzo ulilopata."
           }
          ]
         }
@@ -2831,11 +2743,11 @@
        "title": "Kuunda nomino za udogo na ukubwa kwa usahihi: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Andika udogo wa mti. (alama 1)",
+         "say": "Mfano \u0001. Andika udogo wa mti. (alama 1)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2866,11 +2778,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Kijiti.",
+         "say": "Hatua ya \u0001. Kijiti.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2905,7 +2817,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2944,11 +2856,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Nomino za udogo na ukubwa huundwaje?",
+         "say": "Mfano \u0001. Nomino za udogo na ukubwa huundwaje?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2979,11 +2891,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Udogo (ki-, vi-): mtoto → kitoto; mti → kijiti.",
+         "say": "Hatua ya \u0001. Udogo (ki-, vi-): mtoto → kitoto; mti → kijiti.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 2",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3014,11 +2926,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Ukubwa (ji-, ma-): mtu → jitu; nyumba → jumba.",
+         "say": "Hatua ya \u0001. Ukubwa (ji-, ma-): mtu → jitu; nyumba → jumba.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 2",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3053,7 +2965,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3122,18 +3034,26 @@
        "title": "Udogo na Ukubwa wa Nomino",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_abc",
+         "label": "Herufi",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_books",
+         "label": "Vitabu",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_house",
+         "label": "Nyumba",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -3148,52 +3068,60 @@
         {
          "t": "<p>Mfano: mtu → jitu; mbwa → jibwa; nyumba → jumba; mti → jiti. Zingatia upatanisho: Jitu hilo limekuja.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Kuunda nomino za udogo na ukubwa kwa usahihi: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_abc",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Kijiti.",
+          "why": ""
+         }
+        ],
+        "answer": "Kijiti."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Andika <b>udogo</b> wa mti.</p>"
-        },
-        {
-         "t": "<p>(alama 1)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Kijiti.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Kijiti.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Nomino za <b>udogo</b> na <b>ukubwa</b> huundwaje?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. <b>Udogo</b> (ki-, vi-): mtoto → kitoto; mti → kijiti.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. <b>Ukubwa</b> (ji-, ma-): mtu → jitu; nyumba → jumba.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: <b>Udogo</b> (ki-, vi-): mtoto → kitoto; mti → kijiti; <b>Ukubwa</b> (ji-, ma-): mtu → jitu; nyumba → jumba</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Andika udogo wa mti. (alama 1)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_abc",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Udogo (ki-, vi-): mtoto → kitoto; mti → kijiti",
+          "why": ""
+         },
+         {
+          "line": "Ukubwa (ji-, ma-): mtu → jitu; nyumba → jumba",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Udogo (ki-, vi-): mtoto → kitoto; mti → kijiti; Ukubwa (ji-, ma-): mtu → jitu; nyumba → jumba"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Nomino za udogo na ukubwa huundwaje?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -3323,41 +3251,6 @@
            "p": "<b>Ukubwa.</b> Ukubwa wa nomino huonyesha kitu kikubwa, kwa kutumia ji- na ma-: jitu, jibwa, jumba, joka. Ngeli ya LI-YA. Mfano: mtu → jitu; mbwa → jibwa; nyumba → jumba; mti → jiti. Zingatia upatanisho: Jitu hilo limekuja."
           },
           {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Andika udogo wa mti. (alama 1)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Kijiti."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Kijiti."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Nomino za udogo na ukubwa huundwaje?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 2.</b> Hatua ya 1. Udogo (ki-, vi-): mtoto → kitoto; mti → kijiti."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 2.</b> Hatua ya 2. Ukubwa (ji-, ma-): mtu → jitu; nyumba → jumba."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Udogo (ki-, vi-): mtoto → kitoto; mti → kijiti; Ukubwa (ji-, ma-): mtu → jitu; nyumba → jumba"
-          },
-          {
            "k": "dia",
            "auto": 1,
            "cap": "Mambo muhimu: Udogo",
@@ -3396,33 +3289,36 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Andika udogo wa mti. (alama 1)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Andika udogo wa mti. (alama 1)"
+           ],
+           "steps": [
+            [
+             "Kijiti.",
+             ""
+            ]
+           ],
+           "a": "Kijiti."
           },
           {
-           "k": "ol",
-           "items": [
-            "Kijiti."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Kijiti."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Nomino za udogo na ukubwa huundwaje?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Udogo (ki-, vi-): mtoto → kitoto; mti → kijiti",
-            "Ukubwa (ji-, ma-): mtu → jitu; nyumba → jumba"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Udogo (ki-, vi-): mtoto → kitoto; mti → kijiti; Ukubwa (ji-, ma-): mtu → jitu; nyumba → jumba"
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Nomino za udogo na ukubwa huundwaje?"
+           ],
+           "steps": [
+            [
+             "Udogo (ki-, vi-): mtoto → kitoto; mti → kijiti",
+             ""
+            ],
+            [
+             "Ukubwa (ji-, ma-): mtu → jitu; nyumba → jumba",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Udogo (ki-, vi-): mtoto → kitoto; mti → kijiti; Ukubwa (ji-, ma-): mtu → jitu; nyumba → jumba"
           }
          ]
         }

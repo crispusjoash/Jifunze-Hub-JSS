@@ -591,11 +591,25 @@
        "title": "Intonation: Question Tags",
        "pics": [
         {
-         "img": "x_football",
-         "label": "A sphere",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "img": "x_calculator",
+         "label": "Scientific calculator",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_qmark",
+         "label": "Question",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_actors",
+         "label": "Theatre",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
        ],
        "steps": [
@@ -616,51 +630,59 @@
       },
       {
        "type": "npad",
-       "title": "Use intonation correctly in question tags: worked examples",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_calculator",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Doesn't she?",
+          "why": ""
+         }
+        ],
+        "answer": "Doesn't she?"
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. Add a <b>question tag</b>: She plays well.</p>"
-        },
-        {
-         "t": "<p>(1 mark)</p>"
-        },
-        {
-         "t": "<p>Step 1. Doesn't she?.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Doesn't she?</p>"
-        },
-        {
-         "t": "<p>Worked example 2. How does <b>intonation</b> change meaning in question tags?</p>"
-        },
-        {
-         "t": "<p>Step 1. Positive statement takes a negative tag; negative takes a positive tag.</p>"
-        },
-        {
-         "t": "<p>Step 2. Rising voice: a real question.</p>"
-        },
-        {
-         "t": "<p>Step 3. Falling voice: seeking agreement.</p>"
-        },
-        {
-         "t": "<p>So the answer is: <b>Summary</b>: Positive statement takes a negative tag; negative takes a...; Rising voice: a real question.; Falling voice: seeking agreement.</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Add a question tag: She plays well. (1 mark)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_calculator",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Positive statement takes a negative tag; negative takes a positive tag.",
+          "why": ""
+         },
+         {
+          "line": "Rising voice: a real question.",
+          "why": ""
+         },
+         {
+          "line": "Falling voice: seeking agreement.",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: Positive statement takes a negative tag; negative takes a...; Rising voice: a real question.; Falling voice: seeking agreement."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>How does intonation change meaning in question tags?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -789,62 +811,6 @@
             "listen to commentary",
             "practise both"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. Add a question tag: She plays well. (1 mark)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. Doesn't she?."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: Doesn't she?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. How does intonation change meaning in question tags?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Step 1. Positive statement takes a negative tag; negative takes a positive tag."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Positive statement takes a negative tag;",
-            "negative takes a positive tag."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Step 2. Rising voice: a real question."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Step 3. Falling voice: seeking agreement."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: Positive statement takes a negative tag; negative takes a...; Rising voice: a real question.; Falling voice: seeking agreement."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "negative takes a...; Rising voice: a real",
-            "question.; Falling voice: seeking agreement."
-           ]
           }
          ],
          "full": 1
@@ -855,34 +821,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> Add a question tag: She plays well. (1 mark)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Add a question tag: She plays well. (1 mark)"
+           ],
+           "steps": [
+            [
+             "Doesn't she?",
+             ""
+            ]
+           ],
+           "a": "Doesn't she?"
           },
           {
-           "k": "ol",
-           "items": [
-            "Doesn't she?"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Doesn't she?"
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> How does intonation change meaning in question tags?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Positive statement takes a negative tag; negative takes a positive tag.",
-            "Rising voice: a real question.",
-            "Falling voice: seeking agreement."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: Positive statement takes a negative tag; negative takes a...; Rising voice: a real question.; Falling voice: seeking agreement."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "How does intonation change meaning in question tags?"
+           ],
+           "steps": [
+            [
+             "Positive statement takes a negative tag; negative takes a positive tag.",
+             ""
+            ],
+            [
+             "Rising voice: a real question.",
+             ""
+            ],
+            [
+             "Falling voice: seeking agreement.",
+             ""
+            ]
+           ],
+           "a": "Summary: Positive statement takes a negative tag; negative takes a...; Rising voice: a real question.; Falling voice: seeking agreement."
           }
          ]
         }
@@ -1431,18 +1403,26 @@
        "title": "Summarising: Argumentative Texts",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_bible",
+         "label": "Bible",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_pencil",
+         "label": "Pencil",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_abc",
+         "label": "Letters",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -1454,55 +1434,64 @@
         {
          "t": "<p>Steps: read the text twice, underline the claim and key reasons, write them in your own words in complete sentences and keep to the length required. A <b>summary</b> should be about a third of the original, accurate and objective, with no personal opinion.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Summarise an argumentative text: worked examples",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_bible",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "A short account of the main points.",
+          "why": ""
+         }
+        ],
+        "answer": "A short account of the main points."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. What is a <b>summary</b>?</p>"
-        },
-        {
-         "t": "<p>(1 mark)</p>"
-        },
-        {
-         "t": "<p>Step 1. A short account of the main points.</p>"
-        },
-        {
-         "t": "<p>So the answer is: A short account of the main points.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. How do we summarise an argumentative text?</p>"
-        },
-        {
-         "t": "<p>Step 1. Find the claim, the reasons and the conclusion.</p>"
-        },
-        {
-         "t": "<p>Step 2. Use your own words; leave out examples.</p>"
-        },
-        {
-         "t": "<p>Step 3. Keep it about one third and objective.</p>"
-        },
-        {
-         "t": "<p>So the answer is: <b>Summary</b>: Find the claim, the reasons and the conclusion.; Use your own words; leave out examples.; Keep it about one third and objective.</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>What is a summary? (1 mark)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_bible",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Find the claim, the reasons and the conclusion.",
+          "why": ""
+         },
+         {
+          "line": "Use your own words; leave out examples.",
+          "why": ""
+         },
+         {
+          "line": "Keep it about one third and objective.",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: Find the claim, the reasons and the conclusion.; Use your own words; leave out examples.; Keep it about one third and objective."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>How do we summarise an argumentative text?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -1593,62 +1582,6 @@
             "about one third",
             "no personal opinion"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. What is a summary? (1 mark)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. A short account of the main points."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: A short account of the main points."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. How do we summarise an argumentative text?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Step 1. Find the claim, the reasons and the conclusion."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Find the claim, the reasons and the",
-            "conclusion."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Step 2. Use your own words; leave out examples."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Step 3. Keep it about one third and objective."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: Find the claim, the reasons and the conclusion.; Use your own words; leave out examples.; Keep it about one third and objective."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Summary: Find the claim, the reasons and the",
-            "conclusion.; Use your own words; leave out"
-           ]
           }
          ],
          "full": 1
@@ -1659,34 +1592,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> What is a summary? (1 mark)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "What is a summary? (1 mark)"
+           ],
+           "steps": [
+            [
+             "A short account of the main points.",
+             ""
+            ]
+           ],
+           "a": "A short account of the main points."
           },
           {
-           "k": "ol",
-           "items": [
-            "A short account of the main points."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> A short account of the main points."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> How do we summarise an argumentative text?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Find the claim, the reasons and the conclusion.",
-            "Use your own words; leave out examples.",
-            "Keep it about one third and objective."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: Find the claim, the reasons and the conclusion.; Use your own words; leave out examples.; Keep it about one third and objective."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "How do we summarise an argumentative text?"
+           ],
+           "steps": [
+            [
+             "Find the claim, the reasons and the conclusion.",
+             ""
+            ],
+            [
+             "Use your own words; leave out examples.",
+             ""
+            ],
+            [
+             "Keep it about one third and objective.",
+             ""
+            ]
+           ],
+           "a": "Summary: Find the claim, the reasons and the conclusion.; Use your own words; leave out examples.; Keep it about one third and objective."
           }
          ]
         }
@@ -2269,18 +2208,26 @@
        "title": "Direct and Indirect Speech",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_bible",
+         "label": "Bible",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_calendar",
+         "label": "Calendar",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_clock",
+         "label": "Clock",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -2289,55 +2236,68 @@
         {
          "t": "<p>Changes in <b>indirect speech</b>: pronouns change (I → he), tenses move back (am → was; will → would; plays → played), and time words change (today → that day; tomorrow → the next day). Questions become statements: He asked, \"Are you ready?\" → He asked if I was ready.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Change direct speech to indirect speech and back: worked examples",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_bible",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "She said that she liked football.",
+          "why": ""
+         }
+        ],
+        "answer": "She said that she liked football."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. Change to <b>indirect speech</b>: She said, \"I like football.\" (2 marks)</p>"
-        },
-        {
-         "t": "<p>Step 1. She said that she liked football.</p>"
-        },
-        {
-         "t": "<p>So the answer is: She said that she liked football.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. How do we report what someone said?</p>"
-        },
-        {
-         "t": "<p>Step 1. \"I am ready.\": He said that he was ready.</p>"
-        },
-        {
-         "t": "<p>Step 2. \"We will win.\": They said that they would win.</p>"
-        },
-        {
-         "t": "<p>Step 3. today: that day.</p>"
-        },
-        {
-         "t": "<p>Step 4. tomorrow: the next day.</p>"
-        },
-        {
-         "t": "<p>So the answer is: <b>Summary</b>: \"I am ready.\": He said that he was ready.; \"We will win.\": They said that they would win.; today: that day; tomorrow: the next day</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Change to indirect speech: She said, \"I like football.\" (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_bible",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "\"I am ready.\": He said that he was ready.",
+          "why": ""
+         },
+         {
+          "line": "\"We will win.\": They said that they would win.",
+          "why": ""
+         },
+         {
+          "line": "today: that day",
+          "why": ""
+         },
+         {
+          "line": "tomorrow: the next day",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: \"I am ready.\": He said that he was ready.; \"We will win.\": They said that they would win.; today: that day; tomorrow: the next day"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>How do we report what someone said?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -2475,67 +2435,6 @@
            "p": "<b>The changes.</b> Changes in indirect speech: pronouns change (I → he), tenses move back (am → was; will → would; plays → played), and time words change (today → that day; tomorrow → the next day). Questions become statements: He asked, \"Are you ready?\" → He asked if I was ready."
           },
           {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. Change to indirect speech: She said, \"I like football.\" (2 marks)"
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Change to indirect speech: She said, \"I like",
-            "football.\" (2 marks)"
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. She said that she liked football."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: She said that she liked football."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. How do we report what someone said?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 4.</b> Step 1. \"I am ready.\": He said that he was ready."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 4.</b> Step 2. \"We will win.\": They said that they would win."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 4.</b> Step 3. today: that day."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 4 of 4.</b> Step 4. tomorrow: the next day."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: \"I am ready.\": He said that he was ready.; \"We will win.\": They said that they would win.; today: that day; tomorrow: the next day"
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Summary: \"I am ready.\": He said that he was",
-            "win.; today: that day; tomorrow: the next day"
-           ]
-          },
-          {
            "k": "dia",
            "auto": 1,
            "cap": "Key points: The changes",
@@ -2559,35 +2458,44 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> Change to indirect speech: She said, \"I like football.\" (2 marks)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Change to indirect speech: She said, \"I like football.\" (2 marks)"
+           ],
+           "steps": [
+            [
+             "She said that she liked football.",
+             ""
+            ]
+           ],
+           "a": "She said that she liked football."
           },
           {
-           "k": "ol",
-           "items": [
-            "She said that she liked football."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> She said that she liked football."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> How do we report what someone said?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "\"I am ready.\": He said that he was ready.",
-            "\"We will win.\": They said that they would win.",
-            "today: that day",
-            "tomorrow: the next day"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: \"I am ready.\": He said that he was ready.; \"We will win.\": They said that they would win.; today: that day; tomorrow: the next day"
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "How do we report what someone said?"
+           ],
+           "steps": [
+            [
+             "\"I am ready.\": He said that he was ready.",
+             ""
+            ],
+            [
+             "\"We will win.\": They said that they would win.",
+             ""
+            ],
+            [
+             "today: that day",
+             ""
+            ],
+            [
+             "tomorrow: the next day",
+             ""
+            ]
+           ],
+           "a": "Summary: \"I am ready.\": He said that he was ready.; \"We will win.\": They said that they would win.; today: that day; tomorrow: the next day"
           }
          ]
         }
@@ -3135,18 +3043,26 @@
        "title": "Intensive Reading: Play and Real Life",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_mask",
+         "label": "Mask",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_actors",
+         "label": "Theatre",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_magnifier",
+         "label": "Magnifying glass",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -3164,55 +3080,64 @@
         {
          "t": "<p>Write a short reflection with examples from the text.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Relate the events of a play to real life: worked examples",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_mask",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Teamwork wins.",
+          "why": ""
+         }
+        ],
+        "answer": "Teamwork wins."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. Give one real-life lesson from a sports play.</p>"
-        },
-        {
-         "t": "<p>(1 mark)</p>"
-        },
-        {
-         "t": "<p>Step 1. Teamwork wins.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Teamwork wins.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. How does a play relate to real life?</p>"
-        },
-        {
-         "t": "<p>Step 1. Characters face real problems.</p>"
-        },
-        {
-         "t": "<p>Step 2. Themes: teamwork, fair play, courage.</p>"
-        },
-        {
-         "t": "<p>Step 3. We apply the lessons to our lives.</p>"
-        },
-        {
-         "t": "<p>So the answer is: <b>Summary</b>: Characters face real problems.; Themes: teamwork, fair play, courage.; We apply the lessons to our lives.</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Give one real-life lesson from a sports play. (1 mark)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_mask",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Characters face real problems.",
+          "why": ""
+         },
+         {
+          "line": "Themes: teamwork, fair play, courage.",
+          "why": ""
+         },
+         {
+          "line": "We apply the lessons to our lives.",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: Characters face real problems.; Themes: teamwork, fair play, courage.; We apply the lessons to our lives."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>How does a play relate to real life?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -3314,54 +3239,6 @@
             "like or unlike our world",
             "reflection with evidence"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. Give one real-life lesson from a sports play. (1 mark)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. Teamwork wins."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: Teamwork wins."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. How does a play relate to real life?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Step 1. Characters face real problems."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Step 2. Themes: teamwork, fair play, courage."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Step 3. We apply the lessons to our lives."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: Characters face real problems.; Themes: teamwork, fair play, courage.; We apply the lessons to our lives."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "teamwork, fair play, courage.; We apply the",
-            "lessons to our lives."
-           ]
           }
          ],
          "full": 1
@@ -3372,34 +3249,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> Give one real-life lesson from a sports play. (1 mark)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Give one real-life lesson from a sports play. (1 mark)"
+           ],
+           "steps": [
+            [
+             "Teamwork wins.",
+             ""
+            ]
+           ],
+           "a": "Teamwork wins."
           },
           {
-           "k": "ol",
-           "items": [
-            "Teamwork wins."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Teamwork wins."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> How does a play relate to real life?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Characters face real problems.",
-            "Themes: teamwork, fair play, courage.",
-            "We apply the lessons to our lives."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: Characters face real problems.; Themes: teamwork, fair play, courage.; We apply the lessons to our lives."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "How does a play relate to real life?"
+           ],
+           "steps": [
+            [
+             "Characters face real problems.",
+             ""
+            ],
+            [
+             "Themes: teamwork, fair play, courage.",
+             ""
+            ],
+            [
+             "We apply the lessons to our lives.",
+             ""
+            ]
+           ],
+           "a": "Summary: Characters face real problems.; Themes: teamwork, fair play, courage.; We apply the lessons to our lives."
           }
          ]
         }
@@ -3940,18 +3823,26 @@
        "title": "Descriptive Writing (280 to 320 words)",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_clock",
+         "label": "Clock",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_notebook",
+         "label": "Exercise book",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_bible",
+         "label": "Bible",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -3966,55 +3857,64 @@
         {
          "t": "<p>Use the present or past tense consistently, and vary sentence length. Revise and edit, then count your words and correct errors.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Write a descriptive composition of 280 to 320 words: worked examples",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_clock",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Vivid adjectives and similes.",
+          "why": ""
+         }
+        ],
+        "answer": "Vivid adjectives and similes."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. Name two features of <b>descriptive writing</b>.</p>"
-        },
-        {
-         "t": "<p>(2 marks)</p>"
-        },
-        {
-         "t": "<p>Step 1. Vivid adjectives and similes.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Vivid adjectives and similes.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. How do we write a descriptive composition?</p>"
-        },
-        {
-         "t": "<p>Step 1. Use the five senses and vivid language.</p>"
-        },
-        {
-         "t": "<p>Step 2. Introduction, body and conclusion.</p>"
-        },
-        {
-         "t": "<p>Step 3. Aim for 280 to 320 words; revise and edit.</p>"
-        },
-        {
-         "t": "<p>So the answer is: <b>Summary</b>: Use the five senses and vivid language.; Introduction, body and conclusion.; Aim for 280 to 320 words; revise and edit.</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Name two features of descriptive writing. (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_clock",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Use the five senses and vivid language.",
+          "why": ""
+         },
+         {
+          "line": "Introduction, body and conclusion.",
+          "why": ""
+         },
+         {
+          "line": "Aim for 280 to 320 words; revise and edit.",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: Use the five senses and vivid language.; Introduction, body and conclusion.; Aim for 280 to 320 words; revise and edit."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>How do we write a descriptive composition?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -4097,46 +3997,6 @@
            "p": "<b>Planning 280 to 320 words.</b> Plan: introduction (place and time), body paragraphs (sights, sounds, smells, people, action) and conclusion (feelings). Aim for 280 to 320 words. Use the present or past tense consistently, and vary sentence length. Revise and edit, then count your words and correct errors."
           },
           {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. Name two features of descriptive writing. (2 marks)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. Vivid adjectives and similes."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: Vivid adjectives and similes."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. How do we write a descriptive composition?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Step 1. Use the five senses and vivid language."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Step 2. Introduction, body and conclusion."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Step 3. Aim for 280 to 320 words; revise and edit."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: Use the five senses and vivid language.; Introduction, body and conclusion.; Aim for 280 to 320 words; revise and edit."
-          },
-          {
            "k": "dia",
            "auto": 1,
            "cap": "Key points: Planning 280 to 320 words",
@@ -4160,34 +4020,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> Name two features of descriptive writing. (2 marks)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Name two features of descriptive writing. (2 marks)"
+           ],
+           "steps": [
+            [
+             "Vivid adjectives and similes.",
+             ""
+            ]
+           ],
+           "a": "Vivid adjectives and similes."
           },
           {
-           "k": "ol",
-           "items": [
-            "Vivid adjectives and similes."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Vivid adjectives and similes."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> How do we write a descriptive composition?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Use the five senses and vivid language.",
-            "Introduction, body and conclusion.",
-            "Aim for 280 to 320 words; revise and edit."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: Use the five senses and vivid language.; Introduction, body and conclusion.; Aim for 280 to 320 words; revise and edit."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "How do we write a descriptive composition?"
+           ],
+           "steps": [
+            [
+             "Use the five senses and vivid language.",
+             ""
+            ],
+            [
+             "Introduction, body and conclusion.",
+             ""
+            ],
+            [
+             "Aim for 280 to 320 words; revise and edit.",
+             ""
+            ]
+           ],
+           "a": "Summary: Use the five senses and vivid language.; Introduction, body and conclusion.; Aim for 280 to 320 words; revise and edit."
           }
          ]
         }

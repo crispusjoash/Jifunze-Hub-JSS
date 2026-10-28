@@ -329,11 +329,11 @@
        "title": "Kuzungumza papo kwa hapo kuhusu uhalifu wa mtandaoni: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Papo kwa hapo inamaanisha nini? (alama 1)",
+         "say": "Mfano \u0001. Papo kwa hapo inamaanisha nini? (alama 1)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -364,11 +364,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Bila maandalizi ya awali.",
+         "say": "Hatua ya \u0001. Bila maandalizi ya awali.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -403,7 +403,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -442,11 +442,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Uzungumzaji wa papo kwa hapo ni nini?",
+         "say": "Mfano \u0001. Uzungumzaji wa papo kwa hapo ni nini?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -477,11 +477,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Kuzungumza bila maandalizi ya awali.",
+         "say": "Hatua ya \u0001. Kuzungumza bila maandalizi ya awali.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -512,11 +512,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Chagua hoja mbili au tatu na uzipange.",
+         "say": "Hatua ya \u0001. Chagua hoja mbili au tatu na uzipange.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -547,11 +547,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Sema kwa sauti wazi na uepuke maneno ya kujaza.",
+         "say": "Hatua ya \u0001. Sema kwa sauti wazi na uepuke maneno ya kujaza.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -594,7 +594,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -709,51 +709,59 @@
       },
       {
        "type": "npad",
-       "title": "Kuzungumza papo kwa hapo kuhusu uhalifu wa mtandaoni: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_podium",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Bila maandalizi ya awali.",
+          "why": ""
+         }
+        ],
+        "answer": "Bila maandalizi ya awali."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. <b>Papo kwa hapo</b> inamaanisha nini?</p>"
-        },
-        {
-         "t": "<p>(alama 1)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Bila maandalizi ya awali.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Bila maandalizi ya awali.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Uzungumzaji wa <b>papo kwa hapo</b> ni nini?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Kuzungumza bila maandalizi ya awali.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Chagua hoja mbili au tatu na uzipange.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Sema kwa sauti wazi na uepuke maneno ya kujaza.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: Kuzungumza bila maandalizi ya awali.; Chagua hoja mbili au tatu na uzipange.; Sema kwa sauti wazi na uepuke maneno ya kujaza.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Papo kwa hapo inamaanisha nini? (alama 1)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_podium",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Kuzungumza bila maandalizi ya awali.",
+          "why": ""
+         },
+         {
+          "line": "Chagua hoja mbili au tatu na uzipange.",
+          "why": ""
+         },
+         {
+          "line": "Sema kwa sauti wazi na uepuke maneno ya kujaza.",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Kuzungumza bila maandalizi ya awali.; Chagua hoja mbili au tatu na uzipange.; Sema kwa sauti wazi na uepuke maneno ya kujaza."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Uzungumzaji wa papo kwa hapo ni nini?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -876,54 +884,6 @@
             "hitimisho",
             "epuka maneno ya kujaza"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Papo kwa hapo inamaanisha nini? (alama 1)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Bila maandalizi ya awali."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Bila maandalizi ya awali."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Uzungumzaji wa papo kwa hapo ni nini?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Hatua ya 1. Kuzungumza bila maandalizi ya awali."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Hatua ya 2. Chagua hoja mbili au tatu na uzipange."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Hatua ya 3. Sema kwa sauti wazi na uepuke maneno ya kujaza."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Sema kwa sauti wazi na uepuke maneno ya",
-            "kujaza."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Kuzungumza bila maandalizi ya awali.; Chagua hoja mbili au tatu na uzipange.; Sema kwa sauti wazi na uepuke maneno ya kujaza."
           }
          ],
          "full": 1
@@ -934,34 +894,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Papo kwa hapo inamaanisha nini? (alama 1)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Papo kwa hapo inamaanisha nini? (alama 1)"
+           ],
+           "steps": [
+            [
+             "Bila maandalizi ya awali.",
+             ""
+            ]
+           ],
+           "a": "Bila maandalizi ya awali."
           },
           {
-           "k": "ol",
-           "items": [
-            "Bila maandalizi ya awali."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Bila maandalizi ya awali."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Uzungumzaji wa papo kwa hapo ni nini?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Kuzungumza bila maandalizi ya awali.",
-            "Chagua hoja mbili au tatu na uzipange.",
-            "Sema kwa sauti wazi na uepuke maneno ya kujaza."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Kuzungumza bila maandalizi ya awali.; Chagua hoja mbili au tatu na uzipange.; Sema kwa sauti wazi na uepuke maneno ya kujaza."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Uzungumzaji wa papo kwa hapo ni nini?"
+           ],
+           "steps": [
+            [
+             "Kuzungumza bila maandalizi ya awali.",
+             ""
+            ],
+            [
+             "Chagua hoja mbili au tatu na uzipange.",
+             ""
+            ],
+            [
+             "Sema kwa sauti wazi na uepuke maneno ya kujaza.",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Kuzungumza bila maandalizi ya awali.; Chagua hoja mbili au tatu na uzipange.; Sema kwa sauti wazi na uepuke maneno ya kujaza."
           }
          ]
         }
@@ -1299,11 +1265,11 @@
        "title": "Kusoma kwa kina kueleza mandhari na ploti: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Mandhari ni nini? (alama 1)",
+         "say": "Mfano \u0001. Mandhari ni nini? (alama 1)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1334,11 +1300,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Mahali na wakati ambamo matukio hutokea.",
+         "say": "Hatua ya \u0001. Mahali na wakati ambamo matukio hutokea.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1373,7 +1339,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1412,11 +1378,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Mandhari na ploti ya shairi hutambuliwaje?",
+         "say": "Mfano \u0001. Mandhari na ploti ya shairi hutambuliwaje?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1447,11 +1413,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Mandhari: mahali, wakati na hali ya mazingira.",
+         "say": "Hatua ya \u0001. Mandhari: mahali, wakati na hali ya mazingira.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1482,11 +1448,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Ploti: mwanzo, mgogoro, kilele, mwisho.",
+         "say": "Hatua ya \u0001. Ploti: mwanzo, mgogoro, kilele, mwisho.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1517,11 +1483,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Eleza sababu na matokeo na funzo.",
+         "say": "Hatua ya \u0001. Eleza sababu na matokeo na funzo.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1556,7 +1522,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1671,51 +1637,59 @@
       },
       {
        "type": "npad",
-       "title": "Kusoma kwa kina kueleza mandhari na ploti: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_landscape",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Mahali na wakati ambamo matukio hutokea.",
+          "why": ""
+         }
+        ],
+        "answer": "Mahali na wakati ambamo matukio hutokea."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. <b>Mandhari</b> ni nini?</p>"
-        },
-        {
-         "t": "<p>(alama 1)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Mahali na wakati ambamo matukio hutokea.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Mahali na wakati ambamo matukio hutokea.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. <b>Mandhari</b> na <b>ploti</b> ya shairi hutambuliwaje?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. <b>Mandhari</b>: mahali, wakati na hali ya mazingira.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. <b>Ploti</b>: mwanzo, mgogoro, kilele, mwisho.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Eleza sababu na matokeo na funzo.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: <b>Mandhari</b>: mahali, wakati na hali ya mazingira.; <b>Ploti</b>: mwanzo, mgogoro, kilele, mwisho.; Eleza sababu na matokeo na funzo.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Mandhari ni nini? (alama 1)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_landscape",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Mandhari: mahali, wakati na hali ya mazingira.",
+          "why": ""
+         },
+         {
+          "line": "Ploti: mwanzo, mgogoro, kilele, mwisho.",
+          "why": ""
+         },
+         {
+          "line": "Eleza sababu na matokeo na funzo.",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Mandhari: mahali, wakati na hali ya mazingira.; Ploti: mwanzo, mgogoro, kilele, mwisho.; Eleza sababu na matokeo na funzo."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Mandhari na ploti ya shairi hutambuliwaje?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -1849,55 +1823,6 @@
             "kilele",
             "mwisho na funzo"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Mandhari ni nini? (alama 1)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Mahali na wakati ambamo matukio hutokea."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Mahali na wakati ambamo matukio hutokea."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Mandhari na ploti ya shairi hutambuliwaje?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Hatua ya 1. Mandhari: mahali, wakati na hali ya mazingira."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Hatua ya 2. Ploti: mwanzo, mgogoro, kilele, mwisho."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Hatua ya 3. Eleza sababu na matokeo na funzo."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Mandhari: mahali, wakati na hali ya mazingira.; Ploti: mwanzo, mgogoro, kilele, mwisho.; Eleza sababu na matokeo na funzo."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Muhtasari: Mandhari: mahali, wakati na hali ya",
-            "mazingira.; Ploti: mwanzo, mgogoro, kilele,",
-            "mwisho.; Eleza sababu na matokeo na funzo."
-           ]
           }
          ],
          "full": 1
@@ -1908,34 +1833,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Mandhari ni nini? (alama 1)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Mandhari ni nini? (alama 1)"
+           ],
+           "steps": [
+            [
+             "Mahali na wakati ambamo matukio hutokea.",
+             ""
+            ]
+           ],
+           "a": "Mahali na wakati ambamo matukio hutokea."
           },
           {
-           "k": "ol",
-           "items": [
-            "Mahali na wakati ambamo matukio hutokea."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Mahali na wakati ambamo matukio hutokea."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Mandhari na ploti ya shairi hutambuliwaje?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Mandhari: mahali, wakati na hali ya mazingira.",
-            "Ploti: mwanzo, mgogoro, kilele, mwisho.",
-            "Eleza sababu na matokeo na funzo."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Mandhari: mahali, wakati na hali ya mazingira.; Ploti: mwanzo, mgogoro, kilele, mwisho.; Eleza sababu na matokeo na funzo."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Mandhari na ploti ya shairi hutambuliwaje?"
+           ],
+           "steps": [
+            [
+             "Mandhari: mahali, wakati na hali ya mazingira.",
+             ""
+            ],
+            [
+             "Ploti: mwanzo, mgogoro, kilele, mwisho.",
+             ""
+            ],
+            [
+             "Eleza sababu na matokeo na funzo.",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Mandhari: mahali, wakati na hali ya mazingira.; Ploti: mwanzo, mgogoro, kilele, mwisho.; Eleza sababu na matokeo na funzo."
           }
          ]
         }
@@ -2273,11 +2204,11 @@
        "title": "Kutumia mtajo na mshazari ipasavyo: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Andika sentensi moja yenye mtajo. (alama 2)",
+         "say": "Mfano \u0001. Andika sentensi moja yenye mtajo. (alama 2)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2308,11 +2239,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Mwalimu alisema, \"Tuwe makini mtandaoni.\".",
+         "say": "Hatua ya \u0001. Mwalimu alisema, \"Tuwe makini mtandaoni.\".",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2347,7 +2278,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2386,11 +2317,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Mtajo na mshazari hutumiwa wapi?",
+         "say": "Mfano \u0001. Mtajo na mshazari hutumiwa wapi?",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 2",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2421,11 +2352,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Mtajo ( \" \" ): Maneno ya mtu yalivyosemwa; majina ya vitabu.",
+         "say": "Hatua ya \u0001. Mtajo ( \" \" ): Maneno ya mtu yalivyosemwa; majina ya vitabu.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 2",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2464,11 +2395,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Mshazari ( / ): Chaguo, tarehe, anwani za mtandao.",
+         "say": "Hatua ya \u0001. Mshazari ( / ): Chaguo, tarehe, anwani za mtandao.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 2",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2511,7 +2442,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2623,48 +2554,55 @@
       },
       {
        "type": "npad",
-       "title": "Kutumia mtajo na mshazari ipasavyo: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_punct",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Mwalimu alisema, \"Tuwe makini mtandaoni.\"",
+          "why": ""
+         }
+        ],
+        "answer": "Mwalimu alisema, \"Tuwe makini mtandaoni.\""
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Andika sentensi moja yenye <b>mtajo</b>.</p>"
-        },
-        {
-         "t": "<p>(alama 2)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Mwalimu alisema, \"Tuwe makini mtandaoni.\".</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Mwalimu alisema, \"Tuwe makini mtandaoni.\"</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. <b>Mtajo</b> na <b>mshazari</b> hutumiwa wapi?</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. <b>Mtajo</b> ( \" \" ): Maneno ya mtu yalivyosemwa; majina ya vitabu.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. <b>Mshazari</b> ( / ): Chaguo, tarehe, anwani za mtandao.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Muhtasari: <b>Mtajo</b> ( \" \" ): Maneno ya mtu yalivyosemwa; majina ya vitabu; <b>Mshazari</b> ( / ): Chaguo, tarehe, anwani za mtandao</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Andika sentensi moja yenye mtajo. (alama 2)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_punct",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Mtajo ( \" \" ): Maneno ya mtu yalivyosemwa; majina ya vitabu",
+          "why": ""
+         },
+         {
+          "line": "Mshazari ( / ): Chaguo, tarehe, anwani za mtandao",
+          "why": ""
+         }
+        ],
+        "answer": "Muhtasari: Mtajo ( \" \" ): Maneno ya mtu yalivyosemwa; majina ya vitabu; Mshazari ( / ): Chaguo, tarehe, anwani za mtandao"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Mtajo na mshazari hutumiwa wapi?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -2822,65 +2760,6 @@
             "anwani za mtandao",
             "mistari ya shairi mfululizo"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 2.</b> Mfano wa 1. Andika sentensi moja yenye mtajo. (alama 2)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Hatua ya 1. Mwalimu alisema, \"Tuwe makini mtandaoni.\"."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Mwalimu alisema, \"Tuwe makini mtandaoni.\""
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 2.</b> Mfano wa 2. Mtajo na mshazari hutumiwa wapi?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 2.</b> Hatua ya 1. Mtajo ( \" \" ): Maneno ya mtu yalivyosemwa; majina ya vitabu."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Mtajo ( \" \" ): Maneno ya mtu yalivyosemwa;",
-            "majina ya vitabu"
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 2.</b> Hatua ya 2. Mshazari ( / ): Chaguo, tarehe, anwani za mtandao."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Mshazari ( / ): Chaguo, tarehe, anwani za",
-            "mtandao"
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Muhtasari: Mtajo ( \" \" ): Maneno ya mtu yalivyosemwa; majina ya vitabu; Mshazari ( / ): Chaguo, tarehe, anwani za mtandao"
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Muhtasari: Mtajo ( \" \" ): Maneno ya mtu",
-            "Chaguo, tarehe, anwani za mtandao"
-           ]
           }
          ],
          "full": 1
@@ -2891,33 +2770,36 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Andika sentensi moja yenye mtajo. (alama 2)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Andika sentensi moja yenye mtajo. (alama 2)"
+           ],
+           "steps": [
+            [
+             "Mwalimu alisema, \"Tuwe makini mtandaoni.\"",
+             ""
+            ]
+           ],
+           "a": "Mwalimu alisema, \"Tuwe makini mtandaoni.\""
           },
           {
-           "k": "ol",
-           "items": [
-            "Mwalimu alisema, \"Tuwe makini mtandaoni.\""
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Mwalimu alisema, \"Tuwe makini mtandaoni.\""
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Mtajo na mshazari hutumiwa wapi?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Mtajo ( \" \" ): Maneno ya mtu yalivyosemwa; majina ya vitabu",
-            "Mshazari ( / ): Chaguo, tarehe, anwani za mtandao"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Muhtasari: Mtajo ( \" \" ): Maneno ya mtu yalivyosemwa; majina ya vitabu; Mshazari ( / ): Chaguo, tarehe, anwani za mtandao"
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Mtajo na mshazari hutumiwa wapi?"
+           ],
+           "steps": [
+            [
+             "Mtajo ( \" \" ): Maneno ya mtu yalivyosemwa; majina ya vitabu",
+             ""
+            ],
+            [
+             "Mshazari ( / ): Chaguo, tarehe, anwani za mtandao",
+             ""
+            ]
+           ],
+           "a": "Muhtasari: Mtajo ( \" \" ): Maneno ya mtu yalivyosemwa; majina ya vitabu; Mshazari ( / ): Chaguo, tarehe, anwani za mtandao"
           }
          ]
         }
@@ -3255,11 +3137,11 @@
        "title": "Kutumia ngeli ya I-ZI na kufanya upatanisho wa kisarufi: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano wa 1. Weka katika wingi: \"Simu hii imeharibika.\" (ngeli ya I-ZI)",
+         "say": "Mfano \u0001. Weka katika wingi: \"Simu hii imeharibika.\" (ngeli ya I-ZI)",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 1 kati ya 3",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3298,11 +3180,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. \"Simu\" haibadiliki katika wingi. Nomino za I-ZI hubaki vilevile.",
+         "say": "Hatua ya \u0001. \"Simu\" haibadiliki katika wingi. Nomino za I-ZI hubaki vilevile.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3341,11 +3223,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. \"hii\" inakuwa \"hizi\". Kionyeshi cha wingi.",
+         "say": "Hatua ya \u0001. \"hii\" inakuwa \"hizi\". Kionyeshi cha wingi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 2 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3384,11 +3266,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. \"imeharibika\" inakuwa \"zimeharibika\". Kiambishi i- kinakuwa zi-.",
+         "say": "Hatua ya \u0001. \"imeharibika\" inakuwa \"zimeharibika\". Kiambishi i- kinakuwa zi-.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 3 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3431,7 +3313,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3470,11 +3352,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 2. Weka katika wingi: \"Meza ile ni kubwa.\"",
+         "say": "Mfano \u0001. Weka katika wingi: \"Meza ile ni kubwa.\"",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 2 kati ya 3",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3505,11 +3387,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. \"Meza\" haibadiliki. I-ZI.",
+         "say": "Hatua ya \u0001. \"Meza\" haibadiliki. I-ZI.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3548,11 +3430,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. \"ile\" inakuwa \"zile\". Kionyeshi.",
+         "say": "Hatua ya \u0001. \"ile\" inakuwa \"zile\". Kionyeshi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3591,11 +3473,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. \"ni kubwa\" haibadiliki. Kivumishi cha kubwa hakibadiliki katika ngeli hii.",
+         "say": "Hatua ya \u0001. \"ni kubwa\" haibadiliki. Kivumishi cha kubwa hakibadiliki katika ngeli hii.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3638,7 +3520,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3677,11 +3559,11 @@
          "clear": true
         },
         {
-         "say": "Mfano wa 3. Tunga sentensi mbili za ngeli ya I-ZI, moja ya umoja na moja ya wingi.",
+         "say": "Mfano \u0001. Tunga sentensi mbili za ngeli ya I-ZI, moja ya umoja na moja ya wingi.",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano wa 3 kati ya 3",
+           "t": "Mfano \u0001",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3720,11 +3602,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 1. Chagua nomino: barabara. Ni ya I-ZI.",
+         "say": "Hatua ya \u0001. Chagua nomino: barabara. Ni ya I-ZI.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 3: step 1 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3763,11 +3645,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 2. Umoja. Barabara hii ni pana.",
+         "say": "Hatua ya \u0001. Umoja. Barabara hii ni pana.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 3: step 2 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3806,11 +3688,11 @@
          "clear": true
         },
         {
-         "say": "Hatua ya 3. Wingi. Barabara hizi ni pana.",
+         "say": "Hatua ya \u0001. Wingi. Barabara hizi ni pana.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 3: step 3 of 3",
+           "t": "Mfano \u0001: hatua ya \u0002",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3853,7 +3735,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Example 3: answer",
+           "t": "Mfano \u0001: jibu",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3957,96 +3839,99 @@
       },
       {
        "type": "npad",
-       "title": "Kutumia ngeli ya I-ZI na kufanya upatanisho wa kisarufi: mifano iliyotatuliwa",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Mfano 1",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 1",
+        "diagram": "x_abc",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "\"Simu\" haibadiliki katika wingi",
+          "why": "Nomino za I-ZI hubaki vilevile."
+         },
+         {
+          "line": "\"hii\" inakuwa \"hizi\"",
+          "why": "Kionyeshi cha wingi."
+         },
+         {
+          "line": "\"imeharibika\" inakuwa \"zimeharibika\"",
+          "why": "Kiambishi i- kinakuwa zi-."
+         }
+        ],
+        "answer": "Simu hizi zimeharibika."
+       },
        "steps": [
         {
-         "t": "<p>Mfano wa 1. Weka katika wingi: \"Simu hii imeharibika.\" (<b>ngeli</b> ya I-ZI)</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. \"Simu\" haibadiliki katika wingi.</p>"
-        },
-        {
-         "t": "<p>Nomino za I-ZI hubaki vilevile.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. \"hii\" inakuwa \"hizi\".</p>"
-        },
-        {
-         "t": "<p>Kionyeshi cha wingi.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. \"imeharibika\" inakuwa \"zimeharibika\".</p>"
-        },
-        {
-         "t": "<p>Kiambishi i- kinakuwa zi-.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Simu hizi zimeharibika.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 2. Weka katika wingi: \"Meza ile ni kubwa.\"</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. \"Meza\" haibadiliki.</p>"
-        },
-        {
-         "t": "<p>I-ZI.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. \"ile\" inakuwa \"zile\".</p>"
-        },
-        {
-         "t": "<p>Kionyeshi.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. \"ni kubwa\" haibadiliki.</p>"
-        },
-        {
-         "t": "<p>Kivumishi cha kubwa hakibadiliki katika <b>ngeli</b> hii.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Meza zile ni kubwa.</p>"
-        },
-        {
-         "t": "<p>Mfano wa 3. Tunga sentensi mbili za <b>ngeli</b> ya I-ZI, moja ya umoja na moja ya wingi.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 1. Chagua nomino: barabara.</p>"
-        },
-        {
-         "t": "<p>Ni ya I-ZI.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 2. Umoja.</p>"
-        },
-        {
-         "t": "<p>Barabara hii ni pana.</p>"
-        },
-        {
-         "t": "<p>Hatua ya 3. Wingi.</p>"
-        },
-        {
-         "t": "<p>Barabara hizi ni pana.</p>"
-        },
-        {
-         "t": "<p>Basi jibu ni: Barabara hii ni pana. Barabara hizi ni pana.</p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Weka katika wingi: \"Simu hii imeharibika.\" (ngeli ya I-ZI)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 2",
+        "diagram": "x_abc",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "\"Meza\" haibadiliki",
+          "why": "I-ZI."
+         },
+         {
+          "line": "\"ile\" inakuwa \"zile\"",
+          "why": "Kionyeshi."
+         },
+         {
+          "line": "\"ni kubwa\" haibadiliki",
+          "why": "Kivumishi cha kubwa hakibadiliki katika ngeli hii."
+         }
+        ],
+        "answer": "Meza zile ni kubwa."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Weka katika wingi: \"Meza ile ni kubwa.\"</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Mfano 3",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Mfano 3",
+        "diagram": "x_abc",
+        "alabel": "Jibu",
+        "steps": [
+         {
+          "line": "Chagua nomino: barabara",
+          "why": "Ni ya I-ZI."
+         },
+         {
+          "line": "Umoja",
+          "why": "Barabara hii ni pana."
+         },
+         {
+          "line": "Wingi",
+          "why": "Barabara hizi ni pana."
+         }
+        ],
+        "answer": "Barabara hii ni pana. Barabara hizi ni pana."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Tunga sentensi mbili za ngeli ya I-ZI, moja ya umoja na moja ya wingi.</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -4220,145 +4105,6 @@
             "yangu; zangu",
             "simu hii; simu hizi"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 1 kati ya 3.</b> Mfano wa 1. Weka katika wingi: \"Simu hii imeharibika.\" (ngeli ya I-ZI)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 3.</b> Hatua ya 1. \"Simu\" haibadiliki katika wingi. Nomino za I-ZI hubaki vilevile."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "\"Simu\" haibadiliki katika wingi",
-            "Nomino za I-ZI hubaki vilevile."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 2 of 3.</b> Hatua ya 2. \"hii\" inakuwa \"hizi\". Kionyeshi cha wingi."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "\"hii\" inakuwa \"hizi\"",
-            "Kionyeshi cha wingi."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 3 of 3.</b> Hatua ya 3. \"imeharibika\" inakuwa \"zimeharibika\". Kiambishi i- kinakuwa zi-."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "\"imeharibika\" inakuwa \"zimeharibika\"",
-            "Kiambishi i- kinakuwa zi-."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> Basi jibu ni: Simu hizi zimeharibika."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 2 kati ya 3.</b> Mfano wa 2. Weka katika wingi: \"Meza ile ni kubwa.\""
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Hatua ya 1. \"Meza\" haibadiliki. I-ZI."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "\"Meza\" haibadiliki",
-            "I-ZI."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Hatua ya 2. \"ile\" inakuwa \"zile\". Kionyeshi."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "\"ile\" inakuwa \"zile\"",
-            "Kionyeshi."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Hatua ya 3. \"ni kubwa\" haibadiliki. Kivumishi cha kubwa hakibadiliki katika ngeli hii."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> Basi jibu ni: Meza zile ni kubwa."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Mfano wa 3 kati ya 3.</b> Mfano wa 3. Tunga sentensi mbili za ngeli ya I-ZI, moja ya umoja na moja ya wingi."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 3: step 1 of 3.</b> Hatua ya 1. Chagua nomino: barabara. Ni ya I-ZI."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Chagua nomino: barabara",
-            "Ni ya I-ZI."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 3: step 2 of 3.</b> Hatua ya 2. Umoja. Barabara hii ni pana."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Umoja",
-            "Barabara hii ni pana."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 3: step 3 of 3.</b> Hatua ya 3. Wingi. Barabara hizi ni pana."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Wingi",
-            "Barabara hizi ni pana."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 3: answer.</b> Basi jibu ni: Barabara hii ni pana. Barabara hizi ni pana."
           }
          ],
          "full": 1
@@ -4369,52 +4115,70 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Mfano wa 1.</b> Weka katika wingi: \"Simu hii imeharibika.\" (ngeli ya I-ZI)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Weka katika wingi: \"Simu hii imeharibika.\" (ngeli ya I-ZI)"
+           ],
+           "steps": [
+            [
+             "\"Simu\" haibadiliki katika wingi",
+             "Nomino za I-ZI hubaki vilevile."
+            ],
+            [
+             "\"hii\" inakuwa \"hizi\"",
+             "Kionyeshi cha wingi."
+            ],
+            [
+             "\"imeharibika\" inakuwa \"zimeharibika\"",
+             "Kiambishi i- kinakuwa zi-."
+            ]
+           ],
+           "a": "Simu hizi zimeharibika."
           },
           {
-           "k": "ol",
-           "items": [
-            "\"Simu\" haibadiliki katika wingi &nbsp;<i>(Nomino za I-ZI hubaki vilevile.)</i>",
-            "\"hii\" inakuwa \"hizi\" &nbsp;<i>(Kionyeshi cha wingi.)</i>",
-            "\"imeharibika\" inakuwa \"zimeharibika\" &nbsp;<i>(Kiambishi i- kinakuwa zi-.)</i>"
-           ]
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Weka katika wingi: \"Meza ile ni kubwa.\""
+           ],
+           "steps": [
+            [
+             "\"Meza\" haibadiliki",
+             "I-ZI."
+            ],
+            [
+             "\"ile\" inakuwa \"zile\"",
+             "Kionyeshi."
+            ],
+            [
+             "\"ni kubwa\" haibadiliki",
+             "Kivumishi cha kubwa hakibadiliki katika ngeli hii."
+            ]
+           ],
+           "a": "Meza zile ni kubwa."
           },
           {
-           "k": "p",
-           "p": "<b>Jibu:</b> Simu hizi zimeharibika."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 2.</b> Weka katika wingi: \"Meza ile ni kubwa.\""
-          },
-          {
-           "k": "ol",
-           "items": [
-            "\"Meza\" haibadiliki &nbsp;<i>(I-ZI.)</i>",
-            "\"ile\" inakuwa \"zile\" &nbsp;<i>(Kionyeshi.)</i>",
-            "\"ni kubwa\" haibadiliki &nbsp;<i>(Kivumishi cha kubwa hakibadiliki katika ngeli hii.)</i>"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Meza zile ni kubwa."
-          },
-          {
-           "k": "p",
-           "p": "<b>Mfano wa 3.</b> Tunga sentensi mbili za ngeli ya I-ZI, moja ya umoja na moja ya wingi."
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Chagua nomino: barabara &nbsp;<i>(Ni ya I-ZI.)</i>",
-            "Umoja &nbsp;<i>(Barabara hii ni pana.)</i>",
-            "Wingi &nbsp;<i>(Barabara hizi ni pana.)</i>"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Jibu:</b> Barabara hii ni pana. Barabara hizi ni pana."
+           "k": "wk",
+           "n": 3,
+           "q": [
+            "Tunga sentensi mbili za ngeli ya I-ZI, moja ya umoja na moja ya wingi."
+           ],
+           "steps": [
+            [
+             "Chagua nomino: barabara",
+             "Ni ya I-ZI."
+            ],
+            [
+             "Umoja",
+             "Barabara hii ni pana."
+            ],
+            [
+             "Wingi",
+             "Barabara hizi ni pana."
+            ]
+           ],
+           "a": "Barabara hii ni pana. Barabara hizi ni pana."
           }
          ]
         }

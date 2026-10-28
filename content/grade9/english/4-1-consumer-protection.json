@@ -608,11 +608,25 @@
        "title": "Selective Listening",
        "pics": [
         {
-         "img": "x_radio",
-         "label": "Radio",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "img": "x_bible",
+         "label": "Bible",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_checklist",
+         "label": "Checklist",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_megaphone",
+         "label": "Megaphone",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
        ],
        "steps": [
@@ -633,51 +647,59 @@
       },
       {
        "type": "npad",
-       "title": "Select required information when listening: worked examples",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_d_food_chain",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Listening for particular information and ignoring the rest.",
+          "why": ""
+         }
+        ],
+        "answer": "Listening for particular information and ignoring the rest."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. What is <b>selective listening</b>?</p>"
-        },
-        {
-         "t": "<p>(2 marks)</p>"
-        },
-        {
-         "t": "<p>Step 1. Listening for particular information and ignoring the rest.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Listening for particular information and ignoring the rest.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. Why is <b>selective listening</b> important?</p>"
-        },
-        {
-         "t": "<p>Step 1. It helps us get the information we need.</p>"
-        },
-        {
-         "t": "<p>Step 2. Read the questions first and predict the answer.</p>"
-        },
-        {
-         "t": "<p>Step 3. Listen for key words and take notes.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Summary: It helps us get the information we need.; Read the questions first and predict the answer.; Listen for key words and take notes.</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>What is selective listening? (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_d_food_chain",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "It helps us get the information we need.",
+          "why": ""
+         },
+         {
+          "line": "Read the questions first and predict the answer.",
+          "why": ""
+         },
+         {
+          "line": "Listen for key words and take notes.",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: It helps us get the information we need.; Read the questions first and predict the answer.; Listen for key words and take notes."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Why is selective listening important?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -800,62 +822,6 @@
             "listen for key words",
             "check your notes"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. What is selective listening? (2 marks)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. Listening for particular information and ignoring the rest."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Listening for particular information and",
-            "ignoring the rest."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: Listening for particular information and ignoring the rest."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. Why is selective listening important?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Step 1. It helps us get the information we need."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Step 2. Read the questions first and predict the answer."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Read the questions first and predict the",
-            "answer."
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Step 3. Listen for key words and take notes."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: It helps us get the information we need.; Read the questions first and predict the answer.; Listen for key words and take notes."
           }
          ],
          "full": 1
@@ -866,34 +832,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> What is selective listening? (2 marks)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "What is selective listening? (2 marks)"
+           ],
+           "steps": [
+            [
+             "Listening for particular information and ignoring the rest.",
+             ""
+            ]
+           ],
+           "a": "Listening for particular information and ignoring the rest."
           },
           {
-           "k": "ol",
-           "items": [
-            "Listening for particular information and ignoring the rest."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Listening for particular information and ignoring the rest."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> Why is selective listening important?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "It helps us get the information we need.",
-            "Read the questions first and predict the answer.",
-            "Listen for key words and take notes."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: It helps us get the information we need.; Read the questions first and predict the answer.; Listen for key words and take notes."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "Why is selective listening important?"
+           ],
+           "steps": [
+            [
+             "It helps us get the information we need.",
+             ""
+            ],
+            [
+             "Read the questions first and predict the answer.",
+             ""
+            ],
+            [
+             "Listen for key words and take notes.",
+             ""
+            ]
+           ],
+           "a": "Summary: It helps us get the information we need.; Read the questions first and predict the answer.; Listen for key words and take notes."
           }
          ]
         }
@@ -1433,18 +1405,26 @@
        "title": "Intensive Reading: Making Predictions",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_books",
+         "label": "Books",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_eye",
+         "label": "Observing",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_magnifier",
+         "label": "Magnifying glass",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -1459,55 +1439,64 @@
         {
          "t": "<p>If not, change your idea and say why. Predicting helps you stay interested, read actively and understand the outcome of a story about <b>consumer rights</b>, such as a shopper who is sold a faulty product.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Make predictions and check them while reading: worked examples",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_d_food_chain",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "A guess about what will happen based on clues.",
+          "why": ""
+         }
+        ],
+        "answer": "A guess about what will happen based on clues."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. Define a <b>prediction</b>.</p>"
-        },
-        {
-         "t": "<p>(1 mark)</p>"
-        },
-        {
-         "t": "<p>Step 1. A guess about what will happen based on clues.</p>"
-        },
-        {
-         "t": "<p>So the answer is: A guess about what will happen based on clues.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. How do we use predictions when we read?</p>"
-        },
-        {
-         "t": "<p>Step 1. Use clues in the title, pictures and text.</p>"
-        },
-        {
-         "t": "<p>Step 2. Check your <b>prediction</b> as you read.</p>"
-        },
-        {
-         "t": "<p>Step 3. Predicting keeps us interested and active.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Summary: Use clues in the title, pictures and text.; Check your <b>prediction</b> as you read.; Predicting keeps us interested and active.</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Define a prediction. (1 mark)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_d_food_chain",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Use clues in the title, pictures and text.",
+          "why": ""
+         },
+         {
+          "line": "Check your prediction as you read.",
+          "why": ""
+         },
+         {
+          "line": "Predicting keeps us interested and active.",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: Use clues in the title, pictures and text.; Check your prediction as you read.; Predicting keeps us interested and active."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>How do we use predictions when we read?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -1598,55 +1587,6 @@
             "say why",
             "stay interested"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. Define a prediction. (1 mark)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. A guess about what will happen based on clues."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: A guess about what will happen based on clues."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. How do we use predictions when we read?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Step 1. Use clues in the title, pictures and text."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Step 2. Check your prediction as you read."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Step 3. Predicting keeps us interested and active."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: Use clues in the title, pictures and text.; Check your prediction as you read.; Predicting keeps us interested and active."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Summary: Use clues in the title, pictures and",
-            "text.; Check your prediction as you read.;",
-            "Predicting keeps us interested and active."
-           ]
           }
          ],
          "full": 1
@@ -1657,34 +1597,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> Define a prediction. (1 mark)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Define a prediction. (1 mark)"
+           ],
+           "steps": [
+            [
+             "A guess about what will happen based on clues.",
+             ""
+            ]
+           ],
+           "a": "A guess about what will happen based on clues."
           },
           {
-           "k": "ol",
-           "items": [
-            "A guess about what will happen based on clues."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> A guess about what will happen based on clues."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> How do we use predictions when we read?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Use clues in the title, pictures and text.",
-            "Check your prediction as you read.",
-            "Predicting keeps us interested and active."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: Use clues in the title, pictures and text.; Check your prediction as you read.; Predicting keeps us interested and active."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "How do we use predictions when we read?"
+           ],
+           "steps": [
+            [
+             "Use clues in the title, pictures and text.",
+             ""
+            ],
+            [
+             "Check your prediction as you read.",
+             ""
+            ],
+            [
+             "Predicting keeps us interested and active.",
+             ""
+            ]
+           ],
+           "a": "Summary: Use clues in the title, pictures and text.; Check your prediction as you read.; Predicting keeps us interested and active."
           }
          ]
         }
@@ -2213,18 +2159,26 @@
        "title": "Present and Past Perfect Aspect",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_clock",
+         "label": "Clock",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_chain",
+         "label": "Link",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_receipt",
+         "label": "Receipt",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -2242,52 +2196,60 @@
         {
          "t": "<p>Use the right form to make the order of events clear.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Use the present and past perfect aspect correctly: worked examples",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_clock",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "The shop had closed before we arrived.",
+          "why": ""
+         }
+        ],
+        "answer": "The shop had closed before we arrived."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. Write the sentence in the past perfect: The shop closed before we arrived.</p>"
-        },
-        {
-         "t": "<p>(2 marks)</p>"
-        },
-        {
-         "t": "<p>Step 1. The shop had closed before we arrived.</p>"
-        },
-        {
-         "t": "<p>So the answer is: The shop had closed before we arrived.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. How do the present and past perfect show time?</p>"
-        },
-        {
-         "t": "<p>Step 1. Present perfect: has/have + past participle: has bought.</p>"
-        },
-        {
-         "t": "<p>Step 2. Past perfect: had + past participle: had closed.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Summary: Present perfect: has/have + past participle: has bought; Past perfect: had + past participle: had closed</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Write the sentence in the past perfect: The shop closed before we arrived. (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_clock",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Present perfect: has/have + past participle: has bought",
+          "why": ""
+         },
+         {
+          "line": "Past perfect: had + past participle: had closed",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: Present perfect: has/have + past participle: has bought; Past perfect: had + past participle: had closed"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>How do the present and past perfect show time?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -2430,65 +2392,6 @@
             "had closed before we arrived",
             "makes the order clear"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. Write the sentence in the past perfect: The shop closed before we arrived. (2 marks)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. The shop had closed before we arrived."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: The shop had closed before we arrived."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. How do the present and past perfect show time?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 2.</b> Step 1. Present perfect: has/have + past participle: has bought."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Present perfect: has/have + past participle:",
-            "has bought"
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 2.</b> Step 2. Past perfect: had + past participle: had closed."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Past perfect: had + past participle: had",
-            "closed"
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: Present perfect: has/have + past participle: has bought; Past perfect: had + past participle: had closed"
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Summary: Present perfect: has/have + past",
-            "participle: had closed"
-           ]
           }
          ],
          "full": 1
@@ -2499,33 +2402,36 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> Write the sentence in the past perfect: The shop closed before we arrived. (2 marks)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Write the sentence in the past perfect: The shop closed before we arrived. (2 marks)"
+           ],
+           "steps": [
+            [
+             "The shop had closed before we arrived.",
+             ""
+            ]
+           ],
+           "a": "The shop had closed before we arrived."
           },
           {
-           "k": "ol",
-           "items": [
-            "The shop had closed before we arrived."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> The shop had closed before we arrived."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> How do the present and past perfect show time?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Present perfect: has/have + past participle: has bought",
-            "Past perfect: had + past participle: had closed"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: Present perfect: has/have + past participle: has bought; Past perfect: had + past participle: had closed"
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "How do the present and past perfect show time?"
+           ],
+           "steps": [
+            [
+             "Present perfect: has/have + past participle: has bought",
+             ""
+            ],
+            [
+             "Past perfect: had + past participle: had closed",
+             ""
+            ]
+           ],
+           "a": "Summary: Present perfect: has/have + past participle: has bought; Past perfect: had + past participle: had closed"
           }
          ]
         }
@@ -3065,18 +2971,26 @@
        "title": "Play: Identification of Characters",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_mask",
+         "label": "Mask",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_actors",
+         "label": "Theatre",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_curtains",
+         "label": "Stage",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -3094,55 +3008,64 @@
         {
          "t": "<p>Role-play the characters to show their traits.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Identify characters and their roles in a play: worked examples",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_d_food_chain",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "The main character.",
+          "why": ""
+         }
+        ],
+        "answer": "The main character."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. Who is the <b>protagonist</b>?</p>"
-        },
-        {
-         "t": "<p>(1 mark)</p>"
-        },
-        {
-         "t": "<p>Step 1. The main character.</p>"
-        },
-        {
-         "t": "<p>So the answer is: The main character.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. How do we identify the characters in a play?</p>"
-        },
-        {
-         "t": "<p>Step 1. Find the <b>protagonist</b> and the antagonist.</p>"
-        },
-        {
-         "t": "<p>Step 2. Learn from what characters say and do.</p>"
-        },
-        {
-         "t": "<p>Step 3. Note their qualities and how they change.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Summary: Find the <b>protagonist</b> and the antagonist.; Learn from what characters say and do.; Note their qualities and how they change.</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Who is the protagonist? (1 mark)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_d_food_chain",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Find the protagonist and the antagonist.",
+          "why": ""
+         },
+         {
+          "line": "Learn from what characters say and do.",
+          "why": ""
+         },
+         {
+          "line": "Note their qualities and how they change.",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: Find the protagonist and the antagonist.; Learn from what characters say and do.; Note their qualities and how they change."
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>How do we identify the characters in a play?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -3244,46 +3167,6 @@
             "how they change",
             "role-play the traits"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. Who is the protagonist? (1 mark)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. The main character."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: The main character."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. How do we identify the characters in a play?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 3.</b> Step 1. Find the protagonist and the antagonist."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 3.</b> Step 2. Learn from what characters say and do."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 3 of 3.</b> Step 3. Note their qualities and how they change."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: Find the protagonist and the antagonist.; Learn from what characters say and do.; Note their qualities and how they change."
           }
          ],
          "full": 1
@@ -3294,34 +3177,40 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> Who is the protagonist? (1 mark)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Who is the protagonist? (1 mark)"
+           ],
+           "steps": [
+            [
+             "The main character.",
+             ""
+            ]
+           ],
+           "a": "The main character."
           },
           {
-           "k": "ol",
-           "items": [
-            "The main character."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> The main character."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> How do we identify the characters in a play?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Find the protagonist and the antagonist.",
-            "Learn from what characters say and do.",
-            "Note their qualities and how they change."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: Find the protagonist and the antagonist.; Learn from what characters say and do.; Note their qualities and how they change."
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "How do we identify the characters in a play?"
+           ],
+           "steps": [
+            [
+             "Find the protagonist and the antagonist.",
+             ""
+            ],
+            [
+             "Learn from what characters say and do.",
+             ""
+            ],
+            [
+             "Note their qualities and how they change.",
+             ""
+            ]
+           ],
+           "a": "Summary: Find the protagonist and the antagonist.; Learn from what characters say and do.; Note their qualities and how they change."
           }
          ]
         }
@@ -3843,18 +3732,26 @@
        "title": "Narrative and Descriptive Paragraphs",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_clock",
+         "label": "Clock",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_bible",
+         "label": "Bible",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_ship",
+         "label": "Ship",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
        ],
        "steps": [
         {
@@ -3872,52 +3769,60 @@
         {
          "t": "<p><b>Example</b>: The stall was crowded with bright cloths, spice smells and the loud calls of traders.</p>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
-       "title": "Write narrative and descriptive paragraphs: worked examples",
-       "pics": [
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
-        }
-       ],
-       "poses": [
-        "point",
-        "think",
-        "wave",
-        "point"
-       ],
+       "title": "Worked example 1 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 2",
+        "diagram": "x_clock",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "First and then.",
+          "why": ""
+         }
+        ],
+        "answer": "First and then."
+       },
        "steps": [
         {
-         "t": "<p>Worked example 1. Give two time words for a <b>narrative</b>.</p>"
-        },
-        {
-         "t": "<p>(2 marks)</p>"
-        },
-        {
-         "t": "<p>Step 1. First and then.</p>"
-        },
-        {
-         "t": "<p>So the answer is: First and then.</p>"
-        },
-        {
-         "t": "<p>Worked example 2. How do <b>narrative</b> and <b>descriptive</b> paragraphs differ?</p>"
-        },
-        {
-         "t": "<p>Step 1. <b>Narrative</b>: Events in order; past tense; first, then, finally.</p>"
-        },
-        {
-         "t": "<p>Step 2. <b>Descriptive</b>: Sensory details; adjectives; paints a picture.</p>"
-        },
-        {
-         "t": "<p>So the answer is: Summary: <b>Narrative</b>: Events in order; past tense; first, then, finally; <b>Descriptive</b>: Sensory details; adjectives; paints a picture</p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Give two time words for a narrative. (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
-       ]
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 2",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 2",
+        "diagram": "x_clock",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Narrative: Events in order; past tense; first, then, finally",
+          "why": ""
+         },
+         {
+          "line": "Descriptive: Sensory details; adjectives; paints a picture",
+          "why": ""
+         }
+        ],
+        "answer": "Summary: Narrative: Events in order; past tense; first, then, finally; Descriptive: Sensory details; adjectives; paints a picture"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>How do narrative and descriptive paragraphs differ?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
       }
      ]
     },
@@ -4044,65 +3949,6 @@
             "paints a picture",
             "present or past tense"
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 1 of 2.</b> Worked example 1. Give two time words for a narrative. (2 marks)"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: step 1 of 1.</b> Step 1. First and then."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 1: answer.</b> So the answer is: First and then."
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Worked example 2 of 2.</b> Worked example 2. How do narrative and descriptive paragraphs differ?"
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 1 of 2.</b> Step 1. Narrative: Events in order; past tense; first, then, finally."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Narrative: Events in order; past tense; first,",
-            "then, finally"
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: step 2 of 2.</b> Step 2. Descriptive: Sensory details; adjectives; paints a picture."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Descriptive: Sensory details; adjectives;",
-            "paints a picture"
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Example 2: answer.</b> So the answer is: Summary: Narrative: Events in order; past tense; first, then, finally; Descriptive: Sensory details; adjectives; paints a picture"
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "first, then, finally; Descriptive: Sensory",
-            "details; adjectives; paints a picture"
-           ]
           }
          ],
          "full": 1
@@ -4113,33 +3959,36 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> Give two time words for a narrative. (2 marks)"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "Give two time words for a narrative. (2 marks)"
+           ],
+           "steps": [
+            [
+             "First and then.",
+             ""
+            ]
+           ],
+           "a": "First and then."
           },
           {
-           "k": "ol",
-           "items": [
-            "First and then."
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> First and then."
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> How do narrative and descriptive paragraphs differ?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Narrative: Events in order; past tense; first, then, finally",
-            "Descriptive: Sensory details; adjectives; paints a picture"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> Summary: Narrative: Events in order; past tense; first, then, finally; Descriptive: Sensory details; adjectives; paints a picture"
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "How do narrative and descriptive paragraphs differ?"
+           ],
+           "steps": [
+            [
+             "Narrative: Events in order; past tense; first, then, finally",
+             ""
+            ],
+            [
+             "Descriptive: Sensory details; adjectives; paints a picture",
+             ""
+            ]
+           ],
+           "a": "Summary: Narrative: Events in order; past tense; first, then, finally; Descriptive: Sensory details; adjectives; paints a picture"
           }
          ]
         }

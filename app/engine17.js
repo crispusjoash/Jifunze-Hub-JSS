@@ -2,6 +2,10 @@
 // The guide stands BEHIND the bench (cut off by it), objects rest ON the bench with contact shadows and name plates, or hang on the pegboard.
 // Overrides kinds.hub, kinds.story, kinds.sim and kinds.fgame from engine15/16 (same data format).
 (function () {
+  // timers belong to the page: once the scene has left the page they stop, so no beeps or time-up sounds carry on after leaving
+  const sceneOn = () => !!document.querySelector('.scene');
+  const setInterval = (f, ms) => { const id = window.setInterval(() => { if (!sceneOn()) { window.clearInterval(id); return; } f(); }, ms); return id; };
+  const setTimeout = (f, ms) => window.setTimeout(() => { if (sceneOn()) f(); }, ms);
   const BENCH_Y = 372, W = 1014;                     // top edge of the bench surface; objects stand with their feet at BENCH_Y + 26
   const cut = (n) => ART.cut(n);
   const guidePic = (g) => (ART.has(g) ? ART.char(g, 'wave') : ART.cut(g));

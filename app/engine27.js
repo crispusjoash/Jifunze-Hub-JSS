@@ -7,6 +7,10 @@
 //   millionaire  "Who wants to be a millionaire?": money ladder, 30 s timer, Final answer?, walk away, 50:50 / Phone a friend / Ask the audience
 // The module game room offers hangman, buzzer and tree (Fusion's module games); millionaire runs after the module assessment (Fusion puts it in the quiz section).
 (function () {
+  // timers belong to the game page: once the game scene has left the page every timer stops, so no beeps or time-up sounds carry on after leaving
+  const gameOn = () => !!document.querySelector('.scene.fz, .gm-game');
+  const setInterval = (f, ms) => { const id = window.setInterval(() => { if (!gameOn()) { window.clearInterval(id); return; } f(); }, ms); return id; };
+  const setTimeout = (f, ms) => window.setTimeout(() => { if (gameOn()) f(); }, ms);
   const PASS = 0.6, fast = () => !!window.ictlFast, later = (f, ms) => setTimeout(f, fast() ? 25 : ms);
   const F = (g, n) => `fusion/${g}/${n}.png`, shuffle = (a) => { const r = a.slice(); for (let i = r.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [r[i], r[j]] = [r[j], r[i]]; } return r; };
   const plain = (h) => { const d = document.createElement('div'); d.innerHTML = h; return d.textContent; };

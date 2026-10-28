@@ -3,6 +3,10 @@
 //  { type:'fgame', title, guide:'g_teen', time:9, demo:{round}, rounds:[{ job:'Drive a nail into a plank', img:'nail', ok:'hammer', opts:[{id,img,label}], good?, bad? }] }
 // Module games use it too: module.game = { fusion:{...fgame page...} } (see the playGame wrapper at the bottom).
 (function () {
+  // timers belong to the page: once the scene has left the page they stop, so no beeps or time-up sounds carry on after leaving
+  const sceneOn = () => !!document.querySelector('.scene');
+  const setInterval = (f, ms) => { const id = window.setInterval(() => { if (!sceneOn()) { window.clearInterval(id); return; } f(); }, ms); return id; };
+  const setTimeout = (f, ms) => window.setTimeout(() => { if (sceneOn()) f(); }, ms);
   const ring = (src, size) => `<div class="fb" style="width:${size}px;height:${size}px"><img src="${ART.cut(src)}" alt="" draggable="false"></div>`;
   kinds.fgame = (p, v, api) => {
     const sc = el('div', 'scene fsn fgm'); v.append(sc); const R = p.rounds, N = R.length, T = p.time || 9, fast = () => !!window.ictlFast, D = p.demo || R[0];

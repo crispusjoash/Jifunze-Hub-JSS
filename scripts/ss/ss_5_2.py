@@ -59,4 +59,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('Choosing leaders by voting', 'democracy'), ('An organised group that seeks to win elections', 'political party'), ('A plan of what a party will do', 'manifesto'), ('Taking part in community and governance', 'civic engagement')], hero='baraka')
+    import ssx
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, ssx.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('Choosing leaders by voting', 'democracy'), ('An organised group that seeks to win elections', 'political party'), ('A plan of what a party will do', 'manifesto'), ('Taking part in community and governance', 'civic engagement')], hero='baraka')

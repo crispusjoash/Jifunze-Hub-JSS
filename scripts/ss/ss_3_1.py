@@ -70,4 +70,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('The period of stone tools', 'stone age'), ('Moving from place to place for food', 'nomadic'), ('A scientist who studies early remains', 'archaeologist'), ('A tiny stone blade', 'microlith')], hero='baraka')
+    import ssx
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, ssx.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('The period of stone tools', 'stone age'), ('Moving from place to place for food', 'nomadic'), ('A scientist who studies early remains', 'archaeologist'), ('A tiny stone blade', 'microlith')], hero='baraka')

@@ -61,4 +61,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('Not having enough to live a decent life', 'poverty'), ('Using a resource faster than it renews', 'overexploitation'), ('Misusing power for personal gain', 'corruption'), ('Being without a job', 'unemployment')], hero='amani')
+    import ssx
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, ssx.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('Not having enough to live a decent life', 'poverty'), ('Using a resource faster than it renews', 'overexploitation'), ('Misusing power for personal gain', 'corruption'), ('Being without a job', 'unemployment')], hero='amani')

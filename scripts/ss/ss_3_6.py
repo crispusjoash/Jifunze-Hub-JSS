@@ -54,4 +54,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('Understanding how others feel', 'empathy'), ('Saying what you think firmly and politely', 'assertiveness'), ('Giving and taking to agree', 'negotiation'), ('Speaking clearly and listening well', 'communication')], hero='baraka')
+    import ssx
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, ssx.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('Understanding how others feel', 'empathy'), ('Saying what you think firmly and politely', 'assertiveness'), ('Giving and taking to agree', 'negotiation'), ('Speaking clearly and listening well', 'communication')], hero='baraka')

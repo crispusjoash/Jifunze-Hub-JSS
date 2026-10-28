@@ -83,4 +83,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('Learning by solving a community problem', 'service-learning'), ('A short description of the problem', 'problem statement'), ('Thinking back on what we learned', 'reflection'), ('A person affected by or helping with a project', 'stakeholder')], hero='amani')
+    import ssx
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, ssx.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('Learning by solving a community problem', 'service-learning'), ('A short description of the problem', 'problem statement'), ('Thinking back on what we learned', 'reflection'), ('A person affected by or helping with a project', 'stakeholder')], hero='amani')

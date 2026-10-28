@@ -72,4 +72,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('A wall across a river that stores water', 'dam'), ('Supplying water to crops', 'irrigation'), ('Mud settling in a reservoir', 'siltation'), ('Electricity made by falling water', 'hydroelectric power')], hero='baraka')
+    import ssx
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, ssx.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('A wall across a river that stores water', 'dam'), ('Supplying water to crops', 'irrigation'), ('Mud settling in a reservoir', 'siltation'), ('Electricity made by falling water', 'hydroelectric power')], hero='baraka')

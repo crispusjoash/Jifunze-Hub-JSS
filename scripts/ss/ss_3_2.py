@@ -63,4 +63,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('Knowledge passed down in a community', 'indigenous knowledge'), ('Passing knowledge by speaking', 'oral tradition'), ('Growing two crops together', 'intercropping'), ('Protecting plants and animals', 'conservation')], hero='zuri')
+    import ssx
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, ssx.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('Knowledge passed down in a community', 'indigenous knowledge'), ('Passing knowledge by speaking', 'oral tradition'), ('Growing two crops together', 'intercropping'), ('Protecting plants and animals', 'conservation')], hero='zuri')

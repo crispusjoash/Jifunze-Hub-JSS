@@ -65,4 +65,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('People and services that help us', 'support system'), ('An experienced person who guides you', 'mentor'), ('Keeping private matters secret', 'confidentiality'), ('Planning the steps to a career', 'mapping')], hero='zuri')
+    import ssx
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, ssx.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('People and services that help us', 'support system'), ('An experienced person who guides you', 'mentor'), ('Keeping private matters secret', 'confidentiality'), ('Planning the steps to a career', 'mapping')], hero='zuri')

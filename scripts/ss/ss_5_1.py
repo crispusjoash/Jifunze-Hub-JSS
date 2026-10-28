@@ -66,4 +66,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('The supreme law of a country', 'constitution'), ('A vote on a proposal by all voters', 'referendum'), ('The body that makes laws', 'parliament'), ('The people\'s power to govern themselves', 'sovereignty')], hero='amani')
+    import ssx
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, ssx.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('The supreme law of a country', 'constitution'), ('A vote on a proposal by all voters', 'referendum'), ('The body that makes laws', 'parliament'), ('The people\'s power to govern themselves', 'sovereignty')], hero='amani')

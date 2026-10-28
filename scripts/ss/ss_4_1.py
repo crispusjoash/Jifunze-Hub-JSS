@@ -65,4 +65,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('A line joining places of the same height', 'contour line'), ('A side view of the land', 'cross-section'), ('Explains the symbols on a map', 'key'), ('Real distance compared with map distance', 'scale')], hero='baraka')
+    import ssx
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, ssx.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('A line joining places of the same height', 'contour line'), ('A side view of the land', 'cross-section'), ('Explains the symbols on a map', 'key'), ('Real distance compared with map distance', 'scale')], hero='baraka')

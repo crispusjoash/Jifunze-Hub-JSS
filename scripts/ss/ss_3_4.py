@@ -84,4 +84,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('A count of all the people in a country', 'census'), ('A graph of a population by age and sex', 'pyramid'), ('Babies born per 1 000 people', 'birth rate'), ('Years a person is expected to live', 'life expectancy')], hero='baraka')
+    import ssx
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, ssx.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('A count of all the people in a country', 'census'), ('A graph of a population by age and sex', 'pyramid'), ('Babies born per 1 000 people', 'birth rate'), ('Years a person is expected to live', 'life expectancy')], hero='baraka')

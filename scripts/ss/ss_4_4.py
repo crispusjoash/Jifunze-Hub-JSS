@@ -67,4 +67,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('Cutting down forests without replacing them', 'deforestation'), ('Planting trees where there were none', 'afforestation'), ('Protecting and using wisely so it lasts', 'conservation'), ('Adding harmful substances to air, water or soil', 'pollution')], hero='amani')
+    import ssx
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, ssx.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('Cutting down forests without replacing them', 'deforestation'), ('Planting trees where there were none', 'afforestation'), ('Protecting and using wisely so it lasts', 'conservation'), ('Adding harmful substances to air, water or soil', 'pollution')], hero='amani')

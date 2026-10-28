@@ -75,4 +75,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('Rights and freedoms of every person', 'Bill of Rights'), ('A person who has fled war or danger', 'refugee'), ('Saying what you need firmly and politely', 'assertiveness'), ('Standing together with others', 'solidarity')], hero='amani')
+    import ssx
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, ssx.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('Rights and freedoms of every person', 'Bill of Rights'), ('A person who has fled war or danger', 'refugee'), ('Saying what you need firmly and politely', 'assertiveness'), ('Standing together with others', 'solidarity')], hero='amani')

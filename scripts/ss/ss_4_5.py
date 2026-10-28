@@ -64,4 +64,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('A place protected for all humanity', 'world heritage site'), ('The body that names heritage sites', 'UNESCO'), ('Illegal hunting of animals', 'poaching'), ('Travelling to visit places', 'tourism')], hero='baraka')
+    import ssx
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, ssx.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('A place protected for all humanity', 'world heritage site'), ('The body that names heritage sites', 'UNESCO'), ('Illegal hunting of animals', 'poaching'), ('Travelling to visit places', 'tourism')], hero='baraka')

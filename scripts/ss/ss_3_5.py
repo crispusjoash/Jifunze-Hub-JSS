@@ -68,4 +68,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('Calm and harmony among people', 'peace'), ('Understanding how others feel', 'empathy'), ('A neutral person who helps two sides agree', 'mediator'), ('A disagreement between people', 'conflict')], hero='amani')
+    import ssx
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, ssx.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('Calm and harmony among people', 'peace'), ('Understanding how others feel', 'empathy'), ('A neutral person who helps two sides agree', 'mediator'), ('A disagreement between people', 'conflict')], hero='amani')

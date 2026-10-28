@@ -81,4 +81,6 @@ def quiz():
 
 def module():
     NT, PR, (RV, EX), QZ = notes(), practice(), revision(), quiz()
-    return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, [('A crack along which rocks have moved', 'fault'), ('Long deep valley between two faults', 'rift valley'), ('Mountain pushed up between two faults', 'block mountain'), ('The theory of moving plates', 'plate tectonics')], hero='amani')
+    import ssx
+    O2, NT, PR, RV, EX, QZ = combine(OUT, NT, PR, RV, EX, QZ, ssx.exts(ID, len(OUT)))
+    return assemble(ID, TITLE, KIQ, O2, GLOSS, NT, PR, RV, EX, QZ, [('A crack along which rocks have moved', 'fault'), ('Long deep valley between two faults', 'rift valley'), ('Mountain pushed up between two faults', 'block mountain'), ('The theory of moving plates', 'plate tectonics')], hero='amani')

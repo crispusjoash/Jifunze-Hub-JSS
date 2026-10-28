@@ -729,3 +729,7 @@ svg.ic { width:1em; height:1em; fill:currentColor; vertical-align:-0.14em; displ
 
 .rv-fig.big .rv-fi { width:min(48%, 460px); gap:6px; } .rv-fig.big .rv-fi img { max-width:100%; max-height:none; width:100%; height:auto; border:1px solid #e3e8ef; border-radius:6px; } .rv-fig.big .rv-fi b { font-size:calc(16px * var(--fs)); } .rv-fig.big .rv-fi span { font-size:calc(14.5px * var(--fs)); line-height:1.4; text-align:left; } .rv-fig.big .rv-figrow { gap:16px 18px; align-items:flex-start; }
 @media (max-width: 700px) { .rv-fig.big .rv-fi { width:100%; } }
+
+/* dense mind maps (more than 8 branches): two columns, tag inline, no avatars so nothing overlaps */
+.node.dense { width:340px; } .node.dense .pill { display:flex; align-items:center; justify-content:space-between; gap:8px; max-width:none; font-size:14px; padding:6px 12px 6px 22px; text-align:left; }
+.node.dense .tag { margin-top:0; flex:none; font-size:11px; }

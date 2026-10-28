@@ -93,51 +93,6 @@
        "title": "Equally likely outcomes",
        "beats": [
         {
-         "say": "Look at the picture: Dice. It shows something from real life that connects to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Equally likely outcomes",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            610,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_dice",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Dice",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
-        {
          "say": "Probability tells how likely something is to happen. When we toss a fair coin there are two possible outcomes, head or tail, and both are equally likely. Try tossing a coin many times and count the heads.",
          "ops": [
           {
@@ -305,6 +260,321 @@
          "clear": true
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Perform experiments involving equally likely outcomes: worked examples",
+       "beats": [
+        {
+         "say": "Worked example 1. A fair die is rolled once. Find P(4) and P(an even number).",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 1 of 3",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "A fair die is rolled once. Find P(4) and P(an even number).",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. Outcomes: 1, 2, 3, 4, 5, 6 (6 equally likely). List them.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Outcomes: 1, 2, 3, 4, 5, 6 (6 equally likely)",
+           "x": 90,
+           "y": 229,
+           "s": 34,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. P(4) = 1/6. One favourable outcome.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "P(4) = 1/6",
+           "x": 90,
+           "y": 279,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Even: 2, 4, 6, so P(even) = 3/6 = 1/2. Three favourable outcomes.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Even: 2, 4, 6, so P(even) = 3/6 = 1/2",
+           "x": 90,
+           "y": 329,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 1/6 and 1/2",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 345,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: 1/6 and 1/2",
+           "x": 90,
+           "y": 385,
+           "s": 36,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Worked example 2. A bag has 3 red, 5 blue and 2 green balls. One is drawn without looking. Find P(green).",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 2 of 3",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "A bag has 3 red, 5 blue and 2 green balls. One is drawn",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "without looking. Find P(green).",
+           "x": 60,
+           "y": 169,
+           "s": 30,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. Total balls = 3 + 5 + 2 = 10. All outcomes.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Total balls = 3 + 5 + 2 = 10",
+           "x": 90,
+           "y": 263,
+           "s": 34,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. Green balls = 2. Favourable.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Green balls = 2",
+           "x": 90,
+           "y": 313,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. P(green) = 2/10 = 1/5. Simplify.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "P(green) = 2/10 = 1/5",
+           "x": 90,
+           "y": 363,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 1/5",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 379,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: 1/5",
+           "x": 90,
+           "y": 419,
+           "s": 36,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Worked example 3. A coin is tossed 50 times and a head shows 27 times. Find the experimental probability of a head and compare it with the expected value.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 3 of 3",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "A coin is tossed 50 times and a head shows 27 times. Find the",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "experimental probability of a head and compare it with the",
+           "x": 60,
+           "y": 169,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "expected value.",
+           "x": 60,
+           "y": 203,
+           "s": 30,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. Experimental P(head) = 27/50 = 0.54. Heads over trials.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Experimental P(head) = 27/50 = 0.54",
+           "x": 90,
+           "y": 297,
+           "s": 34,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. Theoretical P(head) = 1/2 = 0.5. Fair coin.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Theoretical P(head) = 1/2 = 0.5",
+           "x": 90,
+           "y": 347,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. They are close; more tosses would bring them nearer. Compare.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "They are close; more tosses would bring them nearer",
+           "x": 90,
+           "y": 397,
+           "s": 28,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 0.54 compared with 0.5",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 413,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: 0.54 compared with 0.5",
+           "x": 90,
+           "y": 453,
+           "s": 36,
+           "c": "green"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -318,12 +588,18 @@
        "title": "Equally likely outcomes",
        "pics": [
         {
-         "img": "x_dice",
-         "label": "Dice",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
         }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
        ],
        "steps": [
         {
@@ -341,8 +617,109 @@
         {
          "t": "<p>The <b>probability</b> of an even number is 3 out of 6, because 2, 4 and 6 are even. That simplifies to one half.</p>"
         }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Perform experiments involving equally likely outcomes: worked examples",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
        ],
-       "photo": true
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p>Worked example 1. A fair die is rolled once.</p>"
+        },
+        {
+         "t": "<p>Find P(4) and P(an even number).</p>"
+        },
+        {
+         "t": "<p>Step 1. Outcomes: 1, 2, 3, 4, 5, 6 (6 <b>equally likely</b>).</p>"
+        },
+        {
+         "t": "<p>List them.</p>"
+        },
+        {
+         "t": "<p>Step 2. P(4) = 1/6.</p>"
+        },
+        {
+         "t": "<p>One favourable <b>outcome</b>.</p>"
+        },
+        {
+         "t": "<p>Step 3. Even: 2, 4, 6, so P(even) = 3/6 = 1/2.</p>"
+        },
+        {
+         "t": "<p>Three favourable outcomes.</p>"
+        },
+        {
+         "t": "<p>So the answer is: 1/6 and 1/2</p>"
+        },
+        {
+         "t": "<p>Worked example 2. A bag has 3 red, 5 blue and 2 green balls.</p>"
+        },
+        {
+         "t": "<p>One is drawn without looking. Find P(green).</p>"
+        },
+        {
+         "t": "<p>Step 1. Total balls = 3 + 5 + 2 = 10.</p>"
+        },
+        {
+         "t": "<p>All outcomes.</p>"
+        },
+        {
+         "t": "<p>Step 2. Green balls = 2.</p>"
+        },
+        {
+         "t": "<p>Favourable.</p>"
+        },
+        {
+         "t": "<p>Step 3. P(green) = 2/10 = 1/5.</p>"
+        },
+        {
+         "t": "<p>Simplify.</p>"
+        },
+        {
+         "t": "<p>So the answer is: 1/5</p>"
+        },
+        {
+         "t": "<p>Worked example 3. A coin is tossed 50 times and a head shows 27 times.</p>"
+        },
+        {
+         "t": "<p>Find the experimental <b>probability</b> of a head and compare it with the expected value.</p>"
+        },
+        {
+         "t": "<p>Step 1. Experimental P(head) = 27/50 = 0.54.</p>"
+        },
+        {
+         "t": "<p>Heads over trials.</p>"
+        },
+        {
+         "t": "<p>Step 2. Theoretical P(head) = 1/2 = 0.5.</p>"
+        },
+        {
+         "t": "<p>Fair coin.</p>"
+        },
+        {
+         "t": "<p>Step 3. They are close; more tosses would bring them nearer.</p>"
+        },
+        {
+         "t": "<p>Compare.</p>"
+        },
+        {
+         "t": "<p>So the answer is: 0.54 compared with 0.5</p>"
+        }
+       ]
       }
      ]
     },
@@ -449,6 +826,61 @@
              "4/10 = 2/5"
             ]
            ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "Worked examples",
+         "kiq": false,
+         "b": [
+          {
+           "k": "p",
+           "p": "<b>Example 1.</b> A fair die is rolled once. Find P(4) and P(an even number)."
+          },
+          {
+           "k": "ol",
+           "items": [
+            "Outcomes: 1, 2, 3, 4, 5, 6 (6 equally likely) &nbsp;<i>(List them.)</i>",
+            "P(4) = 1/6 &nbsp;<i>(One favourable outcome.)</i>",
+            "Even: 2, 4, 6, so P(even) = 3/6 = 1/2 &nbsp;<i>(Three favourable outcomes.)</i>"
+           ]
+          },
+          {
+           "k": "p",
+           "p": "<b>Answer:</b> 1/6 and 1/2"
+          },
+          {
+           "k": "p",
+           "p": "<b>Example 2.</b> A bag has 3 red, 5 blue and 2 green balls. One is drawn without looking. Find P(green)."
+          },
+          {
+           "k": "ol",
+           "items": [
+            "Total balls = 3 + 5 + 2 = 10 &nbsp;<i>(All outcomes.)</i>",
+            "Green balls = 2 &nbsp;<i>(Favourable.)</i>",
+            "P(green) = 2/10 = 1/5 &nbsp;<i>(Simplify.)</i>"
+           ]
+          },
+          {
+           "k": "p",
+           "p": "<b>Answer:</b> 1/5"
+          },
+          {
+           "k": "p",
+           "p": "<b>Example 3.</b> A coin is tossed 50 times and a head shows 27 times. Find the experimental probability of a head and compare it with the expected value."
+          },
+          {
+           "k": "ol",
+           "items": [
+            "Experimental P(head) = 27/50 = 0.54 &nbsp;<i>(Heads over trials.)</i>",
+            "Theoretical P(head) = 1/2 = 0.5 &nbsp;<i>(Fair coin.)</i>",
+            "They are close; more tosses would bring them nearer &nbsp;<i>(Compare.)</i>"
+           ]
+          },
+          {
+           "k": "p",
+           "p": "<b>Answer:</b> 0.54 compared with 0.5"
           }
          ]
         }
@@ -718,6 +1150,300 @@
          "clear": true
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Determine the range of probability of an event: worked examples",
+       "beats": [
+        {
+         "say": "Worked example 1. A fair die is rolled. Find P(7) and P(a number less than 7).",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 1 of 3",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "A fair die is rolled. Find P(7) and P(a number less than 7).",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. No face shows 7, so P(7) = 0. An impossible event.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "No face shows 7, so P(7) = 0",
+           "x": 90,
+           "y": 229,
+           "s": 34,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. Every face is less than 7, so P = 6/6 = 1. A certain event.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Every face is less than 7, so P = 6/6 = 1",
+           "x": 90,
+           "y": 279,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 0 and 1",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 295,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: 0 and 1",
+           "x": 90,
+           "y": 335,
+           "s": 36,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Worked example 2. A bag has 4 red and 6 white balls. Find P(not red).",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 2 of 3",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "A bag has 4 red and 6 white balls. Find P(not red).",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. P(red) = 4/10. Favourable over total.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "P(red) = 4/10",
+           "x": 90,
+           "y": 229,
+           "s": 34,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. P(not red) = 1 − 4/10. Complement.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "P(not red) = 1 − 4/10",
+           "x": 90,
+           "y": 279,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. = 6/10 = 3/5. Simplify.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "= 6/10 = 3/5",
+           "x": 90,
+           "y": 329,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 3/5",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 345,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: 3/5",
+           "x": 90,
+           "y": 385,
+           "s": 36,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Worked example 3. The probability of rain tomorrow is 0.35. State the probability of no rain and explain why probabilities lie between 0 and 1.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 3 of 3",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "The probability of rain tomorrow is 0.35. State the",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "probability of no rain and explain why probabilities lie",
+           "x": 60,
+           "y": 169,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "between 0 and 1.",
+           "x": 60,
+           "y": 203,
+           "s": 30,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. P(no rain) = 1 − 0.35 = 0.65. Complement.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "P(no rain) = 1 − 0.35 = 0.65",
+           "x": 90,
+           "y": 297,
+           "s": 34,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. 0 means impossible and 1 means certain. The two ends.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "0 means impossible and 1 means certain",
+           "x": 90,
+           "y": 347,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Every event lies between: 0 ≤ P ≤ 1. The range.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Every event lies between: 0 ≤ P ≤ 1",
+           "x": 90,
+           "y": 397,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 0.65; 0 ≤ P ≤ 1",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 413,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: 0.65; 0 ≤ P ≤ 1",
+           "x": 90,
+           "y": 453,
+           "s": 36,
+           "c": "green"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -756,6 +1482,102 @@
         },
         {
          "t": "<p>We can write it as a fraction, a decimal or a percentage.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Determine the range of probability of an event: worked examples",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p>Worked example 1. A fair die is rolled.</p>"
+        },
+        {
+         "t": "<p>Find P(7) and P(a number less than 7).</p>"
+        },
+        {
+         "t": "<p>Step 1. No face shows 7, so P(7) = 0.</p>"
+        },
+        {
+         "t": "<p>An impossible <b>event</b>.</p>"
+        },
+        {
+         "t": "<p>Step 2. Every face is less than 7, so P = 6/6 = 1.</p>"
+        },
+        {
+         "t": "<p>A certain <b>event</b>.</p>"
+        },
+        {
+         "t": "<p>So the answer is: 0 and 1</p>"
+        },
+        {
+         "t": "<p>Worked example 2. A bag has 4 red and 6 white balls.</p>"
+        },
+        {
+         "t": "<p>Find P(not red).</p>"
+        },
+        {
+         "t": "<p>Step 1. P(red) = 4/10.</p>"
+        },
+        {
+         "t": "<p>Favourable over total.</p>"
+        },
+        {
+         "t": "<p>Step 2. P(not red) = 1 − 4/10.</p>"
+        },
+        {
+         "t": "<p>Complement.</p>"
+        },
+        {
+         "t": "<p>Step 3. = 6/10 = 3/5.</p>"
+        },
+        {
+         "t": "<p>Simplify.</p>"
+        },
+        {
+         "t": "<p>So the answer is: 3/5</p>"
+        },
+        {
+         "t": "<p>Worked example 3. The <b>probability</b> of rain tomorrow is 0.35.</p>"
+        },
+        {
+         "t": "<p>State the <b>probability</b> of no rain and explain why probabilities lie between 0 and 1.</p>"
+        },
+        {
+         "t": "<p>Step 1. P(no rain) = 1 − 0.35 = 0.65.</p>"
+        },
+        {
+         "t": "<p>Complement.</p>"
+        },
+        {
+         "t": "<p>Step 2. 0 means impossible and 1 means certain.</p>"
+        },
+        {
+         "t": "<p>The two ends.</p>"
+        },
+        {
+         "t": "<p>Step 3. Every <b>event</b> lies between: 0 ≤ P ≤ 1.</p>"
+        },
+        {
+         "t": "<p>The range.</p>"
+        },
+        {
+         "t": "<p>So the answer is: 0.65; 0 ≤ P ≤ 1</p>"
         }
        ]
       }
@@ -859,6 +1681,60 @@
             "<b>1</b> = certain.",
             "So <b>0 ≤ P ≤ 1</b>; it can be a fraction, decimal or percentage."
            ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "Worked examples",
+         "kiq": false,
+         "b": [
+          {
+           "k": "p",
+           "p": "<b>Example 1.</b> A fair die is rolled. Find P(7) and P(a number less than 7)."
+          },
+          {
+           "k": "ol",
+           "items": [
+            "No face shows 7, so P(7) = 0 &nbsp;<i>(An impossible event.)</i>",
+            "Every face is less than 7, so P = 6/6 = 1 &nbsp;<i>(A certain event.)</i>"
+           ]
+          },
+          {
+           "k": "p",
+           "p": "<b>Answer:</b> 0 and 1"
+          },
+          {
+           "k": "p",
+           "p": "<b>Example 2.</b> A bag has 4 red and 6 white balls. Find P(not red)."
+          },
+          {
+           "k": "ol",
+           "items": [
+            "P(red) = 4/10 &nbsp;<i>(Favourable over total.)</i>",
+            "P(not red) = 1 − 4/10 &nbsp;<i>(Complement.)</i>",
+            "= 6/10 = 3/5 &nbsp;<i>(Simplify.)</i>"
+           ]
+          },
+          {
+           "k": "p",
+           "p": "<b>Answer:</b> 3/5"
+          },
+          {
+           "k": "p",
+           "p": "<b>Example 3.</b> The probability of rain tomorrow is 0.35. State the probability of no rain and explain why probabilities lie between 0 and 1."
+          },
+          {
+           "k": "ol",
+           "items": [
+            "P(no rain) = 1 − 0.35 = 0.65 &nbsp;<i>(Complement.)</i>",
+            "0 means impossible and 1 means certain &nbsp;<i>(The two ends.)</i>",
+            "Every event lies between: 0 ≤ P ≤ 1 &nbsp;<i>(The range.)</i>"
+           ]
+          },
+          {
+           "k": "p",
+           "p": "<b>Answer:</b> 0.65; 0 ≤ P ≤ 1"
           }
          ]
         }
@@ -1096,6 +1972,313 @@
          "clear": true
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Identify mutually exclusive events: worked examples",
+       "beats": [
+        {
+         "say": "Worked example 1. A bag has 3 red, 5 blue and 2 green balls. Find P(red or blue).",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 1 of 3",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "A bag has 3 red, 5 blue and 2 green balls. Find P(red or",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "blue).",
+           "x": 60,
+           "y": 169,
+           "s": 30,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. Red and blue cannot both happen: mutually exclusive. Check.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Red and blue cannot both happen: mutually exclusive",
+           "x": 90,
+           "y": 263,
+           "s": 28,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. P(red or blue) = 3/10 + 5/10. Add.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "P(red or blue) = 3/10 + 5/10",
+           "x": 90,
+           "y": 313,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. = 8/10 = 4/5. Simplify.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "= 8/10 = 4/5",
+           "x": 90,
+           "y": 363,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 4/5",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 379,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: 4/5",
+           "x": 90,
+           "y": 419,
+           "s": 36,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Worked example 2. A fair die is rolled. Find P(2 or 5).",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 2 of 3",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "A fair die is rolled. Find P(2 or 5).",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. A single roll cannot be both 2 and 5. Mutually exclusive.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "A single roll cannot be both 2 and 5",
+           "x": 90,
+           "y": 229,
+           "s": 34,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. 1/6 + 1/6 = 2/6. Add.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "1/6 + 1/6 = 2/6",
+           "x": 90,
+           "y": 279,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. = 1/3. Simplify.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "= 1/3",
+           "x": 90,
+           "y": 329,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 1/3",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 345,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: 1/3",
+           "x": 90,
+           "y": 385,
+           "s": 36,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Worked example 3. A fair die is rolled. Find P(an even number or a 3) and P(neither).",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 3 of 3",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "A fair die is rolled. Find P(an even number or a 3) and",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "P(neither).",
+           "x": 60,
+           "y": 169,
+           "s": 30,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. Even: 2, 4, 6; and 3: no overlap. Check for overlap.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Even: 2, 4, 6; and 3: no overlap",
+           "x": 90,
+           "y": 263,
+           "s": 34,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. 3/6 + 1/6 = 4/6 = 2/3. Add.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "3/6 + 1/6 = 4/6 = 2/3",
+           "x": 90,
+           "y": 313,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. P(neither) = 1 − 2/3 = 1/3. Complement: 1 and 5.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "P(neither) = 1 − 2/3 = 1/3",
+           "x": 90,
+           "y": 363,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 2/3 and 1/3",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 379,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: 2/3 and 1/3",
+           "x": 90,
+           "y": 419,
+           "s": 36,
+           "c": "green"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -1131,6 +2314,108 @@
         },
         {
          "t": "<p>Test: can both events happen in one trial? If yes, they are not <b>mutually exclusive</b>.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Identify mutually exclusive events: worked examples",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p>Worked example 1. A bag has 3 red, 5 blue and 2 green balls.</p>"
+        },
+        {
+         "t": "<p>Find P(red or blue).</p>"
+        },
+        {
+         "t": "<p>Step 1. Red and blue cannot both happen: <b>mutually exclusive</b>.</p>"
+        },
+        {
+         "t": "<p>Check.</p>"
+        },
+        {
+         "t": "<p>Step 2. P(red or blue) = 3/10 + 5/10.</p>"
+        },
+        {
+         "t": "<p>Add.</p>"
+        },
+        {
+         "t": "<p>Step 3. = 8/10 = 4/5.</p>"
+        },
+        {
+         "t": "<p>Simplify.</p>"
+        },
+        {
+         "t": "<p>So the answer is: 4/5</p>"
+        },
+        {
+         "t": "<p>Worked example 2. A fair die is rolled.</p>"
+        },
+        {
+         "t": "<p>Find P(2 or 5).</p>"
+        },
+        {
+         "t": "<p>Step 1. A single roll cannot be both 2 and 5.</p>"
+        },
+        {
+         "t": "<p><b>Mutually exclusive</b>.</p>"
+        },
+        {
+         "t": "<p>Step 2. 1/6 + 1/6 = 2/6.</p>"
+        },
+        {
+         "t": "<p>Add.</p>"
+        },
+        {
+         "t": "<p>Step 3. = 1/3.</p>"
+        },
+        {
+         "t": "<p>Simplify.</p>"
+        },
+        {
+         "t": "<p>So the answer is: 1/3</p>"
+        },
+        {
+         "t": "<p>Worked example 3. A fair die is rolled.</p>"
+        },
+        {
+         "t": "<p>Find P(an even number or a 3) and P(neither).</p>"
+        },
+        {
+         "t": "<p>Step 1. Even: 2, 4, 6; and 3: no overlap.</p>"
+        },
+        {
+         "t": "<p>Check for overlap.</p>"
+        },
+        {
+         "t": "<p>Step 2. 3/6 + 1/6 = 4/6 = 2/3.</p>"
+        },
+        {
+         "t": "<p>Add.</p>"
+        },
+        {
+         "t": "<p>Step 3. P(neither) = 1 − 2/3 = 1/3.</p>"
+        },
+        {
+         "t": "<p>Complement: 1 and 5.</p>"
+        },
+        {
+         "t": "<p>So the answer is: 2/3 and 1/3</p>"
         }
        ]
       }
@@ -1220,6 +2505,61 @@
              "No (4 is even)"
             ]
            ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "Worked examples",
+         "kiq": false,
+         "b": [
+          {
+           "k": "p",
+           "p": "<b>Example 1.</b> A bag has 3 red, 5 blue and 2 green balls. Find P(red or blue)."
+          },
+          {
+           "k": "ol",
+           "items": [
+            "Red and blue cannot both happen: mutually exclusive &nbsp;<i>(Check.)</i>",
+            "P(red or blue) = 3/10 + 5/10 &nbsp;<i>(Add.)</i>",
+            "= 8/10 = 4/5 &nbsp;<i>(Simplify.)</i>"
+           ]
+          },
+          {
+           "k": "p",
+           "p": "<b>Answer:</b> 4/5"
+          },
+          {
+           "k": "p",
+           "p": "<b>Example 2.</b> A fair die is rolled. Find P(2 or 5)."
+          },
+          {
+           "k": "ol",
+           "items": [
+            "A single roll cannot be both 2 and 5 &nbsp;<i>(Mutually exclusive.)</i>",
+            "1/6 + 1/6 = 2/6 &nbsp;<i>(Add.)</i>",
+            "= 1/3 &nbsp;<i>(Simplify.)</i>"
+           ]
+          },
+          {
+           "k": "p",
+           "p": "<b>Answer:</b> 1/3"
+          },
+          {
+           "k": "p",
+           "p": "<b>Example 3.</b> A fair die is rolled. Find P(an even number or a 3) and P(neither)."
+          },
+          {
+           "k": "ol",
+           "items": [
+            "Even: 2, 4, 6; and 3: no overlap &nbsp;<i>(Check for overlap.)</i>",
+            "3/6 + 1/6 = 4/6 = 2/3 &nbsp;<i>(Add.)</i>",
+            "P(neither) = 1 − 2/3 = 1/3 &nbsp;<i>(Complement: 1 and 5.)</i>"
+           ]
+          },
+          {
+           "k": "p",
+           "p": "<b>Answer:</b> 2/3 and 1/3"
           }
          ]
         }
@@ -1458,6 +2798,316 @@
          "clear": true
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Perform experiments of single chance involving mutually exclusive events: worked examples",
+       "beats": [
+        {
+         "say": "Worked example 1. A coin is tossed 100 times with 46 heads. Find the relative frequency of heads.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 1 of 3",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "A coin is tossed 100 times with 46 heads. Find the relative",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "frequency of heads.",
+           "x": 60,
+           "y": 169,
+           "s": 30,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. Relative frequency = heads ÷ tosses. Formula.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Relative frequency = heads ÷ tosses",
+           "x": 90,
+           "y": 263,
+           "s": 34,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. = 46/100 = 0.46. Calculate.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "= 46/100 = 0.46",
+           "x": 90,
+           "y": 313,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Compare with the theory, 0.5. Close.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Compare with the theory, 0.5",
+           "x": 90,
+           "y": 363,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 0.46",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 379,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: 0.46",
+           "x": 90,
+           "y": 419,
+           "s": 36,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Worked example 2. A spinner has red, green and blue. In 200 spins red came up 80 times and green 70 times. Find the experimental P(red), P(green) and P(blue).",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 2 of 3",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "A spinner has red, green and blue. In 200 spins red came up 80",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "times and green 70 times. Find the experimental P(red),",
+           "x": 60,
+           "y": 169,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "P(green) and P(blue).",
+           "x": 60,
+           "y": 203,
+           "s": 30,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. P(red) = 80/200 = 0.4. Red.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "P(red) = 80/200 = 0.4",
+           "x": 90,
+           "y": 297,
+           "s": 34,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. P(green) = 70/200 = 0.35. Green.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "P(green) = 70/200 = 0.35",
+           "x": 90,
+           "y": 347,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Blue = 200 − 80 − 70 = 50, P(blue) = 50/200 = 0.25. The rest.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Blue = 200 − 80 − 70 = 50, P(blue) = 50/200 = 0.25",
+           "x": 90,
+           "y": 397,
+           "s": 28,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 0.4, 0.35 and 0.25",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 413,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: 0.4, 0.35 and 0.25",
+           "x": 90,
+           "y": 453,
+           "s": 36,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Worked example 3. For two mutually exclusive events P(A) = 0.3 and P(B) = 0.45. Find P(A or B) and P(neither).",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 3 of 3",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "For two mutually exclusive events P(A) = 0.3 and P(B) = 0.45.",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "Find P(A or B) and P(neither).",
+           "x": 60,
+           "y": 169,
+           "s": 30,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. P(A or B) = 0.3 + 0.45 = 0.75. Add.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "P(A or B) = 0.3 + 0.45 = 0.75",
+           "x": 90,
+           "y": 263,
+           "s": 34,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. P(neither) = 1 − 0.75 = 0.25. Complement.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "P(neither) = 1 − 0.75 = 0.25",
+           "x": 90,
+           "y": 313,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 0.75 and 0.25",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 329,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: 0.75 and 0.25",
+           "x": 90,
+           "y": 369,
+           "s": 36,
+           "c": "green"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -1499,6 +3149,102 @@
         },
         {
          "t": "<p>The <b>probability</b> of not getting green is 1 minus 2 tenths, which is 8 tenths.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Perform experiments of single chance involving mutually exclusive events: worked examples",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p>Worked example 1. A coin is tossed 100 times with 46 heads.</p>"
+        },
+        {
+         "t": "<p>Find the relative frequency of heads.</p>"
+        },
+        {
+         "t": "<p>Step 1. Relative frequency = heads ÷ tosses.</p>"
+        },
+        {
+         "t": "<p>Formula.</p>"
+        },
+        {
+         "t": "<p>Step 2. = 46/100 = 0.46.</p>"
+        },
+        {
+         "t": "<p>Calculate.</p>"
+        },
+        {
+         "t": "<p>Step 3. Compare with the theory, 0.5.</p>"
+        },
+        {
+         "t": "<p>Close.</p>"
+        },
+        {
+         "t": "<p>So the answer is: 0.46</p>"
+        },
+        {
+         "t": "<p>Worked example 2. A spinner has red, green and blue.</p>"
+        },
+        {
+         "t": "<p>In 200 spins red came up 80 times and green 70 times. Find the experimental P(red), P(green) and P(blue).</p>"
+        },
+        {
+         "t": "<p>Step 1. P(red) = 80/200 = 0.4.</p>"
+        },
+        {
+         "t": "<p>Red.</p>"
+        },
+        {
+         "t": "<p>Step 2. P(green) = 70/200 = 0.35.</p>"
+        },
+        {
+         "t": "<p>Green.</p>"
+        },
+        {
+         "t": "<p>Step 3. Blue = 200 − 80 − 70 = 50, P(blue) = 50/200 = 0.25.</p>"
+        },
+        {
+         "t": "<p>The rest.</p>"
+        },
+        {
+         "t": "<p>So the answer is: 0.4, 0.35 and 0.25</p>"
+        },
+        {
+         "t": "<p>Worked example 3. For two <b>mutually exclusive</b> events P(A) = 0.3 and P(B) = 0.45.</p>"
+        },
+        {
+         "t": "<p>Find P(A or B) and P(neither).</p>"
+        },
+        {
+         "t": "<p>Step 1. P(A or B) = 0.3 + 0.45 = 0.75.</p>"
+        },
+        {
+         "t": "<p>Add.</p>"
+        },
+        {
+         "t": "<p>Step 2. P(neither) = 1 − 0.75 = 0.25.</p>"
+        },
+        {
+         "t": "<p>Complement.</p>"
+        },
+        {
+         "t": "<p>So the answer is: 0.75 and 0.25</p>"
         }
        ]
       }
@@ -1589,6 +3335,60 @@
              "1 − 2/10 = 4/5"
             ]
            ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "Worked examples",
+         "kiq": false,
+         "b": [
+          {
+           "k": "p",
+           "p": "<b>Example 1.</b> A coin is tossed 100 times with 46 heads. Find the relative frequency of heads."
+          },
+          {
+           "k": "ol",
+           "items": [
+            "Relative frequency = heads ÷ tosses &nbsp;<i>(Formula.)</i>",
+            "= 46/100 = 0.46 &nbsp;<i>(Calculate.)</i>",
+            "Compare with the theory, 0.5 &nbsp;<i>(Close.)</i>"
+           ]
+          },
+          {
+           "k": "p",
+           "p": "<b>Answer:</b> 0.46"
+          },
+          {
+           "k": "p",
+           "p": "<b>Example 2.</b> A spinner has red, green and blue. In 200 spins red came up 80 times and green 70 times. Find the experimental P(red), P(green) and P(blue)."
+          },
+          {
+           "k": "ol",
+           "items": [
+            "P(red) = 80/200 = 0.4 &nbsp;<i>(Red.)</i>",
+            "P(green) = 70/200 = 0.35 &nbsp;<i>(Green.)</i>",
+            "Blue = 200 − 80 − 70 = 50, P(blue) = 50/200 = 0.25 &nbsp;<i>(The rest.)</i>"
+           ]
+          },
+          {
+           "k": "p",
+           "p": "<b>Answer:</b> 0.4, 0.35 and 0.25"
+          },
+          {
+           "k": "p",
+           "p": "<b>Example 3.</b> For two mutually exclusive events P(A) = 0.3 and P(B) = 0.45. Find P(A or B) and P(neither)."
+          },
+          {
+           "k": "ol",
+           "items": [
+            "P(A or B) = 0.3 + 0.45 = 0.75 &nbsp;<i>(Add.)</i>",
+            "P(neither) = 1 − 0.75 = 0.25 &nbsp;<i>(Complement.)</i>"
+           ]
+          },
+          {
+           "k": "p",
+           "p": "<b>Answer:</b> 0.75 and 0.25"
           }
          ]
         }
@@ -1864,6 +3664,300 @@
          "clear": true
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Perform experiments involving independent events: worked examples",
+       "beats": [
+        {
+         "say": "Worked example 1. A coin is tossed and a die is rolled. Find P(head and a 6).",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 1 of 3",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "A coin is tossed and a die is rolled. Find P(head and a 6).",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. The coin does not affect the die: independent. Check.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "The coin does not affect the die: independent",
+           "x": 90,
+           "y": 229,
+           "s": 34,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. P(head) = 1/2 and P(6) = 1/6. Each.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "P(head) = 1/2 and P(6) = 1/6",
+           "x": 90,
+           "y": 279,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. P(both) = 1/2 × 1/6 = 1/12. Multiply.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "P(both) = 1/2 × 1/6 = 1/12",
+           "x": 90,
+           "y": 329,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 1/12",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 345,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: 1/12",
+           "x": 90,
+           "y": 385,
+           "s": 36,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Worked example 2. A coin is tossed twice. Find P(two heads).",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 2 of 3",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "A coin is tossed twice. Find P(two heads).",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. P(head) = 1/2 each time. Independent tosses.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "P(head) = 1/2 each time",
+           "x": 90,
+           "y": 229,
+           "s": 34,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. 1/2 × 1/2 = 1/4. Multiply.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "1/2 × 1/2 = 1/4",
+           "x": 90,
+           "y": 279,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 1/4",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 295,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: 1/4",
+           "x": 90,
+           "y": 335,
+           "s": 36,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Worked example 3. A bag has 3 red and 5 blue balls (10 in total with 2 green). A ball is drawn and put back, then another is drawn. Find P(red then blue).",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 3 of 3",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "A bag has 3 red and 5 blue balls (10 in total with 2 green). A",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "ball is drawn and put back, then another is drawn. Find P(red",
+           "x": 60,
+           "y": 169,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "then blue).",
+           "x": 60,
+           "y": 203,
+           "s": 30,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. P(red) = 3/10. First draw.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "P(red) = 3/10",
+           "x": 90,
+           "y": 297,
+           "s": 34,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. P(blue) = 5/10 because the first ball was replaced. Second draw is unchanged.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "P(blue) = 5/10 because the first ball was replaced",
+           "x": 90,
+           "y": 347,
+           "s": 28,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. P(red then blue) = 3/10 × 5/10 = 15/100 = 0.15. Multiply.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "P(red then blue) = 3/10 × 5/10 = 15/100 = 0.15",
+           "x": 90,
+           "y": 397,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 0.15",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 413,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: 0.15",
+           "x": 90,
+           "y": 453,
+           "s": 36,
+           "c": "green"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -1902,6 +3996,102 @@
         },
         {
          "t": "<p>The <b>probability</b> of a head is a half and of a 6 is a sixth. The probability of a head and a 6 is a half times a sixth, which is one twelfth.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Perform experiments involving independent events: worked examples",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p>Worked example 1. A coin is tossed and a die is rolled.</p>"
+        },
+        {
+         "t": "<p>Find P(head and a 6).</p>"
+        },
+        {
+         "t": "<p>Step 1. The coin does not affect the die: independent.</p>"
+        },
+        {
+         "t": "<p>Check.</p>"
+        },
+        {
+         "t": "<p>Step 2. P(head) = 1/2 and P(6) = 1/6.</p>"
+        },
+        {
+         "t": "<p>Each.</p>"
+        },
+        {
+         "t": "<p>Step 3. P(both) = 1/2 × 1/6 = 1/12.</p>"
+        },
+        {
+         "t": "<p>Multiply.</p>"
+        },
+        {
+         "t": "<p>So the answer is: 1/12</p>"
+        },
+        {
+         "t": "<p>Worked example 2. A coin is tossed twice.</p>"
+        },
+        {
+         "t": "<p>Find P(two heads).</p>"
+        },
+        {
+         "t": "<p>Step 1. P(head) = 1/2 each time.</p>"
+        },
+        {
+         "t": "<p>Independent tosses.</p>"
+        },
+        {
+         "t": "<p>Step 2. 1/2 × 1/2 = 1/4.</p>"
+        },
+        {
+         "t": "<p>Multiply.</p>"
+        },
+        {
+         "t": "<p>So the answer is: 1/4</p>"
+        },
+        {
+         "t": "<p>Worked example 3. A bag has 3 red and 5 blue balls (10 in total with 2 green).</p>"
+        },
+        {
+         "t": "<p>A ball is drawn and put back, then another is drawn. Find P(red then blue).</p>"
+        },
+        {
+         "t": "<p>Step 1. P(red) = 3/10.</p>"
+        },
+        {
+         "t": "<p>First draw.</p>"
+        },
+        {
+         "t": "<p>Step 2. P(blue) = 5/10 because the first ball was replaced.</p>"
+        },
+        {
+         "t": "<p>Second draw is unchanged.</p>"
+        },
+        {
+         "t": "<p>Step 3. P(red then blue) = 3/10 × 5/10 = 15/100 = 0.15.</p>"
+        },
+        {
+         "t": "<p>Multiply.</p>"
+        },
+        {
+         "t": "<p>So the answer is: 0.15</p>"
         }
        ]
       }
@@ -1992,6 +4182,60 @@
              "1/2 × 1/2 = 1/4"
             ]
            ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "Worked examples",
+         "kiq": false,
+         "b": [
+          {
+           "k": "p",
+           "p": "<b>Example 1.</b> A coin is tossed and a die is rolled. Find P(head and a 6)."
+          },
+          {
+           "k": "ol",
+           "items": [
+            "The coin does not affect the die: independent &nbsp;<i>(Check.)</i>",
+            "P(head) = 1/2 and P(6) = 1/6 &nbsp;<i>(Each.)</i>",
+            "P(both) = 1/2 × 1/6 = 1/12 &nbsp;<i>(Multiply.)</i>"
+           ]
+          },
+          {
+           "k": "p",
+           "p": "<b>Answer:</b> 1/12"
+          },
+          {
+           "k": "p",
+           "p": "<b>Example 2.</b> A coin is tossed twice. Find P(two heads)."
+          },
+          {
+           "k": "ol",
+           "items": [
+            "P(head) = 1/2 each time &nbsp;<i>(Independent tosses.)</i>",
+            "1/2 × 1/2 = 1/4 &nbsp;<i>(Multiply.)</i>"
+           ]
+          },
+          {
+           "k": "p",
+           "p": "<b>Answer:</b> 1/4"
+          },
+          {
+           "k": "p",
+           "p": "<b>Example 3.</b> A bag has 3 red and 5 blue balls (10 in total with 2 green). A ball is drawn and put back, then another is drawn. Find P(red then blue)."
+          },
+          {
+           "k": "ol",
+           "items": [
+            "P(red) = 3/10 &nbsp;<i>(First draw.)</i>",
+            "P(blue) = 5/10 because the first ball was replaced &nbsp;<i>(Second draw is unchanged.)</i>",
+            "P(red then blue) = 3/10 × 5/10 = 15/100 = 0.15 &nbsp;<i>(Multiply.)</i>"
+           ]
+          },
+          {
+           "k": "p",
+           "p": "<b>Answer:</b> 0.15"
           }
          ]
         }
@@ -2334,6 +4578,347 @@
          "clear": true
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Draw a tree diagram for a single outcome: worked examples",
+       "beats": [
+        {
+         "say": "Worked example 1. Draw a tree diagram for two tosses of a coin and find P(HH).",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 1 of 3",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Draw a tree diagram for two tosses of a coin and find P(HH).",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. First toss: H or T, each 1/2. Two branches.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "First toss: H or T, each 1/2",
+           "x": 90,
+           "y": 229,
+           "s": 34,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. From each, a second toss: H or T, each 1/2. Two more branches each.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "From each, a second toss: H or T, each 1/2",
+           "x": 90,
+           "y": 279,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Outcomes HH, HT, TH, TT, each 1/2 × 1/2 = 1/4. Multiply along branches.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Outcomes HH, HT, TH, TT, each 1/2 × 1/2 = 1/4",
+           "x": 90,
+           "y": 329,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: P(HH) = 1/4",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 345,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: P(HH) = 1/4",
+           "x": 90,
+           "y": 385,
+           "s": 36,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Worked example 2. A bag has 2 red and 3 blue balls. A ball is drawn, replaced, and another is drawn. Use a tree diagram to find P(RR), P(BB) and P(one of each).",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 2 of 3",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "A bag has 2 red and 3 blue balls. A ball is drawn, replaced,",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "and another is drawn. Use a tree diagram to find P(RR), P(BB)",
+           "x": 60,
+           "y": 169,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "and P(one of each).",
+           "x": 60,
+           "y": 203,
+           "s": 30,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. P(R) = 2/5 and P(B) = 3/5 on every branch. Replacement.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "P(R) = 2/5 and P(B) = 3/5 on every branch",
+           "x": 90,
+           "y": 297,
+           "s": 34,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. P(RR) = 2/5 × 2/5 = 4/25; P(BB) = 3/5 × 3/5 = 9/25. Multiply along branches.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "P(RR) = 2/5 × 2/5 = 4/25; P(BB) = 3/5 × 3/5 = 9/25",
+           "x": 90,
+           "y": 338,
+           "s": 28,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. One of each: RB + BR = 6/25 + 6/25 = 12/25. Add the two routes.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "One of each: RB + BR = 6/25 + 6/25 = 12/25",
+           "x": 90,
+           "y": 379,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Step 4. Check: 4/25 + 9/25 + 12/25 = 1. Total.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Check: 4/25 + 9/25 + 12/25 = 1",
+           "x": 90,
+           "y": 420,
+           "s": 34,
+           "c": "pink"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 4/25, 9/25 and 12/25",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 427,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: 4/25, 9/25 and 12/25",
+           "x": 90,
+           "y": 467,
+           "s": 36,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Worked example 3. The chance of rain on a day is 0.3. Using a tree diagram for two days, find P(rain on both) and P(rain on exactly one day).",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 3 of 3",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "The chance of rain on a day is 0.3. Using a tree diagram for",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "two days, find P(rain on both) and P(rain on exactly one day).",
+           "x": 60,
+           "y": 169,
+           "s": 30,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. P(rain, rain) = 0.3 × 0.3 = 0.09. Both days.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "P(rain, rain) = 0.3 × 0.3 = 0.09",
+           "x": 90,
+           "y": 263,
+           "s": 34,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. P(rain, no rain) = 0.3 × 0.7 = 0.21. First day only.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "P(rain, no rain) = 0.3 × 0.7 = 0.21",
+           "x": 90,
+           "y": 312,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. P(no rain, rain) = 0.7 × 0.3 = 0.21. Second day only.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "P(no rain, rain) = 0.7 × 0.3 = 0.21",
+           "x": 90,
+           "y": 361,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Step 4. Exactly one = 0.21 + 0.21 = 0.42. Add.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Exactly one = 0.21 + 0.21 = 0.42",
+           "x": 90,
+           "y": 410,
+           "s": 34,
+           "c": "pink"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 0.09 and 0.42",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 425,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: 0.09 and 0.42",
+           "x": 90,
+           "y": 465,
+           "s": 36,
+           "c": "green"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -2378,6 +4963,117 @@
         },
         {
          "t": "<p>For a two stage tree with <b>independent events</b> we multiply along the branches. Two heads in two tosses is a half times a half, a quarter.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Draw a tree diagram for a single outcome: worked examples",
+       "pics": [
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
+        }
+       ],
+       "poses": [
+        "point",
+        "think",
+        "wave",
+        "point"
+       ],
+       "steps": [
+        {
+         "t": "<p>Worked example 1. Draw a <b>tree diagram</b> for two tosses of a coin and find P(HH).</p>"
+        },
+        {
+         "t": "<p>Step 1. First toss: H or T, each 1/2.</p>"
+        },
+        {
+         "t": "<p>Two branches.</p>"
+        },
+        {
+         "t": "<p>Step 2. From each, a second toss: H or T, each 1/2.</p>"
+        },
+        {
+         "t": "<p>Two more branches each.</p>"
+        },
+        {
+         "t": "<p>Step 3. Outcomes HH, HT, TH, TT, each 1/2 × 1/2 = 1/4.</p>"
+        },
+        {
+         "t": "<p>Multiply along branches.</p>"
+        },
+        {
+         "t": "<p>So the answer is: P(HH) = 1/4</p>"
+        },
+        {
+         "t": "<p>Worked example 2. A bag has 2 red and 3 blue balls.</p>"
+        },
+        {
+         "t": "<p>A ball is drawn, replaced, and another is drawn. Use a <b>tree diagram</b> to find P(RR), P(BB) and P(one of each).</p>"
+        },
+        {
+         "t": "<p>Step 1. P(R) = 2/5 and P(B) = 3/5 on every branch.</p>"
+        },
+        {
+         "t": "<p>Replacement.</p>"
+        },
+        {
+         "t": "<p>Step 2. P(RR) = 2/5 × 2/5 = 4/25; P(BB) = 3/5 × 3/5 = 9/25.</p>"
+        },
+        {
+         "t": "<p>Multiply along branches.</p>"
+        },
+        {
+         "t": "<p>Step 3. One of each: RB + BR = 6/25 + 6/25 = 12/25.</p>"
+        },
+        {
+         "t": "<p>Add the two routes.</p>"
+        },
+        {
+         "t": "<p>Step 4. Check: 4/25 + 9/25 + 12/25 = 1.</p>"
+        },
+        {
+         "t": "<p>Total.</p>"
+        },
+        {
+         "t": "<p>So the answer is: 4/25, 9/25 and 12/25</p>"
+        },
+        {
+         "t": "<p>Worked example 3. The chance of rain on a day is 0.3.</p>"
+        },
+        {
+         "t": "<p>Using a <b>tree diagram</b> for two days, find P(rain on both) and P(rain on exactly one day).</p>"
+        },
+        {
+         "t": "<p>Step 1. P(rain, rain) = 0.3 × 0.3 = 0.09.</p>"
+        },
+        {
+         "t": "<p>Both days.</p>"
+        },
+        {
+         "t": "<p>Step 2. P(rain, no rain) = 0.3 × 0.7 = 0.21.</p>"
+        },
+        {
+         "t": "<p>First day only.</p>"
+        },
+        {
+         "t": "<p>Step 3. P(no rain, rain) = 0.7 × 0.3 = 0.21.</p>"
+        },
+        {
+         "t": "<p>Second day only.</p>"
+        },
+        {
+         "t": "<p>Step 4. Exactly one = 0.21 + 0.21 = 0.42.</p>"
+        },
+        {
+         "t": "<p>Add.</p>"
+        },
+        {
+         "t": "<p>So the answer is: 0.09 and 0.42</p>"
         }
        ]
       }
@@ -2473,6 +5169,63 @@
             "Write the probability on each branch; they <b>add up to 1</b>.",
             "For two stages, <b>multiply along</b> the branches."
            ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "Worked examples",
+         "kiq": false,
+         "b": [
+          {
+           "k": "p",
+           "p": "<b>Example 1.</b> Draw a tree diagram for two tosses of a coin and find P(HH)."
+          },
+          {
+           "k": "ol",
+           "items": [
+            "First toss: H or T, each 1/2 &nbsp;<i>(Two branches.)</i>",
+            "From each, a second toss: H or T, each 1/2 &nbsp;<i>(Two more branches each.)</i>",
+            "Outcomes HH, HT, TH, TT, each 1/2 × 1/2 = 1/4 &nbsp;<i>(Multiply along branches.)</i>"
+           ]
+          },
+          {
+           "k": "p",
+           "p": "<b>Answer:</b> P(HH) = 1/4"
+          },
+          {
+           "k": "p",
+           "p": "<b>Example 2.</b> A bag has 2 red and 3 blue balls. A ball is drawn, replaced, and another is drawn. Use a tree diagram to find P(RR), P(BB) and P(one of each)."
+          },
+          {
+           "k": "ol",
+           "items": [
+            "P(R) = 2/5 and P(B) = 3/5 on every branch &nbsp;<i>(Replacement.)</i>",
+            "P(RR) = 2/5 × 2/5 = 4/25; P(BB) = 3/5 × 3/5 = 9/25 &nbsp;<i>(Multiply along branches.)</i>",
+            "One of each: RB + BR = 6/25 + 6/25 = 12/25 &nbsp;<i>(Add the two routes.)</i>",
+            "Check: 4/25 + 9/25 + 12/25 = 1 &nbsp;<i>(Total.)</i>"
+           ]
+          },
+          {
+           "k": "p",
+           "p": "<b>Answer:</b> 4/25, 9/25 and 12/25"
+          },
+          {
+           "k": "p",
+           "p": "<b>Example 3.</b> The chance of rain on a day is 0.3. Using a tree diagram for two days, find P(rain on both) and P(rain on exactly one day)."
+          },
+          {
+           "k": "ol",
+           "items": [
+            "P(rain, rain) = 0.3 × 0.3 = 0.09 &nbsp;<i>(Both days.)</i>",
+            "P(rain, no rain) = 0.3 × 0.7 = 0.21 &nbsp;<i>(First day only.)</i>",
+            "P(no rain, rain) = 0.7 × 0.3 = 0.21 &nbsp;<i>(Second day only.)</i>",
+            "Exactly one = 0.21 + 0.21 = 0.42 &nbsp;<i>(Add.)</i>"
+           ]
+          },
+          {
+           "k": "p",
+           "p": "<b>Answer:</b> 0.09 and 0.42"
           }
          ]
         }

@@ -38,12 +38,16 @@ const RIB = `<defs><linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-c
 
 function hubMenu({ strip, hubTitle, hubSub, nodes, foot }) {
   reset(strip); const m = el('div', 'map'); const cx = 507, cy = 262, rx = 335, ry = 168, n = nodes.length; let rib = RIB;
-  const pos = nodes.map((_, k) => { const th = ((-90 + (k + 0.5) * (360 / n)) * Math.PI) / 180; return [cx + rx * Math.cos(th), cy + ry * Math.sin(th)]; });
-  pos.forEach(([x, y]) => { rib += ribbon([cx, cy], [cx + (x - cx) * 0.2, cy + (y - cy) * 0.9], [cx + (x - cx) * 0.7, cy + (y - cy) * 1.0], [x, y], 34, 6, 'url(#rg)'); });
+  const dense = n > 8, rows = Math.ceil(n / 2);
+  const pos = nodes.map((_, k) => {
+    if (dense) { const right = k < rows, i = right ? k : n - 1 - k, y = rows > 1 ? 32 + i * (410 / (rows - 1)) : cy; return [right ? cx + 317 : cx - 317, y]; }
+    const th = ((-90 + (k + 0.5) * (360 / n)) * Math.PI) / 180; return [cx + rx * Math.cos(th), cy + ry * Math.sin(th)]; });
+  pos.forEach(([x0, y]) => { const x = dense ? (x0 > cx ? x0 - 165 : x0 + 165) : x0; rib += ribbon([cx, cy], [cx + (x - cx) * 0.2, cy + (y - cy) * 0.9], [cx + (x - cx) * 0.7, cy + (y - cy) * 1.0], [x, y], 34, 6, 'url(#rg)'); });
   m.innerHTML = `<svg class="rib" viewBox="0 0 1014 507" width="1014" height="507">${rib}</svg>`;
   const hub = el('div', 'hub fadein', hubMonitor(esc(hubTitle), esc(hubSub || ''))); hub.style.left = cx + 'px'; hub.style.top = cy + 'px'; m.append(hub);
   nodes.forEach((nd, k) => {
     const d = el('div', 'node fadein' + (nd.locked ? ' locked' : ''), ''); d.style.left = pos[k][0] + 'px'; d.style.top = pos[k][1] + 'px'; d.style.animationDelay = k * 0.12 + 's';
+    if (dense) { d.classList.add('dense'); d.innerHTML = `<div class="badge" style="left:-14px;top:-6px">${esc(nd.badge)}</div><div class="pill">${esc(nd.label)}<span class="tag">${esc(nd.tag || '')}</span></div>`; d.onclick = nd.onclick; m.append(d); return; }
     const low = pos[k][1] > cy + 80; const side = pos[k][0] < cx - 20 ? 'right:calc(100% - 6px)' : 'left:calc(100% - 6px)';
     d.innerHTML = `<div class="avatar" style="${low ? side + ';bottom:2px;left:auto;transform:none;' + (pos[k][0] < cx - 20 ? '' : 'right:auto;left:calc(100% - 6px);') : ''}">${person(nd.avatar || 'zuri', 'stand', low ? 84 : 96)}</div><div class="badge" style="left:-14px;top:-6px">${esc(nd.badge)}</div><div class="pill">${esc(nd.label)}</div><span class="tag">${esc(nd.tag || '')}</span>`;
     d.onclick = nd.onclick; m.append(d);

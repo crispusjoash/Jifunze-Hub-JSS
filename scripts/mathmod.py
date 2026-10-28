@@ -27,6 +27,14 @@ def cards(pages, gloss, guide='amani'):
     return out
 
 def assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EXAM, QZ, ROUNDS, hero='amani', groups=None):
+    try:
+        import worked9
+        from mathspec import worked_board, worked_rev
+        for i, (oid, otext) in enumerate(OUT):
+            tid = 't%d' % (i + 1); wk = worked9.WORKED.get((ID, i + 1))
+            if wk and not any('worked examples' in p.get('title', '') for p in NT[tid]):
+                NT[tid] = list(NT[tid]) + [worked_board(otext, wk)]; RV[tid] = list(RV[tid]) + [worked_rev(wk)]
+    except ImportError: pass
     topics = []
     for i, (oid, otext) in enumerate(OUT):
         tid = 't%d' % (i + 1)

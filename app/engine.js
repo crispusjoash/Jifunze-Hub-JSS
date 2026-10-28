@@ -67,7 +67,7 @@ async function courseMenu() {
 function setSubject(sj) { ctx.subject = sj; ctx.grade = sj.grade || 9; BASE = sj.base; ctx.map = null; ctx.mod = null; ctx.strand = null; }
 function gradeMenu() {
   ctx.mod = null; ctx.strand = null;
-  hubMenu({ strip: 'Grades', hubTitle: 'Jifunze Hub', hubSub: 'Choose your grade', nodes: [9, 8].map((g, i) => ({ label: 'Grade ' + g, badge: String(g), avatar: i ? 'baraka' : 'zuri', tag: g === 9 ? 'All subjects' : 'Mathematics, English, Kiswahili (more coming)', onclick: () => { ctx.grade = g; subjectMenu(); } })) });
+  hubMenu({ strip: 'Grades', hubTitle: 'Jifunze Hub', hubSub: 'Choose your grade', nodes: [9, 8].map((g, i) => ({ label: 'Grade ' + g, badge: String(g), avatar: i ? 'baraka' : 'zuri', tag: 'All subjects', onclick: () => { ctx.grade = g; subjectMenu(); } })) });
 }
 function subjectMenu() {
   ctx.mod = null; ctx.strand = null; const g = ctx.grade || 9; const top = SUBJECTS.filter((sj) => !sj.group && (sj.grade || 9) === g);

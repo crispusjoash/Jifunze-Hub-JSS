@@ -42,7 +42,8 @@ def _lines(lines, has_ops):
 def worked_board(name, exs):
     """exs = [(question, [step, ...], answer)] where a step is a line of working or (line, explanation). Every example is its own run of beats:
     the question, then one beat per step with its line written on the board, then the answer. At least three examples are expected for each case."""
-    beats = []
+    beats = [B('Now let us solve problems. Here are %d worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.' % len(exs), head('Now let us solve problems', PK),
+              [W('%d worked problems' % len(exs), 640, 230, s=48, c=Y, k='center'), W('easy first, trickier later', 640, 310, s=40, c=GR, k='center'), W('every step is shown', 640, 380, s=40, c=BL, k='center')], clear=True)]
     for k, (q, steps, ans) in enumerate(exs):
         import textwrap as _tw
         qs = _tw.wrap(q, 62)[:3]

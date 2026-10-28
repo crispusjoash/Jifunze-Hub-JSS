@@ -26,15 +26,19 @@ def cards(pages, gloss, guide='amani'):
         if steps: out.append({'type': 'npad', 'title': pg['title'], 'pics': [{'img': 'char:%s:point' % guide, 'label': '', 'x': 231, 'y': 11, 'w': 178}], 'poses': ['point', 'think', 'wave', 'point'], 'steps': steps})
     return out
 
-def assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EXAM, QZ, ROUNDS, hero='amani', groups=None):
+def add_worked(ID, OUT, NT, RV):
+    """appends the worked-example board (video) and the worked-example revision block of every topic that has examples in worked9.py (direct examples first, then the real-life scenarios)"""
     try:
         import worked9
         from mathspec import worked_board, worked_rev
-        for i, (oid, otext) in enumerate(OUT):
-            tid = 't%d' % (i + 1); wk = worked9.WORKED.get((ID, i + 1))
-            if wk and not any('worked examples' in p.get('title', '') for p in NT[tid]):
-                NT[tid] = list(NT[tid]) + [worked_board(otext, wk)]; RV[tid] = list(RV[tid]) + [worked_rev(wk)]
-    except ImportError: pass
+    except ImportError: return
+    for i, (oid, otext) in enumerate(OUT):
+        tid = 't%d' % (i + 1); wk = worked9.WORKED.get((ID, i + 1))
+        if wk and not any('worked examples' in p.get('title', '') for p in NT[tid]):
+            NT[tid] = list(NT[tid]) + [worked_board(otext, wk)]; RV[tid] = list(RV[tid]) + [worked_rev(wk)]
+
+def assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EXAM, QZ, ROUNDS, hero='amani', groups=None):
+    add_worked(ID, OUT, NT, RV)
     topics = []
     for i, (oid, otext) in enumerate(OUT):
         tid = 't%d' % (i + 1)

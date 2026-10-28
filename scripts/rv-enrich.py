@@ -1,7 +1,7 @@
 """Makes every revision note in the new subjects complete and independent: adds the full explanation of every video beat of the topic (nothing abbreviated)
 and a diagram of the topic's key points, after the existing KICD-question block.  Idempotent (section flag 'full').  Run after build-*.py and apply-pics.py.
 Usage: python scripts/rv-enrich.py"""
-import json, os, glob, sys
+import json, os, glob, sys, re
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content', 'grade9')
 DIRS = ['creative-arts', 'integrated-science', 'agriculture-nutrition', 'social-studies', 'kiswahili', 'english', 'christian-religious-education', 'hindu-religious-education', 'islamic-religious-education', '../grade8/english', '../grade8/kiswahili', '../grade8/christian-religious-education', '../grade8/islamic-religious-education', '../grade8/hindu-religious-education', '../grade8/social-studies', '../grade8/pre-technical', '../grade8/agriculture-nutrition', '../grade8/integrated-science', '../grade8/creative-arts-sports']
 
@@ -27,13 +27,17 @@ def enrich(t):
             say = b.get('full', b['say'])
             h2 = head.rstrip('.:;, ')
             ps.append({'k': 'p', 'auto': 1, 'p': ('<b>%s</b> %s' if h2.endswith(('?', '!')) else '<b>%s.</b> %s') % (h2, say)})
-            # one labelled diagram per board beat: the beat heading is the centre, so every point says what it belongs to
+            # a diagram only where it adds structure (term: meaning, formulas, flows); otherwise plain headed notes with bullet points
             items = []
             for x in rest:
                 if x not in items and len(x) <= 46: items.append(x)
+            explained = [x for x in items if re.search(r'[:=→]', x)]
             if len(items) >= 2 and len(h2) >= 3:
                 ct = h2 if len(h2) <= 34 else h2[:34].rsplit(' ', 1)[0]
-                dias.append({'k': 'dia', 'auto': 1, 'cap': 'Key points: ' + h2.rstrip('?!'), 'd': {'type': 'hub', 'centre': ct, 'items': items[:8]}})
+                if len(explained) >= 3 and len(explained) >= 0.6 * len(items):
+                    dias.append({'k': 'dia', 'auto': 1, 'cap': 'Key points: ' + h2.rstrip('?!'), 'd': {'type': 'hub', 'centre': ct, 'items': items[:8]}})
+                else:
+                    ps.append({'k': 'ul', 'auto': 1, 'items': items[:8]})
     if not ps: return 0
     blocks = ps + dias
     sec['b'] = sec['b'] + blocks; sec['full'] = 1

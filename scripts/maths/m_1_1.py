@@ -3,6 +3,7 @@ import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from mathboard import *
 from revision import Q, P, UL, OL, TB, BOX, DIA
+from mathmod import add_worked, cards
 
 ID, TITLE = '1-1', 'Integers'
 KIQ = ['How do we carry out operations of integers in real life situations?', 'How do we apply integers in daily activities?']
@@ -203,12 +204,13 @@ def assessment():
 
 def module():
     NT, PR, (RV, EXAM), QZ = notes(), practice(), revision(), quiz()
+    add_worked(ID, OUT, NT, RV)
     topics = []
     for i, (oid, otext) in enumerate(OUT):
         tid = 't%d' % (i + 1)
         rv = {'type': 'revnotes', 'auto': True, 'v': 2, 'title': otext, 'outcome': '%s (KICD outcome %s)' % (otext, oid), 'sections': RV[tid], 'exam': [{'q': q, 'a': a} for q, a in EXAM[tid]]}
         topics.append({'id': tid, 'title': otext, 'outcome': oid, 'items': [
-            {'id': 'nt', 'type': 'lesson', 'title': 'Watch and learn', 'pages': NT[tid]}, {'id': 'pr', 'type': 'lesson', 'title': 'Try it', 'pages': [PR[tid]]},
+            {'id': 'nt', 'type': 'lesson', 'title': 'Watch and learn', 'pages': NT[tid]}, {'id': 'nc', 'type': 'lesson', 'title': 'Notes cards', 'pages': cards(NT[tid], GLOSS, 'amani')}, {'id': 'pr', 'type': 'lesson', 'title': 'Try it', 'pages': [PR[tid]]},
             {'id': 'rv', 'type': 'lesson', 'title': 'Revision notes', 'pages': [rv]},
             {'id': tid + 'q', 'type': 'quiz', 'title': 'Quick questions', 'intro': 'Let us check what you learned in this topic. Try the %d questions that follow.' % len(QZ[tid]), 'questions': QZ[tid]}]})
     return {'id': 'g9-math-' + ID, 'title': TITLE, 'hero': 'amani', 'draft': True, 'kiq': KIQ, 'outcomes': [{'id': a, 'text': b, 'topic': b} for a, b in OUT], 'glossary': [{'term': a, 'def': b} for a, b in GLOSS], 'topics': topics,

@@ -1,0 +1,37 @@
+"""CRE Grade 8: 6.3 Sacredness of Life"""
+import sys, os
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+from swmod import *
+
+ID, TITLE = "6-3", "Sacredness of Life"
+KIQ = ["Why is life sacred?"]
+OUT = [("a", "Explain the meaning of sacredness of life and how the right to life is violated today"), ("b", "Evaluate causes of suicide and abortion and their consequences"), ("c", "Desire to uphold the sacredness of life in day-to-day life")]
+GLOSS = [("Sacred", "Holy and to be respected because it belongs to God."), ("Right to life", "The right of every person to live and not be killed."), ("Suicide", "Deliberately taking one's own life."), ("Abortion", "Deliberately ending a pregnancy so that the baby does not live."), ("Murder", "Deliberate killing of another person."),
+         ("Euthanasia", "Ending the life of a very sick person to end suffering.")]
+T = [
+ dict(name="The Meaning of Sacredness of Life and Violations Today",
+  beats=[("Life is sacred because it is a gift from God, who created humankind in His own image (Genesis 1:27). God breathed life into man (Genesis 2:7). God knows every person before they are born (Jeremiah 1:5), and children are a gift from the Lord (Psalm 127:3). We are fearfully and wonderfully made (Psalm 139:13-15).", "Why life is sacred"	, ["made in God's image", "God gives the breath of life", "Jeremiah 1:5; Psalm 127:3", "Psalm 139:13-15"]),
+         ("God forbids killing: You shall not murder (Exodus 20:13). Whoever sheds human blood, by humans shall their blood be shed (Genesis 9:6). The blood of Abel cried out from the ground (Genesis 4:10-11). The right to life is violated today by murder, abortion, suicide, war and terrorism, extrajudicial killings, female genital mutilation, child neglect, domestic violence, gang violence and euthanasia.", "Violations today"	, ["murder and war", "abortion and suicide", "extrajudicial killings", "FGM, neglect, violence"])],
+  prac=[("sort", "Does it protect or violate life?", [("p", "Protects life"), ("v", "Violates life")], [("Murder", "v"), ("Giving first aid", "p"), ("Abortion", "v"), ("Caring for the sick", "p"), ("Gang violence", "v")]), ("act", "Read and note", "Read Genesis 4:10-11, 9:6 and Exodus 20:13 and make notes on the sanctity of life.", ["Read.", "List ideas.", "Discuss.", "Present."])],
+  rev=("ul", "Why is life sacred and how is the right to life violated today?", ["Life is a <b>gift from God</b>, made in His image (Genesis 1:27; Psalm 139:13-15).", "God commands: <b>You shall not murder</b> (Exodus 20:13).", "Violated by <b>murder, abortion, suicide, war, FGM, violence</b> and neglect.", "We must <b>protect and respect</b> life."], True),
+  ex=("Give two Bible verses that show life is sacred. (2 marks)", "Genesis 1:27 and Psalm 139:13-15."),
+  quiz=[("m", "Exodus 20:13 says:", "You shall not murder", ["Honour your parents", "Do not steal", "Keep the Sabbath"]), ("m", "Life is sacred because it:", "comes from God", ["is cheap", "belongs to anyone", "is short"]), ("t", "Abortion violates the right to life.", True)]),
+ dict(name="Causes and Consequences of Suicide and Abortion",
+  beats=[("Causes of suicide include depression, hopelessness, bullying, abuse, failure in exams, loss of a loved one, drug abuse, loneliness, financial problems and pressure. Causes of abortion include unplanned pregnancy, rape, peer pressure, fear of rejection, poverty, lack of parental guidance and irresponsible sexual behaviour.", "Causes", ["suicide: depression, bullying, loss", "exam failure, drugs, loneliness", "abortion: unwanted pregnancy, rape", "fear, poverty, pressure"]),
+         ("Consequences of suicide: loss of life, grief and trauma to families, shame, and it is both a sin and a crime. Consequences of abortion: health risks and even death of the mother, infertility, guilt and trauma, legal punishment and the loss of an unborn child's life. Help is available: talk to a trusted adult, counsellor or pastor, and pray.", "Consequences", ["suicide: loss of life, grief to family", "sin and a crime", "abortion: health risks, guilt, legal penalty", "seek help and pray"])],
+  prac=[("sort", "Is it a cause or a consequence?", [("c", "Cause"), ("e", "Consequence")], [("Depression", "c"), ("Grief to the family", "e"), ("Unplanned pregnancy", "c"), ("Infertility or death of mother", "e"), ("Bullying", "c")]), ("act", "Discuss", "Discuss the negative effects of suicide and abortion and how to get help.", ["List causes.", "List effects.", "List sources of help.", "Report."])],
+  rev=("tb", "What are the causes and consequences of suicide and abortion?", ["Issue", "Causes", "Consequences"], [["Suicide", "Depression, bullying, abuse, loss, drugs, hopelessness", "Loss of life, grief, trauma; a sin and a crime"], ["Abortion", "Unplanned pregnancy, rape, peer pressure, poverty", "Health risks, guilt, infertility, legal penalty, loss of life"]], False),
+  ex=("State two causes of suicide. (2 marks)", "Depression and bullying."),
+  quiz=[("m", "A cause of suicide is:", "hopelessness", ["joy", "friendship", "prayer"]), ("m", "When feeling hopeless, one should:", "talk to a trusted person", ["hide", "take drugs", "run away"]), ("t", "Suicide brings grief to families.", True)]),
+ dict(name="Upholding the Sacredness of Life",
+  beats=[("We uphold the sacredness of life by respecting every person, avoiding violence and revenge, settling disputes peacefully, helping the sick, the hungry and the hurting, reporting abuse and threats, avoiding drugs and risky behaviour, and counselling those who feel hopeless. We protect the unborn, the old and the weak.", "Protecting life"	, ["respect every person", "avoid violence", "help the sick and hurting", "protect the unborn, old and weak"]),
+         ("Christians value life because God values it. The Lord is my light and my salvation; whom shall I fear? We should pray for peace, join peace clubs and Christian Unions, speak up against killing and encourage others to get help. Each person is precious. Life is a gift to be thankful for.", "Valuing life"	, ["God values life", "pray and work for peace", "speak up against killing", "each person is precious"])],
+  prac=[("sort", "Does it uphold life?", [("y", "Upholds life"), ("n", "Does not")], [("Settling disputes peacefully", "y"), ("Taking revenge", "n"), ("Counselling a hopeless friend", "y"), ("Bullying", "n"), ("Caring for the sick", "y")]), ("act", "Poster", "Make a poster that promotes the sacredness of life.", ["Choose a message.", "Draw.", "Add a verse.", "Display."])],
+  rev=("ul", "Why is life sacred and how do we uphold it?", ["Life is a <b>gift from God</b> to be thankful for.", "<b>Respect</b> every person; avoid <b>violence</b> and revenge.", "<b>Help</b> the sick and hurting; get <b>counselling</b> when hopeless.", "<b>Pray</b> and work for peace."], True),
+  ex=("State two ways of upholding the sacredness of life. (2 marks)", "Avoid violence and help the sick."),
+  quiz=[("m", "We uphold life by:", "respecting all people", ["bullying", "hatred", "revenge"]), ("m", "Each person is:", "precious to God", ["worthless", "equal to a thing", "forgotten"]), ("t", "Christians should work for peace.", True)])
+]
+GAME = [("Holy and to be respected because it belongs to God", "sacred"), ("Deliberately taking one's own life", "suicide"), ("Deliberate killing of another person", "murder"), ("The right of every person to live", "right to life")]
+
+def module():
+    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')

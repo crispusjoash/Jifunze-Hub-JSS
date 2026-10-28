@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import irex
 
 ID, TITLE = "6-2", "Iddah"
 KIQ = ["What is iddah and why is it observed?", "What are the rules of iddah for a divorcee and a widow?"]
@@ -37,4 +38,5 @@ T = [
 GAME = [("The waiting period after divorce or death", "iddah"), ("Divorce", "talaq"), ("Worship", "ibadah"), ("Family descent", "lineage")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='baraka')
+    O2, T2 = irex.ext(ID, OUT, T)
+    return build(ID, TITLE, KIQ, O2, GLOSS, T2, GAME, hero='baraka')

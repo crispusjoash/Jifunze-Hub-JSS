@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import irex
 
 ID, TITLE = "5-3", "Prohibitions in Islam: Zina"
 KIQ = ["Why does Islam forbid zina?", "How can youths avoid zina?"]
@@ -37,4 +38,5 @@ T = [
 GAME = [("Sex outside marriage", "zina"), ("Marriage in Islam", "nikah"), ("Keeping pure from unlawful sex", "chastity"), ("Forbidden", "haram")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='baraka')
+    O2, T2 = irex.ext(ID, OUT, T)
+    return build(ID, TITLE, KIQ, O2, GLOSS, T2, GAME, hero='baraka')

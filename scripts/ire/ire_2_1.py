@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import irex
 
 ID, TITLE = "2-1", "Ulum al-Hadith"
 KIQ = ["Why do Muslims study the books of Hadith?", "How are Hadith classified?"]
@@ -38,4 +39,5 @@ T = [
 GAME = [("A saying or action of the Prophet", "hadith"), ("The chain of narrators", "isnad"), ("Authentic Hadith", "sahih"), ("The companions of the Prophet", "sahabah")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='baraka')
+    O2, T2 = irex.ext(ID, OUT, T)
+    return build(ID, TITLE, KIQ, O2, GLOSS, T2, GAME, hero='baraka')

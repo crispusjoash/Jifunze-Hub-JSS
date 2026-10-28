@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import irex
 
 ID, TITLE = "3-1", "Belief in the Last Day"
 KIQ = ["Why do Muslims believe in the Last Day?", "How does belief in the Last Day affect a Muslim's life?"]
@@ -38,4 +39,5 @@ T = [
 GAME = [("The Hereafter", "akhirah"), ("Paradise", "jannah"), ("The scale of deeds", "mizan"), ("The Day of Resurrection", "qiyamah")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='baraka')
+    O2, T2 = irex.ext(ID, OUT, T)
+    return build(ID, TITLE, KIQ, O2, GLOSS, T2, GAME, hero='baraka')

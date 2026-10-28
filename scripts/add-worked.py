@@ -1,0 +1,99 @@
+"""Adds worked-example pages to modules of the non-maths subjects, after they are built (any builder): a board for the video (Watch and learn),
+the matching Notes cards, and a 'Worked examples' section at the end of the revision notes.  Data: scripts/workedx/*.py, each defining
+WORKED[(directory under content, module number like '3-2', topic number)] = [(question, [(line, why) ...], answer), ...].
+Idempotent: earlier worked pages of the topic are replaced.  Run after build-*.py and before rv-enrich.py.   Usage: python scripts/add-worked.py"""
+import json, os, sys, glob, importlib
+HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(HERE, 'workedx'))
+from workedboard import worked_board, worked_rev as _wr0, _say, _sup, B, W, BX, head, board, PK, Y, GR, COLS
+from mathmod import cards
+_wr = _wr0
+def worked_rev(ex):
+    """the revision-note section; steps without an explanation get no empty brackets"""
+    return json.loads(json.dumps(_wr(ex), ensure_ascii=False).replace(' &nbsp;<i>()</i>', ''))
+R = os.path.join(HERE, '..', 'content')
+import re
+def sw_fix(o):
+    """Kiswahili modules: the fixed words of the worked-example pages in Swahili"""
+    if isinstance(o, dict): return {k: sw_fix(v) for k, v in o.items()}
+    if isinstance(o, list): return [sw_fix(v) for v in o]
+    if isinstance(o, str):
+        o = re.sub(r'^Worked example (\d+) of (\d+)$', r'Mfano wa \1 kati ya \2', o)
+        o = re.sub(r'^Worked example (\d+)\.', r'Mfano wa \1.', o)
+        o = re.sub(r'^Step (\d+)\.', r'Hatua ya \1.', o)
+        o = o.replace('So the answer is:', 'Basi jibu ni:').replace(': worked examples', ': mifano iliyotatuliwa')
+        o = re.sub(r'^Answer: ', 'Jibu: ', o); o = re.sub(r'^<b>Example (\d+)\.</b>', r'<b>Mfano wa \1.</b>', o)
+        o = o.replace('<b>Answer:</b>', '<b>Jibu:</b>')
+        return 'Mifano iliyotatuliwa' if o == 'Worked examples' else o
+    return o
+TTLS = (': worked examples', ': mifano iliyotatuliwa')
+WORKED = {}
+for f in sorted(glob.glob(os.path.join(HERE, 'workedx', 'x*.py'))):
+    w = importlib.import_module(os.path.basename(f)[:-3]).WORKED
+    for k in w:
+        if k in WORKED: print('!! duplicate key', k, 'in', os.path.basename(f))
+    WORKED.update(w)
+by = {}
+for (d, mod, t), ex in WORKED.items(): by.setdefault((d, mod), {})[t] = ex
+done = 0
+for (d, mod), topics in by.items():
+    fs = glob.glob(os.path.join(R, d, mod + '-*.json'))
+    if not fs: print('!! no module', d, mod); continue
+    f = fs[0]; m = json.load(open(f, encoding='utf-8')); gl = [(g['term'], g['def']) for g in m.get('glossary', [])]
+    for ti, ex in topics.items():
+        t = m['topics'][ti - 1]; name = t['title']; items = {i['id']: i for i in t['items']}
+        sw = 'kiswahili' in d; fix = sw_fix if sw else (lambda x: x); ttls = [name + x for x in TTLS]
+        bd = fix(worked_board(name, ex))
+        nt = items['nt']; nt['pages'] = [p for p in nt['pages'] if p.get('title') not in ttls] + [bd]
+        if 'nc' in items: items['nc']['pages'] = [p for p in items['nc']['pages'] if p.get('title') not in ttls] + fix(cards([bd], gl, m.get('hero', 'amani')))
+        if 'rv' in items:
+            pg = next((p for p in items['rv']['pages'] if p.get('type') == 'revnotes'), None)
+            if pg: pg['sections'] = [s for s in pg['sections'] if s.get('h') not in ('Worked examples', 'Mifano iliyotatuliwa')] + [fix(worked_rev(ex))]
+        done += 1
+    json.dump(m, open(f, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+print(done, 'topics now have worked examples')
+
+# ---------------------------------------------------------------------------------------------------------------------------------
+# Every other topic of the non-maths subjects gets model answers built from its own revision notes: the exam-style question with its model answer, and
+# the question headings of the revision notes with their points as the steps.  (Marked 'auto' so they are rebuilt, never doubled.)
+CLEAN = lambda t: re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', t).replace('&nbsp;', ' ')).strip()
+def trim(t, n): return t if len(t) <= n else t[:n - 1].rsplit(' ', 1)[0].rstrip(',;:') + '...'
+def sentences(a): return [x.strip() for x in re.split(r'(?<=[.;!?])\s+', a) if x.strip()]
+def auto_examples(rv, sw):
+    ex = []; keyw = 'Wazo kuu: ' if sw else 'Key idea: '
+    for e in rv.get('exam', [])[:1]:
+        ss = sentences(CLEAN(e['a'])) or [CLEAN(e['a'])]
+        ex.append((CLEAN(e['q']), [(trim(x, 150), '') for x in ss[:5]], trim(CLEAN(e['a']), 230)))
+    seen = {ex[0][0]} if ex else set()
+    for s in rv.get('sections', []):
+        if s.get('t') != 'q' or s.get('h') in ('Worked examples', 'Mifano iliyotatuliwa') or len(ex) >= 3: continue
+        h = CLEAN(s.get('h', '')); steps = []
+        for b in s.get('b', []):
+            if b.get('k') in ('ul', 'ol') and len(b['items']) >= 2: steps = [trim(CLEAN(i), 150) for i in b['items'][:5]]; break
+            if b.get('k') == 'table' and len(b['rows']) >= 2: steps = [trim(CLEAN(r[0]) + ': ' + ', '.join(CLEAN(c) for c in r[1:]), 150) for r in b['rows'][:5]]; break
+        if h and h not in seen and len(steps) >= 2:
+            seen.add(h); ex.append((h, [(x, '') for x in steps], ('Muhtasari: ' if sw else 'Summary: ') + trim('; '.join(trim(x, 60) for x in steps), 200)))
+    return ex
+made = 0; skipped = 0
+for g in ('grade8', 'grade9'):
+    for d in sorted(os.listdir(os.path.join(R, g))):
+        if d in ('mathematics', '_prekit') or not os.path.isdir(os.path.join(R, g, d)): continue
+        sw = d == 'kiswahili'; fix = sw_fix if sw else (lambda x: x)
+        for f in sorted(glob.glob(os.path.join(R, g, d, '*-*.json'))):
+            m = json.load(open(f, encoding='utf-8'))
+            if 'topics' not in m: continue
+            gl = [(x['term'], x['def']) for x in m.get('glossary', [])]; ch = False
+            for t in m['topics']:
+                items = {i['id']: i for i in t['items']}
+                if 'nt' not in items or 'rv' not in items: continue
+                nt = items['nt']; has = [p for p in nt['pages'] if p.get('title', '').endswith(TTLS)]
+                if any(not p.get('auto') for p in has): continue
+                rv = next((p for p in items['rv']['pages'] if p.get('type') == 'revnotes'), None)
+                ex = auto_examples(rv, sw) if rv else []
+                if not ex: skipped += 1; continue
+                name = t['title']; bd = fix(worked_board(name, ex)); bd['auto'] = 1
+                nt['pages'] = [p for p in nt['pages'] if not p.get('title', '').endswith(TTLS)] + [bd]
+                if 'nc' in items: items['nc']['pages'] = [p for p in items['nc']['pages'] if not p.get('title', '').endswith(TTLS)] + fix(cards([bd], gl, m.get('hero', 'amani')))
+                rv['sections'] = [s for s in rv['sections'] if s.get('h') not in ('Worked examples', 'Mifano iliyotatuliwa')] + [fix(worked_rev(ex))]
+                made += 1; ch = True
+            if ch: json.dump(m, open(f, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+print(made, 'more topics now have model answers built from their revision notes;', skipped, 'topics had nothing to build from')

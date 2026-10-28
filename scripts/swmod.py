@@ -43,7 +43,7 @@ def build(ID, TITLE, KIQ, OUT, GLOSS, T, game, hero='amani'):
         _extra_boards = t.get('boards') or []
         RV[k] = [_rev(t['rev'])]
         if t.get('worked'):
-            from mathspec import worked_board, worked_rev
+            from workedboard import worked_board, worked_rev
             NT[k] = NT[k] + [worked_board(t['name'], t['worked'])]; RV[k] = RV[k] + [worked_rev(t['worked'])]
         EX[k] = [t['ex']]
         if _extra_boards:

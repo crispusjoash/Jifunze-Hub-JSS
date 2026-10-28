@@ -3,7 +3,7 @@ and a diagram of the topic's key points, after the existing KICD-question block.
 Usage: python scripts/rv-enrich.py"""
 import json, os, glob, sys
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content', 'grade9')
-DIRS = ['creative-arts', 'integrated-science', 'agriculture-nutrition', 'social-studies', 'kiswahili', 'english', 'christian-religious-education', 'hindu-religious-education', 'islamic-religious-education', '../grade8/english', '../grade8/kiswahili', '../grade8/christian-religious-education', '../grade8/islamic-religious-education', '../grade8/hindu-religious-education', '../grade8/social-studies', '../grade8/pre-technical', '../grade8/agriculture-nutrition', '../grade8/integrated-science']
+DIRS = ['creative-arts', 'integrated-science', 'agriculture-nutrition', 'social-studies', 'kiswahili', 'english', 'christian-religious-education', 'hindu-religious-education', 'islamic-religious-education', '../grade8/english', '../grade8/kiswahili', '../grade8/christian-religious-education', '../grade8/islamic-religious-education', '../grade8/hindu-religious-education', '../grade8/social-studies', '../grade8/pre-technical', '../grade8/agriculture-nutrition', '../grade8/integrated-science', '../grade8/creative-arts-sports']
 
 def texts(beat):
     return [o['t'] for o in beat['ops'] if o.get('o') == 'w' and o.get('t')]

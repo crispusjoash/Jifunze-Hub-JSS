@@ -6,13 +6,13 @@ const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&l
 const put = (p, n) => (p.append(n), n);
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const store = { get(k, d) { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch (_) { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (_) {} } };
-const SUBJECTS = [{ id: 'pts', title: 'Pre-Technical Studies', base: '../content/grade9/pre-technical/', avatar: 'zuri', badge: 'P' }, { id: 'math', title: 'Mathematics', base: '../content/grade9/mathematics/', avatar: 'amani', badge: 'M' }, { id: 'arts', title: 'Creative Arts and Sports', base: '../content/grade9/creative-arts/', avatar: 'baraka', badge: 'C' }, { id: 'sci', title: 'Integrated Science', base: '../content/grade9/integrated-science/', avatar: 'zuri', badge: 'I' }, { id: 'agri', title: 'Agriculture and Nutrition', base: '../content/grade9/agriculture-nutrition/', avatar: 'amani', badge: 'A' }, { id: 'ss', title: 'Social Studies', base: '../content/grade9/social-studies/', avatar: 'baraka', badge: 'S' }, { id: 'sw', title: 'Kiswahili', base: '../content/grade9/kiswahili/', avatar: 'zuri', badge: 'K' }, { id: 'en', title: 'English', base: '../content/grade9/english/', avatar: 'amani', badge: 'E' }, { id: 'cre', group: 're', title: 'Christian Religious Education (CRE)', base: '../content/grade9/christian-religious-education/', avatar: 'zuri', badge: 'R' }, { id: 'hre', group: 're', title: 'Hindu Religious Education (HRE)', base: '../content/grade9/hindu-religious-education/', avatar: 'amani', badge: 'H' }, { id: 'ire', group: 're', title: 'Islamic Religious Education (IRE)', base: '../content/grade9/islamic-religious-education/', avatar: 'baraka', badge: 'Q' }];
+const SUBJECTS = [{ id: 'pts', title: 'Pre-Technical Studies', base: '../content/grade9/pre-technical/', avatar: 'zuri', badge: 'P' }, { id: 'math', title: 'Mathematics', base: '../content/grade9/mathematics/', avatar: 'amani', badge: 'M' }, { id: 'arts', title: 'Creative Arts and Sports', base: '../content/grade9/creative-arts/', avatar: 'baraka', badge: 'C' }, { id: 'sci', title: 'Integrated Science', base: '../content/grade9/integrated-science/', avatar: 'zuri', badge: 'I' }, { id: 'agri', title: 'Agriculture and Nutrition', base: '../content/grade9/agriculture-nutrition/', avatar: 'amani', badge: 'A' }, { id: 'ss', title: 'Social Studies', base: '../content/grade9/social-studies/', avatar: 'baraka', badge: 'S' }, { id: 'sw', title: 'Kiswahili', base: '../content/grade9/kiswahili/', avatar: 'zuri', badge: 'K' }, { id: 'en', title: 'English', base: '../content/grade9/english/', avatar: 'amani', badge: 'E' }, { id: 'cre', group: 're', title: 'Christian Religious Education (CRE)', base: '../content/grade9/christian-religious-education/', avatar: 'zuri', badge: 'R' }, { id: 'hre', group: 're', title: 'Hindu Religious Education (HRE)', base: '../content/grade9/hindu-religious-education/', avatar: 'amani', badge: 'H' }, { id: 'ire', group: 're', title: 'Islamic Religious Education (IRE)', base: '../content/grade9/islamic-religious-education/', avatar: 'baraka', badge: 'Q' }, { id: 'math8', grade: 8, title: 'Mathematics', base: '../content/grade8/mathematics/', avatar: 'amani', badge: 'M' }, { id: 'en8', grade: 8, title: 'English', base: '../content/grade8/english/', avatar: 'zuri', badge: 'E' }, { id: 'sw8', grade: 8, title: 'Kiswahili', base: '../content/grade8/kiswahili/', avatar: 'zuri', badge: 'K' }];
 let BASE = SUBJECTS[0].base;
 const frame = $('#frame'), view = $('#view');
 const fit = () => { frame.style.transform = `translate(-50%,-50%) scale(${Math.min(innerWidth / 1014, innerHeight / 653)})`; };
 addEventListener('resize', fit); fit();
 
-const ctx = { map: null, strand: null, mod: null, subject: SUBJECTS[0] };
+const ctx = { map: null, strand: null, mod: null, subject: SUBJECTS[0], grade: 9 };
 const ui = { onNext: null, onBack: null };
 const progress = { get: () => store.get('progress', {}), mark(k, v) { const p = this.get(); p[k] = Object.assign(p[k] || {}, v); store.set('progress', p); } };
 function setUI({ strip = '', back = false, next = false, banner = '', fill = 0 }) {
@@ -56,16 +56,20 @@ async function loadMap() { if (!ctx.map) ctx.map = await (await fetch(BASE + 'cu
 async function courseMenu() {
   const map = await loadMap(); ctx.mod = null; ctx.strand = null; const prog = progress.get();
   const av = ['zuri', 'baraka', 'amani', 'owl', 'zuri'];
-  hubMenu({ strip: 'Course Menu', hubTitle: ctx.subject.title, hubSub: 'Grade 9',
+  hubMenu({ strip: 'Course Menu', hubTitle: ctx.subject.title, hubSub: 'Grade ' + (ctx.subject.grade || 9),
     nodes: map.strands.map((s, i) => { const ready = s.subStrands.some((x) => x.file); const total = s.subStrands.reduce((a, x) => a + x.lessons, 0);
       return { label: `Strand ${s.id}: ${s.title}`, badge: s.id, avatar: av[i % 5], tag: ready ? `${total} lessons` : `${total} lessons - coming soon`, locked: !ready, onclick: () => ready ? strandMenu(s) : toast('This strand is still being written.') }; }), foot: { text: 'Change subject', onclick: subjectMenu } });
 }
-function setSubject(sj) { ctx.subject = sj; BASE = sj.base; ctx.map = null; ctx.mod = null; ctx.strand = null; }
+function setSubject(sj) { ctx.subject = sj; ctx.grade = sj.grade || 9; BASE = sj.base; ctx.map = null; ctx.mod = null; ctx.strand = null; }
+function gradeMenu() {
+  ctx.mod = null; ctx.strand = null;
+  hubMenu({ strip: 'Grades', hubTitle: 'Jifunze Hub', hubSub: 'Choose your grade', nodes: [9, 8].map((g, i) => ({ label: 'Grade ' + g, badge: String(g), avatar: i ? 'baraka' : 'zuri', tag: g === 9 ? 'All subjects' : 'Mathematics, English, Kiswahili (more coming)', onclick: () => { ctx.grade = g; subjectMenu(); } })) });
+}
 function subjectMenu() {
-  ctx.mod = null; ctx.strand = null; const top = SUBJECTS.filter((sj) => !sj.group);
-  const nodes = top.map((sj) => ({ label: sj.title, badge: sj.badge, avatar: sj.avatar, tag: 'Grade 9', onclick: () => { setSubject(sj); courseMenu(); } }));
-  nodes.push({ label: 'Religious Education', badge: 'R', avatar: 'zuri', tag: 'Grade 9: Christian, Islamic, Hindu', onclick: reMenu });
-  hubMenu({ strip: 'Subjects', hubTitle: 'Grade 9', hubSub: 'Choose a subject', nodes });
+  ctx.mod = null; ctx.strand = null; const g = ctx.grade || 9; const top = SUBJECTS.filter((sj) => !sj.group && (sj.grade || 9) === g);
+  const nodes = top.map((sj) => ({ label: sj.title, badge: sj.badge, avatar: sj.avatar, tag: 'Grade ' + g, onclick: () => { setSubject(sj); courseMenu(); } }));
+  if (g === 9) nodes.push({ label: 'Religious Education', badge: 'R', avatar: 'zuri', tag: 'Grade 9: Christian, Islamic, Hindu', onclick: reMenu });
+  hubMenu({ strip: 'Subjects', hubTitle: 'Grade ' + g, hubSub: 'Choose a subject', nodes, foot: { text: 'Change grade', onclick: gradeMenu } });
 }
 function reMenu() {
   ctx.mod = null; ctx.strand = null;
@@ -265,5 +269,5 @@ function playAssessment(mod, item, strip, done) {
   intro();
 }
 
-subjectMenu();
-window.ictl = { ctx, courseMenu, strandMenu, moduleMap, runItem, progress, subjectMenu, setSubject, SUBJECTS };
+gradeMenu();
+window.ictl = { ctx, gradeMenu, courseMenu, strandMenu, moduleMap, runItem, progress, subjectMenu, setSubject, SUBJECTS };

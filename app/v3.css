@@ -726,3 +726,6 @@ svg.ic { width:1em; height:1em; fill:currentColor; vertical-align:-0.14em; displ
 #banner .dock .bd-ctrl .vb-track i { display:block; height:100%; border-radius:5px; position:relative; }
 #banner .dock .bd-ctrl .vb-track i::after { content:""; position:absolute; right:-7px; top:50%; width:14px; height:14px; margin-top:-7px; border-radius:50%; background:#fff; border:3px solid var(--purple); box-sizing:border-box; }
 #banner .dock .bd-ctrl .vb-b5, #banner .dock .bd-ctrl .vb-f5 { font-size:10px !important; letter-spacing:-.5px; }
+
+.rv-fig.big .rv-fi { width:min(48%, 460px); gap:6px; } .rv-fig.big .rv-fi img { max-width:100%; max-height:none; width:100%; height:auto; border:1px solid #e3e8ef; border-radius:6px; } .rv-fig.big .rv-fi b { font-size:calc(16px * var(--fs)); } .rv-fig.big .rv-fi span { font-size:calc(14.5px * var(--fs)); line-height:1.4; text-align:left; } .rv-fig.big .rv-figrow { gap:16px 18px; align-items:flex-start; }
+@media (max-width: 700px) { .rv-fig.big .rv-fi { width:100%; } }

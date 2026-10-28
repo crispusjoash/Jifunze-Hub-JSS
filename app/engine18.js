@@ -12,7 +12,7 @@
       case 'ol': return `<ol>${b.items.map((i) => `<li>${i}</li>`).join('')}</ol>`;
       case 'table': return `<table><thead><tr>${b.cols.map((c) => `<th>${c}</th>`).join('')}</tr></thead><tbody>${b.rows.map((r) => `<tr>${r.map((c) => `<td>${c}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
       case 'box': return `<div class="rv-box"><b>${b.h || 'Remember'}</b> ${b.p}</div>`;
-      case 'fig': return `<figure class="rv-fig"><div class="rv-figrow">${b.imgs.map((q) => `<div class="rv-fi">${q.img ? `<img src="${img(q.img)}" alt="${q.cap || ''}">` : ''}<b>${q.cap || ''}</b>${q.d ? `<span>${q.d}</span>` : ''}</div>`).join('')}</div>${b.cap ? `<figcaption>${b.cap}</figcaption>` : ''}</figure>`;
+      case 'fig': return `<figure class="rv-fig${b.big ? ' big' : ''}"><div class="rv-figrow">${b.imgs.map((q) => `<div class="rv-fi">${q.img ? `<img src="${img(q.img)}" alt="${q.cap || ''}">` : ''}<b>${q.cap || ''}</b>${q.d ? `<span>${q.d}</span>` : ''}</div>`).join('')}</div>${b.cap ? `<figcaption>${b.cap}</figcaption>` : ''}</figure>`;
       case 'lab': return `<figure class="rv-fig rv-lab"><div class="rv-labpic"><div class="rv-labbox" style="width:${b.w || 300}px"><img src="${img(b.img)}" alt="${b.cap || ''}">${b.labels.map((l, i) => `<span class="rv-n" style="left:${l.x * 100}%;top:${l.y * 100}%">${i + 1}</span>`).join('')}</div></div><ol class="rv-leg">${b.labels.map((l) => `<li><b>${l.t}</b>${l.d ? ': ' + l.d : ''}</li>`).join('')}</ol>${b.cap ? `<figcaption>${b.cap}</figcaption>` : ''}</figure>`;
       case 'dia': return `<figure class="rv-fig rv-dia">${window.revDia ? window.revDia(b.d) : ''}${b.cap ? `<figcaption>${b.cap}</figcaption>` : ''}</figure>`;
       default: return '';

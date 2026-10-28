@@ -56,7 +56,7 @@ def build(ID, TITLE, KIQ, OUT, GLOSS, T, game, hero='amani'):
                 imgs = []
                 for n_, short, say in frames(bd, 'g8x_%s_%s_t%d_%d' % (ID.replace('-', '_'), TITLE[:4].lower().replace(' ', ''), i + 1, bi), cut):
                     m_ = _r.search(r'Step (\d+)', say); imgs.append((n_, ('Step %s' % m_.group(1)) if m_ else 'Result', say))
-                RV[k] = RV[k] + [Q('How it is drawn, step by step: ' + bd['title'], FIG(bd['title'], *imgs))]
+                RV[k] = RV[k] + [Q('How it is drawn, step by step: ' + bd['title'], *[dict(FIG('Steps %d–%d' % (j + 1, min(j + 2, len(imgs))), *imgs[j:j + 2]), big=True) for j in range(0, len(imgs), 2)])]
         o = OUT[min(i, len(OUT) - 1)][1]
         QZ[k] = [mcq(o, q[1], q[2], q[3]) if q[0] == 'm' else tf(o, q[1], q[2]) for q in t['quiz']]
     return assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, game, hero=hero)

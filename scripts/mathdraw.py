@@ -154,36 +154,39 @@ def render(bd, path_prefix):
 
 
 # ================================================================ pictures of every step for the revision notes
-def frames(bd, prefix, outdir, maxw=560):
-    """Renders the board beat by beat on a light background (ink accumulates, as on the board), crops all frames to the same box, saves PNGs
-    outdir/<prefix>_<n>.png and returns [(name, short caption, longer caption)]"""
+def frames(bd, prefix, outdir, maxw=1000):
+    """Renders the board beat by beat on a light background (ink accumulates, as on the board), crops all frames to the same tight box round the drawing,
+    saves large PNGs outdir/<prefix>_<n>.png and returns [(name, short caption, longer caption)]"""
     from PIL import Image, ImageDraw, ImageFont
-    f = lambda sz: ImageFont.truetype('C:/Windows/Fonts/arial.ttf', int(sz))
-    cols = {'yellow': (200, 140, 0), 'blue': (30, 90, 200), 'orange': (225, 110, 10), 'pink': (200, 40, 120), 'green': (20, 140, 60), 'red': (200, 30, 30), 'purple': (120, 60, 190), 'white': (40, 40, 40), 'grey': (140, 140, 140)}
+    f = lambda sz: ImageFont.truetype('C:/Windows/Fonts/arialbd.ttf', int(sz))
+    cols = {'yellow': (170, 110, 0), 'blue': (20, 70, 190), 'orange': (215, 95, 0), 'pink': (190, 20, 110), 'green': (10, 125, 45), 'red': (200, 20, 20), 'purple': (110, 40, 180), 'white': (25, 25, 25), 'grey': (110, 110, 110)}
     ops_all = []; per = []
     for b in bd['beats']:
         if b.get('clear'): ops_all = []
         ops_all = ops_all + [o for o in b['ops'] if not (_bounds(o) and max(p[1] for p in _bounds(o)) < 104 and o['o'] in ('w', 'ln'))]
         per.append(list(ops_all))
-    pts = [p for o in per[-1] for p in _bounds(o)]; pad = 24
+    geo = [p for o in per[-1] if o['o'] != 'w' for p in _bounds(o)] or [p for o in per[-1] for p in _bounds(o)]
+    gx0, gx1, gy0, gy1 = min(p[0] for p in geo), max(p[0] for p in geo), min(p[1] for p in geo), max(p[1] for p in geo)
+    near = lambda o: all(gx0 - 130 <= q[0] <= gx1 + 130 and gy0 - 90 <= q[1] <= gy1 + 90 for q in _bounds(o))
+    pts = [p for o in per[-1] if (o['o'] != 'w' or near(o)) for p in _bounds(o)]; pad = 28
     box = (max(0, min(p[0] for p in pts) - pad), max(0, min(p[1] for p in pts) - pad), min(1280, max(p[0] for p in pts) + pad), min(640, max(p[1] for p in pts) + pad)); out = []
     for i, ops in enumerate(per):
         im = Image.new('RGB', (1280, 640), (255, 255, 255)); dr = ImageDraw.Draw(im)
         for o in ops:
-            c = cols.get(o.get('c'), (40, 40, 40)); k = o['o']; w = max(2, int(o.get('width') or 3))
+            c = cols.get(o.get('c'), (25, 25, 25)); k = o['o']; w = max(5, int(round((o.get('width') or 3) * 1.9)))
             if k in ('ln', 'ar'): dr.line([tuple(o['a']), tuple(o['b'])], fill=c, width=w)
             elif k == 'ci': dr.ellipse([o['x'] - o['r'], o['y'] - o['r'], o['x'] + o['r'], o['y'] + o['r']], outline=c, width=w)
             elif k == 'arc':
                 rx = o.get('rx') or o.get('r'); ry = o.get('ry') or o.get('r'); dr.line([(o['x'] + rx * math.cos(o['a0'] + (o['a1'] - o['a0']) * t / 30), o['y'] + ry * math.sin(o['a0'] + (o['a1'] - o['a0']) * t / 30)) for t in range(31)], fill=c, width=w)
             elif k == 'ov': dr.ellipse([o['x'] - o['rx'], o['y'] - o['ry'], o['x'] + o['rx'], o['y'] + o['ry']], outline=c, width=w)
-            elif k == 'dt': dr.ellipse([o['x'] - o['r'], o['y'] - o['r'], o['x'] + o['r'], o['y'] + o['r']], fill=c)
+            elif k == 'dt': dr.ellipse([o['x'] - o['r'] * 1.4, o['y'] - o['r'] * 1.4, o['x'] + o['r'] * 1.4, o['y'] + o['r'] * 1.4], fill=c)
             elif k == 'pg':
                 pp = [tuple(q) for q in o['pts']]; dr.line(pp + ([pp[0]] if o.get('close', True) else []), fill=c, width=w)
             elif k == 'bx': dr.rectangle([o['x'], o['y'], o['x'] + o['w'], o['y'] + o['h']], outline=c, width=w)
             elif k == 'w':
-                t = o['t'].replace(chr(92) + 'f{', '').replace('|', '/').replace('}', ''); sz = o.get('s', 42); fnt = f(sz * 0.85); tw = dr.textlength(t, font=fnt)
-                dr.text((o['x'] - (tw / 2 if o.get('k') == 'center' else 0), o['y'] - sz * 0.75), t, fill=c, font=fnt)
-        im = im.crop(tuple(int(v) for v in box)); sc = min(1.0, maxw / im.width); im = im.resize((int(im.width * sc), int(im.height * sc)), Image.LANCZOS)
+                t = o['t'].replace(chr(92) + 'f{', '').replace('|', '/').replace('}', ''); sz = max(o.get('s', 42), 30); fnt = f(sz * 0.95); tw = dr.textlength(t, font=fnt)
+                dr.text((o['x'] - (tw / 2 if o.get('k') == 'center' else 0), o['y'] - sz * 0.8), t, fill=c, font=fnt)
+        im = im.crop(tuple(int(v) for v in box)); sc = min(1.6, maxw / im.width); im = im.resize((int(im.width * sc), int(im.height * sc)), Image.LANCZOS)
         name = '%s_%d' % (prefix, i); im.save(os.path.join(outdir, name + '.png'), optimize=True)
         say = bd['beats'][i]['say']; short = say.split('. ')[0][:60].rstrip('.') ; out.append((name, short, say))
     return out

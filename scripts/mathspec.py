@@ -124,7 +124,7 @@ def build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani'):
                 imgs = []
                 for n_, short, say in fr:
                     m_ = _re.search(r'Step (\d+)', say); imgs.append((n_, ('Step %s' % m_.group(1)) if m_ else 'Result', say))
-                RV['t%d' % ti] = RV['t%d' % ti] + [Q('How it is drawn, step by step: ' + bd['title'], FIG(bd['title'], *imgs))]
+                RV['t%d' % ti] = RV['t%d' % ti] + [Q('How it is drawn, step by step: ' + bd['title'], *[dict(FIG('Steps %d–%d' % (j + 1, min(j + 2, len(imgs))), *imgs[j:j + 2]), big=True) for j in range(0, len(imgs), 2)])]
     except ImportError: pass
     mod = assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, GAME, hero)
     mod['id'] = 'g8-math-' + ID

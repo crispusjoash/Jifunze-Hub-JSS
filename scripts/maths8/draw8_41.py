@@ -104,7 +104,7 @@ def incircle():
 def triangle_sas():
     A = (330, 430); u = 45; Bp = (A[0] + 6 * u, A[1]); r = 130; P = (A[0] + r, A[1]); Q = pol(A, r, 60); C = pol(A, 4 * u, 60)
     return seq('Triangle with two sides and an angle', [
-        ('We construct triangle ABC with AB = 6 cm, AC = 4 cm and the angle at A equal to 60 degrees. Step 1. Draw the line AB, 6 centimetres long.', [seg(A, Bp), named('A', A, -4, 40), named('B', Bp, 4, 40), lab('6 cm', mid(A, Bp), 90, 80, GR, 34)]),
+        ('We construct triangle ABC with AB = 6 cm, AC = 4 cm and the angle at A equal to 60 degrees. Step 1. Draw the line AB, 6 centimetres long.', [seg(A, Bp), named('A', A, -4, 40), named('B', Bp, 4, 40), lab('6 cm', mid(A, Bp), 90, 50, GR, 34)]),
         ('Step 2. Make the 60 degree angle at A. Put the compass point on A and draw an arc that cuts AB at P and curves above the line.', [pencil(A, r, 20), arc(A, r, -3, 75), named('P', P, 6, 38)]),
         ('Step 3. Keep the same width. Put the compass point on P and draw an arc across the first arc. Mark the crossing point Q.', [thru(P, r, Q, 24), named('Q', Q, -26, -8)]),
         ('Step 4. Draw a long line from A through Q. The angle between this line and AB is 60 degrees.', [seg(A, pol(A, 340, 60), OR, 4), arc(A, 70, 0, 60, PK), lab('60°', A, 100, -40, PK, 34)]),

@@ -1,0 +1,5 @@
+DIR = 'islamic-religious-education'; AREA = 'Islamic Religious Education'; GRADE = 8; SOURCE = 'KICD IRE Grade 8 curriculum design (2024). Outcomes are paraphrased.'
+MAP = [('1', "Qur'an", [('1.1', "Modes of Preservation of the Qur'an", 4), ('1.2', "Divisions of the Qur'an", 6), ('1.3', 'Selected Verses: Surah Luqman 12-19', 8)]), ('2', 'Hadith', [('2.1', 'Ulum al-Hadith', 7), ('2.2', 'Selected Hadith', 6)]),
+       ('3', 'Pillars of Iman', [('3.1', 'Belief in Revealed Scriptures', 7), ('3.2', 'Ulul-Azm Prophets', 5)]), ('4', 'Devotional Acts', [('4.1', 'Prayers on Special Occasions', 5), ('4.2', 'Hajj and Umrah', 7)]),
+       ('5', 'Akhlaq', [('5.1', 'Commanding Good and Forbidding Evil', 6), ('5.2', 'Virtues in Islam', 6), ('5.3', 'Prohibitions in Islam', 4)]), ('6', 'Muamalat', [('6.1', 'Divorce', 5), ('6.2', 'Types of Divorce', 6), ('6.3', 'Trade and Finance in Islam', 6), ('6.4', 'Human Rights', 6)]),
+       ('7', 'Islamic Heritage and Civilisation', [('7.1', 'The Rightly Guided Caliphs', 16)])]

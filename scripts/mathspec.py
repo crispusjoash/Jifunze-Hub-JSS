@@ -13,6 +13,7 @@ from mathmod import *
 from revision import FIG
 
 COLS = [BL, OR, GR, PK, Y, BL]
+GRADE = 8      # build-math7.py sets this to 7 before the module specs are imported
 
 SUP = {'⁰':'0','¹':'1','²':'2','³':'3','⁴':'4','⁵':'5','⁶':'6','⁷':'7','⁸':'8','⁹':'9','⁻':'-'}
 def _sup(t):
@@ -93,8 +94,7 @@ def build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani'):
     assert len(OUT) == len(T), (ID, len(OUT), len(T))
     NT, PR, RV, EX, QZ = {}, {}, {}, {}, {}
     try:
-        import worked8
-        WK = worked8.WORKED
+        WK = __import__('worked%d' % GRADE).WORKED
     except ImportError: WK = {}
     for i, t in enumerate(T):
         k = 't%d' % (i + 1)
@@ -113,7 +113,7 @@ def build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani'):
             if short != say: bb['full'] = say
             bs.append(bb)
         NT[k] = [board(t['name'], bs)]
-        if t.get('worked'): wb = worked_board(t['name'], t['worked'], plot=(ID in PLOT_MODS), figs=example_figs(8, ID, i + 1, t['name'], t['worked'])); WKREG[id(wb)] = t['worked']; NT[k].append(wb); NT[k] += drawn_boards(8, ID, i + 1, t['worked'])
+        if t.get('worked'): wb = worked_board(t['name'], t['worked'], plot=(ID in PLOT_MODS), figs=example_figs(GRADE, ID, i + 1, t['name'], t['worked'])); WKREG[id(wb)] = t['worked']; NT[k].append(wb); NT[k] += drawn_boards(GRADE, ID, i + 1, t['worked'])
         PR[k] = solve(t['name'], [P_(q, a, h, w) for q, a, h, w in t['prac']])
         revs = t['revs'] if 'revs' in t else [t['rev']]
         sec = []
@@ -137,13 +137,13 @@ def build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani'):
         for ti, fs in drawreg.REG.get(ID, {}).items():
             for bi, f in enumerate(fs):
                 bd = f(); NT['t%d' % ti].append(bd)
-                fr = frames(bd, 'g8m_%s_t%d_%d' % (ID.replace('-', '_'), ti, bi), cut)
+                fr = frames(bd, 'g%dm_%s_t%d_%d' % (GRADE, ID.replace('-', '_'), ti, bi), cut)
                 FRAMES[bd['title']] = [n_ for n_, _, _ in fr]
                 imgs = []
                 for n_, short, say in fr:
                     m_ = _re.search(r'Step (\d+)', say); imgs.append((n_, ('Step %s' % m_.group(1)) if m_ else 'Result', say))
                 RV['t%d' % ti] = RV['t%d' % ti] + [Q('How it is drawn, step by step: ' + bd['title'], *[dict(FIG('Steps %d–%d' % (j + 1, min(j + 2, len(imgs))), *imgs[j:j + 2]), big=True) for j in range(0, len(imgs), 2)])]
     except ImportError: pass
-    mod = assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, GAME, hero, grade=8)
-    mod['id'] = 'g8-math-' + ID
+    mod = assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, GAME, hero, grade=GRADE)
+    mod['id'] = 'g%d-math-%s' % (GRADE, ID)
     return mod

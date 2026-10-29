@@ -8,6 +8,9 @@ R = os.path.join(HERE, '..', 'content')
 try:
     from pic_kw_g8 import KW
 except Exception: KW = {}
+try:
+    import g7plan; KW = dict(KW); [KW.setdefault(_k, _v) for _k, _v in g7plan.plan()['kw'].items()]
+except Exception: pass
 labels = {}
 for f in ('pic-plan-g8.json', 'pic-plan.json', 'pic-plan-diagrams.json'):
     p = os.path.join(HERE, '..', 'art', f)
@@ -32,7 +35,7 @@ def hit(stems, text):
 FILLER = {'x_handshake', 'x_hands', 'x_people', 'x_bubble', 'x_scroll', 'x_shield', 'x_lock', 'x_heart', 'x_apple', 'x_bread2', 'x_bed', 'x_calculator', 'x_saw', 'x_blocks', 'x_map', 'x_hen', 'x_cow', 'x_bowl', 'x_handwash', 'x_sun', 'x_family', 'x_books', 'x_tree', 'x_house', 'x_clock', 'x_calendar', 'x_checklist', 'x_gallery', 'x_notebook', 'x_pencil', 'x_openbook', 'x_swimdive2', 'x_sprintstart', 'x_camera', 'x_megaphone', 'x_radio', 'x_piano', 'x_goat', 'x_eye'}   # generic pictures that keep turning up on cards they do not belong to
 SAFE = ('icon:t', 'planks', 'bolt', 'pic:t-', 't_adj', 'icon:ghs', 'mir_ph', 'x_xray', 'ld_', 'x_river', 'x_baoboard')
 bad = []; strict = []; total = 0
-for f in sorted(glob.glob(os.path.join(R, 'grade[89]', '*', '[0-9]*.json'))):
+for f in sorted(glob.glob(os.path.join(R, 'grade[789]', '*', '[0-9]*.json'))):
     if '/mathematics/' in f.replace(os.sep, '/'): continue
     m = json.load(open(f, encoding='utf-8')); rel = os.path.relpath(f, R).replace(os.sep, '/')
     for t in m.get('topics', []):
@@ -70,7 +73,7 @@ with open(os.path.join(HERE, '..', 'art', 'pic-mismatch.tsv'), 'w', encoding='ut
     for r in bad: fh.write('\t'.join(r) + '\n')
 if '--fix' in sys.argv:
     badset = {(r[0], r[1], r[3], r[4]) for r in bad}; n = 0
-    for f in sorted(glob.glob(os.path.join(R, 'grade[89]', '*', '[0-9]*.json'))):
+    for f in sorted(glob.glob(os.path.join(R, 'grade[789]', '*', '[0-9]*.json'))):
         if '/mathematics/' in f.replace(os.sep, '/'): continue
         m = json.load(open(f, encoding='utf-8')); rel = os.path.relpath(f, R).replace(os.sep, '/'); ch = False
         for t in m.get('topics', []):

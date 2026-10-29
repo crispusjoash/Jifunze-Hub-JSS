@@ -3,7 +3,7 @@ and a diagram of the topic's key points, after the existing KICD-question block.
 Usage: python scripts/rv-enrich.py"""
 import json, os, glob, sys, re
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content', 'grade9')
-DIRS = ['creative-arts', 'integrated-science', 'agriculture-nutrition', 'social-studies', 'kiswahili', 'english', 'christian-religious-education', 'hindu-religious-education', 'islamic-religious-education', '../grade8/english', '../grade8/kiswahili', '../grade8/christian-religious-education', '../grade8/islamic-religious-education', '../grade8/hindu-religious-education', '../grade8/social-studies', '../grade8/pre-technical', '../grade8/agriculture-nutrition', '../grade8/integrated-science', '../grade8/creative-arts-sports']
+DIRS = ['creative-arts', 'integrated-science', 'agriculture-nutrition', 'social-studies', 'kiswahili', 'english', 'christian-religious-education', 'hindu-religious-education', 'islamic-religious-education', '../grade8/english', '../grade8/kiswahili', '../grade8/christian-religious-education', '../grade8/islamic-religious-education', '../grade8/hindu-religious-education', '../grade8/social-studies', '../grade8/pre-technical', '../grade8/agriculture-nutrition', '../grade8/integrated-science', '../grade8/creative-arts-sports'] + ['../grade7/' + _d for _d in ('english', 'kiswahili', 'christian-religious-education', 'islamic-religious-education', 'hindu-religious-education', 'social-studies', 'pre-technical', 'agriculture-nutrition', 'integrated-science', 'creative-arts-sports')]
 
 def texts(beat):
     return [o['t'] for o in beat['ops'] if o.get('o') == 'w' and o.get('t')]

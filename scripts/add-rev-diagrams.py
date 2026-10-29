@@ -6,8 +6,9 @@ HERE = os.path.dirname(os.path.abspath(__file__)); R = os.path.join(HERE, '..')
 CUT = set(os.listdir(os.path.join(R, 'art', 'web', 'cut')))
 def plain(t): return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', t or '')).strip().lower()
 tot = {'set': 0, 'cleared': 0, 'mismatch': 0}
-for g in ('grade8', 'grade9'):
+for g in ('grade7', 'grade8', 'grade9'):
     for f in glob.glob(os.path.join(R, 'content', g, '*', '*-*.json')):
+        if g == 'grade7' and '%smathematics%s' % (os.sep, os.sep) in f: continue      # Grade 7 maths is finished by its own builders
         m = json.load(open(f, encoding='utf-8'))
         if 'topics' not in m: continue
         ch = False

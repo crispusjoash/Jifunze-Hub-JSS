@@ -8,7 +8,11 @@ import json, os, sys, glob, re, functools
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from mathboard import W, B, IM, LN, head, Y
 R = os.path.join(HERE, '..'); G8 = json.load(open(os.path.join(R, 'art', 'pic-plan-g8.json'), encoding='utf-8'))
-PICS, KW = G8['pics'], G8['kw']
+GN = os.environ.get('PICS_GRADE', '8')            # '7': Grade 7 (art/pic-plan-g7.json, built by make-plan-g7.py); the shared pictures keep the Grade 8 meaning
+GDIR = 'grade' + GN
+PICS, KW = dict(G8['pics']), dict(G8['kw'])
+if GN == '7':
+    import g7plan; G7 = g7plan.plan(); g7plan.load(PICS, KW); G8 = dict(G8, place=G7['place'])
 DIRS = {'sci': 'integrated-science', 'agri': 'agriculture-nutrition', 'ss': 'social-studies', 'sw': 'kiswahili', 'en': 'english', 'cre': 'christian-religious-education', 'hre': 'hindu-religious-education', 'ire': 'islamic-religious-education', 'pt': 'pre-technical', 'cas': 'creative-arts-sports'}
 LAY = {1: [(110, 30, 420)], 2: [(20, 70, 290), (330, 70, 290)], 3: [(20, 20, 290), (330, 20, 290), (175, 240, 290)], 4: [(30, 26, 260), (350, 14, 260), (30, 247, 260), (350, 240, 260)]}
 CUT = set(os.listdir(os.path.join(R, 'art', 'web', 'cut')))
@@ -16,7 +20,7 @@ HAVE = lambda k: 'x_%s.png' % k in CUT
 def _beat_texts():
     out = []
     for sub, dn in DIRS.items():
-        for f in glob.glob(os.path.join(R, 'content', 'grade8', dn, '[0-9]*-*.json')):
+        for f in glob.glob(os.path.join(R, 'content', GDIR, dn, '[0-9]*-*.json')):
             for t in json.load(open(f, encoding='utf-8'))['topics']:
                 nt = next((i for i in t['items'] if i['id'] == 'nt'), None)
                 for p in (nt['pages'] if nt else []):
@@ -69,7 +73,7 @@ def pic_beat(title, keys, sub, lead):
 
 total = {'lead': 0, 'beat': 0, 'card': 0, 'fig': 0}
 for sub, mods in G8['place'].items():
-    d = os.path.join(R, 'content', 'grade8', DIRS[sub])
+    d = os.path.join(R, 'content', GDIR, DIRS[sub])
     for mid, topics in mods.items():
         fs = glob.glob(os.path.join(d, mid + '-*.json'))
         if not fs: continue
@@ -115,6 +119,6 @@ for sub, mods in G8['place'].items():
                         sec['b'].insert(at[i] + 1, figs); total['fig'] += 1
                 else: print('  paragraphs not matched in', os.path.basename(fs[0]), tid)
         if not os.environ.get('DRY'): json.dump(m, open(fs[0], 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
-open(os.path.join(R, 'art', 'pic-audit-g8.tsv'), 'w', encoding='utf-8').write(chr(10).join(chr(9).join(map(str, a)) for a in AUDIT))
+open(os.path.join(R, 'art', 'pic-audit-g%s.tsv' % GN), 'w', encoding='utf-8').write(chr(10).join(chr(9).join(map(str, a)) for a in AUDIT))
 print(total, 'vague stems dropped:', len(VAGUE))
 print(sorted(VAGUE)[:40])

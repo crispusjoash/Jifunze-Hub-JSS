@@ -7,6 +7,7 @@ import json, os, sys, glob
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from mathboard import W, B, IM, LN, head, Y, GY
 R = os.path.join(HERE, '..'); PLAN = json.load(open(os.path.join(R, 'art', 'pic-plan.json'), encoding='utf-8'))
+if sys.argv[1:] == ['7']: os.environ['PICS_GRADE'] = '7'; __import__('runpy').run_path(os.path.join(HERE, 'apply-pics-g8.py'), run_name='__main__'); sys.exit(0)
 GRADE = 'grade8' if sys.argv[1:] == ['8'] else 'grade9'
 if GRADE == 'grade8': __import__('runpy').run_path(os.path.join(HERE, 'apply-pics-g8.py'), run_name='__main__'); sys.exit(0)
 if GRADE == 'grade8':

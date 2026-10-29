@@ -11,6 +11,9 @@ HERE = os.path.dirname(os.path.abspath(__file__)); R = os.path.join(HERE, '..')
 G8 = json.load(open(os.path.join(R, 'art', 'pic-plan-g8.json'), encoding='utf-8')); P9 = json.load(open(os.path.join(R, 'art', 'pic-plan.json'), encoding='utf-8'))
 KW = {k: [w for w in v.split() if len(w) >= 2] for k, v in G8['kw'].items()}
 PICS = {**P9['pics'], **G8['pics']}
+import g7plan; _g7kw = {k: ' '.join(v) for k, v in KW.items()}; G7ONLY = g7plan.load(PICS, _g7kw)
+for _k, _v in _g7kw.items(): KW.setdefault(_k, [w for w in _v.split() if len(w) >= 2])
+CURG7 = False        # the Grade 7-only pictures are offered to Grade 7 sections only
 CUT = set(os.listdir(os.path.join(R, 'art', 'web', 'cut')))
 WEAK = {'of', 'in', 'on', 'to', 'the', 'a', 'an', 'and', 'age', 'old', 'new', 'early', 'tool', 'list', 'group', 'hand', 'stone', 'light', 'water', 'line'}      # words too common to count
 STOP = WEAK | {'with', 'for', 'at', 'map', 'picture', 'photo', 'model', 'big', 'small', 'my', 'your', 'our'}
@@ -51,7 +54,7 @@ for g in ('grade8', 'grade9'):
         if d in ('mathematics', '_prekit') or not os.path.isdir(os.path.join(R, 'content', g, d)): continue
         TOPICS += glob.glob(os.path.join(R, 'content', g, d, '*-*.json'))
 DF = {}; _N = 0
-for f in TOPICS:
+for f in TOPICS:            # keyword rarity is measured on Grades 8 and 9 only, so adding Grade 7 does not change their results
     m = json.load(open(f, encoding='utf-8'))
     for t in m.get('topics', []):
         tk = toks(clean_text(t)); _N += 1
@@ -66,12 +69,13 @@ def ok(img, tk):
     """does the picture x_<key> belong in a section with these words?"""
     k = img[2:] if img.startswith('x_') else None
     if k not in KW: return True          # not a keyword picture: keep
+    if k in G7ONLY and not CURG7: return True      # Grade 7-only picture: never judged by (or placed in) Grade 8/9 sections
     sc, n = score(k, tk); anchor = any(has(tk, a) for a in ANCHOR[k])
     return (anchor and sc >= 3.0) or (n >= 4 and sc >= 11.0)
 def candidates(tk, have, want):
     out = []
     for k in KW:
-        if 'x_' + k in have or 'x_%s.png' % k not in CUT: continue
+        if 'x_' + k in have or 'x_%s.png' % k not in CUT or (k in G7ONLY and not CURG7): continue
         sc, n = score(k, tk)
         if any(has(tk, a) for a in ANCHOR[k]) and sc >= 4.0: out.append((sc, k))
     return ['x_' + k for sc, k in sorted(out, reverse=True)[:want]]
@@ -79,7 +83,10 @@ def label_of(img, sw=False):
     v = PICS.get(img[2:], {}); return (v.get('label_sw') if sw and v.get('label_sw') else v.get('label', ''))
 
 total = {'cards': 0, 'figs': 0, 'boards': 0, 'pics': 0, 'added': 0}
+for d7 in sorted(os.listdir(os.path.join(R, 'content', 'grade7'))):
+    if d7 not in ('mathematics', '_prekit') and os.path.isdir(os.path.join(R, 'content', 'grade7', d7)): TOPICS += glob.glob(os.path.join(R, 'content', 'grade7', d7, '*-*.json'))
 for f in TOPICS:
+    CURG7 = (os.sep + 'grade7' + os.sep) in f or '/grade7/' in f
     sw = '/kiswahili/' in f.replace(chr(92), '/')
     m = json.load(open(f, encoding='utf-8'))
     if 'topics' not in m: continue

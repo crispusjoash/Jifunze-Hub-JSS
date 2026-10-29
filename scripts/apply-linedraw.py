@@ -76,7 +76,7 @@ def board_page(k, d):
     return {'type': 'board', 'ld': 1, 'title': ttl, 'beats': [beat]}
 def has_ld(p, k, d): return any(x.get('img') == 'ld_%s%s' % (k, '_sw' if sw(d) else '') for x in p.get('pics', []))
 def pic(k, d): return [{'img': 'ld_%s%s' % (k, '_sw' if sw(d) else ''), 'label': ('Chora: ' if sw(d) else 'Draw it: ') + title(k, d), 'x': 50, 'y': 40, 'w': 540}]
-for g in ('grade8', 'grade9'):
+for g in ('grade7', 'grade8', 'grade9'):
     for d in sorted(os.listdir(os.path.join(R, 'content', g))):
         if d in ('mathematics', '_prekit') or not os.path.isdir(os.path.join(R, 'content', g, d)): continue
         for f in glob.glob(os.path.join(R, 'content', g, d, '*-*.json')):

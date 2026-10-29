@@ -5,7 +5,7 @@
 # Order and why:
 #   1. build            build scripts overwrite the module JSON, so they must come first (--rebuild is best effort and was not run end to end)
 #   2. rv-enrich        completes every revision note and adds the labelled key-point diagrams (Kiswahili gets Swahili captions)
-#   3. apply-pics       pictures (Grade 9 plan, then Grade 8); it needs the revision paragraphs from step 2 and leaves worked-example boards alone
+#   3. apply-pics       pictures (Grade 9 plan, then Grade 8, then Grade 7 from art/pic-plan-g7.json that make-plan-g7.py merges from the per-subject fragments, see art/G7-PICTURES.md); it needs the revision paragraphs from step 2 and leaves worked-example boards alone
 #   4. add-worked       worked examples and model answers (boards, cards, revision notes); after the pictures so no picture beat lands inside them
 #   4c. apply-linedraw    black-and-white line drawings (art/web/cut/ld_*, made by node scripts/linedraw.js) on cards and 'Draw it' figures in revision notes
 #   4b. apply-pics-cards  every notes card (including the worked-example cards) gets pictures beside the notepad
@@ -26,6 +26,8 @@ fi
 python scripts/rv-enrich.py
 python scripts/apply-pics.py
 python scripts/apply-pics.py 8
+python scripts/make-plan-g7.py > /dev/null
+python scripts/apply-pics.py 7
 python scripts/add-worked.py
 python scripts/scidia.py
 python scripts/apply-pics-cards.py

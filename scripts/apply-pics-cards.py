@@ -7,6 +7,7 @@ import json, os, sys, glob, re
 HERE = os.path.dirname(os.path.abspath(__file__)); R = os.path.join(HERE, '..')
 P9 = json.load(open(os.path.join(R, 'art', 'pic-plan.json'), encoding='utf-8')); G8 = json.load(open(os.path.join(R, 'art', 'pic-plan-g8.json'), encoding='utf-8'))
 PICS = dict(P9['pics']); PICS.update(G8['pics']); KW = dict(G8['kw'])
+import g7plan; G7ONLY = g7plan.load(PICS, KW)       # Grade 7-only pictures are used on Grade 7 cards only (see scored())
 DG = json.load(open(os.path.join(R, 'art', 'pic-plan-diagrams.json'), encoding='utf-8'))   # labelled diagrams (scripts/scidia.py): mirrors, lenses, circuits, cells, ...
 PICS.update(DG['pics']); DIAG = set(DG['pics']); DRX = {k: re.compile(v) for k, v in DG['rx'].items()}
 CUT = set(os.listdir(os.path.join(R, 'art', 'web', 'cut')))
@@ -25,7 +26,7 @@ def plain(t): return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', t)).lower()
 def scored(text, d):
     out = []
     for k, pats in STEM.items():
-        if not usable(k, d): continue
+        if not usable(k, d) or (k in G7ONLY and not G7): continue
         sc = len(set(pats.findall(text)))
         if sc: out.append((sc, k))
     return [k for _, k in sorted(out, key=lambda x: (-x[0], x[1]))]
@@ -40,7 +41,9 @@ def has_dia(p, d):
     t = plain(' '.join(s_['t'] for s_ in p['steps'])) + ' ' + p['title'].lower()
     return bool(dias(t, d))
 total = {'cards': 0, 'generic': 0, 'diagram': 0}
-for g in ('grade8', 'grade9'):
+G7 = False
+for g in ('grade7', 'grade8', 'grade9'):
+    G7 = g == 'grade7'
     for d in sorted(os.listdir(os.path.join(R, 'content', g))):
         if d in ('mathematics', '_prekit') or not os.path.isdir(os.path.join(R, 'content', g, d)): continue
         gen = [k for k in GENERIC.get(d, []) if usable(k, d)]

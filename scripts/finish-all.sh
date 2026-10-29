@@ -34,6 +34,7 @@ python scripts/apply-solids.py
 python scripts/prune-pics.py
 python scripts/add-rev-diagrams.py
 python scripts/swlabels.py
+python scripts/audit-pics.py --fix
 set +e
 bad=0
 for d in content/grade8/* content/grade9/*; do

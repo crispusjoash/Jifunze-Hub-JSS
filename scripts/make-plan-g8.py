@@ -26,7 +26,7 @@ NEW = {
  'stars': ('Stars', 'Nyota'), 'fort': ('Fort', 'Ngome'), 'skull': ('Skull', 'Fuvu la kichwa'), 'parliament': ('Parliament building', 'Jengo la bunge'), 'sling': ('Sling and stone', 'Kombeo'), 'tent': ('Tent', 'Hema'),
  'egg': ('Egg', 'Yai'), 'mirror': ('Mirror', 'Kioo'), 'target': ('Goal', 'Lengo'), 'map': ('Map', 'Ramani'), 'pot': ('Cooking pot', 'Sufuria'), 'bean': ('Bean', 'Maharagwe'), 'gift': ('Gift', 'Zawadi'), 'bank': ('Bank', 'Benki'),
  'graph': ('Bar graph', 'Grafu ya miraba'), 'recycle3': ('Recycle', 'Tumia tena'), 'hammerwrench': ('Hammer and spanner', 'Nyundo na spana')}
-NEW.update({'knife': ('Knife', 'Kisu'), 'drop': ('Water drop', 'Tone la maji'), 'rainbow': ('Rainbow', 'Upinde wa mvua'), 'car': ('Car', 'Gari'), 'road': ('Road', 'Barabara'), 'hospital': ('Hospital', 'Hospitali'),
+NEW.update({'knife': ('Knife', 'Kisu'), 'rainbow': ('Rainbow', 'Upinde wa mvua'), 'car': ('Car', 'Gari'), 'road': ('Road', 'Barabara'), 'hospital': ('Hospital', 'Hospitali'),
  'pills': ('Medicine', 'Dawa'), 'germ': ('Germ', 'Vijidudu'), 'bowl': ('Bowl of food', 'Bakuli la chakula'), 'lightning': ('Lightning', 'Radi'), 'wind': ('Wind', 'Upepo'), 'ship': ('Ship', 'Meli'), 'plane': ('Aeroplane', 'Ndege'),
  'bridge': ('Bridge', 'Daraja'), 'factory': ('Factory', 'Kiwanda'), 'barn': ('Barn', 'Banda la shamba'), 'cow': ('Cow', "Ng'ombe"), 'camel': ('Camel', 'Ngamia'), 'acacia': ('Acacia tree', 'Mti wa mgunga'), 'desert': ('Desert', 'Jangwa'),
  'volcano': ('Volcano', 'Volkano'), 'wallet': ('Wallet', 'Pochi'), 'receipt': ('Receipt', 'Risiti'), 'soap': ('Soap', 'Sabuni'), 'brain': ('Brain', 'Ubongo'), 'bone': ('Bone', 'Mfupa'), 'lungs': ('Lungs', 'Mapafu'),

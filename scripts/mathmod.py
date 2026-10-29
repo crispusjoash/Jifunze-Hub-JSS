@@ -14,6 +14,63 @@ import re as _re
 WKREG = {}      # id(worked board) -> (examples)   filled by mathspec.worked_board / add_worked, used to build one card set per example
 FRAMES = {}     # board title -> [step picture names] for the drawing boards
 
+def _bullets(sent):
+    """one sentence -> [(text, [sub-points])]: long lists after a colon become sub-points, semicolons and 'for example' tails become their own points, so a card never shows a big paragraph"""
+    sent = sent.strip().rstrip('.')
+    if len(sent) > 105 and ';' in sent:
+        parts = [x.strip() for x in sent.split(';') if x.strip()]
+        out = []
+        for k, x in enumerate(parts):
+            if k == 0 and ':' in x and len(parts) > 1:
+                lead, _, first = x.partition(':'); out.append((lead.strip() + ':', [first.strip()] + parts[1:])); break
+            out += _bullets(x[0].upper() + x[1:] if k else x)
+        return out
+    if len(sent) > 130 and ': ' in sent:
+        lead, _, rest = sent.partition(': ')
+        items = [x.strip() for x in _re.split(r',\s*(?:and\s+)?|\s+and\s+(?=[^,]*$)', rest) if x.strip()]
+        if len(items) >= 3 and all(len(x) < 70 for x in items): return [(lead + ':', items)]
+    if len(sent) > 120 and ', for example ' in sent:
+        lead, _, rest = sent.partition(', for example ')
+        return [(lead, ['For example ' + rest])]
+    return [(sent, [])]
+
+def _head_of(b):
+    for o in b.get('ops', []):
+        if o.get('o') == 'w' and o.get('y') == 74 and o.get('s') == 54: return o.get('t')
+    return None
+
+def point_steps(b, page_title, terms):
+    """a board beat -> notes-card steps: a clear heading and point-form bullets; a card holds at most six lines so that it fits the notepad"""
+    sents = [x.strip() for x in _re.split(r'(?<=[.?!])\s+', b.get('full', b['say'])) if x.strip()]
+    pts = [y for x in sents for y in _bullets(x)]
+    h = _head_of(b); hd = '<h4>%s</h4>' % h if h and h.strip().lower() != page_title.strip().lower() else ''
+    # split long sub-lists first (four points a card), then pack the points so that no card has more than six lines
+    flat = []
+    for lead, subs in pts:
+        subs = [_re.sub(r'^and\s+', '', x) for x in subs]
+        if len(subs) > 4:
+            flat.append((lead, subs[:4]))
+            for j in range(4, len(subs), 4): flat.append((lead.rstrip(':') + ' (continued):', subs[j:j + 4]))
+        else: flat.append((lead, subs))
+    cards_, cur, w = [], [], 0
+    for lead, subs in flat:
+        wt = 1 + len(subs) + (1 if len(lead) > 70 else 0)
+        if cur and w + wt > 6: cards_.append(cur); cur, w = [], 0
+        cur.append((lead, subs)); w += wt
+    if cur: cards_.append(cur)
+    out = []
+    for grp in cards_:
+        used = set()
+        def bold(t):
+            for term in terms:
+                if term in used: continue
+                t2 = _re.sub(r'(?<![\w>])(%s)(?![\w<])' % _re.escape(term), lambda m: '<b>' + m.group(1) + '</b>', t, count=1, flags=_re.I)
+                if t2 != t: used.add(term); t = t2
+            return _re.sub(r'^(Example\.?|Step \d+:|Remember:?)', lambda m: '<b>' + m.group(1) + '</b>', t)
+        lis = ''.join('<li>' + bold(lead) + ('<ul>' + ''.join('<li>' + bold(x) + '</li>' for x in subs) + '</ul>' if subs else '') + '</li>' for lead, subs in grp)
+        out.append({'t': hd + '<ul class="pt">' + lis + '</ul>'})
+    return out
+
 def cards(pages, gloss, guide='amani', ctx=None):
     """card-style notes (npad, like the Pre-Technical notepads) built from the written explanation of each board: one idea per card, glossary words in bold, a diagram of the topic in the right panel.
     ctx = (grade, module id, topic number, topic name); a worked-example board gets one card set per example (see mathcard.py)"""
@@ -27,7 +84,9 @@ def cards(pages, gloss, guide='amani', ctx=None):
         if mathcard and ctx and id(pg) in WKREG:
             out += mathcard.worked_cards(ctx[3], WKREG[id(pg)], 'wk', guide, ctx[0], ctx[1], ctx[2]); continue
         steps = []
+        legacy = pg['title'].endswith(('worked examples', 'mifano iliyotatuliwa'))      # worked-example boards keep their step-by-step wording
         for b in pg['beats']:
+            if not legacy: steps += point_steps(b, pg['title'], terms); continue
             sents = [x.strip() for x in _re.split(r'(?<=[.?!])\s+', b.get('full', b['say'])) if x.strip()]
             for i in range(0, len(sents), 2):
                 t = ' '.join(sents[i:i + 2])
@@ -78,15 +137,26 @@ def add_worked(ID, OUT, NT, RV):
             wb = worked_board(otext, wk, plot=(ID in ('2-2', '4-1')), figs=example_figs(9, ID, i + 1, otext, wk)); WKREG[id(wb)] = wk; NT[tid] = list(NT[tid]) + [wb]; RV[tid] = list(RV[tid]) + [worked_rev(wk)]
             NT[tid] = list(NT[tid]) + drawn_boards(9, ID, i + 1, wk)
 
-def assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EXAM, QZ, ROUNDS, hero='amani', groups=None, grade=9):
-    add_worked(ID, OUT, NT, RV)
-    import toolsreg; toolsreg.add(grade, ID, NT, RV, FRAMES)
+def _is_maths_caller():
+    """the maths builders (scripts/maths, scripts/maths8 and mathspec) get the maths worked examples, drawings and tools; every other subject must not: module numbers such as 1-1 are shared by all subjects"""
+    import inspect, os
+    for fr in inspect.stack()[2:5]:
+        f = fr.filename.replace(chr(92), '/')
+        if '/scripts/maths/' in f or '/scripts/maths8/' in f or f.endswith('/mathspec.py') or f.endswith('/mathmod.py'): return True
+        if f.endswith(('/swmod.py', '/build-lang.py')) or '/scripts/' in f: return False
+    return False
+
+def assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EXAM, QZ, ROUNDS, hero='amani', groups=None, grade=9, maths=None):
+    if maths is None: maths = _is_maths_caller()
+    if maths:
+        add_worked(ID, OUT, NT, RV)
+        import toolsreg; toolsreg.add(grade, ID, NT, RV, FRAMES)
     topics = []
     for i, (oid, otext) in enumerate(OUT):
         tid = 't%d' % (i + 1)
         rv = {'type': 'revnotes', 'auto': True, 'v': 2, 'title': otext, 'outcome': otext if oid == '+' else '%s (KICD outcome %s)' % (otext, oid), 'sections': RV[tid], 'exam': [{'q': q, 'a': a} for q, a in EXAM.get(tid, [])]}
         topics.append({'id': tid, 'title': otext, 'outcome': oid, 'items': [
-            {'id': 'nt', 'type': 'lesson', 'title': 'Watch and learn', 'pages': NT[tid]}, {'id': 'nc', 'type': 'lesson', 'title': 'Notes cards', 'pages': cards(NT[tid], GLOSS, hero, (grade, ID, i + 1, otext))}, {'id': 'pr', 'type': 'lesson', 'title': 'Try it', 'pages': PR[tid] if isinstance(PR[tid], list) else [PR[tid]]},
+            {'id': 'nt', 'type': 'lesson', 'title': 'Watch and learn', 'pages': NT[tid]}, {'id': 'nc', 'type': 'lesson', 'title': 'Notes cards', 'pages': cards(NT[tid], GLOSS, hero, (grade, ID, i + 1, otext) if maths else None)}, {'id': 'pr', 'type': 'lesson', 'title': 'Try it', 'pages': PR[tid] if isinstance(PR[tid], list) else [PR[tid]]},
             {'id': 'rv', 'type': 'lesson', 'title': 'Revision notes', 'pages': [rv]},
             {'id': tid + 'q', 'type': 'quiz', 'title': 'Quick questions', 'intro': 'Let us check what you learned in this topic. Try the %d questions that follow.' % len(QZ[tid]), 'questions': QZ[tid]}]})
     A = [dict(q) for tid in QZ for q in QZ[tid][:6] if 'options' in q][:0]

@@ -57,12 +57,14 @@ function hubMenu({ strip, hubTitle, hubSub, nodes, foot }) {
 
 // ---------- screens
 async function loadMap() { if (!ctx.map) ctx.map = await (await fetch(BASE + 'curriculum-map.json')).json(); return ctx.map; }
+// English and Kiswahili are organised by theme (topic area), not by strand: the menus say Theme / Mada
+const unitWord = () => (ctx.subject && ctx.subject.title === 'English' ? 'Theme' : ctx.subject && ctx.subject.title === 'Kiswahili' ? 'Mada' : 'Strand');
 async function courseMenu() {
   const map = await loadMap(); ctx.mod = null; ctx.strand = null; const prog = progress.get();
   const av = ['zuri', 'baraka', 'amani', 'owl', 'zuri'];
   hubMenu({ strip: 'Course Menu', hubTitle: ctx.subject.title, hubSub: 'Grade ' + (ctx.subject.grade || 9),
     nodes: map.strands.map((s, i) => { const ready = s.subStrands.some((x) => x.file); const total = s.subStrands.reduce((a, x) => a + x.lessons, 0);
-      return { label: `Strand ${s.id}: ${s.title}`, badge: s.id, avatar: av[i % 5], tag: ready ? `${total} lessons` : `${total} lessons - coming soon`, locked: !ready, onclick: () => ready ? strandMenu(s) : toast('This strand is still being written.') }; }), foot: { text: 'Change subject', onclick: subjectMenu } });
+      return { label: `${unitWord()} ${s.id}: ${s.title}`, badge: s.id, avatar: av[i % 5], tag: ready ? `${total} lessons` : `${total} lessons - coming soon`, locked: !ready, onclick: () => ready ? strandMenu(s) : toast('This ' + unitWord().toLowerCase() + ' is still being written.') }; }), foot: { text: 'Change subject', onclick: subjectMenu } });
 }
 function setSubject(sj) { ctx.subject = sj; ctx.grade = sj.grade || 9; BASE = sj.base; ctx.map = null; ctx.mod = null; ctx.strand = null; }
 function gradeMenu() {
@@ -82,7 +84,7 @@ function reMenu() {
 function toast(t) { const d = el('div', 'bubble', esc(t)); d.style.cssText = 'left:330px;top:210px;--tail:150px'; view.append(d); setTimeout(() => d.remove(), 1800); }
 function strandMenu(s) {
   ctx.strand = s; ctx.mod = null; const av = ['baraka', 'zuri', 'amani'];
-  hubMenu({ strip: `Strand ${s.id}: ${s.title}`, hubTitle: s.title, hubSub: 'Choose a module',
+  hubMenu({ strip: `${unitWord()} ${s.id}: ${s.title}`, hubTitle: s.title, hubSub: 'Choose a module',
     nodes: s.subStrands.map((x, i) => ({ label: `${x.id} ${x.title}`, badge: x.id, avatar: av[i % 3], tag: x.file ? `${x.lessons} lessons` : 'coming soon', locked: !x.file, onclick: () => x.file ? openModule(x) : toast('This module is still being written.') })),
     foot: { text: 'Return to Course Menu', onclick: courseMenu } });
 }
@@ -115,7 +117,7 @@ function moduleMap(mod) {
   const ch = el('div', 'mapchar fadein', person(mod.hero || 'baraka', 'stand', 250)); m.append(ch); put(m, el('div', 'badge', mod.sub.id)).style.cssText = 'left:98px;top:312px;width:56px;height:44px;border-radius:22px;font-size:20px;line-height:44px';
   m.append(el('div', 'maptitle', esc(tp ? tp.title : grp ? grp.title : mod.title)));
   const back = tp ? () => { ctx.topic = null; moduleMap(mod); } : grp ? () => { ctx.group = null; moduleMap(mod); } : () => strandMenu(ctx.strand || ctx.map.strands.find((s) => s.subStrands.some((q) => q.id === mod.sub.id)));
-  const ret = el('div', 'ret', tp ? 'Back to ' + (grp ? grp.title : mod.title) : grp ? 'Back to ' + mod.title : 'Return to Strand Menu'); ret.onclick = back; m.append(ret);
+  const ret = el('div', 'ret', tp ? 'Back to ' + (grp ? grp.title : mod.title) : grp ? 'Back to ' + mod.title : 'Return to ' + unitWord() + ' Menu'); ret.onclick = back; m.append(ret);
   m.querySelectorAll('.leaf').forEach((d) => d.onclick = () => {
     if (d.dataset.g) { ctx.group = d.dataset.g; return moduleMap(mod); }
     if (d.dataset.tn) { ctx.topic = d.dataset.tn; return moduleMap(mod); }

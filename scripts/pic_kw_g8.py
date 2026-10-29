@@ -102,7 +102,6 @@ KW = {
  'graph': 'graph chart data statistics population bar trend grafu',
  'recycle3': 'recycle reuse waste conserve tumia',
  'hammerwrench': 'tool repair hammer spanner workshop nyundo',
- 'drop': 'water drop harvest rain tank cleaning clean water maji',
  'rainbow': 'rainbow covenant promise noah',
  'car': 'car vehicle transport motor gari',
  'road': 'road street highway traffic barabara',

@@ -44,7 +44,6 @@ def has(tk, stem):
 ANCHOR = {}
 for k in KW:
     ANCHOR[k] = set(w for w in re.findall(r'[a-z]+', k.lower() + ' ' + PICS.get(k, {}).get('label', '').lower()) if len(w) >= 3 and w not in STOP)
-ANCHOR['drop'] = {'droplet', 'raindrop', 'dew', 'drip', 'condensation', 'evaporation'}      # 'drop' alone also means 'to drop' (a dropped stone), so the water-drop photo needs real water words
 # how rare is each keyword over all non-mathematics topics
 TOPICS = []
 for g in ('grade8', 'grade9'):

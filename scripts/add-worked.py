@@ -70,6 +70,12 @@ def topic_pics(nc):
     for p in nc['pages']:
         if p.get('type') == 'npad' and not p.get('worked') and p.get('photo') and p.get('pics') and not all(x['img'].startswith('char:') for x in p['pics']): return p['pics']
     return None
+
+# Integrated Science: worked examples (with their calculations) only where the topic really needs a calculation; every other science topic is concept work
+SCI_KEEP = {('grade8', '2-1', 3), ('grade8', '2-2', 2), ('grade8', '3-1', 2), ('grade8', '3-1', 3), ('grade8', '3-2', 1), ('grade8', '3-2', 2), ('grade8', '3-2', 3),
+            ('grade9', '1-1', 1), ('grade9', '1-1', 2), ('grade9', '1-2', 2), ('grade9', '2-1', 6), ('grade9', '2-2', 7), ('grade9', '2-4', 1), ('grade9', '2-4', 2), ('grade9', '2-4', 3),
+            ('grade9', '3-1', 2), ('grade9', '3-1', 3), ('grade9', '3-2', 1), ('grade9', '3-2', 3), ('grade9', '3-2', 4), ('grade9', '3-2', 5)}
+def sci_keep(d, mod, t): return not d.endswith('integrated-science') or (d.split('/')[0], mod, t) in SCI_KEEP
 WORKED = {}
 for f in sorted(sorted(glob.glob(os.path.join(HERE, 'workedx', 'x*.py')) + glob.glob(os.path.join(HERE, 'workedx', 'y*.py')))):
     w = importlib.import_module(os.path.basename(f)[:-3]).WORKED
@@ -77,7 +83,8 @@ for f in sorted(sorted(glob.glob(os.path.join(HERE, 'workedx', 'x*.py')) + glob.
         if k in WORKED: print('!! duplicate key', k, 'in', os.path.basename(f))
     WORKED.update(w)
 by = {}
-for (d, mod, t), ex in WORKED.items(): by.setdefault((d, mod), {})[t] = ex
+for (d, mod, t), ex in WORKED.items():
+    if sci_keep(d, mod, t): by.setdefault((d, mod), {})[t] = ex
 done = 0
 for (d, mod), topics in by.items():
     fs = glob.glob(os.path.join(R, d, mod + '-*.json'))
@@ -126,9 +133,15 @@ for g in ('grade8', 'grade9'):
             m = json.load(open(f, encoding='utf-8'))
             if 'topics' not in m: continue
             gl = [(x['term'], x['def']) for x in m.get('glossary', [])]; ch = False
-            for t in m['topics']:
+            for ti_, t in enumerate(m['topics']):
                 items = {i['id']: i for i in t['items']}
                 if 'nt' not in items or 'rv' not in items: continue
+                if d == 'integrated-science' and not sci_keep(g + '/' + d, m['id'], ti_ + 1):     # concept topic: no worked-example pages at all
+                    nt = items['nt']; n0 = len(nt['pages']); nt['pages'] = [p for p in nt['pages'] if not p.get('title', '').endswith(TTLS)]
+                    if 'nc' in items: items['nc']['pages'] = keep_cards(items['nc'])
+                    rv0 = next((p for p in items['rv']['pages'] if p.get('type') == 'revnotes'), None)
+                    if rv0: rv0['sections'] = [x for x in rv0['sections'] if x.get('h') not in ('Worked examples', 'Mifano iliyotatuliwa')]
+                    ch = True; continue
                 nt = items['nt']; has = [p for p in nt['pages'] if p.get('title', '').endswith(TTLS)]
                 if any(not p.get('auto') for p in has):          # examples built into the module: rebuild their Notes cards in the one-example-per-card layout
                     bds = [p for p in has if p.get('type') == 'board']

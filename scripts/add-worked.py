@@ -72,7 +72,7 @@ def topic_pics(nc):
     return None
 
 # Integrated Science: worked examples (with their calculations) only where the topic really needs a calculation; every other science topic is concept work
-SCI_KEEP = {('grade8', '2-1', 3), ('grade8', '2-2', 2), ('grade8', '3-1', 2), ('grade8', '3-1', 3), ('grade8', '3-2', 1), ('grade8', '3-2', 2), ('grade8', '3-2', 3),
+SCI_KEEP = {('grade7', '1-3', 4), ('grade8', '2-1', 3), ('grade8', '2-2', 2), ('grade8', '3-1', 2), ('grade8', '3-1', 3), ('grade8', '3-2', 1), ('grade8', '3-2', 2), ('grade8', '3-2', 3),
             ('grade9', '1-1', 1), ('grade9', '1-1', 2), ('grade9', '1-2', 2), ('grade9', '2-1', 6), ('grade9', '2-2', 7), ('grade9', '2-4', 1), ('grade9', '2-4', 2), ('grade9', '2-4', 3),
             ('grade9', '3-1', 2), ('grade9', '3-1', 3), ('grade9', '3-2', 1), ('grade9', '3-2', 3), ('grade9', '3-2', 4), ('grade9', '3-2', 5)}
 def sci_keep(d, mod, t): return not d.endswith('integrated-science') or (d.split('/')[0], mod, t) in SCI_KEEP

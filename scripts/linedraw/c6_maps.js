@@ -12,10 +12,15 @@ module.exports = (h) => { const { P, O, C, E, R, LN, PG, DASH, T, ARR, LB } = h;
    labels: [LB(X(36.82), Y(-1.29), 150, 284, L('Nairobi'), 'r'), LB(X(39.67), Y(-4.05), 330, 262, L('Mombasa'), 'r'), LB(X(36.07), Y(-0.3), 30, 190, L('Nakuru'), 'l'), LB(X(34.76), Y(-0.09), 30, 232, L('Kisumu'), 'l'),
      LB(X(34.0), Y(-0.7), 30, 262, L('Lake Victoria'), 'l'), LB(X(36.0), Y(3.5), 40, 40, L('Lake Turkana'), 'l'), LB(X(37.31), Y(0.1), 340, 120, L('Mt Kenya'), 'r'), LB(X(40.9), Y(-3.4), 350, 288, L('Indian Ocean'), 'l'),
      LB(X(39.6), Y(-1.6), 340, 190, L('Tana River'), 'r'), LB(X(34.2), Y(0), 10, 150, L('Equator'), 'r')] }; } },
- { key: 'africa_map', title: 'Outline map of Africa', rx: 'map of africa|outline of africa|continent of africa|sahara desert|nile river|equator|tropic of cancer', draw: (L) => ({
-   layers: [PG('110,60 160,40 230,44 270,40 300,60 320,90 340,110 372,140 348,176 330,210 316,244 290,274 250,288 216,262 206,226 186,198 196,170 160,150 120,150 96,120 84,96', '#fff', 4),
-     LN(80,176,380,176,1.5) + DASH('M80,100 L380,100') + DASH('M80,250 L380,250'), C(330,196,5,'#000') + E(200,96,60,16,'#fff',2) + O('M290,60 C300,100 296,130 290,160 C288,180 280,200 270,210', 3)],
-   labels: [LB(200,96,60,24,L('Sahara Desert'),'l'), LB(293,100,350,50,L('River Nile'),'r'), LB(330,196,360,250,L('Kenya'),'r'), LB(80,176,10,176,L('Equator'),'r'), LB(80,100,10,76,L('Tropic of Cancer'),'r'), LB(80,250,10,262,L('Tropic of Capricorn'),'r')].map((x) => x) }) },
+ { key: 'africa_map', title: 'Outline map of Africa', rx: 'map of africa|outline of africa|continent of africa|sahara desert|nile river|equator|tropic of cancer', draw: (L) => {
+   // country borders: Natural Earth (public domain), scripts/linedraw/africa_data.json; Kenya shaded
+   const AD = require('./africa_data.json'), X = (lo) => +(60 + (lo + 17.6) * 4).toFixed(1), Y = (la) => +(4 + (37.4 - la) * 4).toFixed(1);
+   const nile = `M${X(32.5)},${Y(0.3)} C${X(31.6)},${Y(3)} ${X(31.7)},${Y(5)} ${X(31.6)},${Y(7)} S${X(32.5)},${Y(13)} ${X(32.5)},${Y(15.6)} S${X(34)},${Y(19)} ${X(32.8)},${Y(22)} S${X(32.5)},${Y(26)} ${X(31.3)},${Y(30)} L${X(31)},${Y(31.5)}`;
+   return {
+   layers: [AD.countries.map((d) => P(d, '#fff', 1)).join('') + P(AD.kenya, '#fff', 1),
+     LN(X(-17.6), Y(0), X(51.4), Y(0), 1.5) + DASH(`M${X(-17.6)},${Y(23.4)} L${X(51.4)},${Y(23.4)}`) + DASH(`M${X(-17.6)},${Y(-23.4)} L${X(51.4)},${Y(-23.4)}`),
+     P(AD.kenya, '#bbb', 1.5) + E(X(8), Y(23), 62, 20, 'none', 2) + O(nile, 3)],
+   labels: [LB(X(8), Y(23), 20, 26, L('Sahara Desert'), 'l'), LB(X(32.3), Y(17), 360, 30, L('River Nile'), 'r'), LB(X(37.9), Y(0.5), 360, 214, L('Kenya'), 'r'), LB(X(-17), Y(0), 6, 150, L('Equator'), 'r'), LB(X(-14), Y(23.4), 6, 60, L('Tropic of Cancer'), 'r'), LB(X(-14), Y(-23.4), 6, 262, L('Tropic of Capricorn'), 'r')] }; } },
  { key: 'compass_rose', title: 'A compass rose', sw: true, sw_title: 'Dira', rx: 'compass rose|compass directions|cardinal points|north.east|north.west|south.east|south.west', rx_sw: 'dira|pande kuu|kaskazini|kusini', draw: (L) => ({
    layers: [C(200,150,100,'none',2.5), PG('200,40 216,134 200,150 184,134', '#000') + PG('200,260 216,166 200,150 184,166', '#fff') + PG('90,150 184,134 200,150 184,166', '#fff') + PG('310,150 216,134 200,150 216,166', '#fff'), PG('130,80 188,138 200,150 162,162', '#fff', 2) + PG('270,80 212,138 200,150 238,162', '#fff', 2) + PG('130,220 188,162 200,150 162,138', '#fff', 2) + PG('270,220 212,162 200,150 238,138', '#fff', 2)],
    labels: [T(200,34,L('N'),'middle',20), T(200,288,L('S'),'middle',20), T(332,156,L('E'),'start',20), T(66,156,L('W'),'end',20), T(278,66,L('NE'),'start',16), T(122,66,L('NW'),'end',16), T(278,242,L('SE'),'start',16), T(122,242,L('SW'),'end',16)] }) },

@@ -247,7 +247,7 @@
          "full": "The squares formed by the grid lines help to find places. The vertical lines are eastings and the horizontal lines are northings. A four-figure grid reference gives the square: read the easting (across) first, then the northing (up). Example: 2 3 means easting 23 and northing 45, written 2345. A six-figure reference is more exact: estimate tenths between the lines. Remember: along the corridor, then up the stairs."
         },
         {
-         "say": "Pictures for this part: Books, Ball above a box.",
+         "say": "Pictures for this part: Dictionary, Dictionary.",
          "ops": [
           {
            "o": "w",
@@ -272,7 +272,7 @@
           },
           {
            "o": "im",
-           "src": "x_books",
+           "src": "x_dictionary",
            "x": 70,
            "y": 140,
            "w": 560,
@@ -280,7 +280,7 @@
           },
           {
            "o": "w",
-           "t": "Books",
+           "t": "Dictionary",
            "x": 350.0,
            "y": 470,
            "s": 34,
@@ -289,7 +289,7 @@
           },
           {
            "o": "im",
-           "src": "x_box",
+           "src": "x_dictionary2",
            "x": 650,
            "y": 140,
            "w": 560,
@@ -297,7 +297,7 @@
           },
           {
            "o": "w",
-           "t": "Ball above a box",
+           "t": "Dictionary",
            "x": 930.0,
            "y": 470,
            "s": 34,
@@ -315,7 +315,61 @@
        "title": "Identify features, symbols and grid references on a topographical map: worked examples",
        "beats": [
         {
-         "say": "Worked example 1. A point has easting 23 and northing 45. Write its four-figure grid reference. (1 mark)",
+         "say": "Now let us solve problems. Here are 2 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Now let us solve problems",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "2 worked problems",
+           "x": 640,
+           "y": 230,
+           "s": 48,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "easy first, trickier later",
+           "x": 640,
+           "y": 310,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "every step is shown",
+           "x": 640,
+           "y": 380,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Worked example 1. Read the grid reference of a school at easting 35 and northing 62 (Kenya 1 : 50 000 map).",
          "ops": [
           {
            "o": "w",
@@ -340,103 +394,85 @@
           },
           {
            "o": "w",
-           "t": "A point has easting 23 and northing 45. Write its",
+           "t": "Read the grid reference of a school at easting 35 and northing",
            "x": 60,
-           "y": 160,
-           "s": 36,
+           "y": 135,
+           "s": 30,
            "c": "yellow"
           },
           {
            "o": "w",
-           "t": "four-figure grid reference. (1 mark)",
+           "t": "62 (Kenya 1 : 50 000 map).",
            "x": 60,
-           "y": 208,
-           "s": 36,
+           "y": 169,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 1. 2345.",
+         "say": "Step 1. Eastings run left to right. Along the bottom.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "2345.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
+           "t": "Eastings run left to right",
+           "x": 90,
+           "y": 263,
+           "s": 34,
            "c": "blue"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "So the answer is: 2345.",
+         "say": "Step 2. Northings run bottom to top. Up the side.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
+           "t": "Northings run bottom to top",
+           "x": 90,
+           "y": 313,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Reference = 3562 (easting first). Easting then northing.",
+         "ops": [
           {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
+           "o": "w",
+           "t": "Reference = 3562 (easting first)",
+           "x": 90,
+           "y": 363,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 3562",
+         "ops": [
           {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 88,
+           "x": 70,
+           "y": 379,
+           "w": 1000,
+           "h": 54,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "2345.",
-           "x": 70,
-           "y": 190,
+           "t": "Answer: 3562",
+           "x": 90,
+           "y": 419,
            "s": 36,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Worked example 2. How do we identify features and grid references on a map?",
+         "say": "Worked example 2. Name three map symbols and their meaning.",
          "ops": [
           {
            "o": "w",
@@ -461,229 +497,76 @@
           },
           {
            "o": "w",
-           "t": "How do we identify features and grid references on a",
+           "t": "Name three map symbols and their meaning.",
            "x": 60,
-           "y": 160,
-           "s": 36,
-           "c": "yellow"
-          },
-          {
-           "o": "w",
-           "t": "map?",
-           "x": 60,
-           "y": 208,
-           "s": 36,
+           "y": 135,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 1. Use the key: blue water, green vegetation, brown contours, black roads and buildings.",
+         "say": "Step 1. Blue line: river. Water.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Use the key: blue water, green vegetation,",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "blue"
-          },
-          {
-           "o": "w",
-           "t": "brown contours, black roads and buildings.",
-           "x": 60,
-           "y": 208,
-           "s": 38,
+           "t": "Blue line: river",
+           "x": 90,
+           "y": 229,
+           "s": 34,
            "c": "blue"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 2. Physical features: rivers, hills, lakes; man-made: roads, railways, schools.",
+         "say": "Step 2. Black cross: church. Building.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Physical features: rivers, hills, lakes; man-",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "orange"
-          },
-          {
-           "o": "w",
-           "t": "made: roads, railways, schools.",
-           "x": 60,
-           "y": 208,
-           "s": 38,
+           "t": "Black cross: church",
+           "x": 90,
+           "y": 279,
+           "s": 34,
            "c": "orange"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 3. Grid reference: eastings (across) first, then northings (up).",
+         "say": "Step 3. Dotted line: footpath. Route.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 3",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Grid reference: eastings (across) first, then",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "northings (up).",
-           "x": 60,
-           "y": 208,
-           "s": 38,
+           "t": "Dotted line: footpath",
+           "x": 90,
+           "y": 329,
+           "s": 34,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "So the answer is: Summary: Use the key: blue water, green vegetation, brown contours...; Physical features: rivers, hills, lakes; man-made: roads...; Grid reference: eastings (across) first, then northings...",
+         "say": "So the answer is: River, church, footpath",
          "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
           {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 280,
+           "x": 70,
+           "y": 345,
+           "w": 1000,
+           "h": 54,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Summary: Use the key: blue water, green",
-           "x": 70,
-           "y": 190,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "vegetation, brown contours...; Physical features:",
-           "x": 70,
-           "y": 238,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "rivers, hills, lakes; man-made: roads...; Grid",
-           "x": 70,
-           "y": 286,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "reference: eastings (across) first, then",
-           "x": 70,
-           "y": 334,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "northings...",
-           "x": 70,
-           "y": 382,
+           "t": "Answer: River, church, footpath",
+           "x": 90,
+           "y": 385,
            "s": 36,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         }
-       ],
-       "auto": 1
+       ]
       }
      ]
     },
@@ -699,23 +582,30 @@
         {
          "img": "x_map",
          "label": "Map",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_compassrose",
+         "label": "Compass",
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
          "img": "x_mappin",
          "label": "Place on a map",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
-         "img": "x_river",
-         "label": "River",
-         "x": 175,
+         "img": "x_mountain",
+         "label": "Mountain",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -748,15 +638,23 @@
         "alabel": "Answer",
         "steps": [
          {
-          "line": "2345.",
-          "why": ""
+          "line": "Eastings run left to right",
+          "why": "Along the bottom."
+         },
+         {
+          "line": "Northings run bottom to top",
+          "why": "Up the side."
+         },
+         {
+          "line": "Reference = 3562 (easting first)",
+          "why": "Easting then northing."
          }
         ],
-        "answer": "2345."
+        "answer": "3562"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>A point has easting 23 and northing 45.</span><span>Write its four-figure grid reference. (1 mark)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Read the grid reference of a school at easting 35 and northing 62 (Kenya 1 : 50 000 map).</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -772,23 +670,23 @@
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Use the key: blue water, green vegetation, brown contours, black roads and buildings.",
-          "why": ""
+          "line": "Blue line: river",
+          "why": "Water."
          },
          {
-          "line": "Physical features: rivers, hills, lakes; man-made: roads, railways, schools.",
-          "why": ""
+          "line": "Black cross: church",
+          "why": "Building."
          },
          {
-          "line": "Grid reference: eastings (across) first, then northings (up).",
-          "why": ""
+          "line": "Dotted line: footpath",
+          "why": "Route."
          }
         ],
-        "answer": "Summary: Use the key: blue water, green vegetation, brown contours...; Physical features: rivers, hills, lakes; man-made: roads...; Grid reference: eastings (across) first, then northings..."
+        "answer": "River, church, footpath"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>How do we identify features and grid references on a map?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Name three map symbols and their meaning.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -933,12 +831,12 @@
            "cap": "Pictures: Grid references",
            "imgs": [
             {
-             "img": "x_books",
-             "cap": "Books"
+             "img": "x_dictionary",
+             "cap": "Dictionary"
             },
             {
-             "img": "x_box",
-             "cap": "Ball above a box"
+             "img": "x_dictionary2",
+             "cap": "Dictionary"
             }
            ]
           },
@@ -964,38 +862,45 @@
            "k": "wk",
            "n": 1,
            "q": [
-            "A point has easting 23 and northing 45.",
-            "Write its four-figure grid reference. (1 mark)"
+            "Read the grid reference of a school at easting 35 and northing 62 (Kenya 1 : 50 000 map)."
            ],
            "steps": [
             [
-             "2345.",
-             ""
+             "Eastings run left to right",
+             "Along the bottom."
+            ],
+            [
+             "Northings run bottom to top",
+             "Up the side."
+            ],
+            [
+             "Reference = 3562 (easting first)",
+             "Easting then northing."
             ]
            ],
-           "a": "2345."
+           "a": "3562"
           },
           {
            "k": "wk",
            "n": 2,
            "q": [
-            "How do we identify features and grid references on a map?"
+            "Name three map symbols and their meaning."
            ],
            "steps": [
             [
-             "Use the key: blue water, green vegetation, brown contours, black roads and buildings.",
-             ""
+             "Blue line: river",
+             "Water."
             ],
             [
-             "Physical features: rivers, hills, lakes; man-made: roads, railways, schools.",
-             ""
+             "Black cross: church",
+             "Building."
             ],
             [
-             "Grid reference: eastings (across) first, then northings (up).",
-             ""
+             "Dotted line: footpath",
+             "Route."
             ]
            ],
-           "a": "Summary: Use the key: blue water, green vegetation, brown contours...; Physical features: rivers, hills, lakes; man-made: roads...; Grid reference: eastings (across) first, then northings..."
+           "a": "River, church, footpath"
           }
          ]
         }
@@ -1266,7 +1171,7 @@
          "full": "Example: a road measures 8 cm on a map of scale 1 : 50 000. Real distance = 8 × 0.5 km = 4 km. To find an area, count the full squares and the part squares. Each grid square on a 1 : 50 000 map is 1 km by 1 km, which is 1 km². Count full squares, add half of the part squares: 20 full squares and 10 part squares gives 20 + 5 = 25 km². For conversions: 1 km² = 1 000 000 m² = 100 hectares."
         },
         {
-         "say": "Pictures for this part: Apple, Bible.",
+         "say": "Pictures for this part: Place on a map, Punctuation marks.",
          "ops": [
           {
            "o": "w",
@@ -1291,7 +1196,7 @@
           },
           {
            "o": "im",
-           "src": "x_apple",
+           "src": "x_mappin",
            "x": 70,
            "y": 140,
            "w": 560,
@@ -1299,7 +1204,7 @@
           },
           {
            "o": "w",
-           "t": "Apple",
+           "t": "Place on a map",
            "x": 350.0,
            "y": 470,
            "s": 34,
@@ -1308,7 +1213,7 @@
           },
           {
            "o": "im",
-           "src": "x_bible",
+           "src": "x_punct",
            "x": 650,
            "y": 140,
            "w": 560,
@@ -1316,7 +1221,7 @@
           },
           {
            "o": "w",
-           "t": "Bible",
+           "t": "Punctuation marks",
            "x": 930.0,
            "y": 470,
            "s": 34,
@@ -1720,23 +1625,30 @@
         {
          "img": "x_ruler",
          "label": "Ruler",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_calculator",
-         "label": "Scientific calculator",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
          "img": "x_map",
          "label": "Map",
-         "x": 175,
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_mappin",
+         "label": "Place on a map",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_punct",
+         "label": "Punctuation marks",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -1972,12 +1884,12 @@
            "cap": "Pictures: Measuring area",
            "imgs": [
             {
-             "img": "x_apple",
-             "cap": "Apple"
+             "img": "x_mappin",
+             "cap": "Place on a map"
             },
             {
-             "img": "x_bible",
-             "cap": "Bible"
+             "img": "x_punct",
+             "cap": "Punctuation marks"
             }
            ]
           },
@@ -2338,7 +2250,7 @@
          "full": "Drainage shows the water features. Rivers are blue lines, thicker downstream. A river flows from higher to lower land, and its source is on high ground. Tributaries join the main river. Lakes and swamps are shown in blue. To describe an area, say: the relief (land height and slopes), the drainage (rivers and lakes and their direction), vegetation, settlement, communications such as roads and railways, and land use. Map reading helps in planning trips, building, farming and security, and develops critical thinking."
         },
         {
-         "say": "Pictures for this part: Link, Barn.",
+         "say": "Pictures for this part: Boat on the waves, Brain.",
          "ops": [
           {
            "o": "w",
@@ -2363,7 +2275,7 @@
           },
           {
            "o": "im",
-           "src": "x_chain",
+           "src": "x_boat",
            "x": 70,
            "y": 140,
            "w": 560,
@@ -2371,7 +2283,7 @@
           },
           {
            "o": "w",
-           "t": "Link",
+           "t": "Boat on the waves",
            "x": 350.0,
            "y": 470,
            "s": 34,
@@ -2380,7 +2292,7 @@
           },
           {
            "o": "im",
-           "src": "x_barn",
+           "src": "x_brain",
            "x": 650,
            "y": 140,
            "w": 560,
@@ -2388,7 +2300,7 @@
           },
           {
            "o": "w",
-           "t": "Barn",
+           "t": "Brain",
            "x": 930.0,
            "y": 470,
            "s": 34,
@@ -2406,7 +2318,61 @@
        "title": "Describe relief and drainage and interpret the map: worked examples",
        "beats": [
         {
-         "say": "Worked example 1. Explain what close contours on a map show. (1 mark)",
+         "say": "Now let us solve problems. Here are 2 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Now let us solve problems",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "2 worked problems",
+           "x": 640,
+           "y": 230,
+           "s": 48,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "easy first, trickier later",
+           "x": 640,
+           "y": 310,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "every step is shown",
+           "x": 640,
+           "y": 380,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Worked example 1. Contours on a map are close together on the east side. What does it mean?",
          "ops": [
           {
            "o": "w",
@@ -2431,95 +2397,72 @@
           },
           {
            "o": "w",
-           "t": "Explain what close contours on a map show. (1 mark)",
+           "t": "Contours on a map are close together on the east side. What",
            "x": 60,
-           "y": 160,
-           "s": 36,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "does it mean?",
+           "x": 60,
+           "y": 169,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 1. A steep slope.",
+         "say": "Step 1. Close contours mean steep slope. Rule.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "A steep slope.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
+           "t": "Close contours mean steep slope",
+           "x": 90,
+           "y": 263,
+           "s": 34,
            "c": "blue"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "So the answer is: A steep slope.",
+         "say": "Step 2. East side is steep. Interpret.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
+           "t": "East side is steep",
+           "x": 90,
+           "y": 313,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: The east slope is steep",
+         "ops": [
           {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 88,
+           "x": 70,
+           "y": 329,
+           "w": 1000,
+           "h": 54,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "A steep slope.",
-           "x": 70,
-           "y": 190,
+           "t": "Answer: The east slope is steep",
+           "x": 90,
+           "y": 369,
            "s": 36,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Worked example 2. How do we describe relief and drainage on a map?",
+         "say": "Worked example 2. Rivers flow from 1 800 m to 1 500 m over 6 km. Find the gradient.",
          "ops": [
           {
            "o": "w",
@@ -2544,264 +2487,84 @@
           },
           {
            "o": "w",
-           "t": "How do we describe relief and drainage on a map?",
+           "t": "Rivers flow from 1 800 m to 1 500 m over 6 km. Find the",
            "x": 60,
-           "y": 160,
-           "s": 36,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "gradient.",
+           "x": 60,
+           "y": 169,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 1. Contours: close together = steep; far apart = gentle.",
+         "say": "Step 1. Drop = 300 m. Subtract.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 4",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Contours: close together = steep; far apart =",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "blue"
-          },
-          {
-           "o": "w",
-           "t": "gentle.",
-           "x": 60,
-           "y": 208,
-           "s": 38,
+           "t": "Drop = 300 m",
+           "x": 90,
+           "y": 263,
+           "s": 34,
            "c": "blue"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 2. Hills have closed contours; valleys have V-shaped contours pointing uphill.",
+         "say": "Step 2. 300 / 6 000. Convert 6 km to 6 000 m.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 4",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Hills have closed contours; valleys have",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "orange"
-          },
-          {
-           "o": "w",
-           "t": "V-shaped contours pointing uphill.",
-           "x": 60,
-           "y": 208,
-           "s": 38,
+           "t": "300 / 6 000",
+           "x": 90,
+           "y": 313,
+           "s": 34,
            "c": "orange"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 3. Drainage: rivers (blue) flow downhill; tributaries join main rivers.",
+         "say": "Step 3. = 1 : 20. Gradient.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 4",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Drainage: rivers (blue) flow downhill;",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "tributaries join main rivers.",
-           "x": 60,
-           "y": 208,
-           "s": 38,
+           "t": "= 1 : 20",
+           "x": 90,
+           "y": 363,
+           "s": 34,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 4. Describe relief, drainage, vegetation, settlement and communications.",
+         "say": "So the answer is: 1 : 20",
          "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: step 4 of 4",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Describe relief, drainage, vegetation,",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "pink"
-          },
-          {
-           "o": "w",
-           "t": "settlement and communications.",
-           "x": 60,
-           "y": 208,
-           "s": 38,
-           "c": "pink"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "So the answer is: Summary: Contours: close together = steep; far apart = gentle.; Hills have closed contours; valleys have V-shaped contours...; Drainage: rivers (blue) flow downhill; tributaries join...; Describe relief...",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
           {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 280,
+           "x": 70,
+           "y": 379,
+           "w": 1000,
+           "h": 54,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Summary: Contours: close together = steep; far",
-           "x": 70,
-           "y": 190,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "apart = gentle.; Hills have closed contours;",
-           "x": 70,
-           "y": 238,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "valleys have V-shaped contours...; Drainage:",
-           "x": 70,
-           "y": 286,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "rivers (blue) flow downhill; tributaries join...;",
-           "x": 70,
-           "y": 334,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "Describe relief...",
-           "x": 70,
-           "y": 382,
+           "t": "Answer: 1 : 20",
+           "x": 90,
+           "y": 419,
            "s": 36,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         }
-       ],
-       "auto": 1
+       ]
       }
      ]
     },
@@ -2815,25 +2578,32 @@
        "title": "Relief and Drainage Interpretation",
        "pics": [
         {
+         "img": "x_mountain",
+         "label": "Mountain",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
          "img": "x_river",
          "label": "River",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
-         "img": "x_chain",
-         "label": "Link",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "img": "x_terrace",
+         "label": "Terraces",
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
-         "img": "x_mappin",
-         "label": "Place on a map",
-         "x": 175,
+         "img": "x_boat",
+         "label": "Boat on the waves",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -2868,19 +2638,23 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_river",
+        "diagram": "x_mountain",
         "alabel": "Answer",
         "steps": [
          {
-          "line": "A steep slope.",
-          "why": ""
+          "line": "Close contours mean steep slope",
+          "why": "Rule."
+         },
+         {
+          "line": "East side is steep",
+          "why": "Interpret."
          }
         ],
-        "answer": "A steep slope."
+        "answer": "The east slope is steep"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>Explain what close contours on a map show. (1 mark)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Contours on a map are close together on the east side.</span><span>What does it mean?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -2892,31 +2666,27 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_river",
+        "diagram": "x_mountain",
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Contours: close together = steep; far apart = gentle.",
-          "why": ""
+          "line": "Drop = 300 m",
+          "why": "Subtract."
          },
          {
-          "line": "Hills have closed contours; valleys have V-shaped contours pointing uphill.",
-          "why": ""
+          "line": "300 / 6 000",
+          "why": "Convert 6 km to 6 000 m."
          },
          {
-          "line": "Drainage: rivers (blue) flow downhill; tributaries join main rivers.",
-          "why": ""
-         },
-         {
-          "line": "Describe relief, drainage, vegetation, settlement and communications.",
-          "why": ""
+          "line": "= 1 : 20",
+          "why": "Gradient."
          }
         ],
-        "answer": "Summary: Contours: close together = steep; far apart = gentle.; Hills have closed contours; valleys have V-shaped contours...; Drainage: rivers (blue) flow downhill; tributaries join...; Describe relief..."
+        "answer": "1 : 20"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>How do we describe relief and drainage on a map?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Rivers flow from 1 800 m to 1 500 m over 6 km.</span><span>Find the gradient.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -3041,6 +2811,40 @@
            ]
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "ld": 1,
+           "big": true,
+           "cap": "Draw it: A contour map of a hill",
+           "imgs": [
+            {
+             "img": "ld_contour_map_s1",
+             "cap": "Step 1"
+            },
+            {
+             "img": "ld_contour_map_s2",
+             "cap": "Step 2"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "ld": 1,
+           "big": true,
+           "cap": "Draw it: A contour map of a hill (continued)",
+           "imgs": [
+            {
+             "img": "ld_contour_map_s3",
+             "cap": "Step 3"
+            },
+            {
+             "img": "ld_contour_map",
+             "cap": "The finished drawing with labels"
+            }
+           ]
+          },
+          {
            "k": "p",
            "auto": 1,
            "p": "<b>Drainage and describing an area.</b> Drainage shows the water features. Rivers are blue lines, thicker downstream. A river flows from higher to lower land, and its source is on high ground. Tributaries join the main river. Lakes and swamps are shown in blue. To describe an area, say: the relief (land height and slopes), the drainage (rivers and lakes and their direction), vegetation, settlement, communications such as roads and railways, and land use. Map reading helps in planning trips, building, farming and security, and develops critical thinking."
@@ -3052,12 +2856,12 @@
            "cap": "Pictures: Drainage and describing an area",
            "imgs": [
             {
-             "img": "x_chain",
-             "cap": "Link"
+             "img": "x_boat",
+             "cap": "Boat on the waves"
             },
             {
-             "img": "x_barn",
-             "cap": "Barn"
+             "img": "x_brain",
+             "cap": "Brain"
             }
            ]
           },
@@ -3082,41 +2886,43 @@
            "k": "wk",
            "n": 1,
            "q": [
-            "Explain what close contours on a map show. (1 mark)"
+            "Contours on a map are close together on the east side.",
+            "What does it mean?"
            ],
            "steps": [
             [
-             "A steep slope.",
-             ""
+             "Close contours mean steep slope",
+             "Rule."
+            ],
+            [
+             "East side is steep",
+             "Interpret."
             ]
            ],
-           "a": "A steep slope."
+           "a": "The east slope is steep"
           },
           {
            "k": "wk",
            "n": 2,
            "q": [
-            "How do we describe relief and drainage on a map?"
+            "Rivers flow from 1 800 m to 1 500 m over 6 km.",
+            "Find the gradient."
            ],
            "steps": [
             [
-             "Contours: close together = steep; far apart = gentle.",
-             ""
+             "Drop = 300 m",
+             "Subtract."
             ],
             [
-             "Hills have closed contours; valleys have V-shaped contours pointing uphill.",
-             ""
+             "300 / 6 000",
+             "Convert 6 km to 6 000 m."
             ],
             [
-             "Drainage: rivers (blue) flow downhill; tributaries join main rivers.",
-             ""
-            ],
-            [
-             "Describe relief, drainage, vegetation, settlement and communications.",
-             ""
+             "= 1 : 20",
+             "Gradient."
             ]
            ],
-           "a": "Summary: Contours: close together = steep; far apart = gentle.; Hills have closed contours; valleys have V-shaped contours...; Drainage: rivers (blue) flow downhill; tributaries join...; Describe relief..."
+           "a": "1 : 20"
           }
          ]
         }

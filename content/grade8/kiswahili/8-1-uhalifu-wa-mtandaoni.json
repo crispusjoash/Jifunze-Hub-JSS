@@ -329,7 +329,7 @@
        "title": "Kuzungumza papo kwa hapo kuhusu uhalifu wa mtandaoni: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano \u0001. Papo kwa hapo inamaanisha nini? (alama 1)",
+         "say": "Mfano \u0001. Hotuba ya papo kwa hapo ya sentensi tatu kuhusu uhalifu wa mtandaoni.",
          "ops": [
           {
            "o": "w",
@@ -354,9 +354,17 @@
           },
           {
            "o": "w",
-           "t": "Papo kwa hapo inamaanisha nini? (alama 1)",
+           "t": "Hotuba ya papo kwa hapo ya sentensi tatu kuhusu",
            "x": 60,
            "y": 160,
+           "s": 36,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "uhalifu wa mtandaoni.",
+           "x": 60,
+           "y": 208,
            "s": 36,
            "c": "yellow"
           }
@@ -364,7 +372,7 @@
          "clear": true
         },
         {
-         "say": "Hatua ya \u0001. Bila maandalizi ya awali.",
+         "say": "Hatua ya \u0001. Sentensi 1: Uhalifu wa mtandaoni ni hatari. Wazo kuu.",
          "ops": [
           {
            "o": "w",
@@ -389,17 +397,283 @@
           },
           {
            "o": "w",
-           "t": "Bila maandalizi ya awali.",
+           "t": "Sentensi 1: Uhalifu wa mtandaoni ni hatari.",
            "x": 60,
            "y": 160,
            "s": 38,
            "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "Wazo kuu.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
           }
          ],
          "clear": true
         },
         {
-         "say": "Basi jibu ni: Bila maandalizi ya awali.",
+         "say": "Hatua ya \u0001. Sentensi 2: Usiweke nywila yako hadharani. Ushauri.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Mfano \u0001: hatua ya \u0002",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Sentensi 2: Usiweke nywila yako hadharani.",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "Ushauri.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Hatua ya \u0001. Sentensi 3: Tuwe waangalifu. Hitimisho.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Mfano \u0001: hatua ya \u0002",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Sentensi 3: Tuwe waangalifu.",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Hitimisho.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Basi jibu ni: Uhalifu wa mtandaoni ni hatari. Usiweke nywila yako hadharani. Tuwe waangalifu.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Mfano \u0001: jibu",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "green"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            466,
+            98
+           ],
+           "c": "green",
+           "width": 4
+          },
+          {
+           "o": "bx",
+           "x": 40,
+           "y": 140,
+           "w": 1200,
+           "h": 136,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Uhalifu wa mtandaoni ni hatari. Usiweke nywila",
+           "x": 70,
+           "y": 190,
+           "s": 36,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "yako hadharani. Tuwe waangalifu.",
+           "x": 70,
+           "y": 238,
+           "s": 36,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Mfano \u0001. Ushauri wa nywila bora ni upi?",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Mfano \u0001",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Ushauri wa nywila bora ni upi?",
+           "x": 60,
+           "y": 160,
+           "s": 36,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Hatua ya \u0001. Mchanganyiko wa herufi na namba. Kanuni.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Mfano \u0001: hatua ya \u0002",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Mchanganyiko wa herufi na namba",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "Kanuni.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Hatua ya \u0001. Isiyoeleweka kirahisi. Usalama.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Mfano \u0001: hatua ya \u0002",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Isiyoeleweka kirahisi",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "Usalama.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Basi jibu ni: Nywila yenye herufi na namba isiyoeleweka kirahisi",
          "ops": [
           {
            "o": "w",
@@ -432,224 +706,16 @@
           },
           {
            "o": "w",
-           "t": "Bila maandalizi ya awali.",
+           "t": "Nywila yenye herufi na namba isiyoeleweka kirahisi",
            "x": 70,
            "y": 190,
-           "s": 36,
-           "c": "green"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Mfano \u0001. Uzungumzaji wa papo kwa hapo ni nini?",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Mfano \u0001",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            562,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Uzungumzaji wa papo kwa hapo ni nini?",
-           "x": 60,
-           "y": 160,
-           "s": 36,
-           "c": "yellow"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Hatua ya \u0001. Kuzungumza bila maandalizi ya awali.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Mfano \u0001: hatua ya \u0002",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Kuzungumza bila maandalizi ya awali.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "blue"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Hatua ya \u0001. Chagua hoja mbili au tatu na uzipange.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Mfano \u0001: hatua ya \u0002",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Chagua hoja mbili au tatu na uzipange.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "orange"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Hatua ya \u0001. Sema kwa sauti wazi na uepuke maneno ya kujaza.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Mfano \u0001: hatua ya \u0002",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Sema kwa sauti wazi na uepuke maneno ya",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "kujaza.",
-           "x": 60,
-           "y": 208,
-           "s": 38,
-           "c": "green"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Basi jibu ni: Muhtasari: Kuzungumza bila maandalizi ya awali.; Chagua hoja mbili au tatu na uzipange.; Sema kwa sauti wazi na uepuke maneno ya kujaza.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Mfano \u0001: jibu",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
-          {
-           "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 184,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "Muhtasari: Kuzungumza bila maandalizi ya awali.;",
-           "x": 70,
-           "y": 190,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "Chagua hoja mbili au tatu na uzipange.; Sema kwa",
-           "x": 70,
-           "y": 238,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "sauti wazi na uepuke maneno ya kujaza.",
-           "x": 70,
-           "y": 286,
            "s": 36,
            "c": "green"
           }
          ],
          "clear": true
         }
-       ],
-       "auto": 1
+       ]
       }
      ]
     },
@@ -677,15 +743,15 @@
          "w": 260
         },
         {
-         "img": "x_abc",
-         "label": "Herufi",
+         "img": "x_mouth",
+         "label": "Kuzungumza",
          "x": 30,
          "y": 247,
          "w": 260
         },
         {
-         "img": "x_mouth",
-         "label": "Kuzungumza",
+         "img": "x_abc",
+         "label": "Herufi",
          "x": 350,
          "y": 240,
          "w": 260
@@ -718,15 +784,23 @@
         "alabel": "Jibu",
         "steps": [
          {
-          "line": "Bila maandalizi ya awali.",
-          "why": ""
+          "line": "Sentensi 1: Uhalifu wa mtandaoni ni hatari.",
+          "why": "Wazo kuu."
+         },
+         {
+          "line": "Sentensi 2: Usiweke nywila yako hadharani.",
+          "why": "Ushauri."
+         },
+         {
+          "line": "Sentensi 3: Tuwe waangalifu.",
+          "why": "Hitimisho."
          }
         ],
-        "answer": "Bila maandalizi ya awali."
+        "answer": "Uhalifu wa mtandaoni ni hatari. Usiweke nywila yako hadharani. Tuwe waangalifu."
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Swali</i><span>Papo kwa hapo inamaanisha nini? (alama 1)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Hotuba ya papo kwa hapo ya sentensi tatu kuhusu uhalifu wa mtandaoni.</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
        ],
        "worked": 1
@@ -742,23 +816,19 @@
         "alabel": "Jibu",
         "steps": [
          {
-          "line": "Kuzungumza bila maandalizi ya awali.",
-          "why": ""
+          "line": "Mchanganyiko wa herufi na namba",
+          "why": "Kanuni."
          },
          {
-          "line": "Chagua hoja mbili au tatu na uzipange.",
-          "why": ""
-         },
-         {
-          "line": "Sema kwa sauti wazi na uepuke maneno ya kujaza.",
-          "why": ""
+          "line": "Isiyoeleweka kirahisi",
+          "why": "Usalama."
          }
         ],
-        "answer": "Muhtasari: Kuzungumza bila maandalizi ya awali.; Chagua hoja mbili au tatu na uzipange.; Sema kwa sauti wazi na uepuke maneno ya kujaza."
+        "answer": "Nywila yenye herufi na namba isiyoeleweka kirahisi"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Swali</i><span>Uzungumzaji wa papo kwa hapo ni nini?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Ushauri wa nywila bora ni upi?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
        ],
        "worked": 1
@@ -897,37 +967,41 @@
            "k": "wk",
            "n": 1,
            "q": [
-            "Papo kwa hapo inamaanisha nini? (alama 1)"
+            "Hotuba ya papo kwa hapo ya sentensi tatu kuhusu uhalifu wa mtandaoni."
            ],
            "steps": [
             [
-             "Bila maandalizi ya awali.",
-             ""
+             "Sentensi 1: Uhalifu wa mtandaoni ni hatari.",
+             "Wazo kuu."
+            ],
+            [
+             "Sentensi 2: Usiweke nywila yako hadharani.",
+             "Ushauri."
+            ],
+            [
+             "Sentensi 3: Tuwe waangalifu.",
+             "Hitimisho."
             ]
            ],
-           "a": "Bila maandalizi ya awali."
+           "a": "Uhalifu wa mtandaoni ni hatari. Usiweke nywila yako hadharani. Tuwe waangalifu."
           },
           {
            "k": "wk",
            "n": 2,
            "q": [
-            "Uzungumzaji wa papo kwa hapo ni nini?"
+            "Ushauri wa nywila bora ni upi?"
            ],
            "steps": [
             [
-             "Kuzungumza bila maandalizi ya awali.",
-             ""
+             "Mchanganyiko wa herufi na namba",
+             "Kanuni."
             ],
             [
-             "Chagua hoja mbili au tatu na uzipange.",
-             ""
-            ],
-            [
-             "Sema kwa sauti wazi na uepuke maneno ya kujaza.",
-             ""
+             "Isiyoeleweka kirahisi",
+             "Usalama."
             ]
            ],
-           "a": "Muhtasari: Kuzungumza bila maandalizi ya awali.; Chagua hoja mbili au tatu na uzipange.; Sema kwa sauti wazi na uepuke maneno ya kujaza."
+           "a": "Nywila yenye herufi na namba isiyoeleweka kirahisi"
           }
          ]
         }
@@ -1265,7 +1339,7 @@
        "title": "Kusoma kwa kina kueleza mandhari na ploti: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano \u0001. Mandhari ni nini? (alama 1)",
+         "say": "Mfano \u0001. Tambua mandhari na ploti: \"Usiku mmoja mjini, mdukuzi alimwibia Aisha pesa mtandaoni. Alipoteza na kuripoti polisi.\" ",
          "ops": [
           {
            "o": "w",
@@ -1290,9 +1364,25 @@
           },
           {
            "o": "w",
-           "t": "Mandhari ni nini? (alama 1)",
+           "t": "Tambua mandhari na ploti: \"Usiku mmoja mjini,",
            "x": 60,
            "y": 160,
+           "s": 36,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "mdukuzi alimwibia Aisha pesa mtandaoni. Alipoteza na",
+           "x": 60,
+           "y": 208,
+           "s": 36,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "kuripoti polisi.\"",
+           "x": 60,
+           "y": 256,
            "s": 36,
            "c": "yellow"
           }
@@ -1300,7 +1390,7 @@
          "clear": true
         },
         {
-         "say": "Hatua ya \u0001. Mahali na wakati ambamo matukio hutokea.",
+         "say": "Hatua ya \u0001. Mandhari: mjini usiku. Mahali na wakati.",
          "ops": [
           {
            "o": "w",
@@ -1325,17 +1415,197 @@
           },
           {
            "o": "w",
-           "t": "Mahali na wakati ambamo matukio hutokea.",
+           "t": "Mandhari: mjini usiku",
            "x": 60,
            "y": 160,
            "s": 38,
            "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "Mahali na wakati.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
           }
          ],
          "clear": true
         },
         {
-         "say": "Basi jibu ni: Mahali na wakati ambamo matukio hutokea.",
+         "say": "Hatua ya \u0001. Ploti: wizi, hasara, kuripoti. Mfuatano.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Mfano \u0001: hatua ya \u0002",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Ploti: wizi, hasara, kuripoti",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "Mfuatano.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Basi jibu ni: Mandhari: mjini usiku; ploti: wizi, hasara, kuripoti",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Mfano \u0001: jibu",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "green"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            466,
+            98
+           ],
+           "c": "green",
+           "width": 4
+          },
+          {
+           "o": "bx",
+           "x": 40,
+           "y": 140,
+           "w": 1200,
+           "h": 136,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Mandhari: mjini usiku; ploti: wizi, hasara,",
+           "x": 70,
+           "y": 190,
+           "s": 36,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "kuripoti",
+           "x": 70,
+           "y": 238,
+           "s": 36,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Mfano \u0001. Tukio la kilele ni lipi?",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Mfano \u0001",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Tukio la kilele ni lipi?",
+           "x": 60,
+           "y": 160,
+           "s": 36,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Hatua ya \u0001. Tukio kubwa zaidi. Wizi wa pesa.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Mfano \u0001: hatua ya \u0002",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Tukio kubwa zaidi",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "Wizi wa pesa.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Basi jibu ni: Wizi wa pesa mtandaoni",
          "ops": [
           {
            "o": "w",
@@ -1368,216 +1638,16 @@
           },
           {
            "o": "w",
-           "t": "Mahali na wakati ambamo matukio hutokea.",
+           "t": "Wizi wa pesa mtandaoni",
            "x": 70,
            "y": 190,
-           "s": 36,
-           "c": "green"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Mfano \u0001. Mandhari na ploti ya shairi hutambuliwaje?",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Mfano \u0001",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            562,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Mandhari na ploti ya shairi hutambuliwaje?",
-           "x": 60,
-           "y": 160,
-           "s": 36,
-           "c": "yellow"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Hatua ya \u0001. Mandhari: mahali, wakati na hali ya mazingira.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Mfano \u0001: hatua ya \u0002",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Mandhari: mahali, wakati na hali ya mazingira.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "blue"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Hatua ya \u0001. Ploti: mwanzo, mgogoro, kilele, mwisho.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Mfano \u0001: hatua ya \u0002",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Ploti: mwanzo, mgogoro, kilele, mwisho.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "orange"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Hatua ya \u0001. Eleza sababu na matokeo na funzo.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Mfano \u0001: hatua ya \u0002",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Eleza sababu na matokeo na funzo.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "green"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Basi jibu ni: Muhtasari: Mandhari: mahali, wakati na hali ya mazingira.; Ploti: mwanzo, mgogoro, kilele, mwisho.; Eleza sababu na matokeo na funzo.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Mfano \u0001: jibu",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
-          {
-           "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 184,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "Muhtasari: Mandhari: mahali, wakati na hali ya",
-           "x": 70,
-           "y": 190,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "mazingira.; Ploti: mwanzo, mgogoro, kilele,",
-           "x": 70,
-           "y": 238,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "mwisho.; Eleza sababu na matokeo na funzo.",
-           "x": 70,
-           "y": 286,
            "s": 36,
            "c": "green"
           }
          ],
          "clear": true
         }
-       ],
-       "auto": 1
+       ]
       }
      ]
     },
@@ -1646,15 +1716,19 @@
         "alabel": "Jibu",
         "steps": [
          {
-          "line": "Mahali na wakati ambamo matukio hutokea.",
-          "why": ""
+          "line": "Mandhari: mjini usiku",
+          "why": "Mahali na wakati."
+         },
+         {
+          "line": "Ploti: wizi, hasara, kuripoti",
+          "why": "Mfuatano."
          }
         ],
-        "answer": "Mahali na wakati ambamo matukio hutokea."
+        "answer": "Mandhari: mjini usiku; ploti: wizi, hasara, kuripoti"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Swali</i><span>Mandhari ni nini? (alama 1)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Tambua mandhari na ploti: \"Usiku mmoja mjini, mdukuzi alimwibia Aisha pesa mtandaoni.</span><span>Alipoteza na kuripoti polisi.\"</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
        ],
        "worked": 1
@@ -1670,23 +1744,15 @@
         "alabel": "Jibu",
         "steps": [
          {
-          "line": "Mandhari: mahali, wakati na hali ya mazingira.",
-          "why": ""
-         },
-         {
-          "line": "Ploti: mwanzo, mgogoro, kilele, mwisho.",
-          "why": ""
-         },
-         {
-          "line": "Eleza sababu na matokeo na funzo.",
-          "why": ""
+          "line": "Tukio kubwa zaidi",
+          "why": "Wizi wa pesa."
          }
         ],
-        "answer": "Muhtasari: Mandhari: mahali, wakati na hali ya mazingira.; Ploti: mwanzo, mgogoro, kilele, mwisho.; Eleza sababu na matokeo na funzo."
+        "answer": "Wizi wa pesa mtandaoni"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Swali</i><span>Mandhari na ploti ya shairi hutambuliwaje?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Tukio la kilele ni lipi?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
        ],
        "worked": 1
@@ -1836,37 +1902,34 @@
            "k": "wk",
            "n": 1,
            "q": [
-            "Mandhari ni nini? (alama 1)"
+            "Tambua mandhari na ploti: \"Usiku mmoja mjini, mdukuzi alimwibia Aisha pesa mtandaoni.",
+            "Alipoteza na kuripoti polisi.\""
            ],
            "steps": [
             [
-             "Mahali na wakati ambamo matukio hutokea.",
-             ""
+             "Mandhari: mjini usiku",
+             "Mahali na wakati."
+            ],
+            [
+             "Ploti: wizi, hasara, kuripoti",
+             "Mfuatano."
             ]
            ],
-           "a": "Mahali na wakati ambamo matukio hutokea."
+           "a": "Mandhari: mjini usiku; ploti: wizi, hasara, kuripoti"
           },
           {
            "k": "wk",
            "n": 2,
            "q": [
-            "Mandhari na ploti ya shairi hutambuliwaje?"
+            "Tukio la kilele ni lipi?"
            ],
            "steps": [
             [
-             "Mandhari: mahali, wakati na hali ya mazingira.",
-             ""
-            ],
-            [
-             "Ploti: mwanzo, mgogoro, kilele, mwisho.",
-             ""
-            ],
-            [
-             "Eleza sababu na matokeo na funzo.",
-             ""
+             "Tukio kubwa zaidi",
+             "Wizi wa pesa."
             ]
            ],
-           "a": "Muhtasari: Mandhari: mahali, wakati na hali ya mazingira.; Ploti: mwanzo, mgogoro, kilele, mwisho.; Eleza sababu na matokeo na funzo."
+           "a": "Wizi wa pesa mtandaoni"
           }
          ]
         }
@@ -2204,7 +2267,7 @@
        "title": "Kutumia mtajo na mshazari ipasavyo: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano \u0001. Andika sentensi moja yenye mtajo. (alama 2)",
+         "say": "Mfano \u0001. Tumia mtajo: \"Mwalimu alisema Mtandao ni silaha.\" Weka nukuu.",
          "ops": [
           {
            "o": "w",
@@ -2229,9 +2292,17 @@
           },
           {
            "o": "w",
-           "t": "Andika sentensi moja yenye mtajo. (alama 2)",
+           "t": "Tumia mtajo: \"Mwalimu alisema Mtandao ni silaha.\"",
            "x": 60,
            "y": 160,
+           "s": 36,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "Weka nukuu.",
+           "x": 60,
+           "y": 208,
            "s": 36,
            "c": "yellow"
           }
@@ -2239,7 +2310,7 @@
          "clear": true
         },
         {
-         "say": "Hatua ya \u0001. Mwalimu alisema, \"Tuwe makini mtandaoni.\".",
+         "say": "Hatua ya \u0001. Mtajo (\" \") hutumika kwa maneno ya mtu. Kanuni.",
          "ops": [
           {
            "o": "w",
@@ -2264,17 +2335,68 @@
           },
           {
            "o": "w",
-           "t": "Mwalimu alisema, \"Tuwe makini mtandaoni.\"",
+           "t": "Mtajo (\" \") hutumika kwa maneno ya mtu",
            "x": 60,
            "y": 160,
            "s": 38,
            "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "Kanuni.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
           }
          ],
          "clear": true
         },
         {
-         "say": "Basi jibu ni: Mwalimu alisema, \"Tuwe makini mtandaoni.\"",
+         "say": "Hatua ya \u0001. Andika: Mwalimu alisema, \"Mtandao ni silaha.\". Sentensi.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Mfano \u0001: hatua ya \u0002",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Andika: Mwalimu alisema, \"Mtandao ni silaha.\"",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "Sentensi.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Basi jibu ni: Mwalimu alisema, \"Mtandao ni silaha.\"",
          "ops": [
           {
            "o": "w",
@@ -2307,7 +2429,7 @@
           },
           {
            "o": "w",
-           "t": "Mwalimu alisema, \"Tuwe makini mtandaoni.\"",
+           "t": "Mwalimu alisema, \"Mtandao ni silaha.\"",
            "x": 70,
            "y": 190,
            "s": 36,
@@ -2317,7 +2439,7 @@
          "clear": true
         },
         {
-         "say": "Mfano \u0001. Mtajo na mshazari hutumiwa wapi?",
+         "say": "Mfano \u0001. Tumia mshazari: \"Mwanamume au mwanamke\".",
          "ops": [
           {
            "o": "w",
@@ -2342,7 +2464,7 @@
           },
           {
            "o": "w",
-           "t": "Mtajo na mshazari hutumiwa wapi?",
+           "t": "Tumia mshazari: \"Mwanamume au mwanamke\".",
            "x": 60,
            "y": 160,
            "s": 36,
@@ -2352,7 +2474,7 @@
          "clear": true
         },
         {
-         "say": "Hatua ya \u0001. Mtajo ( \" \" ): Maneno ya mtu yalivyosemwa; majina ya vitabu.",
+         "say": "Hatua ya \u0001. Mshazari (/) hutenganisha machaguo. Kanuni.",
          "ops": [
           {
            "o": "w",
@@ -2377,7 +2499,7 @@
           },
           {
            "o": "w",
-           "t": "Mtajo ( \" \" ): Maneno ya mtu yalivyosemwa;",
+           "t": "Mshazari (/) hutenganisha machaguo",
            "x": 60,
            "y": 160,
            "s": 38,
@@ -2385,17 +2507,17 @@
           },
           {
            "o": "w",
-           "t": "majina ya vitabu",
+           "t": "Kanuni.",
            "x": 60,
-           "y": 208,
-           "s": 38,
-           "c": "blue"
+           "y": 228,
+           "s": 28,
+           "c": "grey"
           }
          ],
          "clear": true
         },
         {
-         "say": "Hatua ya \u0001. Mshazari ( / ): Chaguo, tarehe, anwani za mtandao.",
+         "say": "Hatua ya \u0001. mwanamume/mwanamke. Andika.",
          "ops": [
           {
            "o": "w",
@@ -2420,7 +2542,7 @@
           },
           {
            "o": "w",
-           "t": "Mshazari ( / ): Chaguo, tarehe, anwani za",
+           "t": "mwanamume/mwanamke",
            "x": 60,
            "y": 160,
            "s": 38,
@@ -2428,17 +2550,17 @@
           },
           {
            "o": "w",
-           "t": "mtandao",
+           "t": "Andika.",
            "x": 60,
-           "y": 208,
-           "s": 38,
-           "c": "orange"
+           "y": 228,
+           "s": 28,
+           "c": "grey"
           }
          ],
          "clear": true
         },
         {
-         "say": "Basi jibu ni: Muhtasari: Mtajo ( \" \" ): Maneno ya mtu yalivyosemwa; majina ya vitabu; Mshazari ( / ): Chaguo, tarehe, anwani za mtandao",
+         "say": "Basi jibu ni: mwanamume/mwanamke",
          "ops": [
           {
            "o": "w",
@@ -2466,38 +2588,21 @@
            "x": 40,
            "y": 140,
            "w": 1200,
-           "h": 184,
+           "h": 88,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Muhtasari: Mtajo ( \" \" ): Maneno ya mtu",
+           "t": "mwanamume/mwanamke",
            "x": 70,
            "y": 190,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "yalivyosemwa; majina ya vitabu; Mshazari ( / ):",
-           "x": 70,
-           "y": 238,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "Chaguo, tarehe, anwani za mtandao",
-           "x": 70,
-           "y": 286,
            "s": 36,
            "c": "green"
           }
          ],
          "clear": true
         }
-       ],
-       "auto": 1
+       ]
       }
      ]
     },
@@ -2563,15 +2668,19 @@
         "alabel": "Jibu",
         "steps": [
          {
-          "line": "Mwalimu alisema, \"Tuwe makini mtandaoni.\"",
-          "why": ""
+          "line": "Mtajo (\" \") hutumika kwa maneno ya mtu",
+          "why": "Kanuni."
+         },
+         {
+          "line": "Andika: Mwalimu alisema, \"Mtandao ni silaha.\"",
+          "why": "Sentensi."
          }
         ],
-        "answer": "Mwalimu alisema, \"Tuwe makini mtandaoni.\""
+        "answer": "Mwalimu alisema, \"Mtandao ni silaha.\""
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Swali</i><span>Andika sentensi moja yenye mtajo. (alama 2)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Tumia mtajo: \"Mwalimu alisema Mtandao ni silaha.\" Weka nukuu.</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
        ],
        "worked": 1
@@ -2587,19 +2696,19 @@
         "alabel": "Jibu",
         "steps": [
          {
-          "line": "Mtajo ( \" \" ): Maneno ya mtu yalivyosemwa; majina ya vitabu",
-          "why": ""
+          "line": "Mshazari (/) hutenganisha machaguo",
+          "why": "Kanuni."
          },
          {
-          "line": "Mshazari ( / ): Chaguo, tarehe, anwani za mtandao",
-          "why": ""
+          "line": "mwanamume/mwanamke",
+          "why": "Andika."
          }
         ],
-        "answer": "Muhtasari: Mtajo ( \" \" ): Maneno ya mtu yalivyosemwa; majina ya vitabu; Mshazari ( / ): Chaguo, tarehe, anwani za mtandao"
+        "answer": "mwanamume/mwanamke"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Swali</i><span>Mtajo na mshazari hutumiwa wapi?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Tumia mshazari: \"Mwanamume au mwanamke\".</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
        ],
        "worked": 1
@@ -2773,33 +2882,37 @@
            "k": "wk",
            "n": 1,
            "q": [
-            "Andika sentensi moja yenye mtajo. (alama 2)"
+            "Tumia mtajo: \"Mwalimu alisema Mtandao ni silaha.\" Weka nukuu."
            ],
            "steps": [
             [
-             "Mwalimu alisema, \"Tuwe makini mtandaoni.\"",
-             ""
+             "Mtajo (\" \") hutumika kwa maneno ya mtu",
+             "Kanuni."
+            ],
+            [
+             "Andika: Mwalimu alisema, \"Mtandao ni silaha.\"",
+             "Sentensi."
             ]
            ],
-           "a": "Mwalimu alisema, \"Tuwe makini mtandaoni.\""
+           "a": "Mwalimu alisema, \"Mtandao ni silaha.\""
           },
           {
            "k": "wk",
            "n": 2,
            "q": [
-            "Mtajo na mshazari hutumiwa wapi?"
+            "Tumia mshazari: \"Mwanamume au mwanamke\"."
            ],
            "steps": [
             [
-             "Mtajo ( \" \" ): Maneno ya mtu yalivyosemwa; majina ya vitabu",
-             ""
+             "Mshazari (/) hutenganisha machaguo",
+             "Kanuni."
             ],
             [
-             "Mshazari ( / ): Chaguo, tarehe, anwani za mtandao",
-             ""
+             "mwanamume/mwanamke",
+             "Andika."
             ]
            ],
-           "a": "Muhtasari: Mtajo ( \" \" ): Maneno ya mtu yalivyosemwa; majina ya vitabu; Mshazari ( / ): Chaguo, tarehe, anwani za mtandao"
+           "a": "mwanamume/mwanamke"
           }
          ]
         }
@@ -3137,7 +3250,61 @@
        "title": "Kutumia ngeli ya I-ZI na kufanya upatanisho wa kisarufi: mifano iliyotatuliwa",
        "beats": [
         {
-         "say": "Mfano \u0001. Weka katika wingi: \"Simu hii imeharibika.\" (ngeli ya I-ZI)",
+         "say": "Sasa tutatatua mifano. Hapa kuna mifano \u0001 ya mada hii. Tunaanza na rahisi kisha magumu zaidi. Kila hatua imeandikwa ubaoni.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Sasa tutatatua mifano",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Mifano \u0001",
+           "x": 640,
+           "y": 230,
+           "s": 48,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "rahisi kwanza, magumu baadaye",
+           "x": 640,
+           "y": 310,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "kila hatua inaonyeshwa",
+           "x": 640,
+           "y": 380,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Mfano \u0001. Ngeli ya I-ZI: \"Barua ___ imefika.\" (yangu)",
          "ops": [
           {
            "o": "w",
@@ -3162,197 +3329,64 @@
           },
           {
            "o": "w",
-           "t": "Weka katika wingi: \"Simu hii imeharibika.\" (ngeli ya",
+           "t": "Ngeli ya I-ZI: \"Barua ___ imefika.\" (yangu)",
            "x": 60,
-           "y": 160,
-           "s": 36,
-           "c": "yellow"
-          },
-          {
-           "o": "w",
-           "t": "I-ZI)",
-           "x": 60,
-           "y": 208,
-           "s": 36,
+           "y": 135,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Hatua ya \u0001. \"Simu\" haibadiliki katika wingi. Nomino za I-ZI hubaki vilevile.",
+         "say": "Hatua ya \u0001. Barua ni I-ZI. Ngeli.",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano \u0001: hatua ya \u0002",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "\"Simu\" haibadiliki katika wingi",
-           "x": 60,
-           "y": 160,
-           "s": 38,
+           "t": "Barua ni I-ZI",
+           "x": 90,
+           "y": 229,
+           "s": 34,
            "c": "blue"
-          },
-          {
-           "o": "w",
-           "t": "Nomino za I-ZI hubaki vilevile.",
-           "x": 60,
-           "y": 228,
-           "s": 28,
-           "c": "grey"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Hatua ya \u0001. \"hii\" inakuwa \"hizi\". Kionyeshi cha wingi.",
+         "say": "Hatua ya \u0001. Kiambishi: y- kwa umoja. Upatanisho.",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano \u0001: hatua ya \u0002",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "\"hii\" inakuwa \"hizi\"",
-           "x": 60,
-           "y": 160,
-           "s": 38,
+           "t": "Kiambishi: y- kwa umoja",
+           "x": 90,
+           "y": 279,
+           "s": 34,
            "c": "orange"
-          },
-          {
-           "o": "w",
-           "t": "Kionyeshi cha wingi.",
-           "x": 60,
-           "y": 228,
-           "s": 28,
-           "c": "grey"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Hatua ya \u0001. \"imeharibika\" inakuwa \"zimeharibika\". Kiambishi i- kinakuwa zi-.",
+         "say": "Basi jibu ni: Barua yangu imefika.",
          "ops": [
-          {
-           "o": "w",
-           "t": "Mfano \u0001: hatua ya \u0002",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "\"imeharibika\" inakuwa \"zimeharibika\"",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "Kiambishi i- kinakuwa zi-.",
-           "x": 60,
-           "y": 228,
-           "s": 28,
-           "c": "grey"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Basi jibu ni: Simu hizi zimeharibika.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Mfano \u0001: jibu",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
           {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 88,
+           "x": 70,
+           "y": 295,
+           "w": 1000,
+           "h": 54,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Simu hizi zimeharibika.",
-           "x": 70,
-           "y": 190,
+           "t": "Jibu: Barua yangu imefika.",
+           "x": 90,
+           "y": 335,
            "s": 36,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Mfano \u0001. Weka katika wingi: \"Meza ile ni kubwa.\"",
+         "say": "Mfano \u0001. Wingi: \"Barua ___ zimefika.\" (zangu)",
          "ops": [
           {
            "o": "w",
@@ -3377,401 +3411,61 @@
           },
           {
            "o": "w",
-           "t": "Weka katika wingi: \"Meza ile ni kubwa.\"",
+           "t": "Wingi: \"Barua ___ zimefika.\" (zangu)",
            "x": 60,
-           "y": 160,
-           "s": 36,
+           "y": 135,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Hatua ya \u0001. \"Meza\" haibadiliki. I-ZI.",
+         "say": "Hatua ya \u0001. Wingi wa I-ZI: z-. Kanuni.",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano \u0001: hatua ya \u0002",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "\"Meza\" haibadiliki",
-           "x": 60,
-           "y": 160,
-           "s": 38,
+           "t": "Wingi wa I-ZI: z-",
+           "x": 90,
+           "y": 229,
+           "s": 34,
            "c": "blue"
-          },
-          {
-           "o": "w",
-           "t": "I-ZI.",
-           "x": 60,
-           "y": 228,
-           "s": 28,
-           "c": "grey"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Hatua ya \u0001. \"ile\" inakuwa \"zile\". Kionyeshi.",
+         "say": "Hatua ya \u0001. Barua zangu zimefika. Sentensi.",
          "ops": [
           {
            "o": "w",
-           "t": "Mfano \u0001: hatua ya \u0002",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "\"ile\" inakuwa \"zile\"",
-           "x": 60,
-           "y": 160,
-           "s": 38,
+           "t": "Barua zangu zimefika",
+           "x": 90,
+           "y": 279,
+           "s": 34,
            "c": "orange"
-          },
-          {
-           "o": "w",
-           "t": "Kionyeshi.",
-           "x": 60,
-           "y": 228,
-           "s": 28,
-           "c": "grey"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Hatua ya \u0001. \"ni kubwa\" haibadiliki. Kivumishi cha kubwa hakibadiliki katika ngeli hii.",
+         "say": "Basi jibu ni: Barua zangu zimefika.",
          "ops": [
-          {
-           "o": "w",
-           "t": "Mfano \u0001: hatua ya \u0002",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "\"ni kubwa\" haibadiliki",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "Kivumishi cha kubwa hakibadiliki katika ngeli hii.",
-           "x": 60,
-           "y": 228,
-           "s": 28,
-           "c": "grey"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Basi jibu ni: Meza zile ni kubwa.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Mfano \u0001: jibu",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
           {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 88,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "Meza zile ni kubwa.",
            "x": 70,
-           "y": 190,
+           "y": 295,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Jibu: Barua zangu zimefika.",
+           "x": 90,
+           "y": 335,
            "s": 36,
            "c": "green"
           }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Mfano \u0001. Tunga sentensi mbili za ngeli ya I-ZI, moja ya umoja na moja ya wingi.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Mfano \u0001",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            562,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Tunga sentensi mbili za ngeli ya I-ZI, moja ya umoja",
-           "x": 60,
-           "y": 160,
-           "s": 36,
-           "c": "yellow"
-          },
-          {
-           "o": "w",
-           "t": "na moja ya wingi.",
-           "x": 60,
-           "y": 208,
-           "s": 36,
-           "c": "yellow"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Hatua ya \u0001. Chagua nomino: barabara. Ni ya I-ZI.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Mfano \u0001: hatua ya \u0002",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Chagua nomino: barabara",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "blue"
-          },
-          {
-           "o": "w",
-           "t": "Ni ya I-ZI.",
-           "x": 60,
-           "y": 228,
-           "s": 28,
-           "c": "grey"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Hatua ya \u0001. Umoja. Barabara hii ni pana.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Mfano \u0001: hatua ya \u0002",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Umoja",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "orange"
-          },
-          {
-           "o": "w",
-           "t": "Barabara hii ni pana.",
-           "x": 60,
-           "y": 228,
-           "s": 28,
-           "c": "grey"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Hatua ya \u0001. Wingi. Barabara hizi ni pana.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Mfano \u0001: hatua ya \u0002",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Wingi",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "Barabara hizi ni pana.",
-           "x": 60,
-           "y": 228,
-           "s": 28,
-           "c": "grey"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Basi jibu ni: Barabara hii ni pana. Barabara hizi ni pana.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Mfano \u0001: jibu",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
-          {
-           "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 88,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "Barabara hii ni pana. Barabara hizi ni pana.",
-           "x": 70,
-           "y": 190,
-           "s": 36,
-           "c": "green"
-          }
-         ],
-         "clear": true
+         ]
         }
        ]
       }
@@ -3848,23 +3542,19 @@
         "alabel": "Jibu",
         "steps": [
          {
-          "line": "\"Simu\" haibadiliki katika wingi",
-          "why": "Nomino za I-ZI hubaki vilevile."
+          "line": "Barua ni I-ZI",
+          "why": "Ngeli."
          },
          {
-          "line": "\"hii\" inakuwa \"hizi\"",
-          "why": "Kionyeshi cha wingi."
-         },
-         {
-          "line": "\"imeharibika\" inakuwa \"zimeharibika\"",
-          "why": "Kiambishi i- kinakuwa zi-."
+          "line": "Kiambishi: y- kwa umoja",
+          "why": "Upatanisho."
          }
         ],
-        "answer": "Simu hizi zimeharibika."
+        "answer": "Barua yangu imefika."
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Swali</i><span>Weka katika wingi: \"Simu hii imeharibika.\" (ngeli ya I-ZI)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Ngeli ya I-ZI: \"Barua ___ imefika.\" (yangu)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
        ],
        "worked": 1
@@ -3880,55 +3570,19 @@
         "alabel": "Jibu",
         "steps": [
          {
-          "line": "\"Meza\" haibadiliki",
-          "why": "I-ZI."
+          "line": "Wingi wa I-ZI: z-",
+          "why": "Kanuni."
          },
          {
-          "line": "\"ile\" inakuwa \"zile\"",
-          "why": "Kionyeshi."
-         },
-         {
-          "line": "\"ni kubwa\" haibadiliki",
-          "why": "Kivumishi cha kubwa hakibadiliki katika ngeli hii."
+          "line": "Barua zangu zimefika",
+          "why": "Sentensi."
          }
         ],
-        "answer": "Meza zile ni kubwa."
+        "answer": "Barua zangu zimefika."
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Swali</i><span>Weka katika wingi: \"Meza ile ni kubwa.\"</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
-        }
-       ],
-       "worked": 1
-      },
-      {
-       "type": "npad",
-       "title": "Mfano 3",
-       "wide": true,
-       "pics": [],
-       "work": {
-        "title": "Mfano 3",
-        "diagram": "x_abc",
-        "alabel": "Jibu",
-        "steps": [
-         {
-          "line": "Chagua nomino: barabara",
-          "why": "Ni ya I-ZI."
-         },
-         {
-          "line": "Umoja",
-          "why": "Barabara hii ni pana."
-         },
-         {
-          "line": "Wingi",
-          "why": "Barabara hizi ni pana."
-         }
-        ],
-        "answer": "Barabara hii ni pana. Barabara hizi ni pana."
-       },
-       "steps": [
-        {
-         "t": "<div class=\"wk-q\"><i>Swali</i><span>Tunga sentensi mbili za ngeli ya I-ZI, moja ya umoja na moja ya wingi.</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Wingi: \"Barua ___ zimefika.\" (zangu)</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
         }
        ],
        "worked": 1
@@ -4118,67 +3772,37 @@
            "k": "wk",
            "n": 1,
            "q": [
-            "Weka katika wingi: \"Simu hii imeharibika.\" (ngeli ya I-ZI)"
+            "Ngeli ya I-ZI: \"Barua ___ imefika.\" (yangu)"
            ],
            "steps": [
             [
-             "\"Simu\" haibadiliki katika wingi",
-             "Nomino za I-ZI hubaki vilevile."
+             "Barua ni I-ZI",
+             "Ngeli."
             ],
             [
-             "\"hii\" inakuwa \"hizi\"",
-             "Kionyeshi cha wingi."
-            ],
-            [
-             "\"imeharibika\" inakuwa \"zimeharibika\"",
-             "Kiambishi i- kinakuwa zi-."
+             "Kiambishi: y- kwa umoja",
+             "Upatanisho."
             ]
            ],
-           "a": "Simu hizi zimeharibika."
+           "a": "Barua yangu imefika."
           },
           {
            "k": "wk",
            "n": 2,
            "q": [
-            "Weka katika wingi: \"Meza ile ni kubwa.\""
+            "Wingi: \"Barua ___ zimefika.\" (zangu)"
            ],
            "steps": [
             [
-             "\"Meza\" haibadiliki",
-             "I-ZI."
+             "Wingi wa I-ZI: z-",
+             "Kanuni."
             ],
             [
-             "\"ile\" inakuwa \"zile\"",
-             "Kionyeshi."
-            ],
-            [
-             "\"ni kubwa\" haibadiliki",
-             "Kivumishi cha kubwa hakibadiliki katika ngeli hii."
+             "Barua zangu zimefika",
+             "Sentensi."
             ]
            ],
-           "a": "Meza zile ni kubwa."
-          },
-          {
-           "k": "wk",
-           "n": 3,
-           "q": [
-            "Tunga sentensi mbili za ngeli ya I-ZI, moja ya umoja na moja ya wingi."
-           ],
-           "steps": [
-            [
-             "Chagua nomino: barabara",
-             "Ni ya I-ZI."
-            ],
-            [
-             "Umoja",
-             "Barabara hii ni pana."
-            ],
-            [
-             "Wingi",
-             "Barabara hizi ni pana."
-            ]
-           ],
-           "a": "Barabara hii ni pana. Barabara hizi ni pana."
+           "a": "Barua zangu zimefika."
           }
          ]
         }

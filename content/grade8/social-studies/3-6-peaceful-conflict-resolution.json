@@ -247,7 +247,7 @@
          "full": "In the community, causes include competition for scarce resources such as land, water and pasture; tribalism and discrimination; political differences and corruption; unemployment; cattle raiding; boundary disputes; and criminal gangs. Unresolved conflicts lead to anger, violence, lost lives and property and poverty. Identify the cause first, because that is the way to solve it."
         },
         {
-         "say": "Pictures for this part: Link, Clock.",
+         "say": "Pictures for this part: Clock, Cow.",
          "ops": [
           {
            "o": "w",
@@ -272,7 +272,7 @@
           },
           {
            "o": "im",
-           "src": "x_chain",
+           "src": "x_clock",
            "x": 70,
            "y": 140,
            "w": 560,
@@ -280,7 +280,7 @@
           },
           {
            "o": "w",
-           "t": "Link",
+           "t": "Clock",
            "x": 350.0,
            "y": 470,
            "s": 34,
@@ -289,7 +289,7 @@
           },
           {
            "o": "im",
-           "src": "x_clock",
+           "src": "x_cow",
            "x": 650,
            "y": 140,
            "w": 560,
@@ -297,7 +297,7 @@
           },
           {
            "o": "w",
-           "t": "Clock",
+           "t": "Cow",
            "x": 930.0,
            "y": 470,
            "s": 34,
@@ -315,7 +315,61 @@
        "title": "Identify the causes of conflicts in the family, school and community: worked examples",
        "beats": [
         {
-         "say": "Worked example 1. State two causes of conflict in school. (2 marks)",
+         "say": "Now let us solve problems. Here are 2 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Now let us solve problems",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "2 worked problems",
+           "x": 640,
+           "y": 230,
+           "s": 48,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "easy first, trickier later",
+           "x": 640,
+           "y": 310,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "every step is shown",
+           "x": 640,
+           "y": 380,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Worked example 1. Name causes of conflict at home, school and in the community.",
          "ops": [
           {
            "o": "w",
@@ -340,95 +394,77 @@
           },
           {
            "o": "w",
-           "t": "State two causes of conflict in school. (2 marks)",
+           "t": "Name causes of conflict at home, school and in the community.",
            "x": 60,
-           "y": 160,
-           "s": 36,
+           "y": 135,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 1. Bullying and rumours.",
+         "say": "Step 1. Home: unequal chores. Unfairness.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Bullying and rumours.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
+           "t": "Home: unequal chores",
+           "x": 90,
+           "y": 229,
+           "s": 34,
            "c": "blue"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "So the answer is: Bullying and rumours.",
+         "say": "Step 2. School: bullying. Misbehaviour.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
+           "t": "School: bullying",
+           "x": 90,
+           "y": 279,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Community: land disputes. Resources.",
+         "ops": [
           {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
+           "o": "w",
+           "t": "Community: land disputes",
+           "x": 90,
+           "y": 329,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: Unfairness, bullying, land",
+         "ops": [
           {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 88,
+           "x": 70,
+           "y": 345,
+           "w": 1000,
+           "h": 54,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Bullying and rumours.",
-           "x": 70,
-           "y": 190,
+           "t": "Answer: Unfairness, bullying, land",
+           "x": 90,
+           "y": 385,
            "s": 36,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Worked example 2. What are the causes of conflict?",
+         "say": "Worked example 2. Explain why communication prevents conflict.",
          "ops": [
           {
            "o": "w",
@@ -453,213 +489,63 @@
           },
           {
            "o": "w",
-           "t": "What are the causes of conflict?",
+           "t": "Explain why communication prevents conflict.",
            "x": 60,
-           "y": 160,
-           "s": 36,
+           "y": 135,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 1. Family: Poor communication, unfair treatment, property, money, drugs.",
+         "say": "Step 1. People explain their needs. Clarity.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Family: Poor communication, unfair treatment,",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "blue"
-          },
-          {
-           "o": "w",
-           "t": "property, money, drugs",
-           "x": 60,
-           "y": 208,
-           "s": 38,
+           "t": "People explain their needs",
+           "x": 90,
+           "y": 229,
+           "s": 34,
            "c": "blue"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 2. School: Bullying, rumours, theft, competition, disrespect.",
+         "say": "Step 2. Misunderstandings are cleared. Peace.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "School: Bullying, rumours, theft, competition,",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "orange"
-          },
-          {
-           "o": "w",
-           "t": "disrespect",
-           "x": 60,
-           "y": 208,
-           "s": 38,
+           "t": "Misunderstandings are cleared",
+           "x": 90,
+           "y": 279,
+           "s": 34,
            "c": "orange"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 3. Community: Land, water, pasture, tribalism, politics, unemployment, raiding.",
+         "say": "So the answer is: Clear talking prevents misunderstanding",
          "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: step 3 of 3",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Community: Land, water, pasture, tribalism,",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "politics, unemployment, raiding",
-           "x": 60,
-           "y": 208,
-           "s": 38,
-           "c": "green"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "So the answer is: Summary: Family: Poor communication, unfair treatment, property...; School: Bullying, rumours, theft, competition, disrespect; Community: Land, water, pasture, tribalism, politics...",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
           {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 232,
+           "x": 70,
+           "y": 295,
+           "w": 1000,
+           "h": 54,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Summary: Family: Poor communication, unfair",
-           "x": 70,
-           "y": 190,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "treatment, property...; School: Bullying, rumours,",
-           "x": 70,
-           "y": 238,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "theft, competition, disrespect; Community: Land,",
-           "x": 70,
-           "y": 286,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "water, pasture, tribalism, politics...",
-           "x": 70,
-           "y": 334,
+           "t": "Answer: Clear talking prevents misunderstanding",
+           "x": 90,
+           "y": 335,
            "s": 36,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         }
-       ],
-       "auto": 1
+       ]
       }
      ]
     },
@@ -673,25 +559,32 @@
        "title": "Causes of Conflicts",
        "pics": [
         {
-         "img": "x_school",
-         "label": "School",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "img": "x_bubble",
+         "label": "Conversation",
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_people",
-         "label": "A group of people",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "img": "x_handshake",
+         "label": "Handshake",
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
-         "img": "x_apple",
-         "label": "Apple",
-         "x": 175,
+         "img": "x_bank",
+         "label": "Bank",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_clock",
+         "label": "Clock",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -717,19 +610,27 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_school",
+        "diagram": "x_bubble",
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Bullying and rumours.",
-          "why": ""
+          "line": "Home: unequal chores",
+          "why": "Unfairness."
+         },
+         {
+          "line": "School: bullying",
+          "why": "Misbehaviour."
+         },
+         {
+          "line": "Community: land disputes",
+          "why": "Resources."
          }
         ],
-        "answer": "Bullying and rumours."
+        "answer": "Unfairness, bullying, land"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>State two causes of conflict in school. (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Name causes of conflict at home, school and in the community.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -741,27 +642,23 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_school",
+        "diagram": "x_bubble",
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Family: Poor communication, unfair treatment, property, money, drugs",
-          "why": ""
+          "line": "People explain their needs",
+          "why": "Clarity."
          },
          {
-          "line": "School: Bullying, rumours, theft, competition, disrespect",
-          "why": ""
-         },
-         {
-          "line": "Community: Land, water, pasture, tribalism, politics, unemployment, raiding",
-          "why": ""
+          "line": "Misunderstandings are cleared",
+          "why": "Peace."
          }
         ],
-        "answer": "Summary: Family: Poor communication, unfair treatment, property...; School: Bullying, rumours, theft, competition, disrespect; Community: Land, water, pasture, tribalism, politics..."
+        "answer": "Clear talking prevents misunderstanding"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>What are the causes of conflict?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Explain why communication prevents conflict.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -919,12 +816,12 @@
            "cap": "Pictures: In the community",
            "imgs": [
             {
-             "img": "x_chain",
-             "cap": "Link"
-            },
-            {
              "img": "x_clock",
              "cap": "Clock"
+            },
+            {
+             "img": "x_cow",
+             "cap": "Cow"
             }
            ]
           },
@@ -950,37 +847,41 @@
            "k": "wk",
            "n": 1,
            "q": [
-            "State two causes of conflict in school. (2 marks)"
+            "Name causes of conflict at home, school and in the community."
            ],
            "steps": [
             [
-             "Bullying and rumours.",
-             ""
+             "Home: unequal chores",
+             "Unfairness."
+            ],
+            [
+             "School: bullying",
+             "Misbehaviour."
+            ],
+            [
+             "Community: land disputes",
+             "Resources."
             ]
            ],
-           "a": "Bullying and rumours."
+           "a": "Unfairness, bullying, land"
           },
           {
            "k": "wk",
            "n": 2,
            "q": [
-            "What are the causes of conflict?"
+            "Explain why communication prevents conflict."
            ],
            "steps": [
             [
-             "Family: Poor communication, unfair treatment, property, money, drugs",
-             ""
+             "People explain their needs",
+             "Clarity."
             ],
             [
-             "School: Bullying, rumours, theft, competition, disrespect",
-             ""
-            ],
-            [
-             "Community: Land, water, pasture, tribalism, politics, unemployment, raiding",
-             ""
+             "Misunderstandings are cleared",
+             "Peace."
             ]
            ],
-           "a": "Summary: Family: Poor communication, unfair treatment, property...; School: Bullying, rumours, theft, competition, disrespect; Community: Land, water, pasture, tribalism, politics..."
+           "a": "Clear talking prevents misunderstanding"
           }
          ]
         }
@@ -1251,7 +1152,7 @@
          "full": "Steps in resolving a conflict: 1. Stay calm. 2. State the problem without blaming. 3. Listen to the other side without interrupting. 4. Find the real cause. 5. List possible solutions together. 6. Choose a solution that is fair to both sides. 7. Agree and carry it out. 8. Forgive and move on. Use I-statements such as I feel upset when... Avoid insults, violence and revenge. Make posters of the steps and role-play a scenario."
         },
         {
-         "say": "Pictures for this part: Mask, Theatre.",
+         "say": "Pictures for this part: Footprints, Paintbrush.",
          "ops": [
           {
            "o": "w",
@@ -1276,7 +1177,7 @@
           },
           {
            "o": "im",
-           "src": "x_mask",
+           "src": "x_footprints",
            "x": 70,
            "y": 140,
            "w": 560,
@@ -1284,7 +1185,7 @@
           },
           {
            "o": "w",
-           "t": "Mask",
+           "t": "Footprints",
            "x": 350.0,
            "y": 470,
            "s": 34,
@@ -1293,7 +1194,7 @@
           },
           {
            "o": "im",
-           "src": "x_actors",
+           "src": "x_paintbrush",
            "x": 650,
            "y": 140,
            "w": 560,
@@ -1301,7 +1202,7 @@
           },
           {
            "o": "w",
-           "t": "Theatre",
+           "t": "Paintbrush",
            "x": 930.0,
            "y": 470,
            "s": 34,
@@ -2095,25 +1996,32 @@
        "title": "Strategies for Resolving Conflicts Peacefully",
        "pics": [
         {
-         "img": "x_bubble",
-         "label": "Conversation",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_hands",
-         "label": "Helping hands",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
          "img": "x_checklist",
          "label": "Checklist",
-         "x": 175,
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_people",
+         "label": "A group of people",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_bed",
+         "label": "Sleep",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_bubble",
+         "label": "Conversation",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -2160,7 +2068,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 3",
-        "diagram": "x_bubble",
+        "diagram": "x_checklist",
         "alabel": "Answer",
         "steps": [
          {
@@ -2196,7 +2104,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 3",
-        "diagram": "x_bubble",
+        "diagram": "x_checklist",
         "alabel": "Answer",
         "steps": [
          {
@@ -2232,7 +2140,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 3 of 3",
-        "diagram": "x_bubble",
+        "diagram": "x_checklist",
         "alabel": "Answer",
         "steps": [
          {
@@ -2361,12 +2269,12 @@
            "cap": "Pictures: Steps",
            "imgs": [
             {
-             "img": "x_mask",
-             "cap": "Mask"
+             "img": "x_footprints",
+             "cap": "Footprints"
             },
             {
-             "img": "x_actors",
-             "cap": "Theatre"
+             "img": "x_paintbrush",
+             "cap": "Paintbrush"
             }
            ]
           },
@@ -2733,7 +2641,7 @@
          "full": "Empathy means putting yourself in another person's shoes and understanding how they feel. It helps us to avoid hurting others, to comfort those in trouble and to solve disagreements. A culture of peace is a way of life in which people respect each other, settle disputes without violence and work together. Peace begins with each one of us. Peace clubs, peace committees and Nyumba Kumi help in our communities."
         },
         {
-         "say": "Pictures for this part: A group of people, Apple.",
+         "say": "Pictures for this part: Beaded jewellery, Conversation.",
          "ops": [
           {
            "o": "w",
@@ -2758,7 +2666,7 @@
           },
           {
            "o": "im",
-           "src": "x_people",
+           "src": "x_beads",
            "x": 70,
            "y": 140,
            "w": 560,
@@ -2766,7 +2674,7 @@
           },
           {
            "o": "w",
-           "t": "A group of people",
+           "t": "Beaded jewellery",
            "x": 350.0,
            "y": 470,
            "s": 34,
@@ -2775,7 +2683,7 @@
           },
           {
            "o": "im",
-           "src": "x_apple",
+           "src": "x_bubble",
            "x": 650,
            "y": 140,
            "w": 560,
@@ -2783,7 +2691,7 @@
           },
           {
            "o": "w",
-           "t": "Apple",
+           "t": "Conversation",
            "x": 930.0,
            "y": 470,
            "s": 34,
@@ -2801,7 +2709,61 @@
        "title": "Build healthy relationships, show empathy and appreciate a culture of peace: worked examples",
        "beats": [
         {
-         "say": "Worked example 1. State two qualities of a healthy relationship. (2 marks)",
+         "say": "Now let us solve problems. Here are 2 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Now let us solve problems",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "2 worked problems",
+           "x": 640,
+           "y": 230,
+           "s": 48,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "easy first, trickier later",
+           "x": 640,
+           "y": 310,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "every step is shown",
+           "x": 640,
+           "y": 380,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Worked example 1. Show empathy to a classmate whose lunch was taken.",
          "ops": [
           {
            "o": "w",
@@ -2826,103 +2788,77 @@
           },
           {
            "o": "w",
-           "t": "State two qualities of a healthy relationship. (2",
+           "t": "Show empathy to a classmate whose lunch was taken.",
            "x": 60,
-           "y": 160,
-           "s": 36,
-           "c": "yellow"
-          },
-          {
-           "o": "w",
-           "t": "marks)",
-           "x": 60,
-           "y": 208,
-           "s": 36,
+           "y": 135,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 1. Respect and trust.",
+         "say": "Step 1. Listen to how she feels. Understand.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Respect and trust.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
+           "t": "Listen to how she feels",
+           "x": 90,
+           "y": 229,
+           "s": 34,
            "c": "blue"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "So the answer is: Respect and trust.",
+         "say": "Step 2. Say \"I am sorry that happened\". Express.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
+           "t": "Say \"I am sorry that happened\"",
+           "x": 90,
+           "y": 279,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Share and report to the teacher. Help.",
+         "ops": [
           {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
+           "o": "w",
+           "t": "Share and report to the teacher",
+           "x": 90,
+           "y": 329,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: Listen, comfort, help",
+         "ops": [
           {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 88,
+           "x": 70,
+           "y": 345,
+           "w": 1000,
+           "h": 54,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Respect and trust.",
-           "x": 70,
-           "y": 190,
+           "t": "Answer: Listen, comfort, help",
+           "x": 90,
+           "y": 385,
            "s": 36,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Worked example 2. How can resolving conflicts peacefully build a peaceful society?",
+         "say": "Worked example 2. Give two features of a healthy relationship.",
          "ops": [
           {
            "o": "w",
@@ -2947,256 +2883,63 @@
           },
           {
            "o": "w",
-           "t": "How can resolving conflicts peacefully build a",
+           "t": "Give two features of a healthy relationship.",
            "x": 60,
-           "y": 160,
-           "s": 36,
-           "c": "yellow"
-          },
-          {
-           "o": "w",
-           "t": "peaceful society?",
-           "x": 60,
-           "y": 208,
-           "s": 36,
+           "y": 135,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 1. Healthy relationships: respect, trust, honesty and communication.",
+         "say": "Step 1. Respect. Value others.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 4",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Healthy relationships: respect, trust, honesty",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "blue"
-          },
-          {
-           "o": "w",
-           "t": "and communication.",
-           "x": 60,
-           "y": 208,
-           "s": 38,
+           "t": "Respect",
+           "x": 90,
+           "y": 229,
+           "s": 34,
            "c": "blue"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 2. Empathy: understand other people's feelings.",
+         "say": "Step 2. Trust. Honesty.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 4",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Empathy: understand other people's feelings.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
+           "t": "Trust",
+           "x": 90,
+           "y": 279,
+           "s": 34,
            "c": "orange"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 3. A culture of peace: settle disputes without violence.",
+         "say": "So the answer is: Respect and trust",
          "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: step 3 of 4",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "A culture of peace: settle disputes without",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "violence.",
-           "x": 60,
-           "y": 208,
-           "s": 38,
-           "c": "green"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Step 4. Use peace clubs and community groups.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: step 4 of 4",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Use peace clubs and community groups.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "pink"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "So the answer is: Summary: Healthy relationships: respect, trust, honesty and...; Empathy: understand other people's feelings.; A culture of peace: settle disputes without violence.; Use peace clubs and community groups.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
           {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 280,
+           "x": 70,
+           "y": 295,
+           "w": 1000,
+           "h": 54,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Summary: Healthy relationships: respect, trust,",
-           "x": 70,
-           "y": 190,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "honesty and...; Empathy: understand other people's",
-           "x": 70,
-           "y": 238,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "feelings.; A culture of peace: settle disputes",
-           "x": 70,
-           "y": 286,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "without violence.; Use peace clubs and community",
-           "x": 70,
-           "y": 334,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "groups.",
-           "x": 70,
-           "y": 382,
+           "t": "Answer: Respect and trust",
+           "x": 90,
+           "y": 335,
            "s": 36,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         }
-       ],
-       "auto": 1
+       ]
       }
      ]
     },
@@ -3210,25 +2953,32 @@
        "title": "Healthy Relationships, Empathy and a Culture of Peace",
        "pics": [
         {
-         "img": "x_people",
-         "label": "A group of people",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "img": "x_handshake",
+         "label": "Handshake",
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_hands",
-         "label": "Helping hands",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "img": "x_heart",
+         "label": "Heart",
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
-         "img": "x_apple",
-         "label": "Apple",
-         "x": 175,
+         "img": "x_beads",
+         "label": "Beaded jewellery",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_bubble",
+         "label": "Conversation",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -3257,19 +3007,27 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_people",
+        "diagram": "x_handshake",
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Respect and trust.",
-          "why": ""
+          "line": "Listen to how she feels",
+          "why": "Understand."
+         },
+         {
+          "line": "Say \"I am sorry that happened\"",
+          "why": "Express."
+         },
+         {
+          "line": "Share and report to the teacher",
+          "why": "Help."
          }
         ],
-        "answer": "Respect and trust."
+        "answer": "Listen, comfort, help"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>State two qualities of a healthy relationship. (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Show empathy to a classmate whose lunch was taken.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -3281,31 +3039,23 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_people",
+        "diagram": "x_handshake",
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Healthy relationships: respect, trust, honesty and communication.",
-          "why": ""
+          "line": "Respect",
+          "why": "Value others."
          },
          {
-          "line": "Empathy: understand other people's feelings.",
-          "why": ""
-         },
-         {
-          "line": "A culture of peace: settle disputes without violence.",
-          "why": ""
-         },
-         {
-          "line": "Use peace clubs and community groups.",
-          "why": ""
+          "line": "Trust",
+          "why": "Honesty."
          }
         ],
-        "answer": "Summary: Healthy relationships: respect, trust, honesty and...; Empathy: understand other people's feelings.; A culture of peace: settle disputes without violence.; Use peace clubs and community groups."
+        "answer": "Respect and trust"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>How can resolving conflicts peacefully build a peaceful society?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Give two features of a healthy relationship.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -3446,12 +3196,12 @@
            "cap": "Pictures: Empathy and a culture of peace",
            "imgs": [
             {
-             "img": "x_people",
-             "cap": "A group of people"
+             "img": "x_beads",
+             "cap": "Beaded jewellery"
             },
             {
-             "img": "x_apple",
-             "cap": "Apple"
+             "img": "x_bubble",
+             "cap": "Conversation"
             }
            ]
           },
@@ -3477,41 +3227,41 @@
            "k": "wk",
            "n": 1,
            "q": [
-            "State two qualities of a healthy relationship. (2 marks)"
+            "Show empathy to a classmate whose lunch was taken."
            ],
            "steps": [
             [
-             "Respect and trust.",
-             ""
+             "Listen to how she feels",
+             "Understand."
+            ],
+            [
+             "Say \"I am sorry that happened\"",
+             "Express."
+            ],
+            [
+             "Share and report to the teacher",
+             "Help."
             ]
            ],
-           "a": "Respect and trust."
+           "a": "Listen, comfort, help"
           },
           {
            "k": "wk",
            "n": 2,
            "q": [
-            "How can resolving conflicts peacefully build a peaceful society?"
+            "Give two features of a healthy relationship."
            ],
            "steps": [
             [
-             "Healthy relationships: respect, trust, honesty and communication.",
-             ""
+             "Respect",
+             "Value others."
             ],
             [
-             "Empathy: understand other people's feelings.",
-             ""
-            ],
-            [
-             "A culture of peace: settle disputes without violence.",
-             ""
-            ],
-            [
-             "Use peace clubs and community groups.",
-             ""
+             "Trust",
+             "Honesty."
             ]
            ],
-           "a": "Summary: Healthy relationships: respect, trust, honesty and...; Empathy: understand other people's feelings.; A culture of peace: settle disputes without violence.; Use peace clubs and community groups."
+           "a": "Respect and trust"
           }
          ]
         }

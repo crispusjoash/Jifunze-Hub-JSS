@@ -146,8 +146,8 @@ def render(bd, path_prefix):
                 dr.line(pts + ([pts[0]] if o.get('close', True) else []), fill=c, width=w)
             elif k == 'bx': dr.rectangle([o['x'], o['y'], o['x'] + o['w'], o['y'] + o['h']], outline=c, width=w)
             elif k == 'w':
-                t = __import__('mathfmt').to_text(o['t']); s = o.get('s', 42); fnt = f(s * 0.8); tw = dr.textlength(t, font=fnt)
-                x = o['x'] - (tw / 2 if o.get('k') == 'center' else 0); dr.text((x, o['y'] - s * 0.75), t, fill=c, font=fnt)
+                t = __import__('mathfmt').to_text(o['t']); s = o.get('s', 42); fnt = f(s * 0.8); tw = __import__('mathfmt').text_width(dr, t, fnt)
+                x = o['x'] - (tw / 2 if o.get('k') == 'center' else 0); __import__('mathfmt').draw_text(dr, (x, o['y'] - s * 0.75), t, fnt, c)
         dr.text((20, 505), b['say'][:120], fill=(255, 255, 255), font=f(20))
         im.save('%s_%02d.png' % (path_prefix, i))
     return len(bd['beats'])
@@ -184,8 +184,8 @@ def frames(bd, prefix, outdir, maxw=1000):
                 pp = [tuple(q) for q in o['pts']]; dr.line(pp + ([pp[0]] if o.get('close', True) else []), fill=c, width=w)
             elif k == 'bx': dr.rectangle([o['x'], o['y'], o['x'] + o['w'], o['y'] + o['h']], outline=c, width=w)
             elif k == 'w':
-                t = __import__('mathfmt').to_text(o['t']); sz = max(o.get('s', 42), 30); fnt = f(sz * 0.95); tw = dr.textlength(t, font=fnt)
-                dr.text((o['x'] - (tw / 2 if o.get('k') == 'center' else 0), o['y'] - sz * 0.8), t, fill=c, font=fnt)
+                t = __import__('mathfmt').to_text(o['t']); sz = max(o.get('s', 42), 30); fnt = f(sz * 0.95); tw = __import__('mathfmt').text_width(dr, t, fnt)
+                __import__('mathfmt').draw_text(dr, (o['x'] - (tw / 2 if o.get('k') == 'center' else 0), o['y'] - sz * 0.8), t, fnt, c)
         im = im.crop(tuple(int(v) for v in box)); sc = min(1.6, maxw / im.width); im = im.resize((int(im.width * sc), int(im.height * sc)), Image.LANCZOS)
         name = '%s_%d' % (prefix, i); im.save(os.path.join(outdir, name + '.png'), optimize=True)
         say = bd['beats'][i]['say']; short = say.split('. ')[0][:60].rstrip('.') ; out.append((name, short, say))

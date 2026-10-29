@@ -9,6 +9,7 @@ W, H = 1000, 640
 INK, BL, OR, GR, PK, PU, GY = (25, 25, 25), (20, 70, 190), (215, 95, 0), (10, 125, 45), (190, 20, 110), (100, 40, 190), (205, 210, 220)
 M = '\u2212'
 _f = {}
+_SUPCH = {'ᵐ': 'm', 'ⁿ': 'n', '⁺': '+', '⁻': M, '⁰': '0', '¹': '1', '²': '2', '³': '3', '⁴': '4', '⁵': '5', '⁶': '6', '⁷': '7', '⁸': '8', '⁹': '9', 'ˣ': 'x', 'ⁱ': 'i'}
 def F(sz):
     sz = int(sz)
     if sz not in _f: _f[sz] = ImageFont.truetype('C:/Windows/Fonts/arialbd.ttf', sz)
@@ -25,7 +26,20 @@ class Cv:
         for i in range(n):
             if i % 2 == 0: s.line((a[0] + (b[0] - a[0]) * i / n, a[1] + (b[1] - a[1]) * i / n), (a[0] + (b[0] - a[0]) * (i + 1) / n, a[1] + (b[1] - a[1]) * (i + 1) / n), c, w)
     def text(s, xy, t, sz=40, c=INK, anchor='mm'):
+        if any(ch in _SUPCH for ch in t): return s._rich(xy, t, sz, c, anchor)
         s.d.text(xy, t, font=F(sz), fill=c, anchor=anchor)
+    def _rich(s, xy, t, sz, c, anchor):
+        # superscript characters (including + and the minus sign, which the font lacks) are drawn as small raised normal characters
+        runs = []
+        for ch in t:
+            up = ch in _SUPCH; ch = _SUPCH.get(ch, ch)
+            if runs and runs[-1][1] == up: runs[-1][0] += ch
+            else: runs.append([ch, up])
+        fonts = [(F(sz * 0.62) if up else F(sz)) for _, up in runs]
+        widths = [s.d.textlength(r[0], font=f) for r, f in zip(runs, fonts)]; tot = sum(widths)
+        x = xy[0] - (tot / 2 if anchor[0] == 'm' else tot if anchor[0] == 'r' else 0); base = xy[1] + sz * 0.34
+        for (txt, up), f, w in zip(runs, fonts, widths):
+            s.d.text((x, base - (sz * 0.40 if up else 0)), txt, font=f, fill=c, anchor='ls'); x += w
     def dot(s, p, c=INK, r=11): s.d.ellipse([p[0] - r, p[1] - r, p[0] + r, p[1] + r], fill=c)
     def ring(s, p, c=INK, r=13, w=6): s.d.ellipse([p[0] - r, p[1] - r, p[0] + r, p[1] + r], fill=(255, 255, 255), outline=c, width=w)
     def arrow(s, a, b, c=INK, w=7, h=26):

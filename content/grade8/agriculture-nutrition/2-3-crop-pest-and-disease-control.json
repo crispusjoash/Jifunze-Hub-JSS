@@ -1007,23 +1007,30 @@
         {
          "img": "x_insect",
          "label": "Insect pest",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_kale",
+         "label": "Kale",
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
          "img": "x_germ",
          "label": "Germ",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
          "img": "x_maize",
          "label": "Maize",
-         "x": 175,
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -1661,7 +1668,7 @@
          "full": "Chemical methods use pesticides, such as insecticides, fungicides and herbicides; they work fast but are costly, can harm people, bees and the environment, and pests can become resistant, so they are used last and carefully following the label. Botanical (natural) pesticides are made from plants such as neem, pyrethrum, garlic and chilli. Legal control includes quarantine of infected material. Choose the least harmful, cheapest effective method first and always monitor the crop."
         },
         {
-         "say": "Pictures for this part: Insect pest, Tree.",
+         "say": "Pictures for this part: Insect pest, Battery.",
          "ops": [
           {
            "o": "w",
@@ -1703,7 +1710,7 @@
           },
           {
            "o": "im",
-           "src": "x_tree",
+           "src": "x_battery",
            "x": 650,
            "y": 140,
            "w": 560,
@@ -1711,7 +1718,7 @@
           },
           {
            "o": "w",
-           "t": "Tree",
+           "t": "Battery",
            "x": 930.0,
            "y": 470,
            "s": 34,
@@ -1729,7 +1736,7 @@
        "title": "Describe methods of controlling crop pests and diseases: worked examples",
        "beats": [
         {
-         "say": "Worked example 1. State two cultural methods of pest control. (2 marks)",
+         "say": "Worked example 1. Match the pest to a control: aphids on kale, maize stalk borer, a fungal leaf spot.",
          "ops": [
           {
            "o": "w",
@@ -1754,7 +1761,7 @@
           },
           {
            "o": "w",
-           "t": "State two cultural methods of pest control. (2",
+           "t": "Match the pest to a control: aphids on kale, maize",
            "x": 60,
            "y": 160,
            "s": 36,
@@ -1762,7 +1769,7 @@
           },
           {
            "o": "w",
-           "t": "marks)",
+           "t": "stalk borer, a fungal leaf spot.",
            "x": 60,
            "y": 208,
            "s": 36,
@@ -1772,11 +1779,11 @@
          "clear": true
         },
         {
-         "say": "Step 1. Crop rotation and using resistant varieties.",
+         "say": "Step 1. Aphids: spray soapy water or neem. Biological or botanical.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Example 1: step 1 of 3",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1797,21 +1804,303 @@
           },
           {
            "o": "w",
-           "t": "Crop rotation and using resistant varieties.",
+           "t": "Aphids: spray soapy water or neem",
            "x": 60,
            "y": 160,
            "s": 38,
            "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "Biological or botanical.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
           }
          ],
          "clear": true
         },
         {
-         "say": "So the answer is: Crop rotation and using resistant varieties.",
+         "say": "Step 2. Stalk borer: crop rotation and destroying stalks. Cultural.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example 1: step 2 of 3",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Stalk borer: crop rotation and destroying",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "stalks",
+           "x": 60,
+           "y": 208,
+           "s": 38,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "Cultural.",
+           "x": 60,
+           "y": 276,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 3. Leaf spot: remove infected leaves and avoid wetting leaves. Cultural and hygiene.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example 1: step 3 of 3",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Leaf spot: remove infected leaves and avoid",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "wetting leaves",
+           "x": 60,
+           "y": 208,
+           "s": 38,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Cultural and hygiene.",
+           "x": 60,
+           "y": 276,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "So the answer is: Spray, rotate and destroy residues, remove infected leaves",
          "ops": [
           {
            "o": "w",
            "t": "Example 1: answer",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "green"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            466,
+            98
+           ],
+           "c": "green",
+           "width": 4
+          },
+          {
+           "o": "bx",
+           "x": 40,
+           "y": 140,
+           "w": 1200,
+           "h": 136,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Spray, rotate and destroy residues, remove",
+           "x": 70,
+           "y": 190,
+           "s": 36,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "infected leaves",
+           "x": 70,
+           "y": 238,
+           "s": 36,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Worked example 2. Explain how crop rotation reduces pests.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 2 of 2",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Explain how crop rotation reduces pests.",
+           "x": 60,
+           "y": 160,
+           "s": 36,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. A pest that likes one crop loses its host. Starved.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example 2: step 1 of 2",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "A pest that likes one crop loses its host",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "Starved.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Its numbers fall before the next crop. Less damage.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example 2: step 2 of 2",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Its numbers fall before the next crop",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "Less damage.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "So the answer is: Breaks the pest cycle",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example 2: answer",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1840,350 +2129,16 @@
           },
           {
            "o": "w",
-           "t": "Crop rotation and using resistant varieties.",
+           "t": "Breaks the pest cycle",
            "x": 70,
            "y": 190,
-           "s": 36,
-           "c": "green"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Worked example 2. How are crop pests and diseases controlled?",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Worked example 2 of 2",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            562,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "How are crop pests and diseases controlled?",
-           "x": 60,
-           "y": 160,
-           "s": 36,
-           "c": "yellow"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Step 1. Cultural: Crop rotation, resistant varieties, clean seeds, spacing, weeding, removing infected plants.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: step 1 of 5",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Cultural: Crop rotation, resistant varieties,",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "blue"
-          },
-          {
-           "o": "w",
-           "t": "clean seeds, spacing, weeding, removing",
-           "x": 60,
-           "y": 208,
-           "s": 38,
-           "c": "blue"
-          },
-          {
-           "o": "w",
-           "t": "infected plants",
-           "x": 60,
-           "y": 256,
-           "s": 38,
-           "c": "blue"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Step 2. Physical: Hand picking, traps, nets, scarecrows.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: step 2 of 5",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Physical: Hand picking, traps, nets,",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "orange"
-          },
-          {
-           "o": "w",
-           "t": "scarecrows",
-           "x": 60,
-           "y": 208,
-           "s": 38,
-           "c": "orange"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Step 3. Biological: Natural enemies such as ladybirds; Bt.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: step 3 of 5",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Biological: Natural enemies such as ladybirds;",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "Bt",
-           "x": 60,
-           "y": 208,
-           "s": 38,
-           "c": "green"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Step 4. Botanical: Neem, pyrethrum, garlic, chilli sprays.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: step 4 of 5",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Botanical: Neem, pyrethrum, garlic, chilli",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "pink"
-          },
-          {
-           "o": "w",
-           "t": "sprays",
-           "x": 60,
-           "y": 208,
-           "s": 38,
-           "c": "pink"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Step 5. Chemical: Insecticides, fungicides, herbicides (follow the label).",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: step 5 of 5",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Chemical: Insecticides, fungicides, herbicides",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "yellow"
-          },
-          {
-           "o": "w",
-           "t": "(follow the label)",
-           "x": 60,
-           "y": 208,
-           "s": 38,
-           "c": "yellow"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "So the answer is: Summary: Cultural: Crop rotation, resistant varieties, clean seeds...; Physical: Hand picking, traps, nets, scarecrows; Biological: Natural enemies such as ladybirds; Bt; Botanical: Neem, pyrethrum, garlic...",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
-          {
-           "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 280,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "Summary: Cultural: Crop rotation, resistant",
-           "x": 70,
-           "y": 190,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "varieties, clean seeds...; Physical: Hand picking,",
-           "x": 70,
-           "y": 238,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "traps, nets, scarecrows; Biological: Natural",
-           "x": 70,
-           "y": 286,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "enemies such as ladybirds; Bt; Botanical: Neem,",
-           "x": 70,
-           "y": 334,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "pyrethrum, garlic...",
-           "x": 70,
-           "y": 382,
            "s": 36,
            "c": "green"
           }
          ],
          "clear": true
         }
-       ],
-       "auto": 1
+       ]
       }
      ]
     },
@@ -2197,25 +2152,32 @@
        "title": "Methods of Controlling Pests and Diseases",
        "pics": [
         {
-         "img": "x_neem",
-         "label": "Neem leaves",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
          "img": "x_spray",
          "label": "Spray bottle",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_neem",
+         "label": "Neem leaves",
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
          "img": "x_insect",
          "label": "Insect pest",
-         "x": 175,
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_battery",
+         "label": "Battery",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -2241,19 +2203,27 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_neem",
+        "diagram": "x_spray",
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Crop rotation and using resistant varieties.",
-          "why": ""
+          "line": "Aphids: spray soapy water or neem",
+          "why": "Biological or botanical."
+         },
+         {
+          "line": "Stalk borer: crop rotation and destroying stalks",
+          "why": "Cultural."
+         },
+         {
+          "line": "Leaf spot: remove infected leaves and avoid wetting leaves",
+          "why": "Cultural and hygiene."
          }
         ],
-        "answer": "Crop rotation and using resistant varieties."
+        "answer": "Spray, rotate and destroy residues, remove infected leaves"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>State two cultural methods of pest control. (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Match the pest to a control: aphids on kale, maize stalk borer, a fungal leaf spot.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -2265,35 +2235,23 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_neem",
+        "diagram": "x_spray",
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Cultural: Crop rotation, resistant varieties, clean seeds, spacing, weeding, removing infected plants",
-          "why": ""
+          "line": "A pest that likes one crop loses its host",
+          "why": "Starved."
          },
          {
-          "line": "Physical: Hand picking, traps, nets, scarecrows",
-          "why": ""
-         },
-         {
-          "line": "Biological: Natural enemies such as ladybirds; Bt",
-          "why": ""
-         },
-         {
-          "line": "Botanical: Neem, pyrethrum, garlic, chilli sprays",
-          "why": ""
-         },
-         {
-          "line": "Chemical: Insecticides, fungicides, herbicides (follow the label)",
-          "why": ""
+          "line": "Its numbers fall before the next crop",
+          "why": "Less damage."
          }
         ],
-        "answer": "Summary: Cultural: Crop rotation, resistant varieties, clean seeds...; Physical: Hand picking, traps, nets, scarecrows; Biological: Natural enemies such as ladybirds; Bt; Botanical: Neem, pyrethrum, garlic..."
+        "answer": "Breaks the pest cycle"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>How are crop pests and diseases controlled?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Explain how crop rotation reduces pests.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -2437,8 +2395,8 @@
              "cap": "Insect pest"
             },
             {
-             "img": "x_tree",
-             "cap": "Tree"
+             "img": "x_battery",
+             "cap": "Battery"
             }
            ]
           },
@@ -2464,45 +2422,41 @@
            "k": "wk",
            "n": 1,
            "q": [
-            "State two cultural methods of pest control. (2 marks)"
+            "Match the pest to a control: aphids on kale, maize stalk borer, a fungal leaf spot."
            ],
            "steps": [
             [
-             "Crop rotation and using resistant varieties.",
-             ""
+             "Aphids: spray soapy water or neem",
+             "Biological or botanical."
+            ],
+            [
+             "Stalk borer: crop rotation and destroying stalks",
+             "Cultural."
+            ],
+            [
+             "Leaf spot: remove infected leaves and avoid wetting leaves",
+             "Cultural and hygiene."
             ]
            ],
-           "a": "Crop rotation and using resistant varieties."
+           "a": "Spray, rotate and destroy residues, remove infected leaves"
           },
           {
            "k": "wk",
            "n": 2,
            "q": [
-            "How are crop pests and diseases controlled?"
+            "Explain how crop rotation reduces pests."
            ],
            "steps": [
             [
-             "Cultural: Crop rotation, resistant varieties, clean seeds, spacing, weeding, removing infected plants",
-             ""
+             "A pest that likes one crop loses its host",
+             "Starved."
             ],
             [
-             "Physical: Hand picking, traps, nets, scarecrows",
-             ""
-            ],
-            [
-             "Biological: Natural enemies such as ladybirds; Bt",
-             ""
-            ],
-            [
-             "Botanical: Neem, pyrethrum, garlic, chilli sprays",
-             ""
-            ],
-            [
-             "Chemical: Insecticides, fungicides, herbicides (follow the label)",
-             ""
+             "Its numbers fall before the next crop",
+             "Less damage."
             ]
            ],
-           "a": "Summary: Cultural: Crop rotation, resistant varieties, clean seeds...; Physical: Hand picking, traps, nets, scarecrows; Biological: Natural enemies such as ladybirds; Bt; Botanical: Neem, pyrethrum, garlic..."
+           "a": "Breaks the pest cycle"
           }
          ]
         }
@@ -2773,7 +2727,7 @@
          "full": "Safety: wear protective clothing, such as gloves, boots, an overall, a mask and goggles; mix in the open air, using a measure and a clean container; never eat, drink or smoke while spraying; spray with the wind blowing away from you, not against the wind and not when it is windy or about to rain; do not spray near water sources; wash after spraying and wash the clothes separately; store pesticides in labelled, locked containers away from children and food; observe the waiting period before harvesting; and dispose of empty containers safely. Keep records of the sprays."
         },
         {
-         "say": "Pictures for this part: Water drop, Bowl of food.",
+         "say": "Pictures for this part: Bowl of food, Calendar.",
          "ops": [
           {
            "o": "w",
@@ -2798,7 +2752,7 @@
           },
           {
            "o": "im",
-           "src": "x_drop",
+           "src": "x_bowl",
            "x": 70,
            "y": 140,
            "w": 560,
@@ -2806,7 +2760,7 @@
           },
           {
            "o": "w",
-           "t": "Water drop",
+           "t": "Bowl of food",
            "x": 350.0,
            "y": 470,
            "s": 34,
@@ -2815,7 +2769,7 @@
           },
           {
            "o": "im",
-           "src": "x_bowl",
+           "src": "x_calendar",
            "x": 650,
            "y": 140,
            "w": 560,
@@ -2823,7 +2777,7 @@
           },
           {
            "o": "w",
-           "t": "Bowl of food",
+           "t": "Calendar",
            "x": 930.0,
            "y": 470,
            "s": 34,
@@ -3163,6 +3117,399 @@
          ]
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Prepare and apply safe pest control mixtures and observe safety: worked examples",
+       "beats": [
+        {
+         "say": "Worked example 1. A neem extract is mixed 100 mL in 10 L of water. How much extract is needed for 20 L?",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 1 of 2",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "A neem extract is mixed 100 mL in 10 L of water. How",
+           "x": 60,
+           "y": 160,
+           "s": 36,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "much extract is needed for 20 L?",
+           "x": 60,
+           "y": 208,
+           "s": 36,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. Ratio = 100 mL : 10 L. Dose per litre = 10 mL.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example 1: step 1 of 2",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Ratio = 100 mL : 10 L",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "Dose per litre = 10 mL.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. 20 L x 10 mL = 200 mL. Scale up.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example 1: step 2 of 2",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "20 L x 10 mL = 200 mL",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "Scale up.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "So the answer is: 200 mL",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example 1: answer",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "green"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            466,
+            98
+           ],
+           "c": "green",
+           "width": 4
+          },
+          {
+           "o": "bx",
+           "x": 40,
+           "y": 140,
+           "w": 1200,
+           "h": 88,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "200 mL",
+           "x": 70,
+           "y": 190,
+           "s": 36,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Worked example 2. List safety rules when preparing a spray.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 2 of 2",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "List safety rules when preparing a spray.",
+           "x": 60,
+           "y": 160,
+           "s": 36,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. Wear gloves, a mask and long sleeves. Protect skin and lungs.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example 2: step 1 of 3",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Wear gloves, a mask and long sleeves",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "Protect skin and lungs.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Do not eat or drink while spraying. Avoid swallowing.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example 2: step 2 of 3",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Do not eat or drink while spraying",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "Avoid swallowing.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 3. Wash hands and equipment; keep away from children. After use.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example 2: step 3 of 3",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Wash hands and equipment; keep away from",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "children",
+           "x": 60,
+           "y": 208,
+           "s": 38,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "After use.",
+           "x": 60,
+           "y": 276,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "So the answer is: Protective clothing, no eating, wash up",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example 2: answer",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "green"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            466,
+            98
+           ],
+           "c": "green",
+           "width": 4
+          },
+          {
+           "o": "bx",
+           "x": 40,
+           "y": 140,
+           "w": 1200,
+           "h": 88,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Protective clothing, no eating, wash up",
+           "x": 70,
+           "y": 190,
+           "s": 36,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        }
+       ]
       }
      ]
     },
@@ -3176,25 +3523,32 @@
        "title": "Preparing and Applying Pest Control Mixtures Safely",
        "pics": [
         {
-         "img": "x_drop",
-         "label": "Water drop",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_neem",
-         "label": "Neem leaves",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "img": "x_spray",
+         "label": "Spray bottle",
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
          "img": "x_shield",
          "label": "Shield",
-         "x": 175,
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_neem",
+         "label": "Neem leaves",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_battery",
+         "label": "Battery",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -3217,7 +3571,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 3",
-        "diagram": "x_drop",
+        "diagram": "x_spray",
         "alabel": "Answer",
         "steps": [
          {
@@ -3253,7 +3607,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 3",
-        "diagram": "x_drop",
+        "diagram": "x_spray",
         "alabel": "Answer",
         "steps": [
          {
@@ -3285,7 +3639,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 3 of 3",
-        "diagram": "x_drop",
+        "diagram": "x_spray",
         "alabel": "Answer",
         "steps": [
          {
@@ -3446,12 +3800,12 @@
            "cap": "Pictures: Safety",
            "imgs": [
             {
-             "img": "x_drop",
-             "cap": "Water drop"
-            },
-            {
              "img": "x_bowl",
              "cap": "Bowl of food"
+            },
+            {
+             "img": "x_calendar",
+             "cap": "Calendar"
             }
            ]
           },
@@ -3474,53 +3828,45 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> A pesticide label says: mix 20 ml in 20 litres of water. How much pesticide is needed for 60 litres of spray?"
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "A neem extract is mixed 100 mL in 10 L of water.",
+            "How much extract is needed for 20 L?"
+           ],
+           "steps": [
+            [
+             "Ratio = 100 mL : 10 L",
+             "Dose per litre = 10 mL."
+            ],
+            [
+             "20 L x 10 mL = 200 mL",
+             "Scale up."
+            ]
+           ],
+           "a": "200 mL"
           },
           {
-           "k": "ol",
-           "items": [
-            "20 litres needs 20 ml &nbsp;<i>(Read the label.)</i>",
-            "60 litres is 60 ÷ 20 = 3 times as much &nbsp;<i>(Find the multiplier.)</i>",
-            "Pesticide = 3 × 20 ml &nbsp;<i>(Multiply.)</i>",
-            "= 60 ml &nbsp;<i>(Multiply.)</i>"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> 60 ml"
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> A knapsack sprayer holds 15 litres. A label says 10 ml per 10 litres. How much pesticide goes into one tank?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "10 ml per 10 litres = 1 ml per litre &nbsp;<i>(Find the amount for one litre.)</i>",
-            "15 litres needs 15 × 1 &nbsp;<i>(Multiply.)</i>",
-            "= 15 ml &nbsp;<i>(Multiply.)</i>"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> 15 ml"
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 3.</b> One sprayer tank covers 200 m². How many tanks are needed for a plot 40 m long and 30 m wide?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Area = 40 × 30 = 1 200 m² &nbsp;<i>(Find the plot area.)</i>",
-            "Tanks = area ÷ area per tank = 1 200 ÷ 200 &nbsp;<i>(Divide.)</i>",
-            "= 6 &nbsp;<i>(Divide.)</i>"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> 6 tanks"
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "List safety rules when preparing a spray."
+           ],
+           "steps": [
+            [
+             "Wear gloves, a mask and long sleeves",
+             "Protect skin and lungs."
+            ],
+            [
+             "Do not eat or drink while spraying",
+             "Avoid swallowing."
+            ],
+            [
+             "Wash hands and equipment; keep away from children",
+             "After use."
+            ]
+           ],
+           "a": "Protective clothing, no eating, wash up"
           }
          ]
         }

@@ -248,7 +248,7 @@
          "full": "Preventing fire: store flammable liquids in closed containers away from heat; do not overload sockets and replace damaged wires; keep paper and rubbish cleared; switch off and unplug machines; do not leave cooking or flames unattended; keep exits clear; fit smoke alarms and extinguishers; display fire safety notices; train everyone in fire drills; and have an assembly point. Fire safety protects life and property."
         },
         {
-         "say": "Pictures for this part: Shield, Apple.",
+         "say": "Pictures for this part: Copper wire, Diya lamp.",
          "ops": [
           {
            "o": "w",
@@ -273,7 +273,7 @@
           },
           {
            "o": "im",
-           "src": "x_shield",
+           "src": "x_copperwire",
            "x": 70,
            "y": 140,
            "w": 560,
@@ -281,7 +281,7 @@
           },
           {
            "o": "w",
-           "t": "Shield",
+           "t": "Copper wire",
            "x": 350.0,
            "y": 470,
            "s": 34,
@@ -290,7 +290,7 @@
           },
           {
            "o": "im",
-           "src": "x_apple",
+           "src": "x_diya",
            "x": 650,
            "y": 140,
            "w": 560,
@@ -298,7 +298,7 @@
           },
           {
            "o": "w",
-           "t": "Apple",
+           "t": "Diya lamp",
            "x": 930.0,
            "y": 470,
            "s": 34,
@@ -316,7 +316,7 @@
        "title": "Explain the causes of fire in a work environment and how to prevent it: worked examples",
        "beats": [
         {
-         "say": "Worked example 1. Name the three parts of the fire triangle. (3 marks)",
+         "say": "Worked example 1. A workshop has oily rags in a corner near a welding machine. Name the cause of fire and how to prevent it.",
          "ops": [
           {
            "o": "w",
@@ -341,9 +341,25 @@
           },
           {
            "o": "w",
-           "t": "Name the three parts of the fire triangle. (3 marks)",
+           "t": "A workshop has oily rags in a corner near a welding",
            "x": 60,
            "y": 160,
+           "s": 36,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "machine. Name the cause of fire and how to prevent",
+           "x": 60,
+           "y": 208,
+           "s": 36,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "it.",
+           "x": 60,
+           "y": 256,
            "s": 36,
            "c": "yellow"
           }
@@ -351,11 +367,11 @@
          "clear": true
         },
         {
-         "say": "Step 1. Heat, fuel and oxygen.",
+         "say": "Step 1. Fuel: oily rags burn easily. The fire triangle needs fuel.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Example 1: step 1 of 4",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -376,17 +392,162 @@
           },
           {
            "o": "w",
-           "t": "Heat, fuel and oxygen.",
+           "t": "Fuel: oily rags burn easily",
            "x": 60,
            "y": 160,
            "s": 38,
            "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "The fire triangle needs fuel.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
           }
          ],
          "clear": true
         },
         {
-         "say": "So the answer is: Heat, fuel and oxygen.",
+         "say": "Step 2. Heat: sparks from welding. Heat source.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example 1: step 2 of 4",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Heat: sparks from welding",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "Heat source.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 3. Oxygen: always in the air. Third side.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example 1: step 3 of 4",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Oxygen: always in the air",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Third side.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 4. Prevent: keep rags in a metal bin with a lid, away from sparks. Remove fuel or heat.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example 1: step 4 of 4",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Prevent: keep rags in a metal bin with a lid,",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "pink"
+          },
+          {
+           "o": "w",
+           "t": "away from sparks",
+           "x": 60,
+           "y": 208,
+           "s": 38,
+           "c": "pink"
+          },
+          {
+           "o": "w",
+           "t": "Remove fuel or heat.",
+           "x": 60,
+           "y": 276,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "So the answer is: Keep rags in a covered metal bin away from sparks",
          "ops": [
           {
            "o": "w",
@@ -419,7 +580,7 @@
           },
           {
            "o": "w",
-           "t": "Heat, fuel and oxygen.",
+           "t": "Keep rags in a covered metal bin away from sparks",
            "x": 70,
            "y": 190,
            "s": 36,
@@ -429,7 +590,7 @@
          "clear": true
         },
         {
-         "say": "Worked example 2. How can fire be prevented in a work environment?",
+         "say": "Worked example 2. List four ways of preventing fire in a work area.",
          "ops": [
           {
            "o": "w",
@@ -454,7 +615,7 @@
           },
           {
            "o": "w",
-           "t": "How can fire be prevented in a work environment?",
+           "t": "List four ways of preventing fire in a work area.",
            "x": 60,
            "y": 160,
            "s": 36,
@@ -464,11 +625,11 @@
          "clear": true
         },
         {
-         "say": "Step 1. A fire needs heat, fuel and oxygen (fire triangle).",
+         "say": "Step 1. Keep exits clear. Escape.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
+           "t": "Example 2: step 1 of 4",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -489,7 +650,7 @@
           },
           {
            "o": "w",
-           "t": "A fire needs heat, fuel and oxygen (fire",
+           "t": "Keep exits clear",
            "x": 60,
            "y": 160,
            "s": 38,
@@ -497,21 +658,21 @@
           },
           {
            "o": "w",
-           "t": "triangle).",
+           "t": "Escape.",
            "x": 60,
-           "y": 208,
-           "s": 38,
-           "c": "blue"
+           "y": 228,
+           "s": 28,
+           "c": "grey"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 2. Causes: flammable substances, electrical faults, combustible materials, naked flames.",
+         "say": "Step 2. Do not overload sockets. Overheating.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
+           "t": "Example 2: step 2 of 4",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -532,7 +693,7 @@
           },
           {
            "o": "w",
-           "t": "Causes: flammable substances, electrical",
+           "t": "Do not overload sockets",
            "x": 60,
            "y": 160,
            "s": 38,
@@ -540,21 +701,21 @@
           },
           {
            "o": "w",
-           "t": "faults, combustible materials, naked flames.",
+           "t": "Overheating.",
            "x": 60,
-           "y": 208,
-           "s": 38,
-           "c": "orange"
+           "y": 228,
+           "s": 28,
+           "c": "grey"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 3. Prevention: safe storage, no overloaded sockets, clear exits, smoke alarms, fire drills.",
+         "say": "Step 3. Store fuels in labelled safe containers. Fuel control.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 3",
+           "t": "Example 2: step 3 of 4",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -575,7 +736,7 @@
           },
           {
            "o": "w",
-           "t": "Prevention: safe storage, no overloaded",
+           "t": "Store fuels in labelled safe containers",
            "x": 60,
            "y": 160,
            "s": 38,
@@ -583,25 +744,60 @@
           },
           {
            "o": "w",
-           "t": "sockets, clear exits, smoke alarms, fire",
+           "t": "Fuel control.",
            "x": 60,
-           "y": 208,
-           "s": 38,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "drills.",
-           "x": 60,
-           "y": 256,
-           "s": 38,
-           "c": "green"
+           "y": 228,
+           "s": 28,
+           "c": "grey"
           }
          ],
          "clear": true
         },
         {
-         "say": "So the answer is: Summary: A fire needs heat, fuel and oxygen (fire triangle).; Causes: flammable substances, electrical faults...; Prevention: safe storage, no overloaded sockets, clear...",
+         "say": "Step 4. Keep extinguishers and train workers. Quick action.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example 2: step 4 of 4",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Keep extinguishers and train workers",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "pink"
+          },
+          {
+           "o": "w",
+           "t": "Quick action.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "So the answer is: Clear exits, safe sockets, safe fuel storage, extinguishers",
          "ops": [
           {
            "o": "w",
@@ -629,12 +825,12 @@
            "x": 40,
            "y": 140,
            "w": 1200,
-           "h": 232,
+           "h": 136,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Summary: A fire needs heat, fuel and oxygen (fire",
+           "t": "Clear exits, safe sockets, safe fuel storage,",
            "x": 70,
            "y": 190,
            "s": 36,
@@ -642,33 +838,16 @@
           },
           {
            "o": "w",
-           "t": "triangle).; Causes: flammable substances,",
+           "t": "extinguishers",
            "x": 70,
            "y": 238,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "electrical faults...; Prevention: safe storage, no",
-           "x": 70,
-           "y": 286,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "overloaded sockets, clear...",
-           "x": 70,
-           "y": 334,
            "s": 36,
            "c": "green"
           }
          ],
          "clear": true
         }
-       ],
-       "auto": 1
+       ]
       }
      ]
     },
@@ -682,25 +861,32 @@
        "title": "Causes and Prevention of Fire",
        "pics": [
         {
-         "img": "x_fireext",
-         "label": "Fire extinguisher",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
          "img": "x_flame",
          "label": "Flame",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_fireext",
+         "label": "Fire extinguisher",
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
          "img": "x_diya",
          "label": "Diya lamp",
-         "x": 175,
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_states",
+         "label": "Solid, liquid and gas",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -723,19 +909,31 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_fireext",
+        "diagram": "x_flame",
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Heat, fuel and oxygen.",
-          "why": ""
+          "line": "Fuel: oily rags burn easily",
+          "why": "The fire triangle needs fuel."
+         },
+         {
+          "line": "Heat: sparks from welding",
+          "why": "Heat source."
+         },
+         {
+          "line": "Oxygen: always in the air",
+          "why": "Third side."
+         },
+         {
+          "line": "Prevent: keep rags in a metal bin with a lid, away from sparks",
+          "why": "Remove fuel or heat."
          }
         ],
-        "answer": "Heat, fuel and oxygen."
+        "answer": "Keep rags in a covered metal bin away from sparks"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>Name the three parts of the fire triangle. (3 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A workshop has oily rags in a corner near a welding machine.</span><span>Name the cause of fire and how to prevent it.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -747,27 +945,31 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_fireext",
+        "diagram": "x_flame",
         "alabel": "Answer",
         "steps": [
          {
-          "line": "A fire needs heat, fuel and oxygen (fire triangle).",
-          "why": ""
+          "line": "Keep exits clear",
+          "why": "Escape."
          },
          {
-          "line": "Causes: flammable substances, electrical faults, combustible materials, naked flames.",
-          "why": ""
+          "line": "Do not overload sockets",
+          "why": "Overheating."
          },
          {
-          "line": "Prevention: safe storage, no overloaded sockets, clear exits, smoke alarms, fire drills.",
-          "why": ""
+          "line": "Store fuels in labelled safe containers",
+          "why": "Fuel control."
+         },
+         {
+          "line": "Keep extinguishers and train workers",
+          "why": "Quick action."
          }
         ],
-        "answer": "Summary: A fire needs heat, fuel and oxygen (fire triangle).; Causes: flammable substances, electrical faults...; Prevention: safe storage, no overloaded sockets, clear..."
+        "answer": "Clear exits, safe sockets, safe fuel storage, extinguishers"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>How can fire be prevented in a work environment?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>List four ways of preventing fire in a work area.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -912,12 +1114,12 @@
            "cap": "Pictures: Preventing fire",
            "imgs": [
             {
-             "img": "x_shield",
-             "cap": "Shield"
+             "img": "x_copperwire",
+             "cap": "Copper wire"
             },
             {
-             "img": "x_apple",
-             "cap": "Apple"
+             "img": "x_diya",
+             "cap": "Diya lamp"
             }
            ]
           },
@@ -943,37 +1145,54 @@
            "k": "wk",
            "n": 1,
            "q": [
-            "Name the three parts of the fire triangle. (3 marks)"
+            "A workshop has oily rags in a corner near a welding machine.",
+            "Name the cause of fire and how to prevent it."
            ],
            "steps": [
             [
-             "Heat, fuel and oxygen.",
-             ""
+             "Fuel: oily rags burn easily",
+             "The fire triangle needs fuel."
+            ],
+            [
+             "Heat: sparks from welding",
+             "Heat source."
+            ],
+            [
+             "Oxygen: always in the air",
+             "Third side."
+            ],
+            [
+             "Prevent: keep rags in a metal bin with a lid, away from sparks",
+             "Remove fuel or heat."
             ]
            ],
-           "a": "Heat, fuel and oxygen."
+           "a": "Keep rags in a covered metal bin away from sparks"
           },
           {
            "k": "wk",
            "n": 2,
            "q": [
-            "How can fire be prevented in a work environment?"
+            "List four ways of preventing fire in a work area."
            ],
            "steps": [
             [
-             "A fire needs heat, fuel and oxygen (fire triangle).",
-             ""
+             "Keep exits clear",
+             "Escape."
             ],
             [
-             "Causes: flammable substances, electrical faults, combustible materials, naked flames.",
-             ""
+             "Do not overload sockets",
+             "Overheating."
             ],
             [
-             "Prevention: safe storage, no overloaded sockets, clear exits, smoke alarms, fire drills.",
-             ""
+             "Store fuels in labelled safe containers",
+             "Fuel control."
+            ],
+            [
+             "Keep extinguishers and train workers",
+             "Quick action."
             ]
            ],
-           "a": "Summary: A fire needs heat, fuel and oxygen (fire triangle).; Causes: flammable substances, electrical faults...; Prevention: safe storage, no overloaded sockets, clear..."
+           "a": "Clear exits, safe sockets, safe fuel storage, extinguishers"
           }
          ]
         }
@@ -1244,7 +1463,7 @@
          "full": "Fire extinguishers: water extinguishers are for wood, paper and cloth but never for electrical or oil fires; foam is for flammable liquids; carbon dioxide (CO2) is for electrical fires and does not leave a mess; dry powder works on many fires; and a fire blanket smothers small fires and wraps around a person. Use the PASS method: Pull the pin, Aim at the base of the fire, Squeeze the handle, Sweep from side to side. Raise the alarm, call the fire brigade and evacuate."
         },
         {
-         "say": "Pictures for this part: Apple, Battery.",
+         "say": "Pictures for this part: Battery, Plywood layers.",
          "ops": [
           {
            "o": "w",
@@ -1269,7 +1488,7 @@
           },
           {
            "o": "im",
-           "src": "x_apple",
+           "src": "x_battery",
            "x": 70,
            "y": 140,
            "w": 560,
@@ -1277,7 +1496,7 @@
           },
           {
            "o": "w",
-           "t": "Apple",
+           "t": "Battery",
            "x": 350.0,
            "y": 470,
            "s": 34,
@@ -1286,7 +1505,7 @@
           },
           {
            "o": "im",
-           "src": "x_battery",
+           "src": "x_plywood",
            "x": 650,
            "y": 140,
            "w": 560,
@@ -1294,7 +1513,7 @@
           },
           {
            "o": "w",
-           "t": "Battery",
+           "t": "Plywood layers",
            "x": 930.0,
            "y": 470,
            "s": 34,
@@ -2058,23 +2277,30 @@
         {
          "img": "x_fireext",
          "label": "Fire extinguisher",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_flame",
-         "label": "Flame",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "img": "x_shield",
+         "label": "Shield",
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
          "img": "x_battery",
          "label": "Battery",
-         "x": 175,
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_states",
+         "label": "Solid, liquid and gas",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -2326,12 +2552,12 @@
            "cap": "Pictures: Extinguishers and PASS",
            "imgs": [
             {
-             "img": "x_apple",
-             "cap": "Apple"
-            },
-            {
              "img": "x_battery",
              "cap": "Battery"
+            },
+            {
+             "img": "x_plywood",
+             "cap": "Plywood layers"
             }
            ]
           },
@@ -2717,7 +2943,7 @@
          "full": "Securing data: use strong passwords (letters, numbers and symbols, not your name or birthday) and do not share them; install and update antivirus software; keep software up to date; make regular backups on a flash disk, external disk or cloud; lock the screen; use a firewall; encrypt sensitive data; use a surge protector or UPS; do not open unknown links or attachments; and keep devices in a safe place. Data safety is as important as fire safety."
         },
         {
-         "say": "Pictures for this part: Shield, Link.",
+         "say": "Pictures for this part: Letters, Baby shoes.",
          "ops": [
           {
            "o": "w",
@@ -2742,7 +2968,7 @@
           },
           {
            "o": "im",
-           "src": "x_shield",
+           "src": "x_abc",
            "x": 70,
            "y": 140,
            "w": 560,
@@ -2750,7 +2976,7 @@
           },
           {
            "o": "w",
-           "t": "Shield",
+           "t": "Letters",
            "x": 350.0,
            "y": 470,
            "s": 34,
@@ -2759,7 +2985,7 @@
           },
           {
            "o": "im",
-           "src": "x_chain",
+           "src": "x_babyshoes",
            "x": 650,
            "y": 140,
            "w": 560,
@@ -2767,7 +2993,7 @@
           },
           {
            "o": "w",
-           "t": "Link",
+           "t": "Baby shoes",
            "x": 930.0,
            "y": 470,
            "s": 34,
@@ -2785,7 +3011,7 @@
        "title": "Analyse threats to data in an electronic device and secure data: worked examples",
        "beats": [
         {
-         "say": "Worked example 1. State two ways of protecting data on a computer. (2 marks)",
+         "say": "Worked example 1. A school computer shows a virus warning after a learner plugs in a flash disk. Give the steps to secure the data.",
          "ops": [
           {
            "o": "w",
@@ -2810,7 +3036,7 @@
           },
           {
            "o": "w",
-           "t": "State two ways of protecting data on a computer. (2",
+           "t": "A school computer shows a virus warning after a",
            "x": 60,
            "y": 160,
            "s": 36,
@@ -2818,9 +3044,17 @@
           },
           {
            "o": "w",
-           "t": "marks)",
+           "t": "learner plugs in a flash disk. Give the steps to",
            "x": 60,
            "y": 208,
+           "s": 36,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "secure the data.",
+           "x": 60,
+           "y": 256,
            "s": 36,
            "c": "yellow"
           }
@@ -2828,11 +3062,11 @@
          "clear": true
         },
         {
-         "say": "Step 1. Using a strong password and making backups.",
+         "say": "Step 1. Remove the flash disk and disconnect from the network. Stop it spreading.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Example 1: step 1 of 4",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2853,17 +3087,162 @@
           },
           {
            "o": "w",
-           "t": "Using a strong password and making backups.",
+           "t": "Remove the flash disk and disconnect from the",
            "x": 60,
            "y": 160,
            "s": 38,
            "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "network",
+           "x": 60,
+           "y": 208,
+           "s": 38,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "Stop it spreading.",
+           "x": 60,
+           "y": 276,
+           "s": 28,
+           "c": "grey"
           }
          ],
          "clear": true
         },
         {
-         "say": "So the answer is: Using a strong password and making backups.",
+         "say": "Step 2. Run an antivirus scan and delete threats. Clean the computer.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example 1: step 2 of 4",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Run an antivirus scan and delete threats",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "Clean the computer.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 3. Restore files from a backup. Recover data.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example 1: step 3 of 4",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Restore files from a backup",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Recover data.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 4. Scan every disk before use in future. Prevention.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example 1: step 4 of 4",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Scan every disk before use in future",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "pink"
+          },
+          {
+           "o": "w",
+           "t": "Prevention.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "So the answer is: Isolate, scan, restore, scan disks",
          "ops": [
           {
            "o": "w",
@@ -2896,7 +3275,7 @@
           },
           {
            "o": "w",
-           "t": "Using a strong password and making backups.",
+           "t": "Isolate, scan, restore, scan disks",
            "x": 70,
            "y": 190,
            "s": 36,
@@ -2906,7 +3285,7 @@
          "clear": true
         },
         {
-         "say": "Worked example 2. How is data secured in an electronic device?",
+         "say": "Worked example 2. List three ways of keeping data safe.",
          "ops": [
           {
            "o": "w",
@@ -2931,7 +3310,7 @@
           },
           {
            "o": "w",
-           "t": "How is data secured in an electronic device?",
+           "t": "List three ways of keeping data safe.",
            "x": 60,
            "y": 160,
            "s": 36,
@@ -2941,11 +3320,11 @@
          "clear": true
         },
         {
-         "say": "Step 1. Threats: malware, hacking, phishing, theft, accidental deletion, power surges.",
+         "say": "Step 1. Use strong passwords. Prevent access.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 4",
+           "t": "Example 2: step 1 of 3",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2966,7 +3345,7 @@
           },
           {
            "o": "w",
-           "t": "Threats: malware, hacking, phishing, theft,",
+           "t": "Use strong passwords",
            "x": 60,
            "y": 160,
            "s": 38,
@@ -2974,21 +3353,21 @@
           },
           {
            "o": "w",
-           "t": "accidental deletion, power surges.",
+           "t": "Prevent access.",
            "x": 60,
-           "y": 208,
-           "s": 38,
-           "c": "blue"
+           "y": 228,
+           "s": 28,
+           "c": "grey"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 2. Protect with strong passwords, antivirus and updates.",
+         "say": "Step 2. Back up to another drive or cloud. Prevent loss.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 4",
+           "t": "Example 2: step 2 of 3",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3009,7 +3388,7 @@
           },
           {
            "o": "w",
-           "t": "Protect with strong passwords, antivirus and",
+           "t": "Back up to another drive or cloud",
            "x": 60,
            "y": 160,
            "s": 38,
@@ -3017,21 +3396,21 @@
           },
           {
            "o": "w",
-           "t": "updates.",
+           "t": "Prevent loss.",
            "x": 60,
-           "y": 208,
-           "s": 38,
-           "c": "orange"
+           "y": 228,
+           "s": 28,
+           "c": "grey"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 3. Back up data; lock the screen; use a firewall.",
+         "say": "Step 3. Keep antivirus updated. Block malware.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 4",
+           "t": "Example 2: step 3 of 3",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3052,52 +3431,25 @@
           },
           {
            "o": "w",
-           "t": "Back up data; lock the screen; use a firewall.",
+           "t": "Keep antivirus updated",
            "x": 60,
            "y": 160,
            "s": 38,
            "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Block malware.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 4. Do not open unknown links.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: step 4 of 4",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Do not open unknown links.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "pink"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "So the answer is: Summary: Threats: malware, hacking, phishing, theft, accidental...; Protect with strong passwords, antivirus and updates.; Back up data; lock the screen; use a firewall.; Do not open unknown links.",
+         "say": "So the answer is: Passwords, backups, antivirus",
          "ops": [
           {
            "o": "w",
@@ -3125,54 +3477,21 @@
            "x": 40,
            "y": 140,
            "w": 1200,
-           "h": 280,
+           "h": 88,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Summary: Threats: malware, hacking, phishing,",
+           "t": "Passwords, backups, antivirus",
            "x": 70,
            "y": 190,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "theft, accidental...; Protect with strong",
-           "x": 70,
-           "y": 238,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "passwords, antivirus and updates.; Back up data;",
-           "x": 70,
-           "y": 286,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "lock the screen; use a firewall.; Do not open",
-           "x": 70,
-           "y": 334,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "unknown links.",
-           "x": 70,
-           "y": 382,
            "s": 36,
            "c": "green"
           }
          ],
          "clear": true
         }
-       ],
-       "auto": 1
+       ]
       }
      ]
     },
@@ -3188,23 +3507,30 @@
         {
          "img": "x_lock",
          "label": "Padlock",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_shield",
-         "label": "Shield",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "img": "x_laptop",
+         "label": "Laptop",
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
-         "img": "x_chain",
-         "label": "Link",
-         "x": 175,
+         "img": "x_cpu",
+         "label": "Computer unit",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_abc",
+         "label": "Letters",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -3228,15 +3554,27 @@
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Using a strong password and making backups.",
-          "why": ""
+          "line": "Remove the flash disk and disconnect from the network",
+          "why": "Stop it spreading."
+         },
+         {
+          "line": "Run an antivirus scan and delete threats",
+          "why": "Clean the computer."
+         },
+         {
+          "line": "Restore files from a backup",
+          "why": "Recover data."
+         },
+         {
+          "line": "Scan every disk before use in future",
+          "why": "Prevention."
          }
         ],
-        "answer": "Using a strong password and making backups."
+        "answer": "Isolate, scan, restore, scan disks"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>State two ways of protecting data on a computer. (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A school computer shows a virus warning after a learner plugs in a flash disk.</span><span>Give the steps to secure the data.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -3252,27 +3590,23 @@
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Threats: malware, hacking, phishing, theft, accidental deletion, power surges.",
-          "why": ""
+          "line": "Use strong passwords",
+          "why": "Prevent access."
          },
          {
-          "line": "Protect with strong passwords, antivirus and updates.",
-          "why": ""
+          "line": "Back up to another drive or cloud",
+          "why": "Prevent loss."
          },
          {
-          "line": "Back up data; lock the screen; use a firewall.",
-          "why": ""
-         },
-         {
-          "line": "Do not open unknown links.",
-          "why": ""
+          "line": "Keep antivirus updated",
+          "why": "Block malware."
          }
         ],
-        "answer": "Summary: Threats: malware, hacking, phishing, theft, accidental...; Protect with strong passwords, antivirus and updates.; Back up data; lock the screen; use a firewall.; Do not open unknown links."
+        "answer": "Passwords, backups, antivirus"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>How is data secured in an electronic device?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>List three ways of keeping data safe.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -3417,12 +3751,12 @@
            "cap": "Pictures: Securing data",
            "imgs": [
             {
-             "img": "x_shield",
-             "cap": "Shield"
+             "img": "x_abc",
+             "cap": "Letters"
             },
             {
-             "img": "x_chain",
-             "cap": "Link"
+             "img": "x_babyshoes",
+             "cap": "Baby shoes"
             }
            ]
           },
@@ -3447,41 +3781,50 @@
            "k": "wk",
            "n": 1,
            "q": [
-            "State two ways of protecting data on a computer. (2 marks)"
+            "A school computer shows a virus warning after a learner plugs in a flash disk.",
+            "Give the steps to secure the data."
            ],
            "steps": [
             [
-             "Using a strong password and making backups.",
-             ""
+             "Remove the flash disk and disconnect from the network",
+             "Stop it spreading."
+            ],
+            [
+             "Run an antivirus scan and delete threats",
+             "Clean the computer."
+            ],
+            [
+             "Restore files from a backup",
+             "Recover data."
+            ],
+            [
+             "Scan every disk before use in future",
+             "Prevention."
             ]
            ],
-           "a": "Using a strong password and making backups."
+           "a": "Isolate, scan, restore, scan disks"
           },
           {
            "k": "wk",
            "n": 2,
            "q": [
-            "How is data secured in an electronic device?"
+            "List three ways of keeping data safe."
            ],
            "steps": [
             [
-             "Threats: malware, hacking, phishing, theft, accidental deletion, power surges.",
-             ""
+             "Use strong passwords",
+             "Prevent access."
             ],
             [
-             "Protect with strong passwords, antivirus and updates.",
-             ""
+             "Back up to another drive or cloud",
+             "Prevent loss."
             ],
             [
-             "Back up data; lock the screen; use a firewall.",
-             ""
-            ],
-            [
-             "Do not open unknown links.",
-             ""
+             "Keep antivirus updated",
+             "Block malware."
             ]
            ],
-           "a": "Summary: Threats: malware, hacking, phishing, theft, accidental...; Protect with strong passwords, antivirus and updates.; Back up data; lock the screen; use a firewall.; Do not open unknown links."
+           "a": "Passwords, backups, antivirus"
           }
          ]
         }

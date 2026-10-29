@@ -695,25 +695,32 @@
        "title": "Input and Output Devices",
        "pics": [
         {
+         "img": "x_cpu",
+         "label": "Computer unit",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_keyboard",
+         "label": "Keyboard",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
          "img": "x_monitor",
          "label": "Monitor",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
          "img": "x_printer",
          "label": "Printer",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_graph",
-         "label": "Bar graph",
-         "x": 175,
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -739,7 +746,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 3",
-        "diagram": "x_monitor",
+        "diagram": "x_cpu",
         "alabel": "Answer",
         "steps": [
          {
@@ -771,7 +778,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 3",
-        "diagram": "x_monitor",
+        "diagram": "x_cpu",
         "alabel": "Answer",
         "steps": [
          {
@@ -799,7 +806,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 3 of 3",
-        "diagram": "x_monitor",
+        "diagram": "x_cpu",
         "alabel": "Answer",
         "steps": [
          {
@@ -1410,7 +1417,7 @@
        "title": "Use computer hardware devices correctly: worked examples",
        "beats": [
         {
-         "say": "Worked example 1. State the difference between RAM and a hard disk. (2 marks)",
+         "say": "Worked example 1. Describe how to start and shut down a computer correctly.",
          "ops": [
           {
            "o": "w",
@@ -1435,7 +1442,7 @@
           },
           {
            "o": "w",
-           "t": "State the difference between RAM and a hard disk. (2",
+           "t": "Describe how to start and shut down a computer",
            "x": 60,
            "y": 160,
            "s": 36,
@@ -1443,7 +1450,7 @@
           },
           {
            "o": "w",
-           "t": "marks)",
+           "t": "correctly.",
            "x": 60,
            "y": 208,
            "s": 36,
@@ -1453,11 +1460,11 @@
          "clear": true
         },
         {
-         "say": "Step 1. RAM holds data temporarily while the computer is on;.",
+         "say": "Step 1. Switch on the monitor and CPU and wait for the desktop. Start.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 2",
+           "t": "Example 1: step 1 of 3",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1478,7 +1485,7 @@
           },
           {
            "o": "w",
-           "t": "RAM holds data temporarily while the computer",
+           "t": "Switch on the monitor and CPU and wait for the",
            "x": 60,
            "y": 160,
            "s": 38,
@@ -1486,21 +1493,29 @@
           },
           {
            "o": "w",
-           "t": "is on;",
+           "t": "desktop",
            "x": 60,
            "y": 208,
            "s": 38,
            "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "Start.",
+           "x": 60,
+           "y": 276,
+           "s": 28,
+           "c": "grey"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 2. a hard disk stores data permanently.",
+         "say": "Step 2. Close all programs and save work. Before shutting down.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 2 of 2",
+           "t": "Example 1: step 2 of 3",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1521,17 +1536,76 @@
           },
           {
            "o": "w",
-           "t": "a hard disk stores data permanently.",
+           "t": "Close all programs and save work",
            "x": 60,
            "y": 160,
            "s": 38,
            "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "Before shutting down.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
           }
          ],
          "clear": true
         },
         {
-         "say": "So the answer is: RAM holds data temporarily while the computer is on; a hard disk stores data permanently.",
+         "say": "Step 3. Click Start, Shut down, then switch off the monitor. Correct order.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example 1: step 3 of 3",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Click Start, Shut down, then switch off the",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "monitor",
+           "x": 60,
+           "y": 208,
+           "s": 38,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Correct order.",
+           "x": 60,
+           "y": 276,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "So the answer is: Start, save, shut down properly",
          "ops": [
           {
            "o": "w",
@@ -1559,22 +1633,14 @@
            "x": 40,
            "y": 140,
            "w": 1200,
-           "h": 136,
+           "h": 88,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "RAM holds data temporarily while the computer is",
+           "t": "Start, save, shut down properly",
            "x": 70,
            "y": 190,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "on; a hard disk stores data permanently.",
-           "x": 70,
-           "y": 238,
            "s": 36,
            "c": "green"
           }
@@ -1582,7 +1648,7 @@
          "clear": true
         },
         {
-         "say": "Worked example 2. What are the processing and storage devices?",
+         "say": "Worked example 2. Give two rules for using a keyboard and mouse.",
          "ops": [
           {
            "o": "w",
@@ -1607,7 +1673,7 @@
           },
           {
            "o": "w",
-           "t": "What are the processing and storage devices?",
+           "t": "Give two rules for using a keyboard and mouse.",
            "x": 60,
            "y": 160,
            "s": 36,
@@ -1617,11 +1683,11 @@
          "clear": true
         },
         {
-         "say": "Step 1. CPU: the brain; RAM: temporary memory; ROM: permanent start-up instructions.",
+         "say": "Step 1. Keep hands clean and dry; no food or drinks near them. Prevent damage.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
+           "t": "Example 2: step 1 of 2",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1642,7 +1708,7 @@
           },
           {
            "o": "w",
-           "t": "CPU: the brain; RAM: temporary memory; ROM:",
+           "t": "Keep hands clean and dry; no food or drinks",
            "x": 60,
            "y": 160,
            "s": 38,
@@ -1650,21 +1716,29 @@
           },
           {
            "o": "w",
-           "t": "permanent start-up instructions.",
+           "t": "near them",
            "x": 60,
            "y": 208,
            "s": 38,
            "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "Prevent damage.",
+           "x": 60,
+           "y": 276,
+           "s": 28,
+           "c": "grey"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 2. Storage: hard disk, SSD, flash disk, memory card, CD/DVD.",
+         "say": "Step 2. Click gently, do not bang keys. Lasts longer.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
+           "t": "Example 2: step 2 of 2",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1685,7 +1759,7 @@
           },
           {
            "o": "w",
-           "t": "Storage: hard disk, SSD, flash disk, memory",
+           "t": "Click gently, do not bang keys",
            "x": 60,
            "y": 160,
            "s": 38,
@@ -1693,52 +1767,17 @@
           },
           {
            "o": "w",
-           "t": "card, CD/DVD.",
+           "t": "Lasts longer.",
            "x": 60,
-           "y": 208,
-           "s": 38,
-           "c": "orange"
+           "y": 228,
+           "s": 28,
+           "c": "grey"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 3. Capacity: KB, MB, GB, TB.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: step 3 of 3",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Capacity: KB, MB, GB, TB.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "green"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "So the answer is: Summary: CPU: the brain; RAM: temporary memory; ROM: permanent...; Storage: hard disk, SSD, flash disk, memory card, CD/DVD.; Capacity: KB, MB, GB, TB.",
+         "say": "So the answer is: Clean hands and gentle use",
          "ops": [
           {
            "o": "w",
@@ -1766,46 +1805,21 @@
            "x": 40,
            "y": 140,
            "w": 1200,
-           "h": 232,
+           "h": 88,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Summary: CPU: the brain; RAM: temporary memory;",
+           "t": "Clean hands and gentle use",
            "x": 70,
            "y": 190,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "ROM: permanent...; Storage: hard disk, SSD, flash",
-           "x": 70,
-           "y": 238,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "disk, memory card, CD/DVD.; Capacity: KB, MB, GB,",
-           "x": 70,
-           "y": 286,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "TB.",
-           "x": 70,
-           "y": 334,
            "s": 36,
            "c": "green"
           }
          ],
          "clear": true
         }
-       ],
-       "auto": 1
+       ]
       }
      ]
     },
@@ -1819,25 +1833,32 @@
        "title": "Processing and Storage Devices",
        "pics": [
         {
+         "img": "x_laptop",
+         "label": "Laptop",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_printer",
+         "label": "Printer",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
          "img": "x_cpu",
          "label": "Computer unit",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
-         "img": "x_box",
-         "label": "Ball above a box",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_chain",
-         "label": "Link",
-         "x": 175,
+         "img": "x_arrowcycle",
+         "label": "A cycle",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -1863,23 +1884,27 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_cpu",
+        "diagram": "x_laptop",
         "alabel": "Answer",
         "steps": [
          {
-          "line": "RAM holds data temporarily while the computer is on;",
-          "why": ""
+          "line": "Switch on the monitor and CPU and wait for the desktop",
+          "why": "Start."
          },
          {
-          "line": "a hard disk stores data permanently.",
-          "why": ""
+          "line": "Close all programs and save work",
+          "why": "Before shutting down."
+         },
+         {
+          "line": "Click Start, Shut down, then switch off the monitor",
+          "why": "Correct order."
          }
         ],
-        "answer": "RAM holds data temporarily while the computer is on; a hard disk stores data permanently."
+        "answer": "Start, save, shut down properly"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>State the difference between RAM and a hard disk. (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Describe how to start and shut down a computer correctly.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -1891,27 +1916,23 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_cpu",
+        "diagram": "x_laptop",
         "alabel": "Answer",
         "steps": [
          {
-          "line": "CPU: the brain; RAM: temporary memory; ROM: permanent start-up instructions.",
-          "why": ""
+          "line": "Keep hands clean and dry; no food or drinks near them",
+          "why": "Prevent damage."
          },
          {
-          "line": "Storage: hard disk, SSD, flash disk, memory card, CD/DVD.",
-          "why": ""
-         },
-         {
-          "line": "Capacity: KB, MB, GB, TB.",
-          "why": ""
+          "line": "Click gently, do not bang keys",
+          "why": "Lasts longer."
          }
         ],
-        "answer": "Summary: CPU: the brain; RAM: temporary memory; ROM: permanent...; Storage: hard disk, SSD, flash disk, memory card, CD/DVD.; Capacity: KB, MB, GB, TB."
+        "answer": "Clean hands and gentle use"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>What are the processing and storage devices?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Give two rules for using a keyboard and mouse.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -2098,41 +2119,41 @@
            "k": "wk",
            "n": 1,
            "q": [
-            "State the difference between RAM and a hard disk. (2 marks)"
+            "Describe how to start and shut down a computer correctly."
            ],
            "steps": [
             [
-             "RAM holds data temporarily while the computer is on;",
-             ""
+             "Switch on the monitor and CPU and wait for the desktop",
+             "Start."
             ],
             [
-             "a hard disk stores data permanently.",
-             ""
+             "Close all programs and save work",
+             "Before shutting down."
+            ],
+            [
+             "Click Start, Shut down, then switch off the monitor",
+             "Correct order."
             ]
            ],
-           "a": "RAM holds data temporarily while the computer is on; a hard disk stores data permanently."
+           "a": "Start, save, shut down properly"
           },
           {
            "k": "wk",
            "n": 2,
            "q": [
-            "What are the processing and storage devices?"
+            "Give two rules for using a keyboard and mouse."
            ],
            "steps": [
             [
-             "CPU: the brain; RAM: temporary memory; ROM: permanent start-up instructions.",
-             ""
+             "Keep hands clean and dry; no food or drinks near them",
+             "Prevent damage."
             ],
             [
-             "Storage: hard disk, SSD, flash disk, memory card, CD/DVD.",
-             ""
-            ],
-            [
-             "Capacity: KB, MB, GB, TB.",
-             ""
+             "Click gently, do not bang keys",
+             "Lasts longer."
             ]
            ],
-           "a": "Summary: CPU: the brain; RAM: temporary memory; ROM: permanent...; Storage: hard disk, SSD, flash disk, memory card, CD/DVD.; Capacity: KB, MB, GB, TB."
+           "a": "Clean hands and gentle use"
           }
          ]
         }
@@ -2403,7 +2424,7 @@
          "full": "Hardware is important in daily life: computers, phones and tablets help us to learn, communicate, work, bank, shop, play and entertain. Input and output devices let people with disabilities use technology, for example touch screens, voice input and screen readers. Computers run businesses, hospitals, schools and factories. Care for hardware makes it last and saves money."
         },
         {
-         "say": "Pictures for this part: Helping hands, Laptop.",
+         "say": "Pictures for this part: Laptop, Monitor.",
          "ops": [
           {
            "o": "w",
@@ -2428,7 +2449,7 @@
           },
           {
            "o": "im",
-           "src": "x_hands",
+           "src": "x_laptop",
            "x": 70,
            "y": 140,
            "w": 560,
@@ -2436,7 +2457,7 @@
           },
           {
            "o": "w",
-           "t": "Helping hands",
+           "t": "Laptop",
            "x": 350.0,
            "y": 470,
            "s": 34,
@@ -2445,7 +2466,7 @@
           },
           {
            "o": "im",
-           "src": "x_laptop",
+           "src": "x_monitor",
            "x": 650,
            "y": 140,
            "w": 560,
@@ -2453,7 +2474,7 @@
           },
           {
            "o": "w",
-           "t": "Laptop",
+           "t": "Monitor",
            "x": 930.0,
            "y": 470,
            "s": 34,
@@ -2471,7 +2492,61 @@
        "title": "Value the importance of computer hardware in daily life: worked examples",
        "beats": [
         {
-         "say": "Worked example 1. State two rules for taking care of a computer. (2 marks)",
+         "say": "Now let us solve problems. Here are 2 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Now let us solve problems",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "2 worked problems",
+           "x": 640,
+           "y": 230,
+           "s": 48,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "easy first, trickier later",
+           "x": 640,
+           "y": 310,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "every step is shown",
+           "x": 640,
+           "y": 380,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Worked example 1. Match the device to a daily use: monitor, printer, scanner.",
          "ops": [
           {
            "o": "w",
@@ -2496,119 +2571,77 @@
           },
           {
            "o": "w",
-           "t": "State two rules for taking care of a computer. (2",
+           "t": "Match the device to a daily use: monitor, printer, scanner.",
            "x": 60,
-           "y": 160,
-           "s": 36,
-           "c": "yellow"
-          },
-          {
-           "o": "w",
-           "t": "marks)",
-           "x": 60,
-           "y": 208,
-           "s": 36,
+           "y": 135,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 1. Keeping food and drink away and shutting down properly.",
+         "say": "Step 1. Monitor shows information. Output.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Keeping food and drink away and shutting down",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "blue"
-          },
-          {
-           "o": "w",
-           "t": "properly.",
-           "x": 60,
-           "y": 208,
-           "s": 38,
+           "t": "Monitor shows information",
+           "x": 90,
+           "y": 229,
+           "s": 34,
            "c": "blue"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "So the answer is: Keeping food and drink away and shutting down properly.",
+         "say": "Step 2. Printer makes paper copies. Output.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
+           "t": "Printer makes paper copies",
+           "x": 90,
+           "y": 279,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Scanner copies a document into the computer. Input.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Scanner copies a document into the computer",
+           "x": 90,
+           "y": 329,
+           "s": 34,
            "c": "green"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: Display, print, scan",
+         "ops": [
           {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 136,
+           "x": 70,
+           "y": 345,
+           "w": 1000,
+           "h": 54,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Keeping food and drink away and shutting down",
-           "x": 70,
-           "y": 190,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "properly.",
-           "x": 70,
-           "y": 238,
+           "t": "Answer: Display, print, scan",
+           "x": 90,
+           "y": 385,
            "s": 36,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Worked example 2. How do we use and care for computer hardware?",
+         "say": "Worked example 2. A shop owner keeps stock records on a computer. Name hardware used and why.",
          "ops": [
           {
            "o": "w",
@@ -2633,264 +2666,84 @@
           },
           {
            "o": "w",
-           "t": "How do we use and care for computer hardware?",
+           "t": "A shop owner keeps stock records on a computer. Name hardware",
            "x": 60,
-           "y": 160,
-           "s": 36,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "used and why.",
+           "x": 60,
+           "y": 169,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 1. Connect to the correct ports; shut down properly.",
+         "say": "Step 1. Keyboard for typing records. Input.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 4",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Connect to the correct ports; shut down",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "blue"
-          },
-          {
-           "o": "w",
-           "t": "properly.",
-           "x": 60,
-           "y": 208,
-           "s": 38,
+           "t": "Keyboard for typing records",
+           "x": 90,
+           "y": 263,
+           "s": 34,
            "c": "blue"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 2. Eject flash disks safely; keep food and drink away.",
+         "say": "Step 2. Printer for receipts. Output.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 4",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Eject flash disks safely; keep food and drink",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "orange"
-          },
-          {
-           "o": "w",
-           "t": "away.",
-           "x": 60,
-           "y": 208,
-           "s": 38,
+           "t": "Printer for receipts",
+           "x": 90,
+           "y": 313,
+           "s": 34,
            "c": "orange"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 3. Keep devices clean, cool and dry; use a surge protector.",
+         "say": "Step 3. Hard disk to store files. Storage.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 4",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Keep devices clean, cool and dry; use a surge",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "protector.",
-           "x": 60,
-           "y": 208,
-           "s": 38,
+           "t": "Hard disk to store files",
+           "x": 90,
+           "y": 363,
+           "s": 34,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 4. Hardware is important for learning, work, communication and inclusion.",
+         "say": "So the answer is: Keyboard, printer, storage",
          "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: step 4 of 4",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Hardware is important for learning, work,",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "pink"
-          },
-          {
-           "o": "w",
-           "t": "communication and inclusion.",
-           "x": 60,
-           "y": 208,
-           "s": 38,
-           "c": "pink"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "So the answer is: Summary: Connect to the correct ports; shut down properly.; Eject flash disks safely; keep food and drink away.; Keep devices clean, cool and dry; use a surge protector.; Hardware is important for learning...",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
           {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 280,
+           "x": 70,
+           "y": 379,
+           "w": 1000,
+           "h": 54,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Summary: Connect to the correct ports; shut down",
-           "x": 70,
-           "y": 190,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "properly.; Eject flash disks safely; keep food and",
-           "x": 70,
-           "y": 238,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "drink away.; Keep devices clean, cool and dry; use",
-           "x": 70,
-           "y": 286,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "a surge protector.; Hardware is important for",
-           "x": 70,
-           "y": 334,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "learning...",
-           "x": 70,
-           "y": 382,
+           "t": "Answer: Keyboard, printer, storage",
+           "x": 90,
+           "y": 419,
            "s": 36,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         }
-       ],
-       "auto": 1
+       ]
       }
      ]
     },
@@ -2904,25 +2757,32 @@
        "title": "Using Hardware Correctly and Its Importance",
        "pics": [
         {
+         "img": "x_cpu",
+         "label": "Computer unit",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_shield",
+         "label": "Shield",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
          "img": "x_monitor",
          "label": "Monitor",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
-         "img": "x_school",
-         "label": "School",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_chain",
-         "label": "Link",
-         "x": 175,
+         "img": "x_keyboard",
+         "label": "Keyboard",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -2945,19 +2805,27 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_monitor",
+        "diagram": "x_cpu",
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Keeping food and drink away and shutting down properly.",
-          "why": ""
+          "line": "Monitor shows information",
+          "why": "Output."
+         },
+         {
+          "line": "Printer makes paper copies",
+          "why": "Output."
+         },
+         {
+          "line": "Scanner copies a document into the computer",
+          "why": "Input."
          }
         ],
-        "answer": "Keeping food and drink away and shutting down properly."
+        "answer": "Display, print, scan"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>State two rules for taking care of a computer. (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Match the device to a daily use: monitor, printer, scanner.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -2969,31 +2837,27 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_monitor",
+        "diagram": "x_cpu",
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Connect to the correct ports; shut down properly.",
-          "why": ""
+          "line": "Keyboard for typing records",
+          "why": "Input."
          },
          {
-          "line": "Eject flash disks safely; keep food and drink away.",
-          "why": ""
+          "line": "Printer for receipts",
+          "why": "Output."
          },
          {
-          "line": "Keep devices clean, cool and dry; use a surge protector.",
-          "why": ""
-         },
-         {
-          "line": "Hardware is important for learning, work, communication and inclusion.",
-          "why": ""
+          "line": "Hard disk to store files",
+          "why": "Storage."
          }
         ],
-        "answer": "Summary: Connect to the correct ports; shut down properly.; Eject flash disks safely; keep food and drink away.; Keep devices clean, cool and dry; use a surge protector.; Hardware is important for learning..."
+        "answer": "Keyboard, printer, storage"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>How do we use and care for computer hardware?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A shop owner keeps stock records on a computer.</span><span>Name hardware used and why.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -3102,12 +2966,12 @@
            "cap": "Pictures: Importance",
            "imgs": [
             {
-             "img": "x_hands",
-             "cap": "Helping hands"
-            },
-            {
              "img": "x_laptop",
              "cap": "Laptop"
+            },
+            {
+             "img": "x_monitor",
+             "cap": "Monitor"
             }
            ]
           },
@@ -3133,41 +2997,46 @@
            "k": "wk",
            "n": 1,
            "q": [
-            "State two rules for taking care of a computer. (2 marks)"
+            "Match the device to a daily use: monitor, printer, scanner."
            ],
            "steps": [
             [
-             "Keeping food and drink away and shutting down properly.",
-             ""
+             "Monitor shows information",
+             "Output."
+            ],
+            [
+             "Printer makes paper copies",
+             "Output."
+            ],
+            [
+             "Scanner copies a document into the computer",
+             "Input."
             ]
            ],
-           "a": "Keeping food and drink away and shutting down properly."
+           "a": "Display, print, scan"
           },
           {
            "k": "wk",
            "n": 2,
            "q": [
-            "How do we use and care for computer hardware?"
+            "A shop owner keeps stock records on a computer.",
+            "Name hardware used and why."
            ],
            "steps": [
             [
-             "Connect to the correct ports; shut down properly.",
-             ""
+             "Keyboard for typing records",
+             "Input."
             ],
             [
-             "Eject flash disks safely; keep food and drink away.",
-             ""
+             "Printer for receipts",
+             "Output."
             ],
             [
-             "Keep devices clean, cool and dry; use a surge protector.",
-             ""
-            ],
-            [
-             "Hardware is important for learning, work, communication and inclusion.",
-             ""
+             "Hard disk to store files",
+             "Storage."
             ]
            ],
-           "a": "Summary: Connect to the correct ports; shut down properly.; Eject flash disks safely; keep food and drink away.; Keep devices clean, cool and dry; use a surge protector.; Hardware is important for learning..."
+           "a": "Keyboard, printer, storage"
           }
          ]
         }

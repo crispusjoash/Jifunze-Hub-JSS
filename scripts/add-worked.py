@@ -71,7 +71,7 @@ def topic_pics(nc):
         if p.get('type') == 'npad' and not p.get('worked') and p.get('photo') and p.get('pics') and not all(x['img'].startswith('char:') for x in p['pics']): return p['pics']
     return None
 WORKED = {}
-for f in sorted(glob.glob(os.path.join(HERE, 'workedx', 'x*.py'))):
+for f in sorted(sorted(glob.glob(os.path.join(HERE, 'workedx', 'x*.py')) + glob.glob(os.path.join(HERE, 'workedx', 'y*.py')))):
     w = importlib.import_module(os.path.basename(f)[:-3]).WORKED
     for k in w:
         if k in WORKED: print('!! duplicate key', k, 'in', os.path.basename(f))

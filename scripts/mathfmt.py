@@ -13,3 +13,24 @@ def to_text(t, subscripts=False):
     t = re.sub(r'(?<=[A-Za-z0-9)])_\{?(\d+)\}?', lambda m: ''.join(_SUB.get(c, c) for c in m.group(1)) if subscripts else m.group(1), t)
     t = re.sub(r'(^|[\s(=,])-(?=\d)', lambda m: m.group(1) + M, t)
     return t
+
+
+# pictures: the picture fonts (Arial) lack the superscript + and minus, so superscripts are drawn as small raised normal characters
+_BACK = {v: k for k, v in _SUP.items() if k not in ('-',)}; _BACK['⁻'] = M; _BACK['ᵐ'] = 'm'; _BACK['ⁿ'] = 'n'
+def _runs(t):
+    runs = []
+    for ch in t:
+        up = ch in _BACK; ch = _BACK.get(ch, ch)
+        if runs and runs[-1][1] == up: runs[-1][0] += ch
+        else: runs.append([ch, up])
+    return runs
+def text_width(dr, t, fnt):
+    small = fnt.font_variant(size=max(8, int(fnt.size * 0.62)))
+    return sum(dr.textlength(r, font=(small if up else fnt)) for r, up in _runs(t))
+def draw_text(dr, xy, t, fnt, fill):
+    """draw t with xy as the top-left corner, superscripts raised and smaller"""
+    small = fnt.font_variant(size=max(8, int(fnt.size * 0.62))); x, y = xy
+    for r, up in _runs(t):
+        f = small if up else fnt
+        dr.text((x, y), r, fill=fill, font=f, anchor='la')
+        x += dr.textlength(r, font=f)

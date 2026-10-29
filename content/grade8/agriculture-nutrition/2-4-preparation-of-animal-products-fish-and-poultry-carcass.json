@@ -247,7 +247,7 @@
          "full": "Choose fresh fish: shiny, clear, bulging eyes; red or pink gills; firm flesh that springs back; shiny scales that stick; a fresh, clean smell; and fish that sink in water. Choose fresh poultry: a healthy looking, plump bird; clean, dry feathers; clear bright eyes; clean skin without bruises, bad smell or slime; and a freshly killed carcass kept cool. Buy from clean places and from licensed sellers; keep both cold or cook within hours."
         },
         {
-         "say": "Pictures for this part: Water drop, Kitchen sink.",
+         "say": "Pictures for this part: Bird, Clock.",
          "ops": [
           {
            "o": "w",
@@ -272,7 +272,7 @@
           },
           {
            "o": "im",
-           "src": "x_drop",
+           "src": "x_bird",
            "x": 70,
            "y": 140,
            "w": 560,
@@ -280,7 +280,7 @@
           },
           {
            "o": "w",
-           "t": "Water drop",
+           "t": "Bird",
            "x": 350.0,
            "y": 470,
            "s": 34,
@@ -289,7 +289,7 @@
           },
           {
            "o": "im",
-           "src": "x_kitchen",
+           "src": "x_clock",
            "x": 650,
            "y": 140,
            "w": 560,
@@ -297,7 +297,7 @@
           },
           {
            "o": "w",
-           "t": "Kitchen sink",
+           "t": "Clock",
            "x": 930.0,
            "y": 470,
            "s": 34,
@@ -665,25 +665,32 @@
        "title": "Nutritive Value and Choosing Fish and Poultry",
        "pics": [
         {
-         "img": "x_calculator",
-         "label": "Scientific calculator",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "img": "x_fish",
+         "label": "Reef fish",
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_scale",
-         "label": "Weighing scale",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "img": "x_tilapia",
+         "label": "Tilapia",
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
-         "img": "x_drop",
-         "label": "Water drop",
-         "x": 175,
+         "img": "x_hen",
+         "label": "A hen",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_poultry",
+         "label": "Poultry house",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -709,7 +716,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 3",
-        "diagram": "x_calculator",
+        "diagram": "x_fish",
         "alabel": "Answer",
         "steps": [
          {
@@ -737,7 +744,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 3",
-        "diagram": "x_calculator",
+        "diagram": "x_fish",
         "alabel": "Answer",
         "steps": [
          {
@@ -765,7 +772,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 3 of 3",
-        "diagram": "x_calculator",
+        "diagram": "x_fish",
         "alabel": "Answer",
         "steps": [
          {
@@ -925,12 +932,12 @@
            "cap": "Pictures: Choosing fresh fish and poultry",
            "imgs": [
             {
-             "img": "x_drop",
-             "cap": "Water drop"
+             "img": "x_bird",
+             "cap": "Bird"
             },
             {
-             "img": "x_kitchen",
-             "cap": "Kitchen sink"
+             "img": "x_clock",
+             "cap": "Clock"
             }
            ]
           },
@@ -1282,7 +1289,7 @@
          "full": "6. Wash the inside and outside well, removing blood and any black membrane. 7. Remove the head if desired, and cut off the tail. 8. Cut into pieces or fillet it: cut along the backbone from head to tail on each side to separate the flesh. 9. Add lemon juice or salt and let stand, or marinate for flavour. Cook at once or keep in the fridge. Wash the board, knife and hands with soap and hot water after, and put the waste in a bin or compost."
         },
         {
-         "say": "Pictures for this part: Stone hand axe, Washing hands.",
+         "say": "Pictures for this part: Ball above a box, Calendar.",
          "ops": [
           {
            "o": "w",
@@ -1307,7 +1314,7 @@
           },
           {
            "o": "im",
-           "src": "x_handaxe",
+           "src": "x_box",
            "x": 70,
            "y": 140,
            "w": 560,
@@ -1315,7 +1322,7 @@
           },
           {
            "o": "w",
-           "t": "Stone hand axe",
+           "t": "Ball above a box",
            "x": 350.0,
            "y": 470,
            "s": 34,
@@ -1324,7 +1331,7 @@
           },
           {
            "o": "im",
-           "src": "x_handwash",
+           "src": "x_calendar",
            "x": 650,
            "y": 140,
            "w": 560,
@@ -1332,7 +1339,7 @@
           },
           {
            "o": "w",
-           "t": "Washing hands",
+           "t": "Calendar",
            "x": 930.0,
            "y": 470,
            "s": 34,
@@ -1350,7 +1357,61 @@
        "title": "Prepare a fish for cooking: worked examples",
        "beats": [
         {
-         "say": "Worked example 1. State the correct direction for scaling a fish. (1 mark)",
+         "say": "Now let us solve problems. Here are 2 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Now let us solve problems",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "2 worked problems",
+           "x": 640,
+           "y": 230,
+           "s": 48,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "easy first, trickier later",
+           "x": 640,
+           "y": 310,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "every step is shown",
+           "x": 640,
+           "y": 380,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Worked example 1. Describe how to prepare a tilapia for cooking.",
          "ops": [
           {
            "o": "w",
@@ -1375,103 +1436,90 @@
           },
           {
            "o": "w",
-           "t": "State the correct direction for scaling a fish. (1",
+           "t": "Describe how to prepare a tilapia for cooking.",
            "x": 60,
-           "y": 160,
-           "s": 36,
-           "c": "yellow"
-          },
-          {
-           "o": "w",
-           "t": "mark)",
-           "x": 60,
-           "y": 208,
-           "s": 36,
+           "y": 135,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 1. From the tail towards the head.",
+         "say": "Step 1. Scale from tail to head. Remove scales.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "From the tail towards the head.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
+           "t": "Scale from tail to head",
+           "x": 90,
+           "y": 229,
+           "s": 34,
            "c": "blue"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "So the answer is: From the tail towards the head.",
+         "say": "Step 2. Cut open the belly and remove the gut. Take out the insides.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
+           "t": "Cut open the belly and remove the gut",
+           "x": 90,
+           "y": 279,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Wash well in clean water. Remove blood.",
+         "ops": [
           {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
+           "o": "w",
+           "t": "Wash well in clean water",
+           "x": 90,
+           "y": 329,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Step 4. Make cuts on the sides for seasoning. Cooks evenly.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Make cuts on the sides for seasoning",
+           "x": 90,
+           "y": 379,
+           "s": 34,
+           "c": "pink"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: Scale, gut, wash, score",
+         "ops": [
           {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 88,
+           "x": 70,
+           "y": 395,
+           "w": 1000,
+           "h": 54,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "From the tail towards the head.",
-           "x": 70,
-           "y": 190,
+           "t": "Answer: Scale, gut, wash, score",
+           "x": 90,
+           "y": 435,
            "s": 36,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Worked example 2. How do we prepare a fish for cooking?",
+         "say": "Worked example 2. A fish weighs 1.2 kg. 20% is waste. How many 160 g servings does it give?",
          "ops": [
           {
            "o": "w",
@@ -1496,232 +1544,84 @@
           },
           {
            "o": "w",
-           "t": "How do we prepare a fish for cooking?",
+           "t": "A fish weighs 1.2 kg. 20% is waste. How many 160 g servings",
            "x": 60,
-           "y": 160,
-           "s": 36,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "does it give?",
+           "x": 60,
+           "y": 169,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 1. Wash the fish; scale it from the tail to the head.",
+         "say": "Step 1. Waste = 0.2 x 1.2 = 0.24 kg. Find the waste.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 4",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Wash the fish; scale it from the tail to the",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "blue"
-          },
-          {
-           "o": "w",
-           "t": "head.",
-           "x": 60,
-           "y": 208,
-           "s": 38,
+           "t": "Waste = 0.2 x 1.2 = 0.24 kg",
+           "x": 90,
+           "y": 263,
+           "s": 34,
            "c": "blue"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 2. Cut off the fins; gut it and remove the gills.",
+         "say": "Step 2. Edible = 1.2 - 0.24 = 0.96 kg = 960 g. Subtract.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 4",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Cut off the fins; gut it and remove the gills.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
+           "t": "Edible = 1.2 - 0.24 = 0.96 kg = 960 g",
+           "x": 90,
+           "y": 313,
+           "s": 34,
            "c": "orange"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 3. Wash well; cut into pieces or fillets.",
+         "say": "Step 3. Servings = 960 / 160 = 6. Divide.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 4",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Wash well; cut into pieces or fillets.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
+           "t": "Servings = 960 / 160 = 6",
+           "x": 90,
+           "y": 363,
+           "s": 34,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 4. Season; cook or keep cold; clean the tools.",
+         "say": "So the answer is: 6 servings",
          "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: step 4 of 4",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Season; cook or keep cold; clean the tools.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "pink"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "So the answer is: Summary: Wash the fish; scale it from the tail to the head.; Cut off the fins; gut it and remove the gills.; Wash well; cut into pieces or fillets.; Season; cook or keep cold; clean the tools.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
           {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 232,
+           "x": 70,
+           "y": 379,
+           "w": 1000,
+           "h": 54,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Summary: Wash the fish; scale it from the tail to",
-           "x": 70,
-           "y": 190,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "the head.; Cut off the fins; gut it and remove the",
-           "x": 70,
-           "y": 238,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "gills.; Wash well; cut into pieces or fillets.;",
-           "x": 70,
-           "y": 286,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "Season; cook or keep cold; clean the tools.",
-           "x": 70,
-           "y": 334,
+           "t": "Answer: 6 servings",
+           "x": 90,
+           "y": 419,
            "s": 36,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         }
-       ],
-       "auto": 1
+       ]
       }
      ]
     },
@@ -1735,25 +1635,32 @@
        "title": "Preparing a Fish for Cooking",
        "pics": [
         {
-         "img": "x_soap",
-         "label": "Soap",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "img": "x_fish",
+         "label": "Reef fish",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_knife",
+         "label": "Knife",
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
          "img": "x_tilapia",
          "label": "Tilapia",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
-         "img": "x_box",
-         "label": "Ball above a box",
-         "x": 175,
+         "img": "x_athlete",
+         "label": "Sports",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -1800,19 +1707,31 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_soap",
+        "diagram": "x_fish",
         "alabel": "Answer",
         "steps": [
          {
-          "line": "From the tail towards the head.",
-          "why": ""
+          "line": "Scale from tail to head",
+          "why": "Remove scales."
+         },
+         {
+          "line": "Cut open the belly and remove the gut",
+          "why": "Take out the insides."
+         },
+         {
+          "line": "Wash well in clean water",
+          "why": "Remove blood."
+         },
+         {
+          "line": "Make cuts on the sides for seasoning",
+          "why": "Cooks evenly."
          }
         ],
-        "answer": "From the tail towards the head."
+        "answer": "Scale, gut, wash, score"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>State the correct direction for scaling a fish. (1 mark)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Describe how to prepare a tilapia for cooking.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -1824,31 +1743,27 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_soap",
+        "diagram": "x_fish",
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Wash the fish; scale it from the tail to the head.",
-          "why": ""
+          "line": "Waste = 0.2 x 1.2 = 0.24 kg",
+          "why": "Find the waste."
          },
          {
-          "line": "Cut off the fins; gut it and remove the gills.",
-          "why": ""
+          "line": "Edible = 1.2 - 0.24 = 0.96 kg = 960 g",
+          "why": "Subtract."
          },
          {
-          "line": "Wash well; cut into pieces or fillets.",
-          "why": ""
-         },
-         {
-          "line": "Season; cook or keep cold; clean the tools.",
-          "why": ""
+          "line": "Servings = 960 / 160 = 6",
+          "why": "Divide."
          }
         ],
-        "answer": "Summary: Wash the fish; scale it from the tail to the head.; Cut off the fins; gut it and remove the gills.; Wash well; cut into pieces or fillets.; Season; cook or keep cold; clean the tools."
+        "answer": "6 servings"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>How do we prepare a fish for cooking?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A fish weighs 1.2 kg. 20% is waste.</span><span>How many 160 g servings does it give?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -1957,12 +1872,12 @@
            "cap": "Pictures: Cutting and finishing",
            "imgs": [
             {
-             "img": "x_handaxe",
-             "cap": "Stone hand axe"
+             "img": "x_box",
+             "cap": "Ball above a box"
             },
             {
-             "img": "x_handwash",
-             "cap": "Washing hands"
+             "img": "x_calendar",
+             "cap": "Calendar"
             }
            ]
           },
@@ -1988,41 +1903,50 @@
            "k": "wk",
            "n": 1,
            "q": [
-            "State the correct direction for scaling a fish. (1 mark)"
+            "Describe how to prepare a tilapia for cooking."
            ],
            "steps": [
             [
-             "From the tail towards the head.",
-             ""
+             "Scale from tail to head",
+             "Remove scales."
+            ],
+            [
+             "Cut open the belly and remove the gut",
+             "Take out the insides."
+            ],
+            [
+             "Wash well in clean water",
+             "Remove blood."
+            ],
+            [
+             "Make cuts on the sides for seasoning",
+             "Cooks evenly."
             ]
            ],
-           "a": "From the tail towards the head."
+           "a": "Scale, gut, wash, score"
           },
           {
            "k": "wk",
            "n": 2,
            "q": [
-            "How do we prepare a fish for cooking?"
+            "A fish weighs 1.2 kg. 20% is waste.",
+            "How many 160 g servings does it give?"
            ],
            "steps": [
             [
-             "Wash the fish; scale it from the tail to the head.",
-             ""
+             "Waste = 0.2 x 1.2 = 0.24 kg",
+             "Find the waste."
             ],
             [
-             "Cut off the fins; gut it and remove the gills.",
-             ""
+             "Edible = 1.2 - 0.24 = 0.96 kg = 960 g",
+             "Subtract."
             ],
             [
-             "Wash well; cut into pieces or fillets.",
-             ""
-            ],
-            [
-             "Season; cook or keep cold; clean the tools.",
-             ""
+             "Servings = 960 / 160 = 6",
+             "Divide."
             ]
            ],
-           "a": "Summary: Wash the fish; scale it from the tail to the head.; Cut off the fins; gut it and remove the gills.; Wash well; cut into pieces or fillets.; Season; cook or keep cold; clean the tools."
+           "a": "6 servings"
           }
          ]
         }
@@ -2293,7 +2217,7 @@
          "full": "Portioning: cut the chicken into 8 pieces, the 2 legs, 2 thighs, 2 wings and the breast cut in two, or cook whole. Keep raw chicken separate from other foods and cooked food, since raw poultry carries germs such as Salmonella. Hygiene rules: wash hands with soap before and after; use separate boards and knives for raw meat; clean surfaces with hot soapy water; store raw chicken in the fridge below cooked food; cook until the juices run clear and no pink remains (at least 75 °C); never wash and reuse the same water. Avoid cross-contamination."
         },
         {
-         "say": "Pictures for this part: Washing hands, Soap.",
+         "say": "Pictures for this part: Washing hands, Poultry house.",
          "ops": [
           {
            "o": "w",
@@ -2335,7 +2259,7 @@
           },
           {
            "o": "im",
-           "src": "x_soap",
+           "src": "x_poultry",
            "x": 650,
            "y": 140,
            "w": 560,
@@ -2343,7 +2267,7 @@
           },
           {
            "o": "w",
-           "t": "Soap",
+           "t": "Poultry house",
            "x": 930.0,
            "y": 470,
            "s": 34,
@@ -2729,25 +2653,32 @@
        "title": "Preparing a Poultry Carcass and Hygiene",
        "pics": [
         {
+         "img": "x_hen",
+         "label": "A hen",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_knife",
+         "label": "Knife",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_bird",
+         "label": "Bird",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
          "img": "x_handwash",
          "label": "Washing hands",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_soap",
-         "label": "Soap",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_drop",
-         "label": "Water drop",
-         "x": 175,
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -2776,7 +2707,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 3",
-        "diagram": "x_handwash",
+        "diagram": "x_hen",
         "alabel": "Answer",
         "steps": [
          {
@@ -2808,7 +2739,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 3",
-        "diagram": "x_handwash",
+        "diagram": "x_hen",
         "alabel": "Answer",
         "steps": [
          {
@@ -2840,7 +2771,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 3 of 3",
-        "diagram": "x_handwash",
+        "diagram": "x_hen",
         "alabel": "Answer",
         "steps": [
          {
@@ -3005,8 +2936,8 @@
              "cap": "Washing hands"
             },
             {
-             "img": "x_soap",
-             "cap": "Soap"
+             "img": "x_poultry",
+             "cap": "Poultry house"
             }
            ]
           },

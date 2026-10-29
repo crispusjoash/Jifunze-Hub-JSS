@@ -269,7 +269,7 @@
          "full": "As an interviewer, greet politely, ask open questions that start with what, why and how, listen and note answers, and thank the person. As an interviewee, dress neatly, arrive on time, speak clearly and honestly, give examples and ask a question at the end. Role-play an interview about a career you like."
         },
         {
-         "say": "Pictures for this part: Question, Conversation.",
+         "say": "Pictures for this part: Conversation, Visual Arts.",
          "ops": [
           {
            "o": "w",
@@ -294,7 +294,7 @@
           },
           {
            "o": "im",
-           "src": "x_qmark",
+           "src": "x_bubble",
            "x": 70,
            "y": 140,
            "w": 560,
@@ -302,7 +302,7 @@
           },
           {
            "o": "w",
-           "t": "Question",
+           "t": "Conversation",
            "x": 350.0,
            "y": 470,
            "s": 34,
@@ -311,7 +311,7 @@
           },
           {
            "o": "im",
-           "src": "x_bubble",
+           "src": "x_careers",
            "x": 650,
            "y": 140,
            "w": 560,
@@ -319,7 +319,7 @@
           },
           {
            "o": "w",
-           "t": "Conversation",
+           "t": "Visual Arts",
            "x": 930.0,
            "y": 470,
            "s": 34,
@@ -337,7 +337,7 @@
        "title": "Take part in an interview: worked examples",
        "beats": [
         {
-         "say": "Worked example 1. Give two tips for answering questions in an interview. (2 marks)",
+         "say": "Worked example 1. Interview: write an answer to \"Why do you want to be a nurse?\"",
          "ops": [
           {
            "o": "w",
@@ -362,7 +362,7 @@
           },
           {
            "o": "w",
-           "t": "Give two tips for answering questions in an",
+           "t": "Interview: write an answer to \"Why do you want to be",
            "x": 60,
            "y": 160,
            "s": 36,
@@ -370,7 +370,7 @@
           },
           {
            "o": "w",
-           "t": "interview. (2 marks)",
+           "t": "a nurse?\"",
            "x": 60,
            "y": 208,
            "s": 36,
@@ -380,11 +380,11 @@
          "clear": true
         },
         {
-         "say": "Step 1. Speak clearly and give examples.",
+         "say": "Step 1. Give a reason. I like helping people.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Example 1: step 1 of 3",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -405,21 +405,287 @@
           },
           {
            "o": "w",
-           "t": "Speak clearly and give examples.",
+           "t": "Give a reason",
            "x": 60,
            "y": 160,
            "s": 38,
            "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "I like helping people.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
           }
          ],
          "clear": true
         },
         {
-         "say": "So the answer is: Speak clearly and give examples.",
+         "say": "Step 2. Give an example. I helped at our clinic.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example 1: step 2 of 3",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Give an example",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "I helped at our clinic.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 3. Close. Thank you.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example 1: step 3 of 3",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Close",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Thank you.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "So the answer is: \"I like helping people. I helped at our clinic. Thank you.\"",
          "ops": [
           {
            "o": "w",
            "t": "Example 1: answer",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "green"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            466,
+            98
+           ],
+           "c": "green",
+           "width": 4
+          },
+          {
+           "o": "bx",
+           "x": 40,
+           "y": 140,
+           "w": 1200,
+           "h": 136,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "\"I like helping people. I helped at our clinic.",
+           "x": 70,
+           "y": 190,
+           "s": 36,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Thank you.\"",
+           "x": 70,
+           "y": 238,
+           "s": 36,
+           "c": "green"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Worked example 2. Name two good interview habits.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 2 of 2",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Name two good interview habits.",
+           "x": 60,
+           "y": 160,
+           "s": 36,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. Greet. Politeness.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example 2: step 1 of 2",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Greet",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "Politeness.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Listen. Respect.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example 2: step 2 of 2",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Listen",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "Respect.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "So the answer is: Greeting and listening",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example 2: answer",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -448,216 +714,16 @@
           },
           {
            "o": "w",
-           "t": "Speak clearly and give examples.",
+           "t": "Greeting and listening",
            "x": 70,
            "y": 190,
-           "s": 36,
-           "c": "green"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Worked example 2. How do we succeed in an interview?",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Worked example 2 of 2",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            562,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "How do we succeed in an interview?",
-           "x": 60,
-           "y": 160,
-           "s": 36,
-           "c": "yellow"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Step 1. Prepare questions and learn about the job.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: step 1 of 3",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Prepare questions and learn about the job.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "blue"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Step 2. Ask open questions and listen.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: step 2 of 3",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Ask open questions and listen.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "orange"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Step 3. Be polite, honest and clear; give examples.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: step 3 of 3",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Be polite, honest and clear; give examples.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "green"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "So the answer is: Summary: Prepare questions and learn about the job.; Ask open questions and listen.; Be polite, honest and clear; give examples.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
-          {
-           "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 184,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "Summary: Prepare questions and learn about the",
-           "x": 70,
-           "y": 190,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "job.; Ask open questions and listen.; Be polite,",
-           "x": 70,
-           "y": 238,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "honest and clear; give examples.",
-           "x": 70,
-           "y": 286,
            "s": 36,
            "c": "green"
           }
          ],
          "clear": true
         }
-       ],
-       "auto": 1
+       ]
       }
      ]
     },
@@ -692,8 +758,8 @@
          "w": 260
         },
         {
-         "img": "x_qmark",
-         "label": "Question",
+         "img": "x_careers",
+         "label": "Visual Arts",
          "x": 350,
          "y": 240,
          "w": 260
@@ -726,15 +792,23 @@
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Speak clearly and give examples.",
-          "why": ""
+          "line": "Give a reason",
+          "why": "I like helping people."
+         },
+         {
+          "line": "Give an example",
+          "why": "I helped at our clinic."
+         },
+         {
+          "line": "Close",
+          "why": "Thank you."
          }
         ],
-        "answer": "Speak clearly and give examples."
+        "answer": "\"I like helping people. I helped at our clinic. Thank you.\""
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>Give two tips for answering questions in an interview. (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Interview: write an answer to \"Why do you want to be a nurse?\"</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -750,23 +824,19 @@
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Prepare questions and learn about the job.",
-          "why": ""
+          "line": "Greet",
+          "why": "Politeness."
          },
          {
-          "line": "Ask open questions and listen.",
-          "why": ""
-         },
-         {
-          "line": "Be polite, honest and clear; give examples.",
-          "why": ""
+          "line": "Listen",
+          "why": "Respect."
          }
         ],
-        "answer": "Summary: Prepare questions and learn about the job.; Ask open questions and listen.; Be polite, honest and clear; give examples."
+        "answer": "Greeting and listening"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>How do we succeed in an interview?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Name two good interview habits.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -906,12 +976,12 @@
            "cap": "Pictures: Interviewing and being interviewed",
            "imgs": [
             {
-             "img": "x_qmark",
-             "cap": "Question"
-            },
-            {
              "img": "x_bubble",
              "cap": "Conversation"
+            },
+            {
+             "img": "x_careers",
+             "cap": "Visual Arts"
             }
            ]
           },
@@ -937,37 +1007,41 @@
            "k": "wk",
            "n": 1,
            "q": [
-            "Give two tips for answering questions in an interview. (2 marks)"
+            "Interview: write an answer to \"Why do you want to be a nurse?\""
            ],
            "steps": [
             [
-             "Speak clearly and give examples.",
-             ""
+             "Give a reason",
+             "I like helping people."
+            ],
+            [
+             "Give an example",
+             "I helped at our clinic."
+            ],
+            [
+             "Close",
+             "Thank you."
             ]
            ],
-           "a": "Speak clearly and give examples."
+           "a": "\"I like helping people. I helped at our clinic. Thank you.\""
           },
           {
            "k": "wk",
            "n": 2,
            "q": [
-            "How do we succeed in an interview?"
+            "Name two good interview habits."
            ],
            "steps": [
             [
-             "Prepare questions and learn about the job.",
-             ""
+             "Greet",
+             "Politeness."
             ],
             [
-             "Ask open questions and listen.",
-             ""
-            ],
-            [
-             "Be polite, honest and clear; give examples.",
-             ""
+             "Listen",
+             "Respect."
             ]
            ],
-           "a": "Summary: Prepare questions and learn about the job.; Ask open questions and listen.; Be polite, honest and clear; give examples."
+           "a": "Greeting and listening"
           }
          ]
         }
@@ -1238,7 +1312,7 @@
          "full": "Read actively: preview the headings and pictures, skim for the main idea, scan for facts, make notes and ask questions. Check that the source is reliable and up to date. Distinguish facts, which can be proved, from opinions, which are beliefs. Report what you learnt to the class."
         },
         {
-         "say": "Pictures for this part: Question, School.",
+         "say": "Pictures for this part: Calendar, Collage.",
          "ops": [
           {
            "o": "w",
@@ -1263,7 +1337,7 @@
           },
           {
            "o": "im",
-           "src": "x_qmark",
+           "src": "x_calendar",
            "x": 70,
            "y": 140,
            "w": 560,
@@ -1271,7 +1345,7 @@
           },
           {
            "o": "w",
-           "t": "Question",
+           "t": "Calendar",
            "x": 350.0,
            "y": 470,
            "s": 34,
@@ -1280,7 +1354,7 @@
           },
           {
            "o": "im",
-           "src": "x_school",
+           "src": "x_collage",
            "x": 650,
            "y": 140,
            "w": 560,
@@ -1288,7 +1362,7 @@
           },
           {
            "o": "w",
-           "t": "School",
+           "t": "Collage",
            "x": 930.0,
            "y": 470,
            "s": 34,
@@ -1306,7 +1380,61 @@
        "title": "Read non-fiction materials for information: worked examples",
        "beats": [
         {
-         "say": "Worked example 1. Give two examples of non-fiction. (2 marks)",
+         "say": "Now let us solve problems. Here are 2 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Now let us solve problems",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "2 worked problems",
+           "x": 640,
+           "y": 230,
+           "s": 48,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "easy first, trickier later",
+           "x": 640,
+           "y": 310,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "every step is shown",
+           "x": 640,
+           "y": 380,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Worked example 1. Read non-fiction: \"A pilot flies planes and must train for years.\" What does a pilot do?",
          "ops": [
           {
            "o": "w",
@@ -1331,95 +1459,72 @@
           },
           {
            "o": "w",
-           "t": "Give two examples of non-fiction. (2 marks)",
+           "t": "Read non-fiction: \"A pilot flies planes and must train for",
            "x": 60,
-           "y": 160,
-           "s": 36,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "years.\" What does a pilot do?",
+           "x": 60,
+           "y": 169,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 1. A biography and a newspaper report.",
+         "say": "Step 1. Find the verb. flies planes.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "A biography and a newspaper report.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
+           "t": "Find the verb",
+           "x": 90,
+           "y": 263,
+           "s": 34,
            "c": "blue"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "So the answer is: A biography and a newspaper report.",
+         "say": "Step 2. Answer. Flies planes.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
+           "t": "Answer",
+           "x": 90,
+           "y": 313,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: Flies planes",
+         "ops": [
           {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 88,
+           "x": 70,
+           "y": 329,
+           "w": 1000,
+           "h": 54,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "A biography and a newspaper report.",
-           "x": 70,
-           "y": 190,
+           "t": "Answer: Flies planes",
+           "x": 90,
+           "y": 369,
            "s": 36,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Worked example 2. Why do we read non-fiction?",
+         "say": "Worked example 2. Fact or opinion? \"Piloting is the best job.\"",
          "ops": [
           {
            "o": "w",
@@ -1444,197 +1549,50 @@
           },
           {
            "o": "w",
-           "t": "Why do we read non-fiction?",
+           "t": "Fact or opinion? \"Piloting is the best job.\"",
            "x": 60,
-           "y": 160,
-           "s": 36,
+           "y": 135,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 1. To get facts and information.",
+         "say": "Step 1. Cannot be proved. Opinion.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "To get facts and information.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
+           "t": "Cannot be proved",
+           "x": 90,
+           "y": 229,
+           "s": 34,
            "c": "blue"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 2. Examples: biographies, reports, articles, websites.",
+         "say": "So the answer is: Opinion",
          "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: step 2 of 3",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Examples: biographies, reports, articles,",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "orange"
-          },
-          {
-           "o": "w",
-           "t": "websites.",
-           "x": 60,
-           "y": 208,
-           "s": 38,
-           "c": "orange"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Step 3. Check the source and separate fact from opinion.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: step 3 of 3",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Check the source and separate fact from",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "opinion.",
-           "x": 60,
-           "y": 208,
-           "s": 38,
-           "c": "green"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "So the answer is: Summary: To get facts and information.; Examples: biographies, reports, articles, websites.; Check the source and separate fact from opinion.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
           {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 184,
+           "x": 70,
+           "y": 245,
+           "w": 1000,
+           "h": 54,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Summary: To get facts and information.; Examples:",
-           "x": 70,
-           "y": 190,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "biographies, reports, articles, websites.; Check",
-           "x": 70,
-           "y": 238,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "the source and separate fact from opinion.",
-           "x": 70,
-           "y": 286,
+           "t": "Answer: Opinion",
+           "x": 90,
+           "y": 285,
            "s": 36,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         }
-       ],
-       "auto": 1
+       ]
       }
      ]
     },
@@ -1662,15 +1620,15 @@
          "w": 260
         },
         {
-         "img": "x_openbook",
-         "label": "Open book",
+         "img": "x_calendar",
+         "label": "Calendar",
          "x": 30,
          "y": 247,
          "w": 260
         },
         {
-         "img": "x_qmark",
-         "label": "Question",
+         "img": "x_careers",
+         "label": "Visual Arts",
          "x": 350,
          "y": 240,
          "w": 260
@@ -1703,15 +1661,19 @@
         "alabel": "Answer",
         "steps": [
          {
-          "line": "A biography and a newspaper report.",
-          "why": ""
+          "line": "Find the verb",
+          "why": "flies planes."
+         },
+         {
+          "line": "Answer",
+          "why": "Flies planes."
          }
         ],
-        "answer": "A biography and a newspaper report."
+        "answer": "Flies planes"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>Give two examples of non-fiction. (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Read non-fiction: \"A pilot flies planes and must train for years.\" What does a pilot do?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -1727,23 +1689,15 @@
         "alabel": "Answer",
         "steps": [
          {
-          "line": "To get facts and information.",
-          "why": ""
-         },
-         {
-          "line": "Examples: biographies, reports, articles, websites.",
-          "why": ""
-         },
-         {
-          "line": "Check the source and separate fact from opinion.",
-          "why": ""
+          "line": "Cannot be proved",
+          "why": "Opinion."
          }
         ],
-        "answer": "Summary: To get facts and information.; Examples: biographies, reports, articles, websites.; Check the source and separate fact from opinion."
+        "answer": "Opinion"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>Why do we read non-fiction?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Fact or opinion? \"Piloting is the best job.\"</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -1883,12 +1837,12 @@
            "cap": "Pictures: Reading non-fiction",
            "imgs": [
             {
-             "img": "x_qmark",
-             "cap": "Question"
+             "img": "x_calendar",
+             "cap": "Calendar"
             },
             {
-             "img": "x_school",
-             "cap": "School"
+             "img": "x_collage",
+             "cap": "Collage"
             }
            ]
           },
@@ -1914,37 +1868,33 @@
            "k": "wk",
            "n": 1,
            "q": [
-            "Give two examples of non-fiction. (2 marks)"
+            "Read non-fiction: \"A pilot flies planes and must train for years.\" What does a pilot do?"
            ],
            "steps": [
             [
-             "A biography and a newspaper report.",
-             ""
+             "Find the verb",
+             "flies planes."
+            ],
+            [
+             "Answer",
+             "Flies planes."
             ]
            ],
-           "a": "A biography and a newspaper report."
+           "a": "Flies planes"
           },
           {
            "k": "wk",
            "n": 2,
            "q": [
-            "Why do we read non-fiction?"
+            "Fact or opinion? \"Piloting is the best job.\""
            ],
            "steps": [
             [
-             "To get facts and information.",
-             ""
-            ],
-            [
-             "Examples: biographies, reports, articles, websites.",
-             ""
-            ],
-            [
-             "Check the source and separate fact from opinion.",
-             ""
+             "Cannot be proved",
+             "Opinion."
             ]
            ],
-           "a": "Summary: To get facts and information.; Examples: biographies, reports, articles, websites.; Check the source and separate fact from opinion."
+           "a": "Opinion"
           }
          ]
         }
@@ -2215,7 +2165,7 @@
          "full": "Adverbs can be compared: hard, harder, hardest; carefully, more carefully, most carefully. Position: after the verb (She works carefully), before an adjective (very tall) or at the start for time (Yesterday we visited a clinic). Describe how a person in a career works using adverbs."
         },
         {
-         "say": "Pictures for this part: Bandage, Calendar.",
+         "say": "Pictures for this part: Visual Arts, Observing.",
          "ops": [
           {
            "o": "w",
@@ -2240,7 +2190,7 @@
           },
           {
            "o": "im",
-           "src": "x_bandage",
+           "src": "x_careers",
            "x": 70,
            "y": 140,
            "w": 560,
@@ -2248,7 +2198,7 @@
           },
           {
            "o": "w",
-           "t": "Bandage",
+           "t": "Visual Arts",
            "x": 350.0,
            "y": 470,
            "s": 34,
@@ -2257,7 +2207,7 @@
           },
           {
            "o": "im",
-           "src": "x_calendar",
+           "src": "x_eye",
            "x": 650,
            "y": 140,
            "w": 560,
@@ -2265,7 +2215,7 @@
           },
           {
            "o": "w",
-           "t": "Calendar",
+           "t": "Observing",
            "x": 930.0,
            "y": 470,
            "s": 34,
@@ -2283,11 +2233,65 @@
        "title": "Use adverbs correctly: worked examples",
        "beats": [
         {
-         "say": "Worked example 1. Give two adverbs of degree. (2 marks)",
+         "say": "Now let us solve problems. Here are 3 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 1 of 2",
+           "t": "Now let us solve problems",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "3 worked problems",
+           "x": 640,
+           "y": 230,
+           "s": 48,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "easy first, trickier later",
+           "x": 640,
+           "y": 310,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "every step is shown",
+           "x": 640,
+           "y": 380,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Worked example 1. Choose the adverb: \"He worked ___.\" (hard / hardly)",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 1 of 3",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2308,99 +2312,55 @@
           },
           {
            "o": "w",
-           "t": "Give two adverbs of degree. (2 marks)",
+           "t": "Choose the adverb: \"He worked ___.\" (hard / hardly)",
            "x": 60,
-           "y": 160,
-           "s": 36,
+           "y": 135,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 1. Very and quite.",
+         "say": "Step 1. Hard = with effort. Correct.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Very and quite.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
+           "t": "Hard = with effort",
+           "x": 90,
+           "y": 229,
+           "s": 34,
            "c": "blue"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "So the answer is: Very and quite.",
+         "say": "So the answer is: hard",
          "ops": [
           {
-           "o": "w",
-           "t": "Example 1: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
-          {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 88,
+           "x": 70,
+           "y": 245,
+           "w": 1000,
+           "h": 54,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Very and quite.",
-           "x": 70,
-           "y": 190,
+           "t": "Answer: hard",
+           "x": 90,
+           "y": 285,
            "s": 36,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Worked example 2. How are adverbs used to describe actions and qualities?",
+         "say": "Worked example 2. Complete: \"She speaks ___.\" (well)",
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 2 of 2",
+           "t": "Worked example 2 of 3",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2421,197 +2381,119 @@
           },
           {
            "o": "w",
-           "t": "How are adverbs used to describe actions and",
+           "t": "Complete: \"She speaks ___.\" (well)",
            "x": 60,
-           "y": 160,
-           "s": 36,
-           "c": "yellow"
-          },
-          {
-           "o": "w",
-           "t": "qualities?",
-           "x": 60,
-           "y": 208,
-           "s": 36,
+           "y": 135,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 1. Manner, time, place and frequency.",
+         "say": "Step 1. Adverb of \"good\" = well. Rule.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Manner, time, place and frequency.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
+           "t": "Adverb of \"good\" = well",
+           "x": 90,
+           "y": 229,
+           "s": 34,
            "c": "blue"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 2. Degree: very, quite, too, almost.",
+         "say": "So the answer is: well",
          "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: step 2 of 3",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Degree: very, quite, too, almost.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "orange"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Step 3. Adverbs can be compared: harder, more carefully.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: step 3 of 3",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Adverbs can be compared: harder, more",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "carefully.",
-           "x": 60,
-           "y": 208,
-           "s": 38,
-           "c": "green"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "So the answer is: Summary: Manner, time, place and frequency.; Degree: very, quite, too, almost.; Adverbs can be compared: harder, more carefully.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
           {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 184,
+           "x": 70,
+           "y": 245,
+           "w": 1000,
+           "h": 54,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Summary: Manner, time, place and frequency.;",
-           "x": 70,
-           "y": 190,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "Degree: very, quite, too, almost.; Adverbs can be",
-           "x": 70,
-           "y": 238,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "compared: harder, more carefully.",
-           "x": 70,
-           "y": 286,
+           "t": "Answer: well",
+           "x": 90,
+           "y": 285,
            "s": 36,
            "c": "green"
           }
+         ]
+        },
+        {
+         "say": "Worked example 3. Complete: \"He runs ___.\" (fast)",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 3 of 3",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Complete: \"He runs ___.\" (fast)",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          }
          ],
          "clear": true
+        },
+        {
+         "say": "Step 1. Fast is both adjective and adverb. Rule.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Fast is both adjective and adverb",
+           "x": 90,
+           "y": 229,
+           "s": 34,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: fast",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 245,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: fast",
+           "x": 90,
+           "y": 285,
+           "s": 36,
+           "c": "green"
+          }
+         ]
         }
-       ],
-       "auto": 1
+       ]
       }
      ]
     },
@@ -2625,25 +2507,32 @@
        "title": "Adverbs",
        "pics": [
         {
-         "img": "x_heart",
-         "label": "Heart",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
          "img": "x_runner",
          "label": "Person running",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_apple",
-         "label": "Apple",
-         "x": 175,
+         "img": "x_clock",
+         "label": "Clock",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_careers",
+         "label": "Visual Arts",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_eye",
+         "label": "Observing",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -2670,56 +2559,72 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 1 of 2",
+       "title": "Worked example 1 of 3",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 1 of 2",
-        "diagram": "x_heart",
+        "title": "Worked example 1 of 3",
+        "diagram": "x_runner",
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Very and quite.",
-          "why": ""
+          "line": "Hard = with effort",
+          "why": "Correct."
          }
         ],
-        "answer": "Very and quite."
+        "answer": "hard"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>Give two adverbs of degree. (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Choose the adverb: \"He worked ___.\" (hard / hardly)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
       },
       {
        "type": "npad",
-       "title": "Worked example 2 of 2",
+       "title": "Worked example 2 of 3",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 2 of 2",
-        "diagram": "x_heart",
+        "title": "Worked example 2 of 3",
+        "diagram": "x_runner",
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Manner, time, place and frequency.",
-          "why": ""
-         },
-         {
-          "line": "Degree: very, quite, too, almost.",
-          "why": ""
-         },
-         {
-          "line": "Adverbs can be compared: harder, more carefully.",
-          "why": ""
+          "line": "Adverb of \"good\" = well",
+          "why": "Rule."
          }
         ],
-        "answer": "Summary: Manner, time, place and frequency.; Degree: very, quite, too, almost.; Adverbs can be compared: harder, more carefully."
+        "answer": "well"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>How are adverbs used to describe actions and qualities?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Complete: \"She speaks ___.\" (well)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+        }
+       ],
+       "worked": 1
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 3 of 3",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 3 of 3",
+        "diagram": "x_runner",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Fast is both adjective and adverb",
+          "why": "Rule."
+         }
+        ],
+        "answer": "fast"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Complete: \"He runs ___.\" (fast)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -2875,12 +2780,12 @@
            "cap": "Pictures: Comparing and placing",
            "imgs": [
             {
-             "img": "x_bandage",
-             "cap": "Bandage"
+             "img": "x_careers",
+             "cap": "Visual Arts"
             },
             {
-             "img": "x_calendar",
-             "cap": "Calendar"
+             "img": "x_eye",
+             "cap": "Observing"
             }
            ]
           },
@@ -2906,37 +2811,43 @@
            "k": "wk",
            "n": 1,
            "q": [
-            "Give two adverbs of degree. (2 marks)"
+            "Choose the adverb: \"He worked ___.\" (hard / hardly)"
            ],
            "steps": [
             [
-             "Very and quite.",
-             ""
+             "Hard = with effort",
+             "Correct."
             ]
            ],
-           "a": "Very and quite."
+           "a": "hard"
           },
           {
            "k": "wk",
            "n": 2,
            "q": [
-            "How are adverbs used to describe actions and qualities?"
+            "Complete: \"She speaks ___.\" (well)"
            ],
            "steps": [
             [
-             "Manner, time, place and frequency.",
-             ""
-            ],
-            [
-             "Degree: very, quite, too, almost.",
-             ""
-            ],
-            [
-             "Adverbs can be compared: harder, more carefully.",
-             ""
+             "Adverb of \"good\" = well",
+             "Rule."
             ]
            ],
-           "a": "Summary: Manner, time, place and frequency.; Degree: very, quite, too, almost.; Adverbs can be compared: harder, more carefully."
+           "a": "well"
+          },
+          {
+           "k": "wk",
+           "n": 3,
+           "q": [
+            "Complete: \"He runs ___.\" (fast)"
+           ],
+           "steps": [
+            [
+             "Fast is both adjective and adverb",
+             "Rule."
+            ]
+           ],
+           "a": "fast"
           }
          ]
         }
@@ -3207,7 +3118,7 @@
          "full": "State the lesson in a sentence and support it with evidence: In the story the boy lies and loses his friends, which teaches that lying destroys trust. Say how you can apply the lesson in your own choices, for example when choosing a career with honesty and hard work."
         },
         {
-         "say": "Pictures for this part: Helping hands, Bandage.",
+         "say": "Pictures for this part: Visual Arts.",
          "ops": [
           {
            "o": "w",
@@ -3232,33 +3143,16 @@
           },
           {
            "o": "im",
-           "src": "x_hands",
-           "x": 70,
+           "src": "x_careers",
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Helping hands",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_bandage",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Bandage",
-           "x": 930.0,
+           "t": "Visual Arts",
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -3275,7 +3169,61 @@
        "title": "Identify lessons in a class reader: worked examples",
        "beats": [
         {
-         "say": "Worked example 1. State one lesson from a story you have read. (1 mark)",
+         "say": "Now let us solve problems. Here are 2 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Now let us solve problems",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "2 worked problems",
+           "x": 640,
+           "y": 230,
+           "s": 48,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "easy first, trickier later",
+           "x": 640,
+           "y": 310,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "every step is shown",
+           "x": 640,
+           "y": 380,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Worked example 1. Find the lesson: a boy trained daily to become a doctor.",
          "ops": [
           {
            "o": "w",
@@ -3300,103 +3248,77 @@
           },
           {
            "o": "w",
-           "t": "State one lesson from a story you have read. (1",
+           "t": "Find the lesson: a boy trained daily to become a doctor.",
            "x": 60,
-           "y": 160,
-           "s": 36,
-           "c": "yellow"
-          },
-          {
-           "o": "w",
-           "t": "mark)",
-           "x": 60,
-           "y": 208,
-           "s": 36,
+           "y": 135,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 1. Honesty pays.",
+         "say": "Step 1. Action: trained daily. Cause.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Honesty pays.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
+           "t": "Action: trained daily",
+           "x": 90,
+           "y": 229,
+           "s": 34,
            "c": "blue"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "So the answer is: Honesty pays.",
+         "say": "Step 2. Result: became a doctor. Effect.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
+           "t": "Result: became a doctor",
+           "x": 90,
+           "y": 279,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Lesson: hard work leads to success. Moral.",
+         "ops": [
           {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
+           "o": "w",
+           "t": "Lesson: hard work leads to success",
+           "x": 90,
+           "y": 329,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: Hard work leads to success.",
+         "ops": [
           {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 88,
+           "x": 70,
+           "y": 345,
+           "w": 1000,
+           "h": 54,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Honesty pays.",
-           "x": 70,
-           "y": 190,
+           "t": "Answer: Hard work leads to success.",
+           "x": 90,
+           "y": 385,
            "s": 36,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Worked example 2. What lessons do stories teach?",
+         "say": "Worked example 2. Which proverb fits?",
          "ops": [
           {
            "o": "w",
@@ -3421,181 +3343,50 @@
           },
           {
            "o": "w",
-           "t": "What lessons do stories teach?",
+           "t": "Which proverb fits?",
            "x": 60,
-           "y": 160,
-           "s": 36,
+           "y": 135,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 1. The lesson is what the story teaches.",
+         "say": "Step 1. Practice makes perfect. Fits.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "The lesson is what the story teaches.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
+           "t": "Practice makes perfect",
+           "x": 90,
+           "y": 229,
+           "s": 34,
            "c": "blue"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 2. Look at what happened because of the choices.",
+         "say": "So the answer is: Practice makes perfect.",
          "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: step 2 of 3",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Look at what happened because of the choices.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "orange"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Step 3. State it, give evidence and apply it to life.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: step 3 of 3",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "State it, give evidence and apply it to life.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "green"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "So the answer is: Summary: The lesson is what the story teaches.; Look at what happened because of the choices.; State it, give evidence and apply it to life.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
           {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 184,
+           "x": 70,
+           "y": 245,
+           "w": 1000,
+           "h": 54,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Summary: The lesson is what the story teaches.;",
-           "x": 70,
-           "y": 190,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "Look at what happened because of the choices.;",
-           "x": 70,
-           "y": 238,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "State it, give evidence and apply it to life.",
-           "x": 70,
-           "y": 286,
+           "t": "Answer: Practice makes perfect.",
+           "x": 90,
+           "y": 285,
            "s": 36,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         }
-       ],
-       "auto": 1
+       ]
       }
      ]
     },
@@ -3609,25 +3400,32 @@
        "title": "Class Reader: Lessons Learnt",
        "pics": [
         {
+         "img": "x_lightbulb",
+         "label": "Idea",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
          "img": "x_openbook",
          "label": "Open book",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
-         "img": "x_books",
-         "label": "Books",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "img": "x_careers",
+         "label": "Visual Arts",
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
-         "img": "x_hands",
-         "label": "Helping hands",
-         "x": 175,
+         "img": "x_star",
+         "label": "Star",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -3650,19 +3448,27 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_openbook",
+        "diagram": "x_lightbulb",
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Honesty pays.",
-          "why": ""
+          "line": "Action: trained daily",
+          "why": "Cause."
+         },
+         {
+          "line": "Result: became a doctor",
+          "why": "Effect."
+         },
+         {
+          "line": "Lesson: hard work leads to success",
+          "why": "Moral."
          }
         ],
-        "answer": "Honesty pays."
+        "answer": "Hard work leads to success."
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>State one lesson from a story you have read. (1 mark)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Find the lesson: a boy trained daily to become a doctor.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -3674,27 +3480,19 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_openbook",
+        "diagram": "x_lightbulb",
         "alabel": "Answer",
         "steps": [
          {
-          "line": "The lesson is what the story teaches.",
-          "why": ""
-         },
-         {
-          "line": "Look at what happened because of the choices.",
-          "why": ""
-         },
-         {
-          "line": "State it, give evidence and apply it to life.",
-          "why": ""
+          "line": "Practice makes perfect",
+          "why": "Fits."
          }
         ],
-        "answer": "Summary: The lesson is what the story teaches.; Look at what happened because of the choices.; State it, give evidence and apply it to life."
+        "answer": "Practice makes perfect."
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>What lessons do stories teach?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Which proverb fits?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -3813,12 +3611,8 @@
            "cap": "Pictures: Stating and applying the lesson",
            "imgs": [
             {
-             "img": "x_hands",
-             "cap": "Helping hands"
-            },
-            {
-             "img": "x_bandage",
-             "cap": "Bandage"
+             "img": "x_careers",
+             "cap": "Visual Arts"
             }
            ]
           },
@@ -3844,37 +3638,37 @@
            "k": "wk",
            "n": 1,
            "q": [
-            "State one lesson from a story you have read. (1 mark)"
+            "Find the lesson: a boy trained daily to become a doctor."
            ],
            "steps": [
             [
-             "Honesty pays.",
-             ""
+             "Action: trained daily",
+             "Cause."
+            ],
+            [
+             "Result: became a doctor",
+             "Effect."
+            ],
+            [
+             "Lesson: hard work leads to success",
+             "Moral."
             ]
            ],
-           "a": "Honesty pays."
+           "a": "Hard work leads to success."
           },
           {
            "k": "wk",
            "n": 2,
            "q": [
-            "What lessons do stories teach?"
+            "Which proverb fits?"
            ],
            "steps": [
             [
-             "The lesson is what the story teaches.",
-             ""
-            ],
-            [
-             "Look at what happened because of the choices.",
-             ""
-            ],
-            [
-             "State it, give evidence and apply it to life.",
-             ""
+             "Practice makes perfect",
+             "Fits."
             ]
            ],
-           "a": "Summary: The lesson is what the story teaches.; Look at what happened because of the choices.; State it, give evidence and apply it to life."
+           "a": "Practice makes perfect."
           }
          ]
         }
@@ -4145,7 +3939,7 @@
          "full": "Spell number words correctly: one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen, fourteen, fifteen, twenty, forty (no u), fifty, hundred, thousand. Ordinals: first, second, third, fifth, eighth, ninth, twelfth. Compound numbers use a hyphen: twenty-one, sixty-five."
         },
         {
-         "say": "Pictures for this part: Letters, Loaves.",
+         "say": "Pictures for this part: Loaves, Letters.",
          "ops": [
           {
            "o": "w",
@@ -4170,7 +3964,7 @@
           },
           {
            "o": "im",
-           "src": "x_abc",
+           "src": "x_loaves",
            "x": 70,
            "y": 140,
            "w": 560,
@@ -4178,7 +3972,7 @@
           },
           {
            "o": "w",
-           "t": "Letters",
+           "t": "Loaves",
            "x": 350.0,
            "y": 470,
            "s": 34,
@@ -4187,7 +3981,7 @@
           },
           {
            "o": "im",
-           "src": "x_loaves",
+           "src": "x_abc",
            "x": 650,
            "y": 140,
            "w": 560,
@@ -4195,7 +3989,7 @@
           },
           {
            "o": "w",
-           "t": "Loaves",
+           "t": "Letters",
            "x": 930.0,
            "y": 470,
            "s": 34,
@@ -4213,7 +4007,61 @@
        "title": "Spell antonyms, synonyms and numbers correctly: worked examples",
        "beats": [
         {
-         "say": "Worked example 1. Give an antonym of success. (1 mark)",
+         "say": "Now let us solve problems. Here are 2 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Now let us solve problems",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "2 worked problems",
+           "x": 640,
+           "y": 230,
+           "s": 48,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "easy first, trickier later",
+           "x": 640,
+           "y": 310,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "every step is shown",
+           "x": 640,
+           "y": 380,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Worked example 1. Give antonyms: hot, rich, early.",
          "ops": [
           {
            "o": "w",
@@ -4238,95 +4086,77 @@
           },
           {
            "o": "w",
-           "t": "Give an antonym of success. (1 mark)",
+           "t": "Give antonyms: hot, rich, early.",
            "x": 60,
-           "y": 160,
-           "s": 36,
+           "y": 135,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 1. Failure.",
+         "say": "Step 1. hot - cold. Opposite.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Failure.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
+           "t": "hot - cold",
+           "x": 90,
+           "y": 229,
+           "s": 34,
            "c": "blue"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "So the answer is: Failure.",
+         "say": "Step 2. rich - poor. Opposite.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
+           "t": "rich - poor",
+           "x": 90,
+           "y": 279,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. early - late. Opposite.",
+         "ops": [
           {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
+           "o": "w",
+           "t": "early - late",
+           "x": 90,
+           "y": 329,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: cold, poor, late",
+         "ops": [
           {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 88,
+           "x": 70,
+           "y": 345,
+           "w": 1000,
+           "h": 54,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Failure.",
-           "x": 70,
-           "y": 190,
+           "t": "Answer: cold, poor, late",
+           "x": 90,
+           "y": 385,
            "s": 36,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Worked example 2. How do synonyms, antonyms and numbers help our spelling?",
+         "say": "Worked example 2. Write numbers in words: 15, 40.",
          "ops": [
           {
            "o": "w",
@@ -4351,197 +4181,63 @@
           },
           {
            "o": "w",
-           "t": "How do synonyms, antonyms and numbers help our",
+           "t": "Write numbers in words: 15, 40.",
            "x": 60,
-           "y": 160,
-           "s": 36,
-           "c": "yellow"
-          },
-          {
-           "o": "w",
-           "t": "spelling?",
-           "x": 60,
-           "y": 208,
-           "s": 36,
+           "y": 135,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 1. Synonyms: big/large; begin/start; job/career.",
+         "say": "Step 1. 15 = fifteen. Spelling: fif-teen.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Synonyms: big/large; begin/start; job/career",
-           "x": 60,
-           "y": 160,
-           "s": 38,
+           "t": "15 = fifteen",
+           "x": 90,
+           "y": 229,
+           "s": 34,
            "c": "blue"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 2. Antonyms: success/failure; hot/cold.",
+         "say": "Step 2. 40 = forty (no u). Spelling.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Antonyms: success/failure; hot/cold",
-           "x": 60,
-           "y": 160,
-           "s": 38,
+           "t": "40 = forty (no u)",
+           "x": 90,
+           "y": 279,
+           "s": 34,
            "c": "orange"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 3. Numbers: forty (no u); fifth; eighth; twenty-one.",
+         "say": "So the answer is: fifteen, forty",
          "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: step 3 of 3",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Numbers: forty (no u); fifth; eighth; twenty-",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "one",
-           "x": 60,
-           "y": 208,
-           "s": 38,
-           "c": "green"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "So the answer is: Summary: Synonyms: big/large; begin/start; job/career; Antonyms: success/failure; hot/cold; Numbers: forty (no u); fifth; eighth; twenty-one",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
           {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 184,
+           "x": 70,
+           "y": 295,
+           "w": 1000,
+           "h": 54,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Summary: Synonyms: big/large; begin/start;",
-           "x": 70,
-           "y": 190,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "job/career; Antonyms: success/failure; hot/cold;",
-           "x": 70,
-           "y": 238,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "Numbers: forty (no u); fifth; eighth; twenty-one",
-           "x": 70,
-           "y": 286,
+           "t": "Answer: fifteen, forty",
+           "x": 90,
+           "y": 335,
            "s": 36,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         }
-       ],
-       "auto": 1
+       ]
       }
      ]
     },
@@ -4569,15 +4265,15 @@
          "w": 260
         },
         {
-         "img": "x_abc",
-         "label": "Letters",
+         "img": "x_careers",
+         "label": "Visual Arts",
          "x": 30,
          "y": 247,
          "w": 260
         },
         {
-         "img": "x_careers",
-         "label": "Visual Arts",
+         "img": "x_loaves",
+         "label": "Loaves",
          "x": 350,
          "y": 240,
          "w": 260
@@ -4610,15 +4306,23 @@
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Failure.",
-          "why": ""
+          "line": "hot - cold",
+          "why": "Opposite."
+         },
+         {
+          "line": "rich - poor",
+          "why": "Opposite."
+         },
+         {
+          "line": "early - late",
+          "why": "Opposite."
          }
         ],
-        "answer": "Failure."
+        "answer": "cold, poor, late"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>Give an antonym of success. (1 mark)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Give antonyms: hot, rich, early.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -4634,23 +4338,19 @@
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Synonyms: big/large; begin/start; job/career",
-          "why": ""
+          "line": "15 = fifteen",
+          "why": "Spelling: fif-teen."
          },
          {
-          "line": "Antonyms: success/failure; hot/cold",
-          "why": ""
-         },
-         {
-          "line": "Numbers: forty (no u); fifth; eighth; twenty-one",
-          "why": ""
+          "line": "40 = forty (no u)",
+          "why": "Spelling."
          }
         ],
-        "answer": "Summary: Synonyms: big/large; begin/start; job/career; Antonyms: success/failure; hot/cold; Numbers: forty (no u); fifth; eighth; twenty-one"
+        "answer": "fifteen, forty"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>How do synonyms, antonyms and numbers help our spelling?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Write numbers in words: 15, 40.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -4819,12 +4519,12 @@
            "cap": "Pictures: Number words",
            "imgs": [
             {
-             "img": "x_abc",
-             "cap": "Letters"
-            },
-            {
              "img": "x_loaves",
              "cap": "Loaves"
+            },
+            {
+             "img": "x_abc",
+             "cap": "Letters"
             }
            ]
           },
@@ -4850,37 +4550,41 @@
            "k": "wk",
            "n": 1,
            "q": [
-            "Give an antonym of success. (1 mark)"
+            "Give antonyms: hot, rich, early."
            ],
            "steps": [
             [
-             "Failure.",
-             ""
+             "hot - cold",
+             "Opposite."
+            ],
+            [
+             "rich - poor",
+             "Opposite."
+            ],
+            [
+             "early - late",
+             "Opposite."
             ]
            ],
-           "a": "Failure."
+           "a": "cold, poor, late"
           },
           {
            "k": "wk",
            "n": 2,
            "q": [
-            "How do synonyms, antonyms and numbers help our spelling?"
+            "Write numbers in words: 15, 40."
            ],
            "steps": [
             [
-             "Synonyms: big/large; begin/start; job/career",
-             ""
+             "15 = fifteen",
+             "Spelling: fif-teen."
             ],
             [
-             "Antonyms: success/failure; hot/cold",
-             ""
-            ],
-            [
-             "Numbers: forty (no u); fifth; eighth; twenty-one",
-             ""
+             "40 = forty (no u)",
+             "Spelling."
             ]
            ],
-           "a": "Summary: Synonyms: big/large; begin/start; job/career; Antonyms: success/failure; hot/cold; Numbers: forty (no u); fifth; eighth; twenty-one"
+           "a": "fifteen, forty"
           }
          ]
         }

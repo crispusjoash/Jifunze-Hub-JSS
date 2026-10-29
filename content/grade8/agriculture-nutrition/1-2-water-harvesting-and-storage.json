@@ -247,7 +247,7 @@
          "full": "Other methods: water pans and earth dams that store runoff; sub-surface dams built in seasonal river beds; farm ponds; trenches, terraces and contour bunds that hold water in the soil; zai pits and half-moons that capture water for crops; and tanks of plastic, ferro-cement, brick or stone. Choose by the rainfall, the land, the money available and the use of the water. Keep the area clean and covered to avoid mosquitoes and pollution."
         },
         {
-         "say": "Pictures for this part: Water drop, River.",
+         "say": "Pictures for this part: Terraces, Calendar.",
          "ops": [
           {
            "o": "w",
@@ -272,7 +272,7 @@
           },
           {
            "o": "im",
-           "src": "x_drop",
+           "src": "x_terrace",
            "x": 70,
            "y": 140,
            "w": 560,
@@ -280,7 +280,7 @@
           },
           {
            "o": "w",
-           "t": "Water drop",
+           "t": "Terraces",
            "x": 350.0,
            "y": 470,
            "s": 34,
@@ -289,7 +289,7 @@
           },
           {
            "o": "im",
-           "src": "x_river",
+           "src": "x_calendar",
            "x": 650,
            "y": 140,
            "w": 560,
@@ -297,7 +297,7 @@
           },
           {
            "o": "w",
-           "t": "River",
+           "t": "Calendar",
            "x": 930.0,
            "y": 470,
            "s": 34,
@@ -315,7 +315,7 @@
        "title": "Describe methods of water harvesting: worked examples",
        "beats": [
         {
-         "say": "Worked example 1. State two methods of harvesting rainwater. (2 marks)",
+         "say": "Worked example 1. A school wants to collect water for its kitchen garden. Choose between roof catchment, a water pan and a jug of tap water, and give a reason.",
          "ops": [
           {
            "o": "w",
@@ -340,9 +340,25 @@
           },
           {
            "o": "w",
-           "t": "State two methods of harvesting rainwater. (2 marks)",
+           "t": "A school wants to collect water for its kitchen",
            "x": 60,
            "y": 160,
+           "s": 36,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "garden. Choose between roof catchment, a water pan",
+           "x": 60,
+           "y": 208,
+           "s": 36,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "and a jug of tap water, and give a reason.",
+           "x": 60,
+           "y": 256,
            "s": 36,
            "c": "yellow"
           }
@@ -350,11 +366,11 @@
          "clear": true
         },
         {
-         "say": "Step 1. Roof catchment and water pans.",
+         "say": "Step 1. Roof catchment collects clean rain from iron sheets. Needs gutters and a tank.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Example 1: step 1 of 3",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -375,17 +391,119 @@
           },
           {
            "o": "w",
-           "t": "Roof catchment and water pans.",
+           "t": "Roof catchment collects clean rain from iron",
            "x": 60,
            "y": 160,
            "s": 38,
            "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "sheets",
+           "x": 60,
+           "y": 208,
+           "s": 38,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "Needs gutters and a tank.",
+           "x": 60,
+           "y": 276,
+           "s": 28,
+           "c": "grey"
           }
          ],
          "clear": true
         },
         {
-         "say": "So the answer is: Roof catchment and water pans.",
+         "say": "Step 2. A water pan collects runoff from the ground. Cheaper but dirtier, needs a liner.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example 1: step 2 of 3",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "A water pan collects runoff from the ground",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "Cheaper but dirtier, needs a liner.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 3. Choose the roof system for clean water. Best for drinking and cooking.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example 1: step 3 of 3",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Choose the roof system for clean water",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Best for drinking and cooking.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "So the answer is: Roof catchment with a tank",
          "ops": [
           {
            "o": "w",
@@ -418,7 +536,7 @@
           },
           {
            "o": "w",
-           "t": "Roof catchment and water pans.",
+           "t": "Roof catchment with a tank",
            "x": 70,
            "y": 190,
            "s": 36,
@@ -428,7 +546,7 @@
          "clear": true
         },
         {
-         "say": "Worked example 2. Why should we harvest and store water and how?",
+         "say": "Worked example 2. Name two ways of reducing water loss from a farm pond.",
          "ops": [
           {
            "o": "w",
@@ -453,9 +571,17 @@
           },
           {
            "o": "w",
-           "t": "Why should we harvest and store water and how?",
+           "t": "Name two ways of reducing water loss from a farm",
            "x": 60,
            "y": 160,
+           "s": 36,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "pond.",
+           "x": 60,
+           "y": 208,
            "s": 36,
            "c": "yellow"
           }
@@ -463,11 +589,11 @@
          "clear": true
         },
         {
-         "say": "Step 1. Rain is seasonal; water is needed for drinking, livestock and irrigation.",
+         "say": "Step 1. Line the pond with a plastic sheet. Stops seepage.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 4",
+           "t": "Example 2: step 1 of 2",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -488,7 +614,7 @@
           },
           {
            "o": "w",
-           "t": "Rain is seasonal; water is needed for",
+           "t": "Line the pond with a plastic sheet",
            "x": 60,
            "y": 160,
            "s": 38,
@@ -496,21 +622,21 @@
           },
           {
            "o": "w",
-           "t": "drinking, livestock and irrigation.",
+           "t": "Stops seepage.",
            "x": 60,
-           "y": 208,
-           "s": 38,
-           "c": "blue"
+           "y": 228,
+           "s": 28,
+           "c": "grey"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 2. Roof catchment with gutters and a tank.",
+         "say": "Step 2. Cover or plant trees near it. Cuts evaporation.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 4",
+           "t": "Example 2: step 2 of 2",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -531,95 +657,25 @@
           },
           {
            "o": "w",
-           "t": "Roof catchment with gutters and a tank.",
+           "t": "Cover or plant trees near it",
            "x": 60,
            "y": 160,
            "s": 38,
            "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "Cuts evaporation.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 3. Ground catchment: water pans, ponds, earth and sub-surface dams.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: step 3 of 4",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Ground catchment: water pans, ponds, earth and",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "sub-surface dams.",
-           "x": 60,
-           "y": 208,
-           "s": 38,
-           "c": "green"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Step 4. Zai pits, trenches and bunds for crops.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: step 4 of 4",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Zai pits, trenches and bunds for crops.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "pink"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "So the answer is: Summary: Rain is seasonal; water is needed for drinking, livestock...; Roof catchment with gutters and a tank.; Ground catchment: water pans, ponds, earth and sub-surface...; Zai pits, trenches and bunds for...",
+         "say": "So the answer is: Lining and shade",
          "ops": [
           {
            "o": "w",
@@ -647,54 +703,21 @@
            "x": 40,
            "y": 140,
            "w": 1200,
-           "h": 280,
+           "h": 88,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Summary: Rain is seasonal; water is needed for",
+           "t": "Lining and shade",
            "x": 70,
            "y": 190,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "drinking, livestock...; Roof catchment with",
-           "x": 70,
-           "y": 238,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "gutters and a tank.; Ground catchment: water pans,",
-           "x": 70,
-           "y": 286,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "ponds, earth and sub-surface...; Zai pits,",
-           "x": 70,
-           "y": 334,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "trenches and bunds for...",
-           "x": 70,
-           "y": 382,
            "s": 36,
            "c": "green"
           }
          ],
          "clear": true
         }
-       ],
-       "auto": 1
+       ]
       }
      ]
     },
@@ -708,25 +731,32 @@
        "title": "Methods of Water Harvesting",
        "pics": [
         {
-         "img": "x_drop",
-         "label": "Water drop",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "img": "x_raincloud",
+         "label": "Rain cloud",
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
          "img": "x_watertank",
          "label": "A water tank",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_drop",
+         "label": "Water drop",
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
          "img": "x_tank2",
          "label": "A water tank",
-         "x": 175,
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -752,19 +782,27 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_drop",
+        "diagram": "x_raincloud",
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Roof catchment and water pans.",
-          "why": ""
+          "line": "Roof catchment collects clean rain from iron sheets",
+          "why": "Needs gutters and a tank."
+         },
+         {
+          "line": "A water pan collects runoff from the ground",
+          "why": "Cheaper but dirtier, needs a liner."
+         },
+         {
+          "line": "Choose the roof system for clean water",
+          "why": "Best for drinking and cooking."
          }
         ],
-        "answer": "Roof catchment and water pans."
+        "answer": "Roof catchment with a tank"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>State two methods of harvesting rainwater. (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A school wants to collect water for its kitchen garden.</span><span>Choose between roof catchment, a water pan and a jug of tap water, and give a reason.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -776,31 +814,23 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_drop",
+        "diagram": "x_raincloud",
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Rain is seasonal; water is needed for drinking, livestock and irrigation.",
-          "why": ""
+          "line": "Line the pond with a plastic sheet",
+          "why": "Stops seepage."
          },
          {
-          "line": "Roof catchment with gutters and a tank.",
-          "why": ""
-         },
-         {
-          "line": "Ground catchment: water pans, ponds, earth and sub-surface dams.",
-          "why": ""
-         },
-         {
-          "line": "Zai pits, trenches and bunds for crops.",
-          "why": ""
+          "line": "Cover or plant trees near it",
+          "why": "Cuts evaporation."
          }
         ],
-        "answer": "Summary: Rain is seasonal; water is needed for drinking, livestock...; Roof catchment with gutters and a tank.; Ground catchment: water pans, ponds, earth and sub-surface...; Zai pits, trenches and bunds for..."
+        "answer": "Lining and shade"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>Why should we harvest and store water and how?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Name two ways of reducing water loss from a farm pond.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -920,12 +950,12 @@
            "cap": "Pictures: More methods",
            "imgs": [
             {
-             "img": "x_drop",
-             "cap": "Water drop"
+             "img": "x_terrace",
+             "cap": "Terraces"
             },
             {
-             "img": "x_river",
-             "cap": "River"
+             "img": "x_calendar",
+             "cap": "Calendar"
             }
            ]
           },
@@ -951,41 +981,42 @@
            "k": "wk",
            "n": 1,
            "q": [
-            "State two methods of harvesting rainwater. (2 marks)"
+            "A school wants to collect water for its kitchen garden.",
+            "Choose between roof catchment, a water pan and a jug of tap water, and give a reason."
            ],
            "steps": [
             [
-             "Roof catchment and water pans.",
-             ""
+             "Roof catchment collects clean rain from iron sheets",
+             "Needs gutters and a tank."
+            ],
+            [
+             "A water pan collects runoff from the ground",
+             "Cheaper but dirtier, needs a liner."
+            ],
+            [
+             "Choose the roof system for clean water",
+             "Best for drinking and cooking."
             ]
            ],
-           "a": "Roof catchment and water pans."
+           "a": "Roof catchment with a tank"
           },
           {
            "k": "wk",
            "n": 2,
            "q": [
-            "Why should we harvest and store water and how?"
+            "Name two ways of reducing water loss from a farm pond."
            ],
            "steps": [
             [
-             "Rain is seasonal; water is needed for drinking, livestock and irrigation.",
-             ""
+             "Line the pond with a plastic sheet",
+             "Stops seepage."
             ],
             [
-             "Roof catchment with gutters and a tank.",
-             ""
-            ],
-            [
-             "Ground catchment: water pans, ponds, earth and sub-surface dams.",
-             ""
-            ],
-            [
-             "Zai pits, trenches and bunds for crops.",
-             ""
+             "Cover or plant trees near it",
+             "Cuts evaporation."
             ]
            ],
-           "a": "Summary: Rain is seasonal; water is needed for drinking, livestock...; Roof catchment with gutters and a tank.; Ground catchment: water pans, ponds, earth and sub-surface...; Zai pits, trenches and bunds for..."
+           "a": "Lining and shade"
           }
          ]
         }
@@ -1680,6 +1711,306 @@
          ]
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Calculate the amount of water that can be harvested and stored: worked examples",
+       "beats": [
+        {
+         "say": "Now let us solve problems. Here are 2 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Now let us solve problems",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "2 worked problems",
+           "x": 640,
+           "y": 230,
+           "s": 48,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "easy first, trickier later",
+           "x": 640,
+           "y": 310,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "every step is shown",
+           "x": 640,
+           "y": 380,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Worked example 1. A roof is 10 m by 6 m. Annual rainfall is 800 mm. The roof gives 80% of the rain (runoff coefficient 0.8). Find the water harvested in litres.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 1 of 2",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "A roof is 10 m by 6 m. Annual rainfall is 800 mm. The roof",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "gives 80% of the rain (runoff coefficient 0.8). Find the water",
+           "x": 60,
+           "y": 169,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "harvested in litres.",
+           "x": 60,
+           "y": 203,
+           "s": 30,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. Area = 10 x 6 = 60 m2. Roof area.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Area = 10 x 6 = 60 m2",
+           "x": 90,
+           "y": 297,
+           "s": 34,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. Rain = 800 mm = 0.8 m. Change mm to m.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Rain = 800 mm = 0.8 m",
+           "x": 90,
+           "y": 338,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Volume = 60 x 0.8 x 0.8 = 38.4 m3. Area x rain x coefficient.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Volume = 60 x 0.8 x 0.8 = 38.4 m3",
+           "x": 90,
+           "y": 379,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Step 4. = 38.4 x 1 000 = 38 400 litres. 1 m3 = 1 000 litres.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "= 38.4 x 1 000 = 38 400 litres",
+           "x": 90,
+           "y": 420,
+           "s": 34,
+           "c": "pink"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 38 400 litres a year",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 427,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: 38 400 litres a year",
+           "x": 90,
+           "y": 467,
+           "s": 36,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Worked example 2. A tank measures 3 m by 2 m by 1.5 m. How many days will it supply a school using 150 litres a day?",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 2 of 2",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "A tank measures 3 m by 2 m by 1.5 m. How many days will it",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "supply a school using 150 litres a day?",
+           "x": 60,
+           "y": 169,
+           "s": 30,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. Volume = 3 x 2 x 1.5 = 9 m3. Capacity.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Volume = 3 x 2 x 1.5 = 9 m3",
+           "x": 90,
+           "y": 263,
+           "s": 34,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. = 9 000 litres. Convert.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "= 9 000 litres",
+           "x": 90,
+           "y": 312,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Days = 9 000 / 150. Divide by daily use.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Days = 9 000 / 150",
+           "x": 90,
+           "y": 361,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Step 4. = 60. Calculate.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "= 60",
+           "x": 90,
+           "y": 410,
+           "s": 34,
+           "c": "pink"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 60 days",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 425,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: 60 days",
+           "x": 90,
+           "y": 465,
+           "s": 36,
+           "c": "green"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -1695,23 +2026,30 @@
         {
          "img": "x_calculator",
          "label": "Scientific calculator",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_drop",
-         "label": "Water drop",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
          "img": "x_watertank",
          "label": "A water tank",
-         "x": 175,
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_drop",
+         "label": "Water drop",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_tank2",
+         "label": "A water tank",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -2013,55 +2351,60 @@
          "kiq": false,
          "b": [
           {
-           "k": "p",
-           "p": "<b>Example 1.</b> A roof is 8 m long and 5 m wide. Find the water harvested in 50 mm of rain."
+           "k": "wk",
+           "n": 1,
+           "q": [
+            "A roof is 10 m by 6 m.",
+            "Annual rainfall is 800 mm.",
+            "The roof gives 80% of the rain (runoff coefficient 0.8).",
+            "Find the water harvested in litres."
+           ],
+           "steps": [
+            [
+             "Area = 10 x 6 = 60 m2",
+             "Roof area."
+            ],
+            [
+             "Rain = 800 mm = 0.8 m",
+             "Change mm to m."
+            ],
+            [
+             "Volume = 60 x 0.8 x 0.8 = 38.4 m3",
+             "Area x rain x coefficient."
+            ],
+            [
+             "= 38.4 x 1 000 = 38 400 litres",
+             "1 m3 = 1 000 litres."
+            ]
+           ],
+           "a": "38 400 litres a year"
           },
           {
-           "k": "ol",
-           "items": [
-            "Area = length × width = 8 × 5 &nbsp;<i>(Find the roof area.)</i>",
-            "= 40 m² &nbsp;<i>(Multiply.)</i>",
-            "Volume = area × rainfall = 40 × 50 &nbsp;<i>(1 mm on 1 m² gives 1 litre.)</i>",
-            "= 2 000 &nbsp;<i>(Multiply.)</i>"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> 2 000 litres"
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 2.</b> A tank is 2 m long, 1 m wide and 1.5 m high. Find how many litres it holds, and how many days the water lasts at 100 litres per day."
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Volume = 2 × 1 × 1.5 = 3 m³ &nbsp;<i>(Length times width times height.)</i>",
-            "1 m³ = 1 000 litres, so 3 m³ = 3 000 litres &nbsp;<i>(Change to litres.)</i>",
-            "Days = 3 000 ÷ 100 &nbsp;<i>(Divide by daily use.)</i>",
-            "= 30 &nbsp;<i>(Divide.)</i>"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> 3 000 litres; 30 days"
-          },
-          {
-           "k": "p",
-           "p": "<b>Example 3.</b> A school roof of 120 m² receives 40 mm of rain, and 20% of the water is lost. How much is harvested?"
-          },
-          {
-           "k": "ol",
-           "items": [
-            "Total = 120 × 40 = 4 800 litres &nbsp;<i>(Area times rainfall.)</i>",
-            "Lost = 20% of 4 800 = 960 &nbsp;<i>(20 ÷ 100 × 4 800.)</i>",
-            "Harvested = 4 800 − 960 &nbsp;<i>(Subtract the loss.)</i>",
-            "= 3 840 &nbsp;<i>(Subtract.)</i>"
-           ]
-          },
-          {
-           "k": "p",
-           "p": "<b>Answer:</b> 3 840 litres"
+           "k": "wk",
+           "n": 2,
+           "q": [
+            "A tank measures 3 m by 2 m by 1.5 m.",
+            "How many days will it supply a school using 150 litres a day?"
+           ],
+           "steps": [
+            [
+             "Volume = 3 x 2 x 1.5 = 9 m3",
+             "Capacity."
+            ],
+            [
+             "= 9 000 litres",
+             "Convert."
+            ],
+            [
+             "Days = 9 000 / 150",
+             "Divide by daily use."
+            ],
+            [
+             "= 60",
+             "Calculate."
+            ]
+           ],
+           "a": "60 days"
           }
          ]
         }
@@ -2332,7 +2675,7 @@
          "full": "Care: clean gutters and the tank every season; keep the tank covered to keep out mosquitoes, light and dirt; repair leaks and cracks; treat drinking water by boiling, filtering or chlorine; keep animals and children away from pans; use water carefully with a bucket and drip irrigation; and fence the pan. Safety: do not climb roofs without help, and keep children away from open pans. Value water: it is a precious resource."
         },
         {
-         "say": "Pictures for this part: Water drop, Animal waterer.",
+         "say": "Pictures for this part: Calendar, Water drop.",
          "ops": [
           {
            "o": "w",
@@ -2357,7 +2700,7 @@
           },
           {
            "o": "im",
-           "src": "x_drop",
+           "src": "x_calendar",
            "x": 70,
            "y": 140,
            "w": 560,
@@ -2365,7 +2708,7 @@
           },
           {
            "o": "w",
-           "t": "Water drop",
+           "t": "Calendar",
            "x": 350.0,
            "y": 470,
            "s": 34,
@@ -2374,7 +2717,7 @@
           },
           {
            "o": "im",
-           "src": "x_trough",
+           "src": "x_drop",
            "x": 650,
            "y": 140,
            "w": 560,
@@ -2382,7 +2725,7 @@
           },
           {
            "o": "w",
-           "t": "Animal waterer",
+           "t": "Water drop",
            "x": 930.0,
            "y": 470,
            "s": 34,
@@ -2400,7 +2743,61 @@
        "title": "Construct and care for water harvesting and storage structures: worked examples",
        "beats": [
         {
-         "say": "Worked example 1. State two ways of caring for a water tank. (2 marks)",
+         "say": "Now let us solve problems. Here are 2 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Now let us solve problems",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "2 worked problems",
+           "x": 640,
+           "y": 230,
+           "s": 48,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "easy first, trickier later",
+           "x": 640,
+           "y": 310,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "every step is shown",
+           "x": 640,
+           "y": 380,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Worked example 1. A gutter 8 m long must slope 1 cm for every 1 m so water flows to the tank. Find the total drop.",
          "ops": [
           {
            "o": "w",
@@ -2425,103 +2822,72 @@
           },
           {
            "o": "w",
-           "t": "State two ways of caring for a water tank. (2 marks)",
+           "t": "A gutter 8 m long must slope 1 cm for every 1 m so water flows",
            "x": 60,
-           "y": 160,
-           "s": 36,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "to the tank. Find the total drop.",
+           "x": 60,
+           "y": 169,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 1. Keeping it covered and cleaning it every season.",
+         "say": "Step 1. Drop = 1 cm x 8. Per metre times length.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Keeping it covered and cleaning it every",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "blue"
-          },
-          {
-           "o": "w",
-           "t": "season.",
-           "x": 60,
-           "y": 208,
-           "s": 38,
+           "t": "Drop = 1 cm x 8",
+           "x": 90,
+           "y": 263,
+           "s": 34,
            "c": "blue"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "So the answer is: Keeping it covered and cleaning it every season.",
+         "say": "Step 2. = 8 cm. Calculate.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
+           "t": "= 8 cm",
+           "x": 90,
+           "y": 313,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 8 cm",
+         "ops": [
           {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 88,
+           "x": 70,
+           "y": 329,
+           "w": 1000,
+           "h": 54,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Keeping it covered and cleaning it every season.",
-           "x": 70,
-           "y": 190,
+           "t": "Answer: 8 cm",
+           "x": 90,
+           "y": 369,
            "s": 36,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Worked example 2. How do we construct and care for a water harvesting system?",
+         "say": "Worked example 2. Estimate the cost: gutter 8 m at Ksh 150 a metre, a tank at Ksh 10 000 and fittings Ksh 500.",
          "ops": [
           {
            "o": "w",
@@ -2546,264 +2912,84 @@
           },
           {
            "o": "w",
-           "t": "How do we construct and care for a water harvesting",
+           "t": "Estimate the cost: gutter 8 m at Ksh 150 a metre, a tank at",
            "x": 60,
-           "y": 160,
-           "s": 36,
+           "y": 135,
+           "s": 30,
            "c": "yellow"
           },
           {
            "o": "w",
-           "t": "system?",
+           "t": "Ksh 10 000 and fittings Ksh 500.",
            "x": 60,
-           "y": 208,
-           "s": 36,
+           "y": 169,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 1. Fix a gutter with a slope; add a leaf guard and first flush.",
+         "say": "Step 1. Gutter = 8 x 150 = 1 200. Length times price.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 4",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Fix a gutter with a slope; add a leaf guard",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "blue"
-          },
-          {
-           "o": "w",
-           "t": "and first flush.",
-           "x": 60,
-           "y": 208,
-           "s": 38,
+           "t": "Gutter = 8 x 150 = 1 200",
+           "x": 90,
+           "y": 263,
+           "s": 34,
            "c": "blue"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 2. Connect to a covered tank with a tap and overflow.",
+         "say": "Step 2. Total = 1 200 + 10 000 + 500. Add.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 4",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Connect to a covered tank with a tap and",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "orange"
-          },
-          {
-           "o": "w",
-           "t": "overflow.",
-           "x": 60,
-           "y": 208,
-           "s": 38,
+           "t": "Total = 1 200 + 10 000 + 500",
+           "x": 90,
+           "y": 313,
+           "s": 34,
            "c": "orange"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 3. Clean the roof, gutters and tank; repair leaks.",
+         "say": "Step 3. = Ksh 11 700. Calculate.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 4",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Clean the roof, gutters and tank; repair",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "leaks.",
-           "x": 60,
-           "y": 208,
-           "s": 38,
+           "t": "= Ksh 11 700",
+           "x": 90,
+           "y": 363,
+           "s": 34,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 4. Treat drinking water; fence pans.",
+         "say": "So the answer is: Ksh 11 700",
          "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: step 4 of 4",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Treat drinking water; fence pans.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "pink"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "So the answer is: Summary: Fix a gutter with a slope; add a leaf guard and first flush.; Connect to a covered tank with a tap and overflow.; Clean the roof, gutters and tank; repair leaks.; Treat drinking water; fence pans.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
           {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 280,
+           "x": 70,
+           "y": 379,
+           "w": 1000,
+           "h": 54,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Summary: Fix a gutter with a slope; add a leaf",
-           "x": 70,
-           "y": 190,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "guard and first flush.; Connect to a covered tank",
-           "x": 70,
-           "y": 238,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "with a tap and overflow.; Clean the roof, gutters",
-           "x": 70,
-           "y": 286,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "and tank; repair leaks.; Treat drinking water;",
-           "x": 70,
-           "y": 334,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "fence pans.",
-           "x": 70,
-           "y": 382,
+           "t": "Answer: Ksh 11 700",
+           "x": 90,
+           "y": 419,
            "s": 36,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         }
-       ],
-       "auto": 1
+       ]
       }
      ]
     },
@@ -2817,25 +3003,11 @@
        "title": "Constructing and Caring for Water Harvesting Structures",
        "pics": [
         {
-         "img": "x_drop",
-         "label": "Water drop",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_watertank",
-         "label": "A water tank",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_tank2",
-         "label": "A water tank",
-         "x": 175,
-         "y": 240,
-         "w": 290
+         "img": "ld_water_tank",
+         "label": "Draw it: A rainwater harvesting tank",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -2858,19 +3030,23 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_drop",
+        "diagram": "ld_water_tank",
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Keeping it covered and cleaning it every season.",
-          "why": ""
+          "line": "Drop = 1 cm x 8",
+          "why": "Per metre times length."
+         },
+         {
+          "line": "= 8 cm",
+          "why": "Calculate."
          }
         ],
-        "answer": "Keeping it covered and cleaning it every season."
+        "answer": "8 cm"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>State two ways of caring for a water tank. (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A gutter 8 m long must slope 1 cm for every 1 m so water flows to the tank.</span><span>Find the total drop.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -2882,31 +3058,27 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_drop",
+        "diagram": "ld_water_tank",
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Fix a gutter with a slope; add a leaf guard and first flush.",
-          "why": ""
+          "line": "Gutter = 8 x 150 = 1 200",
+          "why": "Length times price."
          },
          {
-          "line": "Connect to a covered tank with a tap and overflow.",
-          "why": ""
+          "line": "Total = 1 200 + 10 000 + 500",
+          "why": "Add."
          },
          {
-          "line": "Clean the roof, gutters and tank; repair leaks.",
-          "why": ""
-         },
-         {
-          "line": "Treat drinking water; fence pans.",
-          "why": ""
+          "line": "= Ksh 11 700",
+          "why": "Calculate."
          }
         ],
-        "answer": "Summary: Fix a gutter with a slope; add a leaf guard and first flush.; Connect to a covered tank with a tap and overflow.; Clean the roof, gutters and tank; repair leaks.; Treat drinking water; fence pans."
+        "answer": "Ksh 11 700"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>How do we construct and care for a water harvesting system?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Estimate the cost: gutter 8 m at Ksh 150 a metre, a tank at Ksh 10 000 and fittings Ksh 500.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -2980,6 +3152,40 @@
           {
            "k": "fig",
            "auto": 1,
+           "ld": 1,
+           "big": true,
+           "cap": "Draw it: A rainwater harvesting tank",
+           "imgs": [
+            {
+             "img": "ld_water_tank_s1",
+             "cap": "Step 1"
+            },
+            {
+             "img": "ld_water_tank_s2",
+             "cap": "Step 2"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "ld": 1,
+           "big": true,
+           "cap": "Draw it: A rainwater harvesting tank (continued)",
+           "imgs": [
+            {
+             "img": "ld_water_tank_s3",
+             "cap": "Step 3"
+            },
+            {
+             "img": "ld_water_tank",
+             "cap": "The finished drawing with labels"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
            "apic": 1,
            "cap": "Pictures: Constructing",
            "imgs": [
@@ -3015,12 +3221,12 @@
            "cap": "Pictures: Care and safety",
            "imgs": [
             {
-             "img": "x_drop",
-             "cap": "Water drop"
+             "img": "x_calendar",
+             "cap": "Calendar"
             },
             {
-             "img": "x_trough",
-             "cap": "Animal waterer"
+             "img": "x_drop",
+             "cap": "Water drop"
             }
            ]
           },
@@ -3046,41 +3252,42 @@
            "k": "wk",
            "n": 1,
            "q": [
-            "State two ways of caring for a water tank. (2 marks)"
+            "A gutter 8 m long must slope 1 cm for every 1 m so water flows to the tank.",
+            "Find the total drop."
            ],
            "steps": [
             [
-             "Keeping it covered and cleaning it every season.",
-             ""
+             "Drop = 1 cm x 8",
+             "Per metre times length."
+            ],
+            [
+             "= 8 cm",
+             "Calculate."
             ]
            ],
-           "a": "Keeping it covered and cleaning it every season."
+           "a": "8 cm"
           },
           {
            "k": "wk",
            "n": 2,
            "q": [
-            "How do we construct and care for a water harvesting system?"
+            "Estimate the cost: gutter 8 m at Ksh 150 a metre, a tank at Ksh 10 000 and fittings Ksh 500."
            ],
            "steps": [
             [
-             "Fix a gutter with a slope; add a leaf guard and first flush.",
-             ""
+             "Gutter = 8 x 150 = 1 200",
+             "Length times price."
             ],
             [
-             "Connect to a covered tank with a tap and overflow.",
-             ""
+             "Total = 1 200 + 10 000 + 500",
+             "Add."
             ],
             [
-             "Clean the roof, gutters and tank; repair leaks.",
-             ""
-            ],
-            [
-             "Treat drinking water; fence pans.",
-             ""
+             "= Ksh 11 700",
+             "Calculate."
             ]
            ],
-           "a": "Summary: Fix a gutter with a slope; add a leaf guard and first flush.; Connect to a covered tank with a tap and overflow.; Clean the roof, gutters and tank; repair leaks.; Treat drinking water; fence pans."
+           "a": "Ksh 11 700"
           }
          ]
         }

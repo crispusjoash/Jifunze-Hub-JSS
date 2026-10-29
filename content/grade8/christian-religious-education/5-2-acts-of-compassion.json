@@ -247,7 +247,7 @@
          "full": "Society has a responsibility to care for the needy. Government provides health care, education and social support. Families, communities, schools and organisations give food, clothing, shelter and love. We can visit a children's home or a hospital, bring gifts, share time, encourage and write a report on our visit."
         },
         {
-         "say": "Pictures for this part: Bandage, A family.",
+         "say": "Pictures for this part: Gift, Hospital.",
          "ops": [
           {
            "o": "w",
@@ -272,7 +272,7 @@
           },
           {
            "o": "im",
-           "src": "x_bandage",
+           "src": "x_gift",
            "x": 70,
            "y": 140,
            "w": 560,
@@ -280,7 +280,7 @@
           },
           {
            "o": "w",
-           "t": "Bandage",
+           "t": "Gift",
            "x": 350.0,
            "y": 470,
            "s": 34,
@@ -289,7 +289,7 @@
           },
           {
            "o": "im",
-           "src": "x_family",
+           "src": "x_hospital",
            "x": 650,
            "y": 140,
            "w": 560,
@@ -297,7 +297,7 @@
           },
           {
            "o": "w",
-           "t": "A family",
+           "t": "Hospital",
            "x": 930.0,
            "y": 470,
            "s": 34,
@@ -315,7 +315,7 @@
        "title": "Take part in a visit to the needy and describe the responsibility of society: worked examples",
        "beats": [
         {
-         "say": "Worked example 1. Name three groups of needy people. (3 marks)",
+         "say": "Worked example 1. Plan a visit to a children's home with 20 children. Each child gets 2 loaves at Ksh 60 each. Find the cost and state two responsibilities.",
          "ops": [
           {
            "o": "w",
@@ -340,9 +340,25 @@
           },
           {
            "o": "w",
-           "t": "Name three groups of needy people. (3 marks)",
+           "t": "Plan a visit to a children's home with 20 children.",
            "x": 60,
            "y": 160,
+           "s": 36,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "Each child gets 2 loaves at Ksh 60 each. Find the",
+           "x": 60,
+           "y": 208,
+           "s": 36,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "cost and state two responsibilities.",
+           "x": 60,
+           "y": 256,
            "s": 36,
            "c": "yellow"
           }
@@ -350,11 +366,11 @@
          "clear": true
         },
         {
-         "say": "Step 1. Orphans, widows and the sick.",
+         "say": "Step 1. Loaves = 20 × 2 = 40. Number needed.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
+           "t": "Example 1: step 1 of 3",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -375,17 +391,119 @@
           },
           {
            "o": "w",
-           "t": "Orphans, widows and the sick.",
+           "t": "Loaves = 20 × 2 = 40",
            "x": 60,
            "y": 160,
            "s": 38,
            "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "Number needed.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
           }
          ],
          "clear": true
         },
         {
-         "say": "So the answer is: Orphans, widows and the sick.",
+         "say": "Step 2. Cost = 40 × 60 = Ksh 2 400. Multiply.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example 1: step 2 of 3",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Cost = 40 × 60 = Ksh 2 400",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "Multiply.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 3. Responsibilities: respect their dignity, listen and pray with them. Behaviour.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example 1: step 3 of 3",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Responsibilities: respect their dignity,",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "listen and pray with them",
+           "x": 60,
+           "y": 208,
+           "s": 38,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Behaviour.",
+           "x": 60,
+           "y": 276,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "So the answer is: Ksh 2 400; respect and listen.",
          "ops": [
           {
            "o": "w",
@@ -418,7 +536,7 @@
           },
           {
            "o": "w",
-           "t": "Orphans, widows and the sick.",
+           "t": "Ksh 2 400; respect and listen.",
            "x": 70,
            "y": 190,
            "s": 36,
@@ -428,7 +546,7 @@
          "clear": true
         },
         {
-         "say": "Worked example 2. Who are the needy and what is society's responsibility to them?",
+         "say": "Worked example 2. Why should a visit to the needy not be done for show?",
          "ops": [
           {
            "o": "w",
@@ -453,7 +571,7 @@
           },
           {
            "o": "w",
-           "t": "Who are the needy and what is society's",
+           "t": "Why should a visit to the needy not be done for",
            "x": 60,
            "y": 160,
            "s": 36,
@@ -461,7 +579,7 @@
           },
           {
            "o": "w",
-           "t": "responsibility to them?",
+           "t": "show?",
            "x": 60,
            "y": 208,
            "s": 36,
@@ -471,11 +589,11 @@
          "clear": true
         },
         {
-         "say": "Step 1. The needy: orphans, widows, the sick, elderly, disabled, poor.",
+         "say": "Step 1. Jesus warned against giving to be seen (Matt 6:1-4). Humility.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 4",
+           "t": "Example 2: step 1 of 2",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -496,7 +614,7 @@
           },
           {
            "o": "w",
-           "t": "The needy: orphans, widows, the sick, elderly,",
+           "t": "Jesus warned against giving to be seen (Matt",
            "x": 60,
            "y": 160,
            "s": 38,
@@ -504,21 +622,29 @@
           },
           {
            "o": "w",
-           "t": "disabled, poor.",
+           "t": "6:1-4)",
            "x": 60,
            "y": 208,
            "s": 38,
            "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "Humility.",
+           "x": 60,
+           "y": 276,
+           "s": 28,
+           "c": "grey"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 2. The Bible commands respect and justice for them (Leviticus 19:32-33; Psalm 82:3).",
+         "say": "Step 2. The needy deserve respect. Dignity.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 4",
+           "t": "Example 2: step 2 of 2",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -539,7 +665,7 @@
           },
           {
            "o": "w",
-           "t": "The Bible commands respect and justice for",
+           "t": "The needy deserve respect",
            "x": 60,
            "y": 160,
            "s": 38,
@@ -547,103 +673,17 @@
           },
           {
            "o": "w",
-           "t": "them (Leviticus 19:32-33; Psalm 82:3).",
+           "t": "Dignity.",
            "x": 60,
-           "y": 208,
-           "s": 38,
-           "c": "orange"
+           "y": 228,
+           "s": 28,
+           "c": "grey"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 3. Government, communities, schools and families should give food, shelter, health care and love.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: step 3 of 4",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Government, communities, schools and families",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "should give food, shelter, health care and",
-           "x": 60,
-           "y": 208,
-           "s": 38,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "love.",
-           "x": 60,
-           "y": 256,
-           "s": 38,
-           "c": "green"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Step 4. We can visit, give and write a report.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: step 4 of 4",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "We can visit, give and write a report.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "pink"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "So the answer is: Summary: The needy: orphans, widows, the sick, elderly, disabled...; The Bible commands respect and justice for them (Leviticus...; Government, communities, schools and families should give...; We can visit...",
+         "say": "So the answer is: Give with humility and love.",
          "ops": [
           {
            "o": "w",
@@ -671,54 +711,21 @@
            "x": 40,
            "y": 140,
            "w": 1200,
-           "h": 280,
+           "h": 88,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Summary: The needy: orphans, widows, the sick,",
+           "t": "Give with humility and love.",
            "x": 70,
            "y": 190,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "elderly, disabled...; The Bible commands respect",
-           "x": 70,
-           "y": 238,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "and justice for them (Leviticus...; Government,",
-           "x": 70,
-           "y": 286,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "communities, schools and families should give...;",
-           "x": 70,
-           "y": 334,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "We can visit...",
-           "x": 70,
-           "y": 382,
            "s": 36,
            "c": "green"
           }
          ],
          "clear": true
         }
-       ],
-       "auto": 1
+       ]
       }
      ]
     },
@@ -732,25 +739,32 @@
        "title": "Caring for the Needy and Society's Responsibility",
        "pics": [
         {
+         "img": "x_loaves",
+         "label": "Loaves",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
          "img": "x_hands",
          "label": "Helping hands",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
-         "img": "x_people",
-         "label": "A group of people",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "img": "x_bible",
+         "label": "Bible",
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
-         "img": "x_bandage",
-         "label": "Bandage",
-         "x": 175,
+         "img": "x_gift",
+         "label": "Gift",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -776,19 +790,27 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_hands",
+        "diagram": "x_loaves",
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Orphans, widows and the sick.",
-          "why": ""
+          "line": "Loaves = 20 × 2 = 40",
+          "why": "Number needed."
+         },
+         {
+          "line": "Cost = 40 × 60 = Ksh 2 400",
+          "why": "Multiply."
+         },
+         {
+          "line": "Responsibilities: respect their dignity, listen and pray with them",
+          "why": "Behaviour."
          }
         ],
-        "answer": "Orphans, widows and the sick."
+        "answer": "Ksh 2 400; respect and listen."
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>Name three groups of needy people. (3 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Plan a visit to a children's home with 20 children.</span><span>Each child gets 2 loaves at Ksh 60 each.</span><span>Find the cost and state two responsibilities.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -800,31 +822,23 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_hands",
+        "diagram": "x_loaves",
         "alabel": "Answer",
         "steps": [
          {
-          "line": "The needy: orphans, widows, the sick, elderly, disabled, poor.",
-          "why": ""
+          "line": "Jesus warned against giving to be seen (Matt 6:1-4)",
+          "why": "Humility."
          },
          {
-          "line": "The Bible commands respect and justice for them (Leviticus 19:32-33; Psalm 82:3).",
-          "why": ""
-         },
-         {
-          "line": "Government, communities, schools and families should give food, shelter, health care and love.",
-          "why": ""
-         },
-         {
-          "line": "We can visit, give and write a report.",
-          "why": ""
+          "line": "The needy deserve respect",
+          "why": "Dignity."
          }
         ],
-        "answer": "Summary: The needy: orphans, widows, the sick, elderly, disabled...; The Bible commands respect and justice for them (Leviticus...; Government, communities, schools and families should give...; We can visit..."
+        "answer": "Give with humility and love."
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>Who are the needy and what is society's responsibility to them?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Why should a visit to the needy not be done for show?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -965,12 +979,12 @@
            "cap": "Pictures: Society's responsibility",
            "imgs": [
             {
-             "img": "x_bandage",
-             "cap": "Bandage"
+             "img": "x_gift",
+             "cap": "Gift"
             },
             {
-             "img": "x_family",
-             "cap": "A family"
+             "img": "x_hospital",
+             "cap": "Hospital"
             }
            ]
           },
@@ -996,41 +1010,43 @@
            "k": "wk",
            "n": 1,
            "q": [
-            "Name three groups of needy people. (3 marks)"
+            "Plan a visit to a children's home with 20 children.",
+            "Each child gets 2 loaves at Ksh 60 each.",
+            "Find the cost and state two responsibilities."
            ],
            "steps": [
             [
-             "Orphans, widows and the sick.",
-             ""
+             "Loaves = 20 × 2 = 40",
+             "Number needed."
+            ],
+            [
+             "Cost = 40 × 60 = Ksh 2 400",
+             "Multiply."
+            ],
+            [
+             "Responsibilities: respect their dignity, listen and pray with them",
+             "Behaviour."
             ]
            ],
-           "a": "Orphans, widows and the sick."
+           "a": "Ksh 2 400; respect and listen."
           },
           {
            "k": "wk",
            "n": 2,
            "q": [
-            "Who are the needy and what is society's responsibility to them?"
+            "Why should a visit to the needy not be done for show?"
            ],
            "steps": [
             [
-             "The needy: orphans, widows, the sick, elderly, disabled, poor.",
-             ""
+             "Jesus warned against giving to be seen (Matt 6:1-4)",
+             "Humility."
             ],
             [
-             "The Bible commands respect and justice for them (Leviticus 19:32-33; Psalm 82:3).",
-             ""
-            ],
-            [
-             "Government, communities, schools and families should give food, shelter, health care and love.",
-             ""
-            ],
-            [
-             "We can visit, give and write a report.",
-             ""
+             "The needy deserve respect",
+             "Dignity."
             ]
            ],
-           "a": "Summary: The needy: orphans, widows, the sick, elderly, disabled...; The Bible commands respect and justice for them (Leviticus...; Government, communities, schools and families should give...; We can visit..."
+           "a": "Give with humility and love."
           }
          ]
         }
@@ -1301,7 +1317,7 @@
          "full": "The church also speaks for justice and teaches members to give. Christians give through offerings, tithes and charity. Church groups organise drives to collect food and clothing. The church takes the gospel and practical help together because faith without deeds is dead (James 2:14-17)."
         },
         {
-         "say": "Pictures for this part: Bible, Balanced plate.",
+         "say": "Pictures for this part: Bible, A coin.",
          "ops": [
           {
            "o": "w",
@@ -1343,7 +1359,7 @@
           },
           {
            "o": "im",
-           "src": "x_plate",
+           "src": "x_coin",
            "x": 650,
            "y": 140,
            "w": 560,
@@ -1351,7 +1367,7 @@
           },
           {
            "o": "w",
-           "t": "Balanced plate",
+           "t": "A coin",
            "x": 930.0,
            "y": 470,
            "s": 34,
@@ -1369,7 +1385,61 @@
        "title": "Describe the role of the church in caring for the needy: worked examples",
        "beats": [
         {
-         "say": "Worked example 1. State two ways the church cares for the needy. (2 marks)",
+         "say": "Now let us solve problems. Here are 2 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Now let us solve problems",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "2 worked problems",
+           "x": 640,
+           "y": 230,
+           "s": 48,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "easy first, trickier later",
+           "x": 640,
+           "y": 310,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "every step is shown",
+           "x": 640,
+           "y": 380,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Worked example 1. Name three ways the church cares for the needy.",
          "ops": [
           {
            "o": "w",
@@ -1394,119 +1464,77 @@
           },
           {
            "o": "w",
-           "t": "State two ways the church cares for the needy. (2",
+           "t": "Name three ways the church cares for the needy.",
            "x": 60,
-           "y": 160,
-           "s": 36,
-           "c": "yellow"
-          },
-          {
-           "o": "w",
-           "t": "marks)",
-           "x": 60,
-           "y": 208,
-           "s": 36,
+           "y": 135,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 1. It runs hospitals and children's homes and provides food.",
+         "say": "Step 1. Runs schools, hospitals and orphanages. Services.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "It runs hospitals and children's homes and",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "blue"
-          },
-          {
-           "o": "w",
-           "t": "provides food.",
-           "x": 60,
-           "y": 208,
-           "s": 38,
+           "t": "Runs schools, hospitals and orphanages",
+           "x": 90,
+           "y": 229,
+           "s": 34,
            "c": "blue"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "So the answer is: It runs hospitals and children's homes and provides food.",
+         "say": "Step 2. Feeding programmes and relief in famine. Food.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
+           "t": "Feeding programmes and relief in famine",
+           "x": 90,
+           "y": 279,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Visits the sick and prisoners. Visits.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Visits the sick and prisoners",
+           "x": 90,
+           "y": 329,
+           "s": 34,
            "c": "green"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: Education, health care and relief.",
+         "ops": [
           {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 136,
+           "x": 70,
+           "y": 345,
+           "w": 1000,
+           "h": 54,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "It runs hospitals and children's homes and",
-           "x": 70,
-           "y": 190,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "provides food.",
-           "x": 70,
-           "y": 238,
+           "t": "Answer: Education, health care and relief.",
+           "x": 90,
+           "y": 385,
            "s": 36,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Worked example 2. What is the role of the church in caring for the needy?",
+         "say": "Worked example 2. How did the early church care for widows? (Acts 6:1-6)",
          "ops": [
           {
            "o": "w",
@@ -1531,256 +1559,63 @@
           },
           {
            "o": "w",
-           "t": "What is the role of the church in caring for the",
+           "t": "How did the early church care for widows? (Acts 6:1-6)",
            "x": 60,
-           "y": 160,
-           "s": 36,
-           "c": "yellow"
-          },
-          {
-           "o": "w",
-           "t": "needy?",
-           "x": 60,
-           "y": 208,
-           "s": 36,
+           "y": 135,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 1. Gives food, clothes, shelter and medical care.",
+         "say": "Step 1. Widows were neglected in the daily food. Problem.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 4",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Gives food, clothes, shelter and medical care.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
+           "t": "Widows were neglected in the daily food",
+           "x": 90,
+           "y": 229,
+           "s": 34,
            "c": "blue"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 2. Runs schools, hospitals, children's homes.",
+         "say": "Step 2. Seven men were chosen to serve. Solution.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 4",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Runs schools, hospitals, children's homes.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
+           "t": "Seven men were chosen to serve",
+           "x": 90,
+           "y": 279,
+           "s": 34,
            "c": "orange"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 3. Visits the sick and prisoners and offers counselling.",
+         "say": "So the answer is: They appointed seven helpers.",
          "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: step 3 of 4",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Visits the sick and prisoners and offers",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "counselling.",
-           "x": 60,
-           "y": 208,
-           "s": 38,
-           "c": "green"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "Step 4. Teaches members to give and speaks for justice (James 2:14-17).",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: step 4 of 4",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Teaches members to give and speaks for justice",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "pink"
-          },
-          {
-           "o": "w",
-           "t": "(James 2:14-17).",
-           "x": 60,
-           "y": 208,
-           "s": 38,
-           "c": "pink"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "So the answer is: Summary: Gives food, clothes, shelter and medical care.; Runs schools, hospitals, children's homes.; Visits the sick and prisoners and offers counselling.; Teaches members to give and speaks for justice...",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
           {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 280,
+           "x": 70,
+           "y": 295,
+           "w": 1000,
+           "h": 54,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Summary: Gives food, clothes, shelter and medical",
-           "x": 70,
-           "y": 190,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "care.; Runs schools, hospitals, children's homes.;",
-           "x": 70,
-           "y": 238,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "Visits the sick and prisoners and offers",
-           "x": 70,
-           "y": 286,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "counselling.; Teaches members to give and speaks",
-           "x": 70,
-           "y": 334,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "for justice...",
-           "x": 70,
-           "y": 382,
+           "t": "Answer: They appointed seven helpers.",
+           "x": 90,
+           "y": 335,
            "s": 36,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         }
-       ],
-       "auto": 1
+       ]
       }
      ]
     },
@@ -1794,25 +1629,32 @@
        "title": "The Role of the Church in Caring for the Needy",
        "pics": [
         {
-         "img": "x_hands",
-         "label": "Helping hands",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "img": "x_church",
+         "label": "Church",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_bread2",
+         "label": "Bread",
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
          "img": "x_bible",
          "label": "Bible",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
-         "img": "x_church",
-         "label": "Church",
-         "x": 175,
+         "img": "x_coin",
+         "label": "A coin",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -1838,19 +1680,27 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_hands",
+        "diagram": "x_church",
         "alabel": "Answer",
         "steps": [
          {
-          "line": "It runs hospitals and children's homes and provides food.",
+          "line": "Runs schools, hospitals and orphanages",
+          "why": "Services."
+         },
+         {
+          "line": "Feeding programmes and relief in famine",
+          "why": "Food."
+         },
+         {
+          "line": "Visits the sick and prisoners",
           "why": ""
          }
         ],
-        "answer": "It runs hospitals and children's homes and provides food."
+        "answer": "Education, health care and relief."
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>State two ways the church cares for the needy. (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Name three ways the church cares for the needy.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -1862,31 +1712,23 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_hands",
+        "diagram": "x_church",
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Gives food, clothes, shelter and medical care.",
-          "why": ""
+          "line": "Widows were neglected in the daily food",
+          "why": "Problem."
          },
          {
-          "line": "Runs schools, hospitals, children's homes.",
-          "why": ""
-         },
-         {
-          "line": "Visits the sick and prisoners and offers counselling.",
-          "why": ""
-         },
-         {
-          "line": "Teaches members to give and speaks for justice (James 2:14-17).",
-          "why": ""
+          "line": "Seven men were chosen to serve",
+          "why": "Solution."
          }
         ],
-        "answer": "Summary: Gives food, clothes, shelter and medical care.; Runs schools, hospitals, children's homes.; Visits the sick and prisoners and offers counselling.; Teaches members to give and speaks for justice..."
+        "answer": "They appointed seven helpers."
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>What is the role of the church in caring for the needy?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>How did the early church care for widows? (Acts 6:1-6)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -2010,8 +1852,8 @@
              "cap": "Bible"
             },
             {
-             "img": "x_plate",
-             "cap": "Balanced plate"
+             "img": "x_coin",
+             "cap": "A coin"
             }
            ]
           },
@@ -2037,41 +1879,41 @@
            "k": "wk",
            "n": 1,
            "q": [
-            "State two ways the church cares for the needy. (2 marks)"
+            "Name three ways the church cares for the needy."
            ],
            "steps": [
             [
-             "It runs hospitals and children's homes and provides food.",
-             ""
+             "Runs schools, hospitals and orphanages",
+             "Services."
+            ],
+            [
+             "Feeding programmes and relief in famine",
+             "Food."
+            ],
+            [
+             "Visits the sick and prisoners",
+             "Visits."
             ]
            ],
-           "a": "It runs hospitals and children's homes and provides food."
+           "a": "Education, health care and relief."
           },
           {
            "k": "wk",
            "n": 2,
            "q": [
-            "What is the role of the church in caring for the needy?"
+            "How did the early church care for widows? (Acts 6:1-6)"
            ],
            "steps": [
             [
-             "Gives food, clothes, shelter and medical care.",
-             ""
+             "Widows were neglected in the daily food",
+             "Problem."
             ],
             [
-             "Runs schools, hospitals, children's homes.",
-             ""
-            ],
-            [
-             "Visits the sick and prisoners and offers counselling.",
-             ""
-            ],
-            [
-             "Teaches members to give and speaks for justice (James 2:14-17).",
-             ""
+             "Seven men were chosen to serve",
+             "Solution."
             ]
            ],
-           "a": "Summary: Gives food, clothes, shelter and medical care.; Runs schools, hospitals, children's homes.; Visits the sick and prisoners and offers counselling.; Teaches members to give and speaks for justice..."
+           "a": "They appointed seven helpers."
           }
          ]
         }
@@ -2342,7 +2184,7 @@
          "full": "We practise this by giving food, clothes and time; visiting the sick; welcoming strangers; and sharing with classmates in need. Helping the needy is helping Jesus. Those who refused to help were told, Whatever you did not do for one of the least of these, you did not do for me. Let us show compassion every day."
         },
         {
-         "say": "Pictures for this part: Calendar, Apple.",
+         "say": "Pictures for this part: Compass.",
          "ops": [
           {
            "o": "w",
@@ -2367,33 +2209,16 @@
           },
           {
            "o": "im",
-           "src": "x_calendar",
-           "x": 70,
+           "src": "x_compassrose",
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Calendar",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_apple",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Apple",
-           "x": 930.0,
+           "t": "Compass",
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2410,7 +2235,61 @@
        "title": "Practise the teachings of Jesus on caring for the needy: worked examples",
        "beats": [
         {
-         "say": "Worked example 1. According to Matthew 25:35-36, name three ways to help the needy. (3 marks)",
+         "say": "Now let us solve problems. Here are 2 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Now let us solve problems",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "2 worked problems",
+           "x": 640,
+           "y": 230,
+           "s": 48,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "easy first, trickier later",
+           "x": 640,
+           "y": 310,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "every step is shown",
+           "x": 640,
+           "y": 380,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Worked example 1. Apply the Good Samaritan (Luke 10:25-37) to a boy knocked down by a boda boda.",
          "ops": [
           {
            "o": "w",
@@ -2435,103 +2314,85 @@
           },
           {
            "o": "w",
-           "t": "According to Matthew 25:35-36, name three ways to",
+           "t": "Apply the Good Samaritan (Luke 10:25-37) to a boy knocked down",
            "x": 60,
-           "y": 160,
-           "s": 36,
+           "y": 135,
+           "s": 30,
            "c": "yellow"
           },
           {
            "o": "w",
-           "t": "help the needy. (3 marks)",
+           "t": "by a boda boda.",
            "x": 60,
-           "y": 208,
-           "s": 36,
+           "y": 169,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 1. Give food, give drink and visit the sick.",
+         "say": "Step 1. Do not pass by like the priest and Levite. Do not ignore.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Give food, give drink and visit the sick.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
+           "t": "Do not pass by like the priest and Levite",
+           "x": 90,
+           "y": 263,
+           "s": 34,
            "c": "blue"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "So the answer is: Give food, give drink and visit the sick.",
+         "say": "Step 2. Help him and call for medical help. Samaritan's care.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
+           "t": "Help him and call for medical help",
+           "x": 90,
+           "y": 313,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Go the extra mile: stay with him. Compassion.",
+         "ops": [
           {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
+           "o": "w",
+           "t": "Go the extra mile: stay with him",
+           "x": 90,
+           "y": 363,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: Stop, help, and get him care.",
+         "ops": [
           {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 88,
+           "x": 70,
+           "y": 379,
+           "w": 1000,
+           "h": 54,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Give food, give drink and visit the sick.",
-           "x": 70,
-           "y": 190,
+           "t": "Answer: Stop, help, and get him care.",
+           "x": 90,
+           "y": 419,
            "s": 36,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Worked example 2. Why should Christians care for the needy?",
+         "say": "Worked example 2. List what Jesus says we do for \"the least of these\" (Matthew 25:35-36).",
          "ops": [
           {
            "o": "w",
@@ -2556,240 +2417,84 @@
           },
           {
            "o": "w",
-           "t": "Why should Christians care for the needy?",
+           "t": "List what Jesus says we do for \"the least of these\" (Matthew",
            "x": 60,
-           "y": 160,
-           "s": 36,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "25:35-36).",
+           "x": 60,
+           "y": 169,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 1. Jesus said whatever we do for the least of these we do for Him (Matthew 25:40).",
+         "say": "Step 1. Feed the hungry, give water to the thirsty. Basic needs.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 4",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Jesus said whatever we do for the least of",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "blue"
-          },
-          {
-           "o": "w",
-           "t": "these we do for Him (Matthew 25:40).",
-           "x": 60,
-           "y": 208,
-           "s": 38,
+           "t": "Feed the hungry, give water to the thirsty",
+           "x": 90,
+           "y": 263,
+           "s": 34,
            "c": "blue"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 2. We give food, drink, clothes, welcome and visit the sick and prisoners.",
+         "say": "Step 2. Welcome strangers, clothe the naked. Dignity.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 4",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "We give food, drink, clothes, welcome and",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "orange"
-          },
-          {
-           "o": "w",
-           "t": "visit the sick and prisoners.",
-           "x": 60,
-           "y": 208,
-           "s": 38,
+           "t": "Welcome strangers, clothe the naked",
+           "x": 90,
+           "y": 313,
+           "s": 34,
            "c": "orange"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 3. Not helping is failing Jesus.",
+         "say": "Step 3. Visit the sick and prisoners. Care.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 4",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Not helping is failing Jesus.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
+           "t": "Visit the sick and prisoners",
+           "x": 90,
+           "y": 363,
+           "s": 34,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 4. Show compassion daily.",
+         "say": "So the answer is: Feed, clothe, welcome and visit.",
          "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: step 4 of 4",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Show compassion daily.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "pink"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "So the answer is: Summary: Jesus said whatever we do for the least of these we do for...; We give food, drink, clothes, welcome and visit the sick...; Not helping is failing Jesus.; Show compassion daily.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
           {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 232,
+           "x": 70,
+           "y": 379,
+           "w": 1000,
+           "h": 54,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Summary: Jesus said whatever we do for the least",
-           "x": 70,
-           "y": 190,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "of these we do for...; We give food, drink,",
-           "x": 70,
-           "y": 238,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "clothes, welcome and visit the sick...; Not",
-           "x": 70,
-           "y": 286,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "helping is failing Jesus.; Show compassion daily.",
-           "x": 70,
-           "y": 334,
+           "t": "Answer: Feed, clothe, welcome and visit.",
+           "x": 90,
+           "y": 419,
            "s": 36,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         }
-       ],
-       "auto": 1
+       ]
       }
      ]
     },
@@ -2803,25 +2508,32 @@
        "title": "Practising Jesus' Teaching on Caring for the Needy",
        "pics": [
         {
+         "img": "x_bandage",
+         "label": "Bandage",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_heart",
+         "label": "Heart",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
          "img": "x_bowl",
          "label": "Bowl of food",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
-         "img": "x_calendar",
-         "label": "Calendar",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_apple",
-         "label": "Apple",
-         "x": 175,
+         "img": "x_compassrose",
+         "label": "Compass",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -2844,19 +2556,27 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_bowl",
+        "diagram": "x_bandage",
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Give food, give drink and visit the sick.",
+          "line": "Do not pass by like the priest and Levite",
           "why": ""
+         },
+         {
+          "line": "Help him and call for medical help",
+          "why": "Samaritan's care."
+         },
+         {
+          "line": "Go the extra mile: stay with him",
+          "why": "Compassion."
          }
         ],
-        "answer": "Give food, give drink and visit the sick."
+        "answer": "Stop, help, and get him care."
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>According to Matthew 25:35-36, name three ways to help the needy. (3 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Apply the Good Samaritan (Luke 10:25-37) to a boy knocked down by a boda boda.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -2868,31 +2588,27 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_bowl",
+        "diagram": "x_bandage",
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Jesus said whatever we do for the least of these we do for Him (Matthew 25:40).",
-          "why": ""
+          "line": "Feed the hungry, give water to the thirsty",
+          "why": "Basic needs."
          },
          {
-          "line": "We give food, drink, clothes, welcome and visit the sick and prisoners.",
-          "why": ""
+          "line": "Welcome strangers, clothe the naked",
+          "why": "Dignity."
          },
          {
-          "line": "Not helping is failing Jesus.",
-          "why": ""
-         },
-         {
-          "line": "Show compassion daily.",
-          "why": ""
+          "line": "Visit the sick and prisoners",
+          "why": "Care."
          }
         ],
-        "answer": "Summary: Jesus said whatever we do for the least of these we do for...; We give food, drink, clothes, welcome and visit the sick...; Not helping is failing Jesus.; Show compassion daily."
+        "answer": "Feed, clothe, welcome and visit."
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>Why should Christians care for the needy?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>List what Jesus says we do for \"the least of these\" (Matthew 25:35-36).</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -3002,12 +2718,8 @@
            "cap": "Pictures: Putting it into practice",
            "imgs": [
             {
-             "img": "x_calendar",
-             "cap": "Calendar"
-            },
-            {
-             "img": "x_apple",
-             "cap": "Apple"
+             "img": "x_compassrose",
+             "cap": "Compass"
             }
            ]
           },
@@ -3048,41 +2760,45 @@
            "k": "wk",
            "n": 1,
            "q": [
-            "According to Matthew 25:35-36, name three ways to help the needy. (3 marks)"
+            "Apply the Good Samaritan (Luke 10:25-37) to a boy knocked down by a boda boda."
            ],
            "steps": [
             [
-             "Give food, give drink and visit the sick.",
-             ""
+             "Do not pass by like the priest and Levite",
+             "Do not ignore."
+            ],
+            [
+             "Help him and call for medical help",
+             "Samaritan's care."
+            ],
+            [
+             "Go the extra mile: stay with him",
+             "Compassion."
             ]
            ],
-           "a": "Give food, give drink and visit the sick."
+           "a": "Stop, help, and get him care."
           },
           {
            "k": "wk",
            "n": 2,
            "q": [
-            "Why should Christians care for the needy?"
+            "List what Jesus says we do for \"the least of these\" (Matthew 25:35-36)."
            ],
            "steps": [
             [
-             "Jesus said whatever we do for the least of these we do for Him (Matthew 25:40).",
-             ""
+             "Feed the hungry, give water to the thirsty",
+             "Basic needs."
             ],
             [
-             "We give food, drink, clothes, welcome and visit the sick and prisoners.",
-             ""
+             "Welcome strangers, clothe the naked",
+             "Dignity."
             ],
             [
-             "Not helping is failing Jesus.",
-             ""
-            ],
-            [
-             "Show compassion daily.",
-             ""
+             "Visit the sick and prisoners",
+             "Care."
             ]
            ],
-           "a": "Summary: Jesus said whatever we do for the least of these we do for...; We give food, drink, clothes, welcome and visit the sick...; Not helping is failing Jesus.; Show compassion daily."
+           "a": "Feed, clothe, welcome and visit."
           }
          ]
         }

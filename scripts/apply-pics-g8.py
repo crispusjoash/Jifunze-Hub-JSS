@@ -13,7 +13,28 @@ DIRS = {'sci': 'integrated-science', 'agri': 'agriculture-nutrition', 'ss': 'soc
 LAY = {1: [(110, 30, 420)], 2: [(20, 70, 290), (330, 70, 290)], 3: [(20, 20, 290), (330, 20, 290), (175, 240, 290)], 4: [(30, 26, 260), (350, 14, 260), (30, 247, 260), (350, 240, 260)]}
 CUT = set(os.listdir(os.path.join(R, 'art', 'web', 'cut')))
 HAVE = lambda k: 'x_%s.png' % k in CUT
-STEM = {k: re.compile(r'(?<![a-z])(?:' + '|'.join(re.escape(w) for w in v.split()) + ')') for k, v in KW.items()}
+def _beat_texts():
+    out = []
+    for sub, dn in DIRS.items():
+        for f in glob.glob(os.path.join(R, 'content', 'grade8', dn, '[0-9]*-*.json')):
+            for t in json.load(open(f, encoding='utf-8'))['topics']:
+                nt = next((i for i in t['items'] if i['id'] == 'nt'), None)
+                for p in (nt['pages'] if nt else []):
+                    if p['type'] != 'board' or p['title'].endswith(('worked examples', 'mifano iliyotatuliwa')): continue
+                    for b in p['beats']:
+                        if b.get('photo'): continue
+                        tx = [o['t'] for o in b['ops'] if o.get('o') == 'w' and o.get('t')]
+                        if tx: out.append(' '.join(tx + [b.get('full', b['say'])]).lower())
+    return out
+# a stem that matches many beats says nothing about one beat (and, time, group ...): drop it; stems shorter than 4 letters must be a whole word
+ALL = _beat_texts(); VAGUE = set(); BLOB = chr(10).join(ALL)
+@functools.lru_cache(maxsize=None)
+def _pat(w): return re.compile(r'(?<![a-z])' + re.escape(w) + (r'(?![a-z])' if len(w) < 4 else ''))
+for _k, _v in KW.items():
+    for _w in _v.split():
+        if len(_pat(_w).findall(BLOB)) > 0.035 * len(ALL): VAGUE.add((_k, _w))   # (counted over all text; a beat with several hits counts a little more, fine)
+STEM = {k: re.compile('(?:' + '|'.join(_pat(w).pattern for w in v.split() if (k, w) not in VAGUE) + ')') if [w for w in v.split() if (k, w) not in VAGUE] else None for k, v in KW.items()}
+AUDIT = []
 
 def lab(k, sub): return PICS[k].get('label_sw') or PICS[k]['label'] if sub == 'sw' else PICS[k]['label']
 def usable(k, sub): return HAVE(k) and (sub != 'sw' or PICS[k].get('label_sw'))
@@ -21,18 +42,15 @@ def texts(b): return [o['t'] for o in b['ops'] if o.get('o') == 'w' and o.get('t
 def scored(text, sub):
     text = text.lower(); out = []
     for k, pats in STEM.items():
-        if not usable(k, sub): continue
+        if pats is None or not usable(k, sub): continue
         sc = len(set(pats.findall(text)))
         if sc: out.append((sc, k))
     return sorted(out, key=lambda x: (-x[0], x[1]))
 def pick(text, base, avoid, sub, n=2):
     """up to n pictures for a stretch of text: keyword matches first, then the topic's own pictures"""
-    got = [k for _, k in scored(text, sub) if k not in avoid][:n]
-    for k in base:
-        if len(got) >= n: break
-        if k not in got and k not in avoid: got.append(k)
-    for k in base:
-        if not got: got.append(k)
+    got = [k for _, k in scored(text, sub) if k not in avoid][:n]                       # keyword evidence only
+    if not got:                                                                          # no evidence: the topic-level picture (one)
+        got = [k for k in base if k not in avoid][:1] or base[:1]
     return got[:n]
 
 def thead(t, c=Y):
@@ -70,7 +88,7 @@ for sub, mods in G8['place'].items():
                     if not tx: continue
                     text = ' '.join([tx[0], tx[0]] + tx[1:] + [b.get('full', b['say'])])
                     keys = base[:2] if not plan else pick(text, base, used, sub)
-                    used.update(keys); plan.append(keys)
+                    used.update(keys); plan.append(keys); AUDIT.append((sub, mid, tid, tx[0][:50], ','.join(keys), len(plan) == 1 or bool(scored(text, sub))))
                     if len(plan) > 1: out.append(pic_beat(tx[0].rstrip('.:;, '), keys, sub, False)); total['beat'] += 1
                 bd['beats'] = out
             first = boards[0]; first['beats'].insert(0, pic_beat(first['title'], base[:3], sub, True)); total['lead'] += 1
@@ -96,5 +114,7 @@ for sub, mods in G8['place'].items():
                         figs = {'k': 'fig', 'auto': 1, 'apic': 1, 'cap': ('Picha: ' if sub == 'sw' else 'Pictures: ') + heads[i], 'imgs': [{'img': 'x_' + k, 'cap': lab(k, sub)} for k in plan[i]]}
                         sec['b'].insert(at[i] + 1, figs); total['fig'] += 1
                 else: print('  paragraphs not matched in', os.path.basename(fs[0]), tid)
-        json.dump(m, open(fs[0], 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
-print(total)
+        if not os.environ.get('DRY'): json.dump(m, open(fs[0], 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+open(os.path.join(R, 'art', 'pic-audit-g8.tsv'), 'w', encoding='utf-8').write(chr(10).join(chr(9).join(map(str, a)) for a in AUDIT))
+print(total, 'vague stems dropped:', len(VAGUE))
+print(sorted(VAGUE)[:40])

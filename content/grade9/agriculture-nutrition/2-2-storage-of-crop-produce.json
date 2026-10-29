@@ -1030,25 +1030,11 @@
        "title": "Preparing a store",
        "pics": [
         {
-         "img": "x_drop",
-         "label": "Water drop",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_watertank",
-         "label": "A water tank",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_tank2",
-         "label": "A water tank",
-         "x": 175,
-         "y": 240,
-         "w": 290
+         "img": "ld_granary",
+         "label": "Draw it: A grain store (granary)",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -1083,7 +1069,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 3",
-        "diagram": "x_drop",
+        "diagram": "ld_granary",
         "alabel": "Answer",
         "steps": [
          {
@@ -1119,7 +1105,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 3",
-        "diagram": "x_drop",
+        "diagram": "ld_granary",
         "alabel": "Answer",
         "steps": [
          {
@@ -1147,7 +1133,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 3 of 3",
-        "diagram": "x_drop",
+        "diagram": "ld_granary",
         "alabel": "Answer",
         "steps": [
          {
@@ -1260,6 +1246,40 @@
             "Seal <b>cracks</b> and repair <b>leaks</b>.",
             "Control <b>rodents</b> with rat guards and traps.",
             "Clear the surroundings."
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "ld": 1,
+           "big": true,
+           "cap": "Draw it: A grain store (granary)",
+           "imgs": [
+            {
+             "img": "ld_granary_s1",
+             "cap": "Step 1"
+            },
+            {
+             "img": "ld_granary_s2",
+             "cap": "Step 2"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "ld": 1,
+           "big": true,
+           "cap": "Draw it: A grain store (granary) (continued)",
+           "imgs": [
+            {
+             "img": "ld_granary_s3",
+             "cap": "Step 3"
+            },
+            {
+             "img": "ld_granary",
+             "cap": "The finished drawing with labels"
+            }
            ]
           },
           {
@@ -1606,7 +1626,7 @@
        "title": "Prepare an existing storage structure in readiness for storing crop produce: worked examples",
        "beats": [
         {
-         "say": "Worked example 1. State two things to check when inspecting a store. (2 marks)",
+         "say": "Worked example 1. List the steps for preparing a store for maize.",
          "ops": [
           {
            "o": "w",
@@ -1631,17 +1651,9 @@
           },
           {
            "o": "w",
-           "t": "State two things to check when inspecting a store.",
+           "t": "List the steps for preparing a store for maize.",
            "x": 60,
            "y": 160,
-           "s": 36,
-           "c": "yellow"
-          },
-          {
-           "o": "w",
-           "t": "(2 marks)",
-           "x": 60,
-           "y": 208,
            "s": 36,
            "c": "yellow"
           }
@@ -1649,11 +1661,11 @@
          "clear": true
         },
         {
-         "say": "Step 1. Cracks and leaks;.",
+         "say": "Step 1. Sweep and remove old grain. Pests hide there.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 2",
+           "t": "Example 1: step 1 of 3",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1674,21 +1686,29 @@
           },
           {
            "o": "w",
-           "t": "Cracks and leaks;",
+           "t": "Sweep and remove old grain",
            "x": 60,
            "y": 160,
            "s": 38,
            "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "Pests hide there.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 2. signs of rodents.",
+         "say": "Step 2. Repair cracks and holes. Keep rats out.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 2 of 2",
+           "t": "Example 1: step 2 of 3",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1709,17 +1729,76 @@
           },
           {
            "o": "w",
-           "t": "signs of rodents.",
+           "t": "Repair cracks and holes",
            "x": 60,
            "y": 160,
            "s": 38,
            "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "Keep rats out.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
           }
          ],
          "clear": true
         },
         {
-         "say": "So the answer is: Cracks and leaks; signs of rodents.",
+         "say": "Step 3. Spray or dust with approved insecticide and let it air. Kill insects.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example 1: step 3 of 3",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Spray or dust with approved insecticide and",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "let it air",
+           "x": 60,
+           "y": 208,
+           "s": 38,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Kill insects.",
+           "x": 60,
+           "y": 276,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "So the answer is: Clean, repair, treat",
          "ops": [
           {
            "o": "w",
@@ -1752,7 +1831,7 @@
           },
           {
            "o": "w",
-           "t": "Cracks and leaks; signs of rodents.",
+           "t": "Clean, repair, treat",
            "x": 70,
            "y": 190,
            "s": 36,
@@ -1762,7 +1841,7 @@
          "clear": true
         },
         {
-         "say": "Worked example 2. How do we prepare an existing storage structure?",
+         "say": "Worked example 2. A store measures 3 m by 2 m by 2 m and maize is 650 kg per m3. Find the capacity in 90 kg bags.",
          "ops": [
           {
            "o": "w",
@@ -1787,9 +1866,17 @@
           },
           {
            "o": "w",
-           "t": "How do we prepare an existing storage structure?",
+           "t": "A store measures 3 m by 2 m by 2 m and maize is 650",
            "x": 60,
            "y": 160,
+           "s": 36,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "kg per m3. Find the capacity in 90 kg bags.",
+           "x": 60,
+           "y": 208,
            "s": 36,
            "c": "yellow"
           }
@@ -1797,11 +1884,11 @@
          "clear": true
         },
         {
-         "say": "Step 1. Inspect for cracks, leaks and signs of pests.",
+         "say": "Step 1. Volume = 3 x 2 x 2 = 12 m3. Volume.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
+           "t": "Example 2: step 1 of 4",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1822,21 +1909,29 @@
           },
           {
            "o": "w",
-           "t": "Inspect for cracks, leaks and signs of pests.",
+           "t": "Volume = 3 x 2 x 2 = 12 m3",
            "x": 60,
            "y": 160,
            "s": 38,
            "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "Volume.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 2. Clean, dry, seal and repair it, and fit rat guards.",
+         "say": "Step 2. Mass = 12 x 650 = 7 800 kg. Capacity.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
+           "t": "Example 2: step 2 of 4",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1857,7 +1952,7 @@
           },
           {
            "o": "w",
-           "t": "Clean, dry, seal and repair it, and fit rat",
+           "t": "Mass = 12 x 650 = 7 800 kg",
            "x": 60,
            "y": 160,
            "s": 38,
@@ -1865,21 +1960,21 @@
           },
           {
            "o": "w",
-           "t": "guards.",
+           "t": "Capacity.",
            "x": 60,
-           "y": 208,
-           "s": 38,
-           "c": "orange"
+           "y": 228,
+           "s": 28,
+           "c": "grey"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 3. Check the finished work and share the jobs fairly.",
+         "say": "Step 3. Bags = 7 800 / 90 = 86.7. Divide.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 3",
+           "t": "Example 2: step 3 of 4",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1900,7 +1995,7 @@
           },
           {
            "o": "w",
-           "t": "Check the finished work and share the jobs",
+           "t": "Bags = 7 800 / 90 = 86.7",
            "x": 60,
            "y": 160,
            "s": 38,
@@ -1908,17 +2003,60 @@
           },
           {
            "o": "w",
-           "t": "fairly.",
+           "t": "Divide.",
            "x": 60,
-           "y": 208,
-           "s": 38,
-           "c": "green"
+           "y": 228,
+           "s": 28,
+           "c": "grey"
           }
          ],
          "clear": true
         },
         {
-         "say": "So the answer is: Summary: Inspect for cracks, leaks and signs of pests.; Clean, dry, seal and repair it, and fit rat guards.; Check the finished work and share the jobs fairly.",
+         "say": "Step 4. About 86 bags. Round down.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Example 2: step 4 of 4",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "About 86 bags",
+           "x": 60,
+           "y": 160,
+           "s": 38,
+           "c": "pink"
+          },
+          {
+           "o": "w",
+           "t": "Round down.",
+           "x": 60,
+           "y": 228,
+           "s": 28,
+           "c": "grey"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "So the answer is: About 86 bags",
          "ops": [
           {
            "o": "w",
@@ -1946,46 +2084,21 @@
            "x": 40,
            "y": 140,
            "w": 1200,
-           "h": 232,
+           "h": 88,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Summary: Inspect for cracks, leaks and signs of",
+           "t": "About 86 bags",
            "x": 70,
            "y": 190,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "pests.; Clean, dry, seal and repair it, and fit",
-           "x": 70,
-           "y": 238,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "rat guards.; Check the finished work and share the",
-           "x": 70,
-           "y": 286,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "jobs fairly.",
-           "x": 70,
-           "y": 334,
            "s": 36,
            "c": "green"
           }
          ],
          "clear": true
         }
-       ],
-       "auto": 1
+       ]
       }
      ]
     },
@@ -2050,19 +2163,23 @@
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Cracks and leaks;",
-          "why": ""
+          "line": "Sweep and remove old grain",
+          "why": "Pests hide there."
          },
          {
-          "line": "signs of rodents.",
-          "why": ""
+          "line": "Repair cracks and holes",
+          "why": "Keep rats out."
+         },
+         {
+          "line": "Spray or dust with approved insecticide and let it air",
+          "why": "Kill insects."
          }
         ],
-        "answer": "Cracks and leaks; signs of rodents."
+        "answer": "Clean, repair, treat"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>State two things to check when inspecting a store. (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>List the steps for preparing a store for maize.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -2078,23 +2195,27 @@
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Inspect for cracks, leaks and signs of pests.",
-          "why": ""
+          "line": "Volume = 3 x 2 x 2 = 12 m3",
+          "why": "Volume."
          },
          {
-          "line": "Clean, dry, seal and repair it, and fit rat guards.",
-          "why": ""
+          "line": "Mass = 12 x 650 = 7 800 kg",
+          "why": "Capacity."
          },
          {
-          "line": "Check the finished work and share the jobs fairly.",
-          "why": ""
+          "line": "Bags = 7 800 / 90 = 86.7",
+          "why": "Divide."
+         },
+         {
+          "line": "About 86 bags",
+          "why": "Round down."
          }
         ],
-        "answer": "Summary: Inspect for cracks, leaks and signs of pests.; Clean, dry, seal and repair it, and fit rat guards.; Check the finished work and share the jobs fairly."
+        "answer": "About 86 bags"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>How do we prepare an existing storage structure?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A store measures 3 m by 2 m by 2 m and maize is 650 kg per m3.</span><span>Find the capacity in 90 kg bags.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -2148,6 +2269,40 @@
            ]
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "ld": 1,
+           "big": true,
+           "cap": "Draw it: A grain store (granary)",
+           "imgs": [
+            {
+             "img": "ld_granary_s1",
+             "cap": "Step 1"
+            },
+            {
+             "img": "ld_granary_s2",
+             "cap": "Step 2"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "ld": 1,
+           "big": true,
+           "cap": "Draw it: A grain store (granary) (continued)",
+           "imgs": [
+            {
+             "img": "ld_granary_s3",
+             "cap": "Step 3"
+            },
+            {
+             "img": "ld_granary",
+             "cap": "The finished drawing with labels"
+            }
+           ]
+          },
+          {
            "k": "p",
            "auto": 1,
            "p": "<b>Inspect and plan.</b> Practise on a store at your school or home. Inspect it first for cracks, holes, leaks and signs of rodents and insects. List what must be done, and plan who will do each job, so that the work is shared fairly."
@@ -2188,41 +2343,50 @@
            "k": "wk",
            "n": 1,
            "q": [
-            "State two things to check when inspecting a store. (2 marks)"
+            "List the steps for preparing a store for maize."
            ],
            "steps": [
             [
-             "Cracks and leaks;",
-             ""
+             "Sweep and remove old grain",
+             "Pests hide there."
             ],
             [
-             "signs of rodents.",
-             ""
+             "Repair cracks and holes",
+             "Keep rats out."
+            ],
+            [
+             "Spray or dust with approved insecticide and let it air",
+             "Kill insects."
             ]
            ],
-           "a": "Cracks and leaks; signs of rodents."
+           "a": "Clean, repair, treat"
           },
           {
            "k": "wk",
            "n": 2,
            "q": [
-            "How do we prepare an existing storage structure?"
+            "A store measures 3 m by 2 m by 2 m and maize is 650 kg per m3.",
+            "Find the capacity in 90 kg bags."
            ],
            "steps": [
             [
-             "Inspect for cracks, leaks and signs of pests.",
-             ""
+             "Volume = 3 x 2 x 2 = 12 m3",
+             "Volume."
             ],
             [
-             "Clean, dry, seal and repair it, and fit rat guards.",
-             ""
+             "Mass = 12 x 650 = 7 800 kg",
+             "Capacity."
             ],
             [
-             "Check the finished work and share the jobs fairly.",
-             ""
+             "Bags = 7 800 / 90 = 86.7",
+             "Divide."
+            ],
+            [
+             "About 86 bags",
+             "Round down."
             ]
            ],
-           "a": "Summary: Inspect for cracks, leaks and signs of pests.; Clean, dry, seal and repair it, and fit rat guards.; Check the finished work and share the jobs fairly."
+           "a": "About 86 bags"
           }
          ]
         }
@@ -3456,7 +3620,61 @@
        "title": "Show responsibility in managing stored crop produce to reduce spoilage: worked examples",
        "beats": [
         {
-         "say": "Worked example 1. Explain why proper storage is important. (2 marks)",
+         "say": "Now let us solve problems. Here are 2 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Now let us solve problems",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "2 worked problems",
+           "x": 640,
+           "y": 230,
+           "s": 48,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "easy first, trickier later",
+           "x": 640,
+           "y": 310,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "every step is shown",
+           "x": 640,
+           "y": 380,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Worked example 1. Maize must be dried to 13.5% moisture before storage. A sample reads 16%. What should the farmer do?",
          "ops": [
           {
            "o": "w",
@@ -3481,95 +3699,85 @@
           },
           {
            "o": "w",
-           "t": "Explain why proper storage is important. (2 marks)",
+           "t": "Maize must be dried to 13.5% moisture before storage. A sample",
            "x": 60,
-           "y": 160,
-           "s": 36,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "reads 16%. What should the farmer do?",
+           "x": 60,
+           "y": 169,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 1. It prevents losses and keeps food safe.",
+         "say": "Step 1. 16 is more than 13.5. Compare.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "It prevents losses and keeps food safe.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
+           "t": "16 is more than 13.5",
+           "x": 90,
+           "y": 263,
+           "s": 34,
            "c": "blue"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "So the answer is: It prevents losses and keeps food safe.",
+         "say": "Step 2. Dry the maize further in the sun. Reduce the moisture.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
+           "t": "Dry the maize further in the sun",
+           "x": 90,
+           "y": 313,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Test again before storing. Check.",
+         "ops": [
           {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
+           "o": "w",
+           "t": "Test again before storing",
+           "x": 90,
+           "y": 363,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: Dry more and test again",
+         "ops": [
           {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 88,
+           "x": 70,
+           "y": 379,
+           "w": 1000,
+           "h": 54,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "It prevents losses and keeps food safe.",
-           "x": 70,
-           "y": 190,
+           "t": "Answer: Dry more and test again",
+           "x": 90,
+           "y": 419,
            "s": 36,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Worked example 2. Why should we show responsibility in managing stored produce?",
+         "say": "Worked example 2. List signs of spoilage to watch for.",
          "ops": [
           {
            "o": "w",
@@ -3594,213 +3802,76 @@
           },
           {
            "o": "w",
-           "t": "Why should we show responsibility in managing stored",
+           "t": "List signs of spoilage to watch for.",
            "x": 60,
-           "y": 160,
-           "s": 36,
-           "c": "yellow"
-          },
-          {
-           "o": "w",
-           "t": "produce?",
-           "x": 60,
-           "y": 208,
-           "s": 36,
+           "y": 135,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 1. It prevents post-harvest losses and saves food and money.",
+         "say": "Step 1. Mouldy smell. Fungi.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "It prevents post-harvest losses and saves food",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "blue"
-          },
-          {
-           "o": "w",
-           "t": "and money.",
-           "x": 60,
-           "y": 208,
-           "s": 38,
+           "t": "Mouldy smell",
+           "x": 90,
+           "y": 229,
+           "s": 34,
            "c": "blue"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 2. It protects food safety and prevents aflatoxin poisoning.",
+         "say": "Step 2. Weevil holes and dust. Insects.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "It protects food safety and prevents aflatoxin",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "orange"
-          },
-          {
-           "o": "w",
-           "t": "poisoning.",
-           "x": 60,
-           "y": 208,
-           "s": 38,
+           "t": "Weevil holes and dust",
+           "x": 90,
+           "y": 279,
+           "s": 34,
            "c": "orange"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 3. It supports food security and teamwork.",
+         "say": "Step 3. Wet or warm grain. Moisture.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 3",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "It supports food security and teamwork.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
+           "t": "Wet or warm grain",
+           "x": 90,
+           "y": 329,
+           "s": 34,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "So the answer is: Summary: It prevents post-harvest losses and saves food and money.; It protects food safety and prevents aflatoxin poisoning.; It supports food security and teamwork.",
+         "say": "So the answer is: Mould, holes, dampness",
          "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
           {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 232,
+           "x": 70,
+           "y": 345,
+           "w": 1000,
+           "h": 54,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Summary: It prevents post-harvest losses and saves",
-           "x": 70,
-           "y": 190,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "food and money.; It protects food safety and",
-           "x": 70,
-           "y": 238,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "prevents aflatoxin poisoning.; It supports food",
-           "x": 70,
-           "y": 286,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "security and teamwork.",
-           "x": 70,
-           "y": 334,
+           "t": "Answer: Mould, holes, dampness",
+           "x": 90,
+           "y": 385,
            "s": 36,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         }
-       ],
-       "auto": 1
+       ]
       }
      ]
     },
@@ -3862,15 +3933,23 @@
         "alabel": "Answer",
         "steps": [
          {
-          "line": "It prevents losses and keeps food safe.",
-          "why": ""
+          "line": "16 is more than 13.5",
+          "why": "Compare."
+         },
+         {
+          "line": "Dry the maize further in the sun",
+          "why": "Reduce the moisture."
+         },
+         {
+          "line": "Test again before storing",
+          "why": "Check."
          }
         ],
-        "answer": "It prevents losses and keeps food safe."
+        "answer": "Dry more and test again"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>Explain why proper storage is important. (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Maize must be dried to 13.5% moisture before storage.</span><span>A sample reads 16%.</span><span>What should the farmer do?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -3886,23 +3965,23 @@
         "alabel": "Answer",
         "steps": [
          {
-          "line": "It prevents post-harvest losses and saves food and money.",
-          "why": ""
+          "line": "Mouldy smell",
+          "why": "Fungi."
          },
          {
-          "line": "It protects food safety and prevents aflatoxin poisoning.",
-          "why": ""
+          "line": "Weevil holes and dust",
+          "why": "Insects."
          },
          {
-          "line": "It supports food security and teamwork.",
-          "why": ""
+          "line": "Wet or warm grain",
+          "why": "Moisture."
          }
         ],
-        "answer": "Summary: It prevents post-harvest losses and saves food and money.; It protects food safety and prevents aflatoxin poisoning.; It supports food security and teamwork."
+        "answer": "Mould, holes, dampness"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>Why should we show responsibility in managing stored produce?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>List signs of spoilage to watch for.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -4007,37 +4086,47 @@
            "k": "wk",
            "n": 1,
            "q": [
-            "Explain why proper storage is important. (2 marks)"
+            "Maize must be dried to 13.5% moisture before storage.",
+            "A sample reads 16%.",
+            "What should the farmer do?"
            ],
            "steps": [
             [
-             "It prevents losses and keeps food safe.",
-             ""
+             "16 is more than 13.5",
+             "Compare."
+            ],
+            [
+             "Dry the maize further in the sun",
+             "Reduce the moisture."
+            ],
+            [
+             "Test again before storing",
+             "Check."
             ]
            ],
-           "a": "It prevents losses and keeps food safe."
+           "a": "Dry more and test again"
           },
           {
            "k": "wk",
            "n": 2,
            "q": [
-            "Why should we show responsibility in managing stored produce?"
+            "List signs of spoilage to watch for."
            ],
            "steps": [
             [
-             "It prevents post-harvest losses and saves food and money.",
-             ""
+             "Mouldy smell",
+             "Fungi."
             ],
             [
-             "It protects food safety and prevents aflatoxin poisoning.",
-             ""
+             "Weevil holes and dust",
+             "Insects."
             ],
             [
-             "It supports food security and teamwork.",
-             ""
+             "Wet or warm grain",
+             "Moisture."
             ]
            ],
-           "a": "Summary: It prevents post-harvest losses and saves food and money.; It protects food safety and prevents aflatoxin poisoning.; It supports food security and teamwork."
+           "a": "Mould, holes, dampness"
           }
          ]
         }
@@ -4230,7 +4319,61 @@
        "title": "Storage structures and how to prepare them: worked examples",
        "beats": [
         {
-         "say": "Worked example 1. Give two features of a good store room. (2 marks)",
+         "say": "Now let us solve problems. Here are 2 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Now let us solve problems",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "2 worked problems",
+           "x": 640,
+           "y": 230,
+           "s": 48,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "easy first, trickier later",
+           "x": 640,
+           "y": 310,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "every step is shown",
+           "x": 640,
+           "y": 380,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Worked example 1. Compare a granary and a metal silo.",
          "ops": [
           {
            "o": "w",
@@ -4255,95 +4398,77 @@
           },
           {
            "o": "w",
-           "t": "Give two features of a good store room. (2 marks)",
+           "t": "Compare a granary and a metal silo.",
            "x": 60,
-           "y": 160,
-           "s": 36,
+           "y": 135,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 1. Well ventilated and leak-proof.",
+         "say": "Step 1. Granary: cheap and made from local material. Pests can enter.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Well ventilated and leak-proof.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
+           "t": "Granary: cheap and made from local material",
+           "x": 90,
+           "y": 229,
+           "s": 34,
            "c": "blue"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "So the answer is: Well ventilated and leak-proof.",
+         "say": "Step 2. Silo: airtight and pest proof. Costs more.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
+           "t": "Silo: airtight and pest proof",
+           "x": 90,
+           "y": 279,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Choose by budget and quantity. Decision.",
+         "ops": [
           {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
+           "o": "w",
+           "t": "Choose by budget and quantity",
+           "x": 90,
+           "y": 329,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: Silo is safer; granary is cheaper",
+         "ops": [
           {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 88,
+           "x": 70,
+           "y": 345,
+           "w": 1000,
+           "h": 54,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Well ventilated and leak-proof.",
-           "x": 70,
-           "y": 190,
+           "t": "Answer: Silo is safer; granary is cheaper",
+           "x": 90,
+           "y": 385,
            "s": 36,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Worked example 2. How are storage structures prepared?",
+         "say": "Worked example 2. Describe the preparation of a granary.",
          "ops": [
           {
            "o": "w",
@@ -4368,181 +4493,63 @@
           },
           {
            "o": "w",
-           "t": "How are storage structures prepared?",
+           "t": "Describe the preparation of a granary.",
            "x": 60,
-           "y": 160,
-           "s": 36,
+           "y": 135,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 1. Clean and dust; remove old produce.",
+         "say": "Step 1. Remove old grain and sweep. Clean.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Clean and dust; remove old produce.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
+           "t": "Remove old grain and sweep",
+           "x": 90,
+           "y": 229,
+           "s": 34,
            "c": "blue"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 2. Seal cracks and repair leakages.",
+         "say": "Step 2. Repair thatch and raise it on stones. Keep out rain and rats.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Seal cracks and repair leakages.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
+           "t": "Repair thatch and raise it on stones",
+           "x": 90,
+           "y": 279,
+           "s": 34,
            "c": "orange"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 3. Control rodents with rat guards or repellents.",
+         "say": "So the answer is: Clean and repair",
          "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: step 3 of 3",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Control rodents with rat guards or repellents.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "green"
-          }
-         ],
-         "clear": true
-        },
-        {
-         "say": "So the answer is: Summary: Clean and dust; remove old produce.; Seal cracks and repair leakages.; Control rodents with rat guards or repellents.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
           {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 184,
+           "x": 70,
+           "y": 295,
+           "w": 1000,
+           "h": 54,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Summary: Clean and dust; remove old produce.; Seal",
-           "x": 70,
-           "y": 190,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "cracks and repair leakages.; Control rodents with",
-           "x": 70,
-           "y": 238,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "rat guards or repellents.",
-           "x": 70,
-           "y": 286,
+           "t": "Answer: Clean and repair",
+           "x": 90,
+           "y": 335,
            "s": 36,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         }
-       ],
-       "auto": 1
+       ]
       }
      ]
     },
@@ -4554,29 +4561,7 @@
       {
        "type": "npad",
        "title": "Storage Structures and Their Preparation",
-       "pics": [
-        {
-         "img": "x_drop",
-         "label": "Water drop",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_soap",
-         "label": "Soap",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_gourd",
-         "label": "Calabash",
-         "x": 175,
-         "y": 240,
-         "w": 290
-        }
-       ],
+       "pics": [],
        "steps": [
         {
          "t": "<p>Crops are stored to have food in scarcity, to avoid spoilage and waste and to preserve quality and nutrients. Storage structures are containers, store rooms, granaries and storage bags.</p>"
@@ -4603,19 +4588,26 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_drop",
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Well ventilated and leak-proof.",
-          "why": ""
+          "line": "Granary: cheap and made from local material",
+          "why": "Pests can enter."
+         },
+         {
+          "line": "Silo: airtight and pest proof",
+          "why": "Costs more."
+         },
+         {
+          "line": "Choose by budget and quantity",
+          "why": "Decision."
          }
         ],
-        "answer": "Well ventilated and leak-proof."
+        "answer": "Silo is safer; granary is cheaper"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>Give two features of a good store room. (2 marks)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Compare a granary and a metal silo.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -4627,27 +4619,22 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_drop",
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Clean and dust; remove old produce.",
-          "why": ""
+          "line": "Remove old grain and sweep",
+          "why": "Clean."
          },
          {
-          "line": "Seal cracks and repair leakages.",
-          "why": ""
-         },
-         {
-          "line": "Control rodents with rat guards or repellents.",
-          "why": ""
+          "line": "Repair thatch and raise it on stones",
+          "why": "Keep out rain and rats."
          }
         ],
-        "answer": "Summary: Clean and dust; remove old produce.; Seal cracks and repair leakages.; Control rodents with rat guards or repellents."
+        "answer": "Clean and repair"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>How are storage structures prepared?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Describe the preparation of a granary.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -4797,37 +4784,41 @@
            "k": "wk",
            "n": 1,
            "q": [
-            "Give two features of a good store room. (2 marks)"
+            "Compare a granary and a metal silo."
            ],
            "steps": [
             [
-             "Well ventilated and leak-proof.",
-             ""
+             "Granary: cheap and made from local material",
+             "Pests can enter."
+            ],
+            [
+             "Silo: airtight and pest proof",
+             "Costs more."
+            ],
+            [
+             "Choose by budget and quantity",
+             "Decision."
             ]
            ],
-           "a": "Well ventilated and leak-proof."
+           "a": "Silo is safer; granary is cheaper"
           },
           {
            "k": "wk",
            "n": 2,
            "q": [
-            "How are storage structures prepared?"
+            "Describe the preparation of a granary."
            ],
            "steps": [
             [
-             "Clean and dust; remove old produce.",
-             ""
+             "Remove old grain and sweep",
+             "Clean."
             ],
             [
-             "Seal cracks and repair leakages.",
-             ""
-            ],
-            [
-             "Control rodents with rat guards or repellents.",
-             ""
+             "Repair thatch and raise it on stones",
+             "Keep out rain and rats."
             ]
            ],
-           "a": "Summary: Clean and dust; remove old produce.; Seal cracks and repair leakages.; Control rodents with rat guards or repellents."
+           "a": "Clean and repair"
           }
          ]
         }
@@ -5042,7 +5033,61 @@
        "title": "Managing stored produce: worked examples",
        "beats": [
         {
-         "say": "Worked example 1. What are aflatoxins? (1 mark)",
+         "say": "Now let us solve problems. Here are 2 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Now let us solve problems",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "2 worked problems",
+           "x": 640,
+           "y": 230,
+           "s": 48,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "easy first, trickier later",
+           "x": 640,
+           "y": 310,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "every step is shown",
+           "x": 640,
+           "y": 380,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Worked example 1. A farmer stores 50 bags and loses 2% to pests. How many bags are lost?",
          "ops": [
           {
            "o": "w",
@@ -5067,111 +5112,72 @@
           },
           {
            "o": "w",
-           "t": "What are aflatoxins? (1 mark)",
+           "t": "A farmer stores 50 bags and loses 2% to pests. How many bags",
            "x": 60,
-           "y": 160,
-           "s": 36,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "are lost?",
+           "x": 60,
+           "y": 169,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 1. Poisonous substances produced by fungi in damp produce.",
+         "say": "Step 1. 2/100 x 50. Percentage.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: step 1 of 1",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Poisonous substances produced by fungi in damp",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "blue"
-          },
-          {
-           "o": "w",
-           "t": "produce.",
-           "x": 60,
-           "y": 208,
-           "s": 38,
+           "t": "2/100 x 50",
+           "x": 90,
+           "y": 263,
+           "s": 34,
            "c": "blue"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "So the answer is: Poisonous substances produced by fungi in damp produce.",
+         "say": "Step 2. = 1 bag. Calculate.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 1: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
+           "t": "= 1 bag",
+           "x": 90,
+           "y": 313,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 1 bag",
+         "ops": [
           {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 136,
+           "x": 70,
+           "y": 329,
+           "w": 1000,
+           "h": 54,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Poisonous substances produced by fungi in damp",
-           "x": 70,
-           "y": 190,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "produce.",
-           "x": 70,
-           "y": 238,
+           "t": "Answer: 1 bag",
+           "x": 90,
+           "y": 369,
            "s": 36,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Worked example 2. How is stored produce managed to reduce spoilage?",
+         "say": "Worked example 2. List weekly checks.",
          "ops": [
           {
            "o": "w",
@@ -5196,205 +5202,76 @@
           },
           {
            "o": "w",
-           "t": "How is stored produce managed to reduce spoilage?",
+           "t": "List weekly checks.",
            "x": 60,
-           "y": 160,
-           "s": 36,
+           "y": 135,
+           "s": 30,
            "c": "yellow"
           }
          ],
          "clear": true
         },
         {
-         "say": "Step 1. Keep correct moisture and good ventilation.",
+         "say": "Step 1. Look for pests and mould. Inspect.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 1 of 3",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Keep correct moisture and good ventilation.",
-           "x": 60,
-           "y": 160,
-           "s": 38,
+           "t": "Look for pests and mould",
+           "x": 90,
+           "y": 229,
+           "s": 34,
            "c": "blue"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 2. Turn produce, control rodents and dispose of spoilt produce.",
+         "say": "Step 2. Check the roof and floor. Leaks.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 2 of 3",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Turn produce, control rodents and dispose of",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "orange"
-          },
-          {
-           "o": "w",
-           "t": "spoilt produce.",
-           "x": 60,
-           "y": 208,
-           "s": 38,
+           "t": "Check the roof and floor",
+           "x": 90,
+           "y": 279,
+           "s": 34,
            "c": "orange"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "Step 3. Dampness causes aflatoxins, which are poisonous.",
+         "say": "Step 3. Record what you find. Keep records.",
          "ops": [
           {
            "o": "w",
-           "t": "Example 2: step 3 of 3",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "pink"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            586,
-            98
-           ],
-           "c": "pink",
-           "width": 4
-          },
-          {
-           "o": "w",
-           "t": "Dampness causes aflatoxins, which are",
-           "x": 60,
-           "y": 160,
-           "s": 38,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "poisonous.",
-           "x": 60,
-           "y": 208,
-           "s": 38,
+           "t": "Record what you find",
+           "x": 90,
+           "y": 329,
+           "s": 34,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         },
         {
-         "say": "So the answer is: Summary: Keep correct moisture and good ventilation.; Turn produce, control rodents and dispose of spoilt produce.; Dampness causes aflatoxins, which are poisonous.",
+         "say": "So the answer is: Inspect, check, record",
          "ops": [
-          {
-           "o": "w",
-           "t": "Example 2: answer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "green"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            466,
-            98
-           ],
-           "c": "green",
-           "width": 4
-          },
           {
            "o": "bx",
-           "x": 40,
-           "y": 140,
-           "w": 1200,
-           "h": 232,
+           "x": 70,
+           "y": 345,
+           "w": 1000,
+           "h": 54,
            "c": "green"
           },
           {
            "o": "w",
-           "t": "Summary: Keep correct moisture and good",
-           "x": 70,
-           "y": 190,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "ventilation.; Turn produce, control rodents and",
-           "x": 70,
-           "y": 238,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "dispose of spoilt produce.; Dampness causes",
-           "x": 70,
-           "y": 286,
-           "s": 36,
-           "c": "green"
-          },
-          {
-           "o": "w",
-           "t": "aflatoxins, which are poisonous.",
-           "x": 70,
-           "y": 334,
+           "t": "Answer: Inspect, check, record",
+           "x": 90,
+           "y": 385,
            "s": 36,
            "c": "green"
           }
-         ],
-         "clear": true
+         ]
         }
-       ],
-       "auto": 1
+       ]
       }
      ]
     },
@@ -5453,15 +5330,19 @@
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Poisonous substances produced by fungi in damp produce.",
-          "why": ""
+          "line": "2/100 x 50",
+          "why": "Percentage."
+         },
+         {
+          "line": "= 1 bag",
+          "why": "Calculate."
          }
         ],
-        "answer": "Poisonous substances produced by fungi in damp produce."
+        "answer": "1 bag"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>What are aflatoxins? (1 mark)</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A farmer stores 50 bags and loses 2% to pests.</span><span>How many bags are lost?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -5477,23 +5358,23 @@
         "alabel": "Answer",
         "steps": [
          {
-          "line": "Keep correct moisture and good ventilation.",
-          "why": ""
+          "line": "Look for pests and mould",
+          "why": "Inspect."
          },
          {
-          "line": "Turn produce, control rodents and dispose of spoilt produce.",
-          "why": ""
+          "line": "Check the roof and floor",
+          "why": "Leaks."
          },
          {
-          "line": "Dampness causes aflatoxins, which are poisonous.",
-          "why": ""
+          "line": "Record what you find",
+          "why": "Keep records."
          }
         ],
-        "answer": "Summary: Keep correct moisture and good ventilation.; Turn produce, control rodents and dispose of spoilt produce.; Dampness causes aflatoxins, which are poisonous."
+        "answer": "Inspect, check, record"
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Question</i><span>How is stored produce managed to reduce spoilage?</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>List weekly checks.</span></div><p class=\"wk-go\"><b>Study the working on the right.</b></p>"
         }
        ],
        "worked": 1
@@ -5632,37 +5513,42 @@
            "k": "wk",
            "n": 1,
            "q": [
-            "What are aflatoxins? (1 mark)"
+            "A farmer stores 50 bags and loses 2% to pests.",
+            "How many bags are lost?"
            ],
            "steps": [
             [
-             "Poisonous substances produced by fungi in damp produce.",
-             ""
+             "2/100 x 50",
+             "Percentage."
+            ],
+            [
+             "= 1 bag",
+             "Calculate."
             ]
            ],
-           "a": "Poisonous substances produced by fungi in damp produce."
+           "a": "1 bag"
           },
           {
            "k": "wk",
            "n": 2,
            "q": [
-            "How is stored produce managed to reduce spoilage?"
+            "List weekly checks."
            ],
            "steps": [
             [
-             "Keep correct moisture and good ventilation.",
-             ""
+             "Look for pests and mould",
+             "Inspect."
             ],
             [
-             "Turn produce, control rodents and dispose of spoilt produce.",
-             ""
+             "Check the roof and floor",
+             "Leaks."
             ],
             [
-             "Dampness causes aflatoxins, which are poisonous.",
-             ""
+             "Record what you find",
+             "Keep records."
             ]
            ],
-           "a": "Summary: Keep correct moisture and good ventilation.; Turn produce, control rodents and dispose of spoilt produce.; Dampness causes aflatoxins, which are poisonous."
+           "a": "Inspect, check, record"
           }
          ]
         }

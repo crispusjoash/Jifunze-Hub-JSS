@@ -1,0 +1,36 @@
+"""Social Studies Grade 7: 2.4 Developments in Medium of Trade"""
+import sys, os
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+from swmod import *
+
+ID, TITLE = "2-4", "Developments in Medium of Trade"
+KIQ = ["How has money transformed trade in Africa?"]
+OUT = [("a", "Compare barter trade and the use of currency in Africa"), ("b", "Trace the factors that led to the introduction of money in Africa"), ("c", "Deduce the impact of the introduction of money in Africa")]
+GLOSS = [("Barter trade", "Exchanging goods and services directly for other goods and services, without money."), ("Currency", "Money in use in a country, such as coins and notes."), ("Medium of exchange", "Something accepted in payment for goods and services."), ("Commodity money", "Goods used as money, such as cowrie shells, salt or beads."), ("Double coincidence of wants", "When each trader happens to want what the other has.")]
+T = [
+ dict(name="Barter Trade and Currency",
+  beats=[("In barter trade, people exchange goods and services directly, for example a goat for a bag of millet. Barter has problems: you must find someone who wants what you have and has what you want, it is hard to share or divide goods like a goat, many goods are perishable, it is hard to compare values, and goods are hard to store or carry.", "Barter trade", ["goods exchanged directly", "need a double coincidence of wants", "goods hard to divide or store", "hard to compare values"]),
+         ("Currency is money in use, such as coins and notes. It is accepted by everyone, can be divided into small units, is easy to carry and store, and gives a common measure of value. Compared with barter, currency makes trade faster and fairer. Before modern money, Africans also used commodity money such as cowrie shells, beads, salt, iron hoes, cattle and gold dust.", "Currency and commodity money", ["accepted by everyone", "easy to carry, store and divide", "common measure of value", "cowries, beads, salt, cattle, gold dust"])],
+  prac=[("sort", "Barter or currency?", [("b", "Barter"), ("c", "Currency")], [("Exchanging a hen for maize", "b"), ("Paying with coins", "c"), ("Paying with notes", "c"), ("Swapping a hoe for salt", "b"), ("Paying by mobile money", "c")]), ("act", "Role-play", "Role-play a barter exchange and then a purchase using money. Compare how easy each is.", ["Barter a good.", "Buy with money.", "Compare.", "Discuss."])],
+  rev=("tb", "Compare barter and currency", ["Feature", "Barter", "Currency"], [["Exchange", "Goods for goods", "Money for goods"], ["Dividing value", "Difficult", "Easy"], ["Carrying and storing", "Difficult", "Easy"], ["Needs matching wants", "Yes", "No"]]),
+  ex=("State one problem of barter trade. (1 mark)", "It needs a double coincidence of wants (also hard to divide or store goods)."),
+  quiz=[("m", "Exchanging goods without money is:", "barter", ["banking", "taxation", "saving"]), ("m", "Which was used as money long ago?", "cowrie shells", ["credit cards", "banknotes only", "computers"]), ("t", "Currency is easier to carry than goats.", True)]),
+ dict(name="Factors that Led to Introducing Money",
+  beats=[("Money came into use in Africa for several reasons. Long-distance trade, such as the trans-Saharan and Indian Ocean trade, needed an easy way of paying. The problems of barter pushed traders to look for a better method. Growth of towns and markets, and a rising number of traders also created demand for a standard medium.", "Early reasons", ["long-distance trade", "problems of barter", "growth of towns and markets", "need for a standard medium"]),
+         ("Later, European colonial rule introduced coins and notes in the colonies, such as the rupee and later the East African shilling. Colonial governments demanded taxes in money, such as the hut tax, so Africans had to earn cash by selling crops or working for wages. This pushed many people into the money economy.", "Colonial reasons", ["colonial rule brought coins and notes", "taxes paid in money", "wage labour and cash crops", "money economy spread"])],
+  prac=[("order", "Put the steps in order, earliest first", ["Barter trade", "Use of commodity money", "Use of coins", "Use of banknotes and mobile money"]), ("act", "Timeline", "Draw a timeline of changes in the medium of trade in Africa.", ["List stages.", "Order them.", "Illustrate.", "Present."])],
+  rev=("ul", "Why was money introduced in Africa?", ["The <b>problems of barter</b>.", "<b>Long-distance trade</b> and growth of markets.", "<b>Colonial taxes</b> paid in money, and wage labour."], True),
+  ex=("Give two reasons for the introduction of money in Africa. (2 marks)", "Problems of barter and colonial taxation (also long-distance trade)."),
+  quiz=[("m", "The hut tax had to be paid in:", "money", ["salt only", "stones", "songs"]), ("m", "Long-distance trade needed:", "an easy way of paying", ["more rain", "less trade", "fewer markets"]), ("t", "Colonial rule introduced new coins and notes.", True)]),
+ dict(name="Impact of the Introduction of Money",
+  beats=[("Positive effects: trade became faster, easier and wider; goods could be priced and compared; people could save; and banks, markets and towns grew. Wage jobs appeared, and people could buy things from far away and pay taxes. Money also allowed governments to run services such as roads and schools.", "Positive effects", ["easier and wider trade", "pricing, saving, banking", "wage jobs and growth of towns", "taxes pay for services"]),
+         ("Negative effects: traditional barter and sharing declined, some people became greedy for wealth, gaps between rich and poor grew, people could get into debt, and many were forced to leave home to find paid work. Today we should use money wisely: budget, save, avoid waste, and use it for sustainable development.", "Negative effects and wise use", ["barter and sharing declined", "rich-poor gap, greed, debt", "migration for work", "use money wisely"])],
+  prac=[("sort", "Positive or negative effect of money?", [("p", "Positive"), ("n", "Negative")], [("Easier trade", "p"), ("Gap between rich and poor", "n"), ("Chance to save", "p"), ("Getting into debt", "n"), ("Growth of banks", "p")]), ("act", "Talk", "Invite a resource person to talk on the impact of money and take notes.", ["Prepare questions.", "Listen.", "Note effects.", "Report."])],
+  rev=("ul", "What is the impact of money in Africa?", ["<b>Positive</b>: easier trade, saving, banks, wage jobs, taxes.", "<b>Negative</b>: greed, debt, rich-poor gap, loss of barter and sharing.", "Use money <b>wisely</b>."], False),
+  ex=("State one positive and one negative effect of money. (2 marks)", "Positive: easier trade. Negative: debt or a rich-poor gap."),
+  quiz=[("m", "A benefit of money is that it allows:", "saving", ["only barter", "less trade", "no prices"]), ("m", "A negative effect of money is:", "debt", ["clean water", "peace", "easier trade"]), ("t", "We should use money wisely.", True)])
+]
+GAME = [("Exchanging goods without money", "barter"), ("Money in use in a country", "currency"), ("Shells once used as money", "cowrie"), ("Something accepted in payment", "medium of exchange")]
+
+def module():
+    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani')

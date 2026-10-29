@@ -1,0 +1,36 @@
+"""Social Studies Grade 7: 4.6 Fieldwork"""
+import sys, os
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+from swmod import *
+
+ID, TITLE = "4-6", "Fieldwork"
+KIQ = ["Why is fieldwork important in Social Studies?", "How should we conduct fieldwork?"]
+OUT = [('a', 'Examine methods of data collection used in fieldwork'), ('b', 'Use analysis methods to process data from the fieldwork'), ('c', 'Explore solutions to challenges in carrying out fieldwork and value fieldwork in investigating phenomena')]
+GLOSS = [("Fieldwork", "Learning and collecting information outside the classroom, at the place being studied."), ("Data", "Facts and figures collected for study."), ("Questionnaire", "A set of written questions answered by respondents."), ("Mean", "The sum of values divided by their number."), ("Median", "The middle value when data are arranged in order."), ("Mode", "The value that occurs most often.")]
+T = [
+ dict(name="Methods of Data Collection",
+  beats=[("Fieldwork is learning outside the classroom by visiting the place being studied. It helps us to see things as they really are, gives first-hand information, makes learning real and develops skills of observing, recording and reporting. Before going we choose a topic, state the objectives, plan the route, get permission, form groups and prepare tools.", "Why and how", ["learning at the place itself", "first-hand information", "plan objectives, route, permission", "prepare tools"]),
+         ("Methods of collecting data are: observation, looking carefully and recording; questionnaire, written questions answered by people; interview, asking questions face to face; and focus group discussion, a guided discussion with a small group. Photographs, sketches and field notes also help. We should be polite, honest and careful with people and the environment.", "Methods", ["observation", "questionnaire", "interview", "focus group discussion"])],
+  prac=[("match", "Match the method to the description", [("Observation", "Looking and recording what you see"), ("Questionnaire", "Written questions answered by people"), ("Interview", "Face-to-face questions"), ("Focus group", "Guided discussion with a small group")]), ("act", "Plan a fieldwork", "Plan fieldwork on road safety near your school: objectives, methods, tools.", ["State objectives.", "Choose methods.", "List tools.", "Assign roles."])],
+  rev=("ul", "What are the methods of collecting data?", ["<b>Observation, questionnaire, interview, focus group</b>.", "Plan <b>objectives, route and permission</b>.", "Be <b>polite and careful</b> in the field."], True),
+  ex=("Name two methods of data collection. (2 marks)", "Observation and questionnaire (also interview, focus group)."),
+  quiz=[("m", "Face-to-face questions are an:", "interview", ["observation", "map", "questionnaire only"]), ("m", "Learning at the place being studied is:", "fieldwork", ["homework", "revision", "mapwork"]), ("t", "We should seek permission before fieldwork.", True)]),
+ dict(name="Analysing Data: Mean, Median and Mode",
+  beats=[("Data collected must be organised and analysed. We can use a table and tally marks. Three measures help to summarise data. The mean is the sum of all values divided by the number of values. The median is the middle value when values are arranged in order. The mode is the value that occurs most often.", "Measures", ["mean: sum ÷ number", "median: middle value", "mode: most frequent", "organise data first"]),
+         ("Example: road accidents on 5 days were 2, 5, 3, 5, 10. Mean = (2 + 5 + 3 + 5 + 10) ÷ 5 = 25 ÷ 5 = 5. Median: arrange 2, 3, 5, 5, 10; the middle value is 5. Mode: 5 occurs twice, so the mode is 5. We can show results in charts and graphs and present them in class.", "Worked example", ["data: 2, 5, 3, 5, 10", "mean = 25 ÷ 5 = 5", "median = 5", "mode = 5"])],
+  prac=[("sort", "Which measure is described?", [("a", "Mean"), ("d", "Median"), ("o", "Mode")], [("The middle value", "d"), ("The most frequent value", "o"), ("Sum divided by the number of values", "a"), ("Found after arranging values in order", "d"), ("Can be found by counting repeats", "o")]), ("act", "Analyse", "Find the mean, median and mode of 4, 6, 6, 8, 11.", ["Mean: 35 ÷ 5 = 7.", "Median: 6.", "Mode: 6.", "Show in a table."])],
+  rev=("tb", "Mean, median and mode", ["Measure", "How to find it"], [["Mean", "Sum ÷ number of values"], ["Median", "Middle value when in order"], ["Mode", "Value that occurs most often"]]),
+  ex=("Find the mean of 2, 4, 6. (2 marks)", "(2 + 4 + 6) ÷ 3 = 12 ÷ 3 = 4."),
+  quiz=[("m", "The mode of 3, 5, 5, 7 is:", "5", ["3", "7", "20"]), ("m", "The median of 2, 4, 9 is:", "4", ["2", "9", "5"]), ("t", "The mean is the sum divided by the number of values.", True)]),
+ dict(name="Challenges of Fieldwork and Its Value",
+  beats=[("Challenges in fieldwork include bad weather, lack of time or money, distance, unwilling or shy respondents, insecurity, unsafe places, large groups, lack of equipment and wrong or incomplete data. Solutions: plan well, choose a good day, take needed tools, get permission and explain your purpose, work in small groups with a leader, observe safety rules and cross-check data.", "Challenges and solutions", ["weather, time, money", "unwilling respondents", "unsafe places", "plan, get permission, work safely"]),
+         ("Fieldwork is valuable because it gives real, first-hand evidence, makes learning interesting, develops skills of investigation and teamwork, and helps us to understand phenomena such as road safety. After fieldwork we write a report: title, objectives, methods, findings, challenges, recommendations. Invite an officer such as from NTSA to discuss road safety data.", "Value and report", ["real evidence", "develops investigation skills", "teamwork", "write a report with findings"])],
+  prac=[("match", "Match the challenge to a solution", [("Bad weather", "Choose a suitable day or have a back-up plan"), ("Shy respondents", "Explain the purpose and be polite"), ("Unsafe place", "Follow safety rules and take a teacher"), ("Wrong data", "Cross-check the data")]), ("act", "Report", "Write a short fieldwork report using the report headings.", ["Title.", "Objectives and methods.", "Findings.", "Recommendations."])],
+  rev=("ul", "What are the challenges and value of fieldwork?", ["Challenges: <b>weather, time, money, unwilling respondents, insecurity</b>.", "Solve by <b>planning, permission, safety</b>.", "Value: <b>first-hand evidence</b> and skills."], False),
+  ex=("State one challenge of fieldwork and a solution. (2 marks)", "Bad weather; choose a suitable day or have a back-up plan."),
+  quiz=[("m", "A solution to shy respondents is to:", "explain the purpose politely", ["shout", "leave", "force them"]), ("m", "A fieldwork report should include:", "findings", ["jokes", "gossip", "nothing"]), ("t", "Fieldwork gives first-hand information.", True)])
+]
+GAME = [("Learning outside class at the place studied", "fieldwork"), ("Facts and figures collected", "data"), ("Sum of values divided by their number", "mean"), ("The value that occurs most often", "mode")]
+
+def module():
+    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani')

@@ -1,0 +1,6 @@
+DIR = 'social-studies'; AREA = 'Social Studies'; GRADE = 7; SOURCE = 'KICD Social Studies Grade 7 curriculum design (2024). Outcomes are paraphrased.'
+MAP = [('1', 'Social Studies and Personal Development', [('1.1', 'Self-Exploration', 6), ('1.2', 'Entrepreneurial Opportunities in Social Studies', 4)]),
+       ('2', 'People and Relationships', [('2.1', 'Human Origin', 4), ('2.2', 'Early Civilisation', 4), ('2.3', 'Slavery and Servitude', 4), ('2.4', 'Developments in Medium of Trade', 4), ('2.5', 'Diversity and Interpersonal Relationships', 4), ('2.6', 'Peaceful Coexistence', 4)]),
+       ('3', 'Community Service Learning', [('3.1', 'Community Service Learning Project', 20)]),
+       ('4', 'Natural and Historic Built Environments in Africa', [('4.1', 'Historical Information', 4), ('4.2', 'Historical Development of Agriculture', 4), ('4.3', 'Maps and Map Work', 10), ('4.4', 'Earth and the Solar System', 5), ('4.5', 'Weather', 4), ('4.6', 'Fieldwork', 10)]),
+       ('5', 'Political Development and Governance', [('5.1', 'Political Development in Africa', 5), ('5.2', 'The Constitution of Kenya', 5), ('5.3', 'Human Rights', 5), ('5.4', 'African Diasporas', 4), ('5.5', 'Citizenship', 4)])]

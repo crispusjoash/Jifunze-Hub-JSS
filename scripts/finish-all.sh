@@ -20,7 +20,8 @@ if [ "$1" = "--rebuild" ]; then
   bash scripts/rebuild-g9.sh
   python scripts/build-math.py > /dev/null
   python scripts/build-math8.py > /dev/null
-  for k in en8 sw8 cre8 ire8 hre8 ss8 pt8 ag8 is8 cas8; do python scripts/build-lang.py $k > /dev/null; done
+  python scripts/build-math7.py > /dev/null
+  for k in cre7 ire7 hre7 ss7 en7 en8 sw7 sw8 cre8 ire8 hre8 ss8 pt7 pt8 ag8 ag7 is8 is7 cas8 cas7; do python scripts/build-lang.py $k > /dev/null; done
 fi
 python scripts/rv-enrich.py
 python scripts/apply-pics.py
@@ -37,7 +38,7 @@ python scripts/swlabels.py
 python scripts/audit-pics.py --fix
 set +e
 bad=0
-for d in content/grade8/* content/grade9/*; do
+for d in content/grade7/* content/grade8/* content/grade9/*; do
   name=$(basename "$d"); [ "$name" = "_prekit" ] && continue
   out=$(CHECK_DIR=../${d#content/} python scripts/mathcheck.py 2>&1 | grep -v " 0 problems")
   if [ -n "$out" ]; then echo "== $d"; echo "$out" | head -20; bad=1; fi

@@ -1,0 +1,34 @@
+"""CRE Grade 7: 2.2 Stewardship over Creation"""
+from c7 import *
+
+ID, TITLE = "2-2", "Stewardship over Creation"
+KIQ = ["Why should you take care of animals, fish and birds?", "How can you reduce conflicts between human beings and wild animals?"]
+OUT = [("a", "Explain the biblical responsibilities given to human beings over creation"), ("b", "Discuss ways of protecting animals, fish and birds"), ("c", "Practise good stewardship by caring for animals, fish and birds")]
+GLOSS = [("Stewardship", "Looking after what belongs to God on His behalf."), ("Dominion", "The authority and responsibility to rule over and care for creation."), ("Wildlife", "Wild animals, birds and fish living in their natural habitat."), ("Conservation", "Protecting and using resources carefully so they last."), ("Poaching", "Illegal hunting or killing of wild animals."), ("Habitat", "The natural home of an animal or plant.")]
+T = [
+ tp("Responsibilities over Creation",
+  ("God put the man in the garden to work it and take care of it (Genesis 2:15). He also brought the animals to the man, who gave them names (Genesis 2:19-20). This shows that human beings are stewards: they look after creation on God's behalf.", "Stewards of creation", ["Genesis 2:15: work and care", "Genesis 2:19-20: name the animals", "humans look after creation", "creation belongs to God"]),
+  ("Human beings were also given authority over animals, fish and birds (Genesis 1:28). James 3:7 notes that people have tamed all kinds of animals. Authority does not mean cruelty. We must feed, shelter, protect and use animals kindly and responsibly.", "Authority with care", ["Genesis 1:28 gives authority", "James 3:7: animals are tamed", "authority means care, not cruelty", "feed, shelter and protect"]),
+  [("match", "Match the verse to the teaching", [("Genesis 2:15", "Work and take care of the garden"), ("Genesis 2:19-20", "The man named the animals"), ("Genesis 1:28", "Authority over living creatures"), ("James 3:7", "People have tamed animals")]), ("act", "Brainstorm", "Brainstorm how you care for animals, fish and birds.", ["List animals near you.", "Say how each is cared for.", "Write summary notes.", "Share in class."])],
+  "What responsibilities do we have over creation?", ["We are <b>stewards</b> of God's creation.", "<b>Work</b> and <b>care</b> for the garden (Genesis 2:15).", "<b>Name</b> and look after animals (Genesis 2:19-20).", "Use authority with <b>care</b>, not cruelty."],
+  ("State two responsibilities God gave human beings over creation. (2 marks)", "To work and care for the garden and to look after the animals."),
+  [("m", "Genesis 2:15 says the man was to:", "work and take care of the garden", ["leave the garden", "destroy it", "sell it"]), ("m", "A steward is someone who:", "looks after what belongs to another", ["owns everything", "destroys things", "ignores duties"]), ("t", "Authority over animals allows cruelty.", False)]),
+ tp("Protecting Animals, Fish and Birds",
+  ("We protect animals, fish and birds by not poaching, avoiding overfishing and using the right fishing nets, protecting their habitats and breeding places, reporting poachers, supporting wildlife parks and sanctuaries, and feeding and sheltering our own animals.", "Ways of protecting", ["do not poach", "avoid overfishing", "protect habitats", "report poachers"]),
+  ("Wild animals sometimes harm people or crops. We reduce conflict by fencing farms and homes, keeping wildlife corridors, using beehives to scare elephants, and giving fair compensation to affected families. We also respect and look after our own pets and livestock.", "Reducing human-wildlife conflict", ["fence farms and homes", "keep wildlife corridors", "use beehive fences", "compensate affected families"]),
+  [("sort", "Does it protect or harm animals?", [("p", "Protects"), ("h", "Harms")], [("Report poachers", "p"), ("Overfishing", "h"), ("Protect habitats", "p"), ("Using poison in rivers", "h"), ("Feeding livestock well", "p")]), ("act", "Visit", "Visit a zoo, park or farm and observe animal care.", ["Observe how animals are fed.", "Note how birds and fish are kept.", "Write a report.", "Present to the class."])],
+  "How can we protect animals, fish and birds?", ["Do <b>not poach</b> or overfish.", "Protect <b>habitats</b> and breeding places.", "<b>Fence</b> farms to reduce conflict with wildlife.", "<b>Feed and shelter</b> our own animals well."],
+  ("State two ways of protecting wild animals. (2 marks)", "Reporting poachers and protecting their habitats."),
+  [("m", "Poaching is:", "illegal hunting", ["feeding animals", "planting trees", "building a zoo"]), ("m", "A way of reducing human-wildlife conflict is:", "fencing farms", ["killing all wildlife", "burning forests", "ignoring crop damage"]), ("t", "Overfishing protects fish.", False)]),
+ tp("Practising Good Stewardship",
+  ("We practise stewardship by caring for our pets and farm animals: giving them food, clean water and shelter, treating illness and handling them kindly. We can keep birds' water dishes clean, refuse to harm wild animals and join school wildlife clubs.", "Good stewardship in practice", ["feed and give clean water", "give shelter and treatment", "treat all animals kindly", "join wildlife clubs"]),
+  ("We can also write posters and sensitisation messages that remind people to look after animals, fish and birds, and compose poems and songs that thank God for them. Good stewards desire to look after creation because it belongs to God.", "Raising awareness", ["write posters and messages", "compose poems and songs", "teach others to care", "creation belongs to God"]),
+  [("order", "Order the steps for caring for a farm animal", ["Provide clean water", "Provide food", "Provide shelter", "Check for sickness", "Call the vet if needed"]), ("act", "Poster", "Make a poster on good stewardship over animals, fish and birds.", ["Pick a message.", "Draw an animal.", "Add a Bible verse.", "Display on the notice board."])],
+  "How do we practise good stewardship?", ["Give animals <b>food, water and shelter</b>.", "Treat them <b>kindly</b> and care for them when sick.", "Make <b>posters</b> and messages to teach others.", "Remember creation <b>belongs to God</b>."],
+  ("State two ways a learner can practise stewardship over animals. (2 marks)", "Feeding animals and giving them clean water."),
+  [("m", "A good steward of animals:", "feeds and shelters them", ["beats them", "starves them", "sets them free to harm others"]), ("m", "Posters about animals help to:", "teach others to care", ["hide animals", "scare people", "waste paper"]), ("t", "Creation belongs to God.", True)])
+]
+GAME = [("Looking after what belongs to God", "stewardship"), ("Illegal hunting of wild animals", "poaching"), ("The natural home of an animal", "habitat"), ("Protecting resources so they last", "conservation")]
+
+def module():
+    return mod(ID, TITLE, KIQ, OUT, GLOSS, T, GAME)

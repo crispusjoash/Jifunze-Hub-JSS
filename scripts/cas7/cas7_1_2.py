@@ -1,0 +1,45 @@
+"""Creative Arts and Sports Grade 7: 1.2 Components of Creative Arts and Sports"""
+import sys, os
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from swmod import *
+from c7 import topic
+
+ID, TITLE = "1-2", "Components of Creative Arts and Sports"
+KIQ = ["How are the components of Creative Arts and Sports interrelated?", "How are the components of Creative Arts and Sports applied?"]
+OUT = [("a", "Describe the elements and principles of Visual Arts"), ("b", "Describe the elements of a story"), ("c", "Perform activities that show coordination and strength in physical fitness"), ("d", "Execute basic elements of music (rhythm and pitch) and appreciate how the components relate")]
+GLOSS = [("Element", "A basic part used to make an artwork, such as colour or tone."), ("Principle", "A guide for arranging the elements, such as balance, rhythm and movement."), ("Tone", "How light or dark a colour is."), ("Plot", "The order of events in a story."), ("Coordination", "Using different parts of the body together smoothly."), ("Rhythm", "A pattern of long and short sounds."), ("Pitch", "How high or low a sound is.")]
+T = [
+ topic("Elements and Principles of Visual Arts",
+  ("Elements are the basic parts used to make a work of art. Colour is the first element: it can be warm or cool. Tone, also called value, is how light or dark a colour is. Collect pictures of artworks and point out the colours and tones that the artist used. A light blue and a dark blue are the same colour with different tones.", "Elements: colour and tone", ["elements are the basic parts", "colour: warm or cool", "tone or value: light to dark", "find them in artworks"]),
+  ("Principles guide how the elements are arranged. Balance means the parts of a picture feel equally weighted, so the picture does not seem to tip over. Rhythm is the repeating of shapes or colours, like a beat in music. Movement leads the eye through the picture from one part to another. Look at an artwork and ask: where does my eye go first, and where does it travel next?", "Principles: balance, rhythm, movement", ["balance: equal weight", "rhythm: repeated shapes or colours", "movement: leads the eye", "ask where the eye travels"]),
+  [("match", "Match the term to its meaning", [("Tone", "How light or dark a colour is"), ("Balance", "Parts feel equally weighted"), ("Rhythm", "Repeating of shapes or colours"), ("Movement", "Leads the eye through the picture")]), ("sort", "Element or principle?", [("e", "Element"), ("p", "Principle")], [("Colour", "e"), ("Balance", "p"), ("Tone", "e"), ("Movement", "p"), ("Rhythm", "p")])],
+  ("ul", "What are the elements and principles of Visual Arts here?", ["<b>Elements</b>: colour and tone.", "<b>Principles</b>: balance, rhythm and movement."], False),
+  ("State two principles of Visual Arts and explain one. (3 marks)", "Balance and rhythm. Balance means the parts of a picture feel equally weighted."),
+  [("m", "How light or dark a colour is is called:", "tone", ["rhythm", "plot", "pitch"]), ("m", "Repeating shapes or colours shows:", "rhythm", ["balance only", "silence", "tone only"]), ("t", "Balance is a principle of Visual Arts.", True)]),
+ topic("Elements of a Story",
+  ("A story has four main elements. The characters are the people or animals in the story. The setting is where and when it takes place. The plot is the order of events, with a beginning, a middle and an end. The theme is the main message or lesson, such as honesty or kindness.", "Four elements", ["characters: who is in it", "setting: where and when", "plot: beginning, middle, end", "theme: the main message"]),
+  ("Pick a short story you know, such as a folktale, and name its elements in class. Who are the characters? Where does it happen? What happens first, next and last? What lesson does it teach? Speak clearly, listen to others and write your answers in a table. Respect each person's ideas.", "Finding the elements", ["pick a known folktale", "name characters and setting", "tell the plot in order", "state the theme"]),
+  [("match", "Match the story element to its meaning", [("Character", "A person or animal in the story"), ("Setting", "Where and when it happens"), ("Plot", "The events in order"), ("Theme", "The main message")]), ("order", "Order the plot", ["Beginning: meet the characters", "Middle: a problem happens", "End: the problem is solved"])],
+  ("ul", "What are the elements of a story?", ["<b>Characters</b>: who.", "<b>Setting</b>: where and when.", "<b>Plot</b>: the events.", "<b>Theme</b>: the message."], True),
+  ("Name the four elements of a story and explain the plot. (5 marks)", "Characters, setting, plot and theme. The plot is the order of events: beginning, middle and end."),
+  [("m", "The place where a story happens is the:", "setting", ["theme", "plot", "tone"]), ("m", "The lesson of a story is its:", "theme", ["setting", "character", "title"]), ("t", "A plot has a beginning, middle and end.", True)]),
+ topic("Coordination and Strength in Fitness",
+  ("Physical fitness has several components. Coordination is using different parts of the body together, for example when you skip, juggle or kick while running. Strength is the ability of the muscles to push, pull or hold against a force, for example in push-ups or carrying a load. Regular exercise helps to prevent lifestyle diseases such as obesity.", "What they mean", ["coordination: body parts work together", "strength: muscles push, pull, hold", "exercise prevents lifestyle diseases", "watch real or recorded fitness"]),
+  ("Always warm up before exercise and cool down after. Coordination exercises: skipping, hopping, throwing and catching a ball, cone dribbling. Strength exercises: squats, push-ups on the knees, sit-ups, carrying light loads. You can do them to music, keeping the beat. Wear suitable clothes, keep the area clear and stop if you feel pain.", "Exercises", ["warm up and cool down", "coordination: skipping, throw and catch", "strength: squats, push-ups, sit-ups", "work to music; keep safe"]),
+  [("sort", "Coordination or strength?", [("c", "Coordination"), ("s", "Strength")], [("Throwing and catching a ball", "c"), ("Doing push-ups", "s"), ("Skipping with a rope", "c"), ("Doing squats", "s"), ("Cone dribbling", "c")]), ("act", "Fitness circuit", "Do skipping, squats and throw-and-catch for one minute each, to music.", ["Warm up.", "Do three stations.", "Cool down.", "Share how you feel."])],
+  ("ul", "What do coordination and strength mean?", ["<b>Coordination</b>: body parts work together smoothly.", "<b>Strength</b>: muscles push, pull or hold against force.", "<b>Warm up</b> first and <b>cool down</b> after."], True),
+  ("Explain why a warm-up is important before exercise. (2 marks)", "It prepares the muscles and joints and prevents injury."),
+  [("m", "Skipping mainly improves:", "coordination", ["colour", "plot", "pitch"]), ("m", "Push-ups build:", "strength", ["pitch", "setting", "balance only"]), ("t", "We should warm up before exercise.", True)]),
+ topic("Rhythm and Pitch in Music",
+  ("Rhythm is a pattern of long and short sounds. We write rhythm with note values: the semibreve (4 beats), the minim (2 beats), the crotchet (1 beat) and the quaver (half a beat). Each note has a matching rest, which is a silence of the same length. Pitch is how high or low a sound is.", "Rhythm and note values", ["semibreve 4, minim 2", "crotchet 1, quaver half", "each note has a matching rest", "pitch: high or low"]),
+  ("Pitch is written on a staff of five lines. On the treble staff, the notes A to G are placed on the lines and in the spaces, and a ledger line is a short extra line for middle C. The scale of C major runs C D E F G A B C. A step of two notes up is a major 2nd (C to D) and three notes is a major 3rd (C to E). Sing familiar tunes and clap their rhythms.", "Pitch on the staff", ["staff has five lines", "notes A to G; ledger line for C", "scale of C major", "major 2nd and major 3rd"]),
+  [("match", "Match the note to its beats", [("Semibreve", "4 beats"), ("Minim", "2 beats"), ("Crotchet", "1 beat"), ("Quaver", "half a beat")]), ("order", "Put the C major scale in order", ["C", "D", "E", "F", "G", "A", "B", "C"])],
+  ("ul", "What are rhythm and pitch?", ["<b>Rhythm</b>: long and short sounds written as note values.", "<b>Pitch</b>: how high or low a sound is.", "Scale of <b>C major</b>: C D E F G A B C."], False),
+  ("Give the number of beats in a minim, crotchet and quaver. (3 marks)", "Minim 2 beats, crotchet 1 beat, quaver half a beat."),
+  [("m", "A crotchet is worth:", "1 beat", ["4 beats", "2 beats", "3 beats"]), ("m", "How high or low a sound is, is its:", "pitch", ["rhythm", "plot", "tone"]), ("t", "A rest is a silence.", True)]),
+]
+GAME = [("How light or dark a colour is", "tone"), ("The order of events in a story", "plot"), ("Using body parts together smoothly", "coordination"), ("How high or low a sound is", "pitch")]
+
+def module():
+    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='baraka')

@@ -1,0 +1,45 @@
+"""Creative Arts and Sports Grade 7: 2.1 Composing Rhythm"""
+import sys, os
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from swmod import *
+from c7 import topic
+
+ID, TITLE = "2-1", "Composing Rhythm"
+KIQ = ["What constitutes rhythm in music?", "How are rhythmic patterns used in sports?"]
+OUT = [("a", "Outline factors to consider in creating a rhythmic pattern"), ("b", "Compose and write a four-bar rhythmic pattern in time"), ("c", "Sight read rhythmic patterns on a monotone"), ("d", "Perform a warm-up using body movements and French rhythm names, and appreciate rhythmic patterns")]
+GLOSS = [("Time signature", "Two numbers at the start of music that tell how many beats are in each bar and which note gets one beat."), ("Bar", "A group of beats between two bar lines."), ("Repetition", "Using the same note values or pattern again."), ("Variation", "Changing the note values or rests to make the pattern different."), ("Monotone", "Singing or saying a pattern on one pitch only."), ("French rhythm names", "Syllables such as Ta and Ta-te used to say rhythms aloud.")]
+T = [
+ topic("Factors in Creating a Rhythmic Pattern",
+  ("A rhythmic pattern is a set of long and short sounds that repeats. When we create one, we think about the time signature, which tells the number of beats in each bar. In 2/4 there are two crotchet beats in a bar, in 3/4 three, and in 4/4 four. The bar lines mark each bar, and a double bar line marks the end.", "Time signature and bars", ["time signature gives beats per bar", "2/4, 3/4 and 4/4", "bar lines mark each bar", "double bar line marks the end"]),
+  ("We also think about note values and rests, which we can repeat or vary. Repetition makes a pattern easy to remember, and variation keeps it interesting. A good pattern fits the time signature exactly. Listen to simple tunes, live or recorded, and clap the pattern. Tell which notes repeat and which change.", "Repetition and variation", ["use note values and rests", "repetition: same pattern again", "variation: change some values", "every bar must add up"]),
+  [("match", "Match the time signature to the beats in a bar", [("2/4", "2 crotchet beats"), ("3/4", "3 crotchet beats"), ("4/4", "4 crotchet beats")]), ("sort", "Repetition or variation?", [("r", "Repetition"), ("v", "Variation")], [("The same bar played twice", "r"), ("A bar with a rest added", "v"), ("A motif returning later", "r"), ("Quavers replace a crotchet", "v")])],
+  ("ul", "What do we think about when creating rhythm?", ["The <b>time signature</b> and bars.", "<b>Note values and rests</b>.", "<b>Repetition</b> and <b>variation</b>."], False),
+  ("State two factors to consider when creating a rhythmic pattern. (2 marks)", "The time signature, and repetition or variation of note values and rests."),
+  [("m", "A time signature of 3/4 has how many crotchet beats per bar?", "3", ["2", "4", "6"]), ("m", "Using the same pattern again is:", "repetition", ["variation", "silence", "pitch"]), ("t", "Every bar must add up to the time signature.", True)]),
+ topic("Composing a Four-Bar Pattern",
+  ("To compose a four-bar pattern in 4/4, fill each bar with four beats. Start with a simple first bar, for example crotchet, crotchet, minim (1 + 1 + 2 = 4). Use rests when you want silence, such as a crotchet rest for one beat. Count aloud to check: 1 2 3 4 in every bar.", "Building the bars", ["four bars, four beats in each", "example: crotchet crotchet minim", "use rests for silence", "count aloud to check"]),
+  ("Repeat the first bar in bar 3 for unity and change bar 2 and bar 4 for variety. End on a long note such as a minim or semibreve so the pattern feels finished. Write the pattern on paper, clap it and perform it. A learner can also write notes equal to two crotchet beats using different colours, one colour for each type of note, to see how bars add up.", "Shaping and writing it", ["repeat bar 1 in bar 3", "change bars 2 and 4", "end on a long note", "use colours to show matching beats"]),
+  [("order", "Order the steps of composing", ["Choose the time signature", "Fill the first bar", "Plan repetition and variation", "Check each bar by counting", "Clap and perform"]), ("act", "Compose", "Compose a four-bar pattern in 4/4, write it and clap it.", ["Choose notes.", "Check each bar.", "Write it.", "Clap it."])],
+  ("ol", "How do we compose a four-bar pattern?", ["Choose the <b>time signature</b>.", "Fill each bar with the <b>right number of beats</b>.", "Use <b>repetition and variation</b>.", "End on a <b>long note</b>.", "<b>Clap</b> and check."], False),
+  ("A bar of 4/4 has a crotchet, a crotchet and a minim. Show that it is complete. (2 marks)", "1 + 1 + 2 = 4 beats, so the bar is complete."),
+  [("m", "A bar of 4/4 can contain:", "a minim and two crotchets", ["three minims", "one quaver", "a semibreve and a crotchet"]), ("m", "A rest is:", "a silence", ["a loud note", "a bar line", "a colour"]), ("t", "A crotchet plus a minim equals 3 beats.", True)]),
+ topic("Writing and Sight Reading Patterns",
+  ("Sight reading means reading and performing a pattern you have not practised. First look at the time signature, then scan the note values and rests, then pick a steady speed. Say the pattern on a monotone, using one pitch only, and clap it. Keep a steady beat and do not stop for mistakes.", "Sight reading", ["read the time signature first", "scan notes and rests", "keep a steady beat", "use a monotone or clapping"]),
+  ("Writing from dictation is the opposite. You listen to a pattern played or clapped by the teacher and write it down. Listen first, then clap it back, then write the note values bar by bar. Check that each bar adds up and mark the end with a double bar line.", "Writing from dictation", ["listen, then clap it back", "write bar by bar", "check each bar adds up", "end with a double bar line"]),
+  [("order", "Order the sight-reading steps", ["Look at the time signature", "Scan the note values and rests", "Choose a steady speed", "Read on a monotone", "Keep going without stopping"]), ("sort", "Reading or dictation?", [("r", "Sight reading"), ("d", "Dictation")], [("Reading a new pattern aloud", "r"), ("Writing what the teacher claps", "d"), ("Looking at the time signature first", "r"), ("Listening, then clapping back", "d")])],
+  ("ul", "How do we read and write rhythm?", ["<b>Sight read</b>: time signature, notes, steady beat.", "<b>Dictation</b>: listen, clap, then write.", "Say patterns on a <b>monotone</b>."], False),
+  ("Explain what sight reading means. (2 marks)", "Reading and performing a pattern you have not practised."),
+  [("m", "A monotone uses:", "one pitch", ["many pitches", "no sound", "colour"]), ("m", "In dictation you:", "write what you hear", ["draw a picture", "run", "skip"]), ("t", "We should stop at every mistake when sight reading.", False)]),
+ topic("Rhythm in a Warm-Up",
+  ("French rhythm names let us say rhythms aloud. Ta is a crotchet, Ta-te is two quavers, Taa is a minim, Taa-aa is a dotted minim (3 beats) and Taa-aa-aa-aa is a semibreve (4 beats). Tafa-te and Ta-tefe are groups of shorter notes. Recite a four-bar pattern in French rhythm names while clapping the beat.", "French rhythm names", ["Ta = crotchet, Ta-te = 2 quavers", "Taa = minim", "Taa-aa-aa-aa = semibreve", "recite while clapping"]),
+  ("Use body movements to accompany the pattern in a warm-up: clapping, tapping, marching to the rhythm, swaying and swinging. Warm the arms, legs and back gently and keep with the beat. Perform in a group, and appreciate the patterns created by yourself and others by giving kind feedback. Regular movement helps to avoid lifestyle diseases.", "Moving to rhythm", ["clap, tap, march, sway, swing", "warm up arms, legs, back", "perform together on the beat", "give kind feedback"]),
+  [("match", "Match the French rhythm name to the note", [("Ta", "Crotchet"), ("Ta-te", "Two quavers"), ("Taa", "Minim"), ("Taa-aa-aa-aa", "Semibreve")]), ("act", "Warm-up", "Say a four-bar rhythm in French names while marching to the beat.", ["Clap the beat.", "Say the names.", "March in step.", "Give feedback."])],
+  ("ul", "How do we use rhythm in a warm-up?", ["Say patterns in <b>French rhythm names</b>.", "Add <b>body movements</b> in time.", "Give <b>kind feedback</b> to others."], False),
+  ("Give the French rhythm name for a minim and for two quavers. (2 marks)", "Minim: Taa. Two quavers: Ta-te."),
+  [("m", "Ta-te stands for:", "two quavers", ["a minim", "a semibreve", "a rest"]), ("m", "Which is a body movement for rhythm?", "marching", ["sleeping", "shouting", "sitting still"]), ("t", "Taa-aa-aa-aa is a semibreve.", True)]),
+]
+GAME = [("The number of beats in a bar is shown by it", "time signature"), ("Using the same pattern again", "repetition"), ("Syllables such as Ta and Ta-te", "french rhythm names"), ("Singing on one pitch", "monotone")]
+
+def module():
+    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='baraka')

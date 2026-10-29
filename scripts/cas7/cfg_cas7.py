@@ -1,0 +1,4 @@
+DIR = 'creative-arts-sports'; AREA = 'Creative Arts and Sports'; GRADE = 7; SOURCE = 'KICD Creative Arts and Sports Grade 7 curriculum design (2024). Outcomes are paraphrased.'
+MAP = [('1', 'Foundations of Creative Arts and Sports', [('1.1', 'Introduction to Creative Arts and Sports', 8), ('1.2', 'Components of Creative Arts and Sports', 10)]),
+       ('2', 'Creating and Performing in Creative Arts and Sports', [('2.1', 'Composing Rhythm', 10), ('2.2', 'Athletics', 14), ('2.3', 'Composing Melody', 10), ('2.4', 'Handball', 10), ('2.5', 'Western Solo Instruments', 10), ('2.6', 'Football', 12), ('2.7', 'Storytelling', 18), ('2.8', 'Swimming', 15), ('2.9', 'Kenyan Folk Songs', 15)]),
+       ('3', 'Appreciation in Creative Arts and Sports', [('3.1', 'Analysis of Creative Arts and Sports', 18)])]

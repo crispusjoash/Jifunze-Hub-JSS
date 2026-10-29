@@ -1,0 +1,45 @@
+"""Creative Arts and Sports Grade 7: 2.8 Swimming"""
+import sys, os
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from swmod import *
+from c7 import topic
+
+ID, TITLE = "2-8", "Swimming"
+KIQ = ["How can drawing be used to enhance water safety awareness?", "Why are water safety skills important?"]
+OUT = [("a", "Paint a human form in the backstroke position"), ("b", "Execute a safe water entry using a pencil dive"), ("c", "Perform the backstroke for skill development"), ("d", "Appreciate your own and others' effort in the backstroke")]
+GLOSS = [("Human form", "The shape of the human body drawn or painted."), ("Wash", "A thin, watery layer of paint spread over the paper."), ("Pencil dive", "A feet-first entry into the water with the body straight and tall like a pencil."), ("Backstroke", "A swimming stroke done on the back."), ("Supine", "Lying face upwards."), ("Flutter kick", "A quick up-and-down kick of straight legs."), ("Buoyancy", "The upward push of water that helps us float.")]
+T = [
+ topic("Painting a Swimmer in Backstroke",
+  ("The human form can be painted by observing the body position of a swimmer. In backstroke the swimmer lies on the back, the body is straight, the head is still with the face upwards and the hips are near the surface. This gives balance. One arm reaches back over the head while the other pulls through the water. Sketch these positions lightly in pencil first.", "Body position and balance", ["swimmer lies on the back", "body straight, hips high", "arms: one reaching, one pulling", "sketch lightly first"]),
+  ("Paint the swimmer in water using a wash and brush strokes. Wet the paper, spread thin blue and green paint for the water and let the colours blend. Use flowing strokes to show water movement. Then paint the body, showing the straight position. Display your painting and give kind feedback on the body position and balance. Clean the brushes and keep the table tidy.", "Painting the water", ["wet the paper, spread a wash", "flowing brush strokes", "paint the body after", "display and give feedback"]),
+  [("order", "Order the painting steps", ["Sketch the swimmer", "Wet the paper", "Paint the water wash", "Paint the swimmer", "Display and give feedback"]), ("sort", "Backstroke body position?", [("c", "Correct"), ("w", "Not correct")], [("Lying on the back", "c"), ("Body straight", "c"), ("Face pointing down", "w"), ("Hips sinking low", "w")])],
+  ("ul", "How do we paint a swimmer?", ["Sketch the <b>backstroke position</b>.", "Paint the water with a <b>wash</b>.", "Show <b>balance</b> and <b>movement</b>."], False),
+  ("Describe the body position in backstroke. (2 marks)", "The swimmer lies on the back with the body straight and the hips near the surface."),
+  [("m", "In backstroke the swimmer lies:", "on the back", ["on the stomach", "standing", "on the side"]), ("m", "A wash is:", "thin watery paint", ["thick paste", "a pencil", "a brush"]), ("t", "A painting can help to teach water safety.", True)]),
+ topic("The Pencil Dive and Water Safety",
+  ("The pencil dive is a safe feet-first way of entering the water. Stand at the edge of the pool, with toes over the edge, standing tall and looking forward. Jump out and keep the body straight like a pencil, with the arms by the side or crossed on the chest, and the feet together. Go in feet first, and then come up and swim to the side. Do it only in water that is deep enough and with a qualified instructor present.", "Doing the pencil dive", ["stand tall at the edge", "jump out; body straight", "arms by side; feet together", "enter feet first"]),
+  ("Water safety rules: never swim alone; swim only where an adult or lifeguard is watching; check the water depth before entering; do not run on the pool side; never push others into the water; and learn to float. Know where the rescue equipment is. Do not enter rivers, dams or lakes without an adult. Listening to the instructor keeps everyone safe.", "Water safety rules", ["never swim alone", "check depth; adult present", "no running or pushing", "learn to float; know rescue gear"]),
+  [("sort", "Safe or unsafe?", [("s", "Safe"), ("u", "Unsafe")], [("Swimming with a lifeguard watching", "s"), ("Running on the pool side", "u"), ("Checking the depth first", "s"), ("Pushing a friend into the water", "u"), ("Swimming alone", "u")]), ("order", "Order the pencil dive", ["Stand tall at the edge", "Look forward", "Jump out", "Keep the body straight", "Enter feet first"])],
+  ("ul", "What are the safety rules for swimming?", ["Swim only with an <b>adult</b> present.", "Check the <b>depth</b>.", "<b>No running</b> or pushing."], False),
+  ("State three water safety rules. (3 marks)", "Never swim alone; check the depth; do not run or push near the water."),
+  [("m", "A pencil dive enters the water:", "feet first", ["head first", "on the back", "sideways"]), ("m", "Before entering water we:", "check the depth and have an adult present", ["run and jump", "dive blindly", "swim alone"]), ("t", "It is safe to swim alone in a river.", False)]),
+ topic("Performing the Backstroke",
+  ("In backstroke you lie face up. First practise floating on the back with ears in the water and the chin slightly up. Do the flutter kick: short, quick kicks from the hips with straight but relaxed legs, the toes pointed, making small splashes at the surface. Breathe normally because your face is out of the water.", "Floating and kicking", ["lie face up, ears in the water", "flutter kick from the hips", "toes pointed", "breathe normally"]),
+  ("Add the arm action: one arm at a time reaches back over the head, enters the water little finger first, and pulls down the side to the thigh while the other arm recovers. Coordinate arms and legs in a steady rhythm. Practise drills like kicking with a float, one-arm backstroke and full stroke. Join water games for fun. Give feedback to each other on coordination.", "Arm action and drills", ["alternate arms over the head", "little finger enters first", "pull down to the thigh", "drills with a float; water games"]),
+  [("order", "Order the backstroke learning", ["Float on the back", "Practise flutter kick", "Add arm action", "Join arms and legs", "Swim a length with feedback"]), ("match", "Match the part to its action", [("Legs", "Quick flutter kicks"), ("Arms", "Alternate reach and pull"), ("Head", "Still, face upwards"), ("Hips", "Near the surface")])],
+  ("ul", "How do we perform backstroke?", ["Lie <b>face up</b> with a straight body.", "<b>Flutter kick</b> from the hips.", "<b>Alternate arms</b> over the head."], False),
+  ("Describe the leg action in backstroke. (2 marks)", "A flutter kick: quick up-and-down kicks from the hips with the toes pointed."),
+  [("m", "In backstroke the swimmer faces:", "upwards", ["downwards", "sideways only", "backwards underwater"]), ("m", "Kicks come from the:", "hips", ["knees only", "toes only", "neck"]), ("t", "In backstroke the arms move alternately.", True)]),
+ topic("Appreciating Effort in Swimming",
+  ("Swimming keeps the body fit and healthy and helps to prevent lifestyle diseases. It can also save lives. Everyone starts as a beginner, so we encourage each other. Cheer a friend who is trying, share what you have learned and never laugh at someone who is nervous. Work together and look after one another's safety.", "Why we encourage each other", ["swimming gives fitness", "it can save lives", "encourage beginners", "look after each other's safety"]),
+  ("Give feedback that is kind and helpful: say what the swimmer did well, such as a straight body, and one thing to improve, such as pointing the toes. Take responsibility for safety and for keeping the changing area clean. Show unity by following the rules together.", "Giving feedback", ["say what was done well", "say one thing to improve", "be responsible for safety", "keep the area clean"]),
+  [("sort", "Helpful or unhelpful?", [("h", "Helpful"), ("u", "Unhelpful")], [("Telling a friend her kicks were strong", "h"), ("Laughing at a nervous swimmer", "u"), ("Suggesting pointed toes", "h"), ("Splashing someone who is scared", "u")])],
+  ("ul", "How do we appreciate each other in swimming?", ["<b>Encourage</b> beginners.", "Give <b>kind, helpful feedback</b>.", "Look after <b>safety</b> together."], False),
+  ("Write one kind feedback sentence for a backstroke swimmer. (1 mark)", "Your body was straight and your kicks were strong; try pointing your toes."),
+  [("m", "Good feedback is:", "kind and helpful", ["rude", "silent", "careless"]), ("m", "Swimming helps to:", "keep us fit", ["cause diseases", "reduce safety", "spoil friendships"]), ("t", "We should laugh at nervous swimmers.", False)]),
+]
+GAME = [("A feet-first entry into water", "pencil dive"), ("A swimming stroke done on the back", "backstroke"), ("Lying face upwards", "supine"), ("A quick up-and-down kick", "flutter kick")]
+
+def module():
+    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='baraka')

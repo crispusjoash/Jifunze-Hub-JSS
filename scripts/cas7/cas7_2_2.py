@@ -1,0 +1,38 @@
+"""Creative Arts and Sports Grade 7: 2.2 Athletics"""
+import sys, os
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from swmod import *
+from c7 import topic
+
+ID, TITLE = "2-2", "Athletics"
+KIQ = ["Which safety considerations are important in carving and throwing a javelin?", "What found materials can be used to make a javelin while conserving the environment?"]
+OUT = [("a", "Describe the right specifications of a javelin"), ("b", "Carve a javelin safely from suitable found materials"), ("c", "Execute a javelin throw following the throwing phases"), ]
+GLOSS = [("Javelin", "A long, pointed throwing implement used in athletics."), ("Specification", "The size, shape and weight a thing must have."), ("Carving", "Shaping a material by cutting parts away."), ("Approach run", "The run-up before a throw."), ("Cross-over steps", "Side-on steps before the release that build speed."), ("Release", "The moment the javelin leaves the hand."), ("Follow-through", "Continuing the movement after the release so you do not fall over the line.")]
+T = [
+ topic("What a Javelin Looks Like",
+  ("A javelin is a long throwing implement with a pointed tip. It has a pointed head, a body and a grip, the part held by the hand. Its general shape is long and slim, tapering at the ends. Observe real or virtual pictures of javelins and note the shape, the length, the thickness and the weight. A practice javelin for learners is lighter and shorter than a competition javelin.", "Parts and shape", ["pointed head, body and grip", "long, slim and tapered", "check length, thickness, weight", "learner javelin is lighter"]),
+  ("Before carving we must choose the specifications. A school javelin should be straight, smooth and balanced, with a safe rounded or blunt tip made from soft material for practice. Choose found materials such as a straight bamboo, a dry reed or a light straight stick, and avoid cutting living trees. Using found materials conserves the environment.", "Choosing size and materials", ["straight, smooth and balanced", "safe blunt tip for practice", "bamboo, reed, light stick", "do not cut living trees"]),
+  [("match", "Match the part to its job", [("Head", "The pointed front end"), ("Body", "The long middle part"), ("Grip", "Where the hand holds"), ("Tail", "The back end")]), ("sort", "Good or poor choice of material for a school javelin?", [("g", "Good"), ("p", "Poor")], [("A straight dry reed", "g"), ("A bent heavy log", "p"), ("A light straight bamboo", "g"), ("A sharp metal rod", "p")])],
+  ("ul", "What should a school javelin be like?", ["Long, slim, <b>straight</b> and balanced.", "<b>Light</b> with a safe, blunt tip.", "Made from <b>found materials</b>, conserving the environment."], False),
+  ("State two specifications of a school practice javelin. (2 marks)", "It should be straight and light; the tip should be safe and blunt."),
+  [("m", "A javelin for practice should be:", "straight and light", ["bent and heavy", "very sharp", "very short"]), ("m", "A good found material is:", "dry reed", ["a living tree", "broken glass", "wire"]), ("t", "We should cut living trees to make javelins.", False)]),
+ topic("Carving a Javelin Safely",
+  ("Start by sketching the javelin on paper with the shape and length marked. Choose your material and tools, such as a small knife or blade, sandpaper and varnish. Mark the outline on the material. Carve away the negative parts, the parts you do not want, working away from your body, and shape the body and tip slowly and neatly.", "Sketch and carve", ["sketch the javelin first", "choose material and tools", "carve away the negative parts", "cut away from your body"]),
+  ("Finish the javelin by sanding it smooth, then texture the grip so it is not slippery, and apply varnish if available. Safety while handling tools: use a sharp tool correctly, keep your hands behind the blade, work on a firm surface and keep tools away from others. Put tools away after the task. Display your javelin and give and receive kind comments on craftsmanship.", "Finishing and safety", ["sand smooth", "texture the grip; varnish", "hands behind the blade", "display and critique kindly"]),
+  [("order", "Order the carving steps", ["Sketch the javelin", "Choose materials and tools", "Carve the negative parts", "Sand, texture and varnish", "Display and critique"]), ("sort", "Safe or unsafe?", [("s", "Safe"), ("u", "Unsafe")], [("Cutting away from the body", "s"), ("Waving a knife around", "u"), ("Working on a firm surface", "s"), ("Leaving tools on the floor", "u")])],
+  ("ol", "How do we carve a javelin?", ["<b>Sketch</b> the javelin.", "Choose <b>materials</b> and tools.", "<b>Carve</b> away the negative parts safely.", "<b>Sand</b>, texture and varnish.", "<b>Display</b> and critique."], False),
+  ("State two safety rules when carving. (2 marks)", "Cut away from the body; keep tools away from others and put them away after use."),
+  [("m", "Negative parts are the parts you:", "carve away", ["keep", "paint", "sing"]), ("m", "Sandpaper is used to:", "smooth the surface", ["cut a tree", "make it heavier", "colour it"]), ("t", "We should cut towards our own body.", False)]),
+ topic("The Javelin Throw",
+  ("The javelin throw has five phases: carry, approach run, cross-over, release and follow-through. In the carry, hold the javelin by the grip above the shoulder with the point slightly down, and walk or jog lightly. In the approach run, gain speed in a straight line. In the cross-over, turn the shoulders side-on, pull the throwing arm back and take crossing steps.", "Carry, run and cross-over", ["carry: grip above the shoulder", "approach run: build speed", "cross-over: side-on steps", "throwing arm back"]),
+  ("At the release, plant the front foot, bring the hip and shoulder through and throw the javelin up at about 35 degrees, with the arm extended. In the follow-through, let the arm swing forward and take a step or two to stop, without crossing the foul line. Safety: throw only on the signal, only in the throwing direction, nobody walks in front of the thrower and javelins are carried point down. Follow the basic rules and cheer each other's efforts.", "Release and safety", ["plant the front foot; release high", "follow-through, stop before the line", "throw on signal, in one direction", "carry point down; nobody ahead"]),
+  [("order", "Put the throwing phases in order", ["Carry", "Approach run", "Cross-over", "Release", "Follow-through"]), ("sort", "Safe or unsafe?", [("s", "Safe"), ("u", "Unsafe")], [("Carrying a javelin point down", "s"), ("Walking in front of a thrower", "u"), ("Throwing only on the signal", "s"), ("Throwing towards friends", "u")])],
+  ("ol", "What are the five phases of the throw?", ["<b>Carry</b>", "<b>Approach run</b>", "<b>Cross-over</b>", "<b>Release</b>", "<b>Follow-through</b>"], False),
+  ("List the five phases of a javelin throw in order. (5 marks)", "Carry, approach run, cross-over, release, follow-through."),
+  [("m", "The phase after the cross-over is the:", "release", ["carry", "approach run", "sanding"]), ("m", "A javelin is carried:", "with the point down", ["with the point at others", "over the shoulder of a friend", "by its tip"]), ("t", "A thrower must stop before crossing the foul line.", True)]),
+]
+GAME = [("A long pointed throwing implement", "javelin"), ("Shaping a material by cutting parts away", "carving"), ("The run-up before the throw", "approach run"), ("The moment the javelin leaves the hand", "release")]
+
+def module():
+    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='baraka')

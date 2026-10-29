@@ -1902,6 +1902,70 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Volume is the amount of space a solid takes up. We count cubes: a cuboid 4 cm long, 3 cm wide and 2 cm high holds 4 × 3 × 2 = 24 cubes of 1 cm³. Volume of a solid with a constant cross-section = area of the end × length.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Counting cubes",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            394,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "4 × 3 × 2 = 24 cubes",
+           "x": 640,
+           "y": 180,
+           "s": 46,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "V = l × w × h",
+           "x": 640,
+           "y": 239,
+           "s": 46,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "V = area of end × length",
+           "x": 640,
+           "y": 298,
+           "s": 46,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "cylinder: V = πr^2h",
+           "x": 640,
+           "y": 357,
+           "s": 46,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "full": "Volume is the amount of space a solid takes up. We count cubes: a cuboid 4 cm long, 3 cm wide and 2 cm high holds 4 × 3 × 2 = 24 cubes of 1 cm³. Volume of a solid with a constant cross-section = area of the end × length. For a cylinder the end is a circle, so V = πr²h. Volume is in cubic units."
         }
        ]
       },
@@ -4044,6 +4108,12 @@
         },
         {
          "t": "<h4>Cylinder</h4><ul class=\"pt\"><li>A <b>cylinder</b> has a circular base</li><li><b>Volume</b> = area of base × height = πr²h</li><li>For r = 7 cm and h = 10 cm with π = 22/7: V = 22/7 × 7 × 7 × 10 = 1 540 cm³</li><li>For a tin of radius 3 cm and height 10 cm with π = 3.14: V = 3.14 × 9 × 10 = 282.6 cm³</li></ul>"
+        },
+        {
+         "t": "<h4>Counting cubes</h4><ul class=\"pt\"><li><b>Volume</b> is the amount of space a solid takes up</li><li>We count cubes: a <b>cuboid</b> 4 cm long, 3 cm wide and 2 cm high holds 4 × 3 × 2 = 24 cubes of 1 cm³</li><li>Volume of a solid with a constant cross-section = area of the end × length</li><li>For a <b>cylinder</b> the end is a circle, so V = πr²h</li></ul>"
+        },
+        {
+         "t": "<h4>Counting cubes</h4><ul class=\"pt\"><li><b>Volume</b> is in cubic units</li></ul>"
         }
        ]
       },
@@ -4395,6 +4465,16 @@
          "work": [
           "5"
          ]
+        },
+        {
+         "q": "Find the volume of a cuboid 4 cm by 3 cm by 2 cm. Type the number.",
+         "a": [
+          "24"
+         ],
+         "hint": "4 × 3 × 2.",
+         "work": [
+          "24"
+         ]
         }
        ]
       }
@@ -4440,6 +4520,21 @@
              "Any prism",
              "area of base × height"
             ]
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How do we find volume?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "Cuboid: <b>V = l × w × h</b>; cube: <b>V = s³</b>.",
+            "Cylinder: <b>V = πr²h</b>.",
+            "The unit is <b>cubic</b>, for example cm³ or m³."
            ]
           }
          ]
@@ -4694,7 +4789,7 @@
      "id": "t2q",
      "type": "quiz",
      "title": "Quick questions",
-     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
      "questions": [
       {
        "topic": "Volume of Solids",
@@ -4744,6 +4839,34 @@
        "topic": "Volume of Solids",
        "type": "tf",
        "q": "Volume of a cuboid is length × width × height.",
+       "answer": true
+      },
+      {
+       "topic": "Volume of Solids",
+       "q": "The volume of a cube of side 3 cm is:",
+       "options": [
+        {
+         "text": "27 cm³",
+         "correct": true
+        },
+        {
+         "text": "9 cm³",
+         "correct": false
+        },
+        {
+         "text": "18 cm³",
+         "correct": false
+        },
+        {
+         "text": "27 cm²",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Volume of Solids",
+       "type": "tf",
+       "q": "Volume is measured in cubic units.",
        "answer": true
       }
      ]
@@ -4889,6 +5012,70 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Capacity is how much a container can hold, measured in litres (l) and millilitres (ml). 1 litre = 1 000 ml and 1 litre = 1 000 cm³, so 1 ml = 1 cm³. A small bottle of 500 ml holds 500 cm³ and a water tank of 1 m³ holds 1 000 litres.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Litres and millilitres",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "1 l = 1 000 ml",
+           "x": 640,
+           "y": 180,
+           "s": 52,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "1 ml = 1 cm^3",
+           "x": 640,
+           "y": 247,
+           "s": 52,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "1 m^3 = 1 000 l",
+           "x": 640,
+           "y": 314,
+           "s": 52,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "500 ml = 0.5 l",
+           "x": 640,
+           "y": 381,
+           "s": 52,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "full": "Capacity is how much a container can hold, measured in litres (l) and millilitres (ml). 1 litre = 1 000 ml and 1 litre = 1 000 cm³, so 1 ml = 1 cm³. A small bottle of 500 ml holds 500 cm³ and a water tank of 1 m³ holds 1 000 litres. We use litres for liquids and cubic units for the space a solid takes up."
         }
        ]
       },
@@ -5540,6 +5727,12 @@
         },
         {
          "t": "<h4>Converting</h4><ul class=\"pt\"><li>To change cm³ to litres, divide by 1 000</li><li>A box of <b>volume</b> 12 500 cm³ holds 12.5 litres</li><li>To change litres to cm³, multiply by 1 000: 3.5 litres = 3 500 cm³</li><li>A cube-shaped jerrycan of side 20 cm has volume 8 000 cm³ = 8 litres</li></ul>"
+        },
+        {
+         "t": "<h4>Litres and millilitres</h4><ul class=\"pt\"><li><b>Capacity</b> is how much a container can hold, measured in litres (l) and millilitres (ml)</li><li>1 <b>litre</b> = 1 000 ml and 1 litre = 1 000 cm³, so 1 ml = 1 cm³</li><li>A small bottle of 500 ml holds 500 cm³ and a water tank of 1 m³ holds 1 000 litres</li></ul>"
+        },
+        {
+         "t": "<h4>Litres and millilitres</h4><ul class=\"pt\"><li>We use litres for liquids and cubic units for the space a solid takes up</li></ul>"
         }
        ]
       },
@@ -5710,6 +5903,16 @@
          "work": [
           "5"
          ]
+        },
+        {
+         "q": "How many ml are in 2.5 litres? Type the number.",
+         "a": [
+          "2500"
+         ],
+         "hint": "× 1 000.",
+         "work": [
+          "2500"
+         ]
         }
        ]
       }
@@ -5751,6 +5954,21 @@
              "1 m³",
              "1 000 litres"
             ]
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How are volume and capacity related?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "<b>1 litre = 1 000 cm³</b>.",
+            "<b>1 m³ = 1 000 litres</b>.",
+            "Divide by 1 000 to change cm³ to <b>litres</b>."
            ]
           }
          ]
@@ -5840,7 +6058,7 @@
      "id": "t3q",
      "type": "quiz",
      "title": "Quick questions",
-     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
      "questions": [
       {
        "topic": "Volume and Capacity",
@@ -5890,6 +6108,34 @@
        "topic": "Volume and Capacity",
        "type": "tf",
        "q": "1 millilitre equals 1 cm³.",
+       "answer": true
+      },
+      {
+       "topic": "Volume and Capacity",
+       "q": "1 000 cm³ equals:",
+       "options": [
+        {
+         "text": "1 litre",
+         "correct": true
+        },
+        {
+         "text": "1 ml",
+         "correct": false
+        },
+        {
+         "text": "10 litres",
+         "correct": false
+        },
+        {
+         "text": "100 ml",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Volume and Capacity",
+       "type": "tf",
+       "q": "1 ml = 1 cm³.",
        "answer": true
       }
      ]
@@ -6044,7 +6290,7 @@
        "title": "Capacity of Containers: worked examples",
        "beats": [
         {
-         "say": "Now let us solve problems. Here are 4 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
+         "say": "Now let us solve problems. Here are 6 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
          "ops": [
           {
            "o": "w",
@@ -6069,7 +6315,7 @@
           },
           {
            "o": "w",
-           "t": "4 worked problems",
+           "t": "6 worked problems",
            "x": 640,
            "y": 230,
            "s": 48,
@@ -6102,7 +6348,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 1 of 4",
+           "t": "Worked example 1 of 6",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -6221,7 +6467,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 2 of 4",
+           "t": "Worked example 2 of 6",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -6340,7 +6586,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 3 of 4",
+           "t": "Worked example 3 of 6",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -6451,7 +6697,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 4 of 4",
+           "t": "Worked example 4 of 6",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -6558,6 +6804,244 @@
           {
            "o": "w",
            "t": "Answer: 2 hours 30 minutes",
+           "x": 90,
+           "y": 453,
+           "s": 30,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Worked example 5. A fish pond is 6 m long, 4 m wide and 1.5 m deep. How many litres of water does it hold when full?",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 5 of 6",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "A fish pond is 6 m long, 4 m wide and 1.5 m",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "deep. How many litres of water does it hold",
+           "x": 60,
+           "y": 169,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "when full?",
+           "x": 60,
+           "y": 203,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "im",
+           "src": "g7c_cylinder_85053ec0",
+           "x": 850,
+           "y": 150,
+           "w": 380,
+           "h": 290
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. V = 6 × 4 × 1.5 = 36 m³. Volume of a cuboid.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "V = 6 × 4 × 1.5 = 36 m^3",
+           "x": 90,
+           "y": 297,
+           "s": 30,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. 1 m³ = 1 000 litres. Conversion.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "1 m^3 = 1 000 litres",
+           "x": 90,
+           "y": 347,
+           "s": 30,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. 36 × 1 000 = 36 000. Multiply.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "36 × 1 000 = 36 000",
+           "x": 90,
+           "y": 397,
+           "s": 30,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 36 000 litres",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 413,
+           "w": 740,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: 36 000 litres",
+           "x": 90,
+           "y": 453,
+           "s": 30,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Worked example 6. A cylindrical water tank has a radius of 1 m and a height of 2 m. Find its capacity in litres. Use π = 3.14.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 6 of 6",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "A cylindrical water tank has a radius of 1 m",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "and a height of 2 m. Find its capacity in",
+           "x": 60,
+           "y": 169,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "litres. Use π = 3.14.",
+           "x": 60,
+           "y": 203,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "im",
+           "src": "g7c_cylinder_4d84f363",
+           "x": 850,
+           "y": 150,
+           "w": 380,
+           "h": 290
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. V = πr²h = 3.14 × 1 × 1 × 2. Volume of a cylinder.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "V = πr^2h = 3.14 × 1 × 1 × 2",
+           "x": 90,
+           "y": 297,
+           "s": 30,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. = 6.28 m³. Work out.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "= 6.28 m^3",
+           "x": 90,
+           "y": 347,
+           "s": 30,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. 6.28 × 1 000 = 6 280. 1 m³ = 1 000 litres.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "6.28 × 1 000 = 6 280",
+           "x": 90,
+           "y": 397,
+           "s": 30,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 6 280 litres",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 413,
+           "w": 740,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: 6 280 litres",
            "x": 90,
            "y": 453,
            "s": 30,
@@ -6808,11 +7292,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 1 of 4",
+       "title": "Worked example 1 of 6",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 1 of 4",
+        "title": "Worked example 1 of 6",
         "diagram": "g7c_cylinder_d22b40cb",
         "alabel": "Answer",
         "steps": [
@@ -6839,11 +7323,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 2 of 4",
+       "title": "Worked example 2 of 6",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 2 of 4",
+        "title": "Worked example 2 of 6",
         "diagram": "g7c_cylinder_1b7cfe44",
         "alabel": "Answer",
         "steps": [
@@ -6870,11 +7354,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 3 of 4",
+       "title": "Worked example 3 of 6",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 3 of 4",
+        "title": "Worked example 3 of 6",
         "diagram": "g7c_cylinder_61db0cce",
         "alabel": "Answer",
         "steps": [
@@ -6901,11 +7385,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 4 of 4",
+       "title": "Worked example 4 of 6",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 4 of 4",
+        "title": "Worked example 4 of 6",
         "diagram": "g7c_cylinder_61db0cce",
         "alabel": "Answer",
         "steps": [
@@ -6927,6 +7411,68 @@
        "steps": [
         {
          "t": "<div class=\"wk-q\"><i>Question</i><span>A water tank holds 4 500 litres.</span><span>A tap fills it at 30 litres per minute.</span><span>How long does it take to fill an empty tank?</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 5 of 6",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 5 of 6",
+        "diagram": "g7c_cylinder_85053ec0",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "V = 6 × 4 × 1.5 = 36 m³",
+          "why": "Volume of a cuboid."
+         },
+         {
+          "line": "1 m³ = 1 000 litres",
+          "why": "Conversion."
+         },
+         {
+          "line": "36 × 1 000 = 36 000",
+          "why": "Multiply."
+         }
+        ],
+        "answer": "36 000 litres"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A fish pond is 6 m long, 4 m wide and 1.5 m deep.</span><span>How many litres of water does it hold when full?</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 6 of 6",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 6 of 6",
+        "diagram": "g7c_cylinder_4d84f363",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "V = πr²h = 3.14 × 1 × 1 × 2",
+          "why": "Volume of a cylinder."
+         },
+         {
+          "line": "= 6.28 m³",
+          "why": "Work out."
+         },
+         {
+          "line": "6.28 × 1 000 = 6 280",
+          "why": "1 m³ = 1 000 litres."
+         }
+        ],
+        "answer": "6 280 litres"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A cylindrical water tank has a radius of 1 m and a height of 2 m.</span><span>Find its capacity in litres.</span><span>Use π = 3.14.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
         }
        ]
       },
@@ -7151,6 +7697,53 @@
             ]
            ],
            "a": "2 hours 30 minutes"
+          },
+          {
+           "k": "wk",
+           "n": 5,
+           "q": [
+            "A fish pond is 6 m long, 4 m wide and 1.5 m deep.",
+            "How many litres of water does it hold when full?"
+           ],
+           "steps": [
+            [
+             "V = 6 × 4 × 1.5 = 36 m³",
+             "Volume of a cuboid."
+            ],
+            [
+             "1 m³ = 1 000 litres",
+             "Conversion."
+            ],
+            [
+             "36 × 1 000 = 36 000",
+             "Multiply."
+            ]
+           ],
+           "a": "36 000 litres"
+          },
+          {
+           "k": "wk",
+           "n": 6,
+           "q": [
+            "A cylindrical water tank has a radius of 1 m and a height of 2 m.",
+            "Find its capacity in litres.",
+            "Use π = 3.14."
+           ],
+           "steps": [
+            [
+             "V = πr²h = 3.14 × 1 × 1 × 2",
+             "Volume of a cylinder."
+            ],
+            [
+             "= 6.28 m³",
+             "Work out."
+            ],
+            [
+             "6.28 × 1 000 = 6 280",
+             "1 m³ = 1 000 litres."
+            ]
+           ],
+           "a": "6 280 litres"
           }
          ]
         },
@@ -7390,6 +7983,28 @@
     ]
    },
    {
+    "topic": "Volume of Solids",
+    "q": "The volume of a cube of side 3 cm is:",
+    "options": [
+     {
+      "text": "27 cm³",
+      "correct": true
+     },
+     {
+      "text": "9 cm³",
+      "correct": false
+     },
+     {
+      "text": "18 cm³",
+      "correct": false
+     },
+     {
+      "text": "27 cm²",
+      "correct": false
+     }
+    ]
+   },
+   {
     "topic": "Volume and Capacity",
     "q": "1 litre =",
     "options": [
@@ -7429,6 +8044,28 @@
      },
      {
       "text": "0.2 m³",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Volume and Capacity",
+    "q": "1 000 cm³ equals:",
+    "options": [
+     {
+      "text": "1 litre",
+      "correct": true
+     },
+     {
+      "text": "1 ml",
+      "correct": false
+     },
+     {
+      "text": "10 litres",
+      "correct": false
+     },
+     {
+      "text": "100 ml",
       "correct": false
      }
     ]

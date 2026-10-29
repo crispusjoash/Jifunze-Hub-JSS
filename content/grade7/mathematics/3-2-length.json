@@ -53,6 +53,10 @@
   {
    "term": "Hectometre",
    "def": "A unit of length equal to 100 metres."
+  },
+  {
+   "term": "Pi (π)",
+   "def": "The number circumference ÷ diameter, about 3.14 or 22/7."
   }
  ],
  "topics": [
@@ -195,6 +199,70 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "We measure length with a ruler, a tape measure, a trundle wheel or a measuring chain. Use a ruler for small lengths in mm and cm, a tape for rooms and a trundle wheel for roads and fields.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Measuring and estimating",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            634,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "ruler: mm and cm",
+           "x": 640,
+           "y": 180,
+           "s": 52,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "tape measure: rooms",
+           "x": 640,
+           "y": 247,
+           "s": 52,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "trundle wheel: roads",
+           "x": 640,
+           "y": 314,
+           "s": 52,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "estimate first",
+           "x": 640,
+           "y": 381,
+           "s": 52,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "full": "We measure length with a ruler, a tape measure, a trundle wheel or a measuring chain. Use a ruler for small lengths in mm and cm, a tape for rooms and a trundle wheel for roads and fields. Before measuring, estimate: a door is about 2 m high and a pace is about 1 m. An estimate helps you notice if a measurement is wrong."
         }
        ]
       },
@@ -848,6 +916,12 @@
         },
         {
          "t": "<h4>Converting</h4><ul class=\"pt\"><li>To change to a smaller unit we multiply; to a larger unit we divide</li><li>3.5 m = 3.5 × 100 = 350 cm</li><li>4 200 m = 4 200 ÷ 1 000 = 4.2 km</li><li>5 hm = 5 × 100 = 500 m</li><li>250 cm = 2.5 m</li></ul>"
+        },
+        {
+         "t": "<h4>Measuring and estimating</h4><ul class=\"pt\"><li>We measure length with a ruler, a tape measure, a trundle wheel or a measuring chain</li><li>Use a ruler for small lengths in mm and cm, a tape for rooms and a trundle wheel for roads and fields</li><li>Before measuring, estimate: a door is about 2 m high and a pace is about 1 m</li></ul>"
+        },
+        {
+         "t": "<h4>Measuring and estimating</h4><ul class=\"pt\"><li>An estimate helps you notice if a measurement is wrong</li></ul>"
         }
        ]
       },
@@ -1036,6 +1110,16 @@
          "work": [
           "8.5"
          ]
+        },
+        {
+         "q": "Change 4.2 km to metres. Type the number (no spaces).",
+         "a": [
+          "4200"
+         ],
+         "hint": "× 1 000.",
+         "work": [
+          "4200"
+         ]
         }
        ]
       }
@@ -1091,6 +1175,21 @@
              "× 100",
              "5 hm = 500 m"
             ]
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How do we measure and convert length?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "Units: <b>km, m, cm, mm</b>.",
+            "Smaller unit: <b>multiply</b>; larger unit: <b>divide</b>.",
+            "Choose the <b>right instrument</b> and estimate first."
            ]
           }
          ]
@@ -1227,7 +1326,7 @@
      "id": "t1q",
      "type": "quiz",
      "title": "Quick questions",
-     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
      "questions": [
       {
        "topic": "Converting Units of Length",
@@ -1277,6 +1376,34 @@
        "topic": "Converting Units of Length",
        "type": "tf",
        "q": "To change metres to centimetres we multiply by 100.",
+       "answer": true
+      },
+      {
+       "topic": "Converting Units of Length",
+       "q": "Which instrument measures the length of a football pitch best?",
+       "options": [
+        {
+         "text": "trundle wheel",
+         "correct": true
+        },
+        {
+         "text": "30 cm ruler",
+         "correct": false
+        },
+        {
+         "text": "protractor",
+         "correct": false
+        },
+        {
+         "text": "thermometer",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Converting Units of Length",
+       "type": "tf",
+       "q": "1 km = 1 000 m.",
        "answer": true
       }
      ]
@@ -2451,6 +2578,70 @@
          ],
          "clear": true,
          "full": "For a triangle or any polygon, add all the sides. A triangle with sides 7, 9 and 11 cm has perimeter 27 cm. For a combined shape, add only the outside edges. An L-shape with sides 8, 3, 4, 5, 4, 8 has perimeter 8 + 3 + 4 + 5 + 4 + 8 = 32 cm."
+        },
+        {
+         "say": "For a figure made of different parts, add the lengths of all the outside edges only. An L-shaped room with sides 8 m, 5 m, 3 m, 2 m, 5 m and 7 m has perimeter 8 + 5 + 3 + 2 + 5 + 7 = 30 m.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Perimeter of other shapes",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "add the outside edges only",
+           "x": 640,
+           "y": 180,
+           "s": 46,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "L-shape: 8+5+3+2+5+7 = 30 m",
+           "x": 640,
+           "y": 239,
+           "s": 46,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "regular polygon: n × s",
+           "x": 640,
+           "y": 298,
+           "s": 46,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "rectangle: 2(l + w)",
+           "x": 640,
+           "y": 357,
+           "s": 46,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "full": "For a figure made of different parts, add the lengths of all the outside edges only. An L-shaped room with sides 8 m, 5 m, 3 m, 2 m, 5 m and 7 m has perimeter 8 + 5 + 3 + 2 + 5 + 7 = 30 m. Use any lengths that are not given: they come from subtracting the lengths you know. The perimeter of a regular polygon with n sides of length s is n × s."
         }
        ]
       },
@@ -3126,6 +3317,12 @@
         },
         {
          "t": "<h4>Other shapes</h4><ul class=\"pt\"><li>For a triangle or any polygon, add all the sides</li><li>A triangle with sides 7, 9 and 11 cm has <b>perimeter</b> 27 cm</li><li>For a combined shape, add only the outside edges</li><li>An L-shape with sides 8, 3, 4, 5, 4, 8 has perimeter 8 + 3 + 4 + 5 + 4 + 8 = 32 cm</li></ul>"
+        },
+        {
+         "t": "<h4>Perimeter of other shapes</h4><ul class=\"pt\"><li>For a figure made of different parts, add the lengths of all the outside edges only</li><li>An L-shaped room with sides 8 m, 5 m, 3 m, 2 m, 5 m and 7 m has <b>perimeter</b> 8 + 5 + 3 + 2 + 5 + 7 = 30 m</li><li>Use any lengths that are not given: they come from subtracting the lengths you know</li></ul>"
+        },
+        {
+         "t": "<h4>Perimeter of other shapes</h4><ul class=\"pt\"><li>The <b>perimeter</b> of a regular polygon with n sides of length s is n × s</li></ul>"
         }
        ]
       },
@@ -3337,6 +3534,16 @@
          "work": [
           "2600"
          ]
+        },
+        {
+         "q": "Find the perimeter of a regular hexagon of side 7 cm. Type the number.",
+         "a": [
+          "42"
+         ],
+         "hint": "6 × 7.",
+         "work": [
+          "42"
+         ]
         }
        ]
       }
@@ -3365,6 +3572,21 @@
             "<b>Perimeter</b> is the distance round a figure.",
             "Rectangle: <b>2(l + w)</b>; square: <b>4 × side</b>.",
             "Other figures: <b>add all the outside sides</b>."
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How do we find the perimeter of plane figures?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "Perimeter is the <b>distance round</b> the edge.",
+            "Rectangle: <b>2(l + w)</b>; square: <b>4s</b>.",
+            "Add the <b>outside edges</b> of a combined figure."
            ]
           }
          ]
@@ -3517,7 +3739,7 @@
      "id": "t3q",
      "type": "quiz",
      "title": "Quick questions",
-     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
      "questions": [
       {
        "topic": "Perimeter of Plane Figures",
@@ -3559,6 +3781,34 @@
         },
         {
          "text": "5 m",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Perimeter of Plane Figures",
+       "type": "tf",
+       "q": "Perimeter is measured in square units.",
+       "answer": false
+      },
+      {
+       "topic": "Perimeter of Plane Figures",
+       "q": "The perimeter of a square of side 9 cm is:",
+       "options": [
+        {
+         "text": "36 cm",
+         "correct": true
+        },
+        {
+         "text": "81 cm",
+         "correct": false
+        },
+        {
+         "text": "18 cm",
+         "correct": false
+        },
+        {
+         "text": "27 cm",
          "correct": false
         }
        ]
@@ -3713,6 +3963,70 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "The circumference is the distance round a circle. For any circle, circumference ÷ diameter is about 3.14, which we call π (pi). In fraction form π is about 22/7. So C = πd or C = 2πr.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "The number π",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            346,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "C ÷ d ≈ 3.14",
+           "x": 640,
+           "y": 180,
+           "s": 52,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "π ≈ 22/7 or 3.14",
+           "x": 640,
+           "y": 247,
+           "s": 52,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "C = πd = 2πr",
+           "x": 640,
+           "y": 314,
+           "s": 52,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "d = C ÷ π",
+           "x": 640,
+           "y": 381,
+           "s": 52,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "full": "The circumference is the distance round a circle. For any circle, circumference ÷ diameter is about 3.14, which we call π (pi). In fraction form π is about 22/7. So C = πd or C = 2πr. To find the diameter from the circumference, divide: d = C ÷ π. A circle of circumference 44 cm and π = 22/7 has d = 44 ÷ 22/7 = 14 cm."
         }
        ]
       },
@@ -7393,6 +7707,12 @@
         },
         {
          "t": "<h4>Working out C</h4><ul class=\"pt\"><li><b>Circumference</b> C = πd or C = 2πr</li><li>A wheel of <b>diameter</b> 70 cm, using π = 22/7: C = 22/7 × 70 = 220 cm</li><li>A circle of <b>radius</b> 7 cm: C = 2 × 22/7 × 7 = 44 cm</li><li>Using 3.14, a circle of diameter 10 cm has C = 31.4 cm</li></ul>"
+        },
+        {
+         "t": "<h4>The number π</h4><ul class=\"pt\"><li>The <b>circumference</b> is the distance round a circle</li><li>For any circle, circumference ÷ <b>diameter</b> is about 3.14, which we call π (<b>pi</b>)</li><li>In fraction form π is about 22/7</li><li>So C = πd or C = 2πr</li><li>To find the diameter from the circumference, divide: d = C ÷ π</li></ul>"
+        },
+        {
+         "t": "<h4>The number π</h4><ul class=\"pt\"><li>A circle of <b>circumference</b> 44 cm and π = 22/7 has d = 44 ÷ 22/7 = 14 cm</li></ul>"
         }
        ]
       },
@@ -7964,6 +8284,16 @@
          "work": [
           "28"
          ]
+        },
+        {
+         "q": "Find the diameter of a circle of circumference 44 cm. Use π = 22/7. Type the number.",
+         "a": [
+          "14"
+         ],
+         "hint": "44 ÷ 22/7.",
+         "work": [
+          "14"
+         ]
         }
        ]
       }
@@ -7992,6 +8322,21 @@
             "<b>C = πd</b> or <b>C = 2πr</b>.",
             "<b>π ≈ 22/7 or 3.14</b>.",
             "The <b>radius</b> is half the diameter."
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How do we find the circumference of a circle?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "<b>C = πd = 2πr</b>.",
+            "Use <b>π = 22/7</b> when the radius is a multiple of 7, otherwise <b>3.14</b>.",
+            "Find <b>d</b> from C by dividing by π."
            ]
           }
          ]
@@ -8369,7 +8714,7 @@
      "id": "t4q",
      "type": "quiz",
      "title": "Quick questions",
-     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
      "questions": [
       {
        "topic": "Circumference of a Circle",
@@ -8419,6 +8764,34 @@
        "topic": "Circumference of a Circle",
        "type": "tf",
        "q": "C = πd.",
+       "answer": true
+      },
+      {
+       "topic": "Circumference of a Circle",
+       "q": "C = 2πr uses:",
+       "options": [
+        {
+         "text": "the radius",
+         "correct": true
+        },
+        {
+         "text": "the diameter",
+         "correct": false
+        },
+        {
+         "text": "the area",
+         "correct": false
+        },
+        {
+         "text": "the chord",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Circumference of a Circle",
+       "type": "tf",
+       "q": "π is about 3.14.",
        "answer": true
       }
      ]
@@ -8489,6 +8862,28 @@
      },
      {
       "text": "600 m",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Converting Units of Length",
+    "q": "Which instrument measures the length of a football pitch best?",
+    "options": [
+     {
+      "text": "trundle wheel",
+      "correct": true
+     },
+     {
+      "text": "30 cm ruler",
+      "correct": false
+     },
+     {
+      "text": "protractor",
+      "correct": false
+     },
+     {
+      "text": "thermometer",
       "correct": false
      }
     ]
@@ -8582,6 +8977,28 @@
     ]
    },
    {
+    "topic": "Perimeter of Plane Figures",
+    "q": "The perimeter of a square of side 9 cm is:",
+    "options": [
+     {
+      "text": "36 cm",
+      "correct": true
+     },
+     {
+      "text": "81 cm",
+      "correct": false
+     },
+     {
+      "text": "18 cm",
+      "correct": false
+     },
+     {
+      "text": "27 cm",
+      "correct": false
+     }
+    ]
+   },
+   {
     "topic": "Circumference of a Circle",
     "q": "Circumference C of a circle with d = 7 cm (π = 22/7):",
     "options": [
@@ -8621,6 +9038,28 @@
      },
      {
       "text": "a third of diameter",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Circumference of a Circle",
+    "q": "C = 2πr uses:",
+    "options": [
+     {
+      "text": "the radius",
+      "correct": true
+     },
+     {
+      "text": "the diameter",
+      "correct": false
+     },
+     {
+      "text": "the area",
+      "correct": false
+     },
+     {
+      "text": "the chord",
       "correct": false
      }
     ]

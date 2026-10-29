@@ -58,6 +58,14 @@
   {
    "term": "Equivalent fractions",
    "def": "Fractions that have the same value, such as 1/2 and 2/4."
+  },
+  {
+   "term": "Equivalent fractions",
+   "def": "Fractions that have the same value, such as 1/2 and 3/6."
+  },
+  {
+   "term": "Improper fraction",
+   "def": "A fraction whose numerator is bigger than its denominator."
   }
  ],
  "topics": [
@@ -202,6 +210,70 @@
          ],
          "clear": true,
          "full": "To arrange fractions in order, write them with the LCM of the denominators. Arrange 1/2, 3/5 and 7/10 in increasing order. The LCM of 2, 5, 10 is 10, so they become 5/10, 6/10, 7/10. The order is 1/2, 3/5, 7/10. Decreasing order is the reverse."
+        },
+        {
+         "say": "Equivalent fractions have the same value: 1/2 = 2/4 = 3/6. Multiply or divide the top and the bottom by the same number. A fraction is in its simplest form when the top and bottom have no common factor except 1.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Equivalent fractions",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            538,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "1/2 = 2/4 = 3/6",
+           "x": 640,
+           "y": 180,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "same number on top and bottom",
+           "x": 640,
+           "y": 232,
+           "s": 40,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "simplest form: divide by the GCD",
+           "x": 640,
+           "y": 284,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "18/24 = 3/4",
+           "x": 640,
+           "y": 336,
+           "s": 40,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "full": "Equivalent fractions have the same value: 1/2 = 2/4 = 3/6. Multiply or divide the top and the bottom by the same number. A fraction is in its simplest form when the top and bottom have no common factor except 1. To simplify 18/24, divide both by the GCD 6 to get 3/4."
         }
        ]
       },
@@ -772,6 +844,9 @@
         },
         {
          "t": "<h4>Ordering</h4><ul class=\"pt\"><li>To arrange fractions in order, write them with the LCM of the denominators</li><li>Arrange 1/2, 3/5 and 7/10 in increasing order</li><li>The LCM of 2, 5, 10 is 10, so they become 5/10, 6/10, 7/10</li><li>The order is 1/2, 3/5, 7/10</li><li>Decreasing order is the reverse</li></ul>"
+        },
+        {
+         "t": "<h4>Equivalent fractions</h4><ul class=\"pt\"><li><b>Equivalent fractions</b> have the same value: 1/2 = 2/4 = 3/6</li><li>Multiply or divide the top and the bottom by the same number</li><li>A <b>fraction</b> is in its simplest form when the top and bottom have no common factor except 1</li><li>To simplify 18/24, divide both by the GCD 6 to get 3/4</li></ul>"
         }
        ]
       },
@@ -963,6 +1038,16 @@
          "work": [
           "5/9"
          ]
+        },
+        {
+         "q": "Write 18/24 in its simplest form. Type it like 3/4.",
+         "a": [
+          "3/4"
+         ],
+         "hint": "Divide by 6.",
+         "work": [
+          "3/4"
+         ]
         }
        ]
       }
@@ -991,6 +1076,21 @@
             "Same denominator: the <b>larger numerator</b> is bigger.",
             "Different denominators: find a <b>common denominator</b> (the LCM).",
             "Then compare numerators. Reverse the list for decreasing order."
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "What are equivalent fractions?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "<b>Equivalent</b> fractions have the same value.",
+            "Multiply or divide the top and the bottom by the <b>same number</b>.",
+            "Divide by the <b>GCD</b> to get the simplest form."
            ]
           }
          ]
@@ -1116,7 +1216,7 @@
      "id": "t1q",
      "type": "quiz",
      "title": "Quick questions",
-     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
      "questions": [
       {
        "topic": "Comparing and Ordering Fractions",
@@ -1167,6 +1267,34 @@
        "type": "tf",
        "q": "5/8 is bigger than 3/8.",
        "answer": true
+      },
+      {
+       "topic": "Comparing and Ordering Fractions",
+       "q": "Which fraction is equivalent to 2/3?",
+       "options": [
+        {
+         "text": "8/12",
+         "correct": true
+        },
+        {
+         "text": "6/12",
+         "correct": false
+        },
+        {
+         "text": "5/6",
+         "correct": false
+        },
+        {
+         "text": "4/9",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Comparing and Ordering Fractions",
+       "type": "tf",
+       "q": "3/6 is in its simplest form.",
+       "answer": false
       }
      ]
     }
@@ -1311,6 +1439,70 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "When adding mixed numbers with unlike fractions, change the fraction parts to a common denominator first. For 2 3/4 + 1 5/6: the LCM of 4 and 6 is 12, so 2 9/12 + 1 10/12 = 3 19/12 = 4 7/12.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Adding mixed numbers",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            538,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "common denominator 12",
+           "x": 640,
+           "y": 180,
+           "s": 46,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "2 9/12 + 1 10/12",
+           "x": 640,
+           "y": 239,
+           "s": 46,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "= 3 19/12",
+           "x": 640,
+           "y": 298,
+           "s": 46,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "= 4 7/12",
+           "x": 640,
+           "y": 357,
+           "s": 46,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "full": "When adding mixed numbers with unlike fractions, change the fraction parts to a common denominator first. For 2 3/4 + 1 5/6: the LCM of 4 and 6 is 12, so 2 9/12 + 1 10/12 = 3 19/12 = 4 7/12. If the top is larger than the bottom, change the improper fraction back to a mixed number and add the whole number."
         }
        ]
       },
@@ -1319,7 +1511,7 @@
        "title": "Adding and Subtracting Fractions: worked examples",
        "beats": [
         {
-         "say": "Now let us solve problems. Here are 7 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
+         "say": "Now let us solve problems. Here are 8 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
          "ops": [
           {
            "o": "w",
@@ -1344,7 +1536,7 @@
           },
           {
            "o": "w",
-           "t": "7 worked problems",
+           "t": "8 worked problems",
            "x": 640,
            "y": 230,
            "s": 48,
@@ -1377,7 +1569,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 1 of 7",
+           "t": "Worked example 1 of 8",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1493,7 +1685,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 2 of 7",
+           "t": "Worked example 2 of 8",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1604,7 +1796,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 3 of 7",
+           "t": "Worked example 3 of 8",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1720,7 +1912,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 4 of 7",
+           "t": "Worked example 4 of 8",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1823,7 +2015,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 5 of 7",
+           "t": "Worked example 5 of 8",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1926,7 +2118,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 6 of 7",
+           "t": "Worked example 6 of 8",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2042,7 +2234,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 7 of 7",
+           "t": "Worked example 7 of 8",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2152,6 +2344,146 @@
            "c": "green"
           }
          ]
+        },
+        {
+         "say": "Worked example 8. Wambui ran 2 \\f{1|2} km on Monday and 3 \\f{3|4} km on Tuesday. How far did she run in all, and how much more did she run on Tuesday?",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 8 of 8",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Wambui ran 2 \\f{1|2} km on Monday and 3",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "\\f{3|4} km on Tuesday. How far did she run",
+           "x": 60,
+           "y": 169,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "in all, and how much more did she run on",
+           "x": 60,
+           "y": 203,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "Tuesday?",
+           "x": 60,
+           "y": 237,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "im",
+           "src": "g7c_fractionbar_5ad98cbd",
+           "x": 850,
+           "y": 150,
+           "w": 380,
+           "h": 290
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. Total = 2 \\f{1|2} + 3 \\f{3|4}. Add the two distances.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Total = 2 \\f{1|2} + 3 \\f{3|4}",
+           "x": 90,
+           "y": 331,
+           "s": 30,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. Whole numbers: 2 + 3 = 5; fractions: \\f{2|4} + \\f{3|4} = \\f{5|4} = 1 \\f{1|4}. Common denominator 4.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Whole numbers: 2 + 3 = 5; fractions: \\f{2|4} + \\f{3|4} = \\f{5|4} = 1 \\f{1|4}",
+           "x": 90,
+           "y": 363,
+           "s": 26,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Total = 5 + 1 \\f{1|4} = 6 \\f{1|4}. Add the parts.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Total = 5 + 1 \\f{1|4} = 6 \\f{1|4}",
+           "x": 90,
+           "y": 395,
+           "s": 30,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Step 4. More on Tuesday = 3 \\f{3|4} − 2 \\f{1|2} = 1 \\f{1|4}. Subtract: 3 − 2 = 1 and \\f{3|4} − \\f{2|4} = \\f{1|4}.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "More on Tuesday = 3 \\f{3|4} − 2 \\f{1|2} = 1 \\f{1|4}",
+           "x": 90,
+           "y": 427,
+           "s": 26,
+           "c": "pink"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 6 \\f{1|4} km; 1 \\f{1|4} km more",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 425,
+           "w": 740,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: 6 \\f{1|4} km; 1 \\f{1|4} km more",
+           "x": 90,
+           "y": 465,
+           "s": 30,
+           "c": "green"
+          }
+         ]
         }
        ]
       }
@@ -2187,16 +2519,19 @@
         },
         {
          "t": "<h4>Mixed numbers</h4><ul class=\"pt\"><li>For mixed numbers, change them to improper fractions or work on the whole parts and fractions separately</li><li>2 1/2 + 1 3/4: wholes 2 + 1 = 3; fractions 1/2 + 3/4 = 5/4 = 1 1/4; total 4 1/4</li><li>Always write the answer in its simplest form</li></ul>"
+        },
+        {
+         "t": "<h4>Adding mixed numbers</h4><ul class=\"pt\"><li>When adding mixed numbers with unlike fractions, change the <b>fraction</b> parts to a common <b>denominator</b> first</li><li>For 2 3/4 + 1 5/6: the LCM of 4 and 6 is 12, so 2 9/12 + 1 10/12 = 3 19/12 = 4 7/12</li><li>If the top is larger than the bottom, change the <b>improper fraction</b> back to a <b>mixed number</b> and add the whole number</li></ul>"
         }
        ]
       },
       {
        "type": "npad",
-       "title": "Worked example 1 of 7",
+       "title": "Worked example 1 of 8",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 1 of 7",
+        "title": "Worked example 1 of 8",
         "diagram": "g7c_fractionbar_724ecb70",
         "alabel": "Answer",
         "steps": [
@@ -2227,11 +2562,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 2 of 7",
+       "title": "Worked example 2 of 8",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 2 of 7",
+        "title": "Worked example 2 of 8",
         "diagram": "g7c_fractionbar_724ecb70",
         "alabel": "Answer",
         "steps": [
@@ -2258,11 +2593,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 3 of 7",
+       "title": "Worked example 3 of 8",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 3 of 7",
+        "title": "Worked example 3 of 8",
         "diagram": "g7c_fractionbar_724ecb70",
         "alabel": "Answer",
         "steps": [
@@ -2293,11 +2628,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 4 of 7",
+       "title": "Worked example 4 of 8",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 4 of 7",
+        "title": "Worked example 4 of 8",
         "diagram": "g7c_fractionbar_e867e8a9",
         "alabel": "Answer",
         "steps": [
@@ -2324,11 +2659,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 5 of 7",
+       "title": "Worked example 5 of 8",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 5 of 7",
+        "title": "Worked example 5 of 8",
         "diagram": "g7c_fractionbar_724ecb70",
         "alabel": "Answer",
         "steps": [
@@ -2355,11 +2690,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 6 of 7",
+       "title": "Worked example 6 of 8",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 6 of 7",
+        "title": "Worked example 6 of 8",
         "diagram": "g7c_fractionbar_8556032a",
         "alabel": "Answer",
         "steps": [
@@ -2390,11 +2725,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 7 of 7",
+       "title": "Worked example 7 of 8",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 7 of 7",
+        "title": "Worked example 7 of 8",
         "diagram": "g7c_fractionbar_b198d600",
         "alabel": "Answer",
         "steps": [
@@ -2420,6 +2755,41 @@
        "steps": [
         {
          "t": "<div class=\"wk-q\"><i>Question</i><span>Work out 5 1/4 − 2 2/3.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 8 of 8",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 8 of 8",
+        "diagram": "g7c_fractionbar_5ad98cbd",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Total = 2 1/2 + 3 3/4",
+          "why": "Add the two distances."
+         },
+         {
+          "line": "Whole numbers: 2 + 3 = 5; fractions: 2/4 + 3/4 = 5/4 = 1 1/4",
+          "why": "Common denominator 4."
+         },
+         {
+          "line": "Total = 5 + 1 1/4 = 6 1/4",
+          "why": "Add the parts."
+         },
+         {
+          "line": "More on Tuesday = 3 3/4 − 2 1/2 = 1 1/4",
+          "why": "Subtract: 3 − 2 = 1 and 3/4 − 2/4 = 1/4."
+         }
+        ],
+        "answer": "6 1/4 km; 1 1/4 km more"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Wambui ran 2 1/2 km on Monday and 3 3/4 km on Tuesday.</span><span>How far did she run in all, and how much more did she run on Tuesday?</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
         }
        ]
       }
@@ -2473,6 +2843,16 @@
          "work": [
           "2 1/4"
          ]
+        },
+        {
+         "q": "Work out 1/2 + 1/3. Type the answer as a fraction like 5/6.",
+         "a": [
+          "5/6"
+         ],
+         "hint": "Common denominator 6.",
+         "work": [
+          "5/6"
+         ]
         }
        ]
       }
@@ -2501,6 +2881,21 @@
             "Change to a <b>common denominator</b>.",
             "<b>Add or subtract the numerators</b>; keep the denominator.",
             "Give the answer in <b>simplest form</b>; mixed numbers: work wholes and fractions."
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How do we add and subtract fractions?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "Change to a <b>common denominator</b> (the LCM).",
+            "Add or subtract the <b>numerators</b> only.",
+            "Change an <b>improper fraction</b> back to a mixed number."
            ]
           }
          ]
@@ -2680,6 +3075,33 @@
             ]
            ],
            "a": "2 \\f{7|12}"
+          },
+          {
+           "k": "wk",
+           "n": 8,
+           "q": [
+            "Wambui ran 2 \\f{1|2} km on Monday and 3 \\f{3|4} km on Tuesday.",
+            "How far did she run in all, and how much more did she run on Tuesday?"
+           ],
+           "steps": [
+            [
+             "Total = 2 \\f{1|2} + 3 \\f{3|4}",
+             "Add the two distances."
+            ],
+            [
+             "Whole numbers: 2 + 3 = 5; fractions: \\f{2|4} + \\f{3|4} = \\f{5|4} = 1 \\f{1|4}",
+             "Common denominator 4."
+            ],
+            [
+             "Total = 5 + 1 \\f{1|4} = 6 \\f{1|4}",
+             "Add the parts."
+            ],
+            [
+             "More on Tuesday = 3 \\f{3|4} − 2 \\f{1|2} = 1 \\f{1|4}",
+             "Subtract: 3 − 2 = 1 and \\f{3|4} − \\f{2|4} = \\f{1|4}."
+            ]
+           ],
+           "a": "6 \\f{1|4} km; 1 \\f{1|4} km more"
           }
          ]
         }
@@ -2697,7 +3119,7 @@
      "id": "t2q",
      "type": "quiz",
      "title": "Quick questions",
-     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
      "questions": [
       {
        "topic": "Adding and Subtracting Fractions",
@@ -2747,6 +3169,34 @@
        "topic": "Adding and Subtracting Fractions",
        "type": "tf",
        "q": "To add fractions we add the denominators.",
+       "answer": false
+      },
+      {
+       "topic": "Adding and Subtracting Fractions",
+       "q": "3/5 − 1/4 =",
+       "options": [
+        {
+         "text": "7/20",
+         "correct": true
+        },
+        {
+         "text": "2/9",
+         "correct": false
+        },
+        {
+         "text": "4/9",
+         "correct": false
+        },
+        {
+         "text": "3/1",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Adding and Subtracting Fractions",
+       "type": "tf",
+       "q": "We add fractions by adding the denominators.",
        "answer": false
       }
      ]
@@ -2893,6 +3343,70 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "To find a fraction of a quantity, divide by the denominator and multiply by the numerator. 3/5 of Sh 250: 250 ÷ 5 = 50 and 50 × 3 = 150.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Fraction of a quantity",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "3/5 of 250",
+           "x": 640,
+           "y": 180,
+           "s": 46,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "250 ÷ 5 = 50",
+           "x": 640,
+           "y": 239,
+           "s": 46,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "50 × 3 = 150",
+           "x": 640,
+           "y": 298,
+           "s": 46,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "20 min of 60 min = 1/3",
+           "x": 640,
+           "y": 357,
+           "s": 46,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "full": "To find a fraction of a quantity, divide by the denominator and multiply by the numerator. 3/5 of Sh 250: 250 ÷ 5 = 50 and 50 × 3 = 150. To find what fraction one quantity is of another, write it as a fraction and simplify: 20 minutes out of 1 hour is 20/60 = 1/3."
         }
        ]
       },
@@ -2901,7 +3415,7 @@
        "title": "Multiplying Fractions: worked examples",
        "beats": [
         {
-         "say": "Now let us solve problems. Here are 4 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
+         "say": "Now let us solve problems. Here are 5 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
          "ops": [
           {
            "o": "w",
@@ -2926,7 +3440,7 @@
           },
           {
            "o": "w",
-           "t": "4 worked problems",
+           "t": "5 worked problems",
            "x": 640,
            "y": 230,
            "s": 48,
@@ -2959,7 +3473,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 1 of 4",
+           "t": "Worked example 1 of 5",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3062,7 +3576,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 2 of 4",
+           "t": "Worked example 2 of 5",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3165,7 +3679,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 3 of 4",
+           "t": "Worked example 3 of 5",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3268,7 +3782,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 4 of 4",
+           "t": "Worked example 4 of 5",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3381,6 +3895,125 @@
            "c": "green"
           }
          ]
+        },
+        {
+         "say": "Worked example 5. A recipe needs \\f{3|4} cup of flour for one batch of chapati. How much flour is needed for 2 \\f{1|2} batches?",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 5 of 5",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "A recipe needs \\f{3|4} cup of flour for one",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "batch of chapati. How much flour is needed",
+           "x": 60,
+           "y": 169,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "for 2 \\f{1|2} batches?",
+           "x": 60,
+           "y": 203,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "im",
+           "src": "g7c_fractionbar_724ecb70",
+           "x": 850,
+           "y": 150,
+           "w": 380,
+           "h": 290
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. 2 \\f{1|2} = \\f{5|2}. Change to an improper fraction.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "2 \\f{1|2} = \\f{5|2}",
+           "x": 90,
+           "y": 297,
+           "s": 30,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. Flour = \\f{3|4} × \\f{5|2} = \\f{15|8}. Multiply the tops and the bottoms.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Flour = \\f{3|4} × \\f{5|2} = \\f{15|8}",
+           "x": 90,
+           "y": 347,
+           "s": 30,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. \\f{15|8} = 1 \\f{7|8}. Change to a mixed number.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "\\f{15|8} = 1 \\f{7|8}",
+           "x": 90,
+           "y": 397,
+           "s": 30,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 1 \\f{7|8} cups",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 413,
+           "w": 740,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: 1 \\f{7|8} cups",
+           "x": 90,
+           "y": 453,
+           "s": 30,
+           "c": "green"
+          }
+         ]
         }
        ]
       }
@@ -3416,16 +4049,19 @@
         },
         {
          "t": "<h4>Mixed numbers</h4><ul class=\"pt\"><li>For mixed numbers, change to improper fractions first</li><li>1 1/2 × 2 2/3: 1 1/2 = 3/2 and 2 2/3 = 8/3</li><li>Then 3/2 × 8/3 = 24/6 = 4</li><li>A <b>fraction</b> \"of\" a quantity means multiply: 2/5 of 30 is 2/5 × 30 = 12</li></ul>"
+        },
+        {
+         "t": "<h4>Fraction of a quantity</h4><ul class=\"pt\"><li>To find a <b>fraction</b> of a quantity, divide by the <b>denominator</b> and multiply by the <b>numerator</b></li><li>3/5 of Sh 250: 250 ÷ 5 = 50 and 50 × 3 = 150</li><li>To find what fraction one quantity is of another, write it as a fraction and simplify: 20 minutes out of 1 hour is 20/60 = 1/3</li></ul>"
         }
        ]
       },
       {
        "type": "npad",
-       "title": "Worked example 1 of 4",
+       "title": "Worked example 1 of 5",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 1 of 4",
+        "title": "Worked example 1 of 5",
         "diagram": "g7c_fractionbar_5da31a96",
         "alabel": "Answer",
         "steps": [
@@ -3452,11 +4088,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 2 of 4",
+       "title": "Worked example 2 of 5",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 2 of 4",
+        "title": "Worked example 2 of 5",
         "diagram": "g7c_fractionbar_724ecb70",
         "alabel": "Answer",
         "steps": [
@@ -3483,11 +4119,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 3 of 4",
+       "title": "Worked example 3 of 5",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 3 of 4",
+        "title": "Worked example 3 of 5",
         "diagram": "g7c_fractionbar_5ad98cbd",
         "alabel": "Answer",
         "steps": [
@@ -3514,11 +4150,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 4 of 4",
+       "title": "Worked example 4 of 5",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 4 of 4",
+        "title": "Worked example 4 of 5",
         "diagram": "g7c_fractionbar_5ad98cbd",
         "alabel": "Answer",
         "steps": [
@@ -3540,6 +4176,37 @@
        "steps": [
         {
          "t": "<div class=\"wk-q\"><i>Question</i><span>A farmer has 3 1/2 hectares and plants 2/7 of it with beans.</span><span>How many hectares are planted with beans?</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 5 of 5",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 5 of 5",
+        "diagram": "g7c_fractionbar_724ecb70",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "2 1/2 = 5/2",
+          "why": "Change to an improper fraction."
+         },
+         {
+          "line": "Flour = 3/4 × 5/2 = 15/8",
+          "why": "Multiply the tops and the bottoms."
+         },
+         {
+          "line": "15/8 = 1 7/8",
+          "why": "Change to a mixed number."
+         }
+        ],
+        "answer": "1 7/8 cups"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A recipe needs 3/4 cup of flour for one batch of chapati.</span><span>How much flour is needed for 2 1/2 batches?</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
         }
        ]
       }
@@ -3593,6 +4260,16 @@
          "work": [
           "6"
          ]
+        },
+        {
+         "q": "Find 3/5 of 250. Type the number.",
+         "a": [
+          "150"
+         ],
+         "hint": "250 ÷ 5 × 3.",
+         "work": [
+          "150"
+         ]
         }
        ]
       }
@@ -3621,6 +4298,21 @@
             "Fraction × whole: multiply the <b>numerator</b> by the whole number.",
             "Fraction × fraction: <b>numerators together, denominators together</b>.",
             "Mixed numbers: change to <b>improper fractions</b> first. \"Of\" means ×."
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How do we multiply fractions?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "Multiply the <b>numerators</b> and the <b>denominators</b>.",
+            "<b>Cancel</b> common factors first.",
+            "\"Of\" means <b>multiply</b>."
            ]
           }
          ]
@@ -3718,6 +4410,29 @@
             ]
            ],
            "a": "1 hectare"
+          },
+          {
+           "k": "wk",
+           "n": 5,
+           "q": [
+            "A recipe needs \\f{3|4} cup of flour for one batch of chapati.",
+            "How much flour is needed for 2 \\f{1|2} batches?"
+           ],
+           "steps": [
+            [
+             "2 \\f{1|2} = \\f{5|2}",
+             "Change to an improper fraction."
+            ],
+            [
+             "Flour = \\f{3|4} × \\f{5|2} = \\f{15|8}",
+             "Multiply the tops and the bottoms."
+            ],
+            [
+             "\\f{15|8} = 1 \\f{7|8}",
+             "Change to a mixed number."
+            ]
+           ],
+           "a": "1 \\f{7|8} cups"
           }
          ]
         }
@@ -3735,7 +4450,7 @@
      "id": "t3q",
      "type": "quiz",
      "title": "Quick questions",
-     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
      "questions": [
       {
        "topic": "Multiplying Fractions",
@@ -3785,6 +4500,34 @@
        "topic": "Multiplying Fractions",
        "type": "tf",
        "q": "Mixed numbers are changed to improper fractions before multiplying.",
+       "answer": true
+      },
+      {
+       "topic": "Multiplying Fractions",
+       "q": "2/3 × 9/10 =",
+       "options": [
+        {
+         "text": "3/5",
+         "correct": true
+        },
+        {
+         "text": "11/13",
+         "correct": false
+        },
+        {
+         "text": "18/13",
+         "correct": false
+        },
+        {
+         "text": "2/5",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Multiplying Fractions",
+       "type": "tf",
+       "q": "\"Of\" in 1/2 of 8 means multiply.",
        "answer": true
       }
      ]
@@ -3930,6 +4673,70 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Combined operations with fractions follow BODMAS. For 1/2 + 1/3 × 3/4: multiply first, 1/3 × 3/4 = 1/4, then add 1/2 + 1/4 = 3/4. Work out brackets first, then Of, Division, Multiplication, Addition and Subtraction.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "BODMAS with fractions",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "1/2 + 1/3 × 3/4",
+           "x": 640,
+           "y": 180,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "multiply first: 1/3 × 3/4 = 1/4",
+           "x": 640,
+           "y": 232,
+           "s": 40,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "1/2 + 1/4",
+           "x": 640,
+           "y": 284,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "= 3/4",
+           "x": 640,
+           "y": 336,
+           "s": 40,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "full": "Combined operations with fractions follow BODMAS. For 1/2 + 1/3 × 3/4: multiply first, 1/3 × 3/4 = 1/4, then add 1/2 + 1/4 = 3/4. Work out brackets first, then Of, Division, Multiplication, Addition and Subtraction. Write each step on a new line so that no step is lost."
         }
        ]
       },
@@ -5410,6 +6217,9 @@
         },
         {
          "t": "<h4>Dividing</h4><ul class=\"pt\"><li>To divide by a <b>fraction</b>, multiply by its <b>reciprocal</b></li><li>3/4 ÷ 2/5 = 3/4 × 5/2 = 15/8 = 1 7/8</li><li>To divide by a whole number, multiply by 1 over it: 3/5 ÷ 3 = 3/5 × 1/3 = 1/5</li><li>To divide a whole number by a fraction: 6 ÷ 2/3 = 6 × 3/2 = 9</li></ul>"
+        },
+        {
+         "t": "<h4>BODMAS with fractions</h4><ul class=\"pt\"><li>Combined operations with fractions follow BODMAS</li><li>For 1/2 + 1/3 × 3/4: multiply first, 1/3 × 3/4 = 1/4, then add 1/2 + 1/4 = 3/4</li><li>Work out brackets first, then Of, Division, Multiplication, Addition and Subtraction</li><li>Write each step on a new line so that no step is lost</li></ul>"
         }
        ]
       },
@@ -5750,6 +6560,16 @@
          "work": [
           "1/4"
          ]
+        },
+        {
+         "q": "Work out 1/2 + 1/3 × 3/4. Type the answer as a fraction.",
+         "a": [
+          "3/4"
+         ],
+         "hint": "Multiply first.",
+         "work": [
+          "3/4"
+         ]
         }
        ]
       }
@@ -5778,6 +6598,21 @@
             "The <b>reciprocal</b> is the fraction turned upside down.",
             "To divide by a fraction, <b>multiply by its reciprocal</b>.",
             "Whole ÷ fraction: write the whole number over 1 first."
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How do we divide fractions?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "Divide by a fraction = multiply by its <b>reciprocal</b>.",
+            "Change <b>mixed numbers</b> to improper fractions first.",
+            "Use <b>BODMAS</b> for combined operations."
            ]
           }
          ]
@@ -5935,7 +6770,7 @@
      "id": "t4q",
      "type": "quiz",
      "title": "Quick questions",
-     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
      "questions": [
       {
        "topic": "Reciprocals and Dividing Fractions",
@@ -5985,6 +6820,34 @@
        "topic": "Reciprocals and Dividing Fractions",
        "type": "tf",
        "q": "Dividing by 1/3 is the same as multiplying by 3.",
+       "answer": true
+      },
+      {
+       "topic": "Reciprocals and Dividing Fractions",
+       "q": "The reciprocal of 2/7 is:",
+       "options": [
+        {
+         "text": "7/2",
+         "correct": true
+        },
+        {
+         "text": "2/7",
+         "correct": false
+        },
+        {
+         "text": "−2/7",
+         "correct": false
+        },
+        {
+         "text": "5/2",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Reciprocals and Dividing Fractions",
+       "type": "tf",
+       "q": "To divide by 1/4 we multiply by 4.",
        "answer": true
       }
      ]
@@ -7183,6 +8046,28 @@
     ]
    },
    {
+    "topic": "Comparing and Ordering Fractions",
+    "q": "Which fraction is equivalent to 2/3?",
+    "options": [
+     {
+      "text": "8/12",
+      "correct": true
+     },
+     {
+      "text": "6/12",
+      "correct": false
+     },
+     {
+      "text": "5/6",
+      "correct": false
+     },
+     {
+      "text": "4/9",
+      "correct": false
+     }
+    ]
+   },
+   {
     "topic": "Adding and Subtracting Fractions",
     "q": "1/4 + 2/4 =",
     "options": [
@@ -7222,6 +8107,28 @@
      },
      {
       "text": "1/4",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Adding and Subtracting Fractions",
+    "q": "3/5 − 1/4 =",
+    "options": [
+     {
+      "text": "7/20",
+      "correct": true
+     },
+     {
+      "text": "2/9",
+      "correct": false
+     },
+     {
+      "text": "4/9",
+      "correct": false
+     },
+     {
+      "text": "3/1",
       "correct": false
      }
     ]
@@ -7271,6 +8178,28 @@
     ]
    },
    {
+    "topic": "Multiplying Fractions",
+    "q": "2/3 × 9/10 =",
+    "options": [
+     {
+      "text": "3/5",
+      "correct": true
+     },
+     {
+      "text": "11/13",
+      "correct": false
+     },
+     {
+      "text": "18/13",
+      "correct": false
+     },
+     {
+      "text": "2/5",
+      "correct": false
+     }
+    ]
+   },
+   {
     "topic": "Reciprocals and Dividing Fractions",
     "q": "The reciprocal of 2/5 is:",
     "options": [
@@ -7310,6 +8239,28 @@
      },
      {
       "text": "4 1/2",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Reciprocals and Dividing Fractions",
+    "q": "The reciprocal of 2/7 is:",
+    "options": [
+     {
+      "text": "7/2",
+      "correct": true
+     },
+     {
+      "text": "2/7",
+      "correct": false
+     },
+     {
+      "text": "−2/7",
+      "correct": false
+     },
+     {
+      "text": "5/2",
       "correct": false
      }
     ]

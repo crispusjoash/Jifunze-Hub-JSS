@@ -1124,6 +1124,70 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "We solve a simple inequality like an equation. For x + 3 > 7 subtract 3 from both sides to get x > 4. For 2x ≤ 10 divide both sides by 2 to get x ≤ 5. Check by trying a number from the answer: x = 6 gives 6 + 3 = 9 > 7, which is true.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Solving simple inequalities",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            706,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "x + 3 > 7  →  x > 4",
+           "x": 640,
+           "y": 180,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "2x ≤ 10  →  x ≤ 5",
+           "x": 640,
+           "y": 232,
+           "s": 40,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "test: x = 6, 9 > 7 ✓",
+           "x": 640,
+           "y": 284,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "same symbol (positive divisor)",
+           "x": 640,
+           "y": 336,
+           "s": 40,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "full": "We solve a simple inequality like an equation. For x + 3 > 7 subtract 3 from both sides to get x > 4. For 2x ≤ 10 divide both sides by 2 to get x ≤ 5. Check by trying a number from the answer: x = 6 gives 6 + 3 = 9 > 7, which is true. The symbol stays the same when we add, subtract, or multiply or divide by a positive number."
         }
        ]
       },
@@ -1632,6 +1696,12 @@
         },
         {
          "t": "<h4>Solving</h4><ul class=\"pt\"><li>We solve inequalities like equations: do the same to both sides</li><li>x + 3 > 8 gives x > 5</li><li>2x ≤ 10 gives x ≤ 5</li><li>3x − 2 < 10 gives 3x < 12 and x < 4</li><li>Take care: if you multiply or divide by a negative number, the sign turns around</li></ul>"
+        },
+        {
+         "t": "<h4>Solving simple inequalities</h4><ul class=\"pt\"><li>We solve a simple <b>inequality</b> like an equation</li><li>For x + 3 > 7 subtract 3 from both sides to get x > 4</li><li>For 2x ≤ 10 divide both sides by 2 to get x ≤ 5</li><li>Check by trying a number from the answer: x = 6 gives 6 + 3 = 9 > 7, which is true</li></ul>"
+        },
+        {
+         "t": "<h4>Solving simple inequalities</h4><ul class=\"pt\"><li>The symbol stays the same when we add, subtract, or multiply or divide by a positive number</li></ul>"
         }
        ]
       },
@@ -1798,6 +1868,16 @@
          "work": [
           "x ≥ 7"
          ]
+        },
+        {
+         "q": "Solve x + 3 > 7. Type the smallest whole number that satisfies it.",
+         "a": [
+          "5"
+         ],
+         "hint": "x > 4.",
+         "work": [
+          "5"
+         ]
         }
        ]
       }
@@ -1826,6 +1906,21 @@
             "Translate words: \"more than\" is <b>></b>, \"at most\" is <b>≤</b>, \"at least\" is <b>≥</b>.",
             "Solve like an equation: <b>same on both sides</b>.",
             "If you multiply or divide by a <b>negative</b> number, <b>reverse the sign</b>."
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How do we form and solve simple inequalities?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "Translate words: \"at least\" is <b>≥</b>, \"at most\" is <b>≤</b>.",
+            "Solve like an equation using <b>inverse operations</b>.",
+            "The answer is a <b>set of numbers</b>, not one number."
            ]
           }
          ]
@@ -1931,7 +2026,7 @@
      "id": "t2q",
      "type": "quiz",
      "title": "Quick questions",
-     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
      "questions": [
       {
        "topic": "Forming Simple Inequalities",
@@ -1981,6 +2076,34 @@
        "topic": "Forming Simple Inequalities",
        "type": "tf",
        "q": "x + 1 > 4 has the solution x > 3.",
+       "answer": true
+      },
+      {
+       "topic": "Forming Simple Inequalities",
+       "q": "Solve 2x ≤ 10.",
+       "options": [
+        {
+         "text": "x ≤ 5",
+         "correct": true
+        },
+        {
+         "text": "x ≥ 5",
+         "correct": false
+        },
+        {
+         "text": "x ≤ 20",
+         "correct": false
+        },
+        {
+         "text": "x = 5",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Forming Simple Inequalities",
+       "type": "tf",
+       "q": "\"At most 8\" means x ≤ 8.",
        "answer": true
       }
      ]
@@ -7710,6 +7833,28 @@
      },
      {
       "text": "x ≤ 16",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Forming Simple Inequalities",
+    "q": "Solve 2x ≤ 10.",
+    "options": [
+     {
+      "text": "x ≤ 5",
+      "correct": true
+     },
+     {
+      "text": "x ≥ 5",
+      "correct": false
+     },
+     {
+      "text": "x ≤ 20",
+      "correct": false
+     },
+     {
+      "text": "x = 5",
       "correct": false
      }
     ]

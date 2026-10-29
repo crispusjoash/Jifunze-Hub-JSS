@@ -44,6 +44,10 @@
   {
    "term": "Balance",
    "def": "Doing the same to both sides of an equation keeps it balanced."
+  },
+  {
+   "term": "Inverse operation",
+   "def": "An operation that undoes another, such as subtracting to undo adding."
   }
  ],
  "topics": [
@@ -1093,6 +1097,133 @@
            "x": 640,
            "y": 381,
            "s": 52,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "A linear equation can have brackets or the unknown on both sides. For 3(x − 2) = 12: expand, 3x − 6 = 12, add 6, 3x = 18, divide by 3, x = 6.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Brackets and both sides",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            610,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "3(x − 2) = 12",
+           "x": 640,
+           "y": 180,
+           "s": 52,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "3x − 6 = 12",
+           "x": 640,
+           "y": 247,
+           "s": 52,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "3x = 18, x = 6",
+           "x": 640,
+           "y": 314,
+           "s": 52,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "check: 3 × 4 = 12 ✓",
+           "x": 640,
+           "y": 381,
+           "s": 52,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "full": "A linear equation can have brackets or the unknown on both sides. For 3(x − 2) = 12: expand, 3x − 6 = 12, add 6, 3x = 18, divide by 3, x = 6. For 5x + 2 = 3x + 10, collect the x terms on one side and the numbers on the other: 2x = 8, so x = 4. Always check by putting the answer back."
+        },
+        {
+         "say": "An equation is like a balance. Whatever we do to one side we must do to the other so that it stays balanced. We choose the inverse operation: the inverse of adding 5 is subtracting 5, and the inverse of multiplying by 3 is dividing by 3.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "The balance method",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            490,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "do the same to both sides",
+           "x": 640,
+           "y": 180,
+           "s": 46,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "inverse of + is −",
+           "x": 640,
+           "y": 239,
+           "s": 46,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "inverse of × is ÷",
+           "x": 640,
+           "y": 298,
+           "s": 46,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "check the answer",
+           "x": 640,
+           "y": 357,
+           "s": 46,
            "c": "pink",
            "k": "center"
           }
@@ -3315,6 +3446,12 @@
         },
         {
          "t": "<h4>Multiply, divide, two steps</h4><ul class=\"pt\"><li>For 3x = 21, divide both sides by 3 to get x = 7</li><li>For x/4 = 5, multiply both sides by 4 to get x = 20</li><li>For two steps like 2x + 3 = 15: subtract 3 to get 2x = 12, then divide by 2 to get x = 6</li></ul>"
+        },
+        {
+         "t": "<h4>Brackets and both sides</h4><ul class=\"pt\"><li>A linear <b>equation</b> can have brackets or the <b>unknown</b> on both sides</li><li>For 3(x − 2) = 12: expand, 3x − 6 = 12, add 6, 3x = 18, divide by 3, x = 6</li><li>For 5x + 2 = 3x + 10, collect the x terms on one side and the numbers on the other: 2x = 8, so x = 4</li><li>Always check by putting the answer back</li></ul>"
+        },
+        {
+         "t": "<h4>The balance method</h4><ul class=\"pt\"><li>An <b>equation</b> is like a <b>balance</b></li><li>Whatever we do to one side we must do to the other so that it stays balanced</li><li>We choose the <b>inverse operation</b>: the inverse of adding 5 is subtracting 5, and the inverse of multiplying by 3 is dividing by 3</li></ul>"
         }
        ]
       },
@@ -3731,6 +3868,26 @@
           "x/3 = 4",
           "x = 12"
          ]
+        },
+        {
+         "q": "Solve 3(x − 2) = 12. Type the value of x.",
+         "a": [
+          "6"
+         ],
+         "hint": "x − 2 = 4.",
+         "work": [
+          "6"
+         ]
+        },
+        {
+         "q": "Solve 5x + 2 = 3x + 10. Type the value of x.",
+         "a": [
+          "4"
+         ],
+         "hint": "2x = 8.",
+         "work": [
+          "4"
+         ]
         }
        ]
       }
@@ -3759,6 +3916,21 @@
             "Do the <b>same to both sides</b>.",
             "Use the <b>inverse operation</b>.",
             "Remove the added or subtracted number <b>first</b>, then divide or multiply.",
+            "<b>Check</b> by substituting the answer."
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How do we solve linear equations?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "Do the <b>same to both sides</b> so the equation stays balanced.",
+            "Use <b>inverse operations</b> to undo each step.",
             "<b>Check</b> by substituting the answer."
            ]
           }
@@ -3959,7 +4131,7 @@
      "id": "t2q",
      "type": "quiz",
      "title": "Quick questions",
-     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
      "questions": [
       {
        "topic": "Solving Linear Equations",
@@ -4009,6 +4181,34 @@
        "topic": "Solving Linear Equations",
        "type": "tf",
        "q": "To solve x + 3 = 8 we subtract 3 from both sides.",
+       "answer": true
+      },
+      {
+       "topic": "Solving Linear Equations",
+       "q": "Solve 2x + 3 = 11.",
+       "options": [
+        {
+         "text": "x = 4",
+         "correct": true
+        },
+        {
+         "text": "x = 7",
+         "correct": false
+        },
+        {
+         "text": "x = 8",
+         "correct": false
+        },
+        {
+         "text": "x = 14",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Solving Linear Equations",
+       "type": "tf",
+       "q": "Whatever we do to one side of an equation we do to the other.",
        "answer": true
       }
      ]
@@ -4162,7 +4362,7 @@
        "title": "Linear Equations in Real Life: worked examples",
        "beats": [
         {
-         "say": "Now let us solve problems. Here are 4 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
+         "say": "Now let us solve problems. Here are 6 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
          "ops": [
           {
            "o": "w",
@@ -4187,7 +4387,7 @@
           },
           {
            "o": "w",
-           "t": "4 worked problems",
+           "t": "6 worked problems",
            "x": 640,
            "y": 230,
            "s": 48,
@@ -4220,7 +4420,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 1 of 4",
+           "t": "Worked example 1 of 6",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -4336,7 +4536,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 2 of 4",
+           "t": "Worked example 2 of 6",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -4439,7 +4639,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 3 of 4",
+           "t": "Worked example 3 of 6",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -4555,7 +4755,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 4 of 4",
+           "t": "Worked example 4 of 6",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -4652,6 +4852,230 @@
            "c": "green"
           }
          ]
+        },
+        {
+         "say": "Worked example 5. A matatu charges Sh 50 plus Sh 15 for every kilometre. Wanjiru paid Sh 245. How many kilometres did she travel?",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 5 of 6",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "A matatu charges Sh 50 plus Sh 15 for every kilometre. Wanjiru",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "paid Sh 245. How many kilometres did she travel?",
+           "x": 60,
+           "y": 169,
+           "s": 30,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. Let the distance be k km: 50 + 15k = 245. Fixed charge plus charge for the distance.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Let the distance be k km: 50 + 15k = 245",
+           "x": 90,
+           "y": 263,
+           "s": 34,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. 15k = 245 − 50 = 195. Subtract 50 from both sides.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "15k = 245 − 50 = 195",
+           "x": 90,
+           "y": 312,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. k = 195 ÷ 15 = 13. Divide by 15.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "k = 195 ÷ 15 = 13",
+           "x": 90,
+           "y": 361,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Step 4. Check: 50 + 15 × 13 = 245 ✓. Check.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Check: 50 + 15 × 13 = 245 ✓",
+           "x": 90,
+           "y": 410,
+           "s": 34,
+           "c": "pink"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 13 km",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 425,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: 13 km",
+           "x": 90,
+           "y": 465,
+           "s": 36,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Worked example 6. Two numbers differ by 7 and their sum is 41. Find them.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 6 of 6",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Two numbers differ by 7 and their sum is 41. Find them.",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. Let the smaller number be x; the larger is x + 7. Write both numbers.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Let the smaller number be x; the larger is x + 7",
+           "x": 90,
+           "y": 229,
+           "s": 28,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. x + (x + 7) = 41. Their sum.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "x + (x + 7) = 41",
+           "x": 90,
+           "y": 279,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. 2x = 34, so x = 17. Subtract 7, then divide by 2.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "2x = 34, so x = 17",
+           "x": 90,
+           "y": 329,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Step 4. The numbers are 17 and 24. Check: 17 + 24 = 41 and 24 − 17 = 7.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "The numbers are 17 and 24",
+           "x": 90,
+           "y": 379,
+           "s": 34,
+           "c": "pink"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 17 and 24",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 395,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: 17 and 24",
+           "x": 90,
+           "y": 435,
+           "s": 36,
+           "c": "green"
+          }
+         ]
         }
        ]
       }
@@ -4692,11 +5116,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 1 of 4",
+       "title": "Worked example 1 of 6",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 1 of 4",
+        "title": "Worked example 1 of 6",
         "diagram": "g7c_balance_7f3670f9",
         "alabel": "Answer",
         "steps": [
@@ -4727,11 +5151,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 2 of 4",
+       "title": "Worked example 2 of 6",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 2 of 4",
+        "title": "Worked example 2 of 6",
         "diagram": "g7c_balance_7f3670f9",
         "alabel": "Answer",
         "steps": [
@@ -4758,11 +5182,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 3 of 4",
+       "title": "Worked example 3 of 6",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 3 of 4",
+        "title": "Worked example 3 of 6",
         "diagram": "g7c_balance_7f3670f9",
         "alabel": "Answer",
         "steps": [
@@ -4793,11 +5217,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 4 of 4",
+       "title": "Worked example 4 of 6",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 4 of 4",
+        "title": "Worked example 4 of 6",
         "diagram": "g7c_balance_7f3670f9",
         "alabel": "Answer",
         "steps": [
@@ -4819,6 +5243,76 @@
        "steps": [
         {
          "t": "<div class=\"wk-q\"><i>Question</i><span>A tailor cuts 3 equal pieces from a cloth of 12 m and has 4.5 m left.</span><span>Find the length of each piece.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 5 of 6",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 5 of 6",
+        "diagram": "g7c_balance_7f3670f9",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Let the distance be k km: 50 + 15k = 245",
+          "why": "Fixed charge plus charge for the distance."
+         },
+         {
+          "line": "15k = 245 − 50 = 195",
+          "why": "Subtract 50 from both sides."
+         },
+         {
+          "line": "k = 195 ÷ 15 = 13",
+          "why": "Divide by 15."
+         },
+         {
+          "line": "Check: 50 + 15 × 13 = 245 ✓",
+          "why": "Check."
+         }
+        ],
+        "answer": "13 km"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A matatu charges Sh 50 plus Sh 15 for every kilometre.</span><span>Wanjiru paid Sh 245.</span><span>How many kilometres did she travel?</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 6 of 6",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 6 of 6",
+        "diagram": "g7c_balance_7f3670f9",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Let the smaller number be x; the larger is x + 7",
+          "why": "Write both numbers."
+         },
+         {
+          "line": "x + (x + 7) = 41",
+          "why": "Their sum."
+         },
+         {
+          "line": "2x = 34, so x = 17",
+          "why": "Subtract 7, then divide by 2."
+         },
+         {
+          "line": "The numbers are 17 and 24",
+          "why": "Check: 17 + 24 = 41 and 24 − 17 = 7."
+         }
+        ],
+        "answer": "17 and 24"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Two numbers differ by 7 and their sum is 41.</span><span>Find them.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
         }
        ]
       }
@@ -5015,6 +5509,61 @@
             ]
            ],
            "a": "2.5 m"
+          },
+          {
+           "k": "wk",
+           "n": 5,
+           "q": [
+            "A matatu charges Sh 50 plus Sh 15 for every kilometre.",
+            "Wanjiru paid Sh 245.",
+            "How many kilometres did she travel?"
+           ],
+           "steps": [
+            [
+             "Let the distance be k km: 50 + 15k = 245",
+             "Fixed charge plus charge for the distance."
+            ],
+            [
+             "15k = 245 − 50 = 195",
+             "Subtract 50 from both sides."
+            ],
+            [
+             "k = 195 ÷ 15 = 13",
+             "Divide by 15."
+            ],
+            [
+             "Check: 50 + 15 × 13 = 245 ✓",
+             "Check."
+            ]
+           ],
+           "a": "13 km"
+          },
+          {
+           "k": "wk",
+           "n": 6,
+           "q": [
+            "Two numbers differ by 7 and their sum is 41.",
+            "Find them."
+           ],
+           "steps": [
+            [
+             "Let the smaller number be x; the larger is x + 7",
+             "Write both numbers."
+            ],
+            [
+             "x + (x + 7) = 41",
+             "Their sum."
+            ],
+            [
+             "2x = 34, so x = 17",
+             "Subtract 7, then divide by 2."
+            ],
+            [
+             "The numbers are 17 and 24",
+             "Check: 17 + 24 = 41 and 24 − 17 = 7."
+            ]
+           ],
+           "a": "17 and 24"
           }
          ]
         }
@@ -5196,6 +5745,28 @@
      },
      {
       "text": "x = 225",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Solving Linear Equations",
+    "q": "Solve 2x + 3 = 11.",
+    "options": [
+     {
+      "text": "x = 4",
+      "correct": true
+     },
+     {
+      "text": "x = 7",
+      "correct": false
+     },
+     {
+      "text": "x = 8",
+      "correct": false
+     },
+     {
+      "text": "x = 14",
       "correct": false
      }
     ]

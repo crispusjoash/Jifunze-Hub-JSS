@@ -53,6 +53,14 @@
   {
    "term": "Factor tree",
    "def": "A diagram that splits a number into smaller factors until only primes are left."
+  },
+  {
+   "term": "Prime factor",
+   "def": "A factor that is a prime number."
+  },
+  {
+   "term": "Index",
+   "def": "The small raised number that shows how many times a factor is multiplied, as in 2³."
   }
  ],
  "topics": [
@@ -197,6 +205,70 @@
          ],
          "clear": true,
          "full": "By 4 if the last two digits make a number divisible by 4. By 8 if the last three digits are divisible by 8. By 6 if it is divisible by both 2 and 3. By 11 if the sum of digits in odd places minus the sum in even places is 0 or divisible by 11. Example: 2 728, since 2 + 2 − (7 + 8) = −11, is divisible by 11."
+        },
+        {
+         "say": "Why do the divisibility tests work? A number is divisible by 3 if its digit sum is, because 10, 100, 1 000 … all leave a remainder of 1 when divided by 3 or 9. A number is divisible by 6 if it passes the tests for 2 and 3.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Why the tests work",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            490,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "3 and 9: digit sum",
+           "x": 640,
+           "y": 180,
+           "s": 34,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "6: tests for 2 and 3",
+           "x": 640,
+           "y": 224,
+           "s": 34,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "11: difference of alternate digit sums",
+           "x": 640,
+           "y": 268,
+           "s": 34,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "1 386 ÷ 11 = 126",
+           "x": 640,
+           "y": 312,
+           "s": 34,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "full": "Why do the divisibility tests work? A number is divisible by 3 if its digit sum is, because 10, 100, 1 000 … all leave a remainder of 1 when divided by 3 or 9. A number is divisible by 6 if it passes the tests for 2 and 3. For 11 subtract the sums of alternate digits: 1 386 gives (1 + 8) − (3 + 6) = 0, so 11 divides it."
         }
        ]
       },
@@ -732,6 +804,9 @@
         },
         {
          "t": "<h4>More tests</h4><ul class=\"pt\"><li>By 4 if the last two digits make a number <b>divisible</b> by 4</li><li>By 8 if the last three digits are divisible by 8</li><li>By 6 if it is divisible by both 2 and 3</li><li>By 11 if the sum of digits in odd places minus the sum in even places is 0 or divisible by 11</li><li><b>Example</b>: 2 728, since 2 + 2 − (7 + 8) = −11, is divisible by 11</li></ul>"
+        },
+        {
+         "t": "<h4>Why the tests work</h4><ul class=\"pt\"><li>Why do the divisibility tests work?</li><li>A number is <b>divisible</b> by 3 if its digit sum is, because 10, 100, 1 000 … all leave a remainder of 1 when divided by 3 or 9</li><li>A number is divisible by 6 if it passes the tests for 2 and 3</li><li>For 11 subtract the sums of alternate digits: 1 386 gives (1 + 8) − (3 + 6) = 0, so 11 divides it</li></ul>"
         }
        ]
       },
@@ -930,6 +1005,16 @@
           "7 + 3 = 10",
           "10 − 10 = 0, so yes"
          ]
+        },
+        {
+         "q": "Is 2 574 divisible by 9? Type yes or no.",
+         "a": [
+          "yes"
+         ],
+         "hint": "Digit sum 18.",
+         "work": [
+          "yes"
+         ]
         }
        ]
       }
@@ -994,6 +1079,58 @@
             [
              "11",
              "Difference of alternate digit sums is 0 or divisible by 11"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "What are the divisibility tests?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "table",
+           "cols": [
+            "Divisor",
+            "Test"
+           ],
+           "rows": [
+            [
+             "2",
+             "last digit is 0, 2, 4, 6 or 8"
+            ],
+            [
+             "3",
+             "digit sum is a multiple of 3"
+            ],
+            [
+             "4",
+             "last two digits divide by 4"
+            ],
+            [
+             "5",
+             "last digit is 0 or 5"
+            ],
+            [
+             "6",
+             "divisible by 2 and by 3"
+            ],
+            [
+             "8",
+             "last three digits divide by 8"
+            ],
+            [
+             "9",
+             "digit sum is a multiple of 9"
+            ],
+            [
+             "10",
+             "last digit is 0"
+            ],
+            [
+             "11",
+             "alternate digit sums differ by 0 or 11"
             ]
            ]
           }
@@ -1124,7 +1261,7 @@
      "id": "t1q",
      "type": "quiz",
      "title": "Quick questions",
-     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
      "questions": [
       {
        "topic": "Divisibility Tests",
@@ -1175,6 +1312,34 @@
        "type": "tf",
        "q": "A number ending in 5 is divisible by 5.",
        "answer": true
+      },
+      {
+       "topic": "Divisibility Tests",
+       "q": "Which number is divisible by 11?",
+       "options": [
+        {
+         "text": "2 541",
+         "correct": true
+        },
+        {
+         "text": "2 543",
+         "correct": false
+        },
+        {
+         "text": "2 545",
+         "correct": false
+        },
+        {
+         "text": "2 549",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Divisibility Tests",
+       "type": "tf",
+       "q": "A number divisible by 4 is always divisible by 8.",
+       "answer": false
       }
      ]
     }
@@ -1319,6 +1484,70 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "A factor tree splits a number into factors until every branch ends in a prime. For 60: 60 = 6 × 10, 6 = 2 × 3 and 10 = 2 × 5, so 60 = 2 × 2 × 3 × 5 = 2² × 3 × 5.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Factor trees",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            346,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "60 = 6 × 10",
+           "x": 640,
+           "y": 180,
+           "s": 46,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "6 = 2 × 3,  10 = 2 × 5",
+           "x": 640,
+           "y": 239,
+           "s": 46,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "60 = 2 × 2 × 3 × 5",
+           "x": 640,
+           "y": 298,
+           "s": 46,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "= 2^2 × 3 × 5",
+           "x": 640,
+           "y": 357,
+           "s": 46,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "full": "A factor tree splits a number into factors until every branch ends in a prime. For 60: 60 = 6 × 10, 6 = 2 × 3 and 10 = 2 × 5, so 60 = 2 × 2 × 3 × 5 = 2² × 3 × 5. Whichever way you split the number, the prime factors at the ends are always the same."
         }
        ]
       },
@@ -3516,6 +3745,9 @@
         },
         {
          "t": "<h4>Factor tree</h4><ul class=\"pt\"><li>A <b>factor tree</b> gives the same result</li><li>Split 84 into 4 × 21, then 4 into 2 × 2 and 21 into 3 × 7</li><li>The leaves of the tree are the primes 2, 2, 3, 7</li><li>We write the answer with powers: 84 = 2² × 3 × 7</li></ul>"
+        },
+        {
+         "t": "<h4>Factor trees</h4><ul class=\"pt\"><li>A <b>factor tree</b> splits a number into factors until every branch ends in a prime</li><li>For 60: 60 = 6 × 10, 6 = 2 × 3 and 10 = 2 × 5, so 60 = 2 × 2 × 3 × 5 = 2² × 3 × 5</li><li>Whichever way you split the number, the prime factors at the ends are always the same</li></ul>"
         }
        ]
       },
@@ -3934,6 +4166,16 @@
          "work": [
           "7"
          ]
+        },
+        {
+         "q": "Write 90 as a product of prime factors in the form 2 × 3² × 5. How many prime factors are there counting repeats? Type the number.",
+         "a": [
+          "4"
+         ],
+         "hint": "2, 3, 3, 5.",
+         "work": [
+          "4"
+         ]
         }
        ]
       }
@@ -3962,6 +4204,21 @@
             "Divide repeatedly by the <b>smallest prime</b> that goes in.",
             "Or draw a <b>factor tree</b> and keep splitting until only primes remain.",
             "Use powers: 84 = 2² × 3 × 7."
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How do we use prime factors?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "Split the number until all the factors are <b>prime</b>.",
+            "Write repeated factors with an <b>index</b>: 2 × 2 × 2 = 2³.",
+            "The prime factors of a number are <b>unique</b>."
            ]
           }
          ]
@@ -4185,7 +4442,7 @@
      "id": "t2q",
      "type": "quiz",
      "title": "Quick questions",
-     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
      "questions": [
       {
        "topic": "Prime Factorisation",
@@ -4227,6 +4484,34 @@
         },
         {
          "text": "1",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Prime Factorisation",
+       "type": "tf",
+       "q": "Every composite number can be written as a product of primes.",
+       "answer": true
+      },
+      {
+       "topic": "Prime Factorisation",
+       "q": "84 = ",
+       "options": [
+        {
+         "text": "2² × 3 × 7",
+         "correct": true
+        },
+        {
+         "text": "2 × 3 × 7",
+         "correct": false
+        },
+        {
+         "text": "2³ × 3 × 7",
+         "correct": false
+        },
+        {
+         "text": "2² × 3² × 7",
          "correct": false
         }
        ]
@@ -4380,6 +4665,70 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "The LCM can also be found by the division method. Write the numbers in a row and divide by primes that divide at least one of them, bringing down numbers that do not divide.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "LCM by division",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            418,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "÷ 2:  12, 18 → 6, 9",
+           "x": 640,
+           "y": 180,
+           "s": 46,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "÷ 2:  6, 9 → 3, 9",
+           "x": 640,
+           "y": 239,
+           "s": 46,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "÷ 3:  3, 9 → 1, 3",
+           "x": 640,
+           "y": 298,
+           "s": 46,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "÷ 3 → 1, 1;  LCM = 36",
+           "x": 640,
+           "y": 357,
+           "s": 46,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "full": "The LCM can also be found by the division method. Write the numbers in a row and divide by primes that divide at least one of them, bringing down numbers that do not divide. For 12 and 18: ÷2 gives 6, 9; ÷2 gives 3, 9 (bring 9 down); ÷3 gives 1, 3; ÷3 gives 1, 1. The LCM is 2 × 2 × 3 × 3 = 36."
         }
        ]
       },
@@ -5483,6 +5832,9 @@
         },
         {
          "t": "<h4>LCM</h4><ul class=\"pt\"><li>The Least Common Multiple, <b>LCM</b>, is the smallest number that both divide into</li><li>Take every prime with the larger power: 2³ × 3² = 72</li><li>So the LCM of 24 and 36 is 72</li><li>Check: 72 ÷ 24 = 3 and 72 ÷ 36 = 2</li></ul>"
+        },
+        {
+         "t": "<h4>LCM by division</h4><ul class=\"pt\"><li>The <b>LCM</b> can also be found by the division method</li><li>Write the numbers in a row and divide by primes that divide at least one of them, bringing down numbers that do not divide</li><li>For 12 and 18: ÷2 gives 6, 9; ÷2 gives 3, 9 (bring 9 down); ÷3 gives 1, 3; ÷3 gives 1, 1</li><li>The LCM is 2 × 2 × 3 × 3 = 36</li></ul>"
         }
        ]
       },
@@ -5650,10 +6002,10 @@
          "t": "<h4>GCD and LCM from prime factors</h4><ul class=\"pt\"><li>Step 1</li><li>Write each number as a product of prime factors: 24 = 2³ × 3 and 36 = 2² × 3²</li></ul>"
         },
         {
-         "t": "<ul class=\"pt\"><li>Step 2</li><li>Make a table of the primes</li><li>Write the index each number has for every prime: 2: 3 and 2; 3: 1 and 2</li></ul>"
+         "t": "<ul class=\"pt\"><li>Step 2</li><li>Make a table of the primes</li><li>Write the <b>index</b> each number has for every prime: 2: 3 and 2; 3: 1 and 2</li></ul>"
         },
         {
-         "t": "<ul class=\"pt\"><li>Step 3</li><li>The <b>GCD</b> takes the LOWEST index of each prime: 2^2 × 3^1 = 12</li><li>The <b>LCM</b> takes the HIGHEST index of every prime: 2^3 × 3^2 = 72</li></ul>"
+         "t": "<ul class=\"pt\"><li>Step 3</li><li>The <b>GCD</b> takes the LOWEST <b>index</b> of each prime: 2^2 × 3^1 = 12</li><li>The <b>LCM</b> takes the HIGHEST index of every prime: 2^3 × 3^2 = 72</li></ul>"
         },
         {
          "t": "<ul class=\"pt\"><li>Check: <b>GCD</b> × <b>LCM</b> = 12 × 72 = 864, and 24 × 36 = 864</li><li>They are equal</li></ul>"
@@ -5685,11 +6037,11 @@
          "pic": "g7m_1_2_t3_0_0"
         },
         {
-         "t": "<ul class=\"pt\"><li>Step 2</li><li>Make a table of the primes</li><li>Write the index each number has for every prime: 2: 2 and 1; 3: 1 and 2</li></ul>",
+         "t": "<ul class=\"pt\"><li>Step 2</li><li>Make a table of the primes</li><li>Write the <b>index</b> each number has for every prime: 2: 2 and 1; 3: 1 and 2</li></ul>",
          "pic": "g7m_1_2_t3_0_1"
         },
         {
-         "t": "<ul class=\"pt\"><li>Step 3</li><li>The <b>GCD</b> takes the LOWEST index of each prime: 2^1 × 3^1 = 6</li><li>The <b>LCM</b> takes the HIGHEST index of every prime: 2^2 × 3^2 = 36</li></ul>",
+         "t": "<ul class=\"pt\"><li>Step 3</li><li>The <b>GCD</b> takes the LOWEST <b>index</b> of each prime: 2^1 × 3^1 = 6</li><li>The <b>LCM</b> takes the HIGHEST index of every prime: 2^2 × 3^2 = 36</li></ul>",
          "pic": "g7m_1_2_t3_0_2"
         },
         {
@@ -5723,11 +6075,11 @@
          "pic": "g7m_1_2_t3_1_0"
         },
         {
-         "t": "<ul class=\"pt\"><li>Step 2</li><li>Make a table of the primes</li><li>Write the index each number has for every prime: 2: 3 and 2; 3: 1 and 2</li></ul>",
+         "t": "<ul class=\"pt\"><li>Step 2</li><li>Make a table of the primes</li><li>Write the <b>index</b> each number has for every prime: 2: 3 and 2; 3: 1 and 2</li></ul>",
          "pic": "g7m_1_2_t3_1_1"
         },
         {
-         "t": "<ul class=\"pt\"><li>Step 3</li><li>The <b>GCD</b> takes the LOWEST index of each prime: 2^2 × 3^1 = 12</li><li>The <b>LCM</b> takes the HIGHEST index of every prime: 2^3 × 3^2 = 72</li></ul>",
+         "t": "<ul class=\"pt\"><li>Step 3</li><li>The <b>GCD</b> takes the LOWEST <b>index</b> of each prime: 2^2 × 3^1 = 12</li><li>The <b>LCM</b> takes the HIGHEST index of every prime: 2^3 × 3^2 = 72</li></ul>",
          "pic": "g7m_1_2_t3_1_2"
         },
         {
@@ -5786,6 +6138,16 @@
          "work": [
           "36"
          ]
+        },
+        {
+         "q": "Find the LCM of 12 and 18. Type the number.",
+         "a": [
+          "36"
+         ],
+         "hint": "Division method or primes.",
+         "work": [
+          "36"
+         ]
         }
        ]
       }
@@ -5836,6 +6198,21 @@
              "12",
              "72"
             ]
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How do we find the GCD and the LCM?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "<b>GCD</b>: product of the common primes with the lowest powers.",
+            "<b>LCM</b>: product of all the primes with the highest powers.",
+            "GCD × LCM = the <b>product of the two numbers</b>."
            ]
           }
          ]
@@ -6047,7 +6424,7 @@
      "id": "t3q",
      "type": "quiz",
      "title": "Quick questions",
-     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
      "questions": [
       {
        "topic": "GCD and LCM",
@@ -6097,6 +6474,34 @@
        "topic": "GCD and LCM",
        "type": "tf",
        "q": "The LCM of two numbers is never smaller than the larger number.",
+       "answer": true
+      },
+      {
+       "topic": "GCD and LCM",
+       "q": "The GCD of 18 and 24 is:",
+       "options": [
+        {
+         "text": "6",
+         "correct": true
+        },
+        {
+         "text": "3",
+         "correct": false
+        },
+        {
+         "text": "12",
+         "correct": false
+        },
+        {
+         "text": "72",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "GCD and LCM",
+       "type": "tf",
+       "q": "The LCM of two numbers is never less than the larger number.",
        "answer": true
       }
      ]
@@ -7819,6 +8224,28 @@
     ]
    },
    {
+    "topic": "Divisibility Tests",
+    "q": "Which number is divisible by 11?",
+    "options": [
+     {
+      "text": "2 541",
+      "correct": true
+     },
+     {
+      "text": "2 543",
+      "correct": false
+     },
+     {
+      "text": "2 545",
+      "correct": false
+     },
+     {
+      "text": "2 549",
+      "correct": false
+     }
+    ]
+   },
+   {
     "topic": "Prime Factorisation",
     "q": "24 as a product of prime factors is:",
     "options": [
@@ -7863,6 +8290,28 @@
     ]
    },
    {
+    "topic": "Prime Factorisation",
+    "q": "84 = ",
+    "options": [
+     {
+      "text": "2² × 3 × 7",
+      "correct": true
+     },
+     {
+      "text": "2 × 3 × 7",
+      "correct": false
+     },
+     {
+      "text": "2³ × 3 × 7",
+      "correct": false
+     },
+     {
+      "text": "2² × 3² × 7",
+      "correct": false
+     }
+    ]
+   },
+   {
     "topic": "GCD and LCM",
     "q": "GCD of 12 and 18 is:",
     "options": [
@@ -7902,6 +8351,28 @@
      },
      {
       "text": "14",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "GCD and LCM",
+    "q": "The GCD of 18 and 24 is:",
+    "options": [
+     {
+      "text": "6",
+      "correct": true
+     },
+     {
+      "text": "3",
+      "correct": false
+     },
+     {
+      "text": "12",
+      "correct": false
+     },
+     {
+      "text": "72",
       "correct": false
      }
     ]

@@ -53,6 +53,14 @@
   {
    "term": "Construct",
    "def": "To draw accurately using a ruler and a pair of compasses."
+  },
+  {
+   "term": "Chord",
+   "def": "A straight line joining two points on a circle."
+  },
+  {
+   "term": "Sector",
+   "def": "A slice of a circle between two radii."
   }
  ],
  "topics": [
@@ -6340,6 +6348,70 @@
          ],
          "clear": true,
          "full": "To draw an angle of 70°, draw a base line and mark the vertex. Put the protractor centre on the vertex and its zero line on the base line. Mark 70° on the scale, remove the protractor and join the vertex to the mark. Label the angle and check it by measuring again."
+        },
+        {
+         "say": "A protractor has two scales, one starting from 0 on the right and one from 0 on the left. Use the scale that starts at zero on the arm of your angle. To check, an acute angle must read less than 90.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Reading both scales",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            514,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "two scales",
+           "x": 640,
+           "y": 180,
+           "s": 46,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "start from 0 on your arm",
+           "x": 640,
+           "y": 239,
+           "s": 46,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "acute angle < 90°",
+           "x": 640,
+           "y": 298,
+           "s": 46,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "estimate before measuring",
+           "x": 640,
+           "y": 357,
+           "s": 46,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "full": "A protractor has two scales, one starting from 0 on the right and one from 0 on the left. Use the scale that starts at zero on the arm of your angle. To check, an acute angle must read less than 90. When you estimate before you measure, you notice a mistake such as reading 110° for an angle that is clearly acute."
         }
        ]
       },
@@ -15517,6 +15589,9 @@
         },
         {
          "t": "<h4>Drawing 70°</h4><ul class=\"pt\"><li>To draw an angle of 70°, draw a base line and mark the vertex</li><li>Put the <b>protractor</b> centre on the vertex and its zero line on the base line</li><li>Mark 70° on the scale, remove the protractor and join the vertex to the mark</li><li>Label the angle and check it by measuring again</li></ul>"
+        },
+        {
+         "t": "<h4>Reading both scales</h4><ul class=\"pt\"><li>A <b>protractor</b> has two scales, one starting from 0 on the right and one from 0 on the left</li><li>Use the scale that starts at zero on the arm of your angle</li><li>To check, an acute angle must read less than 90</li><li>When you estimate before you measure, you notice a mistake such as reading 110° for an angle that is clearly acute</li></ul>"
         }
        ]
       },
@@ -15627,35 +15702,102 @@
       },
       {
        "type": "npad",
-       "title": "Drawing example 1: Drawing an angle with a protractor",
-       "pics": [
-        {
-         "img": "tools_g7_12",
-         "label": "",
-         "x": 0,
-         "y": 0,
-         "w": 400
-        },
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 0,
-         "y": 0,
-         "w": 96
-        }
-       ],
+       "title": "Worked example 1 of 3",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 3",
+        "diagram": "fb7_4_2_t1_0_3",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Perimeter = 2 × (length + width)",
+          "why": "Formula."
+         },
+         {
+          "line": "= 2 × (x + 5 + x)",
+          "why": "Substitute."
+         },
+         {
+          "line": "= 2 × (2x + 5)",
+          "why": "Collect like terms inside the bracket."
+         },
+         {
+          "line": "= 4x + 10",
+          "why": "Multiply each term by 2."
+         }
+        ],
+        "answer": "(4x + 10) cm"
+       },
        "steps": [
         {
-         "t": "<h4>Drawing an angle with a protractor</h4><ul class=\"pt\"><li>Step 1</li><li>Draw a straight base line with a ruler and mark the vertex O at its left end</li></ul>"
-        },
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A rectangle has length (x + 5) cm and width x cm.</span><span>Write and simplify an expression for its perimeter.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 3",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 3",
+        "diagram": "fb7_4_2_t1_1_3",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Oranges cost 5x and mangoes cost 20y",
+          "why": "Price times number."
+         },
+         {
+          "line": "Total = 5x + 20y",
+          "why": "Add."
+         },
+         {
+          "line": "Substitute x = 10 and y = 4: 5 × 10 + 20 × 4",
+          "why": "Put the numbers in."
+         },
+         {
+          "line": "= 50 + 80 = 130",
+          "why": "Work out."
+         }
+        ],
+        "answer": "Total = 5x + 20y; Sh 130"
+       },
+       "steps": [
         {
-         "t": "<ul class=\"pt\"><li>Step 2</li><li>Put the centre of the <b>protractor</b> on O and its 0 line along the base line</li><li>Find 70 on the scale that starts from 0 on the base line, and make a small mark</li></ul>"
-        },
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A trader buys x oranges at Sh 5 each and y mangoes at Sh 20 each.</span><span>Write an expression for the total cost, then find it when x = 10 and y = 4.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 3 of 3",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 3 of 3",
+        "diagram": "fb7_4_2_t1_2_3",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Substitute: 3 × 4 + 2 × 3 − 5",
+          "why": "Replace a by 4 and b by 3."
+         },
+         {
+          "line": "= 12 + 6 − 5",
+          "why": "Multiply first."
+         },
+         {
+          "line": "= 13",
+          "why": "Add and subtract."
+         }
+        ],
+        "answer": "13"
+       },
+       "steps": [
         {
-         "t": "<ul class=\"pt\"><li>Step 3</li><li>Take the <b>protractor</b> away</li><li>Join O to the mark with the ruler and draw the arm</li></ul>"
-        },
-        {
-         "t": "<ul class=\"pt\"><li>Step 4</li><li>Mark the angle with a small <b>arc</b> and write 70° in it</li><li>It is between 0° and 90°, so it is acute</li></ul>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Find the value of 3a + 2b − 5 when a = 4 and b = 3.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
         }
        ]
       },
@@ -15853,6 +15995,16 @@
          "work": [
           "protractor"
          ]
+        },
+        {
+         "q": "An angle looks a little less than a right angle. Is it acute or obtuse? Type the word.",
+         "a": [
+          "acute"
+         ],
+         "hint": "Less than 90°.",
+         "work": [
+          "acute"
+         ]
         }
        ]
       }
@@ -15881,6 +16033,21 @@
             "Use a <b>protractor</b>: centre on the vertex, zero line on one arm.",
             "Read the scale from <b>zero</b> on your arm.",
             "<b>Acute</b> < 90°; <b>right</b> 90°; <b>obtuse</b> 90°–180°; <b>reflex</b> > 180°."
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How do we avoid mistakes with a protractor?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "<b>Centre</b> on the vertex, <b>zero line</b> on one arm.",
+            "Use the scale that starts at <b>0 on your arm</b>.",
+            "<b>Estimate</b> the angle first."
            ]
           }
          ]
@@ -16175,7 +16342,7 @@
      "id": "t1q",
      "type": "quiz",
      "title": "Quick questions",
-     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
      "questions": [
       {
        "topic": "Measuring and Drawing Angles",
@@ -16225,6 +16392,34 @@
        "topic": "Measuring and Drawing Angles",
        "type": "tf",
        "q": "We place the protractor centre on the vertex.",
+       "answer": true
+      },
+      {
+       "topic": "Measuring and Drawing Angles",
+       "q": "The vertex of an angle is:",
+       "options": [
+        {
+         "text": "its corner",
+         "correct": true
+        },
+        {
+         "text": "its arm",
+         "correct": false
+        },
+        {
+         "text": "its size",
+         "correct": false
+        },
+        {
+         "text": "its arc",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Measuring and Drawing Angles",
+       "type": "tf",
+       "q": "We place the centre of the protractor on the vertex.",
        "answer": true
       }
      ]
@@ -37316,6 +37511,70 @@
          ],
          "clear": true,
          "full": "Constructions are used in design and building. A tailor draws patterns with angles, a carpenter marks a 90° corner, an engineer draws circles for wheels and gears. A circle can be drawn through the three corners of a triangle: bisect two sides, the bisectors cross at the centre."
+        },
+        {
+         "say": "The parts of a circle: the centre, the radius (centre to the circle), the diameter (across through the centre, twice the radius), the circumference (the distance round), a chord (joins two points on the circle), an arc (part of the.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Parts of a circle",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            466,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "radius, diameter",
+           "x": 640,
+           "y": 180,
+           "s": 46,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "chord, arc, sector",
+           "x": 640,
+           "y": 239,
+           "s": 46,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "circumference",
+           "x": 640,
+           "y": 298,
+           "s": 46,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "compasses set to the radius",
+           "x": 640,
+           "y": 357,
+           "s": 46,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "full": "The parts of a circle: the centre, the radius (centre to the circle), the diameter (across through the centre, twice the radius), the circumference (the distance round), a chord (joins two points on the circle), an arc (part of the circumference) and a sector (a slice between two radii). To construct a circle set the compasses to the radius, put the needle on the centre and turn the pencil."
         }
        ]
       },
@@ -40983,6 +41242,15 @@
         },
         {
          "t": "<h4>Using constructions</h4><ul class=\"pt\"><li>Constructions are used in design and building</li><li>A tailor draws patterns with angles, a carpenter marks a 90° corner, an engineer draws circles for wheels and gears</li><li>A circle can be drawn through the three corners of a triangle: <b>bisect</b> two sides, the bisectors cross at the centre</li></ul>"
+        },
+        {
+         "t": "<h4>Parts of a circle</h4><ul class=\"pt\"><li>The parts of a circle:<ul><li>the centre</li><li>the radius (centre to the circle)</li><li>the diameter (across through the centre</li><li>twice the radius)</li></ul></li></ul>"
+        },
+        {
+         "t": "<h4>Parts of a circle</h4><ul class=\"pt\"><li>The parts of a circle (continued):<ul><li>the circumference (the distance round)</li><li>a <b>chord</b> (joins two points on the circle)</li><li>an <b>arc</b> (part of the circumference)</li><li>a <b>sector</b> (a slice between two radii)</li></ul></li></ul>"
+        },
+        {
+         "t": "<h4>Parts of a circle</h4><ul class=\"pt\"><li>To <b>construct</b> a circle set the <b>compasses</b> to the radius, put the needle on the centre and turn the pencil</li></ul>"
         }
        ]
       },
@@ -41378,6 +41646,16 @@
          "work": [
           "7"
          ]
+        },
+        {
+         "q": "A circle has diameter 9 cm. What radius do you set on the compasses in cm? Type the number.",
+         "a": [
+          "4.5"
+         ],
+         "hint": "Half of 9.",
+         "work": [
+          "4.5"
+         ]
         }
        ]
       }
@@ -41406,6 +41684,21 @@
             "Set the compasses to the <b>radius</b>, place the point on the <b>centre</b> and turn.",
             "Diameter = <b>2 × radius</b>.",
             "Used in <b>design, tailoring and building</b>."
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How do we construct circles?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "Mark the <b>centre</b>, set the compasses to the <b>radius</b>.",
+            "The <b>diameter</b> is twice the radius.",
+            "A <b>chord</b> joins two points on the circle."
            ]
           }
          ]
@@ -41661,7 +41954,7 @@
      "id": "t4q",
      "type": "quiz",
      "title": "Quick questions",
-     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
      "questions": [
       {
        "topic": "Constructing Circles and Using Constructions",
@@ -41711,6 +42004,34 @@
        "topic": "Constructing Circles and Using Constructions",
        "type": "tf",
        "q": "A circle can be drawn with a pair of compasses.",
+       "answer": true
+      },
+      {
+       "topic": "Constructing Circles and Using Constructions",
+       "q": "A line joining two points on a circle is a:",
+       "options": [
+        {
+         "text": "chord",
+         "correct": true
+        },
+        {
+         "text": "radius",
+         "correct": false
+        },
+        {
+         "text": "sector",
+         "correct": false
+        },
+        {
+         "text": "diameter",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Constructing Circles and Using Constructions",
+       "type": "tf",
+       "q": "The diameter is twice the radius.",
        "answer": true
       }
      ]
@@ -41781,6 +42102,28 @@
      },
      {
       "text": "cut paper",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Measuring and Drawing Angles",
+    "q": "The vertex of an angle is:",
+    "options": [
+     {
+      "text": "its corner",
+      "correct": true
+     },
+     {
+      "text": "its arm",
+      "correct": false
+     },
+     {
+      "text": "its size",
+      "correct": false
+     },
+     {
+      "text": "its arc",
       "correct": false
      }
     ]
@@ -41913,6 +42256,28 @@
      },
      {
       "text": "1.25 cm",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Constructing Circles and Using Constructions",
+    "q": "A line joining two points on a circle is a:",
+    "options": [
+     {
+      "text": "chord",
+      "correct": true
+     },
+     {
+      "text": "radius",
+      "correct": false
+     },
+     {
+      "text": "sector",
+      "correct": false
+     },
+     {
+      "text": "diameter",
       "correct": false
      }
     ]

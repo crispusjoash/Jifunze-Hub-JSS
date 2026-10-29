@@ -62,6 +62,10 @@
   {
    "term": "Postal charges",
    "def": "The fee for sending letters and parcels by post."
+  },
+  {
+   "term": "VAT",
+   "def": "Value Added Tax: a percentage of the price added by the government."
   }
  ],
  "topics": [
@@ -205,6 +209,70 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Selling price, buying price and profit are linked. Selling price = buying price + profit, and buying price = selling price − profit.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Selling price from profit",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "SP = BP + profit",
+           "x": 640,
+           "y": 180,
+           "s": 52,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "BP = SP − profit",
+           "x": 640,
+           "y": 247,
+           "s": 52,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "25% of 1 200 = 300",
+           "x": 640,
+           "y": 314,
+           "s": 52,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "SP = 1 500",
+           "x": 640,
+           "y": 381,
+           "s": 52,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "full": "Selling price, buying price and profit are linked. Selling price = buying price + profit, and buying price = selling price − profit. A trader who wants 25% profit on goods that cost Sh 1 200 gets 25% of 1 200 = Sh 300, so the selling price is Sh 1 500. Profit and loss are always compared with the buying price."
         }
        ]
       },
@@ -213,7 +281,7 @@
        "title": "Profit and Loss: worked examples",
        "beats": [
         {
-         "say": "Now let us solve problems. Here are 6 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
+         "say": "Now let us solve problems. Here are 7 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
          "ops": [
           {
            "o": "w",
@@ -238,7 +306,7 @@
           },
           {
            "o": "w",
-           "t": "6 worked problems",
+           "t": "7 worked problems",
            "x": 640,
            "y": 230,
            "s": 48,
@@ -271,7 +339,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 1 of 6",
+           "t": "Worked example 1 of 7",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -387,7 +455,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 2 of 6",
+           "t": "Worked example 2 of 7",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -490,7 +558,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 3 of 6",
+           "t": "Worked example 3 of 7",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -593,7 +661,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 4 of 6",
+           "t": "Worked example 4 of 7",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -709,7 +777,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 5 of 6",
+           "t": "Worked example 5 of 7",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -825,7 +893,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 6 of 6",
+           "t": "Worked example 6 of 7",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -931,6 +999,130 @@
            "t": "Answer: Sh 1 500",
            "x": 90,
            "y": 465,
+           "s": 36,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Worked example 7. A mama mboga buys a crate of tomatoes for Sh 1 800 and sells them in 72 heaps at Sh 30 each. Find her profit and the percentage profit.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 7 of 7",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "A mama mboga buys a crate of tomatoes for Sh 1 800 and sells",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "them in 72 heaps at Sh 30 each. Find her profit and the",
+           "x": 60,
+           "y": 169,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "percentage profit.",
+           "x": 60,
+           "y": 203,
+           "s": 30,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. Selling price = 72 × 30 = 2 160. Heaps times the price of one.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Selling price = 72 × 30 = 2 160",
+           "x": 90,
+           "y": 297,
+           "s": 34,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. Profit = 2 160 − 1 800 = 360. Selling price minus buying price.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Profit = 2 160 − 1 800 = 360",
+           "x": 90,
+           "y": 338,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. % profit = 360 ÷ 1 800 × 100. Based on the buying price.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "% profit = 360 ÷ 1 800 × 100",
+           "x": 90,
+           "y": 379,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Step 4. = 20. Work out.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "= 20",
+           "x": 90,
+           "y": 420,
+           "s": 34,
+           "c": "pink"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: Profit Sh 360; 20%",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 427,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: Profit Sh 360; 20%",
+           "x": 90,
+           "y": 467,
            "s": 36,
            "c": "green"
           }
@@ -1749,6 +1941,138 @@
          ]
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 7: Profit and loss as bars",
+       "beats": [
+        {
+         "say": "Step 1. Draw a bar for the cost price (what was paid): Ksh 1800.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Profit and loss as bars",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            610,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "bx",
+           "x": 250,
+           "y": 210.8,
+           "w": 760.0,
+           "h": 60,
+           "c": "blue"
+          },
+          {
+           "o": "bx",
+           "x": 252,
+           "y": 212.8,
+           "w": 756.0,
+           "h": 56,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "cost price Ksh 1800",
+           "x": 630.0,
+           "y": 252.8,
+           "s": 30,
+           "c": "white",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Draw a bar for the selling price (what it was sold for): Ksh 30, drawn to the same scale.",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 250,
+           "y": 330.8,
+           "w": 12.666666666666666,
+           "h": 60,
+           "c": "orange"
+          },
+          {
+           "o": "bx",
+           "x": 252,
+           "y": 332.8,
+           "w": 8.666666666666666,
+           "h": 56,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "selling price Ksh 30",
+           "x": 256.3333333333333,
+           "y": 372.8,
+           "s": 30,
+           "c": "white",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. The difference between the bars is the loss: 1800 − 30 = Ksh 1770.",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 262.6666666666667,
+           "y": 210.8,
+           "w": 747.3333333333334,
+           "h": 60,
+           "c": "green"
+          },
+          {
+           "o": "bx",
+           "x": 264.6666666666667,
+           "y": 212.8,
+           "w": 743.3333333333334,
+           "h": 56,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "loss Ksh 1770",
+           "x": 636.3333333333333,
+           "y": 440.8,
+           "s": 34,
+           "c": "green",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 4. Percentage loss = loss ÷ cost price × 100 = 1770 ÷ 1800 × 100 = 98.333%.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "98.333% loss",
+           "x": 640,
+           "y": 140.8,
+           "s": 36,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -1782,16 +2106,19 @@
         },
         {
          "t": "<h4>Percentages</h4><ul class=\"pt\"><li>Percentage <b>profit</b> = profit ÷ buying price × 100</li><li>Here 400 ÷ 2 000 × 100 = 20%</li><li>Percentage <b>loss</b> = loss ÷ buying price × 100</li><li>A loss of Sh 200 on Sh 2 000 is 200 ÷ 2 000 × 100 = 10%</li><li>Always divide by the buying price</li></ul>"
+        },
+        {
+         "t": "<h4>Selling price from profit</h4><ul class=\"pt\"><li>Selling price, buying price and <b>profit</b> are linked</li><li>Selling price = buying price + profit, and buying price = selling price − profit</li><li>A trader who wants 25% profit on goods that cost Sh 1 200 gets 25% of 1 200 = Sh 300, so the selling price is Sh 1 500</li><li>Profit and <b>loss</b> are always compared with the buying price</li></ul>"
         }
        ]
       },
       {
        "type": "npad",
-       "title": "Worked example 1 of 6",
+       "title": "Worked example 1 of 7",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 1 of 6",
+        "title": "Worked example 1 of 7",
         "diagram": "fb7_3_7_t1_0_3",
         "alabel": "Answer",
         "steps": [
@@ -1822,11 +2149,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 2 of 6",
+       "title": "Worked example 2 of 7",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 2 of 6",
+        "title": "Worked example 2 of 7",
         "diagram": "fb7_3_7_t1_1_3",
         "alabel": "Answer",
         "steps": [
@@ -1853,11 +2180,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 3 of 6",
+       "title": "Worked example 3 of 7",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 3 of 6",
+        "title": "Worked example 3 of 7",
         "diagram": "fb7_3_7_t1_2_3",
         "alabel": "Answer",
         "steps": [
@@ -1884,11 +2211,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 4 of 6",
+       "title": "Worked example 4 of 7",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 4 of 6",
+        "title": "Worked example 4 of 7",
         "diagram": "fb7_3_7_t1_3_3",
         "alabel": "Answer",
         "steps": [
@@ -1919,11 +2246,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 5 of 6",
+       "title": "Worked example 5 of 7",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 5 of 6",
+        "title": "Worked example 5 of 7",
         "diagram": "fb7_3_7_t1_4_3",
         "alabel": "Answer",
         "steps": [
@@ -1954,11 +2281,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 6 of 6",
+       "title": "Worked example 6 of 7",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 6 of 6",
+        "title": "Worked example 6 of 7",
         "diagram": "fb7_3_7_t1_5_3",
         "alabel": "Answer",
         "steps": [
@@ -1984,6 +2311,41 @@
        "steps": [
         {
          "t": "<div class=\"wk-q\"><i>Question</i><span>A trader buys a bag of maize for Sh 1 200.</span><span>At what price must she sell it to make a 25% profit?</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 7 of 7",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 7 of 7",
+        "diagram": "fb7_3_7_t1_6_3",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Selling price = 72 × 30 = 2 160",
+          "why": "Heaps times the price of one."
+         },
+         {
+          "line": "Profit = 2 160 − 1 800 = 360",
+          "why": "Selling price minus buying price."
+         },
+         {
+          "line": "% profit = 360 ÷ 1 800 × 100",
+          "why": "Based on the buying price."
+         },
+         {
+          "line": "= 20",
+          "why": "Work out."
+         }
+        ],
+        "answer": "Profit Sh 360; 20%"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A mama mboga buys a crate of tomatoes for Sh 1 800 and sells them in 72 heaps at Sh 30 each.</span><span>Find her profit and the percentage profit.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
         }
        ]
       },
@@ -2190,6 +2552,40 @@
          "t": "<ul class=\"pt\"><li><b>Profit</b> = 25% of Ksh 1200 = 25 ÷ 100 × 1200 = Ksh 300</li></ul>"
         }
        ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 7: Profit and loss as bars",
+       "pics": [
+        {
+         "img": "g7c_formula_ce883ed1",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<h4>Profit and loss as bars</h4><ul class=\"pt\"><li>Step 1</li><li>Draw a bar for the cost price (what was paid): Ksh 1800</li></ul>"
+        },
+        {
+         "t": "<ul class=\"pt\"><li>Step 2</li><li>Draw a bar for the selling price (what it was sold for): Ksh 30, drawn to the same scale</li></ul>"
+        },
+        {
+         "t": "<ul class=\"pt\"><li>Step 3</li><li>The difference between the bars is the <b>loss</b>: 1800 − 30 = Ksh 1770</li></ul>"
+        },
+        {
+         "t": "<ul class=\"pt\"><li>Step 4</li><li>Percentage <b>loss</b> = loss ÷ cost price × 100 = 1770 ÷ 1800 × 100 = 98.333%</li></ul>"
+        }
+       ]
       }
      ]
     },
@@ -2241,6 +2637,16 @@
          "work": [
           "10"
          ]
+        },
+        {
+         "q": "Goods cost Sh 1 200. Find the selling price for a 25% profit. Type the number.",
+         "a": [
+          "1500"
+         ],
+         "hint": "1 200 + 300.",
+         "work": [
+          "1500"
+         ]
         }
        ]
       }
@@ -2286,6 +2692,21 @@
              "% loss",
              "loss ÷ buying price × 100"
             ]
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How do we work out profit and loss?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "<b>Profit</b> = selling price − buying price (SP > BP).",
+            "<b>Loss</b> = buying price − selling price (SP < BP).",
+            "<b>% profit</b> = profit ÷ buying price × 100."
            ]
           }
          ]
@@ -2448,6 +2869,33 @@
             ]
            ],
            "a": "Sh 1 500"
+          },
+          {
+           "k": "wk",
+           "n": 7,
+           "q": [
+            "A mama mboga buys a crate of tomatoes for Sh 1 800 and sells them in 72 heaps at Sh 30 each.",
+            "Find her profit and the percentage profit."
+           ],
+           "steps": [
+            [
+             "Selling price = 72 × 30 = 2 160",
+             "Heaps times the price of one."
+            ],
+            [
+             "Profit = 2 160 − 1 800 = 360",
+             "Selling price minus buying price."
+            ],
+            [
+             "% profit = 360 ÷ 1 800 × 100",
+             "Based on the buying price."
+            ],
+            [
+             "= 20",
+             "Work out."
+            ]
+           ],
+           "a": "Profit Sh 360; 20%"
           }
          ]
         }
@@ -2465,7 +2913,7 @@
      "id": "t1q",
      "type": "quiz",
      "title": "Quick questions",
-     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
      "questions": [
       {
        "topic": "Profit and Loss",
@@ -2515,6 +2963,34 @@
        "topic": "Profit and Loss",
        "type": "tf",
        "q": "A loss is made when SP is less than BP.",
+       "answer": true
+      },
+      {
+       "topic": "Profit and Loss",
+       "q": "A radio bought at Sh 2 500 is sold at Sh 2 000. The loss is:",
+       "options": [
+        {
+         "text": "Sh 500",
+         "correct": true
+        },
+        {
+         "text": "Sh 4 500",
+         "correct": false
+        },
+        {
+         "text": "Sh 5 000",
+         "correct": false
+        },
+        {
+         "text": "Sh 20",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Profit and Loss",
+       "type": "tf",
+       "q": "Percentage profit is based on the buying price.",
        "answer": true
       }
      ]
@@ -2668,7 +3144,7 @@
        "title": "Discount: worked examples",
        "beats": [
         {
-         "say": "Now let us solve problems. Here are 3 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
+         "say": "Now let us solve problems. Here are 4 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
          "ops": [
           {
            "o": "w",
@@ -2693,7 +3169,7 @@
           },
           {
            "o": "w",
-           "t": "3 worked problems",
+           "t": "4 worked problems",
            "x": 640,
            "y": 230,
            "s": 48,
@@ -2726,7 +3202,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 1 of 3",
+           "t": "Worked example 1 of 4",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2842,7 +3318,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 2 of 3",
+           "t": "Worked example 2 of 4",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2958,7 +3434,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 3 of 3",
+           "t": "Worked example 3 of 4",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3051,6 +3527,122 @@
            "t": "Answer: 12.5%",
            "x": 90,
            "y": 419,
+           "s": 36,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Worked example 4. A shop gives a 15% discount on a school bag marked Sh 3 200. How much does Kamau pay?",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 4 of 4",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "A shop gives a 15% discount on a school bag marked Sh 3 200.",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "How much does Kamau pay?",
+           "x": 60,
+           "y": 169,
+           "s": 30,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. Discount = 15% of 3 200 = \\f{15|100} × 3 200. Percentage of the marked price.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Discount = 15% of 3 200 = \\f{15|100} × 3 200",
+           "x": 90,
+           "y": 263,
+           "s": 34,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. = 480. Work out.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "= 480",
+           "x": 90,
+           "y": 312,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Price paid = 3 200 − 480. Marked price minus discount.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Price paid = 3 200 − 480",
+           "x": 90,
+           "y": 361,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Step 4. = 2 720. Subtract.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "= 2 720",
+           "x": 90,
+           "y": 410,
+           "s": 34,
+           "c": "pink"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: Sh 2 720",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 425,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: Sh 2 720",
+           "x": 90,
+           "y": 465,
            "s": 36,
            "c": "green"
           }
@@ -3199,6 +3791,148 @@
          ]
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 4: Percentage of an amount",
+       "beats": [
+        {
+         "say": "Step 1. The whole amount is Ksh 3200: draw it as one bar, 100%.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Percentage of an amount",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            610,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "bx",
+           "x": 190,
+           "y": 250,
+           "w": 900,
+           "h": 78,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "Ksh 3200",
+           "x": 640.0,
+           "y": 228,
+           "s": 36,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. discount 15%: Ksh 480, which is 15% of the whole. Shade that part.",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 190,
+           "y": 250,
+           "w": 135.0,
+           "h": 78,
+           "c": "pink"
+          },
+          {
+           "o": "bx",
+           "x": 192,
+           "y": 252,
+           "w": 131.0,
+           "h": 74,
+           "c": "pink"
+          },
+          {
+           "o": "w",
+           "t": "discount 15%",
+           "x": 257.5,
+           "y": 368,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "480",
+           "x": 257.5,
+           "y": 300,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. the rest: Ksh 2720, which is 85% of the whole. Shade that part.",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 325.0,
+           "y": 250,
+           "w": 765.0,
+           "h": 78,
+           "c": "blue"
+          },
+          {
+           "o": "bx",
+           "x": 327.0,
+           "y": 252,
+           "w": 761.0,
+           "h": 74,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "the rest",
+           "x": 707.5,
+           "y": 368,
+           "s": 28,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "2720",
+           "x": 707.5,
+           "y": 300,
+           "s": 28,
+           "c": "blue",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Discount = 15% of Ksh 3200 = 15 ÷ 100 × 3200 = Ksh 480. Selling price = 3200 − 480 = Ksh 2720.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "discount = Ksh 480",
+           "x": 640,
+           "y": 440,
+           "s": 38,
+           "c": "yellow",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -3237,11 +3971,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 1 of 3",
+       "title": "Worked example 1 of 4",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 1 of 3",
+        "title": "Worked example 1 of 4",
         "diagram": "fb7_3_7_t2_0_3",
         "alabel": "Answer",
         "steps": [
@@ -3272,11 +4006,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 2 of 3",
+       "title": "Worked example 2 of 4",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 2 of 3",
+        "title": "Worked example 2 of 4",
         "diagram": "g7c_formula_8907d987",
         "alabel": "Answer",
         "steps": [
@@ -3307,11 +4041,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 3 of 3",
+       "title": "Worked example 3 of 4",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 3 of 3",
+        "title": "Worked example 3 of 4",
         "diagram": "g7c_formula_8907d987",
         "alabel": "Answer",
         "steps": [
@@ -3333,6 +4067,41 @@
        "steps": [
         {
          "t": "<div class=\"wk-q\"><i>Question</i><span>A pair of shoes costs Sh 1 200.</span><span>Wambui is given a discount of Sh 150.</span><span>Find the percentage discount.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 4 of 4",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 4 of 4",
+        "diagram": "fb7_3_7_t2_3_3",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Discount = 15% of 3 200 = 15/100 × 3 200",
+          "why": "Percentage of the marked price."
+         },
+         {
+          "line": "= 480",
+          "why": "Work out."
+         },
+         {
+          "line": "Price paid = 3 200 − 480",
+          "why": "Marked price minus discount."
+         },
+         {
+          "line": "= 2 720",
+          "why": "Subtract."
+         }
+        ],
+        "answer": "Sh 2 720"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A shop gives a 15% discount on a school bag marked Sh 3 200.</span><span>How much does Kamau pay?</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
         }
        ]
       },
@@ -3367,6 +4136,40 @@
         },
         {
          "t": "<ul class=\"pt\"><li><b>Discount</b> = 20% of Ksh 1500 = 20 ÷ 100 × 1500 = Ksh 300</li><li>Selling price = 1500 − 300 = Ksh 1200</li></ul>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 4: Percentage of an amount",
+       "pics": [
+        {
+         "img": "g7c_formula_8907d987",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<h4>Percentage of an amount</h4><ul class=\"pt\"><li>Step 1</li><li>The whole amount is Ksh 3200: draw it as one bar, 100%</li></ul>"
+        },
+        {
+         "t": "<ul class=\"pt\"><li>Step 2</li><li><b>discount</b> 15%: Ksh 480, which is 15% of the whole</li><li>Shade that part</li></ul>"
+        },
+        {
+         "t": "<ul class=\"pt\"><li>Step 3</li><li>the rest: Ksh 2720, which is 85% of the whole</li><li>Shade that part</li></ul>"
+        },
+        {
+         "t": "<ul class=\"pt\"><li><b>Discount</b> = 15% of Ksh 3200 = 15 ÷ 100 × 3200 = Ksh 480</li><li>Selling price = 3200 − 480 = Ksh 2720</li></ul>"
         }
        ]
       }
@@ -3535,6 +4338,33 @@
             ]
            ],
            "a": "12.5%"
+          },
+          {
+           "k": "wk",
+           "n": 4,
+           "q": [
+            "A shop gives a 15% discount on a school bag marked Sh 3 200.",
+            "How much does Kamau pay?"
+           ],
+           "steps": [
+            [
+             "Discount = 15% of 3 200 = \\f{15|100} × 3 200",
+             "Percentage of the marked price."
+            ],
+            [
+             "= 480",
+             "Work out."
+            ],
+            [
+             "Price paid = 3 200 − 480",
+             "Marked price minus discount."
+            ],
+            [
+             "= 2 720",
+             "Subtract."
+            ]
+           ],
+           "a": "Sh 2 720"
           }
          ]
         }
@@ -4800,6 +5630,70 @@
          ],
          "clear": true,
          "full": "Postal charges depend on the mass of the letter or parcel and the destination. If a letter up to 20 g costs Sh 50 and each extra 20 g costs Sh 20, then a letter of 55 g has three parts of 20 g: Sh 50 + 2 × Sh 20 = Sh 90. The post office also charges for registered mail."
+        },
+        {
+         "say": "Many bills include Value Added Tax (VAT). VAT in Kenya is charged at 16% on most goods. A bill of Sh 2 000 before tax has VAT of 16% of 2 000 = Sh 320, so the total is Sh 2 320.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "VAT on a bill",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            370,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "VAT = 16%",
+           "x": 640,
+           "y": 180,
+           "s": 52,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "16% of 2 000 = 320",
+           "x": 640,
+           "y": 247,
+           "s": 52,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "total = 2 000 + 320",
+           "x": 640,
+           "y": 314,
+           "s": 52,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "total = Sh 2 320",
+           "x": 640,
+           "y": 381,
+           "s": 52,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "full": "Many bills include Value Added Tax (VAT). VAT in Kenya is charged at 16% on most goods. A bill of Sh 2 000 before tax has VAT of 16% of 2 000 = Sh 320, so the total is Sh 2 320. To read a bill, find each item, its quantity, its price and its amount; check that the amounts add up to the total."
         }
        ]
       },
@@ -4808,7 +5702,7 @@
        "title": "Bills and Postal Charges: worked examples",
        "beats": [
         {
-         "say": "Now let us solve problems. Here are 4 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
+         "say": "Now let us solve problems. Here are 5 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
          "ops": [
           {
            "o": "w",
@@ -4833,7 +5727,7 @@
           },
           {
            "o": "w",
-           "t": "4 worked problems",
+           "t": "5 worked problems",
            "x": 640,
            "y": 230,
            "s": 48,
@@ -4866,7 +5760,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 1 of 4",
+           "t": "Worked example 1 of 5",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -4969,7 +5863,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 2 of 4",
+           "t": "Worked example 2 of 5",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -5072,7 +5966,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 3 of 4",
+           "t": "Worked example 3 of 5",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -5196,7 +6090,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 4 of 4",
+           "t": "Worked example 4 of 5",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -5300,6 +6194,122 @@
           {
            "o": "w",
            "t": "Answer: Total Sh 205",
+           "x": 90,
+           "y": 465,
+           "s": 36,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Worked example 5. A shop bill before tax is Sh 2 000. VAT at 16% is added. Find the total to pay.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 5 of 5",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "A shop bill before tax is Sh 2 000. VAT at 16% is added. Find",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "the total to pay.",
+           "x": 60,
+           "y": 169,
+           "s": 30,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. VAT = 16% of 2 000 = \\f{16|100} × 2 000. Percentage of the price.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "VAT = 16% of 2 000 = \\f{16|100} × 2 000",
+           "x": 90,
+           "y": 263,
+           "s": 34,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. = 320. Work out.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "= 320",
+           "x": 90,
+           "y": 312,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Total = 2 000 + 320. Price plus VAT.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Total = 2 000 + 320",
+           "x": 90,
+           "y": 361,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Step 4. = 2 320. Add.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "= 2 320",
+           "x": 90,
+           "y": 410,
+           "s": 34,
+           "c": "pink"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: Sh 2 320",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 425,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: Sh 2 320",
            "x": 90,
            "y": 465,
            "s": 36,
@@ -5562,16 +6572,19 @@
         },
         {
          "t": "<h4>Postal charges</h4><ul class=\"pt\"><li><b>Postal charges</b> depend on the mass of the letter or parcel and the destination</li><li>If a letter up to 20 g costs Sh 50 and each extra 20 g costs Sh 20, then a letter of 55 g has three parts of 20 g: Sh 50 + 2 × Sh 20 = Sh 90</li><li>The post office also charges for registered mail</li></ul>"
+        },
+        {
+         "t": "<h4>VAT on a bill</h4><ul class=\"pt\"><li>Many bills include Value Added Tax (<b>VAT</b>)</li><li>VAT in Kenya is charged at 16% on most goods</li><li>A <b>bill</b> of Sh 2 000 before tax has VAT of 16% of 2 000 = Sh 320, so the total is Sh 2 320</li><li>To read a bill, find each item, its quantity, its price and its amount</li><li>Check that the amounts add up to the total</li></ul>"
         }
        ]
       },
       {
        "type": "npad",
-       "title": "Worked example 1 of 4",
+       "title": "Worked example 1 of 5",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 1 of 4",
+        "title": "Worked example 1 of 5",
         "diagram": "g7c_table_d110aecf",
         "alabel": "Answer",
         "steps": [
@@ -5598,11 +6611,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 2 of 4",
+       "title": "Worked example 2 of 5",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 2 of 4",
+        "title": "Worked example 2 of 5",
         "diagram": "g7c_table_d110aecf",
         "alabel": "Answer",
         "steps": [
@@ -5629,11 +6642,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 3 of 4",
+       "title": "Worked example 3 of 5",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 3 of 4",
+        "title": "Worked example 3 of 5",
         "diagram": "g7c_table_d110aecf",
         "alabel": "Answer",
         "steps": [
@@ -5664,11 +6677,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 4 of 4",
+       "title": "Worked example 4 of 5",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 4 of 4",
+        "title": "Worked example 4 of 5",
         "diagram": "g7c_table_d110aecf",
         "alabel": "Answer",
         "steps": [
@@ -5694,6 +6707,41 @@
        "steps": [
         {
          "t": "<div class=\"wk-q\"><i>Question</i><span>Prepare a bill for: 3 exercise books at Sh 45 each, 2 pens at Sh 20 each and 1 ruler at Sh 30.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 5 of 5",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 5 of 5",
+        "diagram": "g7c_table_d110aecf",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "VAT = 16% of 2 000 = 16/100 × 2 000",
+          "why": "Percentage of the price."
+         },
+         {
+          "line": "= 320",
+          "why": "Work out."
+         },
+         {
+          "line": "Total = 2 000 + 320",
+          "why": "Price plus VAT."
+         },
+         {
+          "line": "= 2 320",
+          "why": "Add."
+         }
+        ],
+        "answer": "Sh 2 320"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A shop bill before tax is Sh 2 000.</span><span>VAT at 16% is added.</span><span>Find the total to pay.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
         }
        ]
       },
@@ -5789,6 +6837,16 @@
          "work": [
           "90"
          ]
+        },
+        {
+         "q": "Find the VAT at 16% on goods costing Sh 2 000. Type the number.",
+         "a": [
+          "320"
+         ],
+         "hint": "16 ÷ 100 × 2 000.",
+         "work": [
+          "320"
+         ]
         }
        ]
       }
@@ -5817,6 +6875,21 @@
             "A <b>bill</b> lists items, quantity, price and the <b>total</b>.",
             "Utility bills: <b>units × rate + fixed charge</b>.",
             "Postal charges depend on <b>mass</b> and <b>destination</b>."
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How do we read and prepare bills?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "A bill lists <b>item, quantity, price and amount</b>.",
+            "Amount = <b>quantity × price</b>; add them for the total.",
+            "<b>VAT</b> is a percentage added to the price."
            ]
           }
          ]
@@ -5924,6 +6997,34 @@
             ]
            ],
            "a": "Total Sh 205"
+          },
+          {
+           "k": "wk",
+           "n": 5,
+           "q": [
+            "A shop bill before tax is Sh 2 000.",
+            "VAT at 16% is added.",
+            "Find the total to pay."
+           ],
+           "steps": [
+            [
+             "VAT = 16% of 2 000 = \\f{16|100} × 2 000",
+             "Percentage of the price."
+            ],
+            [
+             "= 320",
+             "Work out."
+            ],
+            [
+             "Total = 2 000 + 320",
+             "Price plus VAT."
+            ],
+            [
+             "= 2 320",
+             "Add."
+            ]
+           ],
+           "a": "Sh 2 320"
           }
          ]
         },
@@ -5994,7 +7095,7 @@
      "id": "t4q",
      "type": "quiz",
      "title": "Quick questions",
-     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
      "questions": [
       {
        "topic": "Bills and Postal Charges",
@@ -6044,6 +7145,34 @@
        "topic": "Bills and Postal Charges",
        "type": "tf",
        "q": "Postal charges depend on the mass of the parcel.",
+       "answer": true
+      },
+      {
+       "topic": "Bills and Postal Charges",
+       "q": "Sh 2 000 plus 16% VAT is:",
+       "options": [
+        {
+         "text": "Sh 2 320",
+         "correct": true
+        },
+        {
+         "text": "Sh 2 016",
+         "correct": false
+        },
+        {
+         "text": "Sh 2 160",
+         "correct": false
+        },
+        {
+         "text": "Sh 2 032",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Bills and Postal Charges",
+       "type": "tf",
+       "q": "The total on a bill is the sum of the amounts.",
        "answer": true
       }
      ]
@@ -7049,6 +8178,28 @@
     ]
    },
    {
+    "topic": "Profit and Loss",
+    "q": "A radio bought at Sh 2 500 is sold at Sh 2 000. The loss is:",
+    "options": [
+     {
+      "text": "Sh 500",
+      "correct": true
+     },
+     {
+      "text": "Sh 4 500",
+      "correct": false
+     },
+     {
+      "text": "Sh 5 000",
+      "correct": false
+     },
+     {
+      "text": "Sh 20",
+      "correct": false
+     }
+    ]
+   },
+   {
     "topic": "Discount",
     "q": "Marked Sh 500, sold Sh 450. The discount is:",
     "options": [
@@ -7176,6 +8327,28 @@
      },
      {
       "text": "Sh 100",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Bills and Postal Charges",
+    "q": "Sh 2 000 plus 16% VAT is:",
+    "options": [
+     {
+      "text": "Sh 2 320",
+      "correct": true
+     },
+     {
+      "text": "Sh 2 016",
+      "correct": false
+     },
+     {
+      "text": "Sh 2 160",
+      "correct": false
+     },
+     {
+      "text": "Sh 2 032",
       "correct": false
      }
     ]

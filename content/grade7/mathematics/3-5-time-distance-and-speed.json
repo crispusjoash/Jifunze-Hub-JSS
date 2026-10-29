@@ -53,6 +53,10 @@
   {
    "term": "m/s",
    "def": "Metres per second, a unit of speed."
+  },
+  {
+   "term": "Average speed",
+   "def": "The total distance divided by the total time."
   }
  ],
  "topics": [
@@ -195,6 +199,70 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Time can be written on the 12-hour clock with a.m. and p.m., or on the 24-hour clock with four digits. After 12 noon add 12 to the hour: 3:25 p.m. is 15:25. Midnight is 00:00. A timetable lists times in the 24-hour form.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "12-hour and 24-hour clocks",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            682,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "3:25 p.m. = 15:25",
+           "x": 640,
+           "y": 180,
+           "s": 46,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "07:40 a.m. = 07:40",
+           "x": 640,
+           "y": 239,
+           "s": 46,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "midnight = 00:00",
+           "x": 640,
+           "y": 298,
+           "s": 46,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "time taken = end − start",
+           "x": 640,
+           "y": 357,
+           "s": 46,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "full": "Time can be written on the 12-hour clock with a.m. and p.m., or on the 24-hour clock with four digits. After 12 noon add 12 to the hour: 3:25 p.m. is 15:25. Midnight is 00:00. A timetable lists times in the 24-hour form. To find how long a journey takes, subtract the start from the end, working in hours and minutes."
         }
        ]
       },
@@ -765,6 +833,12 @@
         },
         {
          "t": "<h4>24-hour clock</h4><ul class=\"pt\"><li>The <b>24-hour clock</b> avoids am and pm</li><li>3:30 pm is 15:30 and 7:45 am is 07:45</li><li>To find a time difference, subtract: from 09:20 to 13:05 is 3 hours 45 minutes</li><li>A journey starting at 08:15 and lasting 2 h 50 min ends at 11:05</li></ul>"
+        },
+        {
+         "t": "<h4>12-hour and 24-hour clocks</h4><ul class=\"pt\"><li>Time can be written on the 12-hour clock with a.m</li><li>and p.m., or on the <b>24-hour clock</b> with four digits</li><li>After 12 noon add 12 to the hour: 3:25 p.m</li><li>is 15:25</li><li>Midnight is 00:00</li><li>A timetable lists times in the 24-hour form</li></ul>"
+        },
+        {
+         "t": "<h4>12-hour and 24-hour clocks</h4><ul class=\"pt\"><li>To find how long a journey takes, subtract the start from the end, working in hours and minutes</li></ul>"
         }
        ]
       },
@@ -954,6 +1028,16 @@
          "work": [
           "215"
          ]
+        },
+        {
+         "q": "Write 8:15 p.m. in 24-hour time. Type it like 15:25.",
+         "a": [
+          "20:15"
+         ],
+         "hint": "Add 12 to 8.",
+         "work": [
+          "20:15"
+         ]
         }
        ]
       }
@@ -1002,6 +1086,38 @@
             [
              "pm to 24 hour",
              "add 12 hours"
+            ]
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How do we change between 12-hour and 24-hour time?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "table",
+           "cols": [
+            "12-hour",
+            "24-hour"
+           ],
+           "rows": [
+            [
+             "6:30 a.m.",
+             "06:30"
+            ],
+            [
+             "12 noon",
+             "12:00"
+            ],
+            [
+             "3:25 p.m.",
+             "15:25"
+            ],
+            [
+             "11:45 p.m.",
+             "23:45"
             ]
            ]
           }
@@ -1129,7 +1245,7 @@
      "id": "t1q",
      "type": "quiz",
      "title": "Quick questions",
-     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
      "questions": [
       {
        "topic": "Time and Its Units",
@@ -1179,6 +1295,34 @@
        "topic": "Time and Its Units",
        "type": "tf",
        "q": "1 hour is 60 minutes.",
+       "answer": true
+      },
+      {
+       "topic": "Time and Its Units",
+       "q": "18:40 is the same as:",
+       "options": [
+        {
+         "text": "6:40 p.m.",
+         "correct": true
+        },
+        {
+         "text": "6:40 a.m.",
+         "correct": false
+        },
+        {
+         "text": "8:40 p.m.",
+         "correct": false
+        },
+        {
+         "text": "4:40 p.m.",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Time and Its Units",
+       "type": "tf",
+       "q": "00:00 is midnight.",
        "answer": true
       }
      ]
@@ -1324,6 +1468,70 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Speed tells us how fast something moves. Speed = distance ÷ time. The units are written with a slash: km/h means kilometres per hour and m/s means metres per second.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Speed, distance and time",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            634,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "speed = distance ÷ time",
+           "x": 640,
+           "y": 180,
+           "s": 46,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "distance = speed × time",
+           "x": 640,
+           "y": 239,
+           "s": 46,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "time = distance ÷ speed",
+           "x": 640,
+           "y": 298,
+           "s": 46,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "km/h and m/s",
+           "x": 640,
+           "y": 357,
+           "s": 46,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "full": "Speed tells us how fast something moves. Speed = distance ÷ time. The units are written with a slash: km/h means kilometres per hour and m/s means metres per second. The three quantities can be remembered with a triangle: cover the one you want. distance = speed × time and time = distance ÷ speed."
         }
        ]
       },
@@ -2367,6 +2575,12 @@
         },
         {
          "t": "<h4>Distance and time</h4><ul class=\"pt\"><li><b>Speed</b> can also be in metres per second</li><li>An athlete runs 100 m in 20 s, so speed = 100 ÷ 20 = 5 <b>m/s</b></li><li>The same formula gives <b>distance</b> = speed × time and time = distance ÷ speed</li><li>A car at 80 <b>km/h</b> for 2.5 hours covers 80 × 2.5 = 200 km</li></ul>"
+        },
+        {
+         "t": "<h4>Speed, distance and time</h4><ul class=\"pt\"><li><b>Speed</b> tells us how fast something moves</li><li>Speed = <b>distance</b> ÷ time</li><li>The units are written with a slash: <b>km/h</b> means kilometres per hour and <b>m/s</b> means metres per second</li><li>The three quantities can be remembered with a triangle: cover the one you want</li></ul>"
+        },
+        {
+         "t": "<h4>Speed, distance and time</h4><ul class=\"pt\"><li><b>distance</b> = <b>speed</b> × time and time = distance ÷ speed</li></ul>"
         }
        ]
       },
@@ -2699,6 +2913,16 @@
          "work": [
           "3"
          ]
+        },
+        {
+         "q": "A cyclist covers 36 km in 3 hours. Find the speed in km/h.",
+         "a": [
+          "12"
+         ],
+         "hint": "36 ÷ 3.",
+         "work": [
+          "12"
+         ]
         }
        ]
       }
@@ -2727,6 +2951,21 @@
             "<b>Speed = distance ÷ time</b>.",
             "<b>Distance = speed × time</b>.",
             "<b>Time = distance ÷ speed</b>. Use km/h with km and hours; m/s with metres and seconds."
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How do we work out speed?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "<b>Speed = distance ÷ time</b>.",
+            "<b>Distance = speed × time</b>; <b>time = distance ÷ speed</b>.",
+            "Use the <b>same units</b> for distance and time."
            ]
           }
          ]
@@ -2912,7 +3151,7 @@
      "id": "t2q",
      "type": "quiz",
      "title": "Quick questions",
-     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
      "questions": [
       {
        "topic": "Units of Distance and Speed",
@@ -2954,6 +3193,34 @@
         },
         {
          "text": "6 km/h",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Units of Distance and Speed",
+       "type": "tf",
+       "q": "Distance = speed × time.",
+       "answer": true
+      },
+      {
+       "topic": "Units of Distance and Speed",
+       "q": "A car travels 160 km in 2 hours. Its speed is:",
+       "options": [
+        {
+         "text": "80 km/h",
+         "correct": true
+        },
+        {
+         "text": "320 km/h",
+         "correct": false
+        },
+        {
+         "text": "8 km/h",
+         "correct": false
+        },
+        {
+         "text": "160 km/h",
          "correct": false
         }
        ]
@@ -3115,7 +3382,7 @@
        "title": "Converting Speed: worked examples",
        "beats": [
         {
-         "say": "Now let us solve problems. Here are 3 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
+         "say": "Now let us solve problems. Here are 4 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
          "ops": [
           {
            "o": "w",
@@ -3140,7 +3407,7 @@
           },
           {
            "o": "w",
-           "t": "3 worked problems",
+           "t": "4 worked problems",
            "x": 640,
            "y": 230,
            "s": 48,
@@ -3173,7 +3440,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 1 of 3",
+           "t": "Worked example 1 of 4",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3268,7 +3535,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 2 of 3",
+           "t": "Worked example 2 of 4",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3350,7 +3617,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 3 of 3",
+           "t": "Worked example 3 of 4",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3452,6 +3719,88 @@
            "c": "green"
           }
          ]
+        },
+        {
+         "say": "Worked example 4. A cheetah runs at 28 m/s. Find its speed in km/h.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 4 of 4",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "A cheetah runs at 28 m/s. Find its speed in km/h.",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. Metres in one hour = 28 × 3 600 = 100 800. 3 600 seconds in an hour.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Metres in one hour = 28 × 3 600 = 100 800",
+           "x": 90,
+           "y": 229,
+           "s": 34,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. 100 800 m = 100.8 km. Metres to kilometres.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "100 800 m = 100.8 km",
+           "x": 90,
+           "y": 279,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 100.8 km/h",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 295,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: 100.8 km/h",
+           "x": 90,
+           "y": 335,
+           "s": 36,
+           "c": "green"
+          }
+         ]
         }
        ]
       }
@@ -3492,11 +3841,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 1 of 3",
+       "title": "Worked example 1 of 4",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 1 of 3",
+        "title": "Worked example 1 of 4",
         "diagram": "g7c_formula_8db1d798",
         "alabel": "Answer",
         "steps": [
@@ -3523,11 +3872,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 2 of 3",
+       "title": "Worked example 2 of 4",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 2 of 3",
+        "title": "Worked example 2 of 4",
         "diagram": "g7c_formula_8db1d798",
         "alabel": "Answer",
         "steps": [
@@ -3550,11 +3899,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 3 of 3",
+       "title": "Worked example 3 of 4",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 3 of 3",
+        "title": "Worked example 3 of 4",
         "diagram": "g7c_formula_8db1d798",
         "alabel": "Answer",
         "steps": [
@@ -3580,6 +3929,33 @@
        "steps": [
         {
          "t": "<div class=\"wk-q\"><i>Question</i><span>Convert 90 km/h to m/s, and 5 m/s to km/h.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 4 of 4",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 4 of 4",
+        "diagram": "g7c_formula_8db1d798",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Metres in one hour = 28 × 3 600 = 100 800",
+          "why": "3 600 seconds in an hour."
+         },
+         {
+          "line": "100 800 m = 100.8 km",
+          "why": "Metres to kilometres."
+         }
+        ],
+        "answer": "100.8 km/h"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A cheetah runs at 28 m/s.</span><span>Find its speed in km/h.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
         }
        ]
       }
@@ -3747,6 +4123,25 @@
             ]
            ],
            "a": "25 m/s and 18 km/h"
+          },
+          {
+           "k": "wk",
+           "n": 4,
+           "q": [
+            "A cheetah runs at 28 m/s.",
+            "Find its speed in km/h."
+           ],
+           "steps": [
+            [
+             "Metres in one hour = 28 × 3 600 = 100 800",
+             "3 600 seconds in an hour."
+            ],
+            [
+             "100 800 m = 100.8 km",
+             "Metres to kilometres."
+            ]
+           ],
+           "a": "100.8 km/h"
           }
          ]
         }
@@ -3960,6 +4355,70 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Average speed is the total distance divided by the total time, including any stops. It is not the average of the speeds.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Average speed",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            370,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "average = total distance ÷ total time",
+           "x": 640,
+           "y": 180,
+           "s": 34,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "60 + 120 = 180 km",
+           "x": 640,
+           "y": 224,
+           "s": 34,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "1 + 3 = 4 hours",
+           "x": 640,
+           "y": 268,
+           "s": 34,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "180 ÷ 4 = 45 km/h",
+           "x": 640,
+           "y": 312,
+           "s": 34,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "full": "Average speed is the total distance divided by the total time, including any stops. It is not the average of the speeds. A bus travels 60 km in 1 hour and 120 km in 3 hours: total distance 180 km and total time 4 hours, so the average speed is 180 ÷ 4 = 45 km/h, not (60 + 40) ÷ 2."
         }
        ]
       },
@@ -3968,7 +4427,7 @@
        "title": "Time, Distance and Speed in Real Life: worked examples",
        "beats": [
         {
-         "say": "Now let us solve problems. Here are 4 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
+         "say": "Now let us solve problems. Here are 5 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
          "ops": [
           {
            "o": "w",
@@ -3993,7 +4452,7 @@
           },
           {
            "o": "w",
-           "t": "4 worked problems",
+           "t": "5 worked problems",
            "x": 640,
            "y": 230,
            "s": 48,
@@ -4026,7 +4485,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 1 of 4",
+           "t": "Worked example 1 of 5",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -4116,7 +4575,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 2 of 4",
+           "t": "Worked example 2 of 5",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -4232,7 +4691,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 3 of 4",
+           "t": "Worked example 3 of 5",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -4335,7 +4794,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 4 of 4",
+           "t": "Worked example 4 of 5",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -4420,6 +4879,122 @@
            "t": "Answer: 60 km/h",
            "x": 90,
            "y": 385,
+           "s": 36,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Worked example 5. A train leaves Nairobi at 08:30 and arrives in Mombasa at 14:15. The distance is 460 km. Find its average speed.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 5 of 5",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "A train leaves Nairobi at 08:30 and arrives in Mombasa at",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "14:15. The distance is 460 km. Find its average speed.",
+           "x": 60,
+           "y": 169,
+           "s": 30,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. Time taken: 08:30 to 14:15 = 5 h 45 min. 08:30 to 13:30 is 5 h, then 45 min more.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Time taken: 08:30 to 14:15 = 5 h 45 min",
+           "x": 90,
+           "y": 263,
+           "s": 34,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. 5 h 45 min = 5.75 h. 45 ÷ 60 = 0.75.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "5 h 45 min = 5.75 h",
+           "x": 90,
+           "y": 312,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Speed = 460 ÷ 5.75. Distance ÷ time.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Speed = 460 ÷ 5.75",
+           "x": 90,
+           "y": 361,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Step 4. = 80. 5.75 × 80 = 460.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "= 80",
+           "x": 90,
+           "y": 410,
+           "s": 34,
+           "c": "pink"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 80 km/h",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 425,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: 80 km/h",
+           "x": 90,
+           "y": 465,
            "s": 36,
            "c": "green"
           }
@@ -4571,16 +5146,22 @@
         },
         {
          "t": "<h4>Average speed</h4><ul class=\"pt\"><li>Two parts of a journey: 60 km at 30 <b>km/h</b> takes 2 h and 120 km at 60 km/h takes 2 h</li><li>Total 180 km in 4 h, so the <b>average speed</b> is 45 km/h</li><li>This is not (30 + 60) ÷ 2 unless the times are equal</li><li>Fuel, safety and planning use <b>speed</b> too</li></ul>"
+        },
+        {
+         "t": "<h4>Average speed</h4><ul class=\"pt\"><li><b>Average speed</b> is the total <b>distance</b> divided by the total time, including any stops</li><li>It is not the average of the speeds</li></ul>"
+        },
+        {
+         "t": "<h4>Average speed</h4><ul class=\"pt\"><li>A bus travels 60 km in 1 hour and 120 km in 3 hours:<ul><li>total <b>distance</b> 180 km and total time 4 hours</li><li>so the <b>average speed</b> is 180 ÷ 4 = 45 <b>km/h</b></li><li>not (60 + 40) ÷ 2</li></ul></li></ul>"
         }
        ]
       },
       {
        "type": "npad",
-       "title": "Worked example 1 of 4",
+       "title": "Worked example 1 of 5",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 1 of 4",
+        "title": "Worked example 1 of 5",
         "diagram": "g7c_trio_878d6bf0",
         "alabel": "Answer",
         "steps": [
@@ -4603,11 +5184,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 2 of 4",
+       "title": "Worked example 2 of 5",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 2 of 4",
+        "title": "Worked example 2 of 5",
         "diagram": "fb7_3_5_t4_1_2",
         "alabel": "Answer",
         "steps": [
@@ -4638,11 +5219,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 3 of 4",
+       "title": "Worked example 3 of 5",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 3 of 4",
+        "title": "Worked example 3 of 5",
         "diagram": "g7c_trio_878d6bf0",
         "alabel": "Answer",
         "steps": [
@@ -4669,11 +5250,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 4 of 4",
+       "title": "Worked example 4 of 5",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 4 of 4",
+        "title": "Worked example 4 of 5",
         "diagram": "g7c_trio_878d6bf0",
         "alabel": "Answer",
         "steps": [
@@ -4695,6 +5276,41 @@
        "steps": [
         {
          "t": "<div class=\"wk-q\"><i>Question</i><span>A lorry covers 45 km in 45 minutes.</span><span>Find its speed in km/h.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 5 of 5",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 5 of 5",
+        "diagram": "g7c_trio_878d6bf0",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Time taken: 08:30 to 14:15 = 5 h 45 min",
+          "why": "08:30 to 13:30 is 5 h, then 45 min more."
+         },
+         {
+          "line": "5 h 45 min = 5.75 h",
+          "why": "45 ÷ 60 = 0.75."
+         },
+         {
+          "line": "Speed = 460 ÷ 5.75",
+          "why": "Distance ÷ time."
+         },
+         {
+          "line": "= 80",
+          "why": "5.75 × 80 = 460."
+         }
+        ],
+        "answer": "80 km/h"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A train leaves Nairobi at 08:30 and arrives in Mombasa at 14:15.</span><span>The distance is 460 km.</span><span>Find its average speed.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
         }
        ]
       },
@@ -4779,6 +5395,16 @@
          "work": [
           "720"
          ]
+        },
+        {
+         "q": "A bus travels 60 km in 1 hour and 120 km in 3 hours. Find the average speed in km/h.",
+         "a": [
+          "45"
+         ],
+         "hint": "180 ÷ 4.",
+         "work": [
+          "45"
+         ]
         }
        ]
       }
@@ -4807,6 +5433,21 @@
             "<b>Journeys</b>: find arrival times and travel times.",
             "<b>Average speed</b> = total distance ÷ total time.",
             "<b>Sports</b>: running and cycling speeds."
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How do we use speed in real life?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "<b>Average speed</b> = total distance ÷ total time.",
+            "Include the time for <b>stops</b>.",
+            "Change the <b>units</b> before you divide."
            ]
           }
          ]
@@ -4907,6 +5548,34 @@
             ]
            ],
            "a": "60 km/h"
+          },
+          {
+           "k": "wk",
+           "n": 5,
+           "q": [
+            "A train leaves Nairobi at 08:30 and arrives in Mombasa at 14:15.",
+            "The distance is 460 km.",
+            "Find its average speed."
+           ],
+           "steps": [
+            [
+             "Time taken: 08:30 to 14:15 = 5 h 45 min",
+             "08:30 to 13:30 is 5 h, then 45 min more."
+            ],
+            [
+             "5 h 45 min = 5.75 h",
+             "45 ÷ 60 = 0.75."
+            ],
+            [
+             "Speed = 460 ÷ 5.75",
+             "Distance ÷ time."
+            ],
+            [
+             "= 80",
+             "5.75 × 80 = 460."
+            ]
+           ],
+           "a": "80 km/h"
           }
          ]
         }
@@ -4924,7 +5593,7 @@
      "id": "t4q",
      "type": "quiz",
      "title": "Quick questions",
-     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
      "questions": [
       {
        "topic": "Time, Distance and Speed in Real Life",
@@ -4974,6 +5643,34 @@
        "topic": "Time, Distance and Speed in Real Life",
        "type": "tf",
        "q": "We can find travel time from distance and speed.",
+       "answer": true
+      },
+      {
+       "topic": "Time, Distance and Speed in Real Life",
+       "q": "A runner runs 300 m in 50 s. His speed is:",
+       "options": [
+        {
+         "text": "6 m/s",
+         "correct": true
+        },
+        {
+         "text": "15 m/s",
+         "correct": false
+        },
+        {
+         "text": "0.17 m/s",
+         "correct": false
+        },
+        {
+         "text": "60 m/s",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Time, Distance and Speed in Real Life",
+       "type": "tf",
+       "q": "Average speed is the total distance divided by the total time.",
        "answer": true
       }
      ]
@@ -5049,6 +5746,28 @@
     ]
    },
    {
+    "topic": "Time and Its Units",
+    "q": "18:40 is the same as:",
+    "options": [
+     {
+      "text": "6:40 p.m.",
+      "correct": true
+     },
+     {
+      "text": "6:40 a.m.",
+      "correct": false
+     },
+     {
+      "text": "8:40 p.m.",
+      "correct": false
+     },
+     {
+      "text": "4:40 p.m.",
+      "correct": false
+     }
+    ]
+   },
+   {
     "topic": "Units of Distance and Speed",
     "q": "Speed = ",
     "options": [
@@ -5088,6 +5807,28 @@
      },
      {
       "text": "6 km/h",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Units of Distance and Speed",
+    "q": "A car travels 160 km in 2 hours. Its speed is:",
+    "options": [
+     {
+      "text": "80 km/h",
+      "correct": true
+     },
+     {
+      "text": "320 km/h",
+      "correct": false
+     },
+     {
+      "text": "8 km/h",
+      "correct": false
+     },
+     {
+      "text": "160 km/h",
       "correct": false
      }
     ]
@@ -5176,6 +5917,28 @@
      },
      {
       "text": "11:40",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Time, Distance and Speed in Real Life",
+    "q": "A runner runs 300 m in 50 s. His speed is:",
+    "options": [
+     {
+      "text": "6 m/s",
+      "correct": true
+     },
+     {
+      "text": "15 m/s",
+      "correct": false
+     },
+     {
+      "text": "0.17 m/s",
+      "correct": false
+     },
+     {
+      "text": "60 m/s",
       "correct": false
      }
     ]

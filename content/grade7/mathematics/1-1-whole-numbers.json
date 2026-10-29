@@ -58,6 +58,14 @@
   {
    "term": "Cheque",
    "def": "A paper that tells a bank to pay a sum of money, with the amount written in words and in figures."
+  },
+  {
+   "term": "Natural numbers",
+   "def": "The counting numbers 1, 2, 3, …"
+  },
+  {
+   "term": "Expanded form",
+   "def": "A number written as the sum of the total values of its digits."
   }
  ],
  "topics": [
@@ -202,6 +210,134 @@
          ],
          "clear": true,
          "full": "Total value is the digit times its place value. In 4 592 360 the digit 9 is in the ten thousands place, so its total value is 9 × 10 000 = 90 000. The digit 2 has total value 2 × 1 000 = 2 000. A number is the sum of the total values of its digits."
+        },
+        {
+         "say": "To compare whole numbers, first count the digits: the number with more digits is bigger. If the digit counts are the same, compare the digits from the left, one place at a time.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Comparing numbers",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            466,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "more digits = bigger",
+           "x": 640,
+           "y": 180,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "same digits: compare from the left",
+           "x": 640,
+           "y": 232,
+           "s": 40,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "4 582 000 > 4 579 999",
+           "x": 640,
+           "y": 284,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "use < and > to write it",
+           "x": 640,
+           "y": 336,
+           "s": 40,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "full": "To compare whole numbers, first count the digits: the number with more digits is bigger. If the digit counts are the same, compare the digits from the left, one place at a time. For example 4 582 000 is greater than 4 579 999: the first two digits are equal, and then 8 is greater than 7 in the ten thousands place."
+        },
+        {
+         "say": "A number can be written in expanded form to show the total value of every digit. 3 405 070 = 3 000 000 + 400 000 + 5 000 + 70. A zero holds a place, so no value is written for it.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Expanded form",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            370,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "3 405 070",
+           "x": 640,
+           "y": 180,
+           "s": 46,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "= 3 000 000 + 400 000",
+           "x": 640,
+           "y": 239,
+           "s": 46,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "+ 5 000 + 70",
+           "x": 640,
+           "y": 298,
+           "s": 46,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "a zero holds the place",
+           "x": 640,
+           "y": 357,
+           "s": 46,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "full": "A number can be written in expanded form to show the total value of every digit. 3 405 070 = 3 000 000 + 400 000 + 5 000 + 70. A zero holds a place, so no value is written for it. We can also read it back: three million, four hundred and five thousand, and seventy."
         }
        ]
       },
@@ -2414,6 +2550,12 @@
         },
         {
          "t": "<h4>Total value</h4><ul class=\"pt\"><li><b>Total value</b> is the digit times its <b>place value</b></li><li>In 4 592 360 the digit 9 is in the ten thousands place, so its total value is 9 × 10 000 = 90 000</li><li>The digit 2 has total value 2 × 1 000 = 2 000</li><li>A number is the sum of the total values of its digits</li></ul>"
+        },
+        {
+         "t": "<h4>Comparing numbers</h4><ul class=\"pt\"><li>To compare whole numbers, first count the digits: the number with more digits is bigger</li><li>If the digit counts are the same, compare the digits from the left, one place at a time</li><li>For example 4 582 000 is greater than 4 579 999: the first two digits are equal, and then 8 is greater than 7 in the ten thousands place</li></ul>"
+        },
+        {
+         "t": "<h4>Expanded form</h4><ul class=\"pt\"><li>A number can be written in <b>expanded form</b> to show the <b>total value</b> of every digit</li><li>3 405 070 = 3 000 000 + 400 000 + 5 000 + 70</li><li>A zero holds a place, so no value is written for it</li><li>We can also read it back: three million, four hundred and five thousand, and seventy</li></ul>"
         }
        ]
       },
@@ -2815,6 +2957,26 @@
          "work": [
           "1 000 000"
          ]
+        },
+        {
+         "q": "Which is greater, 4 582 000 or 4 579 999? Type the greater number without spaces.",
+         "a": [
+          "4582000"
+         ],
+         "hint": "Compare the hundred thousands, ten thousands, then thousands.",
+         "work": [
+          "4582000"
+         ]
+        },
+        {
+         "q": "Write 60 000 000 + 700 000 + 20 as one number without spaces.",
+         "a": [
+          "60700020"
+         ],
+         "hint": "Put a 0 in each empty place.",
+         "work": [
+          "60700020"
+         ]
         }
        ]
       }
@@ -2843,6 +3005,21 @@
             "<b>Place value</b> is the value of the place a digit stands in: ones, tens, hundreds, thousands...",
             "<b>Total value</b> = digit × place value.",
             "Example: in 4 592 360 the 9 has place value 10 000 and total value 90 000."
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How do we compare and expand whole numbers?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "A number with <b>more digits</b> is greater.",
+            "With the same number of digits, compare from the <b>left</b>.",
+            "<b>Expanded form</b> adds the total value of each digit."
            ]
           }
          ]
@@ -3051,7 +3228,7 @@
      "id": "t1q",
      "type": "quiz",
      "title": "Quick questions",
-     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
      "questions": [
       {
        "topic": "Place Value and Total Value",
@@ -3101,6 +3278,34 @@
        "topic": "Place Value and Total Value",
        "type": "tf",
        "q": "Total value is the digit multiplied by its place value.",
+       "answer": true
+      },
+      {
+       "topic": "Place Value and Total Value",
+       "q": "Which number is the greatest?",
+       "options": [
+        {
+         "text": "9 100 000",
+         "correct": true
+        },
+        {
+         "text": "987 654",
+         "correct": false
+        },
+        {
+         "text": "9 099 999",
+         "correct": false
+        },
+        {
+         "text": "910 000",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Place Value and Total Value",
+       "type": "tf",
+       "q": "A zero in a number holds a place.",
        "answer": true
       }
      ]
@@ -3247,6 +3452,70 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "We write large numbers in groups of three digits, separated by a space, so that they are easy to read: 125 600 and 62 800 045. Never put a comma where you would use a decimal point.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Writing numbers clearly",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            610,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "groups of three digits",
+           "x": 640,
+           "y": 180,
+           "s": 34,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "125 600  (Sh)",
+           "x": 640,
+           "y": 224,
+           "s": 34,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "words: one hundred and twenty-five thousand, six hundred",
+           "x": 640,
+           "y": 268,
+           "s": 34,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "add \"only\" on a cheque",
+           "x": 640,
+           "y": 312,
+           "s": 34,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "full": "We write large numbers in groups of three digits, separated by a space, so that they are easy to read: 125 600 and 62 800 045. Never put a comma where you would use a decimal point. On a cheque the amount is written in words and in figures, and the word \"only\" is added so that nobody can change it."
         }
        ]
       },
@@ -4319,6 +4588,9 @@
         },
         {
          "t": "<h4>Writing a cheque</h4><ul class=\"pt\"><li>A <b>cheque</b> has the amount in words and in figures, and they must match</li><li>For 24 500 shillings we write twenty-four thousand, five hundred shillings only</li><li>Writing the words carefully stops anyone changing the amount</li></ul>"
+        },
+        {
+         "t": "<h4>Writing numbers clearly</h4><ul class=\"pt\"><li>We write large numbers in groups of three digits, separated by a space, so that they are easy to read: 125 600 and 62 800 045</li><li>Never put a comma where you would use a decimal point</li><li>On a <b>cheque</b> the amount is written in words and in figures, and the word \"only\" is added so that nobody can change it</li></ul>"
         }
        ]
       },
@@ -4662,6 +4934,16 @@
          "work": [
           "9"
          ]
+        },
+        {
+         "q": "Write 8 050 000 in words. Type the number of thousands: how many thousands are in 8 050 000? (no spaces)",
+         "a": [
+          "8050"
+         ],
+         "hint": "8 050 000 ÷ 1 000.",
+         "work": [
+          "8050"
+         ]
         }
        ]
       }
@@ -4690,6 +4972,21 @@
             "Group the digits in <b>threes from the right</b>.",
             "Say each group with its name: millions, thousands, ones.",
             "On a <b>cheque</b> the words and the figures must match."
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How do we read and write large numbers?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "Split the digits into <b>groups of three</b> from the right.",
+            "Read each group and add <b>thousand</b> or <b>million</b>.",
+            "On a <b>cheque</b> write the words and the figures, then \"only\"."
            ]
           }
          ]
@@ -4872,7 +5169,7 @@
      "id": "t2q",
      "type": "quiz",
      "title": "Quick questions",
-     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
      "questions": [
       {
        "topic": "Reading and Writing Numbers",
@@ -4922,6 +5219,34 @@
        "topic": "Reading and Writing Numbers",
        "type": "tf",
        "q": "The words and the figures on a cheque must match.",
+       "answer": true
+      },
+      {
+       "topic": "Reading and Writing Numbers",
+       "q": "305 040 is read:",
+       "options": [
+        {
+         "text": "three hundred and five thousand and forty",
+         "correct": true
+        },
+        {
+         "text": "thirty-five thousand and forty",
+         "correct": false
+        },
+        {
+         "text": "three hundred and fifty thousand and four",
+         "correct": false
+        },
+        {
+         "text": "three million fifty thousand and forty",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Reading and Writing Numbers",
+       "type": "tf",
+       "q": "We group digits in threes from the right.",
        "answer": true
       }
      ]
@@ -5067,6 +5392,69 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Rounding is used to estimate. To estimate 4 872 + 3 129 round each number to the nearest thousand: 5 000 + 3 000 = 8 000. The exact answer is 8 001, so the estimate is close. Rounding gives a quick check that an answer is sensible.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Estimating by rounding",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "4 872 → 5 000",
+           "x": 640,
+           "y": 180,
+           "s": 52,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "3 129 → 3 000",
+           "x": 640,
+           "y": 247,
+           "s": 52,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "estimate = 8 000",
+           "x": 640,
+           "y": 314,
+           "s": 52,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "exact = 8 001",
+           "x": 640,
+           "y": 381,
+           "s": 52,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true
         }
        ]
       },
@@ -5075,7 +5463,7 @@
        "title": "Rounding Off Numbers: worked examples",
        "beats": [
         {
-         "say": "Now let us solve problems. Here are 4 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
+         "say": "Now let us solve problems. Here are 5 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
          "ops": [
           {
            "o": "w",
@@ -5100,7 +5488,7 @@
           },
           {
            "o": "w",
-           "t": "4 worked problems",
+           "t": "5 worked problems",
            "x": 640,
            "y": 230,
            "s": 48,
@@ -5133,7 +5521,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 1 of 4",
+           "t": "Worked example 1 of 5",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -5241,7 +5629,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 2 of 4",
+           "t": "Worked example 2 of 5",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -5357,7 +5745,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 3 of 4",
+           "t": "Worked example 3 of 5",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -5473,7 +5861,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 4 of 4",
+           "t": "Worked example 4 of 5",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -5562,6 +5950,117 @@
            "c": "green"
           }
          ]
+        },
+        {
+         "say": "Worked example 5. The population of a town is 1 456 782. A newspaper gives the population to the nearest ten thousand. What does it print, and how would it be said in words?",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 5 of 5",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "The population of a town is 1 456 782. A newspaper gives the",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "population to the nearest ten thousand. What does it print,",
+           "x": 60,
+           "y": 169,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "and how would it be said in words?",
+           "x": 60,
+           "y": 203,
+           "s": 30,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. Ten thousands digit is 5; the next digit is 6. 1 456 782: 1 million, 4 hundred thousands, 5 ten thousands, 6 thousands.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Ten thousands digit is 5; the next digit is 6",
+           "x": 90,
+           "y": 297,
+           "s": 34,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. 6 is 5 or more, so 5 becomes 6: 1 460 000. Round up and put zeros after.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "6 is 5 or more, so 5 becomes 6: 1 460 000",
+           "x": 90,
+           "y": 347,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. One million, four hundred and sixty thousand. Read the rounded number in words.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "One million, four hundred and sixty thousand",
+           "x": 90,
+           "y": 397,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 1 460 000",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 413,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: 1 460 000",
+           "x": 90,
+           "y": 453,
+           "s": 36,
+           "c": "green"
+          }
+         ]
         }
        ]
       }
@@ -5597,16 +6096,19 @@
         },
         {
          "t": "<h4>Larger numbers</h4><ul class=\"pt\"><li>Round 3 457 891 to the nearest thousand: the thousands digit is 7 and the next digit is 8, so round up to 3 458 000</li><li>To the nearest million: the millions digit is 3 and the next digit is 4, so it stays 3 000 000</li></ul>"
+        },
+        {
+         "t": "<h4>Estimating by rounding</h4><ul class=\"pt\"><li>Rounding is used to estimate</li><li>To estimate 4 872 + 3 129 round each number to the nearest thousand: 5 000 + 3 000 = 8 000</li><li>The exact answer is 8 001, so the estimate is close</li><li>Rounding gives a quick check that an answer is sensible</li></ul>"
         }
        ]
       },
       {
        "type": "npad",
-       "title": "Worked example 1 of 4",
+       "title": "Worked example 1 of 5",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 1 of 4",
+        "title": "Worked example 1 of 5",
         "diagram": "g7c_formula_8114eadd",
         "alabel": "Answer",
         "steps": [
@@ -5637,11 +6139,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 2 of 4",
+       "title": "Worked example 2 of 5",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 2 of 4",
+        "title": "Worked example 2 of 5",
         "diagram": "g7c_formula_8114eadd",
         "alabel": "Answer",
         "steps": [
@@ -5672,11 +6174,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 3 of 4",
+       "title": "Worked example 3 of 5",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 3 of 4",
+        "title": "Worked example 3 of 5",
         "diagram": "g7c_formula_8114eadd",
         "alabel": "Answer",
         "steps": [
@@ -5707,11 +6209,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 4 of 4",
+       "title": "Worked example 4 of 5",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 4 of 4",
+        "title": "Worked example 4 of 5",
         "diagram": "g7c_formula_8114eadd",
         "alabel": "Answer",
         "steps": [
@@ -5733,6 +6235,37 @@
        "steps": [
         {
          "t": "<div class=\"wk-q\"><i>Question</i><span>Round off 599 640 to the nearest thousand.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 5 of 5",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 5 of 5",
+        "diagram": "g7c_formula_8114eadd",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Ten thousands digit is 5; the next digit is 6",
+          "why": "1 456 782: 1 million, 4 hundred thousands, 5 ten thousands, 6 thousands."
+         },
+         {
+          "line": "6 is 5 or more, so 5 becomes 6: 1 460 000",
+          "why": "Round up and put zeros after."
+         },
+         {
+          "line": "One million, four hundred and sixty thousand",
+          "why": "Read the rounded number in words."
+         }
+        ],
+        "answer": "1 460 000"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>The population of a town is 1 456 782.</span><span>A newspaper gives the population to the nearest ten thousand.</span><span>What does it print, and how would it be said in words?</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
         }
        ]
       }
@@ -5786,6 +6319,16 @@
          "work": [
           "9 000 000"
          ]
+        },
+        {
+         "q": "Estimate 6 138 + 2 861 by rounding each to the nearest thousand.",
+         "a": [
+          "9000"
+         ],
+         "hint": "6 000 + 3 000.",
+         "work": [
+          "9000"
+         ]
         }
        ]
       }
@@ -5814,6 +6357,21 @@
             "Choose the <b>place</b> to round to.",
             "Look at the <b>next digit</b>: 5 or more rounds up, less than 5 stays.",
             "Replace the digits after it with <b>zeros</b>."
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "Why do we round numbers?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "To make numbers <b>easier</b> to use and remember.",
+            "To <b>estimate</b> an answer before or after we work it out.",
+            "Look at the digit on the right: <b>5 or more rounds up</b>."
            ]
           }
          ]
@@ -5923,6 +6481,30 @@
             ]
            ],
            "a": "600 000"
+          },
+          {
+           "k": "wk",
+           "n": 5,
+           "q": [
+            "The population of a town is 1 456 782.",
+            "A newspaper gives the population to the nearest ten thousand.",
+            "What does it print, and how would it be said in words?"
+           ],
+           "steps": [
+            [
+             "Ten thousands digit is 5; the next digit is 6",
+             "1 456 782: 1 million, 4 hundred thousands, 5 ten thousands, 6 thousands."
+            ],
+            [
+             "6 is 5 or more, so 5 becomes 6: 1 460 000",
+             "Round up and put zeros after."
+            ],
+            [
+             "One million, four hundred and sixty thousand",
+             "Read the rounded number in words."
+            ]
+           ],
+           "a": "1 460 000"
           }
          ]
         }
@@ -5940,7 +6522,7 @@
      "id": "t3q",
      "type": "quiz",
      "title": "Quick questions",
-     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
      "questions": [
       {
        "topic": "Rounding Off Numbers",
@@ -5991,6 +6573,34 @@
        "type": "tf",
        "q": "When the next digit is 4 we round up.",
        "answer": false
+      },
+      {
+       "topic": "Rounding Off Numbers",
+       "q": "Round 3 468 to the nearest hundred.",
+       "options": [
+        {
+         "text": "3 500",
+         "correct": true
+        },
+        {
+         "text": "3 400",
+         "correct": false
+        },
+        {
+         "text": "3 470",
+         "correct": false
+        },
+        {
+         "text": "3 000",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Rounding Off Numbers",
+       "type": "tf",
+       "q": "We round 5 up.",
+       "answer": true
       }
      ]
     }
@@ -6135,6 +6745,70 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "The natural numbers are 1, 2, 3, 4 … and the whole numbers start with 0. A factor divides a number exactly, and a multiple is made by multiplying.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Natural numbers and primes",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            682,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "natural: 1, 2, 3, …",
+           "x": 640,
+           "y": 180,
+           "s": 34,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "whole: 0, 1, 2, 3, …",
+           "x": 640,
+           "y": 224,
+           "s": 34,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "sieve: cross out multiples of 2, 3, 5, 7",
+           "x": 640,
+           "y": 268,
+           "s": 34,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "primes ≤ 50: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47",
+           "x": 640,
+           "y": 312,
+           "s": 34,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "full": "The natural numbers are 1, 2, 3, 4 … and the whole numbers start with 0. A factor divides a number exactly, and a multiple is made by multiplying. The Sieve of Eratosthenes finds primes: write the numbers 1 to 50, cross out 1, then cross out the multiples of 2, 3, 5 and 7 but not those numbers themselves. The numbers left are prime."
         }
        ]
       },
@@ -6678,6 +7352,15 @@
         },
         {
          "t": "<h4>Special cases</h4><ul class=\"pt\"><li>The number 2 is the only even prime</li><li>The number 1 is not prime because it has only one factor</li><li>A number with more than two factors, like 9 or 15, is composite</li><li>We can find primes below 50 by crossing out the multiples of 2, 3, 5 and 7</li></ul>"
+        },
+        {
+         "t": "<h4>Natural numbers and primes</h4><ul class=\"pt\"><li>The <b>natural numbers</b> are 1, 2, 3, 4 … and the whole numbers start with 0</li><li>A factor divides a number exactly, and a multiple is made by multiplying</li></ul>"
+        },
+        {
+         "t": "<h4>Natural numbers and primes</h4><ul class=\"pt\"><li>The Sieve of Eratosthenes finds primes:<ul><li>write the numbers 1 to 50</li><li>cross out 1</li><li>then cross out the multiples of 2</li><li>3</li></ul></li></ul>"
+        },
+        {
+         "t": "<h4>Natural numbers and primes</h4><ul class=\"pt\"><li>The Sieve of Eratosthenes finds primes (continued):<ul><li>5</li><li>7 but not those numbers themselves</li></ul></li><li>The numbers left are prime</li></ul>"
         }
        ]
       },
@@ -6871,6 +7554,16 @@
          "work": [
           "odd"
          ]
+        },
+        {
+         "q": "How many prime numbers are there between 1 and 20? Type the number.",
+         "a": [
+          "8"
+         ],
+         "hint": "2, 3, 5, 7, 11, 13, 17, 19.",
+         "work": [
+          "8"
+         ]
         }
        ]
       }
@@ -6921,6 +7614,21 @@
              "More than two factors",
              "4, 9, 15, 21"
             ]
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "What are natural, even, odd and prime numbers?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "<b>Natural numbers</b>: 1, 2, 3 …",
+            "<b>Prime</b>: exactly two factors (1 and itself); <b>2</b> is the only even prime.",
+            "A <b>composite</b> number has more than two factors."
            ]
           }
          ]
@@ -7051,7 +7759,7 @@
      "id": "t4q",
      "type": "quiz",
      "title": "Quick questions",
-     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
      "questions": [
       {
        "topic": "Even, Odd and Prime Numbers",
@@ -7093,6 +7801,34 @@
         },
         {
          "text": "2 348",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Even, Odd and Prime Numbers",
+       "type": "tf",
+       "q": "1 is a prime number.",
+       "answer": false
+      },
+      {
+       "topic": "Even, Odd and Prime Numbers",
+       "q": "Which number is prime?",
+       "options": [
+        {
+         "text": "29",
+         "correct": true
+        },
+        {
+         "text": "27",
+         "correct": false
+        },
+        {
+         "text": "33",
+         "correct": false
+        },
+        {
+         "text": "39",
          "correct": false
         }
        ]
@@ -7247,6 +7983,134 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Number sequences follow a rule. In 5, 9, 13, 17 … the rule is \"add 4\". The nth term is 4n + 1, so the 10th term is 4 × 10 + 1 = 41. Some sequences multiply: 2, 6, 18, 54 … multiply by 3.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Number sequences",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            442,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "5, 9, 13, 17 …: add 4",
+           "x": 640,
+           "y": 180,
+           "s": 46,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "nth term = 4n + 1",
+           "x": 640,
+           "y": 239,
+           "s": 46,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "2, 6, 18, 54 …: × 3",
+           "x": 640,
+           "y": 298,
+           "s": 46,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "make your own: start, rule",
+           "x": 640,
+           "y": 357,
+           "s": 46,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "full": "Number sequences follow a rule. In 5, 9, 13, 17 … the rule is \"add 4\". The nth term is 4n + 1, so the 10th term is 4 × 10 + 1 = 41. Some sequences multiply: 2, 6, 18, 54 … multiply by 3. You can create your own sequence by choosing a starting number and a rule, for example start at 100 and subtract 7."
+        },
+        {
+         "say": "Operations on whole numbers follow BODMAS: Brackets, Of, Division, Multiplication, Addition, Subtraction. Division and multiplication have the same rank, and so do addition and subtraction, so work from left to right.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Order of operations",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            514,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Brackets first",
+           "x": 640,
+           "y": 180,
+           "s": 46,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "Of, Division, Multiplication",
+           "x": 640,
+           "y": 239,
+           "s": 46,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "Addition, Subtraction",
+           "x": 640,
+           "y": 298,
+           "s": 46,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "left to right in each rank",
+           "x": 640,
+           "y": 357,
+           "s": 46,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "full": "Operations on whole numbers follow BODMAS: Brackets, Of, Division, Multiplication, Addition, Subtraction. Division and multiplication have the same rank, and so do addition and subtraction, so work from left to right. A calculator or computer follows the same rules."
         }
        ]
       },
@@ -7255,7 +8119,7 @@
        "title": "Operations and Number Sequences: worked examples",
        "beats": [
         {
-         "say": "Now let us solve problems. Here are 7 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
+         "say": "Now let us solve problems. Here are 9 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
          "ops": [
           {
            "o": "w",
@@ -7280,7 +8144,7 @@
           },
           {
            "o": "w",
-           "t": "7 worked problems",
+           "t": "9 worked problems",
            "x": 640,
            "y": 230,
            "s": 48,
@@ -7313,7 +8177,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 1 of 7",
+           "t": "Worked example 1 of 9",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -7442,7 +8306,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 2 of 7",
+           "t": "Worked example 2 of 9",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -7550,7 +8414,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 3 of 7",
+           "t": "Worked example 3 of 9",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -7658,7 +8522,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 4 of 7",
+           "t": "Worked example 4 of 9",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -7766,7 +8630,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 5 of 7",
+           "t": "Worked example 5 of 9",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -7874,7 +8738,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 6 of 7",
+           "t": "Worked example 6 of 9",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -7990,7 +8854,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 7 of 7",
+           "t": "Worked example 7 of 9",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -8092,6 +8956,225 @@
            "c": "green"
           }
          ]
+        },
+        {
+         "say": "Worked example 8. A shop sells 8 cartons of milk. Each carton has 24 packets and each packet costs Sh 55. Find the total sales.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 8 of 9",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "A shop sells 8 cartons of milk. Each carton has 24 packets and",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "each packet costs Sh 55. Find the total sales.",
+           "x": 60,
+           "y": 169,
+           "s": 30,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. Packets sold = 8 × 24. Cartons times packets in a carton.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Packets sold = 8 × 24",
+           "x": 90,
+           "y": 263,
+           "s": 34,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. = 192. Work out.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "= 192",
+           "x": 90,
+           "y": 312,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Sales = 192 × 55. Packets times the price of one.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Sales = 192 × 55",
+           "x": 90,
+           "y": 361,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Step 4. = 10 560. 192 × 50 = 9 600 and 192 × 5 = 960; add.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "= 10 560",
+           "x": 90,
+           "y": 410,
+           "s": 34,
+           "c": "pink"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: Sh 10 560",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 425,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: Sh 10 560",
+           "x": 90,
+           "y": 465,
+           "s": 36,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Worked example 9. A bus has 14 rows of 4 seats. Three rows are removed to make room for luggage. How many seats are left?",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 9 of 9",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "A bus has 14 rows of 4 seats. Three rows are removed to make",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "room for luggage. How many seats are left?",
+           "x": 60,
+           "y": 169,
+           "s": 30,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. Rows left = 14 − 3 = 11. Subtract the rows removed.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Rows left = 14 − 3 = 11",
+           "x": 90,
+           "y": 263,
+           "s": 34,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. Seats = 11 × 4. Rows times seats in a row.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Seats = 11 × 4",
+           "x": 90,
+           "y": 313,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. = 44. Work out.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "= 44",
+           "x": 90,
+           "y": 363,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 44 seats",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 379,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: 44 seats",
+           "x": 90,
+           "y": 419,
+           "s": 36,
+           "c": "green"
+          }
+         ]
         }
        ]
       }
@@ -8130,16 +9213,22 @@
         },
         {
          "t": "<h4>Sequences</h4><ul class=\"pt\"><li>A number <b>sequence</b> follows a rule</li><li>In 4, 9, 14, 19 we add 5 each time, so the next number is 24</li><li>In 2, 6, 18, 54 we multiply by 3, so the next is 162</li><li>To create a sequence, pick a start and a rule, for example start at 100 and subtract 8</li></ul>"
+        },
+        {
+         "t": "<h4>Number sequences</h4><ul class=\"pt\"><li>Number sequences follow a rule</li><li>In 5, 9, 13, 17 … the rule is \"add 4\"</li><li>The nth term is 4n + 1, so the 10th term is 4 × 10 + 1 = 41</li><li>Some sequences multiply: 2, 6, 18, 54 … multiply by 3</li><li>You can create your own <b>sequence</b> by choosing a starting number and a rule, for example start at 100 and subtract 7</li></ul>"
+        },
+        {
+         "t": "<h4>Order of operations</h4><ul class=\"pt\"><li>Operations on whole numbers follow BODMAS: Brackets, Of, Division, Multiplication, Addition, Subtraction</li><li>Division and multiplication have the same rank, and so do addition and subtraction, so work from left to right</li><li>A calculator or computer follows the same rules</li></ul>"
         }
        ]
       },
       {
        "type": "npad",
-       "title": "Worked example 1 of 7",
+       "title": "Worked example 1 of 9",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 1 of 7",
+        "title": "Worked example 1 of 9",
         "diagram": "g7c_formula_fc972f62",
         "alabel": "Answer",
         "steps": [
@@ -8174,11 +9263,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 2 of 7",
+       "title": "Worked example 2 of 9",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 2 of 7",
+        "title": "Worked example 2 of 9",
         "diagram": "g7c_formula_fc972f62",
         "alabel": "Answer",
         "steps": [
@@ -8209,11 +9298,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 3 of 7",
+       "title": "Worked example 3 of 9",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 3 of 7",
+        "title": "Worked example 3 of 9",
         "diagram": "g7c_formula_fc972f62",
         "alabel": "Answer",
         "steps": [
@@ -8244,11 +9333,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 4 of 7",
+       "title": "Worked example 4 of 9",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 4 of 7",
+        "title": "Worked example 4 of 9",
         "diagram": "g7c_formula_fc972f62",
         "alabel": "Answer",
         "steps": [
@@ -8279,11 +9368,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 5 of 7",
+       "title": "Worked example 5 of 9",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 5 of 7",
+        "title": "Worked example 5 of 9",
         "diagram": "g7c_formula_fc972f62",
         "alabel": "Answer",
         "steps": [
@@ -8314,11 +9403,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 6 of 7",
+       "title": "Worked example 6 of 9",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 6 of 7",
+        "title": "Worked example 6 of 9",
         "diagram": "g7c_formula_fc972f62",
         "alabel": "Answer",
         "steps": [
@@ -8349,11 +9438,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 7 of 7",
+       "title": "Worked example 7 of 9",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 7 of 7",
+        "title": "Worked example 7 of 9",
         "diagram": "g7c_formula_fc972f62",
         "alabel": "Answer",
         "steps": [
@@ -8379,6 +9468,72 @@
        "steps": [
         {
          "t": "<div class=\"wk-q\"><i>Question</i><span>Work out 48 ÷ 6 + 3 × (9 − 4) − 7.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 8 of 9",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 8 of 9",
+        "diagram": "g7c_formula_fc972f62",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Packets sold = 8 × 24",
+          "why": "Cartons times packets in a carton."
+         },
+         {
+          "line": "= 192",
+          "why": "Work out."
+         },
+         {
+          "line": "Sales = 192 × 55",
+          "why": "Packets times the price of one."
+         },
+         {
+          "line": "= 10 560",
+          "why": "192 × 50 = 9 600 and 192 × 5 = 960; add."
+         }
+        ],
+        "answer": "Sh 10 560"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A shop sells 8 cartons of milk.</span><span>Each carton has 24 packets and each packet costs Sh 55.</span><span>Find the total sales.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 9 of 9",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 9 of 9",
+        "diagram": "g7c_formula_fc972f62",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Rows left = 14 − 3 = 11",
+          "why": "Subtract the rows removed."
+         },
+         {
+          "line": "Seats = 11 × 4",
+          "why": "Rows times seats in a row."
+         },
+         {
+          "line": "= 44",
+          "why": "Work out."
+         }
+        ],
+        "answer": "44 seats"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A bus has 14 rows of 4 seats.</span><span>Three rows are removed to make room for luggage.</span><span>How many seats are left?</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
         }
        ]
       }
@@ -8434,6 +9589,26 @@
          "work": [
           "68"
          ]
+        },
+        {
+         "q": "Find the next term of the sequence 100, 93, 86, 79, …",
+         "a": [
+          "72"
+         ],
+         "hint": "Subtract 7.",
+         "work": [
+          "72"
+         ]
+        },
+        {
+         "q": "Work out 5 + 4 × (10 − 6) − 3. Type the number.",
+         "a": [
+          "18"
+         ],
+         "hint": "Brackets, then ×.",
+         "work": [
+          "18"
+         ]
         }
        ]
       }
@@ -8462,6 +9637,21 @@
             "Do <b>brackets</b> first, then <b>× and ÷</b>, then <b>+ and −</b>.",
             "A <b>sequence</b> follows a rule such as add 5 or multiply by 3.",
             "Find the rule by looking at the <b>difference</b> or <b>ratio</b> between neighbours."
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How do we work with sequences and combined operations?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "Find the <b>difference</b> or the <b>ratio</b> between terms to get the rule.",
+            "The <b>nth term</b> of 4, 7, 10 … is 3n + 1.",
+            "Use <b>BODMAS</b> for combined operations."
            ]
           }
          ]
@@ -8658,6 +9848,58 @@
             ]
            ],
            "a": "16"
+          },
+          {
+           "k": "wk",
+           "n": 8,
+           "q": [
+            "A shop sells 8 cartons of milk.",
+            "Each carton has 24 packets and each packet costs Sh 55.",
+            "Find the total sales."
+           ],
+           "steps": [
+            [
+             "Packets sold = 8 × 24",
+             "Cartons times packets in a carton."
+            ],
+            [
+             "= 192",
+             "Work out."
+            ],
+            [
+             "Sales = 192 × 55",
+             "Packets times the price of one."
+            ],
+            [
+             "= 10 560",
+             "192 × 50 = 9 600 and 192 × 5 = 960; add."
+            ]
+           ],
+           "a": "Sh 10 560"
+          },
+          {
+           "k": "wk",
+           "n": 9,
+           "q": [
+            "A bus has 14 rows of 4 seats.",
+            "Three rows are removed to make room for luggage.",
+            "How many seats are left?"
+           ],
+           "steps": [
+            [
+             "Rows left = 14 − 3 = 11",
+             "Subtract the rows removed."
+            ],
+            [
+             "Seats = 11 × 4",
+             "Rows times seats in a row."
+            ],
+            [
+             "= 44",
+             "Work out."
+            ]
+           ],
+           "a": "44 seats"
           }
          ]
         }
@@ -8675,7 +9917,7 @@
      "id": "t5q",
      "type": "quiz",
      "title": "Quick questions",
-     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
      "questions": [
       {
        "topic": "Operations and Number Sequences",
@@ -8725,6 +9967,34 @@
        "topic": "Operations and Number Sequences",
        "type": "tf",
        "q": "Multiplication is done before addition.",
+       "answer": true
+      },
+      {
+       "topic": "Operations and Number Sequences",
+       "q": "The next term of 2, 6, 18, 54 is:",
+       "options": [
+        {
+         "text": "162",
+         "correct": true
+        },
+        {
+         "text": "108",
+         "correct": false
+        },
+        {
+         "text": "72",
+         "correct": false
+        },
+        {
+         "text": "216",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Operations and Number Sequences",
+       "type": "tf",
+       "q": "In 12 − 4 + 3 we work from the left.",
        "answer": true
       }
      ]
@@ -8800,6 +10070,28 @@
     ]
    },
    {
+    "topic": "Place Value and Total Value",
+    "q": "Which number is the greatest?",
+    "options": [
+     {
+      "text": "9 100 000",
+      "correct": true
+     },
+     {
+      "text": "987 654",
+      "correct": false
+     },
+     {
+      "text": "9 099 999",
+      "correct": false
+     },
+     {
+      "text": "910 000",
+      "correct": false
+     }
+    ]
+   },
+   {
     "topic": "Reading and Writing Numbers",
     "q": "2 500 000 in words is:",
     "options": [
@@ -8839,6 +10131,28 @@
      },
      {
       "text": "150 002",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Reading and Writing Numbers",
+    "q": "305 040 is read:",
+    "options": [
+     {
+      "text": "three hundred and five thousand and forty",
+      "correct": true
+     },
+     {
+      "text": "thirty-five thousand and forty",
+      "correct": false
+     },
+     {
+      "text": "three hundred and fifty thousand and four",
+      "correct": false
+     },
+     {
+      "text": "three million fifty thousand and forty",
       "correct": false
      }
     ]
@@ -8888,6 +10202,28 @@
     ]
    },
    {
+    "topic": "Rounding Off Numbers",
+    "q": "Round 3 468 to the nearest hundred.",
+    "options": [
+     {
+      "text": "3 500",
+      "correct": true
+     },
+     {
+      "text": "3 400",
+      "correct": false
+     },
+     {
+      "text": "3 470",
+      "correct": false
+     },
+     {
+      "text": "3 000",
+      "correct": false
+     }
+    ]
+   },
+   {
     "topic": "Even, Odd and Prime Numbers",
     "q": "Which number is prime?",
     "options": [
@@ -8932,6 +10268,28 @@
     ]
    },
    {
+    "topic": "Even, Odd and Prime Numbers",
+    "q": "Which number is prime?",
+    "options": [
+     {
+      "text": "29",
+      "correct": true
+     },
+     {
+      "text": "27",
+      "correct": false
+     },
+     {
+      "text": "33",
+      "correct": false
+     },
+     {
+      "text": "39",
+      "correct": false
+     }
+    ]
+   },
+   {
     "topic": "Operations and Number Sequences",
     "q": "6 + 2 × 5 =",
     "options": [
@@ -8971,6 +10329,28 @@
      },
      {
       "text": "45",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Operations and Number Sequences",
+    "q": "The next term of 2, 6, 18, 54 is:",
+    "options": [
+     {
+      "text": "162",
+      "correct": true
+     },
+     {
+      "text": "108",
+      "correct": false
+     },
+     {
+      "text": "72",
+      "correct": false
+     },
+     {
+      "text": "216",
       "correct": false
      }
     ]

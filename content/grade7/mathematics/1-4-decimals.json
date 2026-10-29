@@ -48,6 +48,10 @@
   {
    "term": "Decimal point",
    "def": "The dot that separates whole numbers from the parts."
+  },
+  {
+   "term": "Decimal place",
+   "def": "The position of a digit after the decimal point."
   }
  ],
  "topics": [
@@ -190,6 +194,70 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "To compare decimals, write them with the same number of decimal places and compare the digits from the left. 0.305 < 0.35 because 0.305 and 0.350 differ at the hundredths: 0 < 5.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Comparing and changing decimals",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            802,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "0.35 = 0.350 > 0.305",
+           "x": 640,
+           "y": 180,
+           "s": 46,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "3/8 = 3 ÷ 8 = 0.375",
+           "x": 640,
+           "y": 239,
+           "s": 46,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "0.45 = 45/100 = 9/20",
+           "x": 640,
+           "y": 298,
+           "s": 46,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "round to decimal places",
+           "x": 640,
+           "y": 357,
+           "s": 46,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "full": "To compare decimals, write them with the same number of decimal places and compare the digits from the left. 0.305 < 0.35 because 0.305 and 0.350 differ at the hundredths: 0 < 5. To change a fraction to a decimal, divide the top by the bottom: 3/8 = 3 ÷ 8 = 0.375. A decimal such as 0.45 is 45/100 = 9/20."
         }
        ]
       },
@@ -1040,6 +1108,9 @@
         },
         {
          "t": "<h4>Total value</h4><ul class=\"pt\"><li>The total value is the digit times its place value</li><li>In 6.384 the total value of 3 is 3 × 0.1 = 0.3, of 8 is 8 × 0.01 = 0.08 and of 4 is 4 × 0.001 = 0.004</li><li>Adding all the total values gives 6 + 0.3 + 0.08 + 0.004 = 6.384</li></ul>"
+        },
+        {
+         "t": "<h4>Comparing and changing decimals</h4><ul class=\"pt\"><li>To compare decimals, write them with the same number of <b>decimal</b> places and compare the digits from the left</li><li>0.305 < 0.35 because 0.305 and 0.350 differ at the <b>hundredths</b>: 0 < 5</li><li>To change a fraction to a decimal, divide the top by the bottom: 3/8 = 3 ÷ 8 = 0.375</li><li>A decimal such as 0.45 is 45/100 = 9/20</li></ul>"
         }
        ]
       },
@@ -1296,6 +1367,26 @@
          "work": [
           "6"
          ]
+        },
+        {
+         "q": "Change 3/8 to a decimal. Type the number.",
+         "a": [
+          "0.375"
+         ],
+         "hint": "3 ÷ 8.",
+         "work": [
+          "0.375"
+         ]
+        },
+        {
+         "q": "Change 0.45 to a fraction in its simplest form. Type it like 9/20.",
+         "a": [
+          "9/20"
+         ],
+         "hint": "45/100.",
+         "work": [
+          "9/20"
+         ]
         }
        ]
       }
@@ -1324,6 +1415,21 @@
             "After the point: <b>tenths, hundredths, thousandths</b>.",
             "<b>Total value</b> = digit × place value.",
             "Example: in 6.384 the 8 has place value 0.01 and total value 0.08."
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How do we compare and change decimals?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "Give them the <b>same number of places</b> and compare from the left.",
+            "Fraction → decimal: <b>divide</b> the top by the bottom.",
+            "Decimal → fraction: write it over 10, 100, 1 000 and <b>simplify</b>."
            ]
           }
          ]
@@ -1445,7 +1551,7 @@
      "id": "t1q",
      "type": "quiz",
      "title": "Quick questions",
-     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
      "questions": [
       {
        "topic": "Place Value in Decimals",
@@ -1495,6 +1601,34 @@
        "topic": "Place Value in Decimals",
        "type": "tf",
        "q": "The first place after the decimal point is tenths.",
+       "answer": true
+      },
+      {
+       "topic": "Place Value in Decimals",
+       "q": "Which decimal is the smallest?",
+       "options": [
+        {
+         "text": "0.099",
+         "correct": true
+        },
+        {
+         "text": "0.1",
+         "correct": false
+        },
+        {
+         "text": "0.11",
+         "correct": false
+        },
+        {
+         "text": "0.2",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Place Value in Decimals",
+       "type": "tf",
+       "q": "0.5 is greater than 0.45.",
        "answer": true
       }
      ]
@@ -1641,6 +1775,69 @@
          ],
          "clear": true,
          "full": "To multiply two decimals, ignore the points, multiply, then count the decimal places in both numbers together. 1.5 × 0.4: 15 × 4 = 60. There are 1 + 1 = 2 decimal places, so the answer is 0.60 = 0.6. Estimate to check: 1.5 × 0.4 is about 2 × 0.4 = 0.8."
+        },
+        {
+         "say": "To multiply a decimal by 10, 100 or 1 000, move the point one, two or three places to the right: 3.62 × 100 = 362. The digits do not change; the point moves. This is because each place is ten times bigger than the one on its right.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Multiplying by 10, 100, 1 000",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            754,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "3.62 × 10 = 36.2",
+           "x": 640,
+           "y": 180,
+           "s": 52,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "3.62 × 100 = 362",
+           "x": 640,
+           "y": 247,
+           "s": 52,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "0.045 × 1 000 = 45",
+           "x": 640,
+           "y": 314,
+           "s": 52,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "move the point right",
+           "x": 640,
+           "y": 381,
+           "s": 52,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true
         }
        ]
       },
@@ -1649,7 +1846,7 @@
        "title": "Multiplying Decimals: worked examples",
        "beats": [
         {
-         "say": "Now let us solve problems. Here are 7 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
+         "say": "Now let us solve problems. Here are 8 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
          "ops": [
           {
            "o": "w",
@@ -1674,7 +1871,7 @@
           },
           {
            "o": "w",
-           "t": "7 worked problems",
+           "t": "8 worked problems",
            "x": 640,
            "y": 230,
            "s": 48,
@@ -1707,7 +1904,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 1 of 7",
+           "t": "Worked example 1 of 8",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1802,7 +1999,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 2 of 7",
+           "t": "Worked example 2 of 8",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1897,7 +2094,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 3 of 7",
+           "t": "Worked example 3 of 8",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1992,7 +2189,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 4 of 7",
+           "t": "Worked example 4 of 8",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2087,7 +2284,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 5 of 7",
+           "t": "Worked example 5 of 8",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2182,7 +2379,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 6 of 7",
+           "t": "Worked example 6 of 8",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2277,7 +2474,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 7 of 7",
+           "t": "Worked example 7 of 8",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2379,6 +2576,101 @@
            "c": "green"
           }
          ]
+        },
+        {
+         "say": "Worked example 8. Petrol costs Sh 195.40 per litre. Find the cost of 8.5 litres.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 8 of 8",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Petrol costs Sh 195.40 per litre. Find the cost of 8.5 litres.",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. Cost = 195.40 × 8.5. Price per litre times litres.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Cost = 195.40 × 8.5",
+           "x": 90,
+           "y": 229,
+           "s": 34,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. 195.40 × 8 = 1 563.2 and 195.40 × 0.5 = 97.7. Split 8.5 into 8 and 0.5.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "195.40 × 8 = 1 563.2 and 195.40 × 0.5 = 97.7",
+           "x": 90,
+           "y": 279,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. 1 563.2 + 97.7 = 1 660.9. Add.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "1 563.2 + 97.7 = 1 660.9",
+           "x": 90,
+           "y": 329,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: Sh 1 660.90",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 345,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: Sh 1 660.90",
+           "x": 90,
+           "y": 385,
+           "s": 36,
+           "c": "green"
+          }
+         ]
         }
        ]
       }
@@ -2414,16 +2706,19 @@
         },
         {
          "t": "<h4>By a decimal</h4><ul class=\"pt\"><li>To multiply two decimals, ignore the points, multiply, then count the <b>decimal</b> places in both numbers together</li><li>1.5 × 0.4: 15 × 4 = 60</li><li>There are 1 + 1 = 2 decimal places, so the answer is 0.60 = 0.6</li><li>Estimate to check: 1.5 × 0.4 is about 2 × 0.4 = 0.8</li></ul>"
+        },
+        {
+         "t": "<h4>Multiplying by 10, 100, 1 000</h4><ul class=\"pt\"><li>To multiply a <b>decimal</b> by 10, 100 or 1 000, move the point one, two or three places to the right: 3.62 × 100 = 362</li><li>The digits do not change; the point moves</li><li>This is because each place is ten times bigger than the one on its right</li></ul>"
         }
        ]
       },
       {
        "type": "npad",
-       "title": "Worked example 1 of 7",
+       "title": "Worked example 1 of 8",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 1 of 7",
+        "title": "Worked example 1 of 8",
         "diagram": "g7c_formula_8c0c5ad6",
         "alabel": "Answer",
         "steps": [
@@ -2450,11 +2745,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 2 of 7",
+       "title": "Worked example 2 of 8",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 2 of 7",
+        "title": "Worked example 2 of 8",
         "diagram": "g7c_formula_8c0c5ad6",
         "alabel": "Answer",
         "steps": [
@@ -2481,11 +2776,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 3 of 7",
+       "title": "Worked example 3 of 8",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 3 of 7",
+        "title": "Worked example 3 of 8",
         "diagram": "g7c_formula_8c0c5ad6",
         "alabel": "Answer",
         "steps": [
@@ -2512,11 +2807,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 4 of 7",
+       "title": "Worked example 4 of 8",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 4 of 7",
+        "title": "Worked example 4 of 8",
         "diagram": "g7c_formula_8c0c5ad6",
         "alabel": "Answer",
         "steps": [
@@ -2543,11 +2838,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 5 of 7",
+       "title": "Worked example 5 of 8",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 5 of 7",
+        "title": "Worked example 5 of 8",
         "diagram": "g7c_formula_8c0c5ad6",
         "alabel": "Answer",
         "steps": [
@@ -2574,11 +2869,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 6 of 7",
+       "title": "Worked example 6 of 8",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 6 of 7",
+        "title": "Worked example 6 of 8",
         "diagram": "g7c_formula_8c0c5ad6",
         "alabel": "Answer",
         "steps": [
@@ -2605,11 +2900,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 7 of 7",
+       "title": "Worked example 7 of 8",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 7 of 7",
+        "title": "Worked example 7 of 8",
         "diagram": "g7c_formula_8c0c5ad6",
         "alabel": "Answer",
         "steps": [
@@ -2635,6 +2930,37 @@
        "steps": [
         {
          "t": "<div class=\"wk-q\"><i>Question</i><span>One metre of cloth costs Sh 245.50.</span><span>Find the cost of 3.5 m.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 8 of 8",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 8 of 8",
+        "diagram": "g7c_formula_8c0c5ad6",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Cost = 195.40 × 8.5",
+          "why": "Price per litre times litres."
+         },
+         {
+          "line": "195.40 × 8 = 1 563.2 and 195.40 × 0.5 = 97.7",
+          "why": "Split 8.5 into 8 and 0.5."
+         },
+         {
+          "line": "1 563.2 + 97.7 = 1 660.9",
+          "why": "Add."
+         }
+        ],
+        "answer": "Sh 1 660.90"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Petrol costs Sh 195.40 per litre.</span><span>Find the cost of 8.5 litres.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
         }
        ]
       }
@@ -2688,6 +3014,16 @@
          "work": [
           "0.09"
          ]
+        },
+        {
+         "q": "Work out 0.045 × 1 000. Type the number.",
+         "a": [
+          "45"
+         ],
+         "hint": "Move the point 3 places.",
+         "work": [
+          "45"
+         ]
         }
        ]
       }
@@ -2716,6 +3052,21 @@
             "<b>Ignore the points</b> and multiply the numbers.",
             "<b>Count the decimal places</b> in both numbers.",
             "Put the point so the answer has the <b>same total number of places</b>."
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How do we multiply decimals?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "Ignore the points and <b>multiply as whole numbers</b>.",
+            "Give the answer as many <b>decimal places</b> as there are in both numbers together.",
+            "To multiply by 10, 100, 1 000 <b>move the point right</b>."
            ]
           }
          ]
@@ -2884,6 +3235,29 @@
             ]
            ],
            "a": "Sh 859.25"
+          },
+          {
+           "k": "wk",
+           "n": 8,
+           "q": [
+            "Petrol costs Sh 195.40 per litre.",
+            "Find the cost of 8.5 litres."
+           ],
+           "steps": [
+            [
+             "Cost = 195.40 × 8.5",
+             "Price per litre times litres."
+            ],
+            [
+             "195.40 × 8 = 1 563.2 and 195.40 × 0.5 = 97.7",
+             "Split 8.5 into 8 and 0.5."
+            ],
+            [
+             "1 563.2 + 97.7 = 1 660.9",
+             "Add."
+            ]
+           ],
+           "a": "Sh 1 660.90"
           }
          ]
         }
@@ -2901,7 +3275,7 @@
      "id": "t2q",
      "type": "quiz",
      "title": "Quick questions",
-     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
      "questions": [
       {
        "topic": "Multiplying Decimals",
@@ -2952,6 +3326,34 @@
        "type": "tf",
        "q": "0.3 × 0.3 = 0.9",
        "answer": false
+      },
+      {
+       "topic": "Multiplying Decimals",
+       "q": "2.5 × 0.4 =",
+       "options": [
+        {
+         "text": "1",
+         "correct": true
+        },
+        {
+         "text": "10",
+         "correct": false
+        },
+        {
+         "text": "0.1",
+         "correct": false
+        },
+        {
+         "text": "0.01",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Multiplying Decimals",
+       "type": "tf",
+       "q": "3.62 × 100 = 362.",
+       "answer": true
       }
      ]
     }
@@ -3096,6 +3498,69 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "To divide by 10, 100 or 1 000 move the point to the left: 45.6 ÷ 100 = 0.456. To divide by a decimal, make the divisor a whole number by multiplying both numbers by 10, 100 and so on. Then 0.84 ÷ 0.12 becomes 84 ÷ 12 = 7.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Dividing decimals",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            466,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "45.6 ÷ 100 = 0.456",
+           "x": 640,
+           "y": 180,
+           "s": 46,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "move the point left",
+           "x": 640,
+           "y": 239,
+           "s": 46,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "0.84 ÷ 0.12 = 84 ÷ 12",
+           "x": 640,
+           "y": 298,
+           "s": 46,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "= 7",
+           "x": 640,
+           "y": 357,
+           "s": 46,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true
         }
        ]
       },
@@ -3104,7 +3569,7 @@
        "title": "Dividing Decimals: worked examples",
        "beats": [
         {
-         "say": "Now let us solve problems. Here are 4 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
+         "say": "Now let us solve problems. Here are 5 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
          "ops": [
           {
            "o": "w",
@@ -3129,7 +3594,7 @@
           },
           {
            "o": "w",
-           "t": "4 worked problems",
+           "t": "5 worked problems",
            "x": 640,
            "y": 230,
            "s": 48,
@@ -3162,7 +3627,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 1 of 4",
+           "t": "Worked example 1 of 5",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3257,7 +3722,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 2 of 4",
+           "t": "Worked example 2 of 5",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3339,7 +3804,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 3 of 4",
+           "t": "Worked example 3 of 5",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3434,7 +3899,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 4 of 4",
+           "t": "Worked example 4 of 5",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -3510,6 +3975,109 @@
            "c": "green"
           }
          ]
+        },
+        {
+         "say": "Worked example 5. A ribbon 4.8 m long is cut into pieces of 0.6 m. How many pieces are there?",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 5 of 5",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "A ribbon 4.8 m long is cut into pieces of 0.6 m. How many",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "pieces are there?",
+           "x": 60,
+           "y": 169,
+           "s": 30,
+           "c": "yellow"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. Pieces = 4.8 ÷ 0.6. Divide the length by one piece.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Pieces = 4.8 ÷ 0.6",
+           "x": 90,
+           "y": 263,
+           "s": 34,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. Multiply both numbers by 10: 48 ÷ 6. Make the divisor whole.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Multiply both numbers by 10: 48 ÷ 6",
+           "x": 90,
+           "y": 313,
+           "s": 34,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. = 8. Work out.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "= 8",
+           "x": 90,
+           "y": 363,
+           "s": 34,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 8 pieces",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 379,
+           "w": 1000,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: 8 pieces",
+           "x": 90,
+           "y": 419,
+           "s": 36,
+           "c": "green"
+          }
+         ]
         }
        ]
       }
@@ -3545,16 +4113,19 @@
         },
         {
          "t": "<h4>By a decimal</h4><ul class=\"pt\"><li>To divide by a <b>decimal</b>, multiply both numbers by 10, 100 and so on until the divisor is a whole number</li><li>2.4 ÷ 0.06: multiply both by 100 to get 240 ÷ 6 = 40</li><li>And 0.9 ÷ 0.3 = 9 ÷ 3 = 3</li></ul>"
+        },
+        {
+         "t": "<ul class=\"pt\"><li>To divide by 10, 100 or 1 000 move the point to the left: 45.6 ÷ 100 = 0.456</li><li>To divide by a <b>decimal</b>, make the divisor a whole number by multiplying both numbers by 10, 100 and so on</li><li>Then 0.84 ÷ 0.12 becomes 84 ÷ 12 = 7</li></ul>"
         }
        ]
       },
       {
        "type": "npad",
-       "title": "Worked example 1 of 4",
+       "title": "Worked example 1 of 5",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 1 of 4",
+        "title": "Worked example 1 of 5",
         "diagram": "g7c_formula_79b96a3a",
         "alabel": "Answer",
         "steps": [
@@ -3581,11 +4152,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 2 of 4",
+       "title": "Worked example 2 of 5",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 2 of 4",
+        "title": "Worked example 2 of 5",
         "diagram": "g7c_formula_79b96a3a",
         "alabel": "Answer",
         "steps": [
@@ -3608,11 +4179,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 3 of 4",
+       "title": "Worked example 3 of 5",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 3 of 4",
+        "title": "Worked example 3 of 5",
         "diagram": "g7c_formula_79b96a3a",
         "alabel": "Answer",
         "steps": [
@@ -3639,11 +4210,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 4 of 4",
+       "title": "Worked example 4 of 5",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 4 of 4",
+        "title": "Worked example 4 of 5",
         "diagram": "g7c_formula_79b96a3a",
         "alabel": "Answer",
         "steps": [
@@ -3661,6 +4232,37 @@
        "steps": [
         {
          "t": "<div class=\"wk-q\"><i>Question</i><span>Work out 1.5 ÷ 0.06.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 5 of 5",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 5 of 5",
+        "diagram": "g7c_formula_79b96a3a",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Pieces = 4.8 ÷ 0.6",
+          "why": "Divide the length by one piece."
+         },
+         {
+          "line": "Multiply both numbers by 10: 48 ÷ 6",
+          "why": "Make the divisor whole."
+         },
+         {
+          "line": "= 8",
+          "why": "Work out."
+         }
+        ],
+        "answer": "8 pieces"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A ribbon 4.8 m long is cut into pieces of 0.6 m.</span><span>How many pieces are there?</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
         }
        ]
       }
@@ -3714,6 +4316,16 @@
          "work": [
           "9"
          ]
+        },
+        {
+         "q": "Work out 45.6 ÷ 100. Type the number.",
+         "a": [
+          "0.456"
+         ],
+         "hint": "Move the point 2 places left.",
+         "work": [
+          "0.456"
+         ]
         }
        ]
       }
@@ -3742,6 +4354,21 @@
             "By a whole number: divide and keep the <b>point in line</b>.",
             "By a decimal: multiply <b>both numbers</b> by 10, 100... to make the divisor a whole number.",
             "<b>Check</b> by multiplying the answer by the divisor."
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How do we divide decimals?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "Make the <b>divisor a whole number</b> by multiplying both numbers by 10, 100 …",
+            "Then divide <b>as whole numbers</b>.",
+            "To divide by 10, 100, 1 000 <b>move the point left</b>."
            ]
           }
          ]
@@ -3830,6 +4457,29 @@
             ]
            ],
            "a": "25"
+          },
+          {
+           "k": "wk",
+           "n": 5,
+           "q": [
+            "A ribbon 4.8 m long is cut into pieces of 0.6 m.",
+            "How many pieces are there?"
+           ],
+           "steps": [
+            [
+             "Pieces = 4.8 ÷ 0.6",
+             "Divide the length by one piece."
+            ],
+            [
+             "Multiply both numbers by 10: 48 ÷ 6",
+             "Make the divisor whole."
+            ],
+            [
+             "= 8",
+             "Work out."
+            ]
+           ],
+           "a": "8 pieces"
           }
          ]
         }
@@ -3847,7 +4497,7 @@
      "id": "t3q",
      "type": "quiz",
      "title": "Quick questions",
-     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
      "questions": [
       {
        "topic": "Dividing Decimals",
@@ -3897,6 +4547,34 @@
        "topic": "Dividing Decimals",
        "type": "tf",
        "q": "To divide by 0.1 we multiply both numbers by 10.",
+       "answer": true
+      },
+      {
+       "topic": "Dividing Decimals",
+       "q": "4.8 ÷ 0.8 =",
+       "options": [
+        {
+         "text": "6",
+         "correct": true
+        },
+        {
+         "text": "0.6",
+         "correct": false
+        },
+        {
+         "text": "60",
+         "correct": false
+        },
+        {
+         "text": "3.84",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Dividing Decimals",
+       "type": "tf",
+       "q": "Dividing by 0.1 makes a number ten times bigger.",
        "answer": true
       }
      ]
@@ -4042,6 +4720,70 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Combined operations with decimals also follow BODMAS. For 2.5 + 1.5 × 2 − 0.5: multiply first, 1.5 × 2 = 3, then 2.5 + 3 − 0.5 = 5.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "BODMAS and money",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            442,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "2.5 + 1.5 × 2 − 0.5",
+           "x": 640,
+           "y": 180,
+           "s": 46,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "= 2.5 + 3 − 0.5",
+           "x": 640,
+           "y": 239,
+           "s": 46,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "= 5",
+           "x": 640,
+           "y": 298,
+           "s": 46,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "money: two decimal places",
+           "x": 640,
+           "y": 357,
+           "s": 46,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "full": "Combined operations with decimals also follow BODMAS. For 2.5 + 1.5 × 2 − 0.5: multiply first, 1.5 × 2 = 3, then 2.5 + 3 − 0.5 = 5. In shopping, always check that the amount of money has two decimal places, for example Sh 145.50, and that the change is worked out correctly."
         }
        ]
       },
@@ -4562,6 +5304,9 @@
         },
         {
          "t": "<h4>Sharing and cutting</h4><ul class=\"pt\"><li>Sharing also uses decimals</li><li>A rope 7.2 m long is cut into 6 equal pieces</li><li>Each piece is 7.2 ÷ 6 = 1.2 m</li><li>If 4 pieces each 1.2 m are used, the length used is 4 × 1.2 = 4.8 m, leaving 2.4 m</li></ul>"
+        },
+        {
+         "t": "<h4>BODMAS and money</h4><ul class=\"pt\"><li>Combined operations with decimals also follow BODMAS</li><li>For 2.5 + 1.5 × 2 − 0.5: multiply first, 1.5 × 2 = 3, then 2.5 + 3 − 0.5 = 5</li><li>In shopping, always check that the amount of money has two <b>decimal</b> places<ul><li>For example Sh 145.50, and that the change is worked out correctly</li></ul></li></ul>"
         }
        ]
       },
@@ -4743,6 +5488,16 @@
          "work": [
           "9.1"
          ]
+        },
+        {
+         "q": "Work out 2.5 + 1.5 × 2 − 0.5. Type the number.",
+         "a": [
+          "5"
+         ],
+         "hint": "Multiply first.",
+         "work": [
+          "5"
+         ]
         }
        ]
       }
@@ -4771,6 +5526,21 @@
             "<b>Money</b>: prices such as Sh 62.50.",
             "<b>Measuring and weighing</b>: 2.5 kg, 7.2 m, 12.4 litres.",
             "<b>Sharing and cutting</b> things into equal parts."
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How do we use decimals in real life?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ul",
+           "items": [
+            "Money, mass, length and capacity are often <b>decimals</b>.",
+            "Use <b>BODMAS</b> for combined operations.",
+            "Check that the answer is <b>sensible</b> by estimating."
            ]
           }
          ]
@@ -4892,7 +5662,7 @@
      "id": "t4q",
      "type": "quiz",
      "title": "Quick questions",
-     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
      "questions": [
       {
        "topic": "Decimals in Real Life",
@@ -4942,6 +5712,34 @@
        "topic": "Decimals in Real Life",
        "type": "tf",
        "q": "Decimals are used in prices.",
+       "answer": true
+      },
+      {
+       "topic": "Decimals in Real Life",
+       "q": "Change from Sh 500 after buying Sh 345.50 of goods:",
+       "options": [
+        {
+         "text": "Sh 154.50",
+         "correct": true
+        },
+        {
+         "text": "Sh 155.50",
+         "correct": false
+        },
+        {
+         "text": "Sh 145.50",
+         "correct": false
+        },
+        {
+         "text": "Sh 154.05",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Decimals in Real Life",
+       "type": "tf",
+       "q": "Money amounts are written with two decimal places.",
        "answer": true
       }
      ]
@@ -5017,6 +5815,28 @@
     ]
    },
    {
+    "topic": "Place Value in Decimals",
+    "q": "Which decimal is the smallest?",
+    "options": [
+     {
+      "text": "0.099",
+      "correct": true
+     },
+     {
+      "text": "0.1",
+      "correct": false
+     },
+     {
+      "text": "0.11",
+      "correct": false
+     },
+     {
+      "text": "0.2",
+      "correct": false
+     }
+    ]
+   },
+   {
     "topic": "Multiplying Decimals",
     "q": "0.5 × 0.2 =",
     "options": [
@@ -5056,6 +5876,28 @@
      },
      {
       "text": "4.2",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Multiplying Decimals",
+    "q": "2.5 × 0.4 =",
+    "options": [
+     {
+      "text": "1",
+      "correct": true
+     },
+     {
+      "text": "10",
+      "correct": false
+     },
+     {
+      "text": "0.1",
+      "correct": false
+     },
+     {
+      "text": "0.01",
       "correct": false
      }
     ]
@@ -5105,6 +5947,28 @@
     ]
    },
    {
+    "topic": "Dividing Decimals",
+    "q": "4.8 ÷ 0.8 =",
+    "options": [
+     {
+      "text": "6",
+      "correct": true
+     },
+     {
+      "text": "0.6",
+      "correct": false
+     },
+     {
+      "text": "60",
+      "correct": false
+     },
+     {
+      "text": "3.84",
+      "correct": false
+     }
+    ]
+   },
+   {
     "topic": "Decimals in Real Life",
     "q": "5 books cost Sh 12.50 each. The total is:",
     "options": [
@@ -5144,6 +6008,28 @@
      },
      {
       "text": "0.35",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Decimals in Real Life",
+    "q": "Change from Sh 500 after buying Sh 345.50 of goods:",
+    "options": [
+     {
+      "text": "Sh 154.50",
+      "correct": true
+     },
+     {
+      "text": "Sh 155.50",
+      "correct": false
+     },
+     {
+      "text": "Sh 145.50",
+      "correct": false
+     },
+     {
+      "text": "Sh 154.05",
       "correct": false
      }
     ]

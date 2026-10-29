@@ -26,7 +26,7 @@ BODY = {  # template id -> (English label, English function, Kiswahili label, Ki
  'text2268': ('Kidneys', 'filter blood', 'Figo', 'huchuja damu'), 'text2296': ('Skeleton', 'supports the body', 'Mifupa', 'hushikilia mwili'),
  'text2326': ('Muscles', 'move the body', 'Misuli', 'husogeza mwili'), 'text2380': ('Pharynx', 'throat', 'Koromeo', 'koo'),
  'text2447': ('Gallbladder', 'stores bile', 'Kibofu cha nyongo', 'huhifadhi nyongo')}
-TITLE = ('Human body: main organs', 'Mwili: viungo vikuu')
+TITLE = ('Main organs', 'Viungo vikuu')
 def body_svg(sw):
     s = open(os.path.join(SRC, 'Male_template_with_organs.svg'), encoding='utf-8').read()
     def fix(m):

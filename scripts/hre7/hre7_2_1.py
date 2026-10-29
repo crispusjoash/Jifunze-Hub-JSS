@@ -1,0 +1,44 @@
+"""HRE Grade 7: 2.1 Scriptural Texts for Peace"""
+import sys, os
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
+from swmod import *
+
+ID, TITLE = "2-1", "Scriptural Texts for Peace"
+KIQ = ["Why are Scriptures important in our lives?", "How do Scriptures promote peace and harmony in society?"]
+OUT = [("a", "Describe the Shanti Mantra of the Yajur Ved"), ("b", "Summarise Uttaradhyayan Sutra chapters 11 and 12"), ("c", "Summarise the Suttanipata and the Sukhmani Sahib"), ("d", "Apply the peace values of the four texts in daily life")]
+GLOSS = [("Scripture", "A holy writing of a faith."), ("Shanti", "Peace."), ("Mantra", "A sacred word or verse that is chanted or recited."), ("Harmony", "People living together peacefully."), ("Sutta/Sutra", "A teaching text of the Buddhists (Sutta) or Jains (Sutra)."),
+         ("Ashtpadi", "A hymn of eight verses in the Sukhmani Sahib.")]
+T = [
+ dict(name="Shanti Mantra of the Yajur Ved",
+  beats=[("The Yajur Ved is one of the four Vedas of the Hindus. Chapter 36, verse 17 is a Shanti Mantra, a prayer for peace. It asks for peace in the sky, in space, on the earth, in the waters, in the plants and trees, among the gods and in all things. It ends with Om Shanti Shanti Shanti.", "Yajur Ved", ["One of the four Vedas", "Chapter 36, verse 17", "A prayer for peace", "Ends: Om Shanti Shanti Shanti"]),
+         ("The mantra teaches that peace must exist in nature and among people. It reminds us to care for the earth, water and plants, and to live peacefully with everyone. The three Shantis are often said to ask for peace within ourselves, around us and from the forces beyond our control.", "Message", ["Peace in nature", "Peace among people", "Care for the earth", "Peace within and around us"])],
+  prac=[("sort", "Does the Shanti Mantra pray for this?", [("y", "Yes"), ("n", "No")], [("Peace on the earth", "y"), ("Peace in the waters", "y"), ("Victory in war", "n"), ("Peace in plants and trees", "y")]), ("act", "Recite", "Recite the Om Shanti Shanti Shanti prayer with your class and say what peace means to you.", ["Stand quietly.", "Recite together.", "Share one meaning.", "Name one peaceful action."])],
+  rev=("ul", "Shanti Mantra", ["It is from the <b>Yajur Ved, chapter 36 verse 17</b>.", "It prays for <b>peace</b> in all of creation.", "It teaches care for <b>nature and people</b>.", "It ends: <b>Om Shanti Shanti Shanti</b>."], True),
+  ex=("In which Ved is the Shanti Mantra found? (1 mark)", "The Yajur Ved, chapter 36 verse 17."),
+  quiz=[("m", "The Shanti Mantra is a prayer for:", "peace", ["war", "wealth", "fame"]), ("m", "It is found in the:", "Yajur Ved", ["Dhammapada", "Sukhmani Sahib", "Bible"]), ("t", "The mantra asks for peace only among humans.", False)]),
+ dict(name="Uttaradhyayan Sutra, Chapters 11 and 12",
+  beats=[("The Uttaradhyayan Sutra is a Jain Scripture that records the last teachings of Lord Mahavir. Chapter 11 speaks about the learned person who deserves respect. A true student is humble, disciplined, self-controlled and eager to learn, and respect is earned by good character.", "Chapter 11", ["Last teachings of Mahavir", "The worthy learned person", "Humble and disciplined", "Respect through character"]),
+         ("Chapter 12 tells the story of the monk Harikesh. He was born in a low-status family but lived a very pure and disciplined life. A priest insulted him but the monk stayed calm. The chapter teaches that a person's worth comes from conduct and not birth, and that all people deserve respect. This idea builds equality and peace.", "Chapter 12", ["The monk Harikesh", "Insulted but calm", "Worth is by conduct", "All deserve respect"])],
+  prac=[("match", "Match", [("Chapter 11", "Respect for the humble learned person"), ("Chapter 12", "Harikesh and equality"), ("Uttaradhyayan Sutra", "Jain Scripture"), ("Harikesh", "Monk who stayed calm")]), ("act", "Discuss", "Discuss how treating everyone equally brings peace in school.", ["List ways people are left out.", "Suggest respectful actions.", "Choose one to practise.", "Report to class."])],
+  rev=("ul", "Peace from the Sutra", ["It is a <b>Jain Scripture</b> of Mahavir's teachings.", "Chapter 11: <b>humility and learning</b> deserve respect.", "Chapter 12: worth comes from <b>conduct, not birth</b>.", "Equality and calm bring <b>peace</b>."], True),
+  ex=("What does Chapter 12 teach about a person's worth? (2 marks)", "A person's worth comes from conduct and not from birth; all deserve respect."),
+  quiz=[("m", "The Uttaradhyayan Sutra is a Scripture of the:", "Jains", ["Sikhs", "Buddhists", "Christians"]), ("m", "The monk in Chapter 12 was:", "Harikesh", ["Ashoka", "Nanak", "Arjuna"]), ("t", "The monk answered insults calmly.", True)]),
+ dict(name="Suttanipata and Sukhmani Sahib",
+  beats=[("The Suttanipata is an early Buddhist Scripture of short teachings. It contains the Metta Sutta, which teaches loving-kindness: may all beings be happy and safe, just as a mother protects her only child. The text teaches gentle speech, contentment and freedom from hatred.", "Suttanipata", ["Early Buddhist text", "Metta Sutta", "Loving-kindness to all", "Gentle speech"]),
+         ("The Sukhmani Sahib, the Psalm of Peace, was composed by Guru Arjan Dev Ji and is part of the Guru Granth Sahib. It is made of Ashtpadis (hymns of eight verses). The first eight teach us to remember God, to be humble and to trust God's care, which gives peace of mind in times of trouble.", "Sukhmani Sahib", ["Psalm of Peace", "By Guru Arjan Dev Ji", "Eight-verse Ashtpadis", "Remember God, be humble"])],
+  prac=[("sort", "Which Scripture is it?", [("s", "Suttanipata"), ("k", "Sukhmani Sahib")], [("Includes the Metta Sutta", "s"), ("Composed by Guru Arjan Dev Ji", "k"), ("Buddhist text", "s"), ("Hymns of eight verses", "k")]), ("act", "Create", "Make a poster with one peace message from each of the two Scriptures.", ["Choose a message.", "Write it clearly.", "Add a drawing.", "Display it."])],
+  rev=("ul", "Two texts, one message", ["Suttanipata (Buddhist): <b>loving-kindness</b> to all.", "Sukhmani Sahib (Sikh): <b>peace</b> through remembering God and humility.", "Both teach <b>calm and kindness</b>.", "Both build <b>harmony</b> in society."], True),
+  ex=("Why is the Sukhmani Sahib called the Psalm of Peace? (2 marks)", "Its hymns bring peace of mind through remembering God, humility and trust."),
+  quiz=[("m", "The Metta Sutta teaches:", "loving-kindness", ["anger", "pride", "greed"]), ("m", "The Sukhmani Sahib was composed by:", "Guru Arjan Dev Ji", ["Guru Nanak only", "the Buddha", "Mahavir"]), ("t", "The Suttanipata is a Sikh text.", False)]),
+ dict(name="Living the Peace Values",
+  beats=[("The four texts give us a common message: care for nature, respect everyone, practise kindness, be humble and trust in God. We can live these in daily life by speaking kindly, sharing, forgiving, caring for plants and animals, and settling quarrels peacefully. These values support sustainable living.", "Apply the Values", ["Speak kindly", "Share and forgive", "Care for nature", "Settle quarrels peacefully"]),
+         ("Peace can be spread by creating a skit, a poster, a song or an audio or video message from the Scriptures. Choose a verse, explain its meaning, and show how it can solve a problem at school or at home. Restoring peace needs patience, listening and respect for all faiths.", "Share the Message", ["Choose a verse", "Explain its meaning", "Show a real problem solved", "Respect all faiths"])],
+  prac=[("scen", "A quarrel at school", "Two classmates are fighting over a ball. What do you do?", ("Calm them and help them share", "Good: this follows the peace values."), [("Join the fight", "No: this breaks peace."), ("Ignore it", "Better to help restore peace.")]), ("act", "Skit", "Perform a short skit that shows peace being restored.", ["Choose a problem.", "Choose a Scripture message.", "Act the solution.", "Discuss it."])],
+  rev=("ul", "Spreading peace", ["Use messages from <b>all four Scriptures</b>.", "Practise <b>kindness, humility and respect</b>.", "Care for <b>nature</b>.", "Share peace by <b>skits, posters and recordings</b>."], True),
+  ex=("Name two ways to promote peace at school. (2 marks)", "Speak kindly and settle quarrels peacefully; share and respect others."),
+  quiz=[("m", "A peaceful way to settle a quarrel is to:", "listen and talk calmly", ["shout", "fight", "ignore the other person"]), ("t", "Scriptures can be shared through posters and skits.", True), ("t", "Peace values care only for people, not nature.", False)])
+]
+GAME = [("A prayer for peace", "shanti mantra"), ("The Jain Scripture of Mahavir's last teachings", "uttaradhyayan sutra"), ("Buddhist text with the Metta Sutta", "suttanipata"), ("The Sikh Psalm of Peace", "sukhmani sahib")]
+
+def module():
+    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani')

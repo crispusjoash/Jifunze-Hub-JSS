@@ -1,0 +1,3 @@
+DIR = 'hindu-religious-education'; AREA = 'Hindu Religious Education'; GRADE = 7; SOURCE = 'KICD HRE Grade 7 curriculum design (2024). Outcomes are paraphrased.'
+MAP = [('1', 'Manifestations of Paramatma', [('1.1', 'Enlightened Beings', 14)]), ('2', 'Scriptures', [('2.1', 'Scriptural Texts for Peace', 13)]), ('3', 'Principles of Dharma', [('3.1', 'Fundamental Principles', 13)]),
+       ('4', 'Religious Practices', [('4.1', 'Buddhist Practices', 14), ('4.2', 'Festivals at Places of Worship', 15)]), ('5', 'Yog', [('5.1', 'Concepts of Yog', 15), ('5.2', 'Path of Devotion (Bhakti Yog)', 14)]), ('6', 'Sanskaars', [('6.1', 'Religious Ceremonies', 14)])]

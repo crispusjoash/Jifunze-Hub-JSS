@@ -1,6 +1,6 @@
 """Replaces the code-drawn anatomy pictures (art/web/cut/ld_<key>.png and their step pictures) with labelled diagrams from Wikimedia Commons
 (sources kept in art/web/sources/organ-source/, credits in art/anatomy-sources.json).  SVGs are rendered with Electron (scripts/render-svg.js),
-put on white, trimmed and written at most 1600 px wide.  The 'Step n' pictures become the same diagram revealed top to bottom.
+put on white, trimmed and written at most 1600 px wide (a very tall image is split into two columns).  The 'Step n' pictures become the same diagram revealed top to bottom.
 The human-body diagram comes from an editable template whose placeholder texts are replaced here (English and Kiswahili).
 Run:  python scripts/web_anatomy.py"""
 import os, re, json, shutil, subprocess, tempfile
@@ -45,6 +45,9 @@ def finish(im):
     im = im.convert('RGBA'); bg = Image.new('RGBA', im.size, 'white'); bg.alpha_composite(im); im = bg.convert('RGB')
     bb = ImageChops.difference(im, Image.new('RGB', im.size, 'white')).getbbox()
     if bb: p = 24; im = im.crop((max(0, bb[0] - p), max(0, bb[1] - p), min(im.width, bb[2] + p), min(im.height, bb[3] + p)))
+    if im.height > 1.6 * im.width:      # very tall (skeleton): two columns side by side so the labels stay readable on a card
+        h = (im.height + 1) // 2; a = im.crop((0, 0, im.width, h)); b = im.crop((0, h, im.width, im.height))
+        im = Image.new('RGB', (im.width * 2 + 40, h), 'white'); im.paste(a, (0, 0)); im.paste(b, (a.width + 40, 0))
     if im.width > 1600: im = im.resize((1600, round(im.height * 1600 / im.width)), Image.LANCZOS)
     return im
 def reveal(im, k, n):

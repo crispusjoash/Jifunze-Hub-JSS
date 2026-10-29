@@ -318,6 +318,157 @@
       },
       {
        "type": "board",
+       "ld": 1,
+       "title": "Draw it: A drum",
+       "beats": [
+        {
+         "say": "Draw it: A drum. Step 1 of 3. Copy this part into your exercise book with a pencil.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: A drum",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_drum_s1",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "Draw it: A drum. Step 2 of 3. Copy this part into your exercise book with a pencil.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: A drum",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_drum_s2",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "Draw it: A drum. Step 3 of 3. Copy this part into your exercise book with a pencil.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: A drum",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_drum_s3",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "Now add the labels. This is the finished drawing with all its labels.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: A drum",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_drum",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        }
+       ]
+      },
+      {
+       "type": "board",
        "title": "Describe time in music and identify the main beat: worked examples",
        "beats": [
         {
@@ -565,32 +716,11 @@
        "title": "Time in Music and the Main Beat",
        "pics": [
         {
-         "img": "x_clock",
-         "label": "Clock",
-         "x": 30,
-         "y": 26,
-         "w": 260
-        },
-        {
-         "img": "x_staff",
-         "label": "Music staff",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
-         "img": "x_heartbeat",
-         "label": "Heart rate",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_note",
-         "label": "Music note",
-         "x": 350,
-         "y": 240,
-         "w": 260
+         "img": "ld_drum",
+         "label": "Draw it: A drum",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -769,6 +899,40 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Beat and time.</b> Music has a steady pulse called the beat, like your heartbeat or footsteps when marching. Time in music is how the beats are grouped. A time signature at the start tells us the grouping: the top number says how many beats are in each bar and the bottom number says which note is one beat. In three-four time, written 3/4, there are three crotchet beats in every bar. The first beat of each bar is the strongest: ONE two three, ONE two three, like a waltz."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "ld": 1,
+           "big": true,
+           "cap": "Draw it: A drum",
+           "imgs": [
+            {
+             "img": "ld_drum_s1",
+             "cap": "Step 1"
+            },
+            {
+             "img": "ld_drum_s2",
+             "cap": "Step 2"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "ld": 1,
+           "big": true,
+           "cap": "Draw it: A drum (continued)",
+           "imgs": [
+            {
+             "img": "ld_drum_s3",
+             "cap": "Step 3"
+            },
+            {
+             "img": "ld_drum",
+             "cap": "The finished drawing with labels"
+            }
+           ]
           },
           {
            "k": "fig",
@@ -1183,6 +1347,193 @@
            "s": 34,
            "c": "yellow",
            "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "ld": 1,
+       "title": "Draw it: The staff, treble and bass clef",
+       "beats": [
+        {
+         "say": "Draw it: The staff, treble and bass clef. Step 1 of 4. Copy this part into your exercise book with a pencil.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: The staff, treble and bass clef",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_staff_s1",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "Draw it: The staff, treble and bass clef. Step 2 of 4. Copy this part into your exercise book with a pencil.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: The staff, treble and bass clef",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_staff_s2",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "Draw it: The staff, treble and bass clef. Step 3 of 4. Copy this part into your exercise book with a pencil.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: The staff, treble and bass clef",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_staff_s3",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "Draw it: The staff, treble and bass clef. Step 4 of 4. Copy this part into your exercise book with a pencil.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: The staff, treble and bass clef",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_staff_s4",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "Now add the labels. This is the finished drawing with all its labels.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: The staff, treble and bass clef",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_staff",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
           }
          ],
          "clear": true,

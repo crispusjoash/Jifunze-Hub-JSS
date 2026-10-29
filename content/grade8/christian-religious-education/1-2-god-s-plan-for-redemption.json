@@ -1402,6 +1402,121 @@
       },
       {
        "type": "board",
+       "ld": 1,
+       "title": "Draw it: The cross",
+       "beats": [
+        {
+         "say": "Draw it: The cross. Step 1 of 2. Copy this part into your exercise book with a pencil.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: The cross",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_cross_s1",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "Draw it: The cross. Step 2 of 2. Copy this part into your exercise book with a pencil.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: The cross",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_cross_s2",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "Now add the labels. This is the finished drawing with all its labels.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: The cross",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_cross",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        }
+       ]
+      },
+      {
+       "type": "board",
        "title": "Examine how God's plan of salvation is fulfilled through Jesus Christ: worked examples",
        "beats": [
         {
@@ -1880,32 +1995,11 @@
        "title": "Salvation Through Jesus Christ",
        "pics": [
         {
-         "img": "x_crucifix",
-         "label": "Cross",
-         "x": 30,
-         "y": 26,
-         "w": 260
-        },
-        {
-         "img": "x_bible",
-         "label": "Bible",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
-         "img": "x_apple",
-         "label": "Apple",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_clock",
-         "label": "Clock",
-         "x": 350,
-         "y": 240,
-         "w": 260
+         "img": "ld_cross",
+         "label": "Draw it: The cross",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -2091,6 +2185,36 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Jesus the Saviour.</b> God's plan of salvation is fulfilled in Jesus Christ. God so loved the world that He gave His only Son, so that whoever believes in Him will not perish but have eternal life (John 3:16). Jesus died on the cross and rose again to redeem us from sin."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "ld": 1,
+           "big": true,
+           "cap": "Draw it: The cross",
+           "imgs": [
+            {
+             "img": "ld_cross_s1",
+             "cap": "Step 1"
+            },
+            {
+             "img": "ld_cross_s2",
+             "cap": "Step 2"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "ld": 1,
+           "big": true,
+           "cap": "Draw it: The cross (continued)",
+           "imgs": [
+            {
+             "img": "ld_cross",
+             "cap": "The finished drawing with labels"
+            }
+           ]
           },
           {
            "k": "fig",

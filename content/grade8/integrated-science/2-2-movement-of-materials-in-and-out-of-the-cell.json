@@ -1704,6 +1704,121 @@
       },
       {
        "type": "board",
+       "ld": 1,
+       "title": "Draw it: A beaker and a measuring cylinder",
+       "beats": [
+        {
+         "say": "Draw it: A beaker and a measuring cylinder. Step 1 of 2. Copy this part into your exercise book with a pencil.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: A beaker and a measuring cylinder",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_beaker_s1",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "Draw it: A beaker and a measuring cylinder. Step 2 of 2. Copy this part into your exercise book with a pencil.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: A beaker and a measuring cylinder",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_beaker_s2",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "Now add the labels. This is the finished drawing with all its labels.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: A beaker and a measuring cylinder",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_beaker",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        }
+       ]
+      },
+      {
+       "type": "board",
        "title": "Demonstrating osmosis",
        "beats": [
         {
@@ -2824,32 +2939,11 @@
        "title": "Demonstrating osmosis",
        "pics": [
         {
-         "img": "x_cell",
-         "label": "Cell",
-         "x": 30,
-         "y": 26,
-         "w": 260
-        },
-        {
-         "img": "x_seedling",
-         "label": "Seedling",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
-         "img": "x_atom",
-         "label": "Atom",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_box",
-         "label": "Ball above a box",
-         "x": 350,
-         "y": 240,
-         "w": 260
+         "img": "ld_beaker",
+         "label": "Draw it: A beaker and a measuring cylinder",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -3194,6 +3288,36 @@
            "k": "p",
            "auto": 1,
            "p": "<b>pure water.</b> Step 2. Tie the other end and place the tubing in a beaker of pure water. Water is the dilute solution and the sugar inside is the concentrated solution."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "ld": 1,
+           "big": true,
+           "cap": "Draw it: A beaker and a measuring cylinder",
+           "imgs": [
+            {
+             "img": "ld_beaker_s1",
+             "cap": "Step 1"
+            },
+            {
+             "img": "ld_beaker_s2",
+             "cap": "Step 2"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "ld": 1,
+           "big": true,
+           "cap": "Draw it: A beaker and a measuring cylinder (continued)",
+           "imgs": [
+            {
+             "img": "ld_beaker",
+             "cap": "The finished drawing with labels"
+            }
+           ]
           },
           {
            "k": "fig",

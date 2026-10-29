@@ -312,6 +312,157 @@
       },
       {
        "type": "board",
+       "ld": 1,
+       "title": "Draw it: A fish (tilapia)",
+       "beats": [
+        {
+         "say": "Draw it: A fish (tilapia). Step 1 of 3. Copy this part into your exercise book with a pencil.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: A fish (tilapia)",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_fish_s1",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "Draw it: A fish (tilapia). Step 2 of 3. Copy this part into your exercise book with a pencil.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: A fish (tilapia)",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_fish_s2",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "Draw it: A fish (tilapia). Step 3 of 3. Copy this part into your exercise book with a pencil.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: A fish (tilapia)",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_fish_s3",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "Now add the labels. This is the finished drawing with all its labels.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: A fish (tilapia)",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_fish",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        }
+       ]
+      },
+      {
+       "type": "board",
        "title": "Describe the nutritive value and choice of fish and poultry: worked examples",
        "beats": [
         {
@@ -665,32 +816,11 @@
        "title": "Nutritive Value and Choosing Fish and Poultry",
        "pics": [
         {
-         "img": "x_fish",
-         "label": "Reef fish",
-         "x": 30,
-         "y": 26,
-         "w": 260
-        },
-        {
-         "img": "x_tilapia",
-         "label": "Tilapia",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
-         "img": "x_hen",
-         "label": "A hen",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_poultry",
-         "label": "Poultry house",
-         "x": 350,
-         "y": 240,
-         "w": 260
+         "img": "ld_fish",
+         "label": "Draw it: A fish (tilapia)",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -924,6 +1054,40 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Choosing fresh fish and poultry.</b> Choose fresh fish: shiny, clear, bulging eyes; red or pink gills; firm flesh that springs back; shiny scales that stick; a fresh, clean smell; and fish that sink in water. Choose fresh poultry: a healthy looking, plump bird; clean, dry feathers; clear bright eyes; clean skin without bruises, bad smell or slime; and a freshly killed carcass kept cool. Buy from clean places and from licensed sellers; keep both cold or cook within hours."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "ld": 1,
+           "big": true,
+           "cap": "Draw it: A fish (tilapia)",
+           "imgs": [
+            {
+             "img": "ld_fish_s1",
+             "cap": "Step 1"
+            },
+            {
+             "img": "ld_fish_s2",
+             "cap": "Step 2"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "ld": 1,
+           "big": true,
+           "cap": "Draw it: A fish (tilapia) (continued)",
+           "imgs": [
+            {
+             "img": "ld_fish_s3",
+             "cap": "Step 3"
+            },
+            {
+             "img": "ld_fish",
+             "cap": "The finished drawing with labels"
+            }
+           ]
           },
           {
            "k": "fig",
@@ -1354,6 +1518,157 @@
       },
       {
        "type": "board",
+       "ld": 1,
+       "title": "Draw it: A fish (tilapia)",
+       "beats": [
+        {
+         "say": "Draw it: A fish (tilapia). Step 1 of 3. Copy this part into your exercise book with a pencil.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: A fish (tilapia)",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_fish_s1",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "Draw it: A fish (tilapia). Step 2 of 3. Copy this part into your exercise book with a pencil.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: A fish (tilapia)",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_fish_s2",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "Draw it: A fish (tilapia). Step 3 of 3. Copy this part into your exercise book with a pencil.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: A fish (tilapia)",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_fish_s3",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "Now add the labels. This is the finished drawing with all its labels.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: A fish (tilapia)",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_fish",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        }
+       ]
+      },
+      {
+       "type": "board",
        "title": "Prepare a fish for cooking: worked examples",
        "beats": [
         {
@@ -1635,32 +1950,11 @@
        "title": "Preparing a Fish for Cooking",
        "pics": [
         {
-         "img": "x_fish",
-         "label": "Reef fish",
-         "x": 30,
-         "y": 26,
-         "w": 260
-        },
-        {
-         "img": "x_knife",
-         "label": "Knife",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
-         "img": "x_tilapia",
-         "label": "Tilapia",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_athlete",
-         "label": "Sports",
-         "x": 350,
-         "y": 240,
-         "w": 260
+         "img": "ld_fish",
+         "label": "Draw it: A fish (tilapia)",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -1833,6 +2127,40 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Scaling and gutting.</b> Before you start, wash your hands, wear a clean apron and tie your hair; use a clean board and sharp knife kept only for raw fish; and keep the fish cool. Steps: 1. Wash the fish in clean water. 2. Scale it: scrape from the tail towards the head with a knife or spoon, under running water. 3. Cut off the fins with scissors or a knife. 4. Gut it: cut open the belly from the vent to the gills and pull out the intestines, taking care not to burst the gall bladder, which is bitter. 5. Remove the gills."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "ld": 1,
+           "big": true,
+           "cap": "Draw it: A fish (tilapia)",
+           "imgs": [
+            {
+             "img": "ld_fish_s1",
+             "cap": "Step 1"
+            },
+            {
+             "img": "ld_fish_s2",
+             "cap": "Step 2"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "ld": 1,
+           "big": true,
+           "cap": "Draw it: A fish (tilapia) (continued)",
+           "imgs": [
+            {
+             "img": "ld_fish_s3",
+             "cap": "Step 3"
+            },
+            {
+             "img": "ld_fish",
+             "cap": "The finished drawing with labels"
+            }
+           ]
           },
           {
            "k": "fig",

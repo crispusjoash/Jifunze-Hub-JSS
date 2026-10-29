@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_ire8
 
 ID, TITLE = "5-2", "Virtues in Islam"
 KIQ = ["How can Muslims manage anger?", "Why should Muslims fulfil promises?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("A statement that one will do something", "promise"), ("A strong feeling of displeasure", "anger"), ("Self-control and forbearance", "hilm"), ("A trust that must be kept", "amanah")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='baraka')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_ire8.GLOSS.get(ID, []), more_ire8.extend(ID, T), GAME, hero='baraka')

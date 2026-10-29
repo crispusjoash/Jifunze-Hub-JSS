@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_ire8
 
 ID, TITLE = "6-2", "Types of Divorce"
 KIQ = ["What are the steps for talaq?", "What are the conditions for khul'u?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("Divorce pronounced by the husband", "talaq"), ("Divorce asked for by the wife", "khul'u"), ("The waiting period after divorce", "iddah"), ("The gift from husband to wife at marriage", "mahr")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='baraka')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_ire8.GLOSS.get(ID, []), more_ire8.extend(ID, T), GAME, hero='baraka')

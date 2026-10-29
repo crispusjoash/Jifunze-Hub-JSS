@@ -1,0 +1,62 @@
+"""Extra Grade 8 IRE content, strand 2 (Hadith); wording is our own.  Same layout as ire_x1.py."""
+EXTRA = {
+('2-1', 1): dict(
+  beats=[("Hadith is a report of what the Prophet (S.A.W.) said, did or approved. Qudsi hadith are sayings where the Prophet (S.A.W.) tells us Allah's words, which are not part of the Qur'an. Nabawi hadith are the Prophet's own sayings and actions. Hadith is the second source of Islamic law after the Qur'an.",
+          "What is Hadith?", ["hadith: said, did or approved", "Qudsi: Allah's words, not Qur'an", "Nabawi: the Prophet's own words and deeds", "second source after the Qur'an"]),
+         ("Hadith spread for many reasons. Companions wanted to keep the Prophet's teaching safe, and the Qur'an tells us to follow him (33:21). The Muslim community grew and needed guidance. Fabricated reports appeared, so scholars built strict methods. Abu Hurairah, Aisha and Ali were among the main narrators.",
+          "Why Hadith was developed", ["preserve the Prophet's teachings", "Qur'an commands us to obey him (33:21)", "the community grew and needed rulings", "fake hadith had to be filtered out"]),
+         ("Hadith scholars studied narrators (ilm al-rijal), graded hadith as sahih (authentic), hasan (good), da'if (weak) or mawdu' (fabricated), and judged narrators by honesty (adalah) and memory (dabt). The isnad is the chain of narrators and the matn is the text of the hadith.",
+          "The sciences of Hadith", ["isnad: chain; matn: text", "narrators must be honest and accurate", "sahih, hasan, da'if, mawdu'", "jarh (criticism) and ta'dil (approval)"])],
+  revs=[('tb', 'How is a hadith graded?', ['Grade', 'Meaning'],
+         [['Sahih', 'Authentic: honest narrators with strong memory, unbroken chain'], ['Hasan', 'Good: a little weaker in memory than sahih'], ['Da’if', 'Weak: a gap in the chain or a doubtful narrator'], ['Mawdu’', 'Fabricated: a false report that must be rejected']]),
+        ('ul', 'Who are the main compilers and their books?', ["<b>Imam al-Bukhari</b>: Sahih al-Bukhari.", "<b>Imam Muslim</b>: Sahih Muslim.", "<b>Abu Dawood</b>: Sunan Abu Dawood.", "<b>At-Tirmidhi</b>: Jami' at-Tirmidhi.", "<b>An-Nasa'i</b>: Sunan an-Nasa'i.", "<b>Ibn Majah</b>: Sunan Ibn Majah."])],
+  prac=[("match", "Match the compiler to the book", [("Imam al-Bukhari", "Sahih al-Bukhari"), ("Imam Muslim", "Sahih Muslim"), ("At-Tirmidhi", "Jami' at-Tirmidhi"), ("Ibn Majah", "Sunan Ibn Majah")])],
+  quiz=[("m", "The chain of narrators of a hadith is called the:", "isnad", ["matn", "ayah", "juz'"]),
+        ("m", "A fabricated hadith is called:", "mawdu'", ["sahih", "hasan", "qudsi"]),
+        ("m", "Which hadith book was compiled by Imam Muslim?", "Sahih Muslim", ["Sunan Abu Dawood", "Jami' at-Tirmidhi", "Sunan Ibn Majah"]),
+        ("t", "A narrator must be honest and have a good memory for the hadith to be sahih.", True)]),
+('2-1', 2): dict(
+  beats=[("The Prophet (S.A.W.) taught mainly by speaking clearly and briefly, and he repeated important points, sometimes three times, so they were understood and remembered. He also showed teachings by action: he prayed in front of the companions so they could copy him.",
+          "Speaking and showing", ["clear, short words", "repeating important points", "teaching by action: salah", "the companions watched and copied"]),
+         ("He told stories of earlier prophets and nations and used parables. He welcomed questions and answered with context, and he taught in the mosque and in private meetings. He sent letters to rulers and governors and allowed some companions to write his words.",
+          "Stories, questions and letters", ["stories of earlier prophets", "parables to explain ideas", "questions and answers", "letters to rulers and governors"]),
+         ("He told the companions to pass on what they learned: “Convey from me, even if it is one verse.” He spoke to each person according to their level and encouraged memory and reflection. The best of you are those who learn the Qur'an and teach it.",
+          "Teaching others and wisdom", ["“Convey from me, even one verse”", "teach each person at their level", "memorise and also understand", "learn and teach the Qur'an"])],
+  revs=[('ul', 'What methods did the Prophet (S.A.W.) use to teach Hadith?', ["<b>Speaking</b> clearly and briefly, with repetition.", "<b>Demonstration</b>: he showed how to pray.", "<b>Stories and parables</b> from earlier nations.", "<b>Questions and answers</b> with the companions.", "<b>Letters</b> and writing for important matters.", "<b>Gatherings</b> in the mosque and private sessions.", "<b>Sending companions</b> to teach others."])],
+  quiz=[("m", "The Prophet (S.A.W.) taught the way to pray by:", "demonstrating it", ["writing a book", "silence", "sending a letter"]),
+        ("t", "The Prophet (S.A.W.) encouraged the companions to ask questions.", True),
+        ("m", "“Convey from me, even one verse” tells us to:", "pass on knowledge", ["keep knowledge secret", "stop teaching", "avoid writing"])]),
+('2-1', 3): dict(
+  beats=[("We can follow the Prophet's methods in learning. Ask questions politely, repeat to remember, learn by practising, write notes, teach a friend and ask a teacher when unsure. We value hadith by following it, because it explains the Qur'an and shows how to live as a Muslim.",
+          "Using the Prophet's methods", ["ask questions politely", "repeat and revise", "practise what you learn", "teach someone else"])],
+  quiz=[("t", "Teaching a classmate what you have learned follows the Prophet's method.", True)]),
+('2-2', 1): dict(
+  beats=[("Every person is accountable. “Each of you is a shepherd and each is responsible for his flock” (Bukhari): a ruler, a father, a mother and a servant are each responsible for those in their care. Accountability means answering to Allah (S.W.T.) for what we were trusted with.",
+          "Each one is a shepherd", ["ruler: responsible for the people", "father: for his family", "mother: for the home and children", "all answer to Allah"]),
+         ("On the Day of Judgment a person will be asked about five things: his life and how he spent it, his knowledge and what he did with it, his wealth and how he earned and spent it, and his body and how he used it (Tirmidhi).",
+          "Questions on the Day of Judgment", ["his life: how he spent it", "his knowledge: what he did with it", "his wealth: earned and spent", "his body: how he used it"]),
+         ("Words count too: a word that pleases Allah can raise a person, and one that angers Him can bring him down (Bukhari). Take account of yourselves before you are taken to account (Tirmidhi). A hypocrite lies, breaks promises and betrays trust. A leader of a people is their servant.",
+          "Words, promises and leaders", ["words can raise or lower us", "check yourself before you are checked", "keep promises and trusts", "a leader is a servant of the people"])],
+  revs=[('ul', 'What do the hadith teach about accountability?', ["Everyone is a <b>shepherd</b> responsible for those in their care.", "We will be asked about our <b>life, knowledge, wealth and body</b>.", "Our <b>words</b> are counted.", "<b>Self-accountability</b>: take account of yourself first.", "Keep <b>promises and trusts</b>.", "A <b>leader</b> serves the people and will answer for them."])],
+  quiz=[("m", "How many things will a person be asked about on the Day of Judgment, in the hadith of Tirmidhi?", "five", ["two", "three", "seven"]),
+        ("m", "“A leader of a people is their servant” teaches that leaders:", "must serve the people justly", ["are above the law", "need no advice", "keep all wealth"]),
+        ("t", "The three signs of a hypocrite are lying, breaking promises and betraying trust.", True)]),
+('2-2', 2): dict(
+  beats=[("Islam teaches respect for authority. We hear and obey rulers in what is lawful, but there is no obedience to anyone in sin, since there is no obedience to a creature in disobedience to the Creator (Bukhari, Ibn Majah). Obeying a lawful ruler helps keep order and peace.",
+          "Obeying lawful authority", ["obey in what is lawful", "no obedience in sin", "Allah's command comes first", "order and peace in society"]),
+         ("Respect begins at home: “Paradise lies at the feet of mothers” (An-Nasa'i). We respect teachers because seeking knowledge is a duty for every Muslim (Ibn Majah), and we follow the imam in congregational prayer. Rulers and people should love and pray for one another.",
+          "Parents, teachers and the imam", ["parents, especially mothers", "teachers: knowledge is a duty", "follow the imam in congregation", "leaders and people pray for each other"]),
+         ("Even when a ruler is unfair, we are told to be patient and keep unity, and to advise in the right way, not to cause division. Loving the Prophet (S.A.W.) more than family and all people is part of faith, and shows in following his Sunnah.",
+          "Unity and love of the Prophet", ["be patient and keep unity", "advise in the right way", "do not cause division", "love the Prophet (S.A.W.) most"])],
+  revs=[('ul', 'How do we show respect for authority in Islam?', ["Obey <b>lawful</b> orders; never obey in <b>sin</b>.", "Honour <b>parents</b>, especially the mother.", "Respect <b>teachers</b> and seek knowledge.", "Follow the <b>imam</b> in prayer.", "Keep <b>unity</b> and be patient with leaders.", "Love and follow the <b>Prophet (S.A.W.)</b>."])],
+  quiz=[("m", "We must NOT obey an order that:", "disobeys Allah (S.W.T.)", ["is given by a teacher", "is given by a parent about homework", "asks us to be honest"]),
+        ("t", "Seeking knowledge is a duty on every Muslim.", True)]),
+('2-2', 3): dict(
+  beats=[("The hadith on intention says that deeds are judged by intentions (Bukhari and Muslim). The same act, such as studying or giving, is rewarded when done to please Allah (S.W.T.) and is empty when done for show. Check your intention before and during every good deed.",
+          "Actions are by intentions", ["deeds are judged by intentions", "intend to please Allah", "avoid showing off", "renew your intention often"])],
+  quiz=[("t", "A good deed done only to show off earns no reward.", True)]),
+}
+GLOSS = {
+ '2-1': [("Hadith", "A report of what the Prophet (S.A.W.) said, did or approved."), ("Isnad", "The chain of narrators of a hadith."), ("Matn", "The text of a hadith."), ("Sahih", "An authentic hadith."), ("Da'if", "A weak hadith."), ("Mawdu'", "A fabricated hadith."), ("Hadith Qudsi", "A saying where the Prophet (S.A.W.) reports Allah's words that are not part of the Qur'an.")],
+ '2-2': [("Accountability", "Being answerable to Allah (S.W.T.) for what we do."), ("Amanah", "A trust that must be kept.")],
+}

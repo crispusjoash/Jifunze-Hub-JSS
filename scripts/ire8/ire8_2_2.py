@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_ire8
 
 ID, TITLE = "2-2", "Selected Hadith"
 KIQ = ["Why is intention important in Islam?", "Why should Muslims respect authority?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("Being answerable for one's actions", "accountability"), ("Intention in the heart", "niyyah"), ("Sincerity; doing deeds only for Allah", "ikhlas"), ("A person with the right to lead", "authority")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='baraka')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_ire8.GLOSS.get(ID, []), more_ire8.extend(ID, T), GAME, hero='baraka')

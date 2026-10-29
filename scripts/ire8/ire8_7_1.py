@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_ire8
 
 ID, TITLE = "7-1", "The Rightly Guided Caliphs"
 KIQ = ["What challenges did the Rightly Guided Caliphs face?", "What lessons can we learn from the Caliphs?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("A successor of the Prophet (S.A.W.) as leader", "caliph"), ("Consultation in decision making", "shura"), ("The first caliph", "abubakar"), ("The caliph known as Al-Faruq", "umar")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='baraka')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_ire8.GLOSS.get(ID, []), more_ire8.extend(ID, T), GAME, hero='baraka')

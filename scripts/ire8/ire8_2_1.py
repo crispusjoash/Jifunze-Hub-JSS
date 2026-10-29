@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_ire8
 
 ID, TITLE = "2-1", "Ulum al-Hadith"
 KIQ = ["What role did the Prophet (S.A.W.) play in the development of Hadith?", "Why should a Muslim learn Hadith?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("The sayings, actions and approvals of the Prophet (S.A.W.)", "hadith"), ("The way of life of the Prophet (S.A.W.)", "sunnah"), ("A companion of the Prophet (S.A.W.)", "sahabi"), ("The chain of narrators of a Hadith", "isnad")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='baraka')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_ire8.GLOSS.get(ID, []), more_ire8.extend(ID, T), GAME, hero='baraka')

@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_ire8
 
 ID, TITLE = "1-1", "Modes of Preservation of the Qur'an"
 KIQ = ["Why is it important to preserve the Qur'an?", "How is the Qur'an preserved in modern times?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("The final revelation to Prophet Muhammad (S.A.W.)", "qur'an"), ("Memorising the Qur'an by heart", "hifdh"), ("A person who has memorised the whole Qur'an", "hafidh"), ("Keeping something safe and unchanged", "preservation")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='baraka')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_ire8.GLOSS.get(ID, []), more_ire8.extend(ID, T), GAME, hero='baraka')

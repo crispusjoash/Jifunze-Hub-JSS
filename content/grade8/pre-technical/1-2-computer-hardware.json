@@ -262,68 +262,6 @@
          ],
          "clear": true,
          "full": "Output devices show the results of processing: the monitor (screen) shows pictures and text, the printer makes paper copies (hard copy), the speaker gives sound, the projector displays on a big screen and headphones give private sound. Soft copy is information on the screen; hard copy is information on paper. Match each device to its job: scanner to copy documents, microphone to record sound, printer to print."
-        },
-        {
-         "say": "Pictures for this part: Monitor, Printer.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Output devices",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            413,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_monitor",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Monitor",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_printer",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Printer",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -702,15 +640,15 @@
          "w": 290
         },
         {
-         "img": "x_monitor",
-         "label": "Monitor",
+         "img": "x_graph",
+         "label": "Bar graph",
          "x": 330,
          "y": 20,
          "w": 290
         },
         {
-         "img": "x_printer",
-         "label": "Printer",
+         "img": "x_mouse",
+         "label": "Mouse",
          "x": 175,
          "y": 240,
          "w": 290
@@ -972,12 +910,12 @@
            "cap": "Pictures: Output devices",
            "imgs": [
             {
-             "img": "x_monitor",
-             "cap": "Monitor"
+             "img": "x_keyboard",
+             "cap": "Keyboard"
             },
             {
-             "img": "x_printer",
-             "cap": "Printer"
+             "img": "x_graph",
+             "cap": "Bar graph"
             }
            ]
           },
@@ -1025,7 +963,8 @@
              "Result."
             ]
            ],
-           "a": "400 photographs"
+           "a": "400 photographs",
+           "img": "x_cpu"
           },
           {
            "k": "wk",
@@ -1044,7 +983,8 @@
              "Result."
             ]
            ],
-           "a": "4 movies"
+           "a": "4 movies",
+           "img": "x_cpu"
           },
           {
            "k": "wk",
@@ -1067,7 +1007,8 @@
              "Convert."
             ]
            ],
-           "a": "2 minutes"
+           "a": "2 minutes",
+           "img": "x_cpu"
           }
          ]
         }
@@ -1155,51 +1096,6 @@
        "type": "board",
        "title": "Processing and Storage Devices",
        "beats": [
-        {
-         "say": "Look at this picture: Printer. It shows real examples that connect to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Processing and Storage Devices",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            819,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_printer",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Printer",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
         {
          "say": "The processing devices are the central processing unit (CPU) and the memory. The CPU is the brain of the computer: it carries out instructions and calculations.",
          "ops": [
@@ -1319,51 +1215,6 @@
          ],
          "clear": true,
          "full": "Storage devices keep data and programs permanently: the hard disk drive (HDD) and solid state drive (SSD) inside the computer, flash disks (USB), memory cards, external hard disks, and optical discs such as CDs and DVDs. Storage capacity is measured in bytes: KB, MB, GB and TB (1 GB is about 1 000 MB). Choose the storage by size, speed and cost, and always safely eject a flash disk."
-        },
-        {
-         "say": "Pictures for this part: Ball above a box.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Storage",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            235,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_box",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Ball above a box",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -1788,17 +1639,24 @@
        "title": "Processing and Storage Devices",
        "pics": [
         {
-         "img": "x_laptop",
-         "label": "Laptop",
+         "img": "x_cpu",
+         "label": "Computer unit",
          "x": 20,
-         "y": 70,
+         "y": 20,
          "w": 290
         },
         {
-         "img": "x_cpu",
-         "label": "Computer unit",
+         "img": "x_brain",
+         "label": "Brain",
          "x": 330,
-         "y": 70,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_states",
+         "label": "Solid, liquid and gas",
+         "x": 175,
+         "y": 240,
          "w": 290
         }
        ],
@@ -1987,6 +1845,22 @@
            "p": "<b>CPU and memory.</b> The processing devices are the central processing unit (CPU) and the memory. The CPU is the brain of the computer: it carries out instructions and calculations. The memory holds data while it is being used: RAM (random access memory) is temporary and loses its data when the power is off, while ROM (read-only memory) holds permanent start-up instructions. The motherboard connects all the parts."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: CPU and memory",
+           "imgs": [
+            {
+             "img": "x_cpu",
+             "cap": "Computer unit"
+            },
+            {
+             "img": "x_brain",
+             "cap": "Brain"
+            }
+           ]
+          },
+          {
            "k": "p",
            "auto": 1,
            "p": "<b>Storage.</b> Storage devices keep data and programs permanently: the hard disk drive (HDD) and solid state drive (SSD) inside the computer, flash disks (USB), memory cards, external hard disks, and optical discs such as CDs and DVDs. Storage capacity is measured in bytes: KB, MB, GB and TB (1 GB is about 1 000 MB). Choose the storage by size, speed and cost, and always safely eject a flash disk."
@@ -1998,8 +1872,12 @@
            "cap": "Pictures: Storage",
            "imgs": [
             {
-             "img": "x_box",
-             "cap": "Ball above a box"
+             "img": "x_cpu",
+             "cap": "Computer unit"
+            },
+            {
+             "img": "x_states",
+             "cap": "Solid, liquid and gas"
             }
            ]
           },
@@ -2056,7 +1934,8 @@
              "Correct order."
             ]
            ],
-           "a": "Start, save, shut down properly"
+           "a": "Start, save, shut down properly",
+           "img": "x_laptop"
           },
           {
            "k": "wk",
@@ -2074,7 +1953,8 @@
              "Lasts longer."
             ]
            ],
-           "a": "Clean hands and gentle use"
+           "a": "Clean hands and gentle use",
+           "img": "x_laptop"
           }
          ]
         }
@@ -2163,7 +2043,7 @@
        "title": "Using Hardware Correctly and Its Importance",
        "beats": [
         {
-         "say": "Look at these pictures: Computer unit, Shield. They show real examples that connect to this topic.",
+         "say": "Look at this picture: Computer unit. It shows real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -2189,7 +2069,7 @@
           {
            "o": "im",
            "src": "x_cpu",
-           "x": 70,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -2197,24 +2077,7 @@
           {
            "o": "w",
            "t": "Computer unit",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_shield",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Shield",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2343,68 +2206,6 @@
          ],
          "clear": true,
          "full": "Hardware is important in daily life: computers, phones and tablets help us to learn, communicate, work, bank, shop, play and entertain. Input and output devices let people with disabilities use technology, for example touch screens, voice input and screen readers. Computers run businesses, hospitals, schools and factories. Care for hardware makes it last and saves money."
-        },
-        {
-         "say": "Pictures for this part: Laptop, Monitor.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Importance",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            311,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_laptop",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Laptop",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_monitor",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Monitor",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -2680,30 +2481,23 @@
         {
          "img": "x_cpu",
          "label": "Computer unit",
-         "x": 30,
-         "y": 26,
-         "w": 260
+         "x": 20,
+         "y": 20,
+         "w": 290
         },
         {
-         "img": "x_shield",
-         "label": "Shield",
-         "x": 350,
-         "y": 14,
-         "w": 260
+         "img": "x_shop",
+         "label": "Shop",
+         "x": 330,
+         "y": 20,
+         "w": 290
         },
         {
-         "img": "x_monitor",
-         "label": "Monitor",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_keyboard",
-         "label": "Keyboard",
-         "x": 350,
+         "img": "x_bank",
+         "label": "Bank",
+         "x": 175,
          "y": 240,
-         "w": 260
+         "w": 290
         }
        ],
        "steps": [
@@ -2858,10 +2652,6 @@
             {
              "img": "x_cpu",
              "cap": "Computer unit"
-            },
-            {
-             "img": "x_shield",
-             "cap": "Shield"
             }
            ]
           },
@@ -2887,12 +2677,12 @@
            "cap": "Pictures: Importance",
            "imgs": [
             {
-             "img": "x_laptop",
-             "cap": "Laptop"
+             "img": "x_keyboard",
+             "cap": "Keyboard"
             },
             {
-             "img": "x_monitor",
-             "cap": "Monitor"
+             "img": "x_cpu",
+             "cap": "Computer unit"
             }
            ]
           },
@@ -2934,7 +2724,8 @@
              "Input."
             ]
            ],
-           "a": "Display, print, scan"
+           "a": "Display, print, scan",
+           "img": "x_cpu"
           },
           {
            "k": "wk",
@@ -2957,7 +2748,8 @@
              "Storage."
             ]
            ],
-           "a": "Keyboard, printer, storage"
+           "a": "Keyboard, printer, storage",
+           "img": "x_cpu"
           }
          ]
         }

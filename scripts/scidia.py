@@ -17,7 +17,27 @@ def ray(c, pts, col=OR, arrow=True):
         a, b = pts[-2], pts[-1]; m = ((a[0] + b[0]) / 2, (a[1] + b[1]) / 2); d = math.atan2(b[1] - a[1], b[0] - a[0]); s = 18
         c.d.polygon([(m[0] + s * math.cos(d), m[1] + s * math.sin(d)), (m[0] - s * math.cos(d - .5), m[1] - s * math.sin(d - .5)), (m[0] - s * math.cos(d + .5), m[1] - s * math.sin(d + .5))], fill=col)
 
+def mirror_convex():
+    """a convex mirror in the same style as the concave one: parallel rays reflect and spread out, as if they came from F behind the mirror"""
+    c = Cv(); c.title('Convex mirror'); y0 = 340; R = 330; px = 560; cx = px + R; fx = px + R / 2
+    c.line((60, y0), (940, y0), GY, 4); c.text((120, y0 + 30), 'principal axis', 26, (110, 110, 110))
+    c.arc([cx - R, y0 - R, cx + R, y0 + R], 148, 212, INK, 12)
+    for k in range(-26, 27, 4):
+        a = math.radians(k + 180); x1 = cx + R * math.cos(a); y1 = y0 + R * math.sin(a); c.line((x1, y1), (x1 + 22, y1 + 4 * (1 if k >= 0 else -1) * 0.3), (150, 150, 150), 3)
+    for dy in (-130, -70, 70, 130):
+        yy = y0 + dy; hx = cx - math.sqrt(R * R - dy * dy)
+        ray(c, [(110, yy), (hx, yy)])
+        d = math.hypot(hx - fx, yy - y0); ux, uy = (hx - fx) / d, (yy - y0) / d
+        c.dash((hx, yy), (fx, y0), (150, 150, 150), 4, 16)             # the reflected rays look as if they come from F
+        ray(c, [(hx, yy), (hx + ux * 160, yy + uy * 160)], BL)
+    for p_, t in ((px, 'P'), (fx, 'F'), (cx, 'C')):
+        c.dot((p_, y0), INK, 8); c.text((p_ + (36 if t == 'P' else 0), y0 + (-30 if t == 'P' else 40)), t, 40, INK)
+    c.text((500, 600), 'rays seem to come from F behind the mirror', 30, GR)
+    c.text((150, 110), 'incident ray', 28, OR); c.text((330, 175), 'reflected ray', 28, BL)
+    return c
+
 def mirror(concave):
+    if not concave: return mirror_convex()
     c = Cv(); c.title('Concave mirror' if concave else 'Convex mirror'); y0 = 340; R = 460 if concave else 330; px = 800 if concave else 640
     cx = px - R if concave else px + R; fx = px - R / 2 if concave else px + R / 2
     c.line((60, y0), (940, y0), GY, 4); c.text((120, y0 + 30), 'principal axis', 26, (110, 110, 110))

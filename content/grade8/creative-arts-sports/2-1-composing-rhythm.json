@@ -234,16 +234,23 @@
          ],
          "clear": true,
          "full": "To identify the main beat, listen to or sing a familiar tune and tap your foot in time as you go. Count 1 2 3 and stress the first count. Explore rhythm games: group notes that equal three crotchet beats using different colours of paper strips, for example a red minim and a blue crotchet make one bar. Say each pattern with French rhythm names: Ta (crotchet), Ta-te (two quavers), Taa-aa (minim)."
-        },
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "ld": 1,
+       "title": "Draw it: A drum",
+       "beats": [
         {
-         "say": "Pictures for this part: Brain, A family.",
+         "say": "This is the finished drawing with all its labels. Copy it into your exercise book with a pencil.",
          "ops": [
           {
            "o": "w",
-           "t": "Tapping the beat and grouping",
+           "t": "Draw it: A drum",
            "x": 60,
            "y": 74,
-           "s": 54,
+           "s": 44,
            "c": "yellow"
           },
           {
@@ -253,7 +260,7 @@
             94
            ],
            "b": [
-            794,
+            920,
             98
            ],
            "c": "yellow",
@@ -261,49 +268,17 @@
           },
           {
            "o": "im",
-           "src": "x_brain",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Brain",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_family",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "A family",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
+           "src": "ld_drum",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
           }
          ],
          "clear": true,
          "photo": true
         }
        ]
-      },
-      {
-       "type": "board",
-       "ld": 1,
-       "title": "Draw it: A drum",
-       "beats": []
       },
       {
        "type": "board",
@@ -554,32 +529,11 @@
        "title": "Time in Music and the Main Beat",
        "pics": [
         {
-         "img": "x_clock",
-         "label": "Clock",
-         "x": 30,
-         "y": 26,
-         "w": 260
-        },
-        {
-         "img": "x_staff",
-         "label": "Music staff",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
-         "img": "x_heartbeat",
-         "label": "Heart rate",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_note",
-         "label": "Music note",
-         "x": 350,
-         "y": 240,
-         "w": 260
+         "img": "ld_drum",
+         "label": "Draw it: A drum",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -762,46 +716,25 @@
           {
            "k": "fig",
            "auto": 1,
+           "ld": 1,
+           "big": true,
+           "cap": "Draw it: A drum",
+           "imgs": [
+            {
+             "img": "ld_drum",
+             "cap": "The finished drawing with labels"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
            "apic": 1,
            "cap": "Pictures: Beat and time",
            "imgs": [
             {
              "img": "x_staff",
              "cap": "Music staff"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: A drum",
-           "imgs": [
-            {
-             "img": "ld_drum_s1",
-             "cap": "Step 1"
-            },
-            {
-             "img": "ld_drum_s2",
-             "cap": "Step 2"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: A drum (continued)",
-           "imgs": [
-            {
-             "img": "ld_drum_s3",
-             "cap": "Step 3"
-            },
-            {
-             "img": "ld_drum",
-             "cap": "The finished drawing with labels"
             }
            ]
           },
@@ -818,6 +751,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Tapping the beat and grouping.</b> To identify the main beat, listen to or sing a familiar tune and tap your foot in time as you go. Count 1 2 3 and stress the first count. Explore rhythm games: group notes that equal three crotchet beats using different colours of paper strips, for example a red minim and a blue crotchet make one bar. Say each pattern with French rhythm names: Ta (crotchet), Ta-te (two quavers), Taa-aa (minim)."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Tapping the beat and grouping",
+           "imgs": [
+            {
+             "img": "x_staff",
+             "cap": "Music staff"
+            },
+            {
+             "img": "x_note",
+             "cap": "Music note"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -857,7 +806,8 @@
              "Beat type."
             ]
            ],
-           "a": "3 crotchet beats"
+           "a": "3 crotchet beats",
+           "img": "x_clock"
           },
           {
            "k": "wk",
@@ -876,7 +826,8 @@
              "Pattern."
             ]
            ],
-           "a": "Beat 1"
+           "a": "Beat 1",
+           "img": "x_clock"
           }
          ]
         }
@@ -1145,16 +1096,23 @@
          ],
          "clear": true,
          "full": "Listen to a pattern and write it from dictation: clap it, say it with rhythm names, then write the note values. To check, count the beats in each bar. Remember that a dot after a note adds half its value, so a dotted minim is 2 + 1 = 3 beats and fills a bar in 3/4 time. Compose and write your own patterns, inserting the bar lines."
-        },
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "ld": 1,
+       "title": "Draw it: The staff, treble and bass clef",
+       "beats": [
         {
-         "say": "Pictures for this part: Bar graph.",
+         "say": "This is the finished drawing with all its labels. Copy it into your exercise book with a pencil.",
          "ops": [
           {
            "o": "w",
-           "t": "Dictation and checking",
+           "t": "Draw it: The staff, treble and bass clef",
            "x": 60,
            "y": 74,
-           "s": 54,
+           "s": 44,
            "c": "yellow"
           },
           {
@@ -1164,7 +1122,7 @@
             94
            ],
            "b": [
-            616,
+            920,
             98
            ],
            "c": "yellow",
@@ -1172,32 +1130,17 @@
           },
           {
            "o": "im",
-           "src": "x_graph",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Bar graph",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
+           "src": "ld_staff",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
           }
          ],
          "clear": true,
          "photo": true
         }
        ]
-      },
-      {
-       "type": "board",
-       "ld": 1,
-       "title": "Draw it: The staff, treble and bass clef",
-       "beats": []
       },
       {
        "type": "board",
@@ -2282,18 +2225,11 @@
        "title": "Writing Rhythmic Patterns in 3/4 Time",
        "pics": [
         {
-         "img": "x_staff",
-         "label": "Music staff",
-         "x": 20,
-         "y": 70,
-         "w": 290
-        },
-        {
-         "img": "x_note",
-         "label": "Music note",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "img": "ld_staff",
+         "label": "Draw it: The staff, treble and bass clef",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -2360,7 +2296,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 3",
-        "diagram": "ld_staff",
+        "diagram": "x_staff",
         "alabel": "Answer",
         "steps": [
          {
@@ -2396,7 +2332,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 3",
-        "diagram": "ld_staff",
+        "diagram": "x_staff",
         "alabel": "Answer",
         "steps": [
          {
@@ -2432,7 +2368,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 3 of 3",
-        "diagram": "ld_staff",
+        "diagram": "x_staff",
         "alabel": "Answer",
         "steps": [
          {
@@ -2530,6 +2466,19 @@
           {
            "k": "fig",
            "auto": 1,
+           "ld": 1,
+           "big": true,
+           "cap": "Draw it: The staff, treble and bass clef",
+           "imgs": [
+            {
+             "img": "ld_staff",
+             "cap": "The finished drawing with labels"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
            "apic": 1,
            "cap": "Pictures: Writing bars",
            "imgs": [
@@ -2540,53 +2489,6 @@
             {
              "img": "x_note",
              "cap": "Music note"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: The staff, treble and bass clef",
-           "imgs": [
-            {
-             "img": "ld_staff_s1",
-             "cap": "Step 1"
-            },
-            {
-             "img": "ld_staff_s2",
-             "cap": "Step 2"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: The staff, treble and bass clef (continued)",
-           "imgs": [
-            {
-             "img": "ld_staff_s3",
-             "cap": "Step 3"
-            },
-            {
-             "img": "ld_staff_s4",
-             "cap": "Step 4"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: The staff, treble and bass clef (continued)",
-           "imgs": [
-            {
-             "img": "ld_staff",
-             "cap": "The finished drawing with labels"
             }
            ]
           },
@@ -2604,6 +2506,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Dictation and checking.</b> Listen to a pattern and write it from dictation: clap it, say it with rhythm names, then write the note values. To check, count the beats in each bar. Remember that a dot after a note adds half its value, so a dotted minim is 2 + 1 = 3 beats and fills a bar in 3/4 time. Compose and write your own patterns, inserting the bar lines."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Dictation and checking",
+           "imgs": [
+            {
+             "img": "x_staff",
+             "cap": "Music staff"
+            },
+            {
+             "img": "x_note",
+             "cap": "Music note"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -2989,68 +2907,6 @@
          ],
          "clear": true,
          "full": "Improvise rhythmic patterns in 3/4 to accompany movements: clapping, tapping, marching, swaying and swinging, as in a warm-up routine for long-distance races. Perform the routine while reciting the rhythm names. Record yourselves or play to a partner and listen to give feedback: is the beat steady, is each bar the right length, is the ending clear?"
-        },
-        {
-         "say": "Pictures for this part: Stopwatch, Sports.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Performing with movement",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            667,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_stopwatch",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Stopwatch",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_athlete",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Sports",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -3451,25 +3307,11 @@
        "title": "Composing and Playing Four-Bar Rhythms",
        "pics": [
         {
-         "img": "x_note",
-         "label": "Music note",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
          "img": "x_drum",
          "label": "Drum",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_stopwatch",
-         "label": "Stopwatch",
-         "x": 175,
-         "y": 240,
-         "w": 290
+         "x": 110,
+         "y": 30,
+         "w": 420
         }
        ],
        "steps": [
@@ -3495,7 +3337,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_note",
+        "diagram": "x_runner",
         "alabel": "Answer",
         "steps": [
          {
@@ -3531,7 +3373,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_note",
+        "diagram": "x_runner",
         "alabel": "Answer",
         "steps": [
          {
@@ -3680,8 +3522,8 @@
            "cap": "Pictures: Performing with movement",
            "imgs": [
             {
-             "img": "x_stopwatch",
-             "cap": "Stopwatch"
+             "img": "x_runner",
+             "cap": "Person running"
             }
            ]
           },
@@ -3727,7 +3569,8 @@
              "Ends the phrase."
             ]
            ],
-           "a": "4 bars of 3 beats"
+           "a": "4 bars of 3 beats",
+           "img": "x_runner"
           },
           {
            "k": "wk",
@@ -3741,7 +3584,8 @@
              "Chant."
             ]
            ],
-           "a": "A four-bar chant"
+           "a": "A four-bar chant",
+           "img": "x_runner"
           }
          ]
         }
@@ -4234,9 +4078,23 @@
         {
          "img": "x_clapping",
          "label": "Body percussion",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_note",
+         "label": "Music note",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_clock",
+         "label": "Clock",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
        ],
        "steps": [
@@ -4428,6 +4286,22 @@
            "p": "<b>Appreciating rhythm.</b> Appreciate rhythm: listen to the rhythm in everyday life such as a clock, a bicycle bell or a heartbeat, and give thanks to musicians and drummers who keep the rhythm for the group. Work with others, share the rhythm patterns you wrote, and give feedback with respect and honesty; do not copy another learner's pattern without saying so."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Appreciating rhythm",
+           "imgs": [
+            {
+             "img": "x_dancers",
+             "cap": "Dancers"
+            },
+            {
+             "img": "x_note",
+             "cap": "Music note"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -4461,7 +4335,8 @@
              "Unity."
             ]
            ],
-           "a": "Beat sets the pace"
+           "a": "Beat sets the pace",
+           "img": "x_clapping"
           },
           {
            "k": "wk",
@@ -4480,7 +4355,8 @@
              "In 20 seconds."
             ]
            ],
-           "a": "30 beats"
+           "a": "30 beats",
+           "img": "x_clapping"
           }
          ]
         }

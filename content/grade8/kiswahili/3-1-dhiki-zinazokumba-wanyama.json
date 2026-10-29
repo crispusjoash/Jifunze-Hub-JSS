@@ -81,6 +81,51 @@
        "title": "Hadithi: Mighani",
        "beats": [
         {
+         "say": "Tazama picha: Simba. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Hadithi: Mighani",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            464,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_lion",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Simba",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "Mighani ni hadithi za mashujaa, watu wenye ujasiri waliofanya mambo makubwa kwa jamii zao. Mifano ni Fumo Liyongo wa Pate, Mwindo na Lwanda Magere. Mighani husimuliwa kwa ujasiri na heshima, na husifu matendo ya shujaa.",
          "ops": [
           {
@@ -198,68 +243,6 @@
          ],
          "clear": true,
          "full": "Sifa za mighani ni shujaa mwenye nguvu au akili isiyo ya kawaida, matukio ya kustaajabisha, mapambano dhidi ya adui, na funzo kwa jamii. Simulia mighani kwa kuanza kwa utangulizi, kueleza matukio kwa mfuatano, kutumia sauti na ishara, na kutoa funzo. Pia fikiria shujaa anayewatetea wanyama."
-        },
-        {
-         "say": "Picha za sehemu hii: Kusikiliza, Kuzungumza.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Sifa na usimulizi",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            489,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_ear",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Kusikiliza",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_mouth",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Kuzungumza",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -1073,16 +1056,9 @@
         {
          "img": "x_lion",
          "label": "Simba",
-         "x": 20,
-         "y": 70,
-         "w": 290
-        },
-        {
-         "img": "x_people",
-         "label": "Kikundi cha watu",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "x": 110,
+         "y": 30,
+         "w": 420
         }
        ],
        "steps": [
@@ -1307,6 +1283,18 @@
            "p": "<b>Mighani.</b> Mighani ni hadithi za mashujaa, watu wenye ujasiri waliofanya mambo makubwa kwa jamii zao. Mifano ni Fumo Liyongo wa Pate, Mwindo na Lwanda Magere. Mighani husimuliwa kwa ujasiri na heshima, na husifu matendo ya shujaa."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Mighani",
+           "imgs": [
+            {
+             "img": "x_lion",
+             "cap": "Simba"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -1363,7 +1351,8 @@
              "Kijiji kiliokolewa."
             ]
            ],
-           "a": "Sifa: shujaa mwenye nguvu za kipekee, adui hatari na jamii kuokolewa."
+           "a": "Sifa: shujaa mwenye nguvu za kipekee, adui hatari na jamii kuokolewa.",
+           "img": "x_lion"
           },
           {
            "k": "wk",
@@ -1389,7 +1378,8 @@
              "Jamii huishi kwa amani; ujasiri husaidia."
             ]
            ],
-           "a": "Shujaa alikuwepo kijijini; joka lilitisha; aliinua jiwe akaliua; kijiji kikaokolewa."
+           "a": "Shujaa alikuwepo kijijini; joka lilitisha; aliinua jiwe akaliua; kijiji kikaokolewa.",
+           "img": "x_lion"
           },
           {
            "k": "wk",
@@ -1415,7 +1405,8 @@
              "Jibu."
             ]
            ],
-           "a": "Wanakijiji 4"
+           "a": "Wanakijiji 4",
+           "img": "x_lion"
           }
          ]
         }
@@ -1666,68 +1657,6 @@
          ],
          "clear": true,
          "full": "Soma tamthilia kuhusu dhiki za wanyama kwa kina: tambua wahusika wakuu, mgogoro, jinsi unavyotatuliwa na ujumbe, kama vile kuwajali wanyama. Igizeni sehemu ya tamthilia kwa makundi, mkitumia sauti, ishara na mavazi. Jibu maswali kuhusu wahusika na ujumbe."
-        },
-        {
-         "say": "Picha za sehemu hii: Kusikiliza, Kioo cha kukuzia.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Kuchambua tamthilia",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            540,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_ear",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Kusikiliza",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_magnifier",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Kioo cha kukuzia",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -2449,18 +2378,6 @@
            "p": "<b>Kuchambua tamthilia.</b> Soma tamthilia kuhusu dhiki za wanyama kwa kina: tambua wahusika wakuu, mgogoro, jinsi unavyotatuliwa na ujumbe, kama vile kuwajali wanyama. Igizeni sehemu ya tamthilia kwa makundi, mkitumia sauti, ishara na mavazi. Jibu maswali kuhusu wahusika na ujumbe."
           },
           {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Picha: Kuchambua tamthilia",
-           "imgs": [
-            {
-             "img": "x_magnifier",
-             "cap": "Kioo cha kukuzia"
-            }
-           ]
-          },
-          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -2503,7 +2420,8 @@
              "Tusaidiane, hata walio wadogo huokoa."
             ]
            ],
-           "a": "Ujumbe: tusaidiane na tuwe na huruma kwa viumbe wote."
+           "a": "Ujumbe: tusaidiane na tuwe na huruma kwa viumbe wote.",
+           "img": "x_mask"
           },
           {
            "k": "wk",
@@ -2525,7 +2443,8 @@
              "Hayasomwi kwa sauti."
             ]
            ],
-           "a": "(Anaanguka.) ni maelekezo ya jukwaani yanayomwonyesha mwigizaji kitendo."
+           "a": "(Anaanguka.) ni maelekezo ya jukwaani yanayomwonyesha mwigizaji kitendo.",
+           "img": "x_mask"
           }
          ]
         }
@@ -2793,51 +2712,6 @@
          ],
          "clear": true,
          "full": "Tumia wakati uliopita, maneno ya mfuatano kama kwanza, kisha, baadaye na mwishowe, mazungumzo mafupi na maelezo. Mfano: Kwanza nilimwona paka akitetemeka kwa baridi. Kisha nilimchukua nyumbani. Mwishowe nilijifunza kuwajali wanyama. Soma tena na usahihishe."
-        },
-        {
-         "say": "Picha za sehemu hii: Saa.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Kuandika vizuri",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            438,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_clock",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Saa",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -3351,21 +3225,14 @@
          "img": "x_notebook",
          "label": "Daftari",
          "x": 20,
-         "y": 20,
+         "y": 70,
          "w": 290
         },
         {
          "img": "x_goat",
          "label": "Mbuzi",
          "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_pencil",
-         "label": "Penseli",
-         "x": 175,
-         "y": 240,
+         "y": 70,
          "w": 290
         }
        ],
@@ -3598,7 +3465,8 @@
              "Tangu siku hiyo nilijifunza kuwa wanyama wanahitaji huruma."
             ]
            ],
-           "a": "Insha ya aya nne yenye utangulizi, tatizo, kitendo na funzo."
+           "a": "Insha ya aya nne yenye utangulizi, tatizo, kitendo na funzo.",
+           "img": "x_notebook"
           },
           {
            "k": "wk",
@@ -3620,7 +3488,8 @@
              "Ndama mdogo mweusi alikuwa amekwama sana kwenye matope."
             ]
            ],
-           "a": "Ndama mdogo mweusi alikuwa amekwama sana kwenye matope."
+           "a": "Ndama mdogo mweusi alikuwa amekwama sana kwenye matope.",
+           "img": "x_notebook"
           }
          ]
         }
@@ -4500,11 +4369,11 @@
        "title": "Viwakilishi Vimilikishi na Visisitizi",
        "pics": [
         {
-         "img": "x_hands",
-         "label": "Mikono ya kusaidiana",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
         }
        ],
        "steps": [
@@ -4530,7 +4399,6 @@
        "pics": [],
        "work": {
         "title": "Mfano 1",
-        "diagram": "x_hands",
         "alabel": "Jibu",
         "steps": [
          {
@@ -4562,7 +4430,6 @@
        "pics": [],
        "work": {
         "title": "Mfano 2",
-        "diagram": "x_hands",
         "alabel": "Jibu",
         "steps": [
          {
@@ -4594,7 +4461,6 @@
        "pics": [],
        "work": {
         "title": "Mfano 3",
-        "diagram": "x_hands",
         "alabel": "Jibu",
         "steps": [
          {

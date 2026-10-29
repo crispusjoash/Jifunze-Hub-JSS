@@ -81,7 +81,7 @@
        "title": "Hadithi: Wahusika",
        "beats": [
         {
-         "say": "Tazama picha: Barakoa ya maigizo, Kikundi cha watu. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Barakoa ya maigizo. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -107,7 +107,7 @@
           {
            "o": "im",
            "src": "x_mask",
-           "x": 70,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -115,24 +115,7 @@
           {
            "o": "w",
            "t": "Barakoa ya maigizo",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_people",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Kikundi cha watu",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -261,51 +244,6 @@
          ],
          "clear": true,
          "full": "Eleza sifa za mhusika kwa ushahidi, kama: Mama Amina ni mkarimu kwa kuwa aliwakaribisha wageni wa jamii nyingine nyumbani kwake. Eleza pia anachotufundisha: kuheshimu tamaduni za wengine. Simulia hadithi ukitumia sauti tofauti kwa kila mhusika."
-        },
-        {
-         "say": "Picha za sehemu hii: Kusikiliza.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Sifa na ushahidi",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            464,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_ear",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Kusikiliza",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -810,16 +748,9 @@
         {
          "img": "x_mask",
          "label": "Barakoa ya maigizo",
-         "x": 20,
-         "y": 70,
-         "w": 290
-        },
-        {
-         "img": "x_people",
-         "label": "Kikundi cha watu",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "x": 110,
+         "y": 30,
+         "w": 420
         }
        ],
        "steps": [
@@ -991,10 +922,6 @@
             {
              "img": "x_mask",
              "cap": "Barakoa ya maigizo"
-            },
-            {
-             "img": "x_people",
-             "cap": "Kikundi cha watu"
             }
            ]
           },
@@ -1055,7 +982,8 @@
              "Bi Zuhura ni mkarimu na mwenye heshima."
             ]
            ],
-           "a": "Bi Zuhura ni mkarimu na mwenye heshima."
+           "a": "Bi Zuhura ni mkarimu na mwenye heshima.",
+           "img": "x_mask"
           },
           {
            "k": "wk",
@@ -1077,7 +1005,8 @@
              "Vitendo na maneno yake vinaonyesha heshima."
             ]
            ],
-           "a": "Kwa matendo (kukaribisha) na maneno (dua)."
+           "a": "Kwa matendo (kukaribisha) na maneno (dua).",
+           "img": "x_mask"
           }
          ]
         }
@@ -1165,6 +1094,51 @@
        "type": "board",
        "title": "Kusoma kwa Kina: Mbinu za Lugha",
        "beats": [
+        {
+         "say": "Tazama picha: Kioo cha kukuzia. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Kusoma kwa Kina: Mbinu za Lugha",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            844,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_magnifier",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kioo cha kukuzia",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
         {
          "say": "Mbinu za lugha ni njia za kupamba lugha katika kazi ya fasihi. Tashbihi hulinganisha kwa kutumia kama au mithili ya: Ukarimu wake ni kama mto. Sitiari husema moja kwa moja: Yeye ni jua la jamii.",
          "ops": [
@@ -1773,7 +1747,6 @@
        "pics": [],
        "work": {
         "title": "Mfano 1",
-        "diagram": "x_magnifier",
         "alabel": "Jibu",
         "steps": [
          {
@@ -1805,7 +1778,6 @@
        "pics": [],
        "work": {
         "title": "Mfano 2",
-        "diagram": "x_magnifier",
         "alabel": "Jibu",
         "steps": [
          {
@@ -1938,6 +1910,18 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Tashbihi, sitiari na takriri.</b> Mbinu za lugha ni njia za kupamba lugha katika kazi ya fasihi. Tashbihi hulinganisha kwa kutumia kama au mithili ya: Ukarimu wake ni kama mto. Sitiari husema moja kwa moja: Yeye ni jua la jamii. Takriri hurudia neno: Heshima, heshima ni msingi wa amani."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Tashbihi, sitiari na takriri",
+           "imgs": [
+            {
+             "img": "x_magnifier",
+             "cap": "Kioo cha kukuzia"
+            }
+           ]
           },
           {
            "k": "p",
@@ -2287,51 +2271,6 @@
          ],
          "clear": true,
          "full": "Panga insha: kichwa cha kuvutia, utangulizi unaotambulisha sherehe, kiini chenye sehemu zake kwa utaratibu na hitimisho lenye maoni yako, kama umuhimu wa kuheshimu tamaduni za wengine. Tumia lugha fasaha, aya zinazoeleweka na uakifishaji sahihi. Soma tena na usahihishe."
-        },
-        {
-         "say": "Picha za sehemu hii: Penseli.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Kupanga insha",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            387,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_pencil",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Penseli",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -2794,21 +2733,14 @@
          "img": "x_notebook",
          "label": "Daftari",
          "x": 20,
-         "y": 20,
+         "y": 70,
          "w": 290
         },
         {
          "img": "x_handshake",
          "label": "Kupeana mkono",
          "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_people",
-         "label": "Kikundi cha watu",
-         "x": 175,
-         "y": 240,
+         "y": 70,
          "w": 290
         }
        ],
@@ -2871,7 +2803,7 @@
        "pics": [],
        "work": {
         "title": "Mfano 2",
-        "diagram": "x_notebook",
+        "diagram": "x_kikoi",
         "alabel": "Jibu",
         "steps": [
          {
@@ -2989,18 +2921,6 @@
            "p": "<b>Kupanga insha.</b> Panga insha: kichwa cha kuvutia, utangulizi unaotambulisha sherehe, kiini chenye sehemu zake kwa utaratibu na hitimisho lenye maoni yako, kama umuhimu wa kuheshimu tamaduni za wengine. Tumia lugha fasaha, aya zinazoeleweka na uakifishaji sahihi. Soma tena na usahihishe."
           },
           {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Picha: Kupanga insha",
-           "imgs": [
-            {
-             "img": "x_pencil",
-             "cap": "Penseli"
-            }
-           ]
-          },
-          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -3042,7 +2962,8 @@
              "Tuthamini mavazi ya kila jamii."
             ]
            ],
-           "a": "Aya za utangulizi, mavazi, umuhimu na hitimisho."
+           "a": "Aya za utangulizi, mavazi, umuhimu na hitimisho.",
+           "img": "x_notebook"
           },
           {
            "k": "wk",
@@ -3060,7 +2981,8 @@
              "Kanzu huvaliwa kwenye sherehe, wakati kikoi huvaliwa kila siku."
             ]
            ],
-           "a": "Kanzu huvaliwa kwenye sherehe, wakati kikoi huvaliwa kila siku."
+           "a": "Kanzu huvaliwa kwenye sherehe, wakati kikoi huvaliwa kila siku.",
+           "img": "x_kikoi"
           }
          ]
         }
@@ -3640,11 +3562,11 @@
        "title": "Ukanushaji kwa Kuzingatia Hali: Hali ya Mazoea",
        "pics": [
         {
-         "img": "x_qmark",
-         "label": "Swali",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
         }
        ],
        "steps": [
@@ -3673,7 +3595,6 @@
        "pics": [],
        "work": {
         "title": "Mfano 1",
-        "diagram": "x_qmark",
         "alabel": "Jibu",
         "steps": [
          {
@@ -3709,7 +3630,6 @@
        "pics": [],
        "work": {
         "title": "Mfano 2",
-        "diagram": "x_qmark",
         "alabel": "Jibu",
         "steps": [
          {
@@ -3741,7 +3661,6 @@
        "pics": [],
        "work": {
         "title": "Mfano 3",
-        "diagram": "x_qmark",
         "alabel": "Jibu",
         "steps": [
          {

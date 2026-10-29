@@ -29,7 +29,9 @@ python scripts/add-worked.py
 python scripts/scidia.py
 python scripts/apply-pics-cards.py
 python scripts/apply-linedraw.py
+python scripts/apply-mirrors.py
 python scripts/prune-pics.py
+python scripts/add-rev-diagrams.py
 python scripts/swlabels.py
 set +e
 bad=0

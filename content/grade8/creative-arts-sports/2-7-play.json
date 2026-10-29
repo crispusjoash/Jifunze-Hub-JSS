@@ -245,7 +245,7 @@
          "full": "Dialogue is what characters say, written with the name of the speaker followed by the words, for example WANJIRU: Have you seen my goat? Stage directions are written in brackets and tell the actor what to do or how to speak, for example (Wanjiru enters, looking worried.) The setting tells where and when. Stage positions used in directions are upstage (back), downstage (front), stage left and stage right."
         },
         {
-         "say": "Pictures for this part: Theatre, Conversation.",
+         "say": "Pictures for this part: Theatre.",
          "ops": [
           {
            "o": "w",
@@ -271,7 +271,7 @@
           {
            "o": "im",
            "src": "x_actors",
-           "x": 70,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -279,24 +279,7 @@
           {
            "o": "w",
            "t": "Theatre",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_bubble",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Conversation",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -312,7 +295,44 @@
        "type": "board",
        "ld": 1,
        "title": "Draw it: A stage plan",
-       "beats": []
+       "beats": [
+        {
+         "say": "This is the finished drawing with all its labels. Copy it into your exercise book with a pencil.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: A stage plan",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_stage_plan",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        }
+       ]
       },
       {
        "type": "board",
@@ -370,68 +390,6 @@
           }
          ],
          "clear": true
-        },
-        {
-         "say": "Pictures for this part: Compass, Sheep.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Format of a play script",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            641,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_compassrose",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Compass",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_sheep",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Sheep",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         },
         {
          "say": "Characters are listed at the start. The setting says where and when the scene happens. Stage directions are in brackets and tell the actor what to do.",
@@ -532,51 +490,6 @@
            "k": "center"
           }
          ]
-        },
-        {
-         "say": "Pictures for this part: Mask.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "WANJIRU: Have you seen my goat?",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            844,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_mask",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Mask",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -677,51 +590,6 @@
          "clear": true
         },
         {
-         "say": "Pictures for this part: Stage.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Parts of the stage",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            514,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_curtains",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Stage",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
-        {
          "say": "Upstage is the back of the stage, away from the audience. Downstage is the front, nearest the audience. Centre stage is the middle.",
          "ops": [
           {
@@ -775,51 +643,6 @@
            "k": "center"
           }
          ]
-        },
-        {
-         "say": "Pictures for this part: Observing.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "stage right",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            337,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_eye",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Observing",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -1085,25 +908,11 @@
        "title": "The Format of a Play Script",
        "pics": [
         {
-         "img": "x_scroll",
-         "label": "Poem",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_stageplay",
-         "label": "A play",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_actors",
-         "label": "Theatre",
-         "x": 175,
-         "y": 240,
-         "w": 290
+         "img": "ld_stage_plan",
+         "label": "Draw it: A stage plan",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -1130,24 +939,17 @@
        "title": "Format of a play script",
        "pics": [
         {
-         "img": "x_scroll",
-         "label": "Poem",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
          "img": "x_stageplay",
          "label": "A play",
-         "x": 330,
-         "y": 20,
+         "x": 20,
+         "y": 70,
          "w": 290
         },
         {
          "img": "x_actors",
          "label": "Theatre",
-         "x": 175,
-         "y": 240,
+         "x": 330,
+         "y": 70,
          "w": 290
         }
        ],
@@ -1172,25 +974,11 @@
        "title": "Parts of the stage",
        "pics": [
         {
-         "img": "x_scroll",
-         "label": "Poem",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_stageplay",
-         "label": "A play",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_actors",
-         "label": "Theatre",
-         "x": 175,
-         "y": 240,
-         "w": 290
+         "img": "ld_stage_plan",
+         "label": "Draw it: A stage plan",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -1219,7 +1007,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "ld_stage_plan",
+        "diagram": "x_actors",
         "alabel": "Answer",
         "steps": [
          {
@@ -1255,7 +1043,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "ld_stage_plan",
+        "diagram": "x_actors",
         "alabel": "Answer",
         "steps": [
          {
@@ -1355,27 +1143,6 @@
            "cap": "Draw it: A stage plan",
            "imgs": [
             {
-             "img": "ld_stage_plan_s1",
-             "cap": "Step 1"
-            },
-            {
-             "img": "ld_stage_plan_s2",
-             "cap": "Step 2"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: A stage plan (continued)",
-           "imgs": [
-            {
-             "img": "ld_stage_plan_s3",
-             "cap": "Step 3"
-            },
-            {
              "img": "ld_stage_plan",
              "cap": "The finished drawing with labels"
             }
@@ -1441,6 +1208,22 @@
            "p": "<b>Format of a play script.</b> A play script has a title, the name of the playwright, a list of characters, acts and scenes, the setting, stage directions and dialogue."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Format of a play script",
+           "imgs": [
+            {
+             "img": "x_actors",
+             "cap": "Theatre"
+            },
+            {
+             "img": "x_mappin",
+             "cap": "Place on a map"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -1485,8 +1268,12 @@
            "cap": "Pictures: WANJIRU: Have you seen my goat?",
            "imgs": [
             {
-             "img": "x_mask",
-             "cap": "Mask"
+             "img": "x_actors",
+             "cap": "Theatre"
+            },
+            {
+             "img": "x_mappin",
+             "cap": "Place on a map"
             }
            ]
           },
@@ -1502,8 +1289,12 @@
            "cap": "Pictures: Parts of the stage",
            "imgs": [
             {
-             "img": "x_curtains",
-             "cap": "Stage"
+             "img": "x_actors",
+             "cap": "Theatre"
+            },
+            {
+             "img": "x_mappin",
+             "cap": "Place on a map"
             }
            ]
           },
@@ -1511,6 +1302,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>upstage.</b> Upstage is the back of the stage, away from the audience. Downstage is the front, nearest the audience. Centre stage is the middle."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: upstage",
+           "imgs": [
+            {
+             "img": "x_actors",
+             "cap": "Theatre"
+            },
+            {
+             "img": "x_curtains",
+             "cap": "Stage"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -1532,8 +1339,12 @@
            "cap": "Pictures: stage right",
            "imgs": [
             {
-             "img": "x_eye",
-             "cap": "Observing"
+             "img": "x_actors",
+             "cap": "Theatre"
+            },
+            {
+             "img": "x_mappin",
+             "cap": "Place on a map"
             }
            ]
           }
@@ -1641,7 +1452,8 @@
              "Speech."
             ]
            ],
-           "a": "Title, cast, scenes, dialogue"
+           "a": "Title, cast, scenes, dialogue",
+           "img": "x_actors"
           },
           {
            "k": "wk",
@@ -1659,7 +1471,8 @@
              "Purpose."
             ]
            ],
-           "a": "In brackets"
+           "a": "In brackets",
+           "img": "x_actors"
           }
          ]
         }
@@ -1911,68 +1724,6 @@
          ],
          "clear": true,
          "full": "Build the plot: a beginning that introduces the characters and setting, a problem (conflict), rising action, a climax and a resolution that gives the message. Write the script in the correct format: title, characters, setting, then scenes with dialogue and stage directions. Use simple language that suits the characters. Select the props, costumes and music that will help the performance, read the script aloud and improve it."
-        },
-        {
-         "say": "Pictures for this part: Conversation, Compass.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Writing the script",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            514,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_bubble",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Conversation",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_compassrose",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Compass",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -2354,68 +2105,6 @@
           }
          ],
          "clear": true
-        },
-        {
-         "say": "Pictures for this part: Atom, Mountain.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Plot of a play",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            413,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_atom",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Atom",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_mountain",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Mountain",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         },
         {
          "say": "The beginning. Introduces characters and setting.",
@@ -2965,15 +2654,15 @@
        "title": "Writing a One-Act Play on a Societal Issue",
        "pics": [
         {
-         "img": "x_scroll",
-         "label": "Poem",
+         "img": "x_actors",
+         "label": "Theatre",
          "x": 20,
          "y": 70,
          "w": 290
         },
         {
-         "img": "x_actors",
-         "label": "Theatre",
+         "img": "x_curtains",
+         "label": "Stage",
          "x": 330,
          "y": 70,
          "w": 290
@@ -3000,18 +2689,11 @@
        "title": "Plot of a play",
        "pics": [
         {
-         "img": "x_scroll",
-         "label": "Poem",
-         "x": 20,
-         "y": 70,
-         "w": 290
-        },
-        {
          "img": "x_actors",
          "label": "Theatre",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "x": 110,
+         "y": 30,
+         "w": 420
         }
        ],
        "steps": [
@@ -3049,7 +2731,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 3",
-        "diagram": "x_scroll",
+        "diagram": "x_actors",
         "alabel": "Answer",
         "steps": [
          {
@@ -3081,7 +2763,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 3",
-        "diagram": "x_scroll",
+        "diagram": "x_actors",
         "alabel": "Answer",
         "steps": [
          {
@@ -3113,7 +2795,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 3 of 3",
-        "diagram": "x_scroll",
+        "diagram": "x_actors",
         "alabel": "Answer",
         "steps": [
          {
@@ -3237,6 +2919,22 @@
            "p": "<b>Writing the script.</b> Build the plot: a beginning that introduces the characters and setting, a problem (conflict), rising action, a climax and a resolution that gives the message. Write the script in the correct format: title, characters, setting, then scenes with dialogue and stage directions. Use simple language that suits the characters. Select the props, costumes and music that will help the performance, read the script aloud and improve it."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Writing the script",
+           "imgs": [
+            {
+             "img": "x_curtains",
+             "cap": "Stage"
+            },
+            {
+             "img": "x_brain",
+             "cap": "Brain"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -3252,9 +2950,33 @@
            "p": "<b>Plot of a play.</b> The elements of a play are theme, characters, plot, language and setting. The plot is the story line, shaped like a hill. Draw the base line."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Plot of a play",
+           "imgs": [
+            {
+             "img": "x_people",
+             "cap": "A group of people"
+            }
+           ]
+          },
+          {
            "k": "p",
            "auto": 1,
            "p": "<b>beginning.</b> The beginning. Introduces characters and setting."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: beginning",
+           "imgs": [
+            {
+             "img": "x_people",
+             "cap": "A group of people"
+            }
+           ]
           },
           {
            "k": "p",
@@ -3262,9 +2984,33 @@
            "p": "<b>problem.</b> Problem. The problem or conflict starts."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: problem",
+           "imgs": [
+            {
+             "img": "x_people",
+             "cap": "A group of people"
+            }
+           ]
+          },
+          {
            "k": "p",
            "auto": 1,
            "p": "<b>rising action.</b> Rising action. Tension builds as the characters struggle."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: rising action",
+           "imgs": [
+            {
+             "img": "x_people",
+             "cap": "A group of people"
+            }
+           ]
           },
           {
            "k": "p",
@@ -3272,14 +3018,50 @@
            "p": "<b>climax.</b> Climax. The turning point: the most exciting moment."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: climax",
+           "imgs": [
+            {
+             "img": "x_people",
+             "cap": "A group of people"
+            }
+           ]
+          },
+          {
            "k": "p",
            "auto": 1,
            "p": "<b>falling action.</b> Falling action. The problem begins to be solved."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: falling action",
+           "imgs": [
+            {
+             "img": "x_people",
+             "cap": "A group of people"
+            }
+           ]
+          },
+          {
            "k": "p",
            "auto": 1,
            "p": "<b>resolution.</b> The ending, or resolution, shows how the problem ends. Theme is the main message, characters are the people, language is the words they use, setting is the place and time."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: resolution",
+           "imgs": [
+            {
+             "img": "x_people",
+             "cap": "A group of people"
+            }
+           ]
           }
          ],
          "full": 1
@@ -3667,16 +3449,23 @@
          ],
          "clear": true,
          "full": "Learn your lines and understand your character: who is the character, what does she or he want, and how does she or he feel? Speak loudly and clearly, face the audience, avoid turning your back, and listen to the other actors so that you reply at the right time. Rehearse many times, perform in costume with the props and be kind to the others in the cast. Take a bow at the end."
-        },
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "ld": 1,
+       "title": "Draw it: A stage plan",
+       "beats": [
         {
-         "say": "Pictures for this part: Stage, Dancers.",
+         "say": "This is the finished drawing with all its labels. Copy it into your exercise book with a pencil.",
          "ops": [
           {
            "o": "w",
-           "t": "Playing the character",
+           "t": "Draw it: A stage plan",
            "x": 60,
            "y": 74,
-           "s": 54,
+           "s": 44,
            "c": "yellow"
           },
           {
@@ -3686,7 +3475,7 @@
             94
            ],
            "b": [
-            590,
+            920,
             98
            ],
            "c": "yellow",
@@ -3694,49 +3483,17 @@
           },
           {
            "o": "im",
-           "src": "x_curtains",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Stage",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_dancers",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Dancers",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
+           "src": "ld_stage_plan",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
           }
          ],
          "clear": true,
          "photo": true
         }
        ]
-      },
-      {
-       "type": "board",
-       "ld": 1,
-       "title": "Draw it: A stage plan",
-       "beats": []
       },
       {
        "type": "board",
@@ -3995,32 +3752,11 @@
        "title": "Acting a Role",
        "pics": [
         {
-         "img": "x_actors",
-         "label": "Theatre",
-         "x": 30,
-         "y": 26,
-         "w": 260
-        },
-        {
-         "img": "x_costume",
-         "label": "Costumes",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
-         "img": "x_curtains",
-         "label": "Stage",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_dancers",
-         "label": "Dancers",
-         "x": 350,
-         "y": 240,
-         "w": 260
+         "img": "ld_stage_plan",
+         "label": "Draw it: A stage plan",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -4200,6 +3936,19 @@
           {
            "k": "fig",
            "auto": 1,
+           "ld": 1,
+           "big": true,
+           "cap": "Draw it: A stage plan",
+           "imgs": [
+            {
+             "img": "ld_stage_plan",
+             "cap": "The finished drawing with labels"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
            "apic": 1,
            "cap": "Pictures: Warm-ups and believability",
            "imgs": [
@@ -4210,40 +3959,6 @@
             {
              "img": "x_costume",
              "cap": "Costumes"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: A stage plan",
-           "imgs": [
-            {
-             "img": "ld_stage_plan_s1",
-             "cap": "Step 1"
-            },
-            {
-             "img": "ld_stage_plan_s2",
-             "cap": "Step 2"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: A stage plan (continued)",
-           "imgs": [
-            {
-             "img": "ld_stage_plan_s3",
-             "cap": "Step 3"
-            },
-            {
-             "img": "ld_stage_plan",
-             "cap": "The finished drawing with labels"
             }
            ]
           },
@@ -4269,12 +3984,12 @@
            "cap": "Pictures: Playing the character",
            "imgs": [
             {
-             "img": "x_curtains",
-             "cap": "Stage"
+             "img": "x_actors",
+             "cap": "Theatre"
             },
             {
-             "img": "x_dancers",
-             "cap": "Dancers"
+             "img": "x_facepaint",
+             "cap": "Body make-up"
             }
            ]
           },
@@ -4316,7 +4031,8 @@
              "Movement."
             ]
            ],
-           "a": "Breathe, voice, body"
+           "a": "Breathe, voice, body",
+           "img": "x_actors"
           },
           {
            "k": "wk",
@@ -4335,7 +4051,8 @@
              "Delivery."
             ]
            ],
-           "a": "Volume, pace and tone change the meaning"
+           "a": "Volume, pace and tone change the meaning",
+           "img": "x_actors"
           }
          ]
         }
@@ -4423,68 +4140,6 @@
        "type": "board",
        "title": "Decorating a Stage Prop with Collage",
        "beats": [
-        {
-         "say": "Look at these pictures: Collage, Paintbrush. They show real examples that connect to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Decorating a Stage Prop with Collage",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            971,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_collage",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Collage",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_paintbrush",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Paintbrush",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
         {
          "say": "A prop is an object used by actors on stage, such as a basket, a crown, a mask or a shield. Decorated props make the play believable and add colour and meaning to the performance.",
          "ops": [
@@ -4604,68 +4259,6 @@
          ],
          "clear": true,
          "full": "Make the prop: prepare the base such as a box or card; arrange the pieces before gluing and overlap them (superimposition) for depth; paste them down firmly; and paint some parts to join the colours. Let the prop dry and check that it is light and safe, with no sharp edges. Use the finished prop in the play performance."
-        },
-        {
-         "say": "Pictures for this part: An artist painting, Clock.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Making the prop",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            438,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_palette",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "An artist painting",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_clock",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Clock",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -4716,51 +4309,6 @@
           }
          ],
          "clear": true
-        },
-        {
-         "say": "Pictures for this part: Collage.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Making a prop with collage",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            717,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_collage",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Collage",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         },
         {
          "say": "Tear or cut shapes and arrange them before pasting. Overlapping them is called superimposition and gives depth.",
@@ -4854,7 +4402,7 @@
          ]
         },
         {
-         "say": "Pictures for this part: Theatre, Body make-up.",
+         "say": "Pictures for this part: Theatre.",
          "ops": [
           {
            "o": "w",
@@ -4880,7 +4428,7 @@
           {
            "o": "im",
            "src": "x_actors",
-           "x": 70,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -4888,24 +4436,7 @@
           {
            "o": "w",
            "t": "Theatre",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_facepaint",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Body make-up",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -4928,51 +4459,6 @@
            "k": "center"
           }
          ]
-        },
-        {
-         "say": "Pictures for this part: Stage.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "use it in the play",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            514,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_curtains",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Stage",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -5225,32 +4711,18 @@
        "title": "Decorating a Stage Prop with Collage",
        "pics": [
         {
-         "img": "x_collage",
-         "label": "Collage",
-         "x": 30,
-         "y": 26,
-         "w": 260
+         "img": "x_actors",
+         "label": "Theatre",
+         "x": 20,
+         "y": 70,
+         "w": 290
         },
         {
-         "img": "x_paintbrush",
-         "label": "Paintbrush",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
-         "img": "x_curtains",
-         "label": "Stage",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_palette",
-         "label": "An artist painting",
-         "x": 350,
-         "y": 240,
-         "w": 260
+         "img": "x_crown",
+         "label": "Crown",
+         "x": 330,
+         "y": 70,
+         "w": 290
         }
        ],
        "steps": [
@@ -5277,32 +4749,18 @@
        "title": "Making a prop with collage",
        "pics": [
         {
-         "img": "x_collage",
-         "label": "Collage",
-         "x": 30,
-         "y": 26,
-         "w": 260
+         "img": "x_actors",
+         "label": "Theatre",
+         "x": 20,
+         "y": 70,
+         "w": 290
         },
         {
-         "img": "x_paintbrush",
-         "label": "Paintbrush",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
-         "img": "x_curtains",
-         "label": "Stage",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_palette",
-         "label": "An artist painting",
-         "x": 350,
-         "y": 240,
-         "w": 260
+         "img": "x_crown",
+         "label": "Crown",
+         "x": 330,
+         "y": 70,
+         "w": 290
         }
        ],
        "steps": [
@@ -5455,12 +4913,8 @@
            "cap": "Pictures: Props and collage",
            "imgs": [
             {
-             "img": "x_collage",
-             "cap": "Collage"
-            },
-            {
-             "img": "x_paintbrush",
-             "cap": "Paintbrush"
+             "img": "x_actors",
+             "cap": "Theatre"
             }
            ]
           },
@@ -5486,8 +4940,8 @@
            "cap": "Pictures: Making the prop",
            "imgs": [
             {
-             "img": "x_palette",
-             "cap": "An artist painting"
+             "img": "x_actors",
+             "cap": "Theatre"
             }
            ]
           },
@@ -5513,8 +4967,8 @@
            "cap": "Pictures: Making a prop with collage",
            "imgs": [
             {
-             "img": "x_collage",
-             "cap": "Collage"
+             "img": "x_actors",
+             "cap": "Theatre"
             }
            ]
           },
@@ -5547,8 +5001,12 @@
            "cap": "Pictures: use it in the play",
            "imgs": [
             {
-             "img": "x_curtains",
-             "cap": "Stage"
+             "img": "x_collage",
+             "cap": "Collage"
+            },
+            {
+             "img": "x_actors",
+             "cap": "Theatre"
             }
            ]
           }
@@ -5621,7 +5079,8 @@
              "Detail."
             ]
            ],
-           "a": "Cut, paste, paint"
+           "a": "Cut, paste, paint",
+           "img": "x_collage"
           },
           {
            "k": "wk",
@@ -5640,7 +5099,8 @@
              "Area."
             ]
            ],
-           "a": "3 000 cm2"
+           "a": "3 000 cm2",
+           "img": "x_collage"
           }
          ]
         }
@@ -5894,7 +5354,7 @@
          "full": "After a play, discuss: what was the issue, what was the message, who was affected and what can we do? Appreciate the work of all in the production: the writers, actors, stage crew and prop makers. Write a short review of a play you watched, naming the issue, the message and one thing you learnt."
         },
         {
-         "say": "Pictures for this part: Theatre, Baby shoes.",
+         "say": "Pictures for this part: Theatre.",
          "ops": [
           {
            "o": "w",
@@ -5920,7 +5380,7 @@
           {
            "o": "im",
            "src": "x_actors",
-           "x": 70,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -5928,24 +5388,7 @@
           {
            "o": "w",
            "t": "Theatre",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_babyshoes",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Baby shoes",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -6209,21 +5652,14 @@
          "img": "x_curtains",
          "label": "Stage",
          "x": 20,
-         "y": 20,
+         "y": 70,
          "w": 290
         },
         {
          "img": "x_actors",
          "label": "Theatre",
          "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_babyshoes",
-         "label": "Baby shoes",
-         "x": 175,
-         "y": 240,
+         "y": 70,
          "w": 290
         }
        ],
@@ -6415,10 +5851,6 @@
             {
              "img": "x_actors",
              "cap": "Theatre"
-            },
-            {
-             "img": "x_babyshoes",
-             "cap": "Baby shoes"
             }
            ]
           },
@@ -6460,7 +5892,8 @@
              "Change."
             ]
            ],
-           "a": "Awareness and reflection"
+           "a": "Awareness and reflection",
+           "img": "x_curtains"
           },
           {
            "k": "wk",
@@ -6478,7 +5911,8 @@
              "Issue."
             ]
            ],
-           "a": "Bullying or pollution"
+           "a": "Bullying or pollution",
+           "img": "x_curtains"
           }
          ]
         }

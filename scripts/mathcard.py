@@ -31,7 +31,9 @@ def worked_cards(name, exs, key, guide='amani', grade=9, mid='', tidx=0, lang='e
     """ONE card per example: the left card holds only the question (and a short prompt); the right panel (p.work, see engine26 workPanel) shows the diagram and the whole working at once"""
     lab = LBL[lang]; pages = []; n = len(exs)
     for k, (q, steps, ans) in enumerate(exs):
-        sp = carddia.example_spec(grade, mid, tidx, q, ans, name); img = carddia.make(sp, grade) if pic is None else (pic or None)
+        import figboard; fk = figboard.FIG.get((grade, mid, tidx, k))
+        if fk: img = fk
+        else: sp = carddia.example_spec(grade, mid, tidx, q, ans, name, [s if isinstance(s, str) else s[0] for s in steps]); img = carddia.make(sp, grade) if pic is None else (pic or None)
         st = [(s, '') if isinstance(s, str) else (s[0], s[1]) for s in steps]
         work = {'title': lab['ex'] % (k + 1, n), **({'diagram': img} if img else {}), 'alabel': lab['ans'], 'steps': [{'line': _esc(_plain(l)), 'why': _esc(_plain(w))} for l, w in st], 'answer': _esc(_plain(ans))}
         pages.append({'type': 'npad', 'title': lab['ex'] % (k + 1, n), 'wide': True, 'pics': [], 'work': work, 'steps': [{'t': qblock(q, lab) + '<p class="wk-go"><b>%s</b></p>' % lab['study']}]})

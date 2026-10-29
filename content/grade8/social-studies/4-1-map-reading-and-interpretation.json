@@ -65,68 +65,6 @@
        "title": "Features, Symbols and Grid References",
        "beats": [
         {
-         "say": "Look at these pictures: Map, Compass. They show real examples that connect to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Features, Symbols and Grid References",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            997,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_map",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Map",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_compassrose",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Compass",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
-        {
          "say": "A topographical map shows the physical features, such as hills, rivers, lakes and vegetation, and man-made features, such as roads, railways, buildings, schools and towns, of an area.",
          "ops": [
           {
@@ -245,16 +183,23 @@
          ],
          "clear": true,
          "full": "The squares formed by the grid lines help to find places. The vertical lines are eastings and the horizontal lines are northings. A four-figure grid reference gives the square: read the easting (across) first, then the northing (up). Example: 2 3 means easting 23 and northing 45, written 2345. A six-figure reference is more exact: estimate tenths between the lines. Remember: along the corridor, then up the stairs."
-        },
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "ld": 1,
+       "title": "Draw it: A contour map of a hill",
+       "beats": [
         {
-         "say": "Pictures for this part: Dictionary, Dictionary.",
+         "say": "This is the finished drawing with all its labels. Copy it into your exercise book with a pencil.",
          "ops": [
           {
            "o": "w",
-           "t": "Grid references",
+           "t": "Draw it: A contour map of a hill",
            "x": 60,
            "y": 74,
-           "s": 54,
+           "s": 44,
            "c": "yellow"
           },
           {
@@ -264,7 +209,7 @@
             94
            ],
            "b": [
-            438,
+            920,
             98
            ],
            "c": "yellow",
@@ -272,37 +217,11 @@
           },
           {
            "o": "im",
-           "src": "x_dictionary",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Dictionary",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_dictionary2",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Dictionary",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
+           "src": "ld_contour_map",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
           }
          ],
          "clear": true,
@@ -313,14 +232,45 @@
       {
        "type": "board",
        "ld": 1,
-       "title": "Draw it: A contour map of a hill",
-       "beats": []
-      },
-      {
-       "type": "board",
-       "ld": 1,
        "title": "Draw it: A compass rose",
-       "beats": []
+       "beats": [
+        {
+         "say": "This is the finished drawing with all its labels. Copy it into your exercise book with a pencil.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: A compass rose",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_compass_rose",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        }
+       ]
       },
       {
        "type": "board",
@@ -592,25 +542,11 @@
        "title": "Features, Symbols and Grid References",
        "pics": [
         {
-         "img": "x_map",
-         "label": "Map",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_compassrose",
-         "label": "Compass",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_mappin",
-         "label": "Place on a map",
-         "x": 175,
-         "y": 240,
-         "w": 290
+         "img": "ld_contour_map",
+         "label": "Draw it: A contour map of a hill",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -639,7 +575,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_map",
+        "diagram": "x_mappin",
         "alabel": "Answer",
         "steps": [
          {
@@ -671,7 +607,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_map",
+        "diagram": "x_mappin",
         "alabel": "Answer",
         "steps": [
          {
@@ -801,47 +737,10 @@
           {
            "k": "fig",
            "auto": 1,
-           "apic": 1,
-           "cap": "Pictures: Parts of a map",
-           "imgs": [
-            {
-             "img": "x_map",
-             "cap": "Map"
-            },
-            {
-             "img": "x_compassrose",
-             "cap": "Compass"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
            "ld": 1,
            "big": true,
            "cap": "Draw it: A compass rose",
            "imgs": [
-            {
-             "img": "ld_compass_rose_s1",
-             "cap": "Step 1"
-            },
-            {
-             "img": "ld_compass_rose_s2",
-             "cap": "Step 2"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: A compass rose (continued)",
-           "imgs": [
-            {
-             "img": "ld_compass_rose_s3",
-             "cap": "Step 3"
-            },
             {
              "img": "ld_compass_rose",
              "cap": "The finished drawing with labels"
@@ -856,29 +755,24 @@
            "cap": "Draw it: A contour map of a hill",
            "imgs": [
             {
-             "img": "ld_contour_map_s1",
-             "cap": "Step 1"
-            },
-            {
-             "img": "ld_contour_map_s2",
-             "cap": "Step 2"
+             "img": "ld_contour_map",
+             "cap": "The finished drawing with labels"
             }
            ]
           },
           {
            "k": "fig",
            "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: A contour map of a hill (continued)",
+           "apic": 1,
+           "cap": "Pictures: Parts of a map",
            "imgs": [
             {
-             "img": "ld_contour_map_s3",
-             "cap": "Step 3"
+             "img": "x_river",
+             "cap": "River"
             },
             {
-             "img": "ld_contour_map",
-             "cap": "The finished drawing with labels"
+             "img": "x_mappin",
+             "cap": "Place on a map"
             }
            ]
           },
@@ -904,12 +798,12 @@
            "cap": "Pictures: Grid references",
            "imgs": [
             {
-             "img": "x_dictionary",
-             "cap": "Dictionary"
+             "img": "x_mappin",
+             "cap": "Place on a map"
             },
             {
-             "img": "x_dictionary2",
-             "cap": "Dictionary"
+             "img": "x_tent",
+             "cap": "Tent"
             }
            ]
           },
@@ -951,7 +845,8 @@
              "Easting then northing."
             ]
            ],
-           "a": "3562"
+           "a": "3562",
+           "img": "x_mappin"
           },
           {
            "k": "wk",
@@ -973,7 +868,8 @@
              "Route."
             ]
            ],
-           "a": "River, church, footpath"
+           "a": "River, church, footpath",
+           "img": "x_mappin"
           }
          ]
         }
@@ -1061,68 +957,6 @@
        "type": "board",
        "title": "Scale, Distance and Area",
        "beats": [
-        {
-         "say": "Look at these pictures: Ruler, Map. They show real examples that connect to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Scale, Distance and Area",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            667,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_ruler",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Ruler",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_map",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Map",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
         {
          "say": "The scale shows how much smaller the map is than the real land. A scale of 1 : 50 000 means 1 cm on the map is 50 000 cm, or 500 m, on the ground. A line scale and a statement scale (1 cm represents 0.5 km) may also be used.",
          "ops": [
@@ -1242,68 +1076,6 @@
          ],
          "clear": true,
          "full": "Example: a road measures 8 cm on a map of scale 1 : 50 000. Real distance = 8 × 0.5 km = 4 km. To find an area, count the full squares and the part squares. Each grid square on a 1 : 50 000 map is 1 km by 1 km, which is 1 km². Count full squares, add half of the part squares: 20 full squares and 10 part squares gives 20 + 5 = 25 km². For conversions: 1 km² = 1 000 000 m² = 100 hectares."
-        },
-        {
-         "say": "Pictures for this part: Place on a map, Punctuation marks.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Measuring area",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            413,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_mappin",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Place on a map",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_punct",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Punctuation marks",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -1696,11 +1468,11 @@
        "title": "Scale, Distance and Area",
        "pics": [
         {
-         "img": "x_ruler",
-         "label": "Ruler",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
         }
        ],
        "steps": [
@@ -1905,8 +1677,8 @@
            "cap": "Pictures: Measuring distance",
            "imgs": [
             {
-             "img": "x_ruler",
-             "cap": "Ruler"
+             "img": "x_tapemeasure",
+             "cap": "Tape measure"
             }
            ]
           },
@@ -1924,6 +1696,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Measuring area.</b> Example: a road measures 8 cm on a map of scale 1 : 50 000. Real distance = 8 × 0.5 km = 4 km. To find an area, count the full squares and the part squares. Each grid square on a 1 : 50 000 map is 1 km by 1 km, which is 1 km². Count full squares, add half of the part squares: 20 full squares and 10 part squares gives 20 + 5 = 25 km². For conversions: 1 km² = 1 000 000 m² = 100 hectares."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Measuring area",
+           "imgs": [
+            {
+             "img": "x_ruler",
+             "cap": "Ruler"
+            },
+            {
+             "img": "x_tapemeasure",
+             "cap": "Tape measure"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -1965,7 +1753,8 @@
              "Calculate."
             ]
            ],
-           "a": "2.3 km"
+           "a": "2.3 km",
+           "img": "x_ruler"
           },
           {
            "k": "wk",
@@ -1988,7 +1777,8 @@
              "Calculate."
             ]
            ],
-           "a": "4.6 km"
+           "a": "4.6 km",
+           "img": "x_ruler"
           },
           {
            "k": "wk",
@@ -2011,7 +1801,8 @@
              "Multiply."
             ]
            ],
-           "a": "1 km² per square; 24 km²"
+           "a": "1 km² per square; 24 km²",
+           "img": "x_ruler"
           }
          ]
         }
@@ -2099,68 +1890,6 @@
        "type": "board",
        "title": "Relief and Drainage Interpretation",
        "beats": [
-        {
-         "say": "Look at these pictures: Mountain, River. They show real examples that connect to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Relief and Drainage Interpretation",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            920,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_mountain",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Mountain",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_river",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "River",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
         {
          "say": "Relief is the shape of the land shown by contours, spot heights and triangulation points. Contours are lines joining places of equal height. If the contours are close together the slope is steep; if far apart the slope is gentle.",
          "ops": [
@@ -2280,16 +2009,23 @@
          ],
          "clear": true,
          "full": "Drainage shows the water features. Rivers are blue lines, thicker downstream. A river flows from higher to lower land, and its source is on high ground. Tributaries join the main river. Lakes and swamps are shown in blue. To describe an area, say: the relief (land height and slopes), the drainage (rivers and lakes and their direction), vegetation, settlement, communications such as roads and railways, and land use. Map reading helps in planning trips, building, farming and security, and develops critical thinking."
-        },
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "ld": 1,
+       "title": "Draw it: A contour map of a hill",
+       "beats": [
         {
-         "say": "Pictures for this part: Boat on the waves, Compass.",
+         "say": "This is the finished drawing with all its labels. Copy it into your exercise book with a pencil.",
          "ops": [
           {
            "o": "w",
-           "t": "Drainage and describing an area",
+           "t": "Draw it: A contour map of a hill",
            "x": 60,
            "y": 74,
-           "s": 54,
+           "s": 44,
            "c": "yellow"
           },
           {
@@ -2299,7 +2035,7 @@
             94
            ],
            "b": [
-            844,
+            920,
             98
            ],
            "c": "yellow",
@@ -2307,49 +2043,17 @@
           },
           {
            "o": "im",
-           "src": "x_boat",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Boat on the waves",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_compassrose",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Compass",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
+           "src": "ld_contour_map",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
           }
          ],
          "clear": true,
          "photo": true
         }
        ]
-      },
-      {
-       "type": "board",
-       "ld": 1,
-       "title": "Draw it: A contour map of a hill",
-       "beats": []
       },
       {
        "type": "board",
@@ -2616,25 +2320,11 @@
        "title": "Relief and Drainage Interpretation",
        "pics": [
         {
-         "img": "x_mountain",
-         "label": "Mountain",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_river",
-         "label": "River",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_terrace",
-         "label": "Terraces",
-         "x": 175,
-         "y": 240,
-         "w": 290
+         "img": "ld_contour_map",
+         "label": "Draw it: A contour map of a hill",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -2816,22 +2506,6 @@
            "p": "<b>Relief.</b> Relief is the shape of the land shown by contours, spot heights and triangulation points. Contours are lines joining places of equal height. If the contours are close together the slope is steep; if far apart the slope is gentle. Closed contours with higher numbers inside show a hill; a V shape pointing uphill shows a valley. A ridge, a plateau, a plain and an escarpment can be recognised from their contour patterns."
           },
           {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Pictures: Relief",
-           "imgs": [
-            {
-             "img": "x_mountain",
-             "cap": "Mountain"
-            },
-            {
-             "img": "x_river",
-             "cap": "River"
-            }
-           ]
-          },
-          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -2849,27 +2523,6 @@
            "cap": "Draw it: A contour map of a hill",
            "imgs": [
             {
-             "img": "ld_contour_map_s1",
-             "cap": "Step 1"
-            },
-            {
-             "img": "ld_contour_map_s2",
-             "cap": "Step 2"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: A contour map of a hill (continued)",
-           "imgs": [
-            {
-             "img": "ld_contour_map_s3",
-             "cap": "Step 3"
-            },
-            {
              "img": "ld_contour_map",
              "cap": "The finished drawing with labels"
             }
@@ -2879,18 +2532,6 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Drainage and describing an area.</b> Drainage shows the water features. Rivers are blue lines, thicker downstream. A river flows from higher to lower land, and its source is on high ground. Tributaries join the main river. Lakes and swamps are shown in blue. To describe an area, say: the relief (land height and slopes), the drainage (rivers and lakes and their direction), vegetation, settlement, communications such as roads and railways, and land use. Map reading helps in planning trips, building, farming and security, and develops critical thinking."
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Pictures: Drainage and describing an area",
-           "imgs": [
-            {
-             "img": "x_compassrose",
-             "cap": "Compass"
-            }
-           ]
           },
           {
            "k": "ul",
@@ -2926,7 +2567,8 @@
              "Interpret."
             ]
            ],
-           "a": "The east slope is steep"
+           "a": "The east slope is steep",
+           "img": "x_mountain"
           },
           {
            "k": "wk",
@@ -2949,7 +2591,8 @@
              "Gradient."
             ]
            ],
-           "a": "1 : 20"
+           "a": "1 : 20",
+           "img": "x_mountain"
           }
          ]
         }

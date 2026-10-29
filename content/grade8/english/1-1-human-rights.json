@@ -266,51 +266,6 @@
          ],
          "clear": true,
          "full": "When taking a message, listen carefully, write the caller's name, number and message, and repeat it back to be sure. When leaving a message, give your name, your number, the reason for the call and the time. Never shout, interrupt or hang up rudely. Role-play a call about human rights."
-        },
-        {
-         "say": "Pictures for this part: A cycle.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Taking and leaving messages",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            743,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_arrowcycle",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "A cycle",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -1342,7 +1297,8 @@
              "End politely."
             ]
            ],
-           "a": "\"Good afternoon, this is Faith speaking. Mr Otieno is not in. May I take a message? Thank you for calling.\""
+           "a": "\"Good afternoon, this is Faith speaking. Mr Otieno is not in. May I take a message? Thank you for calling.\"",
+           "img": "x_bubble"
           },
           {
            "k": "wk",
@@ -1366,7 +1322,8 @@
              "Polite."
             ]
            ],
-           "a": "(b)"
+           "a": "(b)",
+           "img": "x_bubble"
           },
           {
            "k": "wk",
@@ -1388,7 +1345,8 @@
              "Goodbye."
             ]
            ],
-           "a": "\"Thank you for your call. I must go to class now. Goodbye.\""
+           "a": "\"Thank you for your call. I must go to class now. Goodbye.\"",
+           "img": "x_bubble"
           }
          ]
         }
@@ -1674,68 +1632,6 @@
          ],
          "clear": true,
          "full": "Skim a text to get the gist, which is the main idea, and scan it for specific details. Read at your own pace, write the main ideas, look up new words in a dictionary and infer the meaning of a word from the words around it. Discuss what you read with friends."
-        },
-        {
-         "say": "Pictures for this part: Dictionary, Dictionary.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "How to read independently",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            692,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_dictionary",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Dictionary",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_dictionary2",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Dictionary",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -2136,18 +2032,11 @@
        "title": "Independent Reading",
        "pics": [
         {
-         "img": "x_newspaper",
-         "label": "Newspaper",
-         "x": 20,
-         "y": 70,
-         "w": 290
-        },
-        {
-         "img": "x_tv",
-         "label": "Television",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "img": "x_books",
+         "label": "Books",
+         "x": 110,
+         "y": 30,
+         "w": 420
         }
        ],
        "steps": [
@@ -2309,12 +2198,8 @@
            "cap": "Pictures: Why read widely",
            "imgs": [
             {
-             "img": "x_newspaper",
-             "cap": "Newspaper"
-            },
-            {
-             "img": "x_tv",
-             "cap": "Television"
+             "img": "x_books",
+             "cap": "Books"
             }
            ]
           },
@@ -2332,6 +2217,18 @@
            "k": "p",
            "auto": 1,
            "p": "<b>How to read independently.</b> Skim a text to get the gist, which is the main idea, and scan it for specific details. Read at your own pace, write the main ideas, look up new words in a dictionary and infer the meaning of a word from the words around it. Discuss what you read with friends."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: How to read independently",
+           "imgs": [
+            {
+             "img": "x_newspaper",
+             "cap": "Newspaper"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -2372,7 +2269,8 @@
              "Grade 8 novel."
             ]
            ],
-           "a": "The Grade 8 novel: right level and interesting."
+           "a": "The Grade 8 novel: right level and interesting.",
+           "img": "x_newspaper"
           },
           {
            "k": "wk",
@@ -2390,7 +2288,8 @@
              "A documentary film."
             ]
            ],
-           "a": "Newspaper (print); documentary (non-print)"
+           "a": "Newspaper (print); documentary (non-print)",
+           "img": "x_newspaper"
           }
          ]
         }
@@ -3491,7 +3390,8 @@
              "Check it works as a noun."
             ]
            ],
-           "a": "football, classroom, sister-in-law"
+           "a": "football, classroom, sister-in-law",
+           "img": "x_toothbrush"
           },
           {
            "k": "wk",
@@ -3509,7 +3409,8 @@
              "Closed compounds."
             ]
            ],
-           "a": "headteacher, cupboard"
+           "a": "headteacher, cupboard",
+           "img": "x_toothbrush"
           }
          ]
         }
@@ -3598,7 +3499,7 @@
        "title": "Class Reader: Sequencing",
        "beats": [
         {
-         "say": "Look at these pictures: Open book, Calendar. They show real examples that connect to this topic.",
+         "say": "Look at this picture: Open book. It shows real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -3624,7 +3525,7 @@
           {
            "o": "im",
            "src": "x_openbook",
-           "x": 70,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -3632,24 +3533,7 @@
           {
            "o": "w",
            "t": "Open book",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_calendar",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Calendar",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -3778,68 +3662,6 @@
          ],
          "clear": true,
          "full": "To sequence a story, list the main events in order, give each a number and say what happens in each part of the plot. You can summarise the story in a few sentences or make a story chart. Check that the order makes sense, since a different order changes the meaning."
-        },
-        {
-         "say": "Pictures for this part: Coding blocks, Dictionary.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Sequencing a story",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            514,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_blocks",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Coding blocks",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_dictionary",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Dictionary",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -4346,7 +4168,8 @@
              "End."
             ]
            ],
-           "a": "A, B, C"
+           "a": "A, B, C",
+           "img": "x_openbook"
           },
           {
            "k": "wk",
@@ -4368,7 +4191,8 @@
              "End."
             ]
            ],
-           "a": "First, then, finally"
+           "a": "First, then, finally",
+           "img": "x_openbook"
           }
          ]
         }
@@ -4456,68 +4280,6 @@
        "type": "board",
        "title": "Handwriting: Legibility",
        "beats": [
-        {
-         "say": "Look at these pictures: Pencil, Exercise book. They show real examples that connect to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Handwriting: Legibility",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            641,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_pencil",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Pencil",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_notebook",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Exercise book",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
         {
          "say": "Legible handwriting is clear and easy to read. Form letters correctly, keep them the same size, space letters and words evenly, write on the line and slope all letters the same way. Use a good pen and a comfortable sitting posture.",
          "ops": [
@@ -4635,51 +4397,6 @@
           }
          ],
          "clear": true
-        },
-        {
-         "say": "Pictures for this part: Bridge.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Neat work",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            286,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_bridge",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Bridge",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -5088,18 +4805,11 @@
        "title": "Handwriting: Legibility",
        "pics": [
         {
-         "img": "x_pencil",
-         "label": "Pencil",
-         "x": 20,
-         "y": 70,
-         "w": 290
-        },
-        {
-         "img": "x_notebook",
-         "label": "Exercise book",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
         }
        ],
        "steps": [
@@ -5154,7 +4864,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_pencil",
+        "diagram": "x_punct",
         "alabel": "Answer",
         "steps": [
          {
@@ -5273,22 +4983,6 @@
            "p": "<b>Legible writing.</b> Legible handwriting is clear and easy to read. Form letters correctly, keep them the same size, space letters and words evenly, write on the line and slope all letters the same way. Use a good pen and a comfortable sitting posture."
           },
           {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Pictures: Legible writing",
-           "imgs": [
-            {
-             "img": "x_pencil",
-             "cap": "Pencil"
-            },
-            {
-             "img": "x_notebook",
-             "cap": "Exercise book"
-            }
-           ]
-          },
-          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -5341,7 +5035,8 @@
              "Neat."
             ]
            ],
-           "a": "Even size, clear spaces, sitting on the line."
+           "a": "Even size, clear spaces, sitting on the line.",
+           "img": "x_pencil"
           },
           {
            "k": "wk",
@@ -5361,7 +5056,8 @@
              "Correct."
             ]
            ],
-           "a": "(b)"
+           "a": "(b)",
+           "img": "x_punct"
           }
          ]
         }

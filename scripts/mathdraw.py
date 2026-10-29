@@ -30,8 +30,9 @@ def tick(p, a, col=PK, l=11):
     """a short cross-mark through p on a line of paper angle a (marks equal lengths)"""
     q = pol(p, l, a + 90); r = pol(p, l, a - 90); return LN(q, r, col, width=4)
 def pencil(c, r, a=35, col=GY):
-    """dashed radius showing where the compass point and pencil are"""
-    return DASH(c, pol(c, r, a), col, n=12)
+    """the pair of compasses set to radius r with its needle on c (shown in this step only), and a dashed radius that stays on the board"""
+    import instruments
+    return [DASH(c, pol(c, r, a), col, n=12)] + instruments.compasses(c, r, a, names=False)
 def foot(p, a, b):
     """foot of the perpendicular from p to line a-b"""
     ax, ay = a; bx, by = b; t = ((p[0] - ax) * (bx - ax) + (p[1] - ay) * (by - ay)) / ((bx - ax) ** 2 + (by - ay) ** 2); return (ax + t * (bx - ax), ay + t * (by - ay))
@@ -47,12 +48,26 @@ def flat(x):
         elif o: out.append(o)
     return out
 
+def _auto_ruler(say, ops):
+    """a step that says 'join ... with the ruler' / 'draw a line ... ruler' shows a ruler (no numbers) lying along the line it draws"""
+    import re
+    if not re.search(r'ruler|straight edge', say, re.I) or not re.search(r'join|draw|place|extend', say, re.I): return []
+    lines = [o for o in flat(ops) if o.get('o') == 'ln' and o.get('c') in (OR, GR, PK, WH, Y) and not o.get('ctrl')]
+    if not lines: return []
+    o = max(lines, key=lambda q: D(q['a'], q['b']))
+    L = D(o['a'], o['b'])
+    if L < 80: return []
+    import instruments
+    cm = max(2, int(L / 40)); return instruments.ruler(tuple(o['a']), tuple(o['b']), cm, L / cm, side=1, width=34, label=False)
+
 def seq(title, steps, hd=None):
     """steps: [(say, [ops])]. Ink accumulates from step to step; the first step wipes the board."""
     beats = []
-    for i, (say, ops) in enumerate(steps):
+    for i, st in enumerate(steps):
+        say, ops = st[0], st[1]; tools = st[2] if len(st) > 2 else []        # a third item: instruments (ruler, protractor, compasses...) drawn only during this step
+        if not tools: tools = _auto_ruler(say, ops)
         assert len(say) <= 245, (title, i, len(say))
-        beats.append(B(say, head(hd or title) if i == 0 else None, flat(ops), clear=(i == 0)))
+        beats.append(B(say, head(hd or title) if i == 0 else None, flat(ops), flat(tools), clear=(i == 0)))
     return board(title, beats)
 
 class Ax:
@@ -108,17 +123,40 @@ def _shift(o, dx, dy):
     elif k == 'pg': o['pts'] = [[p[0] + dx, p[1] + dy] for p in o['pts']]
     elif 'x' in o: o['x'] += dx; o['y'] += dy
 
+def _scale(o, f, cx, cy):
+    """scale one op about the point (cx, cy) by f (text sizes shrink too, but never below 20)"""
+    k = o['o']; P = lambda p: [cx + (p[0] - cx) * f, cy + (p[1] - cy) * f]
+    if k in ('ln', 'ar'):
+        o['a'] = P(o['a']); o['b'] = P(o['b'])
+        if o.get('ctrl'): o['ctrl'] = P(o['ctrl'])
+    elif k == 'pg': o['pts'] = [P(p) for p in o['pts']]
+    else:
+        if 'x' in o: q = P((o['x'], o['y'])); o['x'], o['y'] = q
+        for key in ('r', 'rx', 'ry', 'w', 'h'):
+            if key in o and k != 'w': o[key] = o[key] * f
+        if k == 'w': o['s'] = max(20, o.get('s', 42) * f)
+        if k == 'dt': o['r'] = max(4, o.get('r', 8) * f)
+
 def autofit(bd, y0=112, y1=482, x0=30, x1=1250):
-    """shift the whole drawing (all beats together) so that its ink lies inside the drawing area; fails loudly if it is simply too big"""
+    """shift the whole drawing (all beats together) so that its ink lies inside the drawing area; a drawing that is too big is first scaled down to fit.
+    The ink must fit y0..y1 / x0..x1; instruments (tmp ops: ruler, protractor, compasses) may overhang a little but must stay on the board (y 100..494, x 10..1270)."""
     is_title = lambda o: _bounds(o) and max(p[1] for p in _bounds(o)) < 104 and o['o'] in ('w', 'ln')
-    pts = [p for b in bd['beats'] for o in b['ops'] if not is_title(o) for p in _bounds(o)]
-    mnx, mxx = min(p[0] for p in pts), max(p[0] for p in pts); mny, mxy = min(p[1] for p in pts), max(p[1] for p in pts)
-    assert mxy - mny <= y1 - y0 and mxx - mnx <= x1 - x0, ('figure too big', bd['title'], round(mxx - mnx), round(mxy - mny))
-    dy = y0 - mny if mny < y0 else (y1 - mxy if mxy > y1 else 0); dx = x0 - mnx if mnx < x0 else (x1 - mxx if mxx > x1 else 0)
+    ops = [o for b in bd['beats'] for o in b['ops'] if not is_title(o)]
+    def box(sel):
+        pts = [p for o in ops if sel(o) for p in _bounds(o)]
+        return (min(p[0] for p in pts), max(p[0] for p in pts), min(p[1] for p in pts), max(p[1] for p in pts)) if pts else None
+    for attempt in range(12):
+        P = box(lambda o: not o.get('tmp')); T = box(lambda o: True) or P
+        if P is None: return bd
+        ylo, yhi = max(y0 - P[2], 100 - T[2]), min(y1 - P[3], 494 - T[3]); xlo, xhi = max(x0 - P[0], 10 - T[0]), min(x1 - P[1], 1270 - T[1])
+        if ylo <= yhi and xlo <= xhi: break
+        f = 0.94; cx, cy = (P[0] + P[1]) / 2, (P[2] + P[3]) / 2
+        for o in ops: _scale(o, f, cx, cy)
+    else:
+        assert False, ('figure too big', bd['title'])
+    dy = min(max(0, ylo), yhi); dx = min(max(0, xlo), xhi)
     if dx or dy:
-        for b in bd['beats']:
-            for o in b['ops']:
-                if not is_title(o): _shift(o, dx, dy)
+        for o in ops: _shift(o, dx, dy)
     return bd
 
 # ================================================================ rendering for checking (a rough picture of what the board will show)
@@ -129,9 +167,9 @@ def render(bd, path_prefix):
     ops_all = []
     for i, b in enumerate(bd['beats']):
         if b.get('clear'): ops_all = []
-        ops_all = ops_all + b['ops']
+        ops_all = ops_all + [o for o in b['ops'] if not o.get('tmp')]; shown = ops_all + [o for o in b['ops'] if o.get('tmp')]
         im = Image.new('RGB', (1280, 640), (30, 50, 40)); dr = ImageDraw.Draw(im); dr.line([(0, 498), (1280, 498)], fill=(90, 90, 90), width=1)
-        for o in ops_all:
+        for o in shown:
             c = cols.get(o.get('c'), (240, 240, 240)); k = o['o']; w = int(o.get('width') or 3)
             if k == 'ln' or k == 'ar': dr.line([tuple(o['a']), tuple(o['b'])], fill=c, width=w)
             elif k == 'ci' and False: pass
@@ -154,7 +192,7 @@ def render(bd, path_prefix):
 
 
 # ================================================================ pictures of every step for the revision notes
-def frames(bd, prefix, outdir, maxw=1000):
+def frames(bd, prefix, outdir, maxw=1000, box=None):
     """Renders the board beat by beat on a light background (ink accumulates, as on the board), crops all frames to the same tight box round the drawing,
     saves large PNGs outdir/<prefix>_<n>.png and returns [(name, short caption, longer caption)]"""
     from PIL import Image, ImageDraw, ImageFont
@@ -163,13 +201,14 @@ def frames(bd, prefix, outdir, maxw=1000):
     ops_all = []; per = []
     for b in bd['beats']:
         if b.get('clear'): ops_all = []
-        ops_all = ops_all + [o for o in b['ops'] if not (_bounds(o) and max(p[1] for p in _bounds(o)) < 104 and o['o'] in ('w', 'ln'))]
-        per.append(list(ops_all))
+        keep = [o for o in b['ops'] if not (_bounds(o) and max(p[1] for p in _bounds(o)) < 104 and o['o'] in ('w', 'ln'))]
+        ops_all = ops_all + [o for o in keep if not o.get('tmp')]
+        per.append(list(ops_all) + [o for o in keep if o.get('tmp')])
     geo = [p for o in per[-1] if o['o'] != 'w' for p in _bounds(o)] or [p for o in per[-1] for p in _bounds(o)]
     gx0, gx1, gy0, gy1 = min(p[0] for p in geo), max(p[0] for p in geo), min(p[1] for p in geo), max(p[1] for p in geo)
     near = lambda o: all(gx0 - 130 <= q[0] <= gx1 + 130 and gy0 - 90 <= q[1] <= gy1 + 90 for q in _bounds(o))
     pts = [p for o in per[-1] if (o['o'] != 'w' or near(o)) for p in _bounds(o)]; pad = 28
-    box = (max(0, min(p[0] for p in pts) - pad), max(0, min(p[1] for p in pts) - pad), min(1280, max(p[0] for p in pts) + pad), min(640, max(p[1] for p in pts) + pad)); out = []
+    box = box or (max(0, min(p[0] for p in pts) - pad), max(0, min(p[1] for p in pts) - pad), min(1280, max(p[0] for p in pts) + pad), min(640, max(p[1] for p in pts) + pad)); out = []
     for i, ops in enumerate(per):
         im = Image.new('RGB', (1280, 640), (255, 255, 255)); dr = ImageDraw.Draw(im)
         for o in ops:

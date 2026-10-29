@@ -229,16 +229,23 @@
          ],
          "clear": true,
          "full": "The elements of weather are measured with instruments: temperature (thermometer), rainfall (rain gauge), atmospheric pressure (barometer), wind speed (anemometer) and direction (wind vane), humidity (hygrometer), sunshine (sunshine recorder) and cloud cover. Weather stations record these daily, and the records are used to forecast weather and describe climate. Learners can set up a school weather station."
-        },
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "ld": 1,
+       "title": "Draw it: The water cycle",
+       "beats": [
         {
-         "say": "Pictures for this part: Thermometer, Atom.",
+         "say": "This is the finished drawing with all its labels. Copy it into your exercise book with a pencil.",
          "ops": [
           {
            "o": "w",
-           "t": "Elements of weather",
+           "t": "Draw it: The water cycle",
            "x": 60,
            "y": 74,
-           "s": 54,
+           "s": 44,
            "c": "yellow"
           },
           {
@@ -248,7 +255,7 @@
             94
            ],
            "b": [
-            540,
+            920,
             98
            ],
            "c": "yellow",
@@ -256,49 +263,17 @@
           },
           {
            "o": "im",
-           "src": "x_thermometer",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Thermometer",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_atom",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Atom",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
+           "src": "ld_water_cycle_bw",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
           }
          ],
          "clear": true,
          "photo": true
         }
        ]
-      },
-      {
-       "type": "board",
-       "ld": 1,
-       "title": "Draw it: The water cycle",
-       "beats": []
       },
       {
        "type": "board",
@@ -732,32 +707,11 @@
        "title": "Weather, Climate and Elements of Weather",
        "pics": [
         {
-         "img": "x_sun",
-         "label": "Sun",
-         "x": 30,
-         "y": 26,
-         "w": 260
-        },
-        {
-         "img": "x_raincloud",
-         "label": "Rain cloud",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
-         "img": "x_clouds",
-         "label": "Clouds",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_runner",
-         "label": "Person running",
-         "x": 350,
-         "y": 240,
-         "w": 260
+         "img": "ld_water_cycle_bw",
+         "label": "Draw it: The water cycle",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -783,7 +737,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_sun",
+        "diagram": "x_raincloud",
         "alabel": "Answer",
         "steps": [
          {
@@ -815,7 +769,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_sun",
+        "diagram": "x_raincloud",
         "alabel": "Answer",
         "steps": [
          {
@@ -948,59 +902,25 @@
           {
            "k": "fig",
            "auto": 1,
+           "ld": 1,
+           "big": true,
+           "cap": "Draw it: The water cycle",
+           "imgs": [
+            {
+             "img": "ld_water_cycle_bw",
+             "cap": "The finished drawing with labels"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
            "apic": 1,
            "cap": "Pictures: Weather and climate",
            "imgs": [
             {
              "img": "x_raincloud",
              "cap": "Rain cloud"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: The water cycle",
-           "imgs": [
-            {
-             "img": "ld_water_cycle_bw_s1",
-             "cap": "Step 1"
-            },
-            {
-             "img": "ld_water_cycle_bw_s2",
-             "cap": "Step 2"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: The water cycle (continued)",
-           "imgs": [
-            {
-             "img": "ld_water_cycle_bw_s3",
-             "cap": "Step 3"
-            },
-            {
-             "img": "ld_water_cycle_bw_s4",
-             "cap": "Step 4"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: The water cycle (continued)",
-           "imgs": [
-            {
-             "img": "ld_water_cycle_bw",
-             "cap": "The finished drawing with labels"
             }
            ]
           },
@@ -1026,8 +946,12 @@
            "cap": "Pictures: Elements of weather",
            "imgs": [
             {
-             "img": "x_thermometer",
-             "cap": "Thermometer"
+             "img": "x_raincloud",
+             "cap": "Rain cloud"
+            },
+            {
+             "img": "x_sun",
+             "cap": "Sun"
             }
            ]
           },
@@ -1074,7 +998,8 @@
              "Illustrate."
             ]
            ],
-           "a": "Weather is short term; climate is long term"
+           "a": "Weather is short term; climate is long term",
+           "img": "x_raincloud"
           },
           {
            "k": "wk",
@@ -1096,7 +1021,8 @@
              "Air."
             ]
            ],
-           "a": "Temperature, rainfall, wind, humidity"
+           "a": "Temperature, rainfall, wind, humidity",
+           "img": "x_raincloud"
           }
          ]
         }
@@ -1184,51 +1110,6 @@
        "type": "board",
        "title": "Climatic Regions of Africa",
        "beats": [
-        {
-         "say": "Look at this picture: Rain cloud. It shows real examples that connect to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Climatic Regions of Africa",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            717,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_raincloud",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Rain cloud",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
         {
          "say": "Africa has several climatic regions arranged roughly in bands on either side of the Equator.",
          "ops": [
@@ -1350,7 +1231,7 @@
          "full": "The hot desert climate is found in the Sahara, Namib and Kalahari: very hot days, cold nights, very little rain (under 250 mm). The semi-desert (Sahel) lies at the edges of deserts. The Mediterranean climate, found in the north coast and at the south-west tip of South Africa, has hot dry summers and mild wet winters. The mountain (highland) climate is cooler and wetter, found on mountains such as Kilimanjaro, Mt Kenya and the Ethiopian highlands, with temperature dropping about 6.5°C for every 1 000 m of height."
         },
         {
-         "say": "Pictures for this part: Compass, Camel.",
+         "say": "Pictures for this part: Compass.",
          "ops": [
           {
            "o": "w",
@@ -1376,7 +1257,7 @@
           {
            "o": "im",
            "src": "x_compassrose",
-           "x": 70,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -1384,24 +1265,7 @@
           {
            "o": "w",
            "t": "Compass",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_camel",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Camel",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1802,22 +1666,22 @@
        "title": "Climatic Regions of Africa",
        "pics": [
         {
-         "img": "x_thermometer",
-         "label": "Thermometer",
+         "img": "x_compassrose",
+         "label": "Compass",
          "x": 20,
          "y": 20,
          "w": 290
         },
         {
-         "img": "x_compassrose",
-         "label": "Compass",
+         "img": "x_mountain",
+         "label": "Mountain",
          "x": 330,
          "y": 20,
          "w": 290
         },
         {
-         "img": "x_acacia",
-         "label": "Acacia tree",
+         "img": "x_desert",
+         "label": "Desert",
          "x": 175,
          "y": 240,
          "w": 290
@@ -2039,6 +1903,22 @@
            "p": "<b>Equatorial and tropical.</b> Africa has several climatic regions arranged roughly in bands on either side of the Equator. The equatorial climate is found around the Equator in the Congo Basin and the Gulf of Guinea: hot and wet all year, with temperatures about 27°C and rainfall over 1 500 mm. The tropical (savanna) climate lies north and south of the equatorial belt, including most of East Africa: hot with a wet and a dry season and rainfall 500 to 1 500 mm."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Equatorial and tropical",
+           "imgs": [
+            {
+             "img": "x_mountain",
+             "cap": "Mountain"
+            },
+            {
+             "img": "x_desert",
+             "cap": "Desert"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -2062,10 +1942,6 @@
             {
              "img": "x_compassrose",
              "cap": "Compass"
-            },
-            {
-             "img": "x_camel",
-             "cap": "Camel"
             }
            ]
           },
@@ -2107,7 +1983,8 @@
              "Subtract."
             ]
            ],
-           "a": "About 16 °C"
+           "a": "About 16 °C",
+           "img": "x_thermometer"
           },
           {
            "k": "wk",
@@ -2129,7 +2006,8 @@
              "Below freezing, so snow stays on the peak."
             ]
            ],
-           "a": "−6.8 °C"
+           "a": "−6.8 °C",
+           "img": "x_thermometer"
           },
           {
            "k": "wk",
@@ -2152,7 +2030,8 @@
              "Calculate."
             ]
            ],
-           "a": "About 1 385 m"
+           "a": "About 1 385 m",
+           "img": "x_thermometer"
           }
          ]
         }
@@ -2240,68 +2119,6 @@
        "type": "board",
        "title": "Climate, Human Activities and Climate Change",
        "beats": [
-        {
-         "say": "Look at these pictures: Sun, Maize. They show real examples that connect to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Climate, Human Activities and Climate Change",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            1174,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_sun",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Sun",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_maize",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Maize",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
         {
          "say": "Climate affects human activities.",
          "ops": [
@@ -2423,7 +2240,7 @@
          "full": "Climate change, mainly global warming from burning fuels and cutting forests, is bringing more droughts, floods, rising temperatures and unpredictable seasons. We can respond by planting trees, saving energy, using solar power, conserving water, harvesting rain, practising climate-smart farming and drought-resistant crops, reducing waste and recycling. Weather extremes can cause stress; we manage it by planning ahead, listening to forecasts, helping each other, talking to a trusted person and keeping hope."
         },
         {
-         "say": "Pictures for this part: Rain cloud, Piggy bank.",
+         "say": "Pictures for this part: Rain cloud.",
          "ops": [
           {
            "o": "w",
@@ -2449,7 +2266,7 @@
           {
            "o": "im",
            "src": "x_raincloud",
-           "x": 70,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -2457,24 +2274,7 @@
           {
            "o": "w",
            "t": "Rain cloud",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_piggybank",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Piggy bank",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2735,32 +2535,25 @@
        "title": "Climate, Human Activities and Climate Change",
        "pics": [
         {
-         "img": "x_sun",
-         "label": "Sun",
-         "x": 30,
-         "y": 26,
-         "w": 260
-        },
-        {
-         "img": "x_maize",
-         "label": "Maize",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
          "img": "x_raincloud",
          "label": "Rain cloud",
-         "x": 30,
-         "y": 247,
-         "w": 260
+         "x": 20,
+         "y": 20,
+         "w": 290
         },
         {
-         "img": "x_piggybank",
-         "label": "Piggy bank",
-         "x": 350,
+         "img": "x_dam",
+         "label": "Dam",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_tree",
+         "label": "Tree",
+         "x": 175,
          "y": 240,
-         "w": 260
+         "w": 290
         }
        ],
        "steps": [
@@ -2786,7 +2579,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_sun",
+        "diagram": "x_raincloud",
         "alabel": "Answer",
         "steps": [
          {
@@ -2818,7 +2611,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_sun",
+        "diagram": "x_raincloud",
         "alabel": "Answer",
         "steps": [
          {
@@ -2944,12 +2737,12 @@
            "cap": "Pictures: Effects of climate",
            "imgs": [
             {
-             "img": "x_sun",
-             "cap": "Sun"
+             "img": "x_raincloud",
+             "cap": "Rain cloud"
             },
             {
-             "img": "x_maize",
-             "cap": "Maize"
+             "img": "x_dam",
+             "cap": "Dam"
             }
            ]
           },
@@ -2977,10 +2770,6 @@
             {
              "img": "x_raincloud",
              "cap": "Rain cloud"
-            },
-            {
-             "img": "x_piggybank",
-             "cap": "Piggy bank"
             }
            ]
           },
@@ -3022,7 +2811,8 @@
              "Risk."
             ]
            ],
-           "a": "Rain and heat decide farming"
+           "a": "Rain and heat decide farming",
+           "img": "x_raincloud"
           },
           {
            "k": "wk",
@@ -3040,7 +2830,8 @@
              "Conserve."
             ]
            ],
-           "a": "Resistant crops and water storage"
+           "a": "Resistant crops and water storage",
+           "img": "x_raincloud"
           }
          ]
         }

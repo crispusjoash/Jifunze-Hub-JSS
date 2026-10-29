@@ -81,6 +81,51 @@
        "title": "Uzungumzaji wa Papo kwa Hapo",
        "beats": [
         {
+         "say": "Tazama picha: Mzungumzaji jukwaani. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Uzungumzaji wa Papo kwa Hapo",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            768,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_podium",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Mzungumzaji jukwaani",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "Uzungumzaji wa papo kwa hapo ni kuzungumza bila maandalizi ya awali. Unaweza kuombwa uzungumze kuhusu uhalifu wa mtandaoni. Tulia, fikiria kwa sekunde chache, chagua hoja mbili au tatu na uzipange katika mwanzo, kati na mwisho.",
          "ops": [
           {
@@ -197,68 +242,6 @@
           }
          ],
          "clear": true
-        },
-        {
-         "say": "Picha za sehemu hii: Herufi, Kusikiliza.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Muundo na mawasiliano",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            590,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_abc",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Herufi",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_ear",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Kusikiliza",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -669,16 +652,9 @@
         {
          "img": "x_podium",
          "label": "Mzungumzaji jukwaani",
-         "x": 20,
-         "y": 70,
-         "w": 290
-        },
-        {
-         "img": "x_abc",
-         "label": "Herufi",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "x": 110,
+         "y": 30,
+         "w": 420
         }
        ],
        "steps": [
@@ -823,6 +799,18 @@
            "p": "<b>Kuzungumza bila maandalizi.</b> Uzungumzaji wa papo kwa hapo ni kuzungumza bila maandalizi ya awali. Unaweza kuombwa uzungumze kuhusu uhalifu wa mtandaoni. Tulia, fikiria kwa sekunde chache, chagua hoja mbili au tatu na uzipange katika mwanzo, kati na mwisho."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Kuzungumza bila maandalizi",
+           "imgs": [
+            {
+             "img": "x_podium",
+             "cap": "Mzungumzaji jukwaani"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -836,18 +824,6 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Muundo na mawasiliano.</b> Tumia muundo rahisi: tambulisha mada, toa hoja zako kwa mfano mmoja mmoja, kisha hitimisha. Sema kwa sauti wazi, tazama wasikilizaji na uepuke maneno ya kujaza kama aah na mm. Mfano wa hoja: usitoe nenosiri lako kwa mtu yeyote."
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Picha: Muundo na mawasiliano",
-           "imgs": [
-            {
-             "img": "x_abc",
-             "cap": "Herufi"
-            }
-           ]
           },
           {
            "k": "ul",
@@ -887,7 +863,8 @@
              "Hitimisho."
             ]
            ],
-           "a": "Uhalifu wa mtandaoni ni hatari. Usiweke nywila yako hadharani. Tuwe waangalifu."
+           "a": "Uhalifu wa mtandaoni ni hatari. Usiweke nywila yako hadharani. Tuwe waangalifu.",
+           "img": "x_podium"
           },
           {
            "k": "wk",
@@ -905,7 +882,8 @@
              "Usalama."
             ]
            ],
-           "a": "Nywila yenye herufi na namba isiyoeleweka kirahisi"
+           "a": "Nywila yenye herufi na namba isiyoeleweka kirahisi",
+           "img": "x_podium"
           }
          ]
         }
@@ -993,6 +971,51 @@
        "type": "board",
        "title": "Kusoma kwa Kina: Mandhari na Ploti",
        "beats": [
+        {
+         "say": "Tazama picha: Mandhari. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Kusoma kwa Kina: Mandhari na Ploti",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_landscape",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Mandhari",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
         {
          "say": "Mandhari ni mahali na wakati ambamo matukio hutokea, pamoja na hali ya mazingira na jamii. Katika kazi kuhusu uhalifu wa mtandaoni, mandhari inaweza kuwa kibanda cha mtandao mjini au nyumbani usiku.",
          "ops": [
@@ -1111,51 +1134,6 @@
           }
          ],
          "clear": true
-        },
-        {
-         "say": "Picha za sehemu hii: Orodha.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Ploti",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            184,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_checklist",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Orodha",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -1638,6 +1616,18 @@
            "p": "<b>Mandhari.</b> Mandhari ni mahali na wakati ambamo matukio hutokea, pamoja na hali ya mazingira na jamii. Katika kazi kuhusu uhalifu wa mtandaoni, mandhari inaweza kuwa kibanda cha mtandao mjini au nyumbani usiku. Mandhari huathiri hisia na matendo ya wahusika."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Mandhari",
+           "imgs": [
+            {
+             "img": "x_landscape",
+             "cap": "Mandhari"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -1687,7 +1677,8 @@
              "Mfuatano."
             ]
            ],
-           "a": "Mandhari: mjini usiku; ploti: wizi, hasara, kuripoti"
+           "a": "Mandhari: mjini usiku; ploti: wizi, hasara, kuripoti",
+           "img": "x_landscape"
           },
           {
            "k": "wk",
@@ -1701,7 +1692,8 @@
              "Wizi wa pesa."
             ]
            ],
-           "a": "Wizi wa pesa mtandaoni"
+           "a": "Wizi wa pesa mtandaoni",
+           "img": "x_landscape"
           }
          ]
         }
@@ -1907,51 +1899,6 @@
          ],
          "clear": true,
          "full": "Mshazari ( / ) hutenganisha chaguo (mwanamume/mwanamke), huonyesha tarehe (12/05/2025), hutumiwa katika anwani za mtandao na hutenganisha mistari ya shairi inapoandikwa mfululizo. Mfano: Chagua jina la mtumiaji/nenosiri. Tarehe ni 12/05/2025."
-        },
-        {
-         "say": "Picha za sehemu hii: Herufi.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Mshazari",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            261,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_abc",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Herufi",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -2309,18 +2256,11 @@
        "title": "Viakifishi: Mtajo na Mshazari",
        "pics": [
         {
-         "img": "x_punct",
-         "label": "Alama za uandishi",
-         "x": 20,
-         "y": 70,
-         "w": 290
-        },
-        {
-         "img": "x_abc",
-         "label": "Herufi",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
         }
        ],
        "steps": [
@@ -2371,7 +2311,6 @@
        "pics": [],
        "work": {
         "title": "Mfano 2",
-        "diagram": "x_punct",
         "alabel": "Jibu",
         "steps": [
          {
@@ -2508,18 +2447,6 @@
            "p": "<b>Mshazari.</b> Mshazari ( / ) hutenganisha chaguo (mwanamume/mwanamke), huonyesha tarehe (12/05/2025), hutumiwa katika anwani za mtandao na hutenganisha mistari ya shairi inapoandikwa mfululizo. Mfano: Chagua jina la mtumiaji/nenosiri. Tarehe ni 12/05/2025."
           },
           {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Picha: Mshazari",
-           "imgs": [
-            {
-             "img": "x_abc",
-             "cap": "Herufi"
-            }
-           ]
-          },
-          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -2553,7 +2480,8 @@
              "Sentensi."
             ]
            ],
-           "a": "Mwalimu alisema, \"Mtandao ni silaha.\""
+           "a": "Mwalimu alisema, \"Mtandao ni silaha.\"",
+           "img": "x_punct"
           },
           {
            "k": "wk",
@@ -2660,7 +2588,7 @@
        "title": "Ngeli na Upatanisho wa Kisarufi: Ngeli ya I-ZI",
        "beats": [
         {
-         "say": "Tazama picha: Vitabu. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Herufi. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -2685,7 +2613,7 @@
           },
           {
            "o": "im",
-           "src": "x_books",
+           "src": "x_abc",
            "x": 360,
            "y": 140,
            "w": 560,
@@ -2693,7 +2621,7 @@
           },
           {
            "o": "w",
-           "t": "Vitabu",
+           "t": "Herufi",
            "x": 640.0,
            "y": 470,
            "s": 34,
@@ -2822,51 +2750,6 @@
          ],
          "clear": true,
          "full": "Upatanisho: Simu moja iliharibika. Simu mbili ziliharibika. Barua pepe ile ilifika. Barua pepe zile zilifika. Kiambishi cha umoja ni i-, cha wingi ni zi-. Kiashiria: hii, hiyo, ile; hizi, hizo, zile. Kimilikishi: yangu, yako, yake; zangu, zako, zake."
-        },
-        {
-         "say": "Picha za sehemu hii: Bahasha.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Upatanisho",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            311,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_envelope",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Bahasha",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -3308,6 +3191,18 @@
            "p": "<b>Ngeli ya I-ZI.</b> Ngeli ya I-ZI ina nomino za umoja zenye kiambishi i- na wingi zi-. Nomino nyingi hazibadiliki katika wingi: nyumba-nyumba, meza-meza, barua-barua, simu-simu, kompyuta-kompyuta, ndizi-ndizi. Mfano: Simu yangu ni mpya. Simu zangu ni mpya."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Ngeli ya I-ZI",
+           "imgs": [
+            {
+             "img": "x_abc",
+             "cap": "Herufi"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -3356,7 +3251,8 @@
              "Upatanisho."
             ]
            ],
-           "a": "Barua yangu imefika."
+           "a": "Barua yangu imefika.",
+           "img": "x_abc"
           },
           {
            "k": "wk",
@@ -3374,7 +3270,8 @@
              "Sentensi."
             ]
            ],
-           "a": "Barua zangu zimefika."
+           "a": "Barua zangu zimefika.",
+           "img": "x_abc"
           }
          ]
         }

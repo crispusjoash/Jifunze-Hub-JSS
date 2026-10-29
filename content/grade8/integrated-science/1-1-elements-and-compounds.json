@@ -65,7 +65,7 @@
        "title": "Atoms, Elements, Molecules and Compounds",
        "beats": [
         {
-         "say": "Look at these pictures: Atom, Periodic table. They show real examples that connect to this topic.",
+         "say": "Look at this picture: Periodic table. It shows real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -90,25 +90,8 @@
           },
           {
            "o": "im",
-           "src": "x_atom",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Atom",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
            "src": "x_periodic",
-           "x": 650,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -116,7 +99,7 @@
           {
            "o": "w",
            "t": "Periodic table",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -245,16 +228,23 @@
          ],
          "clear": true,
          "full": "A compound is a pure substance made of two or more different elements chemically joined in a fixed ratio. Water is a compound of hydrogen and oxygen; carbon dioxide is a compound of carbon and oxygen; sodium chloride (common salt) is a compound of sodium and chlorine. The properties of a compound are different from those of its elements: sodium is a soft, reactive metal and chlorine is a poisonous gas, but sodium chloride is the harmless salt we eat. A compound can only be split by a chemical reaction."
-        },
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "ld": 1,
+       "title": "Draw it: An atom (nucleus and shells)",
+       "beats": [
         {
-         "say": "Pictures for this part: Aluminium foil, Anvil.",
+         "say": "This is the finished drawing with all its labels. Copy it into your exercise book with a pencil.",
          "ops": [
           {
            "o": "w",
-           "t": "Compounds",
+           "t": "Draw it: An atom (nucleus and shells)",
            "x": 60,
            "y": 74,
-           "s": 54,
+           "s": 44,
            "c": "yellow"
           },
           {
@@ -264,7 +254,7 @@
             94
            ],
            "b": [
-            286,
+            920,
             98
            ],
            "c": "yellow",
@@ -272,49 +262,17 @@
           },
           {
            "o": "im",
-           "src": "x_alufoil",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Aluminium foil",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_anvil",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Anvil",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
+           "src": "ld_atom",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
           }
          ],
          "clear": true,
          "photo": true
         }
        ]
-      },
-      {
-       "type": "board",
-       "ld": 1,
-       "title": "Draw it: An atom (nucleus and shells)",
-       "beats": []
       },
       {
        "type": "board",
@@ -866,18 +824,11 @@
        "title": "Atoms, Elements, Molecules and Compounds",
        "pics": [
         {
-         "img": "x_atom",
-         "label": "Atom",
-         "x": 20,
-         "y": 70,
-         "w": 290
-        },
-        {
-         "img": "x_periodic",
-         "label": "Periodic table",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "img": "ld_atom",
+         "label": "Draw it: An atom (nucleus and shells)",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -1098,8 +1049,38 @@
           {
            "k": "fig",
            "auto": 1,
+           "ld": 1,
+           "big": true,
+           "cap": "Draw it: An atom (nucleus and shells)",
+           "imgs": [
+            {
+             "img": "ld_atom",
+             "cap": "The finished drawing with labels"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
            "apic": 1,
            "cap": "Pictures: Atoms, elements and molecules",
+           "imgs": [
+            {
+             "img": "x_periodic",
+             "cap": "Periodic table"
+            }
+           ]
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>Compounds.</b> A compound is a pure substance made of two or more different elements chemically joined in a fixed ratio. Water is a compound of hydrogen and oxygen; carbon dioxide is a compound of carbon and oxygen; sodium chloride (common salt) is a compound of sodium and chlorine. The properties of a compound are different from those of its elements: sodium is a soft, reactive metal and chlorine is a poisonous gas, but sodium chloride is the harmless salt we eat. A compound can only be split by a chemical reaction."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Compounds",
            "imgs": [
             {
              "img": "x_atom",
@@ -1110,58 +1091,6 @@
              "cap": "Periodic table"
             }
            ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: An atom (nucleus and shells)",
-           "imgs": [
-            {
-             "img": "ld_atom_s1",
-             "cap": "Step 1"
-            },
-            {
-             "img": "ld_atom_s2",
-             "cap": "Step 2"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: An atom (nucleus and shells) (continued)",
-           "imgs": [
-            {
-             "img": "ld_atom_s3",
-             "cap": "Step 3"
-            },
-            {
-             "img": "ld_atom_s4",
-             "cap": "Step 4"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: An atom (nucleus and shells) (continued)",
-           "imgs": [
-            {
-             "img": "ld_atom",
-             "cap": "The finished drawing with labels"
-            }
-           ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Compounds.</b> A compound is a pure substance made of two or more different elements chemically joined in a fixed ratio. Water is a compound of hydrogen and oxygen; carbon dioxide is a compound of carbon and oxygen; sodium chloride (common salt) is a compound of sodium and chlorine. The properties of a compound are different from those of its elements: sodium is a soft, reactive metal and chlorine is a poisonous gas, but sodium chloride is the harmless salt we eat. A compound can only be split by a chemical reaction."
           },
           {
            "k": "dia",
@@ -1225,7 +1154,8 @@
              "Compound."
             ]
            ],
-           "a": "Elements: gold and oxygen. Compounds: water and carbon dioxide."
+           "a": "Elements: gold and oxygen. Compounds: water and carbon dioxide.",
+           "img": "x_atom"
           },
           {
            "k": "wk",
@@ -1252,7 +1182,8 @@
              "Count the different kinds."
             ]
            ],
-           "a": "3 atoms of 2 elements in one molecule"
+           "a": "3 atoms of 2 elements in one molecule",
+           "img": "x_atom"
           }
          ]
         }
@@ -1341,7 +1272,7 @@
        "title": "Symbols of Elements and Word Equations",
        "beats": [
         {
-         "say": "Look at these pictures: Periodic table, Letters. They show real examples that connect to this topic.",
+         "say": "Look at this picture: Periodic table. It shows real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -1367,7 +1298,7 @@
           {
            "o": "im",
            "src": "x_periodic",
-           "x": 70,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -1375,24 +1306,7 @@
           {
            "o": "w",
            "t": "Periodic table",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_abc",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Letters",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1521,68 +1435,6 @@
          ],
          "clear": true,
          "full": "A word equation shows a reaction using names. Reactants are on the left and products on the right, joined by an arrow. Examples: hydrogen + oxygen → water; carbon + oxygen → carbon dioxide; sodium + chlorine → sodium chloride; iron + oxygen → iron oxide (rust); magnesium + oxygen → magnesium oxide. Read the arrow as forms or produces. A compound whose name ends in -ide, such as sodium chloride, contains two elements."
-        },
-        {
-         "say": "Pictures for this part: A rusty nail, Anvil.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Word equations",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            413,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_rustnail",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "A rusty nail",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_anvil",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Anvil",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -2608,30 +2460,23 @@
         {
          "img": "x_periodic",
          "label": "Periodic table",
-         "x": 30,
-         "y": 26,
-         "w": 260
-        },
-        {
-         "img": "x_abc",
-         "label": "Letters",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
-         "img": "x_rustnail",
-         "label": "A rusty nail",
-         "x": 30,
-         "y": 247,
-         "w": 260
+         "x": 20,
+         "y": 20,
+         "w": 290
         },
         {
          "img": "x_alufoil",
          "label": "Aluminium foil",
-         "x": 350,
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_copperwire",
+         "label": "Copper wire",
+         "x": 175,
          "y": 240,
-         "w": 260
+         "w": 290
         }
        ],
        "steps": [
@@ -2843,10 +2688,6 @@
             {
              "img": "x_periodic",
              "cap": "Periodic table"
-            },
-            {
-             "img": "x_abc",
-             "cap": "Letters"
             }
            ]
           },
@@ -2872,12 +2713,12 @@
            "cap": "Pictures: Word equations",
            "imgs": [
             {
-             "img": "x_rustnail",
-             "cap": "A rusty nail"
+             "img": "x_alufoil",
+             "cap": "Aluminium foil"
             },
             {
-             "img": "x_anvil",
-             "cap": "Anvil"
+             "img": "x_copperwire",
+             "cap": "Copper wire"
             }
            ]
           },
@@ -3221,7 +3062,7 @@
          "full": "Compounds and their uses: water for drinking, cleaning, farming and industry; sodium chloride for food and preserving; carbon dioxide in fizzy drinks, fire extinguishers and photosynthesis; calcium carbonate in chalk, cement and limestone. Safety: some elements and compounds are harmful, so handle them with care: mercury and lead are poisonous; chlorine is a harmful gas; read the labels. Value and conserve the elements in nature, and recycle metals such as aluminium and copper."
         },
         {
-         "say": "Pictures for this part: Periodic table, Recycle.",
+         "say": "Pictures for this part: Periodic table.",
          "ops": [
           {
            "o": "w",
@@ -3247,7 +3088,7 @@
           {
            "o": "im",
            "src": "x_periodic",
-           "x": 70,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -3255,24 +3096,7 @@
           {
            "o": "w",
            "t": "Periodic table",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_recycle3",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Recycle",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -3750,30 +3574,23 @@
         {
          "img": "x_copperwire",
          "label": "Copper wire",
-         "x": 30,
-         "y": 26,
-         "w": 260
+         "x": 20,
+         "y": 20,
+         "w": 290
         },
         {
          "img": "x_alufoil",
          "label": "Aluminium foil",
-         "x": 350,
-         "y": 14,
-         "w": 260
+         "x": 330,
+         "y": 20,
+         "w": 290
         },
         {
-         "img": "x_anvil",
-         "label": "Anvil",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_atom",
-         "label": "Atom",
-         "x": 350,
+         "img": "x_fireext",
+         "label": "Fire extinguisher",
+         "x": 175,
          "y": 240,
-         "w": 260
+         "w": 290
         }
        ],
        "steps": [
@@ -4019,7 +3836,8 @@
              "Used in water treatment."
             ]
            ],
-           "a": "Oxygen, copper, chlorine"
+           "a": "Oxygen, copper, chlorine",
+           "img": "x_copperwire"
           },
           {
            "k": "wk",
@@ -4042,7 +3860,8 @@
              "Sodium is a reactive metal, chlorine a poisonous gas."
             ]
            ],
-           "a": "Seasoning and preserving; it is a compound of Na and Cl"
+           "a": "Seasoning and preserving; it is a compound of Na and Cl",
+           "img": "x_copperwire"
           }
          ]
         }

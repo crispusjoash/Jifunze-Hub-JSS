@@ -264,7 +264,7 @@
          "full": "Tools for other materials: scissors and shears for cloth and paper; a craft knife for paper, card and leather; a pair of pliers or wire cutters for wire; a glass cutter for glass; and a spade or secateurs for plants. To select a cutting tool, consider the material to be cut, its thickness and hardness, the type of cut (straight, curved, fine joint), and the finish needed. Using the wrong tool is unsafe and spoils the work: never cut metal with a wood saw."
         },
         {
-         "say": "Pictures for this part: Copper wire, Aluminium foil.",
+         "say": "Pictures for this part: Copper wire.",
          "ops": [
           {
            "o": "w",
@@ -290,7 +290,7 @@
           {
            "o": "im",
            "src": "x_copperwire",
-           "x": 70,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -298,24 +298,7 @@
           {
            "o": "w",
            "t": "Copper wire",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_alufoil",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Aluminium foil",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -331,13 +314,87 @@
        "type": "board",
        "ld": 1,
        "title": "Draw it: A hand saw",
-       "beats": []
+       "beats": [
+        {
+         "say": "This is the finished drawing with all its labels. Copy it into your exercise book with a pencil.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: A hand saw",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_saw",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        }
+       ]
       },
       {
        "type": "board",
        "ld": 1,
        "title": "Draw it: A try square",
-       "beats": []
+       "beats": [
+        {
+         "say": "This is the finished drawing with all its labels. Copy it into your exercise book with a pencil.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: A try square",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_try_square",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        }
+       ]
       },
       {
        "type": "board",
@@ -588,25 +645,11 @@
        "title": "Identifying and Selecting Cutting Tools",
        "pics": [
         {
-         "img": "x_saw",
-         "label": "Saw",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_chisel",
-         "label": "Chisels",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_copperwire",
-         "label": "Copper wire",
-         "x": 175,
-         "y": 240,
-         "w": 290
+         "img": "ld_jembe",
+         "label": "Draw it: A hoe (jembe) and a panga",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -632,7 +675,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "ld_jembe",
+        "diagram": "x_saw",
         "alabel": "Answer",
         "steps": [
          {
@@ -664,7 +707,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "ld_jembe",
+        "diagram": "x_saw",
         "alabel": "Answer",
         "steps": [
          {
@@ -790,27 +833,6 @@
            "cap": "Draw it: A try square",
            "imgs": [
             {
-             "img": "ld_try_square_s1",
-             "cap": "Step 1"
-            },
-            {
-             "img": "ld_try_square_s2",
-             "cap": "Step 2"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: A try square (continued)",
-           "imgs": [
-            {
-             "img": "ld_try_square_s3",
-             "cap": "Step 3"
-            },
-            {
              "img": "ld_try_square",
              "cap": "The finished drawing with labels"
             }
@@ -824,29 +846,24 @@
            "cap": "Draw it: A hand saw",
            "imgs": [
             {
-             "img": "ld_saw_s1",
-             "cap": "Step 1"
-            },
-            {
-             "img": "ld_saw_s2",
-             "cap": "Step 2"
+             "img": "ld_saw",
+             "cap": "The finished drawing with labels"
             }
            ]
           },
           {
            "k": "fig",
            "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: A hand saw (continued)",
+           "apic": 1,
+           "cap": "Pictures: Wood and metal tools",
            "imgs": [
             {
-             "img": "ld_saw_s3",
-             "cap": "Step 3"
+             "img": "x_chisel",
+             "cap": "Chisels"
             },
             {
-             "img": "ld_saw",
-             "cap": "The finished drawing with labels"
+             "img": "x_copperwire",
+             "cap": "Copper wire"
             }
            ]
           },
@@ -923,7 +940,8 @@
              "Thin material."
             ]
            ],
-           "a": "Saw, hacksaw, scissors"
+           "a": "Saw, hacksaw, scissors",
+           "img": "x_saw"
           },
           {
            "k": "wk",
@@ -941,7 +959,8 @@
              "Smooth edge."
             ]
            ],
-           "a": "To cut hard metal"
+           "a": "To cut hard metal",
+           "img": "x_saw"
           }
          ]
         }
@@ -1029,51 +1048,6 @@
        "type": "board",
        "title": "Using Cutting Tools Safely",
        "beats": [
-        {
-         "say": "Look at this picture: Shield. It shows real examples that connect to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Using Cutting Tools Safely",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            717,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_shield",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Shield",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
         {
          "say": "Using a handsaw: mark the line with a pencil and a try square; hold the wood firmly in a vice or on a bench hook; start the cut on the waste side of the line with a few short pulls using your thumb as a guide; then use long, smooth.",
          "ops": [
@@ -1195,7 +1169,7 @@
          "full": "Using a plane: hold the wood in a vice, push along the grain with even pressure and lift on the return. Using a chisel: keep both hands behind the cutting edge and cut away from the body, with the wood held in a vice. Safety rules: wear safety goggles and, when needed, gloves and an apron; keep your fingers behind the blade; carry tools with the blade pointing down; never leave tools on the edge of a bench; use sharp tools, because blunt tools slip; keep the workshop clean; and report accidents and keep a first-aid kit ready."
         },
         {
-         "say": "Pictures for this part: Chisels, Hammer and spanner.",
+         "say": "Pictures for this part: Chisels.",
          "ops": [
           {
            "o": "w",
@@ -1221,7 +1195,7 @@
           {
            "o": "im",
            "src": "x_chisel",
-           "x": 70,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -1229,24 +1203,7 @@
           {
            "o": "w",
            "t": "Chisels",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_hammerwrench",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Hammer and spanner",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1262,7 +1219,44 @@
        "type": "board",
        "ld": 1,
        "title": "Draw it: A hand saw",
-       "beats": []
+       "beats": [
+        {
+         "say": "This is the finished drawing with all its labels. Copy it into your exercise book with a pencil.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: A hand saw",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_saw",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        }
+       ]
       },
       {
        "type": "board",
@@ -1534,25 +1528,11 @@
        "title": "Using Cutting Tools Safely",
        "pics": [
         {
-         "img": "x_saw",
-         "label": "Saw",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_shield",
-         "label": "Shield",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_chisel",
-         "label": "Chisels",
-         "x": 175,
-         "y": 240,
-         "w": 290
+         "img": "ld_saw",
+         "label": "Draw it: A hand saw",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -1704,46 +1684,25 @@
           {
            "k": "fig",
            "auto": 1,
-           "apic": 1,
-           "cap": "Pictures: Saws",
-           "imgs": [
-            {
-             "img": "x_shield",
-             "cap": "Shield"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
            "ld": 1,
            "big": true,
            "cap": "Draw it: A hand saw",
            "imgs": [
             {
-             "img": "ld_saw_s1",
-             "cap": "Step 1"
-            },
-            {
-             "img": "ld_saw_s2",
-             "cap": "Step 2"
+             "img": "ld_saw",
+             "cap": "The finished drawing with labels"
             }
            ]
           },
           {
            "k": "fig",
            "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: A hand saw (continued)",
+           "apic": 1,
+           "cap": "Pictures: Saws",
            "imgs": [
             {
-             "img": "ld_saw_s3",
-             "cap": "Step 3"
-            },
-            {
-             "img": "ld_saw",
-             "cap": "The finished drawing with labels"
+             "img": "x_chisel",
+             "cap": "Chisels"
             }
            ]
           },
@@ -1816,7 +1775,8 @@
              "Eye safety."
             ]
            ],
-           "a": "Clamp, mark, cut safely, wear goggles"
+           "a": "Clamp, mark, cut safely, wear goggles",
+           "img": "x_saw"
           },
           {
            "k": "wk",
@@ -1834,7 +1794,8 @@
              "Divide."
             ]
            ],
-           "a": "40 cm"
+           "a": "40 cm",
+           "img": "x_saw"
           }
          ]
         }
@@ -1922,51 +1883,6 @@
        "type": "board",
        "title": "Care of Cutting Tools and Their Importance",
        "beats": [
-        {
-         "say": "Look at this picture: Chisels. It shows real examples that connect to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Care of Cutting Tools and Their Importance",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            1123,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_chisel",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Chisels",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
         {
          "say": "Caring for cutting tools makes them last and keeps them safe.",
          "ops": [
@@ -2086,68 +2002,6 @@
          ],
          "clear": true,
          "full": "Store tools in a toolbox, on a rack or in a cupboard in a dry place, with the edges protected by covers or sheaths, away from children; do not drop them or use them for other jobs, such as hitting nails with a saw; and keep an inventory of tools. Cutting tools are important because they let us shape materials into useful products, they save time and effort, make accurate and neat work, are used in many trades such as carpentry, tailoring, farming and metalwork, and they create jobs."
-        },
-        {
-         "say": "Pictures for this part: Aluminium foil, Anvil.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Storage and importance",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            616,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_alufoil",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Aluminium foil",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_anvil",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Anvil",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -2400,25 +2254,11 @@
        "title": "Care of Cutting Tools and Their Importance",
        "pics": [
         {
-         "img": "x_saw",
-         "label": "Saw",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_chisel",
-         "label": "Chisels",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_drop",
-         "label": "Water drop",
-         "x": 175,
-         "y": 240,
-         "w": 290
+         "img": "x_rustnail",
+         "label": "A rusty nail",
+         "x": 110,
+         "y": 30,
+         "w": 420
         }
        ],
        "steps": [
@@ -2596,8 +2436,8 @@
            "cap": "Pictures: Cleaning and sharpening",
            "imgs": [
             {
-             "img": "x_chisel",
-             "cap": "Chisels"
+             "img": "x_rustnail",
+             "cap": "A rusty nail"
             }
            ]
           },
@@ -2615,6 +2455,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Storage and importance.</b> Store tools in a toolbox, on a rack or in a cupboard in a dry place, with the edges protected by covers or sheaths, away from children; do not drop them or use them for other jobs, such as hitting nails with a saw; and keep an inventory of tools. Cutting tools are important because they let us shape materials into useful products, they save time and effort, make accurate and neat work, are used in many trades such as carpentry, tailoring, farming and metalwork, and they create jobs."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Storage and importance",
+           "imgs": [
+            {
+             "img": "x_saw",
+             "cap": "Saw"
+            },
+            {
+             "img": "x_rustnail",
+             "cap": "A rusty nail"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -2653,7 +2509,8 @@
              "Cuts better."
             ]
            ],
-           "a": "Clean, oil, store, sharpen"
+           "a": "Clean, oil, store, sharpen",
+           "img": "x_saw"
           },
           {
            "k": "wk",
@@ -2671,7 +2528,8 @@
              "Controlled."
             ]
            ],
-           "a": "Less force means fewer accidents"
+           "a": "Less force means fewer accidents",
+           "img": "x_saw"
           }
          ]
         }

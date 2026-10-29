@@ -939,22 +939,22 @@
        "title": "Properties of water",
        "pics": [
         {
-         "img": "x_drop",
-         "label": "Water drop",
+         "img": "x_pot",
+         "label": "Cooking pot",
          "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_states",
+         "label": "Solid, liquid and gas",
+         "x": 330,
          "y": 20,
          "w": 290
         },
         {
          "img": "x_river",
          "label": "River",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_pot",
-         "label": "Cooking pot",
          "x": 175,
          "y": 240,
          "w": 290
@@ -989,6 +989,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
+        "diagram": "x_pot",
         "alabel": "Answer",
         "steps": [
          {
@@ -1020,6 +1021,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
+        "diagram": "x_states",
         "alabel": "Answer",
         "steps": [
          {
@@ -1250,7 +1252,8 @@
              "It expands by about 9%."
             ]
            ],
-           "a": "0 C, 100 C; expands on freezing"
+           "a": "0 C, 100 C; expands on freezing",
+           "img": "x_pot"
           },
           {
            "k": "wk",
@@ -1273,7 +1276,8 @@
              "Same mass in a bigger volume."
             ]
            ],
-           "a": "250 g; ice floats because it is less dense"
+           "a": "250 g; ice floats because it is less dense",
+           "img": "x_states"
           }
          ]
         }
@@ -1822,115 +1826,7 @@
        "title": "Draw it: Test tubes, rack and holder",
        "beats": [
         {
-         "say": "Draw it: Test tubes, rack and holder. Step 1 of 3. Copy this part into your exercise book with a pencil.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Draw it: Test tubes, rack and holder",
-           "x": 60,
-           "y": 74,
-           "s": 44,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            920,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "ld_test_tube_rack_s1",
-           "x": 210,
-           "y": 106,
-           "w": 860,
-           "h": 430
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
-        {
-         "say": "Draw it: Test tubes, rack and holder. Step 2 of 3. Copy this part into your exercise book with a pencil.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Draw it: Test tubes, rack and holder",
-           "x": 60,
-           "y": 74,
-           "s": 44,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            920,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "ld_test_tube_rack_s2",
-           "x": 210,
-           "y": 106,
-           "w": 860,
-           "h": 430
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
-        {
-         "say": "Draw it: Test tubes, rack and holder. Step 3 of 3. Copy this part into your exercise book with a pencil.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Draw it: Test tubes, rack and holder",
-           "x": 60,
-           "y": 74,
-           "s": 44,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            920,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "ld_test_tube_rack_s3",
-           "x": 210,
-           "y": 106,
-           "w": 860,
-           "h": 430
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
-        {
-         "say": "Now add the labels. This is the finished drawing with all its labels.",
+         "say": "This is the finished drawing with all its labels. Copy it into your exercise book with a pencil.",
          "ops": [
           {
            "o": "w",
@@ -2268,7 +2164,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_calculator",
+        "diagram": "ld_test_tube_rack",
         "alabel": "Answer",
         "steps": [
          {
@@ -2300,7 +2196,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_calculator",
+        "diagram": "ld_test_tube_rack",
         "alabel": "Answer",
         "steps": [
          {
@@ -2448,27 +2344,6 @@
            "cap": "Draw it: Test tubes, rack and holder",
            "imgs": [
             {
-             "img": "ld_test_tube_rack_s1",
-             "cap": "Step 1"
-            },
-            {
-             "img": "ld_test_tube_rack_s2",
-             "cap": "Step 2"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: Test tubes, rack and holder (continued)",
-           "imgs": [
-            {
-             "img": "ld_test_tube_rack_s3",
-             "cap": "Step 3"
-            },
-            {
              "img": "ld_test_tube_rack",
              "cap": "The finished drawing with labels"
             }
@@ -2559,7 +2434,8 @@
              "Compare."
             ]
            ],
-           "a": "B is hard water, A is soft"
+           "a": "B is hard water, A is soft",
+           "img": "ld_test_tube_rack"
           },
           {
            "k": "wk",
@@ -2578,7 +2454,8 @@
              "It leaves limescale."
             ]
            ],
-           "a": "Temporary hardness"
+           "a": "Temporary hardness",
+           "img": "ld_test_tube_rack"
           }
          ]
         }
@@ -3137,151 +3014,7 @@
        "title": "Draw it: Simple distillation",
        "beats": [
         {
-         "say": "Draw it: Simple distillation. Step 1 of 4. Copy this part into your exercise book with a pencil.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Draw it: Simple distillation",
-           "x": 60,
-           "y": 74,
-           "s": 44,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            920,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "ld_distillation_s1",
-           "x": 210,
-           "y": 106,
-           "w": 860,
-           "h": 430
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
-        {
-         "say": "Draw it: Simple distillation. Step 2 of 4. Copy this part into your exercise book with a pencil.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Draw it: Simple distillation",
-           "x": 60,
-           "y": 74,
-           "s": 44,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            920,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "ld_distillation_s2",
-           "x": 210,
-           "y": 106,
-           "w": 860,
-           "h": 430
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
-        {
-         "say": "Draw it: Simple distillation. Step 3 of 4. Copy this part into your exercise book with a pencil.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Draw it: Simple distillation",
-           "x": 60,
-           "y": 74,
-           "s": 44,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            920,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "ld_distillation_s3",
-           "x": 210,
-           "y": 106,
-           "w": 860,
-           "h": 430
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
-        {
-         "say": "Draw it: Simple distillation. Step 4 of 4. Copy this part into your exercise book with a pencil.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Draw it: Simple distillation",
-           "x": 60,
-           "y": 74,
-           "s": 44,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            920,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "ld_distillation_s4",
-           "x": 210,
-           "y": 106,
-           "w": 860,
-           "h": 430
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
-        {
-         "say": "Now add the labels. This is the finished drawing with all its labels.",
+         "say": "This is the finished drawing with all its labels. Copy it into your exercise book with a pencil.",
          "ops": [
           {
            "o": "w",
@@ -4053,40 +3786,6 @@
            "cap": "Draw it: Simple distillation",
            "imgs": [
             {
-             "img": "ld_distillation_s1",
-             "cap": "Step 1"
-            },
-            {
-             "img": "ld_distillation_s2",
-             "cap": "Step 2"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: Simple distillation (continued)",
-           "imgs": [
-            {
-             "img": "ld_distillation_s3",
-             "cap": "Step 3"
-            },
-            {
-             "img": "ld_distillation_s4",
-             "cap": "Step 4"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: Simple distillation (continued)",
-           "imgs": [
-            {
              "img": "ld_distillation",
              "cap": "The finished drawing with labels"
             }
@@ -4132,7 +3831,8 @@
              "Method for temporary hardness."
             ]
            ],
-           "a": "Boiling removes temporary hardness"
+           "a": "Boiling removes temporary hardness",
+           "img": "ld_distillation"
           },
           {
            "k": "wk",
@@ -4155,7 +3855,8 @@
              "Check."
             ]
            ],
-           "a": "Add washing soda and retest"
+           "a": "Add washing soda and retest",
+           "img": "ld_distillation"
           }
          ]
         }
@@ -4798,25 +4499,11 @@
        "title": "Advantages and disadvantages",
        "pics": [
         {
-         "img": "x_hands",
-         "label": "Helping hands",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
          "img": "x_soap",
          "label": "Soap",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_trough",
-         "label": "Animal waterer",
-         "x": 175,
-         "y": 240,
-         "w": 290
+         "x": 110,
+         "y": 30,
+         "w": 420
         }
        ],
        "steps": [
@@ -4851,7 +4538,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_hands",
+        "diagram": "x_bone",
         "alabel": "Answer",
         "steps": [
          {
@@ -4879,7 +4566,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_hands",
+        "diagram": "x_bone",
         "alabel": "Answer",
         "steps": [
          {
@@ -5088,7 +4775,8 @@
              "Wastes fuel, blocks pipes."
             ]
            ],
-           "a": "Wastes soap; limescale"
+           "a": "Wastes soap; limescale",
+           "img": "x_bone"
           },
           {
            "k": "wk",
@@ -5106,7 +4794,8 @@
              "Health benefits."
             ]
            ],
-           "a": "Taste and calcium for health"
+           "a": "Taste and calcium for health",
+           "img": "x_bone"
           }
          ]
         }
@@ -5784,25 +5473,11 @@
        "title": "Using hard and soft water",
        "pics": [
         {
-         "img": "x_drop",
-         "label": "Water drop",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
          "img": "x_soap",
          "label": "Soap",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_hands",
-         "label": "Helping hands",
-         "x": 175,
-         "y": 240,
-         "w": 290
+         "x": 110,
+         "y": 30,
+         "w": 420
         }
        ],
        "steps": [
@@ -5828,7 +5503,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_drop",
+        "diagram": "x_bone",
         "alabel": "Answer",
         "steps": [
          {
@@ -5860,7 +5535,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_drop",
+        "diagram": "x_bone",
         "alabel": "Answer",
         "steps": [
          {
@@ -6001,7 +5676,8 @@
              "Soft, saves soap."
             ]
            ],
-           "a": "Boil, drink the hard water, collect rainwater for washing"
+           "a": "Boil, drink the hard water, collect rainwater for washing",
+           "img": "x_bone"
           },
           {
            "k": "wk",
@@ -6023,7 +5699,8 @@
              "Saves energy."
             ]
            ],
-           "a": "Acid dissolves limescale"
+           "a": "Acid dissolves limescale",
+           "img": "x_bone"
           }
          ]
         }

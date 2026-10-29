@@ -247,7 +247,7 @@
          "full": "Advantages of the fold system: the birds get fresh grass and insects, so feed costs are lower; the droppings fertilise the land; birds are protected from predators and bad weather; it reduces disease and parasites because the birds are always on fresh ground; it needs little space and is cheap to build; it is easy to observe and handle the birds; and it is good for backyard farmers. Disadvantages: moving it takes labour, the fold can be heavy, and more space is needed than for the deep litter system."
         },
         {
-         "say": "Pictures for this part: Insect pest, Barn.",
+         "say": "Pictures for this part: Insect pest.",
          "ops": [
           {
            "o": "w",
@@ -273,7 +273,7 @@
           {
            "o": "im",
            "src": "x_insect",
-           "x": 70,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -281,24 +281,7 @@
           {
            "o": "w",
            "t": "Insect pest",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_barn",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Barn",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -314,7 +297,44 @@
        "type": "board",
        "ld": 1,
        "title": "Draw it: A hen",
-       "beats": []
+       "beats": [
+        {
+         "say": "This is the finished drawing with all its labels. Copy it into your exercise book with a pencil.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: A hen",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_bird_hen",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        }
+       ]
       },
       {
        "type": "board",
@@ -678,25 +698,11 @@
        "title": "The Fold System and Its Advantages",
        "pics": [
         {
-         "img": "x_poultry",
-         "label": "Poultry house",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_hen",
-         "label": "A hen",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_insect",
-         "label": "Insect pest",
-         "x": 175,
-         "y": 240,
-         "w": 290
+         "img": "ld_bird_hen",
+         "label": "Draw it: A hen",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -868,6 +874,19 @@
           {
            "k": "fig",
            "auto": 1,
+           "ld": 1,
+           "big": true,
+           "cap": "Draw it: A hen",
+           "imgs": [
+            {
+             "img": "ld_bird_hen",
+             "cap": "The finished drawing with labels"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
            "apic": 1,
            "cap": "Pictures: What a fold is",
            "imgs": [
@@ -878,53 +897,6 @@
             {
              "img": "x_hen",
              "cap": "A hen"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: A hen",
-           "imgs": [
-            {
-             "img": "ld_bird_hen_s1",
-             "cap": "Step 1"
-            },
-            {
-             "img": "ld_bird_hen_s2",
-             "cap": "Step 2"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: A hen (continued)",
-           "imgs": [
-            {
-             "img": "ld_bird_hen_s3",
-             "cap": "Step 3"
-            },
-            {
-             "img": "ld_bird_hen_s4",
-             "cap": "Step 4"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: A hen (continued)",
-           "imgs": [
-            {
-             "img": "ld_bird_hen",
-             "cap": "The finished drawing with labels"
             }
            ]
           },
@@ -989,7 +961,8 @@
              "Fresh grass and cleaner."
             ]
            ],
-           "a": "Protection and fresh ground"
+           "a": "Protection and fresh ground",
+           "img": "x_poultry"
           },
           {
            "k": "wk",
@@ -1007,7 +980,8 @@
              "Recovers."
             ]
            ],
-           "a": "Spreads manure evenly"
+           "a": "Spreads manure evenly",
+           "img": "x_poultry"
           }
          ]
         }
@@ -1259,16 +1233,23 @@
          ],
          "clear": true,
          "full": "Management: brood chicks in a warm place for the first 4 weeks; give a balanced feed, chick mash, growers mash and layers mash, and clean water; move the fold every 2 to 3 days; collect eggs daily; vaccinate against diseases such as Newcastle disease, Gumboro and fowl pox; deworm; control lice and mites; keep records of feed, eggs and deaths; and sell eggs and birds. Keep the water and feeders clean and dry. Predators such as hawks, snakes and dogs need protection."
-        },
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "ld": 1,
+       "title": "Draw it: A poultry house",
+       "beats": [
         {
-         "say": "Pictures for this part: Bird, Calendar.",
+         "say": "This is the finished drawing with all its labels. Copy it into your exercise book with a pencil.",
          "ops": [
           {
            "o": "w",
-           "t": "Management",
+           "t": "Draw it: A poultry house",
            "x": 60,
            "y": 74,
-           "s": 54,
+           "s": 44,
            "c": "yellow"
           },
           {
@@ -1278,7 +1259,7 @@
             94
            ],
            "b": [
-            311,
+            920,
             98
            ],
            "c": "yellow",
@@ -1286,37 +1267,11 @@
           },
           {
            "o": "im",
-           "src": "x_bird",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Bird",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_calendar",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Calendar",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
+           "src": "ld_poultry_house",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
           }
          ],
          "clear": true,
@@ -1327,14 +1282,45 @@
       {
        "type": "board",
        "ld": 1,
-       "title": "Draw it: A poultry house",
-       "beats": []
-      },
-      {
-       "type": "board",
-       "ld": 1,
        "title": "Draw it: A hen",
-       "beats": []
+       "beats": [
+        {
+         "say": "This is the finished drawing with all its labels. Copy it into your exercise book with a pencil.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: A hen",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_bird_hen",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        }
+       ]
       },
       {
        "type": "board",
@@ -1606,18 +1592,11 @@
        "title": "Constructing a Fold and Managing Birds",
        "pics": [
         {
-         "img": "x_poultry",
-         "label": "Poultry house",
-         "x": 20,
-         "y": 70,
-         "w": 290
-        },
-        {
-         "img": "x_plywood",
-         "label": "Plywood layers",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "img": "ld_poultry_house",
+         "label": "Draw it: A poultry house",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -1769,55 +1748,9 @@
           {
            "k": "fig",
            "auto": 1,
-           "apic": 1,
-           "cap": "Pictures: Constructing",
-           "imgs": [
-            {
-             "img": "x_poultry",
-             "cap": "Poultry house"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
            "ld": 1,
            "big": true,
            "cap": "Draw it: A hen",
-           "imgs": [
-            {
-             "img": "ld_bird_hen_s1",
-             "cap": "Step 1"
-            },
-            {
-             "img": "ld_bird_hen_s2",
-             "cap": "Step 2"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: A hen (continued)",
-           "imgs": [
-            {
-             "img": "ld_bird_hen_s3",
-             "cap": "Step 3"
-            },
-            {
-             "img": "ld_bird_hen_s4",
-             "cap": "Step 4"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: A hen (continued)",
            "imgs": [
             {
              "img": "ld_bird_hen",
@@ -1833,29 +1766,20 @@
            "cap": "Draw it: A poultry house",
            "imgs": [
             {
-             "img": "ld_poultry_house_s1",
-             "cap": "Step 1"
-            },
-            {
-             "img": "ld_poultry_house_s2",
-             "cap": "Step 2"
+             "img": "ld_poultry_house",
+             "cap": "The finished drawing with labels"
             }
            ]
           },
           {
            "k": "fig",
            "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: A poultry house (continued)",
+           "apic": 1,
+           "cap": "Pictures: Constructing",
            "imgs": [
             {
-             "img": "ld_poultry_house_s3",
-             "cap": "Step 3"
-            },
-            {
-             "img": "ld_poultry_house",
-             "cap": "The finished drawing with labels"
+             "img": "x_poultry",
+             "cap": "Poultry house"
             }
            ]
           },
@@ -1881,8 +1805,12 @@
            "cap": "Pictures: Management",
            "imgs": [
             {
-             "img": "x_calendar",
-             "cap": "Calendar"
+             "img": "x_plywood",
+             "cap": "Plywood layers"
+            },
+            {
+             "img": "x_poultry",
+             "cap": "Poultry house"
             }
            ]
           },
@@ -1925,7 +1853,8 @@
              "Calculate."
             ]
            ],
-           "a": "5 m by 1 m"
+           "a": "5 m by 1 m",
+           "img": "x_poultry"
           },
           {
            "k": "wk",
@@ -1947,7 +1876,8 @@
              "Health."
             ]
            ],
-           "a": "Move, feed and water, collect and check"
+           "a": "Move, feed and water, collect and check",
+           "img": "x_poultry"
           }
          ]
         }
@@ -2035,51 +1965,6 @@
        "type": "board",
        "title": "Calculations in Poultry Keeping",
        "beats": [
-        {
-         "say": "Look at this picture: Scientific calculator. It shows real examples that connect to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Calculations in Poultry Keeping",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            844,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_calculator",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Scientific calculator",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
         {
          "say": "Calculations help a poultry farmer to plan. Fold size: floor area = number of birds × space per bird. If each bird needs 0.2 m², then 20 birds need 20 × 0.2 = 4 m², for example 4 m by 1 m. Feed: a layer eats about 120 g of feed per day.",
          "ops": [
@@ -2201,7 +2086,7 @@
          "full": "Egg production: percentage of hens laying = eggs collected ÷ number of hens × 100. If 20 hens lay 15 eggs in a day, laying rate = 15 ÷ 20 × 100 = 75%. Income: eggs per week × price. 15 eggs a day × 7 days = 105 eggs a week; at Ksh 15 per egg, income = 105 × 15 = Ksh 1 575 a week. Profit = income − costs (feed, drugs, labour). Keeping records of costs and income shows if the project is profitable."
         },
         {
-         "say": "Pictures for this part: Ledger book, Calendar.",
+         "say": "Pictures for this part: Ledger book.",
          "ops": [
           {
            "o": "w",
@@ -2227,7 +2112,7 @@
           {
            "o": "im",
            "src": "x_ledger",
-           "x": 70,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -2235,24 +2120,7 @@
           {
            "o": "w",
            "t": "Ledger book",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_calendar",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Calendar",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -3425,32 +3293,25 @@
        "title": "Calculations in Poultry Keeping",
        "pics": [
         {
-         "img": "x_egg",
-         "label": "Egg",
-         "x": 30,
-         "y": 26,
-         "w": 260
-        },
-        {
-         "img": "x_calculator",
-         "label": "Scientific calculator",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
          "img": "x_hen",
          "label": "A hen",
-         "x": 30,
-         "y": 247,
-         "w": 260
+         "x": 20,
+         "y": 20,
+         "w": 290
         },
         {
          "img": "x_ledger",
          "label": "Ledger book",
-         "x": 350,
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_poultry",
+         "label": "Poultry house",
+         "x": 175,
          "y": 240,
-         "w": 260
+         "w": 290
         }
        ],
        "steps": [
@@ -3683,8 +3544,12 @@
            "cap": "Pictures: Fold size and feed",
            "imgs": [
             {
-             "img": "x_calculator",
-             "cap": "Scientific calculator"
+             "img": "x_poultry",
+             "cap": "Poultry house"
+            },
+            {
+             "img": "x_hen",
+             "cap": "A hen"
             }
            ]
           },
@@ -3702,10 +3567,6 @@
             {
              "img": "x_ledger",
              "cap": "Ledger book"
-            },
-            {
-             "img": "x_calendar",
-             "cap": "Calendar"
             }
            ]
           },

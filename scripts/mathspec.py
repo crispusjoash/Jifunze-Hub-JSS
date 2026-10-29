@@ -39,25 +39,39 @@ def _lines(lines, has_ops):
     if has_ops: return steps(lines, 90, 165, dy=44, s=36, colors=COLS)
     return steps(lines, 640, y0, dy=dy, s=s, colors=COLS, k='center')
 
-def worked_board(name, exs):
+PLOT_MODS = ('4-2',)      # Grade 8 module whose worked examples are drawn on a Cartesian plane (Grade 9: 2-2 and 4-1, see mathmod.add_worked)
+def worked_board(name, exs, plot=False, figs=None):
     """exs = [(question, [step, ...], answer)] where a step is a line of working or (line, explanation). Every example is its own run of beats:
     the question, then one beat per step with its line written on the board, then the answer. At least three examples are expected for each case."""
     beats = [B('Now let us solve problems. Here are %d worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.' % len(exs), head('Now let us solve problems', PK),
               [W('%d worked problems' % len(exs), 640, 230, s=48, c=Y, k='center'), W('easy first, trickier later', 640, 310, s=40, c=GR, k='center'), W('every step is shown', 640, 380, s=40, c=BL, k='center')], clear=True)]
     for k, (q, steps, ans) in enumerate(exs):
         import textwrap as _tw
-        qs = _tw.wrap(q, 62)[:3]
+        spec = None
+        if plot:
+            import plotspec
+            spec = plotspec.parse(q, steps, ans, loose=True)
+        fig = (figs[k] if figs and k < len(figs) else None) if not spec else None
+        side = bool(spec or fig)       # a picture or graph is shown on the right of the board
+        qs = _tw.wrap(q, 44 if side else 62)[:4 if side else 3]
         qo = [W(l, 60, 135 + 34 * j, s=30, c=Y) for j, l in enumerate(qs)]
         base = 135 + 34 * len(qs) + 30
         say = ('Worked example %d. %s' % (k + 1, _say(q)))[:240]
+        reveal = None
+        if spec:      # the graph is drawn on the right of the board and grows with the working: each point and line appears in the step that talks about it
+            setup, reveal = plotspec.board_ops(spec, 850, 150, 370, 290)
+            qo = qo + setup
+        if fig: qo = qo + [IM(fig, 850, 150, 380, 290)]
         beats.append(B(say, head('Worked example %d of %d' % (k + 1, len(exs)), PK), qo, clear=True))
         dy = min(50, int((432 - base) / max(1, len(steps))))
         for i, st in enumerate(steps):
             line, why = (st, '') if isinstance(st, str) else st
             ex = ('Step %d. %s. %s' % (i + 1, _say(line).rstrip('.'), why)).strip()
-            line = _sup(line); sz = 34 if len(line) <= 46 else 28
-            beats.append(B(ex[:240], W(line, 90, base + i * dy + 30, s=sz, c=COLS[i % len(COLS)])))
-        beats.append(B(('So the answer is: %s' % _say(ans))[:240], BX(70, base + len(steps) * dy - 4, 1000, 54, GR), W('Answer: ' + _sup(ans), 90, base + len(steps) * dy + 36, s=36, c=GR)))
+            line = _sup(line); sz = (30 if len(line) <= 40 else 26) if side else (34 if len(line) <= 46 else 28)
+            beats.append(B(ex[:240], W(line, 90, base + i * dy + 30, s=sz, c=COLS[i % len(COLS)]), (reveal(line) if reveal else [])))
+        arest = reveal(None) if reveal else []
+        asz = (30 if len(ans) <= 40 else 24) if side else 36
+        beats.append(B(('So the answer is: %s' % _say(ans))[:240], BX(70, base + len(steps) * dy - 4, 1000 if not side else 740, 54, GR), W('Answer: ' + _sup(ans), 90, base + len(steps) * dy + 36, s=asz, c=GR), arest))
     return board(name + ': worked examples', beats)
 
 def _plain(t):
@@ -99,7 +113,7 @@ def build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani'):
             if short != say: bb['full'] = say
             bs.append(bb)
         NT[k] = [board(t['name'], bs)]
-        if t.get('worked'): wb = worked_board(t['name'], t['worked']); WKREG[id(wb)] = t['worked']; NT[k].append(wb)
+        if t.get('worked'): wb = worked_board(t['name'], t['worked'], plot=(ID in PLOT_MODS), figs=example_figs(8, ID, i + 1, t['name'], t['worked'])); WKREG[id(wb)] = t['worked']; NT[k].append(wb); NT[k] += drawn_boards(8, ID, i + 1, t['worked'])
         PR[k] = solve(t['name'], [P_(q, a, h, w) for q, a, h, w in t['prac']])
         revs = t['revs'] if 'revs' in t else [t['rev']]
         sec = []

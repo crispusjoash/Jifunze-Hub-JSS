@@ -65,51 +65,6 @@
        "title": "Factors Leading to the Trans-Saharan Slave Trade",
        "beats": [
         {
-         "say": "Look at this picture: Tent. It shows real examples that connect to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Factors Leading to the Trans-Saharan Slave Trade",
-           "x": 60,
-           "y": 74,
-           "s": 51,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            1208,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_tent",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Tent",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
-        {
          "say": "The Trans-Saharan slave trade took place across the Sahara Desert between North Africa and the lands south of the Sahara, from about the 8th century to the 19th century.",
          "ops": [
           {
@@ -230,7 +185,7 @@
          "full": "Other factors: wars, raids and conflicts in the Sahel and West Africa produced captives; some rulers sold captives or took slaves in tribute to buy horses, weapons and goods; the growth of rich towns such as Timbuktu and Kano; and the power of kingdoms such as Ghana, Mali, Songhai and Kanem-Bornu. Merchants made large profits. Debate: why do people enslave others? The causes are greed, power and lack of respect for human dignity."
         },
         {
-         "say": "Pictures for this part: Compass, Crown.",
+         "say": "Pictures for this part: Compass.",
          "ops": [
           {
            "o": "w",
@@ -256,7 +211,7 @@
           {
            "o": "im",
            "src": "x_compassrose",
-           "x": 70,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -264,24 +219,7 @@
           {
            "o": "w",
            "t": "Compass",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_crown",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Crown",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -297,7 +235,44 @@
        "type": "board",
        "ld": 1,
        "title": "Draw it: Outline map of Africa",
-       "beats": []
+       "beats": [
+        {
+         "say": "This is the finished drawing with all its labels. Copy it into your exercise book with a pencil.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: Outline map of Africa",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_africa_map",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        }
+       ]
       },
       {
        "type": "board",
@@ -548,25 +523,11 @@
        "title": "Factors Leading to the Trans-Saharan Slave Trade",
        "pics": [
         {
-         "img": "x_map",
-         "label": "Map",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_camel",
-         "label": "Camel",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_compassrose",
-         "label": "Compass",
-         "x": 175,
-         "y": 240,
-         "w": 290
+         "img": "ld_africa_map",
+         "label": "Draw it: Outline map of Africa",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -589,7 +550,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_map",
+        "diagram": "x_ruler",
         "alabel": "Answer",
         "steps": [
          {
@@ -621,7 +582,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_map",
+        "diagram": "x_desert",
         "alabel": "Answer",
         "steps": [
          {
@@ -748,29 +709,24 @@
            "cap": "Draw it: Outline map of Africa",
            "imgs": [
             {
-             "img": "ld_africa_map_s1",
-             "cap": "Step 1"
-            },
-            {
-             "img": "ld_africa_map_s2",
-             "cap": "Step 2"
+             "img": "ld_africa_map",
+             "cap": "The finished drawing with labels"
             }
            ]
           },
           {
            "k": "fig",
            "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: Outline map of Africa (continued)",
+           "apic": 1,
+           "cap": "Pictures: Demand and routes",
            "imgs": [
             {
-             "img": "ld_africa_map_s3",
-             "cap": "Step 3"
+             "img": "x_camel",
+             "cap": "Camel"
             },
             {
-             "img": "ld_africa_map",
-             "cap": "The finished drawing with labels"
+             "img": "x_desert",
+             "cap": "Desert"
             }
            ]
           },
@@ -839,7 +795,8 @@
              "Supply."
             ]
            ],
-           "a": "Labour demand, trade routes, wars"
+           "a": "Labour demand, trade routes, wars",
+           "img": "x_ruler"
           },
           {
            "k": "wk",
@@ -857,7 +814,8 @@
              "From the desert."
             ]
            ],
-           "a": "Gold and salt"
+           "a": "Gold and salt",
+           "img": "x_desert"
           }
          ]
         }
@@ -1066,7 +1024,7 @@
          "full": "They crossed the Sahara in caravans of camels, led by guides, with water and food carried and with stops at oases. The main routes ran from Morocco to Timbuktu, from Tripoli to Lake Chad (Kanem-Bornu), and from Egypt to the Sudan and Darfur. Many slaves died of hunger, thirst and exhaustion. They were sold in markets in Morocco, Tripoli, Cairo and Arabia to be domestic servants, soldiers, concubines, farm workers and salt miners. Locate on a map the regions where slaves were sourced."
         },
         {
-         "say": "Pictures for this part: Camel, Place on a map.",
+         "say": "Pictures for this part: Camel.",
          "ops": [
           {
            "o": "w",
@@ -1092,7 +1050,7 @@
           {
            "o": "im",
            "src": "x_camel",
-           "x": 70,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -1100,24 +1058,7 @@
           {
            "o": "w",
            "t": "Camel",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_mappin",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Place on a map",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1133,7 +1074,44 @@
        "type": "board",
        "ld": 1,
        "title": "Draw it: Outline map of Africa",
-       "beats": []
+       "beats": [
+        {
+         "say": "This is the finished drawing with all its labels. Copy it into your exercise book with a pencil.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: Outline map of Africa",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_africa_map",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        }
+       ]
       },
       {
        "type": "board",
@@ -1384,25 +1362,11 @@
        "title": "Organisation of the Trans-Saharan Slave Trade",
        "pics": [
         {
-         "img": "x_tent",
-         "label": "Tent",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_camel",
-         "label": "Camel",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_mappin",
-         "label": "Place on a map",
-         "x": 175,
-         "y": 240,
-         "w": 290
+         "img": "ld_africa_map",
+         "label": "Draw it: Outline map of Africa",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -1558,29 +1522,24 @@
            "cap": "Draw it: Outline map of Africa",
            "imgs": [
             {
-             "img": "ld_africa_map_s1",
-             "cap": "Step 1"
-            },
-            {
-             "img": "ld_africa_map_s2",
-             "cap": "Step 2"
+             "img": "ld_africa_map",
+             "cap": "The finished drawing with labels"
             }
            ]
           },
           {
            "k": "fig",
            "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: Outline map of Africa (continued)",
+           "apic": 1,
+           "cap": "Pictures: Sourcing and markets",
            "imgs": [
             {
-             "img": "ld_africa_map_s3",
-             "cap": "Step 3"
+             "img": "x_desert",
+             "cap": "Desert"
             },
             {
-             "img": "ld_africa_map",
-             "cap": "The finished drawing with labels"
+             "img": "x_ruler",
+             "cap": "Ruler"
             }
            ]
           },
@@ -1608,10 +1567,6 @@
             {
              "img": "x_camel",
              "cap": "Camel"
-            },
-            {
-             "img": "x_mappin",
-             "cap": "Place on a map"
             }
            ]
           },
@@ -1652,7 +1607,8 @@
              "Sale."
             ]
            ],
-           "a": "Capture, caravans, markets"
+           "a": "Capture, caravans, markets",
+           "img": "x_tent"
           },
           {
            "k": "wk",
@@ -1670,7 +1626,8 @@
              "Safety."
             ]
            ],
-           "a": "Camels cross the desert"
+           "a": "Camels cross the desert",
+           "img": "x_tent"
           }
          ]
         }
@@ -1922,68 +1879,6 @@
          ],
          "clear": true,
          "full": "In the areas where slaves were taken the effects were largely negative, and in the areas where they were sold there were cultural and population changes. The trade teaches us to promote social justice: respect the equal dignity of every person, oppose forced labour, human trafficking and child labour today, be assertive by saying no to unfair treatment and speaking up for others, and report injustice to the proper authorities. Everyone has a right to freedom."
-        },
-        {
-         "say": "Pictures for this part: Balance, Bar graph.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Social justice today",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            565,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_scalebalance",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Balance",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_graph",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Bar graph",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -2384,32 +2279,18 @@
        "title": "Effects and Promoting Social Justice",
        "pics": [
         {
-         "img": "x_hands",
-         "label": "Helping hands",
-         "x": 30,
-         "y": 26,
-         "w": 260
-        },
-        {
          "img": "x_people",
          "label": "A group of people",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
-         "img": "x_scalebalance",
-         "label": "Balance",
-         "x": 30,
-         "y": 247,
-         "w": 260
+         "x": 20,
+         "y": 70,
+         "w": 290
         },
         {
          "img": "x_workers",
          "label": "Workers sharing a job",
-         "x": 350,
-         "y": 240,
-         "w": 260
+         "x": 330,
+         "y": 70,
+         "w": 290
         }
        ],
        "steps": [
@@ -2432,7 +2313,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_hands",
+        "diagram": "x_workers",
         "alabel": "Answer",
         "steps": [
          {
@@ -2464,7 +2345,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_hands",
+        "diagram": "x_justice",
         "alabel": "Answer",
         "steps": [
          {
@@ -2617,8 +2498,12 @@
            "cap": "Pictures: Social justice today",
            "imgs": [
             {
-             "img": "x_scalebalance",
-             "cap": "Balance"
+             "img": "x_workers",
+             "cap": "Workers sharing a job"
+            },
+            {
+             "img": "x_ruler",
+             "cap": "Ruler"
             }
            ]
           },
@@ -2660,7 +2545,8 @@
              "Cultural change."
             ]
            ],
-           "a": "Loss of people, insecurity, cultural change"
+           "a": "Loss of people, insecurity, cultural change",
+           "img": "x_workers"
           },
           {
            "k": "wk",
@@ -2678,7 +2564,8 @@
              "Action."
             ]
            ],
-           "a": "Equal rights and speaking out"
+           "a": "Equal rights and speaking out",
+           "img": "x_justice"
           }
          ]
         }

@@ -245,68 +245,6 @@
          ],
          "clear": true,
          "full": "Food can be contaminated by germs (bacteria, viruses and parasites) from dirty hands, raw meat, dirty water, flies, pets and pests; by chemicals such as pesticides and cleaning liquids; and by physical things such as hair, dust, glass and soil. Cross-contamination is the spread of germs from raw food to cooked food on hands, boards, knives and cloths. Food kept in the danger zone, between 5 °C and 60 °C, allows germs to multiply quickly."
-        },
-        {
-         "say": "Pictures for this part: Germ, Spray bottle.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Causes of contamination",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            641,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_germ",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Germ",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_spray",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Spray bottle",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -975,30 +913,23 @@
         {
          "img": "x_kitchen",
          "label": "Kitchen sink",
-         "x": 30,
-         "y": 26,
-         "w": 260
+         "x": 20,
+         "y": 20,
+         "w": 290
         },
         {
          "img": "x_dustbin",
          "label": "A dustbin",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
-         "img": "x_germ",
-         "label": "Germ",
-         "x": 30,
-         "y": 247,
-         "w": 260
+         "x": 330,
+         "y": 20,
+         "w": 290
         },
         {
          "img": "x_handwash",
          "label": "Washing hands",
-         "x": 350,
+         "x": 175,
          "y": 240,
-         "w": 260
+         "w": 290
         }
        ],
        "steps": [
@@ -1246,12 +1177,12 @@
            "cap": "Pictures: Causes of contamination",
            "imgs": [
             {
-             "img": "x_germ",
-             "cap": "Germ"
+             "img": "x_kitchen",
+             "cap": "Kitchen sink"
             },
             {
-             "img": "x_spray",
-             "cap": "Spray bottle"
+             "img": "x_insect",
+             "cap": "Insect pest"
             }
            ]
           },
@@ -1294,7 +1225,8 @@
              "Multiply."
             ]
            ],
-           "a": "8 bacteria"
+           "a": "8 bacteria",
+           "img": "x_kitchen"
           },
           {
            "k": "wk",
@@ -1316,7 +1248,8 @@
              "Calculate."
             ]
            ],
-           "a": "64 bacteria"
+           "a": "64 bacteria",
+           "img": "x_kitchen"
           },
           {
            "k": "wk",
@@ -1338,7 +1271,8 @@
              "Conclusion."
             ]
            ],
-           "a": "4 096 bacteria"
+           "a": "4 096 bacteria",
+           "img": "x_kitchen"
           }
          ]
         }
@@ -1607,51 +1541,6 @@
          ],
          "clear": true,
          "full": "Washing dishes and utensils: 1. Scrape off food. 2. Wash glasses and cups first in hot soapy water, then cutlery, then plates and bowls, then the greasiest pots last. 3. Rinse in clean, hot water. 4. Air-dry on a clean rack, or dry with a clean towel. 5. Store in a clean cupboard or on a rack. Sharp knives are washed separately and carefully. Clean boards after cutting raw meat and fish. Sanitise by hot water or a mild disinfectant, and dry."
-        },
-        {
-         "say": "Pictures for this part: Loaves.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Washing dishes",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            413,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_loaves",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Loaves",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -2168,8 +2057,8 @@
          "w": 290
         },
         {
-         "img": "x_drop",
-         "label": "Water drop",
+         "img": "x_soap",
+         "label": "Soap",
          "x": 175,
          "y": 240,
          "w": 290
@@ -2372,6 +2261,22 @@
            "p": "<b>Washing dishes.</b> Washing dishes and utensils: 1. Scrape off food. 2. Wash glasses and cups first in hot soapy water, then cutlery, then plates and bowls, then the greasiest pots last. 3. Rinse in clean, hot water. 4. Air-dry on a clean rack, or dry with a clean towel. 5. Store in a clean cupboard or on a rack. Sharp knives are washed separately and carefully. Clean boards after cutting raw meat and fish. Sanitise by hot water or a mild disinfectant, and dry."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Washing dishes",
+           "imgs": [
+            {
+             "img": "x_kitchen",
+             "cap": "Kitchen sink"
+            },
+            {
+             "img": "x_soap",
+             "cap": "Soap"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -2413,7 +2318,8 @@
              "Finish."
             ]
            ],
-           "a": "Clear, wash, wipe, sweep and dry"
+           "a": "Clear, wash, wipe, sweep and dry",
+           "img": "x_kitchen"
           },
           {
            "k": "wk",
@@ -2435,7 +2341,8 @@
              "Prevention."
             ]
            ],
-           "a": "To prevent cross-contamination"
+           "a": "To prevent cross-contamination",
+           "img": "x_kitchen"
           }
          ]
         }
@@ -2706,7 +2613,7 @@
          "full": "Personal hygiene for people working in the kitchen: wash hands with soap for 20 seconds before cooking, after using the toilet, after touching raw meat, rubbish, pets or your face, and after coughing or sneezing; keep nails short and clean; tie back hair and wear a clean apron and cap; cover cuts with a waterproof plaster; do not cook when sick with diarrhoea or vomiting; do not taste food with the cooking spoon and put it back; and do not cough over food. Teach and practise these habits."
         },
         {
-         "say": "Pictures for this part: Kitchen sink, Soap.",
+         "say": "Pictures for this part: Kitchen sink.",
          "ops": [
           {
            "o": "w",
@@ -2732,7 +2639,7 @@
           {
            "o": "im",
            "src": "x_kitchen",
-           "x": 70,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -2740,24 +2647,7 @@
           {
            "o": "w",
            "t": "Kitchen sink",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_soap",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Soap",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -3480,10 +3370,6 @@
             {
              "img": "x_kitchen",
              "cap": "Kitchen sink"
-            },
-            {
-             "img": "x_soap",
-             "cap": "Soap"
             }
            ]
           },
@@ -3525,7 +3411,8 @@
              "Slow to rot."
             ]
            ],
-           "a": "Compost, recycle, bury"
+           "a": "Compost, recycle, bury",
+           "img": "x_dustbin"
           },
           {
            "k": "wk",
@@ -3547,7 +3434,8 @@
              "Finish."
             ]
            ],
-           "a": "Wet, scrub for 20 seconds, rinse and dry"
+           "a": "Wet, scrub for 20 seconds, rinse and dry",
+           "img": "x_dustbin"
           }
          ]
         }

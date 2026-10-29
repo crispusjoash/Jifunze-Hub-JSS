@@ -81,7 +81,7 @@
        "title": "Kusikiliza kwa Kufasiri",
        "beats": [
         {
-         "say": "Tazama picha: Taa za barabarani. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Kusikiliza, Taa za barabarani. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -106,8 +106,25 @@
           },
           {
            "o": "im",
+           "src": "x_ear",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kusikiliza",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
            "src": "x_trafficlight",
-           "x": 360,
+           "x": 650,
            "y": 140,
            "w": 560,
            "h": 290
@@ -115,7 +132,7 @@
           {
            "o": "w",
            "t": "Taa za barabarani",
-           "x": 640.0,
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -243,68 +260,6 @@
           }
          ],
          "clear": true
-        },
-        {
-         "say": "Picha za sehemu hii: Orodha, Familia.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Kuchukua msimamo",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            464,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_checklist",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Orodha",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_family",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Familia",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -589,7 +544,7 @@
        "pics": [],
        "work": {
         "title": "Mfano 1",
-        "diagram": "x_ear",
+        "diagram": "x_poster",
         "alabel": "Jibu",
         "steps": [
          {
@@ -617,7 +572,7 @@
        "pics": [],
        "work": {
         "title": "Mfano 2",
-        "diagram": "x_ear",
+        "diagram": "x_poster",
         "alabel": "Jibu",
         "steps": [
          {
@@ -721,6 +676,10 @@
            "cap": "Picha: Maana iliyofichika",
            "imgs": [
             {
+             "img": "x_ear",
+             "cap": "Kusikiliza"
+            },
+            {
              "img": "x_trafficlight",
              "cap": "Taa za barabarani"
             }
@@ -775,7 +734,8 @@
              "Ya ndani."
             ]
            ],
-           "a": "Tahadhari huzuia madhara."
+           "a": "Tahadhari huzuia madhara.",
+           "img": "x_poster"
           },
           {
            "k": "wk",
@@ -793,7 +753,8 @@
              "Ujumbe."
             ]
            ],
-           "a": "Watoto wasiachwe jikoni peke yao."
+           "a": "Watoto wasiachwe jikoni peke yao.",
+           "img": "x_poster"
           }
          ]
         }
@@ -881,6 +842,51 @@
        "type": "board",
        "title": "Kusoma kwa Kina: Maudhui na Dhamira",
        "beats": [
+        {
+         "say": "Tazama picha: Kitabu kilichofunguliwa. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Kusoma kwa Kina: Maudhui na Dhamira",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            946,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_openbook",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kitabu kilichofunguliwa",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
         {
          "say": "Maudhui ni yaliyomo katika kazi ya fasihi, yaani mambo yanayozungumzwa, kama hatari za moto nyumbani na jinsi ya kujikinga. Dhamira ni lengo kuu au ujumbe wa mwandishi, kama Tuchukue tahadhari ili tuwe salama.",
          "ops": [
@@ -999,68 +1005,6 @@
          ],
          "clear": true,
          "full": "Ili kutambua maudhui, orodhesha mambo yanayozungumziwa katika kila ubeti au sehemu. Ili kutambua dhamira, uliza Kwa nini mwandishi ameandika hili? na Anataka tufanye nini? Dhamira huweza kuwa nyingi: tahadhari, ushirikiano na uwajibikaji. Soma shairi la usalama kwa sauti na ujibu."
-        },
-        {
-         "say": "Picha za sehemu hii: Shairi, Kusikiliza.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Kutambua",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            261,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_scroll",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Shairi",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_ear",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Kusikiliza",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -1507,7 +1451,6 @@
        "pics": [],
        "work": {
         "title": "Mfano 1",
-        "diagram": "x_openbook",
         "alabel": "Jibu",
         "steps": [
          {
@@ -1539,7 +1482,6 @@
        "pics": [],
        "work": {
         "title": "Mfano 2",
-        "diagram": "x_openbook",
         "alabel": "Jibu",
         "steps": [
          {
@@ -1651,6 +1593,18 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Maudhui na dhamira.</b> Maudhui ni yaliyomo katika kazi ya fasihi, yaani mambo yanayozungumzwa, kama hatari za moto nyumbani na jinsi ya kujikinga. Dhamira ni lengo kuu au ujumbe wa mwandishi, kama Tuchukue tahadhari ili tuwe salama."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Maudhui na dhamira",
+           "imgs": [
+            {
+             "img": "x_openbook",
+             "cap": "Kitabu kilichofunguliwa"
+            }
+           ]
           },
           {
            "k": "p",
@@ -1817,7 +1771,7 @@
        "title": "Insha ya Mdokezo",
        "beats": [
         {
-         "say": "Tazama picha: Kalamu, Daftari. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Kalamu. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -1843,7 +1797,7 @@
           {
            "o": "im",
            "src": "x_pen",
-           "x": 70,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -1851,24 +1805,7 @@
           {
            "o": "w",
            "t": "Kalamu",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_notebook",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Daftari",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1995,51 +1932,6 @@
           }
          ],
          "clear": true
-        },
-        {
-         "say": "Picha za sehemu hii: Saa.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Kupanga insha",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            387,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_clock",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Saa",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -2450,23 +2342,9 @@
         {
          "img": "x_pen",
          "label": "Kalamu",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_notebook",
-         "label": "Daftari",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_pencil",
-         "label": "Penseli",
-         "x": 175,
-         "y": 240,
-         "w": 290
+         "x": 110,
+         "y": 30,
+         "w": 420
         }
        ],
        "steps": [
@@ -2646,10 +2524,6 @@
             {
              "img": "x_pen",
              "cap": "Kalamu"
-            },
-            {
-             "img": "x_notebook",
-             "cap": "Daftari"
             }
            ]
           },
@@ -2706,7 +2580,8 @@
              "Tahadhari ni muhimu."
             ]
            ],
-           "a": "Nilipowasha jiko, ghafla moto ukapanda; nilikimbia; tahadhari ni muhimu."
+           "a": "Nilipowasha jiko, ghafla moto ukapanda; nilikimbia; tahadhari ni muhimu.",
+           "img": "x_pen"
           },
           {
            "k": "wk",
@@ -2724,7 +2599,8 @@
              "Insha."
             ]
            ],
-           "a": "Mwanzo wa insha unaotolewa"
+           "a": "Mwanzo wa insha unaotolewa",
+           "img": "x_pen"
           }
          ]
         }
@@ -3170,11 +3046,11 @@
        "title": "Vivumishi vya Sifa na Viashiria",
        "pics": [
         {
-         "img": "x_fireext",
-         "label": "Kizima moto",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
         }
        ],
        "steps": [
@@ -3200,7 +3076,6 @@
        "pics": [],
        "work": {
         "title": "Mfano 1",
-        "diagram": "x_fireext",
         "alabel": "Jibu",
         "steps": [
          {
@@ -3228,7 +3103,6 @@
        "pics": [],
        "work": {
         "title": "Mfano 2",
-        "diagram": "x_fireext",
         "alabel": "Jibu",
         "steps": [
          {

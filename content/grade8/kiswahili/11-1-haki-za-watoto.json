@@ -243,51 +243,6 @@
           }
          ],
          "clear": true
-        },
-        {
-         "say": "Picha za sehemu hii: Kusikiliza.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Kutumia vidokezo",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            464,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_ear",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Kusikiliza",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -647,16 +602,9 @@
         {
          "img": "x_checklist",
          "label": "Orodha",
-         "x": 20,
-         "y": 70,
-         "w": 290
-        },
-        {
-         "img": "x_podium",
-         "label": "Mzungumzaji jukwaani",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "x": 110,
+         "y": 30,
+         "w": 420
         }
        ],
        "steps": [
@@ -862,7 +810,8 @@
              "Sentensi 3."
             ]
            ],
-           "a": "Kila mtoto asome, apate matibabu na asinyanyaswe."
+           "a": "Kila mtoto asome, apate matibabu na asinyanyaswe.",
+           "img": "x_checklist"
           },
           {
            "k": "wk",
@@ -876,7 +825,8 @@
              "Maana."
             ]
            ],
-           "a": "Neno la kukumbusha hoja"
+           "a": "Neno la kukumbusha hoja",
+           "img": "x_checklist"
           }
          ]
         }
@@ -965,7 +915,7 @@
        "title": "Kusoma kwa Mapana: Matini ya Kujichagulia",
        "beats": [
         {
-         "say": "Tazama picha: Familia. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Vitabu. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -990,7 +940,7 @@
           },
           {
            "o": "im",
-           "src": "x_family",
+           "src": "x_books",
            "x": 360,
            "y": 140,
            "w": 560,
@@ -998,7 +948,7 @@
           },
           {
            "o": "w",
-           "t": "Familia",
+           "t": "Vitabu",
            "x": 640.0,
            "y": 470,
            "s": 34,
@@ -1126,68 +1076,6 @@
           }
          ],
          "clear": true
-        },
-        {
-         "say": "Picha za sehemu hii: Kioo cha kukuzia, Orodha.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Kuchambua",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            286,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_magnifier",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Kioo cha kukuzia",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_checklist",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Orodha",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -1450,23 +1338,9 @@
         {
          "img": "x_books",
          "label": "Vitabu",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_family",
-         "label": "Familia",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_magnifier",
-         "label": "Kioo cha kukuzia",
-         "x": 175,
-         "y": 240,
-         "w": 290
+         "x": 110,
+         "y": 30,
+         "w": 420
         }
        ],
        "steps": [
@@ -1628,8 +1502,8 @@
            "cap": "Picha: Kuchagua na kusoma",
            "imgs": [
             {
-             "img": "x_family",
-             "cap": "Familia"
+             "img": "x_books",
+             "cap": "Vitabu"
             }
            ]
           },
@@ -1647,18 +1521,6 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Kuchambua.</b> Baada ya kusoma, jadili: Ni haki gani zinatajwa? Nani anazikiuka? Jamii inawezaje kuzilinda? Orodha ya haki: kuishi, kusoma, afya, kulindwa, kucheza na kusikilizwa. Pendekeza matini hiyo kwa wenzako na ueleze ulichojifunza."
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Picha: Kuchambua",
-           "imgs": [
-            {
-             "img": "x_magnifier",
-             "cap": "Kioo cha kukuzia"
-            }
-           ]
           },
           {
            "k": "ul",
@@ -1698,7 +1560,8 @@
              "Matibabu."
             ]
            ],
-           "a": "Jina, elimu na afya"
+           "a": "Jina, elimu na afya",
+           "img": "x_books"
           },
           {
            "k": "wk",
@@ -1716,7 +1579,8 @@
              "Watoto wote wana haki za msingi."
             ]
            ],
-           "a": "Watoto wote wana haki za msingi."
+           "a": "Watoto wote wana haki za msingi.",
+           "img": "x_books"
           }
          ]
         }
@@ -1966,51 +1830,6 @@
           }
          ],
          "clear": true
-        },
-        {
-         "say": "Picha za sehemu hii: Penseli.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Kupanga insha",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            387,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_pencil",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Penseli",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -2587,18 +2406,6 @@
            "p": "<b>Kupanga insha.</b> Panga kwa utangulizi unaotambulisha tukio, kiini chenye sehemu za tukio kwa utaratibu, na hitimisho lenye maoni. Sifa za insha bora: lugha fasaha, mpangilio, aya zinazoeleweka, msamiati sahihi na uakifishaji mzuri. Soma tena na usahihishe."
           },
           {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Picha: Kupanga insha",
-           "imgs": [
-            {
-             "img": "x_pencil",
-             "cap": "Penseli"
-            }
-           ]
-          },
-          {
            "k": "dia",
            "auto": 1,
            "cap": "Mambo muhimu: Kupanga insha",
@@ -2641,7 +2448,8 @@
              "Tuwasomeshe watoto."
             ]
            ],
-           "a": "Utangulizi, mwili, hitimisho"
+           "a": "Utangulizi, mwili, hitimisho",
+           "img": "x_notebook"
           },
           {
            "k": "wk",
@@ -2659,7 +2467,8 @@
              "Anayesoma hupata kazi."
             ]
            ],
-           "a": "Elimu humsaidia mtoto kuwa mwerevu; anayesoma hupata kazi."
+           "a": "Elimu humsaidia mtoto kuwa mwerevu; anayesoma hupata kazi.",
+           "img": "x_notebook"
           }
          ]
         }
@@ -2865,51 +2674,6 @@
          ],
          "clear": true,
          "full": "Kauli ya kutendewa huonyesha kitendo kinachofanyiwa mtu: -wa. Mfano: piga → pigwa; soma → somewa; linda → lindwa. Mtoto analindwa. Kauli ya kutendatenda huonyesha kitendo kinachorudiwa: -ataa/-atata. Mfano: piga → pigapiga; kimbia → kimbiakimbia; sema → semasema. Haki za watoto hazipaswi kupigwapigwa."
-        },
-        {
-         "say": "Picha za sehemu hii: Familia.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Kutendewa na kutendatenda",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            692,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_family",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Familia",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -3149,11 +2913,11 @@
        "title": "Mnyambuliko wa Vitenzi: Kutendeka, Kutendewa na Kutendatenda",
        "pics": [
         {
-         "img": "x_runner",
-         "label": "Mtu anayekimbia",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
         }
        ],
        "steps": [
@@ -3182,7 +2946,6 @@
        "pics": [],
        "work": {
         "title": "Mfano 1",
-        "diagram": "x_runner",
         "alabel": "Jibu",
         "steps": [
          {
@@ -3210,7 +2973,6 @@
        "pics": [],
        "work": {
         "title": "Mfano 2",
-        "diagram": "x_runner",
         "alabel": "Jibu",
         "steps": [
          {

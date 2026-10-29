@@ -81,6 +81,51 @@
        "title": "Hadithi: Hurafa na Hekaya",
        "beats": [
         {
+         "say": "Tazama picha: Simba. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Hadithi: Hurafa na Hekaya",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            692,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_lion",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Simba",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "Hurafa ni hadithi za wanyama wanaofanya na kusema kama binadamu, zinazofundisha funzo la maadili. Mfano ni hadithi ya sungura na fisi. Hekaya ni hadithi za kubuni zenye matukio ya ajabu na za kuchekesha, kama za Abunuwasi.",
          "ops": [
           {
@@ -198,68 +243,6 @@
          ],
          "clear": true,
          "full": "Hadithi hizi hufundisha jinsi ya kukabiliana na hisia: sungura mjanja hutumia akili badala ya hasira, na fisi mwenye tamaa hupata hasara. Simulia hadithi kwa sauti, ishara na hisia tofauti za wahusika, kisha ueleze funzo, kama kudhibiti hasira na kutumia akili."
-        },
-        {
-         "say": "Picha za sehemu hii: Kusikiliza, Barakoa ya maigizo.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Kusimulia na kupata funzo",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            692,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_ear",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Kusikiliza",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_mask",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Barakoa ya maigizo",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -670,16 +653,9 @@
         {
          "img": "x_lion",
          "label": "Simba",
-         "x": 20,
-         "y": 70,
-         "w": 290
-        },
-        {
-         "img": "x_mask",
-         "label": "Barakoa ya maigizo",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "x": 110,
+         "y": 30,
+         "w": 420
         }
        ],
        "steps": [
@@ -857,21 +833,21 @@
            "p": "<b>Hurafa na hekaya.</b> Hurafa ni hadithi za wanyama wanaofanya na kusema kama binadamu, zinazofundisha funzo la maadili. Mfano ni hadithi ya sungura na fisi. Hekaya ni hadithi za kubuni zenye matukio ya ajabu na za kuchekesha, kama za Abunuwasi."
           },
           {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Kusimulia na kupata funzo.</b> Hadithi hizi hufundisha jinsi ya kukabiliana na hisia: sungura mjanja hutumia akili badala ya hasira, na fisi mwenye tamaa hupata hasara. Simulia hadithi kwa sauti, ishara na hisia tofauti za wahusika, kisha ueleze funzo, kama kudhibiti hasira na kutumia akili."
-          },
-          {
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Picha: Kusimulia na kupata funzo",
+           "cap": "Picha: Hurafa na hekaya",
            "imgs": [
             {
-             "img": "x_mask",
-             "cap": "Barakoa ya maigizo"
+             "img": "x_lion",
+             "cap": "Simba"
             }
            ]
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>Kusimulia na kupata funzo.</b> Hadithi hizi hufundisha jinsi ya kukabiliana na hisia: sungura mjanja hutumia akili badala ya hasira, na fisi mwenye tamaa hupata hasara. Simulia hadithi kwa sauti, ishara na hisia tofauti za wahusika, kisha ueleze funzo, kama kudhibiti hasira na kutumia akili."
           },
           {
            "k": "ul",
@@ -922,7 +898,8 @@
              "Sifa."
             ]
            ],
-           "a": "Hurafa: wanyama wanaosema; hekaya: hadithi za kubuni"
+           "a": "Hurafa: wanyama wanaosema; hekaya: hadithi za kubuni",
+           "img": "x_lion"
           },
           {
            "k": "wk",
@@ -944,7 +921,8 @@
              "Funzo."
             ]
            ],
-           "a": "Sungura alimdanganya fisi; fisi alipata hasara; usiwe mchoyo."
+           "a": "Sungura alimdanganya fisi; fisi alipata hasara; usiwe mchoyo.",
+           "img": "x_lion"
           }
          ]
         }
@@ -1033,7 +1011,7 @@
        "title": "Kusoma kwa Kina: Wahusika katika Tamthilia",
        "beats": [
         {
-         "say": "Tazama picha: Barakoa ya maigizo, Kikundi cha watu. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Barakoa ya maigizo. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -1059,7 +1037,7 @@
           {
            "o": "im",
            "src": "x_mask",
-           "x": 70,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -1067,24 +1045,7 @@
           {
            "o": "w",
            "t": "Barakoa ya maigizo",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_people",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Kikundi cha watu",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1915,7 +1876,8 @@
              "Ukarimu."
             ]
            ],
-           "a": "Baba Chao: mbinafsi; Mama Sauti: mkarimu."
+           "a": "Baba Chao: mbinafsi; Mama Sauti: mkarimu.",
+           "img": "x_mask"
           },
           {
            "k": "wk",
@@ -1929,7 +1891,8 @@
              "Mfano: Baba Chao alikataa, lakini Mama Sauti alisaidia."
             ]
            ],
-           "a": "Baba Chao alikataa msaada, lakini Mama Sauti alisaidia."
+           "a": "Baba Chao alikataa msaada, lakini Mama Sauti alisaidia.",
+           "img": "x_mask"
           }
          ]
         }
@@ -2018,7 +1981,7 @@
        "title": "Barua ya Kuomba Msaada",
        "beats": [
         {
-         "say": "Tazama picha: Bahasha, Mikono ya kusaidiana. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Bahasha. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -2044,7 +2007,7 @@
           {
            "o": "im",
            "src": "x_envelope",
-           "x": 70,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -2052,24 +2015,7 @@
           {
            "o": "w",
            "t": "Bahasha",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_hands",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Mikono ya kusaidiana",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2197,51 +2143,6 @@
           }
          ],
          "clear": true
-        },
-        {
-         "say": "Picha za sehemu hii: Penseli.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Kuandika kiini",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            413,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_pencil",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Penseli",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -2863,18 +2764,6 @@
            "p": "<b>Kuandika kiini.</b> Katika kiini, eleza tatizo lako kwa ufupi na kwa heshima, taja msaada unaoomba na ueleze jinsi utakavyoutumia. Tumia lugha rasmi na sentensi fupi. Maliza kwa Wako mwaminifu, saini na jina. Mfano wa kichwa: OMBI LA MSAADA WA USHAURI."
           },
           {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Picha: Kuandika kiini",
-           "imgs": [
-            {
-             "img": "x_pencil",
-             "cap": "Penseli"
-            }
-           ]
-          },
-          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -2916,7 +2805,8 @@
              "Mwisho."
             ]
            ],
-           "a": "Anwani, tarehe, salamu, mwili, kimalizio"
+           "a": "Anwani, tarehe, salamu, mwili, kimalizio",
+           "img": "x_envelope"
           },
           {
            "k": "wk",
@@ -2934,7 +2824,8 @@
              "Familia yangu ina shida."
             ]
            ],
-           "a": "Naomba msaada wa karo kwa sababu familia yangu ina shida."
+           "a": "Naomba msaada wa karo kwa sababu familia yangu ina shida.",
+           "img": "x_envelope"
           }
          ]
         }
@@ -3022,51 +2913,6 @@
        "type": "board",
        "title": "Vinyume vya Vitenzi na Vielezi",
        "beats": [
-        {
-         "say": "Tazama picha: Herufi. Zinaonyesha mifano halisi inayohusiana na mada hii.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Vinyume vya Vitenzi na Vielezi",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            819,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_abc",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Herufi",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
         {
          "say": "Vinyume ni maneno yenye maana kinyume. Vinyume vya vitenzi: fungua-funga, ingia-toka, penda-chukia, cheka-lia, anza-maliza, kubali-kataa, inua-shusha. Mfano: Nilicheka jana, lakini leo ninalia.",
          "ops": [
@@ -3185,51 +3031,6 @@
           }
          ],
          "clear": true
-        },
-        {
-         "say": "Picha za sehemu hii: Mpira juu ya sanduku.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Vinyume vya vielezi",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            540,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_box",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Mpira juu ya sanduku",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -3469,25 +3270,11 @@
        "title": "Vinyume vya Vitenzi na Vielezi",
        "pics": [
         {
-         "img": "x_updown",
-         "label": "Vinyume",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_abc",
-         "label": "Herufi",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_box",
-         "label": "Mpira juu ya sanduku",
-         "x": 175,
-         "y": 240,
-         "w": 290
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
         }
        ],
        "steps": [
@@ -3513,7 +3300,6 @@
        "pics": [],
        "work": {
         "title": "Mfano 1",
-        "diagram": "x_updown",
         "alabel": "Jibu",
         "steps": [
          {
@@ -3541,7 +3327,6 @@
        "pics": [],
        "work": {
         "title": "Mfano 2",
-        "diagram": "x_updown",
         "alabel": "Jibu",
         "steps": [
          {
@@ -3687,18 +3472,6 @@
            "p": "<b>Vinyume vya vitenzi.</b> Vinyume ni maneno yenye maana kinyume. Vinyume vya vitenzi: fungua-funga, ingia-toka, penda-chukia, cheka-lia, anza-maliza, kubali-kataa, inua-shusha. Mfano: Nilicheka jana, lakini leo ninalia. Dhibiti hisia: usipende kupindukia wala kuchukia kupindukia."
           },
           {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Picha: Vinyume vya vitenzi",
-           "imgs": [
-            {
-             "img": "x_abc",
-             "cap": "Herufi"
-            }
-           ]
-          },
-          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -3712,18 +3485,6 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Vinyume vya vielezi.</b> Vinyume vya vielezi: polepole-haraka, mbali-karibu, juu-chini, mbele-nyuma, ndani-nje, mapema-kuchelewa, kwa furaha-kwa huzuni. Mfano: Alizungumza polepole, lakini alitembea haraka. Tumia vinyume kuonyesha tofauti za hisia na hali."
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Picha: Vinyume vya vielezi",
-           "imgs": [
-            {
-             "img": "x_box",
-             "cap": "Mpira juu ya sanduku"
-            }
-           ]
           },
           {
            "k": "ul",

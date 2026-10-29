@@ -44,6 +44,28 @@ def cards(pages, gloss, guide='amani', ctx=None):
         out.append({'type': 'npad', 'title': pg['title'], 'pics': pics, 'steps': steps})
     return out
 
+def example_figs(grade, ID, t, name, wk):
+    """for every worked example that has no drawing of its own: the key of the picture its notes card shows (number line, shape, solid, graph ...), so the video board shows it too; None for generic formula cards"""
+    import mathcard, figboard
+    carddia = mathcard.carddia
+    keys = []
+    for k, (q, st, a) in enumerate(wk):
+        if figboard.drawn(grade, ID, t, k, q, st, a) or (grade, ID) in carddia.PLOT: keys.append(None); continue
+        try: sp = carddia.example_spec(grade, ID, t, q, a, name, [x if isinstance(x, str) else x[0] for x in st])
+        except Exception: sp = None
+        keys.append(carddia.make(sp, grade) if sp and sp[0] not in ('formula', 'table', 'trio', 'matrix', 'worldstrip', 'balance') else None)
+    return keys
+
+def drawn_boards(grade, ID, t, wk):
+    """one drawing board per worked example that is really a drawing (bearings, elevation ...), made with the instruments (figboard.py); remembers the finished picture for the card"""
+    import figboard
+    out = []
+    for k, (q, st, a) in enumerate(wk):
+        bd = figboard.drawn(grade, ID, t, k, q, st, a)
+        if bd:
+            figboard.register(bd, grade, ID, t, k); out.append(bd)
+    return out
+
 def add_worked(ID, OUT, NT, RV):
     """appends the worked-example board (video) and the worked-example revision block of every topic that has examples in worked9.py (direct examples first, then the real-life scenarios)"""
     try:
@@ -53,10 +75,12 @@ def add_worked(ID, OUT, NT, RV):
     for i, (oid, otext) in enumerate(OUT):
         tid = 't%d' % (i + 1); wk = worked9.WORKED.get((ID, i + 1))
         if wk and not any('worked examples' in p.get('title', '') for p in NT[tid]):
-            wb = worked_board(otext, wk); WKREG[id(wb)] = wk; NT[tid] = list(NT[tid]) + [wb]; RV[tid] = list(RV[tid]) + [worked_rev(wk)]
+            wb = worked_board(otext, wk, plot=(ID in ('2-2', '4-1')), figs=example_figs(9, ID, i + 1, otext, wk)); WKREG[id(wb)] = wk; NT[tid] = list(NT[tid]) + [wb]; RV[tid] = list(RV[tid]) + [worked_rev(wk)]
+            NT[tid] = list(NT[tid]) + drawn_boards(9, ID, i + 1, wk)
 
 def assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EXAM, QZ, ROUNDS, hero='amani', groups=None, grade=9):
     add_worked(ID, OUT, NT, RV)
+    import toolsreg; toolsreg.add(grade, ID, NT, RV, FRAMES)
     topics = []
     for i, (oid, otext) in enumerate(OUT):
         tid = 't%d' % (i + 1)

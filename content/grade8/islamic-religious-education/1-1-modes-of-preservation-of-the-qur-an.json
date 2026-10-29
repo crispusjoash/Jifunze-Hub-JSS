@@ -240,7 +240,44 @@
        "type": "board",
        "ld": 1,
        "title": "Draw it: A Quran stand (rehal) and Quran",
-       "beats": []
+       "beats": [
+        {
+         "say": "This is the finished drawing with all its labels. Copy it into your exercise book with a pencil.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: A Quran stand (rehal) and Quran",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_quran_stand",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        }
+       ]
       },
       {
        "type": "board",
@@ -714,11 +751,11 @@
        "title": "Preserving the Qur'an in the Time of the Prophet (S.A.W.)",
        "pics": [
         {
-         "img": "x_quran",
-         "label": "Qur'an",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "img": "ld_quran_stand",
+         "label": "Draw it: A Quran stand (rehal) and Quran",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -877,46 +914,25 @@
           {
            "k": "fig",
            "auto": 1,
+           "ld": 1,
+           "big": true,
+           "cap": "Draw it: A Quran stand (rehal) and Quran",
+           "imgs": [
+            {
+             "img": "ld_quran_stand",
+             "cap": "The finished drawing with labels"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
            "apic": 1,
            "cap": "Pictures: Memorisation",
            "imgs": [
             {
              "img": "x_quran",
              "cap": "Qur'an"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: A Quran stand (rehal) and Quran",
-           "imgs": [
-            {
-             "img": "ld_quran_stand_s1",
-             "cap": "Step 1"
-            },
-            {
-             "img": "ld_quran_stand_s2",
-             "cap": "Step 2"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: A Quran stand (rehal) and Quran (continued)",
-           "imgs": [
-            {
-             "img": "ld_quran_stand_s3",
-             "cap": "Step 3"
-            },
-            {
-             "img": "ld_quran_stand",
-             "cap": "The finished drawing with labels"
             }
            ]
           },
@@ -973,7 +989,8 @@
              "Review."
             ]
            ],
-           "a": "By memorisation and writing under the Prophet's supervision."
+           "a": "By memorisation and writing under the Prophet's supervision.",
+           "img": "x_quran"
           },
           {
            "k": "wk",
@@ -995,7 +1012,8 @@
              "Accuracy."
             ]
            ],
-           "a": "It kept the text accurate for all."
+           "a": "It kept the text accurate for all.",
+           "img": "x_quran"
           }
          ]
         }
@@ -1083,6 +1101,51 @@
        "type": "board",
        "title": "Preservation by the Rightly Guided Caliphs and Today",
        "beats": [
+        {
+         "say": "Look at this picture: Qur'an. It shows real examples that connect to this topic.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Preservation by the Rightly Guided Caliphs and Today",
+           "x": 60,
+           "y": 74,
+           "s": 47,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            1206,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_quran",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Qur'an",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
         {
          "say": "After the Prophet (S.A.W.) passed away, many huffadh were martyred in the Battle of Yamama. Umar (R.A.) advised Abubakar (R.A.) to collect the Qur'an in one place.",
          "ops": [
@@ -1202,68 +1265,6 @@
          ],
          "clear": true,
          "full": "During Uthman (R.A.), people differed in recitation as Islam spread. He asked Zaid bin Thabit (R.A.) and others to copy the Mus'haf in one standard dialect, and sent copies to the main cities. Today the Qur'an is preserved by memorisation in hifdh schools, printing, recordings, apps and online; thousands memorise it every year."
-        },
-        {
-         "say": "Pictures for this part: Printer, Crescent and star.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Uthman (R.A.) and today",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            641,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_printer",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Printer",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_crescent",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Crescent and star",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -1741,16 +1742,9 @@
         {
          "img": "x_quran",
          "label": "Qur'an",
-         "x": 20,
-         "y": 70,
-         "w": 290
-        },
-        {
-         "img": "x_printer",
-         "label": "Printer",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "x": 110,
+         "y": 30,
+         "w": 420
         }
        ],
        "steps": [
@@ -1932,6 +1926,18 @@
            "p": "<b>Abubakar (R.A.).</b> After the Prophet (S.A.W.) passed away, many huffadh were martyred in the Battle of Yamama. Umar (R.A.) advised Abubakar (R.A.) to collect the Qur'an in one place. Zaid bin Thabit (R.A.) gathered it carefully from the writings and from the memories of the huffadh, and the copy was kept by Abubakar (R.A.), then Umar (R.A.), then Hafsa (R.A.)."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Abubakar (R.A.)",
+           "imgs": [
+            {
+             "img": "x_quran",
+             "cap": "Qur'an"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -1945,18 +1951,6 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Uthman (R.A.) and today.</b> During Uthman (R.A.), people differed in recitation as Islam spread. He asked Zaid bin Thabit (R.A.) and others to copy the Mus'haf in one standard dialect, and sent copies to the main cities. Today the Qur'an is preserved by memorisation in hifdh schools, printing, recordings, apps and online; thousands memorise it every year."
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Pictures: Uthman (R.A.) and today",
-           "imgs": [
-            {
-             "img": "x_printer",
-             "cap": "Printer"
-            }
-           ]
           },
           {
            "k": "ul",
@@ -1996,7 +1990,8 @@
              "Safe-keeping."
             ]
            ],
-           "a": "It was collected in one book under Abubakar."
+           "a": "It was collected in one book under Abubakar.",
+           "img": "x_quran"
           },
           {
            "k": "wk",
@@ -2018,7 +2013,8 @@
              "Distribution."
             ]
            ],
-           "a": "He standardised and distributed copies."
+           "a": "He standardised and distributed copies.",
+           "img": "x_quran"
           }
          ]
         }
@@ -2270,16 +2266,23 @@
          ],
          "clear": true,
          "full": "Preserving the Qur'an is important to keep it authentic and unchanged, to safeguard the guidance of Allah (S.W.T.), to pass it to future generations and to keep Muslims united. We cherish the Qur'an as a guide for mankind by reading it, understanding it and acting upon it, and by treating the Mus'haf with respect."
-        },
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "ld": 1,
+       "title": "Draw it: A Quran stand (rehal) and Quran",
+       "beats": [
         {
-         "say": "Pictures for this part: Clock, Crescent and star.",
+         "say": "This is the finished drawing with all its labels. Copy it into your exercise book with a pencil.",
          "ops": [
           {
            "o": "w",
-           "t": "Importance",
+           "t": "Draw it: A Quran stand (rehal) and Quran",
            "x": 60,
            "y": 74,
-           "s": 54,
+           "s": 44,
            "c": "yellow"
           },
           {
@@ -2289,7 +2292,7 @@
             94
            ],
            "b": [
-            311,
+            920,
             98
            ],
            "c": "yellow",
@@ -2297,49 +2300,17 @@
           },
           {
            "o": "im",
-           "src": "x_clock",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Clock",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_crescent",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Crescent and star",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
+           "src": "ld_quran_stand",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
           }
          ],
          "clear": true,
          "photo": true
         }
        ]
-      },
-      {
-       "type": "board",
-       "ld": 1,
-       "title": "Draw it: A Quran stand (rehal) and Quran",
-       "beats": []
       },
       {
        "type": "board",
@@ -2590,18 +2561,11 @@
        "title": "Reciting and the Importance of Preserving the Qur'an",
        "pics": [
         {
-         "img": "x_quran",
-         "label": "Qur'an",
-         "x": 20,
-         "y": 70,
-         "w": 290
-        },
-        {
-         "img": "x_clock",
-         "label": "Clock",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "img": "ld_quran_stand",
+         "label": "Draw it: A Quran stand (rehal) and Quran",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -2778,46 +2742,25 @@
           {
            "k": "fig",
            "auto": 1,
+           "ld": 1,
+           "big": true,
+           "cap": "Draw it: A Quran stand (rehal) and Quran",
+           "imgs": [
+            {
+             "img": "ld_quran_stand",
+             "cap": "The finished drawing with labels"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
            "apic": 1,
            "cap": "Pictures: Reciting",
            "imgs": [
             {
              "img": "x_quran",
              "cap": "Qur'an"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: A Quran stand (rehal) and Quran",
-           "imgs": [
-            {
-             "img": "ld_quran_stand_s1",
-             "cap": "Step 1"
-            },
-            {
-             "img": "ld_quran_stand_s2",
-             "cap": "Step 2"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: A Quran stand (rehal) and Quran (continued)",
-           "imgs": [
-            {
-             "img": "ld_quran_stand_s3",
-             "cap": "Step 3"
-            },
-            {
-             "img": "ld_quran_stand",
-             "cap": "The finished drawing with labels"
             }
            ]
           },
@@ -2843,8 +2786,8 @@
            "cap": "Pictures: Importance",
            "imgs": [
             {
-             "img": "x_clock",
-             "cap": "Clock"
+             "img": "x_prayermat",
+             "cap": "Prayer mat"
             }
            ]
           },
@@ -2886,7 +2829,8 @@
              "Allah has no partner."
             ]
            ],
-           "a": "Allah is One."
+           "a": "Allah is One.",
+           "img": "x_quran"
           },
           {
            "k": "wk",
@@ -2904,7 +2848,8 @@
              "Use."
             ]
            ],
-           "a": "It is guidance protected by Allah."
+           "a": "It is guidance protected by Allah.",
+           "img": "x_quran"
           }
          ]
         }

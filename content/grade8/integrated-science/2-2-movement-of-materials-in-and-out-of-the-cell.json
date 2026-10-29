@@ -65,68 +65,6 @@
        "title": "Diffusion",
        "beats": [
         {
-         "say": "Look at these pictures: Cell, A leaf. They show real examples that connect to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Diffusion",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            286,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_cell",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Cell",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_leaf",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "A leaf",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
-        {
          "say": "Diffusion is the movement of particles from a region where they are many (high concentration) to a region where they are few (low concentration), until they are spread evenly.",
          "ops": [
           {
@@ -245,51 +183,6 @@
          ],
          "clear": true,
          "full": "Diffusion is faster when the difference in concentration is greater, when it is hotter, when the particles are smaller and when the distance is shorter. In a cell, substances such as oxygen, carbon dioxide and water diffuse through the cell membrane. To demonstrate diffusion in plant material, place a piece of potato or a beetroot in a coloured solution and watch the colour move in, or put a drop of ink in water and time how long it takes to spread, in cold and warm water."
-        },
-        {
-         "say": "Pictures for this part: Atom.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Factors and demonstration",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            692,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_atom",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Atom",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -990,9 +883,23 @@
         {
          "img": "x_d_animal_cell",
          "label": "Animal cell",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_battery",
+         "label": "Battery",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_cell",
+         "label": "Cell",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
        ],
        "steps": [
@@ -1019,7 +926,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 3",
-        "diagram": "x_d_animal_cell",
+        "diagram": "x_cell",
         "alabel": "Answer",
         "steps": [
          {
@@ -1051,7 +958,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 3",
-        "diagram": "x_d_animal_cell",
+        "diagram": "x_cell",
         "alabel": "Answer",
         "steps": [
          {
@@ -1083,7 +990,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 3 of 3",
-        "diagram": "x_d_animal_cell",
+        "diagram": "x_cell",
         "alabel": "Answer",
         "steps": [
          {
@@ -1207,6 +1114,22 @@
            "p": "<b>What is diffusion?</b> Diffusion is the movement of particles from a region where they are many (high concentration) to a region where they are few (low concentration), until they are spread evenly. It happens in gases and liquids because the particles move randomly all the time. It does not need energy from the cell. Examples: the smell of perfume or cooking spreads across a room; a drop of ink spreads in water; and oxygen moves from the air into the blood in the lungs."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: What is diffusion?",
+           "imgs": [
+            {
+             "img": "x_states",
+             "cap": "Solid, liquid and gas"
+            },
+            {
+             "img": "x_lungs",
+             "cap": "Lungs"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -1220,6 +1143,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Factors and demonstration.</b> Diffusion is faster when the difference in concentration is greater, when it is hotter, when the particles are smaller and when the distance is shorter. In a cell, substances such as oxygen, carbon dioxide and water diffuse through the cell membrane. To demonstrate diffusion in plant material, place a piece of potato or a beetroot in a coloured solution and watch the colour move in, or put a drop of ink in water and time how long it takes to spread, in cold and warm water."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Factors and demonstration",
+           "imgs": [
+            {
+             "img": "x_cell",
+             "cap": "Cell"
+            },
+            {
+             "img": "x_states",
+             "cap": "Solid, liquid and gas"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -1259,7 +1198,8 @@
              "Conclusion."
             ]
            ],
-           "a": "3 times faster"
+           "a": "3 times faster",
+           "img": "x_cell"
           },
           {
            "k": "wk",
@@ -1282,7 +1222,8 @@
              "Divide."
             ]
            ],
-           "a": "0.2 m/s"
+           "a": "0.2 m/s",
+           "img": "x_cell"
           },
           {
            "k": "wk",
@@ -1305,7 +1246,8 @@
              "Direction."
             ]
            ],
-           "a": "Into the cell, down a difference of 80"
+           "a": "Into the cell, down a difference of 80",
+           "img": "x_cell"
           }
          ]
         }
@@ -1393,68 +1335,6 @@
        "type": "board",
        "title": "Osmosis",
        "beats": [
-        {
-         "say": "Look at these pictures: Cell, Seedling. They show real examples that connect to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Osmosis",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            235,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_cell",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Cell",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_seedling",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Seedling",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
         {
          "say": "Osmosis is the movement of water from a dilute solution (more water) to a concentrated solution (less water) through a partially permeable membrane.",
          "ops": [
@@ -1574,16 +1454,23 @@
          ],
          "clear": true,
          "full": "Osmosis in plant cells: when a plant cell is in water, water enters by osmosis, the vacuole swells, and the cell becomes turgid, firm and swollen, which supports the plant. When a plant cell is in a strong salt or sugar solution, water leaves, the cell shrinks and becomes flaccid, so the plant wilts. Demonstration: place pieces of potato of equal size in pure water and in strong salt solution; after an hour, the one in water is firm and larger, and the one in salt is soft and smaller."
-        },
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "ld": 1,
+       "title": "Draw it: A beaker and a measuring cylinder",
+       "beats": [
         {
-         "say": "Pictures for this part: Clock, Balance.",
+         "say": "This is the finished drawing with all its labels. Copy it into your exercise book with a pencil.",
          "ops": [
           {
            "o": "w",
-           "t": "Turgid and flaccid cells",
+           "t": "Draw it: A beaker and a measuring cylinder",
            "x": 60,
            "y": 74,
-           "s": 54,
+           "s": 44,
            "c": "yellow"
           },
           {
@@ -1593,7 +1480,7 @@
             94
            ],
            "b": [
-            667,
+            920,
             98
            ],
            "c": "yellow",
@@ -1601,49 +1488,17 @@
           },
           {
            "o": "im",
-           "src": "x_clock",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Clock",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_scalebalance",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Balance",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
+           "src": "ld_beaker",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
           }
          ],
          "clear": true,
          "photo": true
         }
        ]
-      },
-      {
-       "type": "board",
-       "ld": 1,
-       "title": "Draw it: A beaker and a measuring cylinder",
-       "beats": []
       },
       {
        "type": "board",
@@ -1703,51 +1558,6 @@
          "clear": true
         },
         {
-         "say": "Pictures for this part: Cell.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Demonstrating osmosis",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            590,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_cell",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Cell",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
-        {
          "say": "Step 2. Tie the other end and place the tubing in a beaker of pure water. Water is the dilute solution and the sugar inside is the concentrated solution.",
          "ops": [
           {
@@ -1768,51 +1578,6 @@
            "k": "center"
           }
          ]
-        },
-        {
-         "say": "Pictures for this part: Ball above a box.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "pure water",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            311,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_box",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Ball above a box",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         },
         {
          "say": "Step 3. Water moves from the beaker, where there is more water, through the membrane into the tubing, where the solution is more concentrated. This is osmosis.",
@@ -1855,51 +1620,6 @@
          ]
         },
         {
-         "say": "Pictures for this part: Cell.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "water moves in",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            413,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_cell",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Cell",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
-        {
          "say": "Step 4. After about an hour, the tubing is swollen and firmer, and the level of liquid in a tube attached to it rises. The sugar molecules are too large to move out through the membrane.",
          "ops": [
           {
@@ -1921,7 +1641,7 @@
          ]
         },
         {
-         "say": "Pictures for this part: Atom, Solid, liquid and gas.",
+         "say": "Pictures for this part: Solid, liquid and gas.",
          "ops": [
           {
            "o": "w",
@@ -1946,25 +1666,8 @@
           },
           {
            "o": "im",
-           "src": "x_atom",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Atom",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
            "src": "x_states",
-           "x": 650,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -1972,7 +1675,7 @@
           {
            "o": "w",
            "t": "Solid, liquid and gas",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1995,51 +1698,6 @@
            "k": "center"
           }
          ]
-        },
-        {
-         "say": "Pictures for this part: Dancers.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "dilute → concentrated",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            590,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_dancers",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Dancers",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -2738,25 +2396,11 @@
        "title": "Osmosis",
        "pics": [
         {
-         "img": "x_d_plant_cell",
-         "label": "Plant cell",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_d_animal_cell",
-         "label": "Animal cell",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_cell",
-         "label": "Cell",
-         "x": 175,
-         "y": 240,
-         "w": 290
+         "img": "ld_plant_cell",
+         "label": "Draw it: A plant cell",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -2781,25 +2425,11 @@
        "title": "Demonstrating osmosis",
        "pics": [
         {
-         "img": "x_cell",
-         "label": "Cell",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_atom",
-         "label": "Atom",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_box",
-         "label": "Ball above a box",
-         "x": 175,
-         "y": 240,
-         "w": 290
+         "img": "ld_beaker",
+         "label": "Draw it: A beaker and a measuring cylinder",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -2840,7 +2470,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 3",
-        "diagram": "ld_plant_cell",
+        "diagram": "x_cell",
         "alabel": "Answer",
         "steps": [
          {
@@ -2872,7 +2502,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 3",
-        "diagram": "ld_plant_cell",
+        "diagram": "x_cell",
         "alabel": "Answer",
         "steps": [
          {
@@ -2904,7 +2534,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 3 of 3",
-        "diagram": "ld_plant_cell",
+        "diagram": "x_cell",
         "alabel": "Answer",
         "steps": [
          {
@@ -3022,18 +2652,6 @@
            "p": "<b>What is osmosis?</b> Osmosis is the movement of water from a dilute solution (more water) to a concentrated solution (less water) through a partially permeable membrane. A partially permeable membrane lets small particles like water pass but not large ones like sugar. Cell membranes are partially permeable. Osmosis is a special kind of diffusion of water; it needs no energy."
           },
           {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Pictures: What is osmosis?",
-           "imgs": [
-            {
-             "img": "x_cell",
-             "cap": "Cell"
-            }
-           ]
-          },
-          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -3051,55 +2669,9 @@
           {
            "k": "fig",
            "auto": 1,
-           "apic": 1,
-           "cap": "Pictures: Turgid and flaccid cells",
-           "imgs": [
-            {
-             "img": "x_scalebalance",
-             "cap": "Balance"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
            "ld": 1,
            "big": true,
            "cap": "Draw it: A plant cell",
-           "imgs": [
-            {
-             "img": "ld_plant_cell_s1",
-             "cap": "Step 1"
-            },
-            {
-             "img": "ld_plant_cell_s2",
-             "cap": "Step 2"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: A plant cell (continued)",
-           "imgs": [
-            {
-             "img": "ld_plant_cell_s3",
-             "cap": "Step 3"
-            },
-            {
-             "img": "ld_plant_cell_s4",
-             "cap": "Step 4"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: A plant cell (continued)",
            "imgs": [
             {
              "img": "ld_plant_cell",
@@ -3111,18 +2683,6 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Demonstrating osmosis.</b> We demonstrate osmosis with visking tubing, a partially permeable membrane. Step 1. Tie one end of a piece of visking tubing and fill it with a strong sugar solution."
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Pictures: Demonstrating osmosis",
-           "imgs": [
-            {
-             "img": "x_cell",
-             "cap": "Cell"
-            }
-           ]
           },
           {
            "k": "ul",
@@ -3140,38 +2700,9 @@
           {
            "k": "fig",
            "auto": 1,
-           "apic": 1,
-           "cap": "Pictures: pure water",
-           "imgs": [
-            {
-             "img": "x_box",
-             "cap": "Ball above a box"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
            "ld": 1,
            "big": true,
            "cap": "Draw it: A beaker and a measuring cylinder",
-           "imgs": [
-            {
-             "img": "ld_beaker_s1",
-             "cap": "Step 1"
-            },
-            {
-             "img": "ld_beaker_s2",
-             "cap": "Step 2"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: A beaker and a measuring cylinder (continued)",
            "imgs": [
             {
              "img": "ld_beaker",
@@ -3185,18 +2716,6 @@
            "p": "<b>water moves in.</b> Step 3. Water moves from the beaker, where there is more water, through the membrane into the tubing, where the solution is more concentrated. This is osmosis."
           },
           {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Pictures: water moves in",
-           "imgs": [
-            {
-             "img": "x_cell",
-             "cap": "Cell"
-            }
-           ]
-          },
-          {
            "k": "p",
            "auto": 1,
            "p": "<b>tubing swells; level rises.</b> Step 4. After about an hour, the tubing is swollen and firmer, and the level of liquid in a tube attached to it rises. The sugar molecules are too large to move out through the membrane."
@@ -3208,8 +2727,8 @@
            "cap": "Pictures: tubing swells; level rises",
            "imgs": [
             {
-             "img": "x_atom",
-             "cap": "Atom"
+             "img": "x_states",
+             "cap": "Solid, liquid and gas"
             }
            ]
           },
@@ -3315,7 +2834,8 @@
              "The strip gained water by osmosis."
             ]
            ],
-           "a": "+20%"
+           "a": "+20%",
+           "img": "x_cell"
           },
           {
            "k": "wk",
@@ -3338,7 +2858,8 @@
              "It lost water to the strong solution."
             ]
            ],
-           "a": "−20%"
+           "a": "−20%",
+           "img": "x_cell"
           },
           {
            "k": "wk",
@@ -3362,7 +2883,8 @@
              "Interpolate between the two results."
             ]
            ],
-           "a": "About 1.4% salt"
+           "a": "About 1.4% salt",
+           "img": "x_cell"
           }
          ]
         }
@@ -3451,7 +2973,7 @@
        "title": "The Role of Diffusion and Osmosis in Living Things",
        "beats": [
         {
-         "say": "Look at these pictures: Seedling, Stethoscope. They show real examples that connect to this topic.",
+         "say": "Look at this picture: Stethoscope. It shows real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -3476,25 +2998,8 @@
           },
           {
            "o": "im",
-           "src": "x_seedling",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Seedling",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
            "src": "x_stethoscope",
-           "x": 650,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -3502,7 +3007,7 @@
           {
            "o": "w",
            "t": "Stethoscope",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -3633,7 +3138,7 @@
          "full": "Roles of osmosis: plant roots absorb water from the soil by osmosis through the root hairs; water moves from cell to cell up the root; it keeps plant cells turgid, so that non-woody plants stay upright and leaves are open; the small intestine and kidney also absorb water by osmosis; and it controls the water balance in cells. Applications: wilted vegetables become fresh in water; salting and sugaring preserve meat and fruit because they draw water out of germs; and too much salt in the soil makes it hard for plants to absorb water. Animal cells burst or shrink if the water balance is not right."
         },
         {
-         "say": "Pictures for this part: Basket of fruit, Meat.",
+         "say": "Pictures for this part: Basket of fruit.",
          "ops": [
           {
            "o": "w",
@@ -3659,7 +3164,7 @@
           {
            "o": "im",
            "src": "x_fruitbasket",
-           "x": 70,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -3667,24 +3172,7 @@
           {
            "o": "w",
            "t": "Basket of fruit",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_meat",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Meat",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -4178,7 +3666,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_d_plant_cell",
+        "diagram": "x_seedling",
         "alabel": "Answer",
         "steps": [
          {
@@ -4210,7 +3698,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_d_plant_cell",
+        "diagram": "x_seedling",
         "alabel": "Answer",
         "steps": [
          {
@@ -4345,10 +3833,6 @@
            "cap": "Pictures: Diffusion in living things",
            "imgs": [
             {
-             "img": "x_seedling",
-             "cap": "Seedling"
-            },
-            {
              "img": "x_stethoscope",
              "cap": "Stethoscope"
             }
@@ -4425,7 +3909,8 @@
              "The leaf is firm again."
             ]
            ],
-           "a": "Osmosis made the cells turgid"
+           "a": "Osmosis made the cells turgid",
+           "img": "x_seedling"
           },
           {
            "k": "wk",
@@ -4447,7 +3932,8 @@
              "The fish lasts longer."
             ]
            ],
-           "a": "Osmosis dries out germs"
+           "a": "Osmosis dries out germs",
+           "img": "x_seedling"
           }
          ]
         }

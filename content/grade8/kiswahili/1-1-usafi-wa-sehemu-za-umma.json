@@ -81,7 +81,7 @@
        "title": "Kusikiliza na Kujibu: Mahojiano",
        "beats": [
         {
-         "say": "Tazama picha: Kikundi cha watu. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Maikrofoni. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -106,7 +106,7 @@
           },
           {
            "o": "im",
-           "src": "x_people",
+           "src": "x_microphone",
            "x": 360,
            "y": 140,
            "w": 560,
@@ -114,7 +114,7 @@
           },
           {
            "o": "w",
-           "t": "Kikundi cha watu",
+           "t": "Maikrofoni",
            "x": 640.0,
            "y": 470,
            "s": 34,
@@ -243,51 +243,6 @@
          ],
          "clear": true,
          "full": "Maswali mazuri huanza na nini, kwa nini, vipi na lini, kwa sababu huhitaji maelezo marefu. Mhojiwa hujibu kwa ukweli na kwa sauti inayosikika. Mwishoni mhoji humshukuru mhojiwa. Fanya mahojiano kuhusu usafi wa sehemu za umma kama soko na kituo cha basi."
-        },
-        {
-         "say": "Picha za sehemu hii: Mazungumzo.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Maswali na majibu",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            489,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_bubble",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Mazungumzo",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -800,16 +755,9 @@
         {
          "img": "x_microphone",
          "label": "Maikrofoni",
-         "x": 20,
-         "y": 70,
-         "w": 290
-        },
-        {
-         "img": "x_pencil",
-         "label": "Penseli",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "x": 110,
+         "y": 30,
+         "w": 420
         }
        ],
        "steps": [
@@ -989,6 +937,18 @@
            "p": "<b>Mahojiano.</b> Mahojiano ni mazungumzo ambapo mhoji huuliza maswali na mhojiwa hujibu. Mfano ni mahojiano na mfanyakazi wa usafi wa soko. Mhoji hujiandaa kwa kuandika maswali, humsalimu mhojiwa, huuliza kwa adabu na husikiliza kwa makini."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Mahojiano",
+           "imgs": [
+            {
+             "img": "x_microphone",
+             "cap": "Maikrofoni"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -1046,7 +1006,8 @@
              "Kufunga kwa heshima."
             ]
            ],
-           "a": "Hujambo mama? Soko hili husafishwa mara ngapi? Takataka huenda wapi? Asante kwa muda wako."
+           "a": "Hujambo mama? Soko hili husafishwa mara ngapi? Takataka huenda wapi? Asante kwa muda wako.",
+           "img": "x_microphone"
           },
           {
            "k": "wk",
@@ -1068,7 +1029,8 @@
              "Asante kwa swali."
             ]
            ],
-           "a": "Husafishwa mara mbili kwa wiki, Jumatatu na Ijumaa."
+           "a": "Husafishwa mara mbili kwa wiki, Jumatatu na Ijumaa.",
+           "img": "x_microphone"
           }
          ]
         }
@@ -1157,7 +1119,7 @@
        "title": "Kusoma kwa Ufahamu: Simulizi",
        "beats": [
         {
-         "say": "Tazama picha: Pipa la taka. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Kitabu kilichofunguliwa, Pipa la taka. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -1182,8 +1144,25 @@
           },
           {
            "o": "im",
+           "src": "x_openbook",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kitabu kilichofunguliwa",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
            "src": "x_dustbin",
-           "x": 360,
+           "x": 650,
            "y": 140,
            "w": 560,
            "h": 290
@@ -1191,7 +1170,7 @@
           {
            "o": "w",
            "t": "Pipa la taka",
-           "x": 640.0,
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1319,6 +1298,51 @@
          ],
          "clear": true,
          "full": "Panga matukio kwa mfuatano, tabiri yatakayofuata kwa kutumia vidokezo, na ueleze maana ya maneno kulingana na matumizi yake katika kifungu. Soma kifungu kuhusu usafi wa kituo cha basi, kisha utunge sentensi kwa msamiati mpya kama taka, ufagio na pipa."
+        },
+        {
+         "say": "Picha za sehemu hii: Kitabu kilichofunguliwa.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Matukio na msamiati",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            540,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_openbook",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kitabu kilichofunguliwa",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -1653,7 +1677,6 @@
        "pics": [],
        "work": {
         "title": "Mfano 2",
-        "diagram": "x_openbook",
         "alabel": "Jibu",
         "steps": [
          {
@@ -1757,6 +1780,10 @@
            "cap": "Picha: Kupata habari",
            "imgs": [
             {
+             "img": "x_openbook",
+             "cap": "Kitabu kilichofunguliwa"
+            },
+            {
              "img": "x_dustbin",
              "cap": "Pipa la taka"
             }
@@ -1776,6 +1803,18 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Matukio na msamiati.</b> Panga matukio kwa mfuatano, tabiri yatakayofuata kwa kutumia vidokezo, na ueleze maana ya maneno kulingana na matumizi yake katika kifungu. Soma kifungu kuhusu usafi wa kituo cha basi, kisha utunge sentensi kwa msamiati mpya kama taka, ufagio na pipa."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Matukio na msamiati",
+           "imgs": [
+            {
+             "img": "x_openbook",
+             "cap": "Kitabu kilichofunguliwa"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -1817,7 +1856,8 @@
              "Jibu."
             ]
            ],
-           "a": "Juma"
+           "a": "Juma",
+           "img": "x_openbook"
           },
           {
            "k": "wk",
@@ -2041,51 +2081,6 @@
          ],
          "clear": true,
          "full": "Ritifaa ( ' ) huonyesha herufi iliyoachwa katika neno, kama ng'ombe, ng'ambo na ng'aa. Pia hutumiwa kuonyesha umilikaji katika Kiingereza, lakini katika Kiswahili hutumiwa hasa kwa maneno yenye ng. Ng'ombe hawali taka. Mwalimu alisema, Nitakuona kesho."
-        },
-        {
-         "say": "Picha za sehemu hii: Herufi.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Ritifaa",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            235,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_abc",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Herufi",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -2338,18 +2333,11 @@
        "title": "Viakifishi: Alama ya Hisi na Ritifaa",
        "pics": [
         {
-         "img": "x_bubble",
-         "label": "Mazungumzo",
-         "x": 20,
-         "y": 70,
-         "w": 290
-        },
-        {
-         "img": "x_abc",
-         "label": "Herufi",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
         }
        ],
        "steps": [
@@ -2381,7 +2369,6 @@
        "pics": [],
        "work": {
         "title": "Mfano 1",
-        "diagram": "x_bubble",
         "alabel": "Jibu",
         "steps": [
          {
@@ -2413,7 +2400,6 @@
        "pics": [],
        "work": {
         "title": "Mfano 2",
-        "diagram": "x_bubble",
         "alabel": "Jibu",
         "steps": [
          {
@@ -2548,18 +2534,6 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Ritifaa.</b> Ritifaa ( ' ) huonyesha herufi iliyoachwa katika neno, kama ng'ombe, ng'ambo na ng'aa. Pia hutumiwa kuonyesha umilikaji katika Kiingereza, lakini katika Kiswahili hutumiwa hasa kwa maneno yenye ng. Ng'ombe hawali taka. Mwalimu alisema, Nitakuona kesho."
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Picha: Ritifaa",
-           "imgs": [
-            {
-             "img": "x_abc",
-             "cap": "Herufi"
-            }
-           ]
           },
           {
            "k": "ul",
@@ -2706,51 +2680,6 @@
        "title": "Viwakilishi vya Nafsi, Vionyeshi na vya Idadi",
        "beats": [
         {
-         "say": "Tazama picha: Mikono ya kusaidiana. Zinaonyesha mifano halisi inayohusiana na mada hii.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Viwakilishi vya Nafsi, Vionyeshi na vya Idadi",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            1200,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_hands",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Mikono ya kusaidiana",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
-        {
          "say": "Kiwakilishi ni neno linalosimama badala ya nomino. Viwakilishi vya nafsi ni mimi, wewe, yeye (umoja) na sisi, nyinyi, wao (wingi). Mfano: Mimi nasafisha soko. Wewe unafagia. Yeye anazoa taka.",
          "ops": [
           {
@@ -2868,51 +2797,6 @@
          ],
          "clear": true,
          "full": "Viwakilishi vionyeshi huonyesha mahali: huyu, huyo, yule; hiki, hicho, kile; hizi, hizo, zile. Viwakilishi vya idadi huonyesha kiasi: mmoja, wawili, watatu, wote, kila mmoja, wengi, wachache. Mfano: Hicho ni chafu. Wote walisaidia. Wawili walifagia."
-        },
-        {
-         "say": "Picha za sehemu hii: Mahali kwenye ramani.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Vionyeshi na vya idadi",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            616,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_mappin",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Mahali kwenye ramani",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -3234,11 +3118,11 @@
        "title": "Viwakilishi vya Nafsi, Vionyeshi na vya Idadi",
        "pics": [
         {
-         "img": "x_people",
-         "label": "Kikundi cha watu",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "img": "char:amani:point",
+         "label": "",
+         "x": 231,
+         "y": 11,
+         "w": 178
         }
        ],
        "steps": [
@@ -3270,7 +3154,6 @@
        "pics": [],
        "work": {
         "title": "Mfano 1",
-        "diagram": "x_people",
         "alabel": "Jibu",
         "steps": [
          {
@@ -3298,7 +3181,6 @@
        "pics": [],
        "work": {
         "title": "Mfano 2",
-        "diagram": "x_people",
         "alabel": "Jibu",
         "steps": [
          {
@@ -3326,7 +3208,6 @@
        "pics": [],
        "work": {
         "title": "Mfano 3",
-        "diagram": "x_people",
         "alabel": "Jibu",
         "steps": [
          {

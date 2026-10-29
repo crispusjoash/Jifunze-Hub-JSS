@@ -3,6 +3,7 @@ Every construction is a generator with its own numbers, so each case has several
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from mathdraw import *
+import instruments
 
 U = 40      # pixels for 1 cm on the board
 
@@ -10,7 +11,7 @@ U = 40      # pixels for 1 cm on the board
 def bisect_line(cm, u=U):
     L = cm * u; A, Bp = (380, 320), (380 + L, 320); r = 0.55 * L; M_ = mid(A, Bp); P, Q = cc(A, r, Bp, r); th = math.degrees(math.acos((L / 2) / r))
     return autofit(seq('Bisecting a %d cm line' % cm, [
-        ('Step 1. Draw a line AB exactly %d centimetres long with a ruler and a sharp pencil. Label the ends A and B. We will bisect it, which means cut it into two equal halves.' % cm, [seg(A, Bp, WH), named('A', A, 0, 38), named('B', Bp, 0, 38), lab('%d cm' % cm, M_, -L * 0.3, -28, GR, 34)]),
+        ('Step 1. Draw a line AB exactly %d centimetres long with a ruler and a sharp pencil. Label the ends A and B. We will bisect it, which means cut it into two equal halves.' % cm, [seg(A, Bp, WH), named('A', A, 0, 38), named('B', Bp, 0, 38), lab('%d cm' % cm, M_, -L * 0.3, -28, GR, 34)], instruments.ruler(A, Bp, cm + 1, u, 1, 52)),
         ('Step 2. Open the compasses to more than half of AB. Here we use %.1f cm, which is more than %.1f cm. Put the sharp point on A. Keep this width for the whole construction.' % (r / u, cm / 2), [pencil(A, r, 35)]),
         ('Step 3. Without changing the width, draw an arc above the line and another arc below the line, both centred at A.', [arc(A, r, th - 18, th + 22), arc(A, r, -th - 22, -th + 18)]),
         ('Step 4. Now put the compass point on B. Keep the same width. Draw an arc above and below the line so that they cut the first two arcs.', [pencil(Bp, r, 180 - 35, GY), arc(Bp, r, 180 - th - 22, 180 - th + 18), arc(Bp, r, 180 + th - 18, 180 + th + 22)]),
@@ -24,7 +25,7 @@ def bisect_angle(deg):
     B_ = (300, 430); half = deg / 2; armA = min(380, 250 / math.sin(math.radians(deg if deg < 90 else 90))); A_ = pol(B_, armA, deg); C_ = pol(B_, 640, 0)
     rr = 170; P = pol(B_, rr, deg); Q = pol(B_, rr, 0); pq = D(P, Q); r2 = 0.8 * pq; R = max(cc(P, r2, Q, r2), key=lambda p: D(p, B_)); Z = pol(B_, min(430, 250 / math.sin(math.radians(half))), half)
     return autofit(seq('Bisecting a %d° angle' % deg, [
-        ('Step 1. Draw an angle ABC of %d degrees. Measure it with a protractor. B is the corner, called the vertex. BA and BC are the arms.' % deg, [seg(B_, A_), seg(B_, C_), named('B', B_, -24, 36), named('A', A_, -10, -18), named('C', C_, 10, 36), arc(B_, 60, 0, deg, PK), lab('%d°' % deg, B_, 105, -30, PK, 34)]),
+        ('Step 1. Draw an angle ABC of %d degrees. Measure it with a protractor. B is the corner, called the vertex. BA and BC are the arms.' % deg, [seg(B_, A_), seg(B_, C_), named('B', B_, -24, 36), named('A', A_, -10, -18), named('C', C_, 10, 36), arc(B_, 60, 0, deg, PK), lab('%d°' % deg, B_, 105, -30, PK, 34)], instruments.protractor(B_, 0, 160, mark=deg)),
         ('Step 2. Put the compass point on B. Draw an arc that cuts both arms. Call the points where the arc cuts the arms P and Q.', [pencil(B_, rr, 20), arc(B_, rr, -5, deg + 5), named('P', P, -26, -8), named('Q', Q, 10, 36)]),
         ('Step 3. Put the compass point on P. Open the compasses to more than half of PQ and draw an arc inside the angle.', [pencil(P, r2, 300), thru(P, r2, R, 24)]),
         ('Step 4. Keep the same width. Put the compass point on Q and draw another arc that crosses the first one. Mark the crossing point R.', [pencil(Q, r2, 150), thru(Q, r2, R, 24), named('R', R, 18, -14)]),

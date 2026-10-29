@@ -229,68 +229,6 @@
          ],
          "clear": true,
          "full": "Composition: concrete is cement, sand, aggregate (ballast) and water. Reinforced concrete is concrete with steel bars. Mortar is cement, sand and water, used to join bricks. Plywood is thin layers (veneers) of wood glued together, each layer with the grain at right angles to the next. Hardboard and chipboard are wood fibres or chips pressed with glue. Paper-mâché is paper pieces or pulp mixed with glue. Fibreglass is glass fibres in plastic resin. Match each material to its composition."
-        },
-        {
-         "say": "Pictures for this part: A hen, Exercise book.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Composition",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            337,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_hen",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "A hen",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_notebook",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Exercise book",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -988,8 +926,8 @@
          "w": 290
         },
         {
-         "img": "x_eye",
-         "label": "Observing",
+         "img": "x_blocks",
+         "label": "Coding blocks",
          "x": 330,
          "y": 70,
          "w": 290
@@ -1248,8 +1186,8 @@
            "cap": "Pictures: Composition",
            "imgs": [
             {
-             "img": "x_notebook",
-             "cap": "Exercise book"
+             "img": "x_plywood",
+             "cap": "Plywood layers"
             }
            ]
           },
@@ -1297,7 +1235,8 @@
              "Multiply each by 2."
             ]
            ],
-           "a": "2 cement, 4 sand, 8 ballast"
+           "a": "2 cement, 4 sand, 8 ballast",
+           "img": "x_plywood"
           },
           {
            "k": "wk",
@@ -1320,7 +1259,8 @@
              "Multiply."
             ]
            ],
-           "a": "3 cement and 9 sand"
+           "a": "3 cement and 9 sand",
+           "img": "x_plywood"
           },
           {
            "k": "wk",
@@ -1343,7 +1283,8 @@
              "Why composites are strong."
             ]
            ],
-           "a": "2.88 m²; 6 mm thick"
+           "a": "2.88 m²; 6 mm thick",
+           "img": "x_plywood"
           }
          ]
         }
@@ -1595,51 +1536,6 @@
          ],
          "clear": true,
          "full": "Plywood is strong in all directions, because its layers cross, does not split easily, and is flat and stable, so it warps less than solid wood. Hardboard and chipboard are cheap, smooth and uniform but absorb water and swell. Paper-mâché is light, cheap and easy to mould, and becomes hard when dry. Fibreglass is light, strong and waterproof. Compare composites with single materials: they are often stronger, lighter, cheaper or more durable."
-        },
-        {
-         "say": "Pictures for this part: Compass.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Other composites",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            464,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_compassrose",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Compass",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -1889,9 +1785,16 @@
         {
          "img": "x_plywood",
          "label": "Plywood layers",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 20,
+         "y": 70,
+         "w": 290
+        },
+        {
+         "img": "x_states",
+         "label": "Solid, liquid and gas",
+         "x": 330,
+         "y": 70,
+         "w": 290
         }
        ],
        "steps": [
@@ -2090,6 +1993,22 @@
            "p": "<b>Other composites.</b> Plywood is strong in all directions, because its layers cross, does not split easily, and is flat and stable, so it warps less than solid wood. Hardboard and chipboard are cheap, smooth and uniform but absorb water and swell. Paper-mâché is light, cheap and easy to mould, and becomes hard when dry. Fibreglass is light, strong and waterproof. Compare composites with single materials: they are often stronger, lighter, cheaper or more durable."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Other composites",
+           "imgs": [
+            {
+             "img": "x_plywood",
+             "cap": "Plywood layers"
+            },
+            {
+             "img": "x_states",
+             "cap": "Solid, liquid and gas"
+            }
+           ]
+          },
+          {
            "k": "dia",
            "auto": 1,
            "cap": "Key points: Other composites",
@@ -2129,7 +2048,8 @@
              "Layers resist."
             ]
            ],
-           "a": "Strong and does not split"
+           "a": "Strong and does not split",
+           "img": "x_plywood"
           },
           {
            "k": "wk",
@@ -2148,7 +2068,8 @@
              "Multiply."
             ]
            ],
-           "a": "2.88 m2"
+           "a": "2.88 m2",
+           "img": "x_plywood"
           }
          ]
         }
@@ -2237,7 +2158,7 @@
        "title": "Uses of Composite Materials",
        "beats": [
         {
-         "say": "Look at these pictures: Plywood layers, House. They show real examples that connect to this topic.",
+         "say": "Look at this picture: Plywood layers. It shows real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -2263,7 +2184,7 @@
           {
            "o": "im",
            "src": "x_plywood",
-           "x": 70,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -2271,24 +2192,7 @@
           {
            "o": "w",
            "t": "Plywood layers",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_house",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "House",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2746,15 +2650,15 @@
          "w": 290
         },
         {
-         "img": "x_tiles",
-         "label": "Ceramic tiles",
+         "img": "x_watertank",
+         "label": "A water tank",
          "x": 330,
          "y": 20,
          "w": 290
         },
         {
-         "img": "x_watertank",
-         "label": "A water tank",
+         "img": "x_newspaper",
+         "label": "Newspaper",
          "x": 175,
          "y": 240,
          "w": 290
@@ -2936,6 +2840,10 @@
             {
              "img": "x_watertank",
              "cap": "A water tank"
+            },
+            {
+             "img": "x_boat",
+             "cap": "Boat on the waves"
             }
            ]
           },
@@ -2991,7 +2899,8 @@
              "Strong and light."
             ]
            ],
-           "a": "Plywood, fibre-cement, fibreglass"
+           "a": "Plywood, fibre-cement, fibreglass",
+           "img": "x_plywood"
           },
           {
            "k": "wk",
@@ -3009,7 +2918,8 @@
              "Use waste material."
             ]
            ],
-           "a": "Combined properties"
+           "a": "Combined properties",
+           "img": "x_plywood"
           }
          ]
         }

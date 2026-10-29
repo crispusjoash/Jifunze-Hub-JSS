@@ -132,9 +132,9 @@
     const nEl = ctl.querySelector('.vb-note'), pBtn = ctl.querySelector('.vb-play'), track = ctl.querySelector('.vb-track i'), spEl = ctl.querySelector('.vb-sp');
     const showSpeed = () => { spEl.textContent = SPEEDS[si] + 'x'; ctl.querySelector('.vb-sl').disabled = si === 0; ctl.querySelector('.vb-fa').disabled = si === SPEEDS.length - 1; }; showSpeed();
     const paintBg = (c2) => { const grad = c2.createLinearGradient(0, 0, 0, H); grad.addColorStop(0, '#16302b'); grad.addColorStop(1, '#0f211e'); c2.fillStyle = grad; c2.fillRect(0, 0, W, H); c2.fillStyle = 'rgba(0,0,0,.22)'; c2.fillRect(0, 498, W, H - 498); c2.strokeStyle = 'rgba(255,255,255,.18)'; c2.lineWidth = 2; c2.setLineDash([10, 8]); c2.beginPath(); c2.moveTo(40, 498); c2.lineTo(W - 40, 498); c2.stroke(); c2.setLineDash([]); };
-    const runBeat = (b2, board, q) => { const ops = b2.ops || [], ws = ops.map(weight), tot = ws.reduce((a, c) => a + c, 0); let acc = 0; ops.forEach((op, j) => { const pj = clamp((q * tot - acc) / ws[j]); acc += ws[j]; if (pj > 0) board.run(op, pj); }); };
+    const runBeat = (b2, board, q, skipTmp) => { const ops = (b2.ops || []).filter((o) => !(skipTmp && o.tmp)), ws = ops.map(weight), tot = ws.reduce((a, c) => a + c, 0); let acc = 0; ops.forEach((op, j) => { const pj = clamp((q * tot - acc) / ws[j]); acc += ws[j]; if (pj > 0) board.run(op, pj); }); };
     const fromOf = (kk) => { let f = 0; for (let i = 0; i <= kk; i++) if (beats[i].clear) f = i; return f; };
-    const rebuild = () => { og.setTransform(SCALE, 0, 0, SCALE, 0, 0); paintBg(og); for (let i = fromOf(k); i < k; i++) runBeat(beats[i], OB, 1); cacheK = k; };
+    const rebuild = () => { og.setTransform(SCALE, 0, 0, SCALE, 0, 0); paintBg(og); for (let i = fromOf(k); i < k; i++) runBeat(beats[i], OB, 1, true); cacheK = k; };
     const draw = () => { g.setTransform(SCALE, 0, 0, SCALE, 0, 0); if (cacheK !== k) rebuild(); g.drawImage(off, 0, 0, W, H); B.resetPen();
       const q = clamp(t / Math.max(0.01, D(k) * 0.88)); runBeat(beats[k], B, q);
       if (layK !== k) { lay = layoutSay(g, beats[k].say); layK = k; } drawSay(g, lay, clamp(t / Math.max(0.01, D(k) * 0.85)));

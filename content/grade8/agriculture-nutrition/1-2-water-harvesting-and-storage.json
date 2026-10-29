@@ -245,16 +245,23 @@
          ],
          "clear": true,
          "full": "Other methods: water pans and earth dams that store runoff; sub-surface dams built in seasonal river beds; farm ponds; trenches, terraces and contour bunds that hold water in the soil; zai pits and half-moons that capture water for crops; and tanks of plastic, ferro-cement, brick or stone. Choose by the rainfall, the land, the money available and the use of the water. Keep the area clean and covered to avoid mosquitoes and pollution."
-        },
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "ld": 1,
+       "title": "Draw it: A rainwater harvesting tank",
+       "beats": [
         {
-         "say": "Pictures for this part: Terraces, Calendar.",
+         "say": "This is the finished drawing with all its labels. Copy it into your exercise book with a pencil.",
          "ops": [
           {
            "o": "w",
-           "t": "More methods",
+           "t": "Draw it: A rainwater harvesting tank",
            "x": 60,
            "y": 74,
-           "s": 54,
+           "s": 44,
            "c": "yellow"
           },
           {
@@ -264,7 +271,7 @@
             94
            ],
            "b": [
-            362,
+            920,
             98
            ],
            "c": "yellow",
@@ -272,37 +279,11 @@
           },
           {
            "o": "im",
-           "src": "x_terrace",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Terraces",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_calendar",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Calendar",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
+           "src": "ld_water_tank",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
           }
          ],
          "clear": true,
@@ -313,14 +294,45 @@
       {
        "type": "board",
        "ld": 1,
-       "title": "Draw it: A rainwater harvesting tank",
-       "beats": []
-      },
-      {
-       "type": "board",
-       "ld": 1,
        "title": "Draw it: Drip irrigation",
-       "beats": []
+       "beats": [
+        {
+         "say": "This is the finished drawing with all its labels. Copy it into your exercise book with a pencil.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: Drip irrigation",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_drip_irrigation",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        }
+       ]
       },
       {
        "type": "board",
@@ -743,32 +755,11 @@
        "title": "Methods of Water Harvesting",
        "pics": [
         {
-         "img": "x_raincloud",
-         "label": "Rain cloud",
-         "x": 30,
-         "y": 26,
-         "w": 260
-        },
-        {
-         "img": "x_watertank",
-         "label": "A water tank",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
-         "img": "x_drop",
-         "label": "Water drop",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_tank2",
-         "label": "A water tank",
-         "x": 350,
-         "y": 240,
-         "w": 260
+         "img": "ld_water_tank",
+         "label": "Draw it: A rainwater harvesting tank",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -794,7 +785,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_raincloud",
+        "diagram": "x_watertank",
         "alabel": "Answer",
         "steps": [
          {
@@ -826,7 +817,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_raincloud",
+        "diagram": "x_tree",
         "alabel": "Answer",
         "steps": [
          {
@@ -927,47 +918,10 @@
           {
            "k": "fig",
            "auto": 1,
-           "apic": 1,
-           "cap": "Pictures: Why and methods",
-           "imgs": [
-            {
-             "img": "x_raincloud",
-             "cap": "Rain cloud"
-            },
-            {
-             "img": "x_watertank",
-             "cap": "A water tank"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
            "ld": 1,
            "big": true,
            "cap": "Draw it: Drip irrigation",
            "imgs": [
-            {
-             "img": "ld_drip_irrigation_s1",
-             "cap": "Step 1"
-            },
-            {
-             "img": "ld_drip_irrigation_s2",
-             "cap": "Step 2"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: Drip irrigation (continued)",
-           "imgs": [
-            {
-             "img": "ld_drip_irrigation_s3",
-             "cap": "Step 3"
-            },
             {
              "img": "ld_drip_irrigation",
              "cap": "The finished drawing with labels"
@@ -982,29 +936,24 @@
            "cap": "Draw it: A rainwater harvesting tank",
            "imgs": [
             {
-             "img": "ld_water_tank_s1",
-             "cap": "Step 1"
-            },
-            {
-             "img": "ld_water_tank_s2",
-             "cap": "Step 2"
+             "img": "ld_water_tank",
+             "cap": "The finished drawing with labels"
             }
            ]
           },
           {
            "k": "fig",
            "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: A rainwater harvesting tank (continued)",
+           "apic": 1,
+           "cap": "Pictures: Why and methods",
            "imgs": [
             {
-             "img": "ld_water_tank_s3",
-             "cap": "Step 3"
+             "img": "x_raincloud",
+             "cap": "Rain cloud"
             },
             {
-             "img": "ld_water_tank",
-             "cap": "The finished drawing with labels"
+             "img": "x_watertank",
+             "cap": "A water tank"
             }
            ]
           },
@@ -1022,6 +971,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>More methods.</b> Other methods: water pans and earth dams that store runoff; sub-surface dams built in seasonal river beds; farm ponds; trenches, terraces and contour bunds that hold water in the soil; zai pits and half-moons that capture water for crops; and tanks of plastic, ferro-cement, brick or stone. Choose by the rainfall, the land, the money available and the use of the water. Keep the area clean and covered to avoid mosquitoes and pollution."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: More methods",
+           "imgs": [
+            {
+             "img": "x_watertank",
+             "cap": "A water tank"
+            },
+            {
+             "img": "x_soil",
+             "cap": "Soil layers"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -1062,7 +1027,8 @@
              "Best for drinking and cooking."
             ]
            ],
-           "a": "Roof catchment with a tank"
+           "a": "Roof catchment with a tank",
+           "img": "x_watertank"
           },
           {
            "k": "wk",
@@ -1080,7 +1046,8 @@
              "Cuts evaporation."
             ]
            ],
-           "a": "Lining and shade"
+           "a": "Lining and shade",
+           "img": "x_tree"
           }
          ]
         }
@@ -1351,7 +1318,7 @@
          "full": "To find the size of a tank: volume of a rectangular tank = length × width × height in m³, and 1 m³ = 1 000 litres. For a cylindrical tank, volume = π × r² × h. Example: a tank 2 m by 1 m by 1.5 m holds 2 × 1 × 1.5 = 3 m³ = 3 000 litres. To find how long the water will last: days = total litres ÷ litres used per day. 3 000 litres at 100 litres a day lasts 30 days."
         },
         {
-         "say": "Pictures for this part: Water drop, A water tank.",
+         "say": "Pictures for this part: A water tank.",
          "ops": [
           {
            "o": "w",
@@ -1376,25 +1343,8 @@
           },
           {
            "o": "im",
-           "src": "x_drop",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Water drop",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
            "src": "x_tank2",
-           "x": 650,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -1402,7 +1352,7 @@
           {
            "o": "w",
            "t": "A water tank",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2090,30 +2040,23 @@
         {
          "img": "x_calculator",
          "label": "Scientific calculator",
-         "x": 30,
-         "y": 26,
-         "w": 260
+         "x": 20,
+         "y": 20,
+         "w": 290
         },
         {
          "img": "x_watertank",
          "label": "A water tank",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
-         "img": "x_drop",
-         "label": "Water drop",
-         "x": 30,
-         "y": 247,
-         "w": 260
+         "x": 330,
+         "y": 20,
+         "w": 290
         },
         {
          "img": "x_tank2",
          "label": "A water tank",
-         "x": 350,
+         "x": 175,
          "y": 240,
-         "w": 260
+         "w": 290
         }
        ],
        "steps": [
@@ -2367,10 +2310,6 @@
            "cap": "Pictures: Tank size and how long water lasts",
            "imgs": [
             {
-             "img": "x_drop",
-             "cap": "Water drop"
-            },
-            {
              "img": "x_tank2",
              "cap": "A water tank"
             }
@@ -2557,7 +2496,7 @@
        "title": "Constructing and Caring for Water Harvesting Structures",
        "beats": [
         {
-         "say": "Look at these pictures: Shovel, A water tank. They show real examples that connect to this topic.",
+         "say": "Look at this picture: A water tank. It shows real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -2582,25 +2521,8 @@
           },
           {
            "o": "im",
-           "src": "x_shovel",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Shovel",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
            "src": "x_watertank",
-           "x": 650,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -2608,7 +2530,7 @@
           {
            "o": "w",
            "t": "A water tank",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2739,7 +2661,7 @@
          "full": "Care: clean gutters and the tank every season; keep the tank covered to keep out mosquitoes, light and dirt; repair leaks and cracks; treat drinking water by boiling, filtering or chlorine; keep animals and children away from pans; use water carefully with a bucket and drip irrigation; and fence the pan. Safety: do not climb roofs without help, and keep children away from open pans. Value water: it is a precious resource."
         },
         {
-         "say": "Pictures for this part: Calendar, Water drop.",
+         "say": "Pictures for this part: Water drop.",
          "ops": [
           {
            "o": "w",
@@ -2764,25 +2686,8 @@
           },
           {
            "o": "im",
-           "src": "x_calendar",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Calendar",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
            "src": "x_drop",
-           "x": 650,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -2790,7 +2695,7 @@
           {
            "o": "w",
            "t": "Water drop",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2806,7 +2711,44 @@
        "type": "board",
        "ld": 1,
        "title": "Draw it: A rainwater harvesting tank",
-       "beats": []
+       "beats": [
+        {
+         "say": "This is the finished drawing with all its labels. Copy it into your exercise book with a pencil.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: A rainwater harvesting tank",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_water_tank",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        }
+       ]
       },
       {
        "type": "board",
@@ -3073,25 +3015,11 @@
        "title": "Constructing and Caring for Water Harvesting Structures",
        "pics": [
         {
-         "img": "x_shovel",
-         "label": "Shovel",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_watertank",
-         "label": "A water tank",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_calendar",
-         "label": "Calendar",
-         "x": 175,
-         "y": 240,
-         "w": 290
+         "img": "ld_water_tank",
+         "label": "Draw it: A rainwater harvesting tank",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -3114,7 +3042,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "ld_water_tank",
+        "diagram": "x_shovel",
         "alabel": "Answer",
         "steps": [
          {
@@ -3142,7 +3070,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "ld_water_tank",
+        "diagram": "x_shovel",
         "alabel": "Answer",
         "steps": [
          {
@@ -3236,50 +3164,25 @@
           {
            "k": "fig",
            "auto": 1,
-           "apic": 1,
-           "cap": "Pictures: Constructing",
-           "imgs": [
-            {
-             "img": "x_shovel",
-             "cap": "Shovel"
-            },
-            {
-             "img": "x_watertank",
-             "cap": "A water tank"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
            "ld": 1,
            "big": true,
            "cap": "Draw it: A rainwater harvesting tank",
            "imgs": [
             {
-             "img": "ld_water_tank_s1",
-             "cap": "Step 1"
-            },
-            {
-             "img": "ld_water_tank_s2",
-             "cap": "Step 2"
+             "img": "ld_water_tank",
+             "cap": "The finished drawing with labels"
             }
            ]
           },
           {
            "k": "fig",
            "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: A rainwater harvesting tank (continued)",
+           "apic": 1,
+           "cap": "Pictures: Constructing",
            "imgs": [
             {
-             "img": "ld_water_tank_s3",
-             "cap": "Step 3"
-            },
-            {
-             "img": "ld_water_tank",
-             "cap": "The finished drawing with labels"
+             "img": "x_watertank",
+             "cap": "A water tank"
             }
            ]
           },
@@ -3304,10 +3207,6 @@
            "apic": 1,
            "cap": "Pictures: Care and safety",
            "imgs": [
-            {
-             "img": "x_calendar",
-             "cap": "Calendar"
-            },
             {
              "img": "x_drop",
              "cap": "Water drop"
@@ -3349,7 +3248,8 @@
              "Calculate."
             ]
            ],
-           "a": "8 cm"
+           "a": "8 cm",
+           "img": "x_shovel"
           },
           {
            "k": "wk",
@@ -3371,7 +3271,8 @@
              "Calculate."
             ]
            ],
-           "a": "Ksh 11 700"
+           "a": "Ksh 11 700",
+           "img": "x_shovel"
           }
          ]
         }

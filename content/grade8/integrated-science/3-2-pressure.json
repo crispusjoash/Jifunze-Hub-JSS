@@ -65,51 +65,6 @@
        "title": "Pressure in Solids",
        "beats": [
         {
-         "say": "Look at this picture: Spring balance. It shows real examples that connect to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Pressure in Solids",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            514,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_springbalance",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Spring balance",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
-        {
          "say": "Pressure is the force acting on every unit of area. Pressure = force ÷ area. Force is measured in newtons (N), area in square metres (m²), and pressure in pascals (Pa), where 1 Pa = 1 N/m².",
          "ops": [
           {
@@ -228,16 +183,23 @@
          ],
          "clear": true,
          "full": "The same force gives a bigger pressure on a smaller area. A sharp knife has a very small area at the edge, so it cuts easily; a nail and a pin have small points; high-heeled shoes press hard on the floor; and a camel's wide feet and tractors with wide tyres spread the weight over a large area, so the pressure is small and they do not sink in sand or mud. Pressure goes up when the force goes up, and goes down when the area goes up. Demonstrate by pressing the end of a pencil into plasticine, first with the point and then with the flat end."
-        },
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "ld": 1,
+       "title": "Draw it: A spring balance",
+       "beats": [
         {
-         "say": "Pictures for this part: Hammer.",
+         "say": "This is the finished drawing with all its labels. Copy it into your exercise book with a pencil.",
          "ops": [
           {
            "o": "w",
-           "t": "Small area, large pressure",
+           "t": "Draw it: A spring balance",
            "x": 60,
            "y": 74,
-           "s": 54,
+           "s": 44,
            "c": "yellow"
           },
           {
@@ -247,7 +209,7 @@
             94
            ],
            "b": [
-            717,
+            920,
             98
            ],
            "c": "yellow",
@@ -255,32 +217,17 @@
           },
           {
            "o": "im",
-           "src": "x_hammer",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Hammer",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
+           "src": "ld_spring_balance",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
           }
          ],
          "clear": true,
          "photo": true
         }
        ]
-      },
-      {
-       "type": "board",
-       "ld": 1,
-       "title": "Draw it: A spring balance",
-       "beats": []
       },
       {
        "type": "board",
@@ -1082,25 +1029,11 @@
        "title": "Pressure in Solids",
        "pics": [
         {
-         "img": "x_knife",
-         "label": "Knife",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_springbalance",
-         "label": "Spring balance",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_scale",
-         "label": "Weighing scale",
-         "x": 175,
-         "y": 240,
-         "w": 290
+         "img": "ld_spring_balance",
+         "label": "Draw it: A spring balance",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -1336,43 +1269,10 @@
           {
            "k": "fig",
            "auto": 1,
-           "apic": 1,
-           "cap": "Pictures: Pressure, force and area",
-           "imgs": [
-            {
-             "img": "x_springbalance",
-             "cap": "Spring balance"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
            "ld": 1,
            "big": true,
            "cap": "Draw it: A spring balance",
            "imgs": [
-            {
-             "img": "ld_spring_balance_s1",
-             "cap": "Step 1"
-            },
-            {
-             "img": "ld_spring_balance_s2",
-             "cap": "Step 2"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: A spring balance (continued)",
-           "imgs": [
-            {
-             "img": "ld_spring_balance_s3",
-             "cap": "Step 3"
-            },
             {
              "img": "ld_spring_balance",
              "cap": "The finished drawing with labels"
@@ -1380,9 +1280,37 @@
            ]
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Pressure, force and area",
+           "imgs": [
+            {
+             "img": "x_states",
+             "cap": "Solid, liquid and gas"
+            }
+           ]
+          },
+          {
            "k": "p",
            "auto": 1,
            "p": "<b>Small area, large pressure.</b> The same force gives a bigger pressure on a smaller area. A sharp knife has a very small area at the edge, so it cuts easily; a nail and a pin have small points; high-heeled shoes press hard on the floor; and a camel's wide feet and tractors with wide tyres spread the weight over a large area, so the pressure is small and they do not sink in sand or mud. Pressure goes up when the force goes up, and goes down when the area goes up. Demonstrate by pressing the end of a pencil into plasticine, first with the point and then with the flat end."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Small area, large pressure",
+           "imgs": [
+            {
+             "img": "x_knife",
+             "cap": "Knife"
+            },
+            {
+             "img": "x_states",
+             "cap": "Solid, liquid and gas"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -1555,6 +1483,51 @@
        "title": "Pressure in Liquids",
        "beats": [
         {
+         "say": "Look at this picture: A water tank. It shows real examples that connect to this topic.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Pressure in Liquids",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            540,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_watertank",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "A water tank",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "A liquid exerts pressure on the bottom and the sides of its container, and on anything placed in it.",
          "ops": [
           {
@@ -1675,7 +1648,7 @@
          "full": "The pressure also depends on the height of the liquid above, and on the density of the liquid (denser liquids give more pressure), but not on the shape or the width of the container. Applications: dams are built thicker at the bottom because the pressure there is greater; water towers and tanks are placed high so that the water at the taps has enough pressure; divers feel more pressure as they go deeper, so deep-sea divers wear special suits; and a hydraulic jack and car brakes use pressure transmitted through a liquid. (Qualitative treatment only.)"
         },
         {
-         "say": "Pictures for this part: Boat on the waves.",
+         "say": "Pictures for this part: Ball above a box.",
          "ops": [
           {
            "o": "w",
@@ -1700,7 +1673,7 @@
           },
           {
            "o": "im",
-           "src": "x_boat",
+           "src": "x_box",
            "x": 360,
            "y": 140,
            "w": 560,
@@ -1708,7 +1681,7 @@
           },
           {
            "o": "w",
-           "t": "Boat on the waves",
+           "t": "Ball above a box",
            "x": 640.0,
            "y": 470,
            "s": 34,
@@ -2236,11 +2209,18 @@
        "title": "Pressure in Liquids",
        "pics": [
         {
-         "img": "x_dam",
-         "label": "Dam",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "img": "x_watertank",
+         "label": "A water tank",
+         "x": 20,
+         "y": 70,
+         "w": 290
+        },
+        {
+         "img": "x_box",
+         "label": "Ball above a box",
+         "x": 330,
+         "y": 70,
+         "w": 290
         }
        ],
        "steps": [
@@ -2266,7 +2246,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_dam",
+        "diagram": "x_punct",
         "alabel": "Answer",
         "steps": [
          {
@@ -2302,7 +2282,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_dam",
+        "diagram": "x_punct",
         "alabel": "Answer",
         "steps": [
          {
@@ -2421,6 +2401,18 @@
            "p": "<b>Pressure and depth.</b> A liquid exerts pressure on the bottom and the sides of its container, and on anything placed in it. Demonstrate: make three holes at different heights in the side of a plastic bottle full of water; the water from the lowest hole shoots out farthest, and the water from the highest hole falls nearest. This shows that the pressure in a liquid increases with depth. At the same depth, the pressure is the same in all directions."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Pressure and depth",
+           "imgs": [
+            {
+             "img": "x_watertank",
+             "cap": "A water tank"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -2434,6 +2426,18 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Applications.</b> The pressure also depends on the height of the liquid above, and on the density of the liquid (denser liquids give more pressure), but not on the shape or the width of the container. Applications: dams are built thicker at the bottom because the pressure there is greater; water towers and tanks are placed high so that the water at the taps has enough pressure; divers feel more pressure as they go deeper, so deep-sea divers wear special suits; and a hydraulic jack and car brakes use pressure transmitted through a liquid. (Qualitative treatment only.)"
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Applications",
+           "imgs": [
+            {
+             "img": "x_box",
+             "cap": "Ball above a box"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -2478,7 +2482,8 @@
              "Third hole."
             ]
            ],
-           "a": "500 Pa, 1 000 Pa, 1 500 Pa: the deepest hole shoots farthest"
+           "a": "500 Pa, 1 000 Pa, 1 500 Pa: the deepest hole shoots farthest",
+           "img": "x_punct"
           },
           {
            "k": "wk",
@@ -2500,7 +2505,8 @@
              "Stops the wall breaking."
             ]
            ],
-           "a": "Pressure is greatest at the bottom"
+           "a": "Pressure is greatest at the bottom",
+           "img": "x_punct"
           }
          ]
         }
@@ -2588,68 +2594,6 @@
        "type": "board",
        "title": "Applications of Pressure",
        "beats": [
-        {
-         "say": "Look at these pictures: Syringe, Bicycle. They show real examples that connect to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Applications of Pressure",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            667,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_syringe",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Syringe",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_bicycle",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Bicycle",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
         {
          "say": "Applications of pressure in solids: cutting tools such as knives, axes, saws and razors have a thin sharp edge to give large pressure; nails, pins and needles have sharp points; high-heeled shoes press hard on a small area and can damage.",
          "ops": [
@@ -2771,7 +2715,7 @@
          "full": "Applications of pressure in liquids and gases: a syringe uses pressure to push and to draw liquid; a bicycle pump pushes air in at a higher pressure; a drinking straw works because air pressure pushes the liquid up when we suck the air out; a siphon moves water from a higher to a lower level over a raised pipe; car brakes (hydraulic) transmit pressure through brake fluid to stop the wheels; and atmospheric pressure presses on everything, about 100 000 Pa at sea level. Pressure must be used with care: pressure cookers and gas cylinders can burst and tyres can be over-inflated."
         },
         {
-         "say": "Pictures for this part: Solid, liquid and gas, Boat on the waves.",
+         "say": "Pictures for this part: Solid, liquid and gas.",
          "ops": [
           {
            "o": "w",
@@ -2797,7 +2741,7 @@
           {
            "o": "im",
            "src": "x_states",
-           "x": 70,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -2805,24 +2749,7 @@
           {
            "o": "w",
            "t": "Solid, liquid and gas",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_boat",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Boat on the waves",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -3133,17 +3060,24 @@
        "title": "Applications of Pressure",
        "pics": [
         {
-         "img": "x_syringe",
-         "label": "Syringe",
+         "img": "x_states",
+         "label": "Solid, liquid and gas",
          "x": 20,
-         "y": 70,
+         "y": 20,
          "w": 290
         },
         {
-         "img": "x_states",
-         "label": "Solid, liquid and gas",
+         "img": "x_saw",
+         "label": "Saw",
          "x": 330,
-         "y": 70,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_handaxe",
+         "label": "Stone hand axe",
+         "x": 175,
+         "y": 240,
          "w": 290
         }
        ],
@@ -3309,8 +3243,12 @@
            "cap": "Pictures: Solids",
            "imgs": [
             {
-             "img": "x_syringe",
-             "cap": "Syringe"
+             "img": "x_states",
+             "cap": "Solid, liquid and gas"
+            },
+            {
+             "img": "x_camel",
+             "cap": "Camel"
             }
            ]
           },
@@ -3385,7 +3323,8 @@
              "Multiply."
             ]
            ],
-           "a": "2 500 N"
+           "a": "2 500 N",
+           "img": "x_syringe"
           },
           {
            "k": "wk",
@@ -3408,7 +3347,8 @@
              "Ten times the area, a tenth of the pressure."
             ]
            ],
-           "a": "30 000 Pa and 3 000 Pa"
+           "a": "30 000 Pa and 3 000 Pa",
+           "img": "x_syringe"
           }
          ]
         }

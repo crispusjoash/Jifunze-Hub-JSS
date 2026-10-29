@@ -65,7 +65,7 @@
        "title": "Importance of Water and Features of a Good Waterer",
        "beats": [
         {
-         "say": "Look at this picture: Animal waterer. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Animal waterer, A water tank. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -91,7 +91,7 @@
           {
            "o": "im",
            "src": "x_trough",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -99,7 +99,24 @@
           {
            "o": "w",
            "t": "Animal waterer",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_watertank",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "A water tank",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -228,68 +245,6 @@
          ],
          "clear": true,
          "full": "A good animal waterer: holds enough clean water for the animals; is easy to fill, clean and refill; is stable and does not tip over; is the right height for the animals; keeps dirt, droppings and insects out; does not leak; is made of safe, strong and cheap materials; and is protected from the sun and from freezing. Examples: troughs, buckets, nipple drinkers, bell drinkers for chicks and automatic float-valve troughs. Innovative wateres reuse waste such as plastic bottles, jerrycans, tyres and pipes."
-        },
-        {
-         "say": "Pictures for this part: Recycle, Water drop.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Features of a good waterer",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            717,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_recycle3",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Recycle",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_drop",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Water drop",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -651,14 +606,21 @@
          "img": "x_trough",
          "label": "Animal waterer",
          "x": 20,
-         "y": 70,
+         "y": 20,
          "w": 290
         },
         {
-         "img": "x_hen",
-         "label": "A hen",
+         "img": "x_watertank",
+         "label": "A water tank",
          "x": 330,
-         "y": 70,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_milk",
+         "label": "Milk",
+         "x": 175,
+         "y": 240,
          "w": 290
         }
        ],
@@ -876,6 +838,10 @@
             {
              "img": "x_trough",
              "cap": "Animal waterer"
+            },
+            {
+             "img": "x_watertank",
+             "cap": "A water tank"
             }
            ]
           },
@@ -901,12 +867,12 @@
            "cap": "Pictures: Features of a good waterer",
            "imgs": [
             {
-             "img": "x_recycle3",
-             "cap": "Recycle"
+             "img": "x_trough",
+             "cap": "Animal waterer"
             },
             {
-             "img": "x_drop",
-             "cap": "Water drop"
+             "img": "x_cow",
+             "cap": "Cow"
             }
            ]
           },
@@ -945,7 +911,8 @@
              "Multiply."
             ]
            ],
-           "a": "400 litres"
+           "a": "400 litres",
+           "img": "x_trough"
           },
           {
            "k": "wk",
@@ -968,7 +935,8 @@
              "Convert."
             ]
            ],
-           "a": "400 litres"
+           "a": "400 litres",
+           "img": "x_trough"
           },
           {
            "k": "wk",
@@ -986,7 +954,8 @@
              "Result. Refill the tank in time."
             ]
            ],
-           "a": "5 days"
+           "a": "5 days",
+           "img": "x_trough"
           }
          ]
         }
@@ -1941,9 +1910,16 @@
         {
          "img": "x_trough",
          "label": "Animal waterer",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 20,
+         "y": 70,
+         "w": 290
+        },
+        {
+         "img": "x_tapemeasure",
+         "label": "Tape measure",
+         "x": 330,
+         "y": 70,
+         "w": 290
         }
        ],
        "steps": [
@@ -2365,7 +2341,7 @@
        "title": "Constructing, Testing and Caring for the Waterer",
        "beats": [
         {
-         "say": "Look at these pictures: Animal waterer, Hammer. They show real examples that connect to this topic.",
+         "say": "Look at this picture: Animal waterer. It shows real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -2391,7 +2367,7 @@
           {
            "o": "im",
            "src": "x_trough",
-           "x": 70,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -2399,24 +2375,7 @@
           {
            "o": "w",
            "t": "Animal waterer",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_hammer",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Hammer",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2545,68 +2504,6 @@
          ],
          "clear": true,
          "full": "Test the waterer: check for leaks, check the water level stays steady, watch whether the animals can drink easily, and note any problems. Improve it: raise or lower it, add a cover, or seal the leaks. This first model is a prototype. Safety: use a knife and saw carefully, wear gloves, and do not use containers that held chemicals. Care: clean the waterer every day, scrub with a brush, refill with clean water, repair leaks, and keep it shaded. Waterers can be made and sold to farmers for income."
-        },
-        {
-         "say": "Pictures for this part: Paintbrush, Barn.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Testing and care",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            464,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_paintbrush",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Paintbrush",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_barn",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Barn",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -3053,14 +2950,21 @@
          "img": "x_trough",
          "label": "Animal waterer",
          "x": 20,
-         "y": 70,
+         "y": 20,
          "w": 290
         },
         {
-         "img": "x_paintbrush",
-         "label": "Paintbrush",
+         "img": "x_tapemeasure",
+         "label": "Tape measure",
          "x": 330,
-         "y": 70,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_knife",
+         "label": "Knife",
+         "x": 175,
+         "y": 240,
          "w": 290
         }
        ],
@@ -3258,8 +3162,12 @@
            "cap": "Pictures: Testing and care",
            "imgs": [
             {
-             "img": "x_paintbrush",
-             "cap": "Paintbrush"
+             "img": "x_trough",
+             "cap": "Animal waterer"
+            },
+            {
+             "img": "x_tapemeasure",
+             "cap": "Tape measure"
             }
            ]
           },
@@ -3302,7 +3210,8 @@
              "Calculate."
             ]
            ],
-           "a": "2.5 days"
+           "a": "2.5 days",
+           "img": "x_trough"
           },
           {
            "k": "wk",
@@ -3324,7 +3233,8 @@
              "Keeps water cool and clean."
             ]
            ],
-           "a": "Test for leaks, clean daily, place in shade"
+           "a": "Test for leaks, clean daily, place in shade",
+           "img": "x_trough"
           }
          ]
         }

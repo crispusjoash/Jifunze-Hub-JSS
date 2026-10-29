@@ -245,68 +245,6 @@
          ],
          "clear": true,
          "full": "How it is performed: the Muslims, led by the imam, go out to an open ground, wearing simple clothes and in humility. They perform two rakah of prayer in congregation, with recitation aloud as in the Eid prayer. The imam then gives a sermon with much istighfar and dua for rain, facing the qibla, raising the hands, and may turn his cloak over. Everyone says Ameen."
-        },
-        {
-         "say": "Pictures for this part: Crescent and star, Church.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "How it is done",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            413,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_crescent",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Crescent and star",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_church",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Church",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -667,21 +605,14 @@
          "img": "x_raincloud",
          "label": "Rain cloud",
          "x": 20,
-         "y": 20,
+         "y": 70,
          "w": 290
         },
         {
          "img": "x_prayermat",
          "label": "Prayer mat",
          "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_crescent",
-         "label": "Crescent and star",
-         "x": 175,
-         "y": 240,
+         "y": 70,
          "w": 290
         }
        ],
@@ -708,7 +639,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_raincloud",
+        "diagram": "x_prayermat",
         "alabel": "Answer",
         "steps": [
          {
@@ -861,8 +792,12 @@
            "cap": "Pictures: How it is done",
            "imgs": [
             {
-             "img": "x_crescent",
-             "cap": "Crescent and star"
+             "img": "x_prayermat",
+             "cap": "Prayer mat"
+            },
+            {
+             "img": "x_raincloud",
+             "cap": "Rain cloud"
             }
            ]
           },
@@ -904,7 +839,8 @@
              "Dua."
             ]
            ],
-           "a": "Two rakaa with a sermon and dua for rain."
+           "a": "Two rakaa with a sermon and dua for rain.",
+           "img": "x_prayermat"
           },
           {
            "k": "wk",
@@ -918,7 +854,8 @@
              "Occasion."
             ]
            ],
-           "a": "In time of drought."
+           "a": "In time of drought.",
+           "img": "x_raincloud"
           }
          ]
         }
@@ -1170,51 +1107,6 @@
          ],
          "clear": true,
          "full": "How it is performed: make wudu and pray two rakah of voluntary prayer, then make the dua of Istikhara, in which you ask Allah (S.W.T.) to decide the best for you in religion, life and the final outcome: if the matter is good for me, make it easy for me; if it is bad for me, turn it away from me and choose what is good for me. Then go ahead with the decision after consulting good people and trusting Allah."
-        },
-        {
-         "say": "Pictures for this part: Solid, liquid and gas.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "How it is done",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            413,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_states",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Solid, liquid and gas",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -1668,9 +1560,16 @@
         {
          "img": "x_prayermat",
          "label": "Prayer mat",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 20,
+         "y": 70,
+         "w": 290
+        },
+        {
+         "img": "x_quran",
+         "label": "Qur'an",
+         "x": 330,
+         "y": 70,
+         "w": 290
         }
        ],
        "steps": [
@@ -1876,6 +1775,22 @@
            "p": "<b>How it is done.</b> How it is performed: make wudu and pray two rakah of voluntary prayer, then make the dua of Istikhara, in which you ask Allah (S.W.T.) to decide the best for you in religion, life and the final outcome: if the matter is good for me, make it easy for me; if it is bad for me, turn it away from me and choose what is good for me. Then go ahead with the decision after consulting good people and trusting Allah."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: How it is done",
+           "imgs": [
+            {
+             "img": "x_prayermat",
+             "cap": "Prayer mat"
+            },
+            {
+             "img": "x_quran",
+             "cap": "Qur'an"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -1913,7 +1828,8 @@
              "Decision."
             ]
            ],
-           "a": "Pray two rakaa and ask Allah to guide your choice."
+           "a": "Pray two rakaa and ask Allah to guide your choice.",
+           "img": "x_prayermat"
           },
           {
            "k": "wk",
@@ -1936,7 +1852,8 @@
              "Tawakkul."
             ]
            ],
-           "a": "She consults, prays and trusts Allah."
+           "a": "She consults, prays and trusts Allah.",
+           "img": "x_prayermat"
           }
          ]
         }
@@ -2024,51 +1941,6 @@
        "type": "board",
        "title": "Significance of These Prayers",
        "beats": [
-        {
-         "say": "Look at this picture: Crescent and star. It shows real examples that connect to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Significance of These Prayers",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            794,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_crescent",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Crescent and star",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
         {
          "say": "Swalatul Istisqaa is significant because it shows that Muslims depend on Allah (S.W.T.) as the giver of rain and life, it leads to repentance and forgiveness, it brings Muslims together in unity and humility, and it follows the Sunnah.",
          "ops": [
@@ -2240,7 +2112,44 @@
        "type": "board",
        "ld": 1,
        "title": "Draw it: Prayer beads (tasbih)",
-       "beats": []
+       "beats": [
+        {
+         "say": "This is the finished drawing with all its labels. Copy it into your exercise book with a pencil.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: Prayer beads (tasbih)",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_tasbih",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        }
+       ]
       },
       {
        "type": "board",
@@ -2478,18 +2387,11 @@
        "title": "Significance of These Prayers",
        "pics": [
         {
-         "img": "x_mosque",
-         "label": "Mosque",
-         "x": 20,
-         "y": 70,
-         "w": 290
-        },
-        {
-         "img": "x_prayermat",
-         "label": "Prayer mat",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "img": "ld_tasbih",
+         "label": "Draw it: Prayer beads (tasbih)",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -2667,29 +2569,20 @@
            "cap": "Draw it: Prayer beads (tasbih)",
            "imgs": [
             {
-             "img": "ld_tasbih_s1",
-             "cap": "Step 1"
-            },
-            {
-             "img": "ld_tasbih_s2",
-             "cap": "Step 2"
+             "img": "ld_tasbih",
+             "cap": "The finished drawing with labels"
             }
            ]
           },
           {
            "k": "fig",
            "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: Prayer beads (tasbih) (continued)",
+           "apic": 1,
+           "cap": "Pictures: Significance of Istisqaa",
            "imgs": [
             {
-             "img": "ld_tasbih_s3",
-             "cap": "Step 3"
-            },
-            {
-             "img": "ld_tasbih",
-             "cap": "The finished drawing with labels"
+             "img": "x_prayermat",
+             "cap": "Prayer mat"
             }
            ]
           },
@@ -2758,7 +2651,8 @@
              "Peace."
             ]
            ],
-           "a": "They teach dependence on Allah."
+           "a": "They teach dependence on Allah.",
+           "img": "x_mosque"
           },
           {
            "k": "wk",
@@ -2772,7 +2666,8 @@
              "Habit."
             ]
            ],
-           "a": "Pray before decisions."
+           "a": "Pray before decisions.",
+           "img": "x_mosque"
           }
          ]
         }

@@ -65,7 +65,7 @@
        "title": "The Buddhist Naming Ceremony",
        "beats": [
         {
-         "say": "Look at this picture: Baby shoes. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Baby shoes, Buddha statue. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -91,7 +91,7 @@
           {
            "o": "im",
            "src": "x_babyshoes",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -99,7 +99,24 @@
           {
            "o": "w",
            "t": "Baby shoes",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_buddha",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Buddha statue",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -228,51 +245,6 @@
          ],
          "clear": true,
          "full": "The name may be chosen with help of an elder or monk, often with a good meaning, and is announced in the ceremony. The ceremony shows gratitude for the new life and the parents' commitment to raise the child with Buddhist values: kindness, honesty and compassion. It is significant because it welcomes the child into the family and community, reminds the family of the Buddha's teachings, and encourages generosity. Customs differ in different Buddhist countries and families."
-        },
-        {
-         "say": "Pictures for this part: Dharma wheel.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Significance",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            362,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_dharma",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Dharma wheel",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -501,9 +473,23 @@
         {
          "img": "x_babyshoes",
          "label": "Baby shoes",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_buddha",
+         "label": "Buddha statue",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_family",
+         "label": "A family",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
        ],
        "steps": [
@@ -663,6 +649,10 @@
             {
              "img": "x_babyshoes",
              "cap": "Baby shoes"
+            },
+            {
+             "img": "x_buddha",
+             "cap": "Buddha statue"
             }
            ]
           },
@@ -680,6 +670,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Significance.</b> The name may be chosen with help of an elder or monk, often with a good meaning, and is announced in the ceremony. The ceremony shows gratitude for the new life and the parents' commitment to raise the child with Buddhist values: kindness, honesty and compassion. It is significant because it welcomes the child into the family and community, reminds the family of the Buddha's teachings, and encourages generosity. Customs differ in different Buddhist countries and families."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Significance",
+           "imgs": [
+            {
+             "img": "x_babyshoes",
+             "cap": "Baby shoes"
+            },
+            {
+             "img": "x_family",
+             "cap": "A family"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -715,7 +721,8 @@
              "Name."
             ]
            ],
-           "a": "A blessing and naming."
+           "a": "A blessing and naming.",
+           "img": "x_babyshoes"
           },
           {
            "k": "wk",
@@ -729,7 +736,8 @@
              "Reason."
             ]
            ],
-           "a": "Gratitude."
+           "a": "Gratitude.",
+           "img": "x_babyshoes"
           }
          ]
         }
@@ -1000,7 +1008,7 @@
          "full": "The Buddha taught about good family life, for example in the Sigalovada Sutta, which describes the duties of husbands and wives, parents and children: love, respect, faithfulness, sharing and support. The marriage ceremony is significant because it joins two families, teaches commitment, and reminds the couple to be generous, honest and kind. Families offer dana to the monks and share a meal. Customs vary across Buddhist countries."
         },
         {
-         "say": "Pictures for this part: Bowl of food.",
+         "say": "Pictures for this part: Buddha statue.",
          "ops": [
           {
            "o": "w",
@@ -1025,7 +1033,7 @@
           },
           {
            "o": "im",
-           "src": "x_bowl",
+           "src": "x_buddha",
            "x": 360,
            "y": 140,
            "w": 560,
@@ -1033,7 +1041,7 @@
           },
           {
            "o": "w",
-           "t": "Bowl of food",
+           "t": "Buddha statue",
            "x": 640.0,
            "y": 470,
            "s": 34,
@@ -1364,15 +1372,15 @@
          "w": 290
         },
         {
-         "img": "x_dharma",
-         "label": "Dharma wheel",
+         "img": "x_wreath",
+         "label": "Flower garland",
          "x": 330,
          "y": 20,
          "w": 290
         },
         {
-         "img": "x_eye",
-         "label": "Observing",
+         "img": "x_family",
+         "label": "A family",
          "x": 175,
          "y": 240,
          "w": 290
@@ -1553,6 +1561,10 @@
             {
              "img": "x_rings",
              "cap": "Wedding rings"
+            },
+            {
+             "img": "x_wreath",
+             "cap": "Flower garland"
             }
            ]
           },
@@ -1570,6 +1582,18 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Significance.</b> The Buddha taught about good family life, for example in the Sigalovada Sutta, which describes the duties of husbands and wives, parents and children: love, respect, faithfulness, sharing and support. The marriage ceremony is significant because it joins two families, teaches commitment, and reminds the couple to be generous, honest and kind. Families offer dana to the monks and share a meal. Customs vary across Buddhist countries."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Significance",
+           "imgs": [
+            {
+             "img": "x_buddha",
+             "cap": "Buddha statue"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -1605,7 +1629,8 @@
              "Rites."
             ]
            ],
-           "a": "A blessed agreement of love and respect."
+           "a": "A blessed agreement of love and respect.",
+           "img": "x_rings"
           },
           {
            "k": "wk",
@@ -1619,7 +1644,8 @@
              "Source."
             ]
            ],
-           "a": "Sigalovada Sutta."
+           "a": "Sigalovada Sutta.",
+           "img": "x_rings"
           }
          ]
         }
@@ -1707,51 +1733,6 @@
        "type": "board",
        "title": "Maranam: The Buddhist Death Rites",
        "beats": [
-        {
-         "say": "Look at this picture: Lotus. It shows real examples that connect to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Maranam: The Buddhist Death Rites",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            895,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_lotus",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Lotus",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
         {
          "say": "When a Buddhist dies, the family informs relatives, friends and the monks. The body is washed and dressed, and placed in a coffin at home or the temple.",
          "ops": [
@@ -1871,68 +1852,6 @@
          ],
          "clear": true,
          "full": "The funeral is usually by cremation, though burial is also practised in some Buddhist communities. After the cremation, merit is shared with the departed, and memorial services are held after some days, such as seven days, three months and a year. The rites remind us that life is short, to be kind and live well, to let go of attachment and to give comfort to those who grieve. Participants dress simply, behave quietly and respect the family. Advocating these sanskaars means learning and explaining them respectfully to others."
-        },
-        {
-         "say": "Pictures for this part: Calendar, Dharma wheel.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "The funeral",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            337,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_calendar",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Calendar",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_dharma",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Dharma wheel",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -2172,22 +2091,22 @@
        "title": "Maranam: The Buddhist Death Rites",
        "pics": [
         {
-         "img": "x_candle",
-         "label": "Candle",
+         "img": "x_wreath",
+         "label": "Flower garland",
          "x": 20,
          "y": 20,
          "w": 290
         },
         {
-         "img": "x_wreath",
-         "label": "Flower garland",
+         "img": "x_temple",
+         "label": "Temple",
          "x": 330,
          "y": 20,
          "w": 290
         },
         {
-         "img": "x_calendar",
-         "label": "Calendar",
+         "img": "x_prayermat",
+         "label": "Prayer mat",
          "x": 175,
          "y": 240,
          "w": 290
@@ -2338,6 +2257,22 @@
            "p": "<b>At death.</b> When a Buddhist dies, the family informs relatives, friends and the monks. The body is washed and dressed, and placed in a coffin at home or the temple. Monks chant verses and give a talk on impermanence (anicca): everything that is born will die. Relatives and friends visit, pay respects, offer flowers and comfort the family. Prayers are said for the person, and the family may offer dana to the monks in the name of the person who has died."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: At death",
+           "imgs": [
+            {
+             "img": "x_wreath",
+             "cap": "Flower garland"
+            },
+            {
+             "img": "x_temple",
+             "cap": "Temple"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -2359,8 +2294,12 @@
            "cap": "Pictures: The funeral",
            "imgs": [
             {
-             "img": "x_calendar",
-             "cap": "Calendar"
+             "img": "x_wreath",
+             "cap": "Flower garland"
+            },
+            {
+             "img": "x_prayermat",
+             "cap": "Prayer mat"
             }
            ]
           },
@@ -2402,7 +2341,8 @@
              "Merit."
             ]
            ],
-           "a": "Chanting, funeral and merit."
+           "a": "Chanting, funeral and merit.",
+           "img": "x_candle"
           },
           {
            "k": "wk",
@@ -2416,7 +2356,8 @@
              "Meaning."
             ]
            ],
-           "a": "Everything changes."
+           "a": "Everything changes.",
+           "img": "x_candle"
           }
          ]
         }

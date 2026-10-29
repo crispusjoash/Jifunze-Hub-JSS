@@ -27,13 +27,10 @@ def name(k, d, s=None):
     return 'ld_%s%s%s.png' % (k, '_s%d' % s if s else '', suf)
 def title(k, d): return (PLAN[k].get('sw_title') or PLAN[k]['title']) if sw(d) else PLAN[k]['title']
 def fig_blocks(k, d):
-    n = PLAN[k]['steps']; step = 'Hatua' if sw(d) else 'Step'; fin = 'Mchoro kamili wenye majina' if sw(d) else 'The finished drawing with labels'
-    imgs = [('ld_%s_s%d%s' % (k, i, '_sw' if sw(d) else ''), '%s %d' % (step, i)) for i in range(1, n + 1)] + [('ld_%s%s' % (k, '_sw' if sw(d) else ''), fin)]
+    """the finished labelled drawing only (no how-to-draw steps)"""
+    fin = 'Mchoro kamili wenye majina' if sw(d) else 'The finished drawing with labels'
     head = ('Chora: ' if sw(d) else 'Draw it: ') + title(k, d)
-    blocks = []
-    for j in range(0, len(imgs), 2):
-        blocks.append({'k': 'fig', 'auto': 1, 'ld': 1, 'big': True, 'cap': head if j == 0 else head + (' (endelea)' if sw(d) else ' (continued)'), 'imgs': [{'img': a, 'cap': b} for a, b in imgs[j:j + 2]]})
-    return blocks
+    return [{'k': 'fig', 'auto': 1, 'ld': 1, 'big': True, 'cap': head, 'imgs': [{'img': 'ld_%s%s' % (k, '_sw' if sw(d) else ''), 'cap': fin}]}]
 
 IS, AG, PT, SS, CAS, CA = 'integrated-science', 'agriculture-nutrition', 'pre-technical', 'social-studies', 'creative-arts-sports', 'creative-arts'
 CRE, IRE, HRE = 'christian-religious-education', 'islamic-religious-education', 'hindu-religious-education'
@@ -71,17 +68,12 @@ for _k, _lst in MAP.items():
 
 total = {'cards': 0, 'figs': 0, 'boards': 0, 'mapped_topics': 0}
 def board_page(k, d):
-    """a video page 'Draw it': one beat per drawing step, then the finished labelled drawing"""
-    n = PLAN[k]['steps']; ttl = ('Chora: ' if sw(d) else 'Draw it: ') + title(k, d); suf = '_sw' if sw(d) else ''
-    def beat(say, img):
-        return {'say': say, 'ops': [{'o': 'w', 't': ttl, 'x': 60, 'y': 74, 's': 44, 'c': 'yellow'}, {'o': 'ln', 'a': [58, 94], 'b': [920, 98], 'c': 'yellow', 'width': 4},
-                {'o': 'im', 'src': img, 'x': 210, 'y': 106, 'w': 860, 'h': 430}], 'clear': True, 'photo': True}
-    beats = []
-    for j in range(1, n + 1):
-        say = ('%s. Hatua %d ya %d. Nakili sehemu hii kwenye daftari lako kwa penseli.' % (ttl, j, n)) if sw(d) else ('%s. Step %d of %d. Copy this part into your exercise book with a pencil.' % (ttl, j, n))
-        beats.append(beat(say, 'ld_%s_s%d%s' % (k, j, suf)))
-    beats.append(beat(('Sasa weka majina yote. Huu ndio mchoro kamili wenye majina.' if sw(d) else 'Now add the labels. This is the finished drawing with all its labels.'), 'ld_%s%s' % (k, suf)))
-    return {'type': 'board', 'ld': 1, 'title': ttl, 'beats': beats}
+    """a video page 'Draw it': the finished labelled drawing, shown once (no step-by-step build-up)"""
+    ttl = ('Chora: ' if sw(d) else 'Draw it: ') + title(k, d); suf = '_sw' if sw(d) else ''
+    say = 'Hiki ndicho mchoro kamili wenye majina yote. Kinakili kwenye daftari lako kwa penseli.' if sw(d) else 'This is the finished drawing with all its labels. Copy it into your exercise book with a pencil.'
+    beat = {'say': say, 'ops': [{'o': 'w', 't': ttl, 'x': 60, 'y': 74, 's': 44, 'c': 'yellow'}, {'o': 'ln', 'a': [58, 94], 'b': [920, 98], 'c': 'yellow', 'width': 4},
+            {'o': 'im', 'src': 'ld_%s%s' % (k, suf), 'x': 210, 'y': 106, 'w': 860, 'h': 430}], 'clear': True, 'photo': True}
+    return {'type': 'board', 'ld': 1, 'title': ttl, 'beats': [beat]}
 def has_ld(p, k, d): return any(x.get('img') == 'ld_%s%s' % (k, '_sw' if sw(d) else '') for x in p.get('pics', []))
 def pic(k, d): return [{'img': 'ld_%s%s' % (k, '_sw' if sw(d) else ''), 'label': ('Chora: ' if sw(d) else 'Draw it: ') + title(k, d), 'x': 50, 'y': 40, 'w': 540}]
 for g in ('grade8', 'grade9'):

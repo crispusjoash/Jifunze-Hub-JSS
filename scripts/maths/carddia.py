@@ -1,7 +1,8 @@
 """Diagrams for the right-hand panel of the maths Notes cards (light theme, bold, large; saved as art/web/cut/g<grade>c_<gen>_<hash>.png).
     spec(grade, module id, topic number, question, answer) -> (generator, args)   the diagram that fits that topic, drawn for the example's own numbers when they can be read
     make(spec, grade) -> image key (file is written once)"""
-import os, re, json, math, hashlib
+import os, re, json, math, hashlib, sys
+sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from PIL import Image, ImageDraw, ImageFont
 
 CUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', '..', 'art', 'web', 'cut')
@@ -77,27 +78,48 @@ def numberline(lo=-6, hi=6, jumps=(), points=(), rays=(), title=''):
         (c.dot if closed else c.ring)((X(a), y - 48), OR, 17); c.text((X(a), y - 100), lab, 38, OR)
     return c.im
 
-def grid(xr=(-6, 6), yr=(-6, 6), lines=(), pts=(), title=''):
-    c = Cv(); gx0, gx1, gy0, gy1 = 120, 880, 70, 590
+def grid(xr=(-6, 6), yr=(-6, 6), lines=(), pts=(), title='', xs=1, ys=1, curves=(), join=False, poly=(), xl='', yl=''):
+    """a Cartesian plane with the example's own points and lines.  lines = [(m, k, label)] (m None: the vertical line x = k), curves = [(a, label)] for y = a x^2,
+    pts = [(x, y, label)]; xs, ys = distance between the numbers on the axes"""
+    import plotspec
+    c = Cv(); gx0, gx1, gy0, gy1 = 130, 870, 70, 590
     if title: c.title(title)
-    nx, ny = xr[1] - xr[0], yr[1] - yr[0]; sx, sy = (gx1 - gx0) / nx, (gy1 - gy0) / ny
-    P = lambda x, y: (gx0 + (x - xr[0]) * sx, gy1 - (y - yr[0]) * sy)
-    for i in range(nx + 1): c.line(P(xr[0] + i, yr[0]), P(xr[0] + i, yr[1]), GY, 2)
-    for j in range(ny + 1): c.line(P(xr[0], yr[0] + j), P(xr[1], yr[0] + j), GY, 2)
+    spec = dict(xr=tuple(xr), yr=tuple(yr), xs=xs, ys=ys)
+    P = lambda x, y: (gx0 + (x - xr[0]) / (xr[1] - xr[0]) * (gx1 - gx0), gy1 - (y - yr[0]) / (yr[1] - yr[0]) * (gy1 - gy0))
+    v = math.ceil(xr[0] / xs) * xs
+    while v <= xr[1] + 1e-9: c.line(P(v, yr[0]), P(v, yr[1]), GY, 2); v += xs
+    v = math.ceil(yr[0] / ys) * ys
+    while v <= yr[1] + 1e-9: c.line(P(xr[0], v), P(xr[1], v), GY, 2); v += ys
     ox, oy = P(0, 0)
     c.arrow((gx0 - 20, oy), (gx1 + 30, oy), INK, 7); c.arrow((ox, gy1 + 20), (ox, gy0 - 25), INK, 7)
-    st = max(1, nx // 12)
-    for i in range(xr[0], xr[1] + 1, st):
-        if i: c.text((P(i, 0)[0], oy + 28), _fmt(i), 24)
-    for j in range(yr[0], yr[1] + 1, max(1, ny // 12)):
-        if j: c.text((ox - 26, P(0, j)[1]), _fmt(j), 24)
+    if not xl: c.text((gx1 + 52, oy - 4), 'x', 34, INK)
+    if not yl: c.text((ox + 4, gy0 - 52), 'y', 34, INK)
+    v = math.ceil(xr[0] / xs) * xs
+    while v <= xr[1] + 1e-9:
+        if abs(v) > 1e-9: c.text((P(v, 0)[0], min(gy1 + 30, max(gy0 + 30, oy + 28))), plotspec.fmt(v), 24)
+        v += xs
+    v = math.ceil(yr[0] / ys) * ys
+    while v <= yr[1] + 1e-9:
+        if abs(v) > 1e-9: c.text((max(gx0 - 28, min(gx1 - 20, ox - 26)), P(0, v)[1]), plotspec.fmt(v), 24)
+        v += ys
     cols = [BL, OR, GR, PK]
     for i, (m, k, lab) in enumerate(lines):
-        col = cols[i % 4]; xs = [xr[0], xr[1]]; pp = [P(x, m * x + k) for x in xs]
-        c.d.line([(pp[0][0], max(gy0 - 10, min(gy1 + 10, pp[0][1]))) if False else pp[0], pp[1]], fill=col, width=8)
-        c.text((P(xr[1] - 0.2, m * (xr[1] - 0.2) + k)[0] - 10, P(xr[1] - 0.2, m * (xr[1] - 0.2) + k)[1] - 34), lab, 34, col, 'rm')
+        col = cols[i % 4]; a, b = plotspec.clip_line(spec, m, k); pa, pb = P(*a), P(*b)
+        c.d.line([pa, pb], fill=col, width=8)
+        if lab: c.text((min(pb[0], gx1 - 6) - 8, pb[1] + (36 if pb[1] < gy0 + 50 else -34)), lab, 32, col, 'rm')
+    for i, (a_, lab) in enumerate(curves):
+        pp = [P(x, y) for x, y in plotspec.curve_pts(spec, a_, 80)]
+        if len(pp) > 1: c.d.line(pp, fill=OR, width=8, joint='curve')
+        if lab: c.text((ox + 40, gy0 + 20), lab, 34, OR, 'lm')
+    if len(poly) >= 2: c.d.line([P(x, y) for x, y in poly], fill=BL, width=9, joint='curve')
+    if xl: c.text((gx1 - 70, oy - 26), xl, 30, INK, 'rm')
+    if yl: c.text((max(gx0 + 10, ox + 14), gy0 - 46), yl, 30, INK, 'lm')
+    if join and len(pts) >= 3: c.d.line([P(p[0], p[1]) for p in pts] + [P(pts[0][0], pts[0][1])], fill=GR, width=7)
     for (x, y, lab) in pts:
-        c.dot(P(x, y), PK, 13); c.text((P(x, y)[0] + 20, P(x, y)[1] - 28), lab, 32, PK, 'lm')
+        px_, py_ = P(x, y); c.dot((px_, py_), PK, 13)
+        if len(pts) <= 7:
+            name = plotspec.point_name(x, y, lab, 0); right = px_ < (gx0 + gx1) * 0.6
+            c.text((px_ + (20 if right else -20), py_ - 28), name, 30, PK, 'lm' if right else 'rm')
     return c.im
 
 def bars(labels=('A', 'B', 'C', 'D'), values=(4, 7, 3, 6), title='', unit=''):
@@ -298,14 +320,13 @@ def worldstrip(title='Every 15\u00b0 of longitude is 1 hour'):
     return c.im
 
 def dtgraph(points=((0, 0), (2, 100), (3, 100), (5, 0)), xl='time (h)', yl='distance (km)', title=''):
-    c = Cv(); x0, y0, x1, y1 = 150, 530, 900, 100; mx = max(p[0] for p in points) * 1.1; my = max(p[1] for p in points) * 1.15 or 1
-    if title: c.title(title)
-    c.arrow((x0, y0), (x0, y1 - 20), INK, 7); c.arrow((x0, y0), (x1 + 20, y0), INK, 7)
-    P = lambda x, y: (x0 + (x1 - x0) * x / mx, y0 - (y0 - y1) * y / my)
-    for i in range(len(points) - 1): c.line(P(*points[i]), P(*points[i + 1]), BL, 9)
-    for p in points: c.dot(P(*p), PK, 11)
-    c.text((520, y0 + 56), xl, 32, INK); c.text((x0 + 10, y1 - 44), yl, 30, INK, 'lm')
-    return c.im
+    """distance-time or speed-time graph through the given points, on a numbered grid (drawn with grid())"""
+    import plotspec
+    pts = [tuple(p) for p in points]
+    xs_ = [p[0] for p in pts] + [0]; ys_ = [p[1] for p in pts] + [0]
+    sx = plotspec.nice(max(xs_) - min(xs_), 8); sy = plotspec.nice(max(ys_) - min(ys_), 8)
+    xr = (0, math.ceil(max(xs_) / sx) * sx + (sx if max(xs_) % sx == 0 else 0)); yr = (0, math.ceil(max(ys_) / sy) * sy + (sy if max(ys_) % sy == 0 else 0))
+    return grid(xr=xr, yr=yr, pts=[(x, y, '') for x, y in pts], poly=pts, xs=sx, ys=sy, xl=xl, yl=yl, title=title)
 
 def freqtable(labels, freq, title=''):
     return bars(labels, freq, title)
@@ -481,6 +502,225 @@ def topic_spec(grade, mid, t, name=''):
     if grade == 9 and (mid, t) in FORM: return FORM[(mid, t)]
     return spec(grade, mid, t, '', '', name)
 
-def example_spec(grade, mid, t, q, ans, name=''):
-    if grade == 9 and (mid, t) in FORM and mid not in ('1-1',): return FORM[(mid, t)]
-    return spec(grade, mid, t, q, ans, name)
+
+# ------------------------------------------------------------------ the example's own measurements on the shapes
+def _measures(q):
+    """[(value, unit, role)] for every length in the question; role from the words next to it: r d h l w b s (radius, diameter, height, length, width, base, slant) or None"""
+    t = q.replace(M, '-').replace(' ', ' '); out = []
+    for m in re.finditer(r'(\d+(?:\.\d+)?)\s*(mm|cm|km|m)\b(?!\s*(?:²|³|\^|squared|cubed))', t):
+        v = float(m.group(1)); u = m.group(2); before = t[max(0, m.start() - 24): m.start()].lower(); after = t[m.end(): m.end() + 22].lower(); role = None
+        for rx, r in ((r'^\s*(?:radius|in radius)', 'r'), (r'^\s*(?:diameter|across)', 'd'), (r'^\s*(?:high|tall|height|deep|in height)', 'h'), (r'^\s*(?:wide|in width|broad)', 'w'), (r'^\s*(?:long|in length)', 'l'), (r'^\s*(?:slant)', 's'),
+                      (r'radius\s*(?:of|is|=)?\s*$', 'r'), (r'diameter\s*(?:of|is|=)?\s*$', 'd'), (r'(?:height|depth)\s*(?:of|is|=)?\s*$', 'h'), (r'width\s*(?:of|is|=)?\s*$', 'w'), (r'length\s*(?:of|is|=)?\s*$', 'l'), (r'base\s*(?:of|is|=)?\s*$', 'b'), (r'slant height\s*(?:of|is|=)?\s*$', 's')):
+            if re.search(rx, after if rx.startswith('^') else before): role = r; break
+        out.append((v, u, role))
+    return out
+
+def _fit_dims(gen, args, q):
+    """replaces the default numbers of a shape diagram by the ones in the question when they can be read"""
+    if not q or gen not in ('rect', 'triangle', 'circle', 'cuboid', 'cylinder', 'cone', 'sphere', 'pyramid'): return args
+    ms = _measures(q)
+    if not ms: return args
+    a = dict(args); unit = ms[0][1]; vals = [v for v, u, r in ms]; role = {}
+    for v, u, r in ms:
+        if r and r not in role: role[r] = v
+    by = re.search(r'(\d+(?:\.\d+)?)\s*(?:mm|cm|km|m)?\s*by\s*(\d+(?:\.\d+)?)\s*(?:mm|cm|km|m)?\s*(?:by\s*(\d+(?:\.\d+)?))?', q.replace(M, '-'))
+    if gen == 'rect':
+        if by: a['w'], a['h'] = float(by.group(1)), float(by.group(2))
+        elif 'l' in role and 'w' in role: a['w'], a['h'] = role['l'], role['w']
+        elif len(vals) >= 2: a['w'], a['h'] = vals[0], vals[1]
+        elif len(vals) == 1: a['w'] = a['h'] = vals[0]
+    elif gen == 'triangle':
+        if 'b' in role or 'h' in role: a['b'] = role.get('b', vals[0]); a['h'] = role.get('h', vals[-1])
+        elif len(vals) >= 2: a['b'], a['h'] = vals[0], vals[1]
+    elif gen == 'circle':
+        r = role.get('r') or (role['d'] / 2 if 'd' in role else vals[0]); a['r'] = r
+    elif gen == 'sphere': a['r'] = role.get('r') or (role['d'] / 2 if 'd' in role else vals[0])
+    elif gen == 'cuboid':
+        if by and by.group(3): a['l'], a['w'], a['h'] = float(by.group(1)), float(by.group(2)), float(by.group(3))
+        elif len(vals) >= 3: a['l'], a['w'], a['h'] = role.get('l', vals[0]), role.get('w', vals[1]), role.get('h', vals[2])
+        elif len(vals) == 1: a['l'] = a['w'] = a['h'] = vals[0]
+    elif gen in ('cylinder', 'cone'):
+        r = role.get('r') or (role['d'] / 2 if 'd' in role else vals[0]); h = role.get('h') or (vals[1] if len(vals) > 1 else a.get('h', 8)); a['r'] = r; a['h'] = h
+        if gen == 'cone': a['l'] = role.get('s') or round(math.hypot(r, h), 2)
+    elif gen == 'pyramid':
+        if len(vals) >= 2: a['base'], a['l'] = vals[0], vals[1]
+    if gen in ('rect', 'triangle', 'circle', 'cuboid', 'cylinder', 'cone', 'sphere', 'pyramid'): a['unit'] = unit
+    return a
+
+# ------------------------------------------------------------------ scale bars, data charts and distance-time graphs read from the example
+def scalebar(cm=3.0, per=5.0, unit='m', title='', real=None):
+    """a scale drawn as two rulers: the drawing in centimetres above, the ground in metres or kilometres below"""
+    c = Cv(); x0 = 120; n = int(math.ceil(max(cm, 3.0))) + 1; u = min(110.0, 700.0 / n)
+    if title: c.title(title)
+    y1, y2 = 190, 400
+    c.text((60, y1 - 60), 'drawing', 34, BL, 'lm'); c.text((60, y2 - 60), 'ground', 34, GR, 'lm')
+    for yy, col, step, lab in ((y1, BL, 1.0, 'cm'), (y2, GR, per, unit)):
+        c.line((x0, yy), (x0 + n * u, yy), col, 7)
+        for i in range(n + 1):
+            x = x0 + i * u; c.line((x, yy - 18), (x, yy + 18), col, 5)
+            c.text((x, yy + 46), ('%g' % round(i * step, 3)).replace('-', M), 28, col)
+        c.text((x0 + n * u + 54, yy), lab, 30, col)
+    c.line((x0, y1 - 38), (x0 + cm * u, y1 - 38), OR, 11); c.text((x0 + cm * u / 2, y1 - 82), '%g cm' % cm, 40, OR)
+    rl = real if real is not None else cm * per
+    c.line((x0, y2 - 38), (x0 + cm * u, y2 - 38), PK, 11); c.text((x0 + cm * u / 2, y2 - 82), '%g %s' % (round(rl, 3), unit), 40, PK)
+    c.dash((x0 + cm * u, y1 - 38), (x0 + cm * u, y2 - 38), GY, 4, 16)
+    c.text((500, 560), '1 cm on the drawing = %g %s on the ground' % (per, unit), 34, PU)
+    return c.im
+
+def _scale_spec(q):
+    t = q.replace(M, '-').replace(chr(160), ' ').replace(chr(8239), '').replace(' 000', '000')
+    per = unit = None
+    m = re.search(r'1\s*cm\s*(?:to|:|=|represents|stands for)\s*(\d+(?:\.\d+)?)\s*(km|m)\b', t)
+    if m: per, unit = float(m.group(1)), m.group(2)
+    m2 = re.search(r'1\s*:\s*(\d+)', t)
+    if per is None and m2:
+        m_ = int(m2.group(1)) / 100.0
+        per, unit = (m_ / 1000.0, 'km') if m_ >= 1000 else (m_, 'm')
+    rest = re.sub(r'1\s*cm\s*(?:to|:|=|represents|stands for)\s*\d+(?:\.\d+)?\s*(?:km|m)\b', ' ', t)
+    cmv = re.search(r'(\d+(?:\.\d+)?)\s*cm\b', rest)
+    real = None
+    if per is not None and unit:
+        mr = re.search(r'(\d+(?:\.\d+)?)\s*' + unit + r'\b', rest)
+        if mr: real = float(mr.group(1))
+    if per is None:
+        mm = re.search(r'(\d+(?:\.\d+)?)\s*m\b[^.]*?(\d+(?:\.\d+)?)\s*cm', t)
+        if mm: real, c_ = float(mm.group(1)), float(mm.group(2)); return dict(cm=c_, per=round(real / c_, 3), unit='m', real=real)
+        return None
+    if cmv: return dict(cm=float(cmv.group(1)), per=per, unit=unit)
+    if real is not None: return dict(cm=round(real / per, 3), per=per, unit=unit, real=real)
+    return dict(cm=3.0, per=per, unit=unit)
+
+def _data_spec(q):
+    """bar chart data from the question: classes with frequencies, or named categories with values"""
+    t = q.replace(M, '-').replace('–', '-')
+    cl = re.findall(r'(\d+)\s*-\s*(\d+)\s*(?:\(f\s*=\s*(\d+)\)|has (\d+)|had (\d+))', t)
+    if len(cl) >= 2: return dict(labels=['%s-%s' % (a, b) for a, b, *_ in cl], values=[int(x or y or z) for a, b, x, y, z in cl], title='Frequency')
+    cat = re.findall(r'(?:^|[:,]\s*|and\s+|shows?\s+|chose\s+)([A-Za-z][A-Za-z ]{1,14}?)\s+(\d+(?:\.\d+)?)(?:\s*(?:mm|°|cm|km|%))?(?=\s*[,.;]|\s+and\b|$)', t)
+    seen = []
+    for a, b in cat:
+        if a.strip().lower() in ('find', 'is', 'and', 'the', 'of', 'than') or float(b) > 1000: continue
+        if a.strip() not in [x[0] for x in seen]: seen.append((a.strip(), float(b)))
+    if len(seen) >= 3: return dict(labels=[a for a, b in seen], values=[b for a, b in seen], title='')
+    ch = re.findall(r'(\d+) chose ([a-z]+)', t)
+    if len(ch) >= 2: return dict(labels=[b for a, b in ch], values=[float(a) for a, b in ch], title='')
+    mt = re.search(r'Monday to Friday[^:]*:\s*((?:\d+(?:\.\d+)?(?:,\s*)?)+)', t)
+    if mt:
+        v = [float(x) for x in re.findall(r'\d+(?:\.\d+)?', mt.group(1))]
+        if len(v) >= 3: return dict(labels=['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'][:len(v)], values=v, title='')
+    if re.search(r'mean|median|mode|scored', t, re.I):
+        head = re.split(r'\.\s|Find|find', t)[0]
+        nums = re.findall(r'(?<![\w.])(\d+(?:\.\d+)?)(?![\w.])', head)
+        if len(nums) >= 4:
+            v = [float(x) for x in nums[:12]]
+            return dict(labels=[str(i + 1) for i in range(len(v))], values=v, title='the values')
+    return None
+
+def _dt_spec(q):
+    t = q.replace(M, '-').replace('½', '.5')
+    pr = re.findall(r'\(\s*(\d+(?:\.\d+)?)\s*(?:h|s|min|hours|seconds)?\s*,\s*(\d+(?:\.\d+)?)\s*(?:km/h|km|m/s|m)?\s*\)', t)
+    vel = bool(re.search(r'velocity|speed-time|m/s', t))
+    if len(pr) >= 2:
+        return dict(points=[(float(a), float(b)) for a, b in pr], xl='time (s)' if vel else 'time (h)', yl='speed (m/s)' if vel else 'distance (km)', title='')
+    segs = re.findall(r'(\d+(?:\.\d+)?)\s*km\s*(?:in|for)\s*(?:the )?(?:first |next )?(\d+(?:\.\d+)?)?\s*(?:hours?|h)\b', t)
+    if len(segs) >= 2:
+        pts = [(0.0, 0.0)]
+        for d, h in segs: pts.append((pts[-1][0] + float(h or 1), pts[-1][1] + float(d)))
+        return dict(points=pts, xl='time (h)', yl='distance (km)', title='')
+    segs = re.findall(r'(\d+(?:\.\d+)?)\s*km/h\s*for\s*(\d+(?:\.\d+)?)\s*hours?', t)
+    if len(segs) >= 2:
+        pts = [(0.0, 0.0)]
+        for v, h in segs: pts.append((pts[-1][0] + float(h), pts[-1][1] + float(v) * float(h)))
+        return dict(points=pts, xl='time (h)', yl='distance (km)', title='')
+    m = re.search(r'steady (\d+(?:\.\d+)?) m/s for (\d+(?:\.\d+)?) s', t)
+    if m: v, d = float(m.group(1)), float(m.group(2)); return dict(points=[(0, v), (d, v)], xl='time (s)', yl='speed (m/s)', title='')
+    m = re.search(r'accelerates from 0 to (\d+(?:\.\d+)?) m/s in (\d+(?:\.\d+)?) s, moves at \d+(?:\.\d+)? m/s for (\d+(?:\.\d+)?) s, then slows to rest in (\d+(?:\.\d+)?) s', t)
+    if m: v, a, b, c_ = (float(x) for x in m.groups()); return dict(points=[(0, 0), (a, v), (a + b, v), (a + b + c_, 0)], xl='time (s)', yl='speed (m/s)', title='')
+    return None
+
+
+def _axis_spec(q):
+    """choosing a scale for a graph axis: the axis in centimetres above, the values below"""
+    t = q.replace(M, '-').replace(chr(160), ' ').replace(chr(8239), '').replace(' 000', '000')
+    m = re.search(r'1\s*cm\s*:\s*(\d+(?:\.\d+)?)\s*(km|m|kg|litres|min|s|h)?', t)
+    pt = re.search(r'(\d+(?:\.\d+)?)\s*cm (?:up|along|from the origin)', t)
+    if m and pt: return dict(cm=float(pt.group(1)), per=float(m.group(1)), unit=m.group(2) or '')
+    m = re.search(r'(?:from )?0 to (?:Ksh )?(\d+(?:\.\d+)?)(?: hours| km/h|)?[^.]*?(\d+(?:\.\d+)?)\s*cm', t)
+    if m:
+        hi, k = float(m.group(1)), float(m.group(2)); per = hi / k
+        un = 'Ksh' if 'Ksh' in t else ('hours' if 'hours' in t else ('km/h' if 'km/h' in t else ''))
+        pt2 = re.search(r'(\d+(?:\.\d+)?)\s*cm (?:from the origin|along)|at (\d+(?:\.\d+)?)\s*cm', t)
+        cm = float((pt2.group(1) or pt2.group(2))) if pt2 else k
+        return dict(cm=cm, per=round(per, 4), unit=un)
+    m = re.search(r'(?:values of y )?from 0 to (\d+(?:\.\d+)?)[^.]*?(\d+(?:\.\d+)?)\s*cm', t)
+    return None
+
+def example_extra(grade, mid, q):
+    """a per-example diagram (gen, args) for scale, data and graph questions; None when the question has none"""
+    if not q: return None
+    if (grade, mid) == (9, '4-1') and re.search(r'scale|axis', q):
+        a_ = _axis_spec(q)
+        if a_: return ('scalebar', dict(cm=a_['cm'], per=a_['per'], unit=a_['unit'] or 'units', real=None))
+    if (grade, mid) == (9, '4-2'):
+        fs = _field_spec(q)
+        if fs: return ('fieldbook', dict(L=fs['L'], offs=fs['offs']))
+    if (grade, mid) in ((8, '4-3'), (9, '4-2')):
+        sp = _scale_spec(q)
+        if sp and re.search(r'scale|map|plan|drawing|drawn', q, re.I) and not re.search(r'bearing', q): return ('scalebar', dict(cm=sp['cm'], per=sp['per'], unit=sp['unit'], real=sp.get('real')))
+    if (grade, mid) == (9, '4-2'):
+        fs = _field_spec(q)
+        if fs: return ('fieldbook', dict(L=fs['L'], offs=fs['offs']))
+    if (grade, mid) in ((8, '5-1'), (9, '5-1')):
+        d = _data_spec(q)
+        if d: return ('bars', dict(labels=d['labels'], values=d['values'], title=d['title']))
+    if (grade, mid) == (9, '3-4'):
+        d = _dt_spec(q)
+        if d: return ('dtgraph', d)
+    return None
+
+def fieldbook(L=100.0, offs=((0, 0), (30, 40), (70, 60), (100, 0)), unit='m', title='A survey: baseline and offsets'):
+    """a field-book survey: the baseline with its offsets (distances at right angles), joined to show the shape of the plot"""
+    c = Cv(); x0, x1, yb = 110, 900, 470; mo = max(o for p_, o in offs) or 1; ky = min(300.0 / mo, 8.0 * 800 / max(L, 1)); kx = (x1 - x0) / float(L)
+    ky = min(ky, 320.0 / mo)
+    if title: c.title(title)
+    P = lambda d, o: (x0 + d * kx, yb - o * ky)
+    c.line((x0 - 20, yb), (x1 + 20, yb), INK, 7)
+    for d, o in offs:
+        c.dot(P(d, 0), BL, 11); c.text((P(d, 0)[0], yb + 40), '%g' % d, 28, BL)
+        if o: c.line(P(d, 0), P(d, o), GR, 6); c.text((P(d, o)[0] + (14 if d < L / 2 else -14), (P(d, 0)[1] + P(d, o)[1]) / 2), '%g' % o, 30, GR, 'lm' if d < L / 2 else 'rm')
+    c.d.line([P(d, o) for d, o in offs], fill=OR, width=8)
+    c.text(((x0 + x1) / 2, yb + 86), 'baseline %g %s' % (L, unit), 32, INK)
+    return c.im
+GEN_FIELD = fieldbook
+
+def _field_spec(q):
+    t = q.replace(M, '-').replace(chr(160), ' ')
+    mL = re.search(r'[Bb]aseline(?: [A-Z]{2})?\s*(?:=|is|of)?\s*(\d+(?:\.\d+)?)\s*m', t)
+    if mL:
+        L = float(mL.group(1)); offs = []
+        for off, a, d, pos in re.findall(r'(\d+(?:\.\d+)?)\s*(?:m\b)?\s*at\s*(?:(A)\b|(D)\b|(\d+(?:\.\d+)?)\s*m)', t):
+            offs.append((0.0 if a else (L if d else float(pos)), float(off)))
+        if len(offs) >= 2: return dict(L=L, offs=sorted(offs))
+        me = re.search(r'offset of (\d+(?:\.\d+)?)\s*m at the end', t)
+        if me: return dict(L=L, offs=[(0.0, 0.0), (L, float(me.group(1)))])
+    m2 = re.search(r'[Tt]wo offsets (\d+(?:\.\d+)?)\s*m and (\d+(?:\.\d+)?)\s*m are (\d+(?:\.\d+)?)\s*m apart', t) or re.search(r'[Oo]ffsets of (\d+(?:\.\d+)?)\s*m and (\d+(?:\.\d+)?)\s*m are taken (\d+(?:\.\d+)?)\s*m apart', t)
+    if m2: a, b, d = (float(x) for x in m2.groups()); return dict(L=d, offs=[(0.0, a), (d, b)])
+    return None
+
+GEN['scalebar'] = scalebar
+GEN['fieldbook'] = fieldbook
+PLOT = {(9, '4-1'), (9, '2-2'), (8, '4-2')}      # modules about graphs: every example is drawn with its own points and lines (plotspec.py)
+def plot_spec(grade, mid, q, ans, steps):
+    if (grade, mid) not in PLOT or not q: return None
+    import plotspec
+    sp = plotspec.parse(q, steps or [], ans, loose=True)
+    if not sp: return None
+    return ('grid', dict(xr=sp['xr'], yr=sp['yr'], xs=sp['xs'], ys=sp['ys'], lines=sp['lines'], pts=sp['pts'], curves=sp['curves'], join=sp['join']))
+
+def example_spec(grade, mid, t, q, ans, name='', steps=None):
+    ps = plot_spec(grade, mid, q, ans, steps)
+    if ps: return ps
+    ex = example_extra(grade, mid, q)
+    if ex: return ex
+    if grade == 9 and (mid, t) in FORM and mid not in ('1-1',): sp = FORM[(mid, t)]
+    else: sp = spec(grade, mid, t, q, ans, name)
+    return (sp[0], _fit_dims(sp[0], sp[1], q)) if q else sp

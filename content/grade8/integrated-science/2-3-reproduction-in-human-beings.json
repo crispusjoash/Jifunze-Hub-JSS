@@ -71,7 +71,7 @@
        "title": "The Menstrual Cycle and Related Challenges",
        "beats": [
         {
-         "say": "Look at these pictures: Calendar, Egg. They show real examples that connect to this topic.",
+         "say": "Look at this picture: Calendar. It shows real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -97,7 +97,7 @@
           {
            "o": "im",
            "src": "x_calendar",
-           "x": 70,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -105,24 +105,7 @@
           {
            "o": "w",
            "t": "Calendar",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_egg",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Egg",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -253,7 +236,7 @@
          "full": "Around day 14 an egg is released from an ovary into the oviduct (fallopian tube): this is ovulation. Days 15 to 28: the lining stays thick, ready for a fertilised egg. If the egg is not fertilised, the lining breaks down and a new cycle begins. Challenges: irregular periods, where the cycle length changes, especially in the first years; irregular or heavy bleeding; pain in the lower abdomen (period pain), headaches, tiredness and mood changes; and missed periods, which may be caused by pregnancy, stress, illness or poor diet."
         },
         {
-         "say": "Pictures for this part: Brain.",
+         "say": "Pictures for this part: A cycle.",
          "ops": [
           {
            "o": "w",
@@ -278,7 +261,7 @@
           },
           {
            "o": "im",
-           "src": "x_brain",
+           "src": "x_arrowcycle",
            "x": 360,
            "y": 140,
            "w": 560,
@@ -286,7 +269,7 @@
           },
           {
            "o": "w",
-           "t": "Brain",
+           "t": "A cycle",
            "x": 640.0,
            "y": 470,
            "s": 34,
@@ -303,7 +286,44 @@
        "type": "board",
        "ld": 1,
        "title": "Draw it: The female reproductive system",
-       "beats": []
+       "beats": [
+        {
+         "say": "This is the finished drawing with all its labels. Copy it into your exercise book with a pencil.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: The female reproductive system",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_female_repro",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        }
+       ]
       },
       {
        "type": "board",
@@ -1306,11 +1326,11 @@
        "title": "The Menstrual Cycle and Related Challenges",
        "pics": [
         {
-         "img": "x_calendar",
-         "label": "Calendar",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "img": "ld_female_repro",
+         "label": "Draw it: The female reproductive system",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -1339,7 +1359,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 3",
-        "diagram": "ld_female_repro",
+        "diagram": "x_calendar",
         "alabel": "Answer",
         "steps": [
          {
@@ -1375,7 +1395,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 3",
-        "diagram": "ld_female_repro",
+        "diagram": "x_calendar",
         "alabel": "Answer",
         "steps": [
          {
@@ -1407,7 +1427,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 3 of 3",
-        "diagram": "ld_female_repro",
+        "diagram": "x_calendar",
         "alabel": "Answer",
         "steps": [
          {
@@ -1501,46 +1521,25 @@
           {
            "k": "fig",
            "auto": 1,
+           "ld": 1,
+           "big": true,
+           "cap": "Draw it: The female reproductive system",
+           "imgs": [
+            {
+             "img": "ld_female_repro",
+             "cap": "The finished drawing with labels"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
            "apic": 1,
            "cap": "Pictures: Stages 1",
            "imgs": [
             {
              "img": "x_calendar",
              "cap": "Calendar"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: The female reproductive system",
-           "imgs": [
-            {
-             "img": "ld_female_repro_s1",
-             "cap": "Step 1"
-            },
-            {
-             "img": "ld_female_repro_s2",
-             "cap": "Step 2"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: The female reproductive system (continued)",
-           "imgs": [
-            {
-             "img": "ld_female_repro_s3",
-             "cap": "Step 3"
-            },
-            {
-             "img": "ld_female_repro",
-             "cap": "The finished drawing with labels"
             }
            ]
           },
@@ -1558,6 +1557,18 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Ovulation and challenges.</b> Around day 14 an egg is released from an ovary into the oviduct (fallopian tube): this is ovulation. Days 15 to 28: the lining stays thick, ready for a fertilised egg. If the egg is not fertilised, the lining breaks down and a new cycle begins. Challenges: irregular periods, where the cycle length changes, especially in the first years; irregular or heavy bleeding; pain in the lower abdomen (period pain), headaches, tiredness and mood changes; and missed periods, which may be caused by pregnancy, stress, illness or poor diet."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Ovulation and challenges",
+           "imgs": [
+            {
+             "img": "x_arrowcycle",
+             "cap": "A cycle"
+            }
+           ]
           },
           {
            "k": "dia",
@@ -1884,7 +1895,7 @@
          "full": "Managing pain and other challenges: use a warm (not hot) water bottle on the lower belly; exercise lightly and rest; drink water and eat a balanced diet with iron-rich foods such as green vegetables, beans and liver to prevent anaemia; take pain relief only as advised by an adult or a health worker; talk to a trusted adult, a teacher or a school nurse; and visit a health centre if the bleeding is very heavy, very painful, very irregular, or if periods stop. Periods are natural, and there is no need to be shy. Support one another, and avoid teasing."
         },
         {
-         "say": "Pictures for this part: Balanced plate, Anvil.",
+         "say": "Pictures for this part: Balanced plate.",
          "ops": [
           {
            "o": "w",
@@ -1910,7 +1921,7 @@
           {
            "o": "im",
            "src": "x_plate",
-           "x": 70,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -1918,24 +1929,7 @@
           {
            "o": "w",
            "t": "Balanced plate",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_anvil",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Anvil",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -3293,22 +3287,22 @@
        "title": "Managing the Menstrual Cycle and Challenges",
        "pics": [
         {
-         "img": "x_shield",
-         "label": "Shield",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
          "img": "x_hands",
          "label": "Helping hands",
-         "x": 330,
+         "x": 20,
          "y": 20,
          "w": 290
         },
         {
          "img": "x_calendar",
          "label": "Calendar",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_plate",
+         "label": "Balanced plate",
          "x": 175,
          "y": 240,
          "w": 290
@@ -3334,7 +3328,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 3",
-        "diagram": "x_shield",
+        "diagram": "x_arrowcycle",
         "alabel": "Answer",
         "steps": [
          {
@@ -3370,7 +3364,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 3",
-        "diagram": "x_shield",
+        "diagram": "x_plate",
         "alabel": "Answer",
         "steps": [
          {
@@ -3406,7 +3400,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 3 of 3",
-        "diagram": "x_shield",
+        "diagram": "x_arrowcycle",
         "alabel": "Answer",
         "steps": [
          {
@@ -3728,51 +3722,6 @@
        "title": "Fertilisation and Implantation",
        "beats": [
         {
-         "say": "Look at this picture: Egg. It shows real examples that connect to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Fertilisation and Implantation",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            819,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_egg",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Egg",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
-        {
          "say": "Human reproduction needs a male sperm cell and a female egg cell. The male gametes (sperm) are made in the testes; they have a head and a tail for swimming.",
          "ops": [
           {
@@ -3893,7 +3842,7 @@
          "full": "The zygote divides repeatedly as it moves down the oviduct to the uterus, forming a ball of cells (a blastocyst). After about 6 to 7 days the ball of cells sinks into and attaches to the thick, soft lining of the uterus: this is implantation. The lining now does not break down, so the monthly period stops. The embryo grows, a placenta forms and the baby develops for about 9 months (40 weeks) and is then born. Missing a period may be a sign of pregnancy."
         },
         {
-         "say": "Pictures for this part: Calendar, A cycle.",
+         "say": "Pictures for this part: Calendar.",
          "ops": [
           {
            "o": "w",
@@ -3919,7 +3868,7 @@
           {
            "o": "im",
            "src": "x_calendar",
-           "x": 70,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -3927,24 +3876,7 @@
           {
            "o": "w",
            "t": "Calendar",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_arrowcycle",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "A cycle",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -3960,13 +3892,87 @@
        "type": "board",
        "ld": 1,
        "title": "Draw it: The female reproductive system",
-       "beats": []
+       "beats": [
+        {
+         "say": "This is the finished drawing with all its labels. Copy it into your exercise book with a pencil.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: The female reproductive system",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_female_repro",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        }
+       ]
       },
       {
        "type": "board",
        "ld": 1,
        "title": "Draw it: The male reproductive system",
-       "beats": []
+       "beats": [
+        {
+         "say": "This is the finished drawing with all its labels. Copy it into your exercise book with a pencil.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Draw it: The male reproductive system",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "ld_male_repro",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
+          }
+         ],
+         "clear": true,
+         "photo": true
+        }
+       ]
       },
       {
        "type": "board",
@@ -4483,18 +4489,11 @@
        "title": "Fertilisation and Implantation",
        "pics": [
         {
-         "img": "x_egg",
-         "label": "Egg",
-         "x": 20,
-         "y": 70,
-         "w": 290
-        },
-        {
-         "img": "x_calendar",
-         "label": "Calendar",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "img": "ld_female_repro",
+         "label": "Draw it: The female reproductive system",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -4526,7 +4525,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "ld_female_repro",
+        "diagram": "x_egg",
         "alabel": "Answer",
         "steps": [
          {
@@ -4562,7 +4561,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "ld_female_repro",
+        "diagram": "x_egg",
         "alabel": "Answer",
         "steps": [
          {
@@ -4667,27 +4666,6 @@
            "cap": "Draw it: The female reproductive system",
            "imgs": [
             {
-             "img": "ld_female_repro_s1",
-             "cap": "Step 1"
-            },
-            {
-             "img": "ld_female_repro_s2",
-             "cap": "Step 2"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: The female reproductive system (continued)",
-           "imgs": [
-            {
-             "img": "ld_female_repro_s3",
-             "cap": "Step 3"
-            },
-            {
              "img": "ld_female_repro",
              "cap": "The finished drawing with labels"
             }
@@ -4701,46 +4679,29 @@
           {
            "k": "fig",
            "auto": 1,
-           "apic": 1,
-           "cap": "Pictures: Fertilisation",
-           "imgs": [
-            {
-             "img": "x_egg",
-             "cap": "Egg"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
            "ld": 1,
            "big": true,
            "cap": "Draw it: The male reproductive system",
            "imgs": [
             {
-             "img": "ld_male_repro_s1",
-             "cap": "Step 1"
-            },
-            {
-             "img": "ld_male_repro_s2",
-             "cap": "Step 2"
+             "img": "ld_male_repro",
+             "cap": "The finished drawing with labels"
             }
            ]
           },
           {
            "k": "fig",
            "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: The male reproductive system (continued)",
+           "apic": 1,
+           "cap": "Pictures: Fertilisation",
            "imgs": [
             {
-             "img": "ld_male_repro_s3",
-             "cap": "Step 3"
+             "img": "x_cell",
+             "cap": "Cell"
             },
             {
-             "img": "ld_male_repro",
-             "cap": "The finished drawing with labels"
+             "img": "x_babyshoes",
+             "cap": "Baby shoes"
             }
            ]
           },
@@ -4818,7 +4779,8 @@
              "About 6 to 10 days later."
             ]
            ],
-           "a": "Ovulation, fertilisation, cell division, implantation"
+           "a": "Ovulation, fertilisation, cell division, implantation",
+           "img": "x_egg"
           },
           {
            "k": "wk",
@@ -4840,7 +4802,8 @@
              "So they look alike."
             ]
            ],
-           "a": "One zygote splits into two"
+           "a": "One zygote splits into two",
+           "img": "x_egg"
           }
          ]
         }
@@ -4928,51 +4891,6 @@
        "type": "board",
        "title": "Sexually Transmitted Infections: Symptoms and Prevention",
        "beats": [
-        {
-         "say": "Look at this picture: Calendar. It shows real examples that connect to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Sexually Transmitted Infections: Symptoms and Prevention",
-           "x": 60,
-           "y": 74,
-           "s": 44,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            1216,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_calendar",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Calendar",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
         {
          "say": "Sexually transmitted infections (STIs) are infections passed from one person to another mainly through sexual contact. Common STIs: HIV and AIDS, gonorrhoea, syphilis and herpes.",
          "ops": [
@@ -5092,16 +5010,23 @@
          ],
          "clear": true,
          "full": "Prevention: abstain from sex (the surest way), especially as a young person; be faithful to one uninfected partner when married; use condoms correctly if sexually active, as advised by health workers; avoid sharing needles, razors and other sharp objects; go for testing and counselling and treatment early; use only screened blood for transfusion; avoid alcohol and drugs, which lead to risky behaviour; resist peer pressure; and seek correct information. Mothers who have HIV can take medicine so that their babies are not infected. People with STIs should not be stigmatised; treat them with respect and care. A healthy reproductive system needs good hygiene and healthy choices."
-        },
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "ld": 1,
+       "title": "Draw it: The male reproductive system",
+       "beats": [
         {
-         "say": "Pictures for this part: Medicine, Camel.",
+         "say": "This is the finished drawing with all its labels. Copy it into your exercise book with a pencil.",
          "ops": [
           {
            "o": "w",
-           "t": "Prevention",
+           "t": "Draw it: The male reproductive system",
            "x": 60,
            "y": 74,
-           "s": 54,
+           "s": 44,
            "c": "yellow"
           },
           {
@@ -5111,7 +5036,7 @@
             94
            ],
            "b": [
-            311,
+            920,
             98
            ],
            "c": "yellow",
@@ -5119,49 +5044,17 @@
           },
           {
            "o": "im",
-           "src": "x_pills",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Medicine",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_camel",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Camel",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
+           "src": "ld_male_repro",
+           "x": 210,
+           "y": 106,
+           "w": 860,
+           "h": 430
           }
          ],
          "clear": true,
          "photo": true
         }
        ]
-      },
-      {
-       "type": "board",
-       "ld": 1,
-       "title": "Draw it: The male reproductive system",
-       "beats": []
       },
       {
        "type": "board",
@@ -5705,11 +5598,11 @@
        "title": "Sexually Transmitted Infections: Symptoms and Prevention",
        "pics": [
         {
-         "img": "x_shield",
-         "label": "Shield",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "img": "ld_male_repro",
+         "label": "Draw it: The male reproductive system",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -5741,7 +5634,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_shield",
+        "diagram": "x_pills",
         "alabel": "Answer",
         "steps": [
          {
@@ -5777,7 +5670,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_shield",
+        "diagram": "x_punct",
         "alabel": "Answer",
         "steps": [
          {
@@ -5933,27 +5826,6 @@
            "cap": "Draw it: The male reproductive system",
            "imgs": [
             {
-             "img": "ld_male_repro_s1",
-             "cap": "Step 1"
-            },
-            {
-             "img": "ld_male_repro_s2",
-             "cap": "Step 2"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: The male reproductive system (continued)",
-           "imgs": [
-            {
-             "img": "ld_male_repro_s3",
-             "cap": "Step 3"
-            },
-            {
              "img": "ld_male_repro",
              "cap": "The finished drawing with labels"
             }
@@ -6021,7 +5893,8 @@
              "Stops spreading."
             ]
            ],
-           "a": "Seek health care early and complete treatment"
+           "a": "Seek health care early and complete treatment",
+           "img": "x_pills"
           },
           {
            "k": "wk",
@@ -6047,7 +5920,8 @@
              "Blood spreads infection."
             ]
            ],
-           "a": "Abstinence, faithfulness, condoms, no sharing needles"
+           "a": "Abstinence, faithfulness, condoms, no sharing needles",
+           "img": "x_punct"
           }
          ]
         }

@@ -983,14 +983,14 @@
          "img": "x_copperwire",
          "label": "Copper wire",
          "x": 20,
-         "y": 70,
+         "y": 20,
          "w": 290
         },
         {
          "img": "x_tiles",
          "label": "Ceramic tiles",
          "x": 330,
-         "y": 70,
+         "y": 20,
          "w": 290
         }
        ],
@@ -1407,28 +1407,7 @@
          "t": "q",
          "h": "What does waste dumped near homes look like, and why is it a problem?",
          "kiq": false,
-         "b": [
-          {
-           "k": "lab",
-           "img": "pic:p-trash",
-           "cap": "Waste dumped near homes",
-           "w": 339,
-           "labels": [
-            {
-             "x": 0.45,
-             "y": 0.8,
-             "t": "Waste heap",
-             "d": "Mixed waste dumped on open ground. It attracts flies and rats."
-            },
-            {
-             "x": 0.3,
-             "y": 0.45,
-             "t": "Houses nearby",
-             "d": "People live right beside the waste, which risks disease and fire."
-            }
-           ]
-          }
-         ]
+         "b": []
         },
         {
          "t": "q",
@@ -1491,6 +1470,37 @@
          "a": "False."
         }
        ]
+      }
+     ]
+    },
+    {
+     "id": "ph_1",
+     "type": "lesson",
+     "title": "Waste in the locality",
+     "pages": [
+      {
+       "type": "explore",
+       "bg": "waste-compound",
+       "title": "Waste dumped near homes",
+       "img": {
+        "kind": "pic",
+        "key": "p-trash"
+       },
+       "parts": [
+        {
+         "label": "Waste heap",
+         "text": "Mixed waste dumped on open ground. It attracts flies and rats.",
+         "x": 0.45,
+         "y": 0.8
+        },
+        {
+         "label": "Houses nearby",
+         "text": "People live right beside the waste, which risks disease and fire.",
+         "x": 0.3,
+         "y": 0.45
+        }
+       ],
+       "credit": "Photo: Wikimedia Commons, CC BY 2.0"
       }
      ]
     },
@@ -2073,9 +2083,16 @@
         {
          "img": "x_handwash",
          "label": "Washing hands",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_lungs",
+         "label": "Lungs",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
        ],
        "steps": [
@@ -2098,9 +2115,16 @@
         {
          "img": "x_handwash",
          "label": "Washing hands",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 20,
+         "y": 70,
+         "w": 290
+        },
+        {
+         "img": "x_shovel",
+         "label": "Shovel",
+         "x": 330,
+         "y": 70,
+         "w": 290
         }
        ],
        "steps": [
@@ -3955,8 +3979,8 @@
        "title": "Key inquiry question",
        "pics": [
         {
-         "img": "x_recycle3",
-         "label": "Recycle",
+         "img": "x_river",
+         "label": "River",
          "x": 110,
          "y": 30,
          "w": 420
@@ -4394,57 +4418,11 @@
          "kiq": false,
          "b": [
           {
-           "k": "lab",
-           "img": "pic:p-bins",
-           "cap": "Separate bins for separate waste",
-           "w": 339,
-           "labels": [
-            {
-             "x": 0.2,
-             "y": 0.65,
-             "t": "Cans bin",
-             "d": "Drink cans go in their own bin so they can be recycled."
-            },
-            {
-             "x": 0.5,
-             "y": 0.65,
-             "t": "Bottles bin",
-             "d": "Glass and plastic bottles are collected separately."
-            },
-            {
-             "x": 0.8,
-             "y": 0.65,
-             "t": "Paper bin",
-             "d": "Clean paper is kept dry and sent for recycling."
-            }
-           ]
-          },
-          {
            "k": "ol",
            "items": [
             "Put <b>food and plant waste</b> in a heap or pit with leaves.",
             "<b>Turn</b> the heap and keep it <b>damp</b>.",
             "After some months it becomes <b>manure</b> for school and home gardens."
-           ]
-          },
-          {
-           "k": "lab",
-           "img": "pic:p-compost4",
-           "cap": "Compost bins",
-           "w": 339,
-           "labels": [
-            {
-             "x": 0.45,
-             "y": 0.55,
-             "t": "Compost bins",
-             "d": "Bins with air holes keep the heap warm and let air in."
-            },
-            {
-             "x": 0.8,
-             "y": 0.65,
-             "t": "Finished compost",
-             "d": "Dark crumbly compost feeds the soil and the crops."
-            }
            ]
           }
          ]
@@ -4539,6 +4517,85 @@
          "a": "False."
         }
        ]
+      }
+     ]
+    },
+    {
+     "id": "ph_2",
+     "type": "lesson",
+     "title": "Sorting and composting",
+     "pages": [
+      {
+       "type": "explore",
+       "bg": "recycling-yard",
+       "title": "Sorting bins",
+       "img": {
+        "kind": "pic",
+        "key": "p-bins"
+       },
+       "parts": [
+        {
+         "label": "Cans bin",
+         "text": "Drink cans go in their own bin so they can be recycled.",
+         "x": 0.2,
+         "y": 0.65
+        },
+        {
+         "label": "Bottles bin",
+         "text": "Glass and plastic bottles are collected separately.",
+         "x": 0.5,
+         "y": 0.65
+        },
+        {
+         "label": "Paper bin",
+         "text": "Clean paper is kept dry and sent for recycling.",
+         "x": 0.8,
+         "y": 0.65
+        }
+       ],
+       "credit": "Photo: Wikimedia Commons, CC BY 2.5"
+      },
+      {
+       "type": "explore",
+       "bg": "recycling-yard",
+       "title": "A compost pile",
+       "img": {
+        "kind": "pic",
+        "key": "p-compost"
+       },
+       "parts": [
+        {
+         "label": "Plant waste",
+         "text": "Grass, leaves and kitchen peelings rot down into compost.",
+         "x": 0.5,
+         "y": 0.5
+        }
+       ],
+       "credit": "Photo: Wikimedia Commons, CC0"
+      },
+      {
+       "type": "explore",
+       "bg": "recycling-yard",
+       "title": "Compost bins",
+       "img": {
+        "kind": "pic",
+        "key": "p-compost4"
+       },
+       "parts": [
+        {
+         "label": "Compost bins",
+         "text": "Bins with air holes keep the heap warm and let air in.",
+         "x": 0.45,
+         "y": 0.55
+        },
+        {
+         "label": "Finished compost",
+         "text": "Dark crumbly compost feeds the soil and the crops.",
+         "x": 0.8,
+         "y": 0.65
+        }
+       ],
+       "credit": "Photo: Wikimedia Commons, CC0"
       }
      ]
     },
@@ -5383,21 +5440,6 @@
             "It creates <b>jobs and income</b> in collection and recycling.",
             "It protects <b>animals, rivers and soil</b>.",
             "It shows <b>responsibility and care</b> for the community."
-           ]
-          }
-         ]
-        },
-        {
-         "t": "q",
-         "h": "How does handling waste properly help the environment?",
-         "kiq": false,
-         "b": [
-          {
-           "k": "ul",
-           "items": [
-            "It <b>conserves resources</b>: recycling and reusing save trees, water and energy",
-            "It <b>reduces climate change</b>: less methane from landfills means fewer greenhouse gases",
-            "It <b>preserves biodiversity</b>: less pollution protects the homes of plants and animals"
            ]
           }
          ]

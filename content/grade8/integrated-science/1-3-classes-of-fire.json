@@ -265,6 +265,51 @@
          ]
         },
         {
+         "say": "Pictures for this part: Solid, liquid and gas.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "FUEL",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            159,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_states",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Solid, liquid and gas",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "Step 4. At the bottom right write oxygen. A fire needs air, which has about 21% oxygen, to keep burning.",
          "ops": [
           {
@@ -333,11 +378,11 @@
        "title": "Causes of Fire and the Fire Triangle",
        "pics": [
         {
-         "img": "char:zuri:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_lightning",
+         "label": "Lightning",
+         "x": 110,
+         "y": 30,
+         "w": 420
         }
        ],
        "steps": [
@@ -362,14 +407,15 @@
         {
          "t": "<h4>The fire triangle</h4><ul class=\"pt\"><li>Fire controlling means breaking the triangle: cooling, starving or smothering</li></ul>"
         }
-       ]
+       ],
+       "photo": true
       },
       {
        "type": "npad",
        "title": "The fire triangle",
        "pics": [
         {
-         "img": "char:zuri:point",
+         "img": "char:amani:point",
          "label": "",
          "x": 231,
          "y": 11,
@@ -392,7 +438,8 @@
         {
          "t": "<ul class=\"pt\"><li>Step 5</li><li>Remove any one side and the fire goes out</li><li>Cooling removes heat, starving removes fuel, and smothering removes oxygen</li></ul>"
         }
-       ]
+       ],
+       "photo": true
       }
      ]
     },
@@ -491,8 +538,106 @@
             "A fire needs <b>heat, fuel and oxygen</b> (fire triangle).",
             "Remove one side to <b>stop</b> the fire."
            ]
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>Causes of fire.</b> Fire is burning, or combustion, a fast reaction of a fuel with oxygen that gives out heat and light. Causes of fire in nature: lightning, which strikes trees and dry grass; volcanic eruptions; the sun's heat on dry grass or glass pieces; friction of dry branches in strong wind; and spontaneous burning of piles of dry materials. Human causes: careless use of fire and cooking, cigarettes, bush burning, electrical faults, faulty gas cylinders, arson and leaving flammables near heat."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Causes of fire",
+           "imgs": [
+            {
+             "img": "x_volcano",
+             "cap": "Volcano"
+            },
+            {
+             "img": "x_lightning",
+             "cap": "Lightning"
+            }
+           ]
+          },
+          {
+           "k": "ul",
+           "auto": 1,
+           "items": [
+            "lightning and volcanoes",
+            "hot sun on dry grass",
+            "friction of dry branches",
+            "careless use of fire; electrical faults; arson"
+           ]
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>The fire triangle.</b> The fire triangle shows what a fire needs: heat, fuel and oxygen. If any one is taken away, the fire goes out. This is how fire spreads and how we stop it: dry grass (fuel), wind (more oxygen) and heat make a bush fire spread fast; wet ground, cleared firebreaks and no wind slow it. Fire controlling means breaking the triangle: cooling, starving or smothering."
+          },
+          {
+           "k": "ul",
+           "auto": 1,
+           "items": [
+            "fire needs heat, fuel and oxygen",
+            "dry grass and wind spread fire",
+            "remove one side to stop a fire",
+            "cooling, starving, smothering"
+           ]
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>The fire triangle.</b> The fire triangle shows the three things that every fire needs. Step 1. Draw a triangle with three corners."
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>HEAT.</b> Step 2. At the top write heat. A fire needs heat to start, such as a spark, a flame, friction or hot surface."
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>FUEL.</b> Step 3. At the bottom left write fuel. A fuel is anything that can burn: wood, paper, cloth, petrol, gas or cooking oil."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: FUEL",
+           "imgs": [
+            {
+             "img": "x_states",
+             "cap": "Solid, liquid and gas"
+            }
+           ]
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>OXYGEN.</b> Step 4. At the bottom right write oxygen. A fire needs air, which has about 21% oxygen, to keep burning."
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>remove one side: the fire stops.</b> Step 5. Remove any one side and the fire goes out. Cooling removes heat, starving removes fuel, and smothering removes oxygen."
+          },
+          {
+           "k": "dia",
+           "auto": 1,
+           "cap": "Key points: remove one side: the fire stops",
+           "d": {
+            "type": "hub",
+            "centre": "remove one side: the fire stops",
+            "items": [
+             "cool: remove heat",
+             "starve: remove fuel",
+             "smother: remove oxygen"
+            ]
+           }
           }
-         ]
+         ],
+         "full": 1
         },
         {
          "t": "q",
@@ -632,6 +777,51 @@
        "title": "Classes of Fire",
        "beats": [
         {
+         "say": "Look at this picture: Fire extinguisher. It shows real examples that connect to this topic.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Classes of Fire",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            438,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_fireext",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Fire extinguisher",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "Fires are grouped into classes according to the fuel. Class A: solid materials such as wood, paper, cloth and grass. Class B: flammable liquids such as petrol, paraffin, oil and paint.",
          "ops": [
           {
@@ -750,6 +940,51 @@
          ],
          "clear": true,
          "full": "Knowing the class helps us to choose the right way to put out the fire. Wrong choices can make a fire worse: water on a petrol or cooking oil fire spreads the burning fuel, and water on an electrical fire can cause shocks. Examples: a burning school desk is Class A; a burning petrol spill is Class B; a leaking gas cooker is Class C; a burning pan of oil is Class F; a burning sparking socket is Electrical. Think of the right control, and rights to safety information on flammable substances: labels and warning signs."
+        },
+        {
+         "say": "Pictures for this part: Solid, liquid and gas.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Choosing the right control",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            717,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_states",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Solid, liquid and gas",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       }
@@ -765,11 +1000,25 @@
        "title": "Classes of Fire",
        "pics": [
         {
-         "img": "char:zuri:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_fireext",
+         "label": "Fire extinguisher",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_alufoil",
+         "label": "Aluminium foil",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_states",
+         "label": "Solid, liquid and gas",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
        ],
        "steps": [
@@ -788,7 +1037,8 @@
         {
          "t": "<h4>Choosing the right control</h4><ul class=\"pt\"><li><b>Example</b>s (continued):<ul><li>a burning sparking socket is Electrical</li></ul></li><li>Think of the right control, and rights to safety information on flammable substances: labels and warning signs</li></ul>"
         }
-       ]
+       ],
+       "photo": true
       }
      ]
     },
@@ -928,8 +1178,68 @@
              "A pan of oil on fire"
             ]
            ]
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>The classes.</b> Fires are grouped into classes according to the fuel. Class A: solid materials such as wood, paper, cloth and grass. Class B: flammable liquids such as petrol, paraffin, oil and paint. Class C: flammable gases such as LPG (cooking gas), methane and acetylene. Class D: metals such as magnesium, sodium and aluminium powder. Class E (in some systems): fires involving electrical equipment. Class F: cooking oil and fat fires in kitchens."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: The classes",
+           "imgs": [
+            {
+             "img": "x_fireext",
+             "cap": "Fire extinguisher"
+            }
+           ]
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>Choosing the right control.</b> Knowing the class helps us to choose the right way to put out the fire. Wrong choices can make a fire worse: water on a petrol or cooking oil fire spreads the burning fuel, and water on an electrical fire can cause shocks. Examples: a burning school desk is Class A; a burning petrol spill is Class B; a leaking gas cooker is Class C; a burning pan of oil is Class F; a burning sparking socket is Electrical. Think of the right control, and rights to safety information on flammable substances: labels and warning signs."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Choosing the right control",
+           "imgs": [
+            {
+             "img": "x_states",
+             "cap": "Solid, liquid and gas"
+            }
+           ]
+          },
+          {
+           "k": "ul",
+           "auto": 1,
+           "items": [
+            "the class decides the control",
+            "water on oil or petrol spreads the fire",
+            "water on electrical fire is dangerous",
+            "read labels and warning signs"
+           ]
+          },
+          {
+           "k": "dia",
+           "auto": 1,
+           "cap": "Key points: The classes",
+           "d": {
+            "type": "hub",
+            "centre": "The classes",
+            "items": [
+             "A: wood, paper, cloth",
+             "B: petrol, paraffin, oil",
+             "C: LPG and other gases",
+             "D: metals; E: electrical; F: cooking oil"
+            ]
+           }
           }
-         ]
+         ],
+         "full": 1
         }
        ],
        "exam": [
@@ -1196,6 +1506,51 @@
          "full": "Everyone has a right to be safe at school, at home and at work. We protect this right by keeping rubbish away so it cannot fuel a fire, installing smoke detectors and fire alarms, keeping fire fighting equipment ready, marking fire exits and keeping the escape routes clear, and training everyone with fire drills."
         },
         {
+         "say": "Pictures for this part: Fire extinguisher.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "The right to safety",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            540,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_fireext",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Fire extinguisher",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "We also have a right to information about flammable substances.",
          "ops": [
           {
@@ -1329,11 +1684,18 @@
        "title": "Fire Control and the Dangers of Fire",
        "pics": [
         {
-         "img": "char:zuri:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_fireext",
+         "label": "Fire extinguisher",
+         "x": 20,
+         "y": 70,
+         "w": 290
+        },
+        {
+         "img": "x_soil",
+         "label": "Soil layers",
+         "x": 330,
+         "y": 70,
+         "w": 290
         }
        ],
        "steps": [
@@ -1367,7 +1729,8 @@
         {
          "t": "<h4>Fire safety signs</h4><ul class=\"pt\"><li>A fire hose carries water at high pressure to put out a fire</li></ul>"
         }
-       ]
+       ],
+       "photo": true
       }
      ]
     },
@@ -1440,8 +1803,164 @@
             "<b>Prevent</b>: store flammables safely, switch off, keep exits clear.",
             "In a fire: <b>raise the alarm, leave, call the fire brigade</b>."
            ]
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>Controlling the classes.</b> Controlling fire: Class A fires can be put out with water (cooling) or foam. Class B fires need foam, dry powder, carbon dioxide or sand, never water. Class C fires: shut off the gas supply and use dry powder or carbon dioxide. Class D: use special dry powder; never use water. Electrical fires: switch off the power, then use carbon dioxide or dry powder, not water. Class F: smother with a fire blanket or damp cloth and a lid; never use water. Fire extinguishers are marked and colour-coded for the type they fight: water (red), foam (cream), dry powder (blue), carbon dioxide (black)."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Controlling the classes",
+           "imgs": [
+            {
+             "img": "x_fireext",
+             "cap": "Fire extinguisher"
+            },
+            {
+             "img": "x_soil",
+             "cap": "Soil layers"
+            }
+           ]
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>Dangers of fire.</b> Dangers of fires: loss of life and injuries through burns, smoke and shock; loss of homes, schools and property; destruction of forests, crops and wildlife habitats; air pollution and climate change from smoke and gases; soil erosion and loss of soil fertility after burning; floods after fires; and fear and trauma. Prevent fire: store flammables properly, switch off appliances, keep exits clear, never play with fire and have fire drills. In a fire, raise the alarm, leave, close doors, crawl low under smoke and do not go back inside. Call the fire brigade."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Dangers of fire",
+           "imgs": [
+            {
+             "img": "x_flame",
+             "cap": "Flame"
+            },
+            {
+             "img": "x_fireext",
+             "cap": "Fire extinguisher"
+            }
+           ]
+          },
+          {
+           "k": "ul",
+           "auto": 1,
+           "items": [
+            "burns, smoke and loss of life",
+            "loss of homes and property",
+            "destroys forests and wildlife; pollution"
+           ]
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>The right to safety.</b> Everyone has a right to be safe at school, at home and at work. We protect this right by keeping rubbish away so it cannot fuel a fire, installing smoke detectors and fire alarms, keeping fire fighting equipment ready, marking fire exits and keeping the escape routes clear, and training everyone with fire drills."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: The right to safety",
+           "imgs": [
+            {
+             "img": "x_fireext",
+             "cap": "Fire extinguisher"
+            }
+           ]
+          },
+          {
+           "k": "ul",
+           "auto": 1,
+           "items": [
+            "no rubbish build-up that can fuel a fire",
+            "smoke detectors, fire alarms or bells",
+            "extinguishers, hoses and sand ready",
+            "clear marked exits and regular fire drills"
+           ]
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>Information about flammable substances.</b> We also have a right to information about flammable substances. It tells us the fire and explosion hazards, which products are flammable, how to remove sources of ignition such as sparks, flames and hot surfaces, which safe labelled containers and protective clothing to use, and what to do in a fire or spill."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Information about flammable substances",
+           "imgs": [
+            {
+             "img": "x_fireext",
+             "cap": "Fire extinguisher"
+            },
+            {
+             "img": "x_soil",
+             "cap": "Soil layers"
+            }
+           ]
+          },
+          {
+           "k": "ul",
+           "auto": 1,
+           "items": [
+            "know which materials can burn",
+            "remove sparks, flames, hot surfaces",
+            "use labelled safety containers",
+            "know what to do in an emergency"
+           ]
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>Fire safety signs.</b> Fire safety signs help people act quickly. The assembly point sign shows where to gather. The fire exit sign shows the way out. The fire alarm sign shows where to raise the alarm. Other signs show where the extinguisher is, where the fire hose is, and where to make an emergency call. A fire hose carries water at high pressure to put out a fire."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Fire safety signs",
+           "imgs": [
+            {
+             "img": "x_fireext",
+             "cap": "Fire extinguisher"
+            },
+            {
+             "img": "x_soil",
+             "cap": "Soil layers"
+            }
+           ]
+          },
+          {
+           "k": "ul",
+           "auto": 1,
+           "items": [
+            "assembly point: where to gather",
+            "fire exit: the route out",
+            "alarm and emergency call points",
+            "extinguisher and fire hose signs"
+           ]
+          },
+          {
+           "k": "dia",
+           "auto": 1,
+           "cap": "Key points: Controlling the classes",
+           "d": {
+            "type": "hub",
+            "centre": "Controlling the classes",
+            "items": [
+             "A: water or foam",
+             "B: foam, powder, CO2, sand",
+             "C: shut off the gas; D: special powder",
+             "electrical: switch off, then CO2; F: blanket"
+            ]
+           }
           }
-         ]
+         ],
+         "full": 1
         },
         {
          "t": "q",

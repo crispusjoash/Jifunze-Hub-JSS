@@ -1271,7 +1271,7 @@
        "title": "Softwood",
        "pics": [
         {
-         "img": "char:zuri:point",
+         "img": "char:amani:point",
          "label": "",
          "x": 231,
          "y": 11,
@@ -1300,7 +1300,7 @@
        "title": "Hardwood",
        "pics": [
         {
-         "img": "char:zuri:point",
+         "img": "char:amani:point",
          "label": "",
          "x": 231,
          "y": 11,
@@ -1427,7 +1427,6 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 3",
-        "diagram": "x_calculator",
         "alabel": "Answer",
         "steps": [
          {
@@ -1459,7 +1458,6 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 3",
-        "diagram": "x_calculator",
         "alabel": "Answer",
         "steps": [
          {
@@ -1491,7 +1489,6 @@
        "pics": [],
        "work": {
         "title": "Worked example 3 of 3",
-        "diagram": "x_calculator",
         "alabel": "Answer",
         "steps": [
          {
@@ -1770,87 +1767,13 @@
          "t": "q",
          "h": "What are examples of softwood and hardwood?",
          "kiq": false,
-         "b": [
-          {
-           "k": "fig",
-           "cap": "Examples of wood and what they are used for",
-           "imgs": [
-            {
-             "img": "planks",
-             "cap": "Pine",
-             "d": "Softwood."
-            },
-            {
-             "img": "icon:log",
-             "cap": "Cypress",
-             "d": "Softwood."
-            },
-            {
-             "img": "chair",
-             "cap": "Mahogany",
-             "d": "Hardwood."
-            },
-            {
-             "img": "icon:log",
-             "cap": "Mvule",
-             "d": "Hardwood."
-            }
-           ]
-          }
-         ]
+         "b": []
         },
         {
          "t": "q",
          "h": "What are knots, grain and weathering?",
          "kiq": false,
-         "b": [
-          {
-           "k": "lab",
-           "img": "pic:p-grain",
-           "cap": "Wood grain",
-           "w": 340,
-           "labels": [
-            {
-             "x": 0.35,
-             "y": 0.3,
-             "t": "Knot",
-             "d": "A knot is where a branch once grew. It is hard and can weaken a plank."
-            },
-            {
-             "x": 0.8,
-             "y": 0.4,
-             "t": "Grain",
-             "d": "The lines of the grain show how the fibres run. Cut along the grain for strength."
-            },
-            {
-             "x": 0.7,
-             "y": 0.85,
-             "t": "Weathering",
-             "d": "Wood left outdoors turns grey and cracks, so it needs a finish to protect it."
-            }
-           ]
-          },
-          {
-           "k": "lab",
-           "img": "pic:p-planks",
-           "cap": "Sawn timber",
-           "w": 339,
-           "labels": [
-            {
-             "x": 0.7,
-             "y": 0.65,
-             "t": "Stack of timber",
-             "d": "Sawn timber is stacked with gaps for air so it can dry evenly."
-            },
-            {
-             "x": 0.18,
-             "y": 0.6,
-             "t": "Waste skip",
-             "d": "Off-cuts and waste wood go in a skip to be reused or disposed of safely."
-            }
-           ]
-          }
-         ]
+         "b": []
         },
         {
          "t": "q",
@@ -1878,8 +1801,7 @@
              "Calculate. Seasoned timber is about 12–15%."
             ]
            ],
-           "a": "20%, still too wet to use",
-           "img": "x_calculator"
+           "a": "20%, still too wet to use"
           },
           {
            "k": "wk",
@@ -1902,8 +1824,7 @@
              "Multiply."
             ]
            ],
-           "a": "2.3 kg",
-           "img": "x_calculator"
+           "a": "2.3 kg"
           },
           {
            "k": "wk",
@@ -1931,8 +1852,7 @@
              "Multiply."
             ]
            ],
-           "a": "0.015 m³; Ksh 450",
-           "img": "x_calculator"
+           "a": "0.015 m³; Ksh 450"
           }
          ]
         }
@@ -1951,6 +1871,67 @@
          "a": "False."
         }
        ]
+      }
+     ]
+    },
+    {
+     "id": "ph_1",
+     "type": "lesson",
+     "title": "Real wood",
+     "pages": [
+      {
+       "type": "explore",
+       "bg": "timber-yard",
+       "title": "Wood grain",
+       "img": {
+        "kind": "pic",
+        "key": "p-grain"
+       },
+       "parts": [
+        {
+         "label": "Knot",
+         "text": "A knot is where a branch once grew. It is hard and can weaken a plank.",
+         "x": 0.35,
+         "y": 0.3
+        },
+        {
+         "label": "Grain",
+         "text": "The lines of the grain show how the fibres run. Cut along the grain for strength.",
+         "x": 0.8,
+         "y": 0.4
+        },
+        {
+         "label": "Weathering",
+         "text": "Wood left outdoors turns grey and cracks, so it needs a finish to protect it.",
+         "x": 0.7,
+         "y": 0.85
+        }
+       ],
+       "credit": "Photo: Wikimedia Commons, CC0"
+      },
+      {
+       "type": "explore",
+       "bg": "timber-yard",
+       "title": "Sawn timber",
+       "img": {
+        "kind": "pic",
+        "key": "p-planks"
+       },
+       "parts": [
+        {
+         "label": "Stack of timber",
+         "text": "Sawn timber is stacked with gaps for air so it can dry evenly.",
+         "x": 0.7,
+         "y": 0.65
+        },
+        {
+         "label": "Waste skip",
+         "text": "Off-cuts and waste wood go in a skip to be reused or disposed of safely.",
+         "x": 0.18,
+         "y": 0.6
+        }
+       ],
+       "credit": "Photo: Wikimedia Commons, CC BY 3.0"
       }
      ]
     },
@@ -3472,6 +3453,43 @@
      ]
     },
     {
+     "id": "ph_2",
+     "type": "lesson",
+     "title": "From tree to timber",
+     "pages": [
+      {
+       "type": "explore",
+       "bg": "timber-yard",
+       "title": "A log on a cart",
+       "img": {
+        "kind": "pic",
+        "key": "p-log"
+       },
+       "parts": [
+        {
+         "label": "Log",
+         "text": "Trees are felled and cut into logs, which are taken to the sawmill.",
+         "x": 0.45,
+         "y": 0.4
+        },
+        {
+         "label": "Cart wheels",
+         "text": "Logs are heavy, so they are moved with carts, trucks or machines.",
+         "x": 0.35,
+         "y": 0.85
+        },
+        {
+         "label": "Worker",
+         "text": "Timber work is dangerous, so people need training and protective gear.",
+         "x": 0.82,
+         "y": 0.78
+        }
+       ],
+       "credit": "Photo: Wikimedia Commons, public domain"
+      }
+     ]
+    },
+    {
      "id": "t2q",
      "type": "quiz",
      "title": "Quick questions",
@@ -4806,8 +4824,8 @@
          "w": 290
         },
         {
-         "img": "x_house",
-         "label": "House",
+         "img": "x_shovel",
+         "label": "Shovel",
          "x": 330,
          "y": 70,
          "w": 290
@@ -5023,32 +5041,6 @@
          "kiq": false,
          "b": [
           {
-           "k": "fig",
-           "cap": "Uses of wood",
-           "imgs": [
-            {
-             "img": "chair",
-             "cap": "Furniture",
-             "d": "Chairs, tables and cupboards, made by carpenters."
-            },
-            {
-             "img": "planks",
-             "cap": "Construction",
-             "d": "Roof trusses, ceilings, doors and window frames."
-            },
-            {
-             "img": "icon:log",
-             "cap": "Fuel",
-             "d": "Firewood and charcoal used for cooking and heating."
-            },
-            {
-             "img": "planks",
-             "cap": "Packaging",
-             "d": "Crates and pallets for carrying goods."
-            }
-           ]
-          },
-          {
            "k": "table",
            "cols": [
             "Use",
@@ -5132,23 +5124,6 @@
           {
            "k": "p",
            "p": "Many trades use wood: <b>carpenters, builders, carvers and furniture makers</b>."
-          }
-         ]
-        },
-        {
-         "t": "q",
-         "h": "What else is wood used for in the community?",
-         "kiq": false,
-         "b": [
-          {
-           "k": "ul",
-           "items": [
-            "<b>Sporting goods</b>: cricket bats, hockey sticks and similar equipment; <b>garden tools</b>: handles for hoes, rakes and shovels",
-            "<b>Household items</b>: cutting boards, bowls, trays and <b>wooden utensils</b>, which do not scratch cookware",
-            "<b>Shelving and storage</b>, <b>windows and doors</b>, <b>flooring</b>, and <b>decorative items</b> such as picture frames",
-            "<b>Fencing</b>, and <b>formwork and shoring</b> that support concrete while a building is built",
-            "<b>Firewood</b>, fireplaces and mantels, and <b>baskets and wickerwork</b> woven from thin flexible pieces"
-           ]
           }
          ]
         },
@@ -6051,7 +6026,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_bed",
+        "diagram": "x_boat",
         "alabel": "Answer",
         "steps": [
          {
@@ -6079,7 +6054,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_bed",
+        "diagram": "x_boat",
         "alabel": "Answer",
         "steps": [
          {
@@ -6205,23 +6180,6 @@
         },
         {
          "t": "q",
-         "h": "Why is wood important in day-to-day life?",
-         "kiq": false,
-         "b": [
-          {
-           "k": "ul",
-           "items": [
-            "<b>Sustainable resource</b>: wood is renewable, because trees can be replanted and wood products recycled",
-            "<b>Transportation</b>: canoes, boats and vehicle parts use wood for its lightness and strength",
-            "<b>Insulation</b>: wood keeps homes warm in cold weather and cool in hot weather, saving energy",
-            "<b>Health benefits</b>: wooden furniture helps indoor air quality compared with synthetic materials",
-            "<b>Cultural importance</b>: wood is used in rituals, traditional artefacts and ceremonial items"
-           ]
-          }
-         ]
-        },
-        {
-         "t": "q",
          "h": "Worked examples",
          "kiq": false,
          "b": [
@@ -6242,7 +6200,7 @@
             ]
            ],
            "a": "Building and fuel",
-           "img": "x_bed"
+           "img": "x_boat"
           },
           {
            "k": "wk",
@@ -6262,7 +6220,7 @@
             ]
            ],
            "a": "Ksh 5 600",
-           "img": "x_bed"
+           "img": "x_boat"
           }
          ]
         }

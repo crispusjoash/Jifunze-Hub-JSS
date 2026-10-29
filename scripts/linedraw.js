@@ -27,13 +27,14 @@ const LB = (px, py, tx, ty, text, side = 'r') => {
 const H = { P, O, C, E, R, LN, PG, DASH, T, ARR, LB };
 
 const cats = fs.readdirSync(path.join(__dirname, 'linedraw')).filter((f) => /^c\d.*\.js$/.test(f)).sort().map((f) => require('./linedraw/' + f));
-const all = [].concat(...cats.map((c) => c(H)));
+const ONLY = process.env.ONLY ? new Set(process.env.ONLY.split(',')) : null;      // ONLY=kenya_map,africa_map redraws just those (the plan file is then merged, not rewritten)
+const all = [].concat(...cats.map((c) => c(H))).filter((d) => !ONLY || ONLY.has(d.key));
 const png = async (body, file, w = 900) => {
   const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="${w}" height="${Math.round(w * 300 / 600)}"><rect width="600" height="300" fill="#fff"/><g transform="translate(105 0)">${body}</g></svg>`;
   await sharp(Buffer.from(svg), { density: 96 }).png().toFile(path.join(OUT, file));
 };
 (async () => {
-  const plan = { drawings: {} }, seen = new Set(), sheet = [], miss = [];
+  const plan = ONLY ? JSON.parse(fs.readFileSync(PLAN, 'utf8')) : { drawings: {} }, seen = new Set(), sheet = [], miss = [];
   for (const d of all) {
     if (seen.has(d.key)) throw new Error('duplicate key ' + d.key); seen.add(d.key);
     const make = (lang) => { const missing = new Set(); const L = (t) => { if (lang !== 'sw') return t; if (SWD[t] === undefined) { missing.add(t); return t; } return SWD[t]; }; const r = d.draw(L, H); return { r, missing }; };

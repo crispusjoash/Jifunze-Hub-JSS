@@ -1,9 +1,17 @@
 // Maps, outlines and family trees (Social Studies, Kiswahili, English)
 module.exports = (h) => { const { P, O, C, E, R, LN, PG, DASH, T, ARR, LB } = h; return [
- { key: 'kenya_map', title: 'Outline map of Kenya', sw: true, sw_title: 'Ramani ya Kenya', rx: 'map of kenya|outline of kenya|lake victoria|lake turkana|mount kenya|physical features of kenya', rx_sw: 'ramani ya kenya|ziwa victoria|mlima kenya', draw: (L) => ({
-   layers: [PG('120,30 190,36 250,64 290,50 320,40 340,100 330,170 310,200 270,236 250,252 190,226 140,206 108,176 96,150 112,116 100,76', '#fff', 4),
-     O('M96,150 L330,150', 1.5) + E(86,176,24,18,'#fff') + E(172,66,12,22,'#fff',2,10), C(190,168,3.5,'#000') + C(270,236,3.5,'#000') + C(118,164,3.5,'#000') + C(152,158,3.5,'#000') + PG('196,138 206,152 186,152','#000',1) + O('M190,148 C230,150 260,170 296,210', 2)],
-   labels: [LB(190,168,150,284,L('Nairobi'),'r'), LB(270,236,330,256,L('Mombasa'),'r'), LB(152,158,30,190,L('Nakuru'),'l'), LB(118,164,30,232,L('Kisumu'),'l'), LB(86,176,30,262,L('Lake Victoria'),'l'), LB(172,66,60,20,L('Lake Turkana'),'l'), LB(201,146,260,120,L('Mt Kenya'),'r'), LB(330,200,350,280,L('Indian Ocean'),'l'), LB(240,160,350,60,L('Tana River'),'r'), LB(96,150,10,150,L('Equator'),'r')].map((x) => x) }) },
+ { key: 'kenya_map', title: 'Outline map of Kenya', sw: true, sw_title: 'Ramani ya Kenya', rx: 'map of kenya|outline of kenya|lake victoria|lake turkana|mount kenya|physical features of kenya', rx_sw: 'ramani ya kenya|ziwa victoria|mlima kenya', draw: (L) => {
+   // real border and lakes (Natural Earth, public domain; scripts/linedraw/kenya_data.json), towns placed by longitude / latitude
+   const KD = require('./kenya_data.json'), X = (lo) => +(100 + (lo - 33.9) * 26).toFixed(1), Y = (la) => +(25 + (5 - la) * 26).toFixed(1);
+   const town = (lo, la) => C(X(lo), Y(la), 3.5, '#000'), clip = `<defs><clipPath id="kc"><path d="${KD.outline}"/></clipPath></defs>`;
+   const lake = (d) => `<g clip-path="url(#kc)">${P(d, '#d9d9d9', 1.5)}</g>`;
+   const tana = O(`M${X(37.4)},${Y(-0.45)} C${X(38.4)},${Y(-0.4)} ${X(39.2)},${Y(-0.9)} ${X(39.6)},${Y(-1.6)} S${X(40.3)},${Y(-2.3)} ${X(40.5)},${Y(-2.5)}`, 2);
+   return {
+   layers: [clip + P(KD.outline, '#fff', 4), O(`M${X(33.9)},${Y(0)} L${X(41.9)},${Y(0)}`, 1.5) + lake(KD.victoria) + lake(KD.turkana),
+     town(36.82, -1.29) + town(39.67, -4.05) + town(34.76, -0.09) + town(36.07, -0.3) + PG(`${X(37.31)},${Y(0.1)} ${X(37.31) + 8},${Y(-0.3)} ${X(37.31) - 8},${Y(-0.3)}`, '#000', 1) + tana],
+   labels: [LB(X(36.82), Y(-1.29), 150, 284, L('Nairobi'), 'r'), LB(X(39.67), Y(-4.05), 330, 262, L('Mombasa'), 'r'), LB(X(36.07), Y(-0.3), 30, 190, L('Nakuru'), 'l'), LB(X(34.76), Y(-0.09), 30, 232, L('Kisumu'), 'l'),
+     LB(X(34.0), Y(-0.7), 30, 262, L('Lake Victoria'), 'l'), LB(X(36.0), Y(3.5), 40, 40, L('Lake Turkana'), 'l'), LB(X(37.31), Y(0.1), 340, 120, L('Mt Kenya'), 'r'), LB(X(40.9), Y(-3.4), 350, 288, L('Indian Ocean'), 'l'),
+     LB(X(39.6), Y(-1.6), 340, 190, L('Tana River'), 'r'), LB(X(34.2), Y(0), 10, 150, L('Equator'), 'r')] }; } },
  { key: 'africa_map', title: 'Outline map of Africa', rx: 'map of africa|outline of africa|continent of africa|sahara desert|nile river|equator|tropic of cancer', draw: (L) => ({
    layers: [PG('110,60 160,40 230,44 270,40 300,60 320,90 340,110 372,140 348,176 330,210 316,244 290,274 250,288 216,262 206,226 186,198 196,170 160,150 120,150 96,120 84,96', '#fff', 4),
      LN(80,176,380,176,1.5) + DASH('M80,100 L380,100') + DASH('M80,250 L380,250'), C(330,196,5,'#000') + E(200,96,60,16,'#fff',2) + O('M290,60 C300,100 296,130 290,160 C288,180 280,200 270,210', 3)],

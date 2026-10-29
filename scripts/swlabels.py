@@ -28,7 +28,7 @@ def patch(o):
 if __name__ == '__main__':
     R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content')
     tot = 0
-    for g in ('grade8', 'grade9'):
+    for g in ('grade7', 'grade8', 'grade9'):
         for f in glob.glob(os.path.join(R, g, 'kiswahili', '*-*.json')):
             m = json.load(open(f, encoding='utf-8')); c = patch(m)
             if c: json.dump(m, open(f, 'w', encoding='utf-8'), indent=1, ensure_ascii=False); tot += c

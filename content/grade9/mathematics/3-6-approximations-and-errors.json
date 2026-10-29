@@ -624,14 +624,6 @@
            "y": 135,
            "s": 30,
            "c": "yellow"
-          },
-          {
-           "o": "im",
-           "src": "g9c_numberline_ab005431",
-           "x": 850,
-           "y": 150,
-           "w": 380,
-           "h": 290
           }
          ],
          "clear": true
@@ -644,7 +636,7 @@
            "t": "Look at the tens digit: 3",
            "x": 90,
            "y": 229,
-           "s": 30,
+           "s": 34,
            "c": "blue"
           }
          ]
@@ -657,7 +649,7 @@
            "t": "3 is less than 5, so round down",
            "x": 90,
            "y": 279,
-           "s": 30,
+           "s": 34,
            "c": "orange"
           }
          ]
@@ -670,7 +662,7 @@
            "t": "4 536 ≈ 4 500",
            "x": 90,
            "y": 329,
-           "s": 30,
+           "s": 34,
            "c": "green"
           }
          ]
@@ -682,7 +674,7 @@
            "o": "bx",
            "x": 70,
            "y": 345,
-           "w": 740,
+           "w": 1000,
            "h": 54,
            "c": "green"
           },
@@ -691,7 +683,7 @@
            "t": "Answer: 4 500",
            "x": 90,
            "y": 385,
-           "s": 30,
+           "s": 36,
            "c": "green"
           }
          ]
@@ -1299,6 +1291,153 @@
          ]
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 1: Rounding on a number line",
+       "beats": [
+        {
+         "say": "Step 1. Draw a number line from 4500 to 4600. These are the two multiples of 100 on either side of 4536.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Rounding on a number line",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            160,
+            300
+           ],
+           "b": [
+            1120,
+            300
+           ],
+           "c": "white"
+          },
+          {
+           "o": "dt",
+           "x": 160.0,
+           "y": 300,
+           "c": "white",
+           "r": 8
+          },
+          {
+           "o": "dt",
+           "x": 1120.0,
+           "y": 300,
+           "c": "white",
+           "r": 8
+          },
+          {
+           "o": "w",
+           "t": "4500",
+           "x": 160.0,
+           "y": 350,
+           "s": 30,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "4600",
+           "x": 1120.0,
+           "y": 350,
+           "s": 30,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Mark the halfway point 4550. A number on or above the halfway point rounds UP; below it rounds DOWN.",
+         "ops": [
+          {
+           "o": "ln",
+           "a": [
+            640.0,
+            270
+           ],
+           "b": [
+            640.0,
+            330
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "halfway 4550",
+           "x": 640.0,
+           "y": 250,
+           "s": 26,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Mark 4536. It is below the halfway point, nearer to 4500, so we round to 4500.",
+         "ops": [
+          {
+           "o": "dt",
+           "x": 505.6,
+           "y": 300,
+           "c": "green",
+           "r": 10
+          },
+          {
+           "o": "w",
+           "t": "4536",
+           "x": 505.6,
+           "y": 266,
+           "s": 32,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "ar",
+           "a": [
+            505.6,
+            300
+           ],
+           "b": [
+            160.0,
+            300
+           ],
+           "c": "orange",
+           "width": 5
+          },
+          {
+           "o": "w",
+           "t": "4536 rounds to 4500",
+           "x": 640,
+           "y": 450,
+           "s": 38,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -1359,7 +1498,7 @@
        ],
        "work": {
         "title": "Worked example 1 of 6",
-        "diagram": "g9c_numberline_ab005431",
+        "diagram": "fb9_3_6_t1_0_2",
         "alabel": "Answer",
         "steps": [
          {
@@ -1595,6 +1734,40 @@
         }
        ],
        "photo": true
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 1: Rounding on a number line",
+       "pics": [
+        {
+         "img": "x_tapemeasure",
+         "label": "Tape measure",
+         "x": 110,
+         "y": 30,
+         "w": 420
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. Draw a number line from 4500 to 4600.</p>"
+        },
+        {
+         "t": "<p>These are the two multiples of 100 on either side of 4536.</p>"
+        },
+        {
+         "t": "<p>Step 2. Mark the halfway point 4550.</p>"
+        },
+        {
+         "t": "<p>A number on or above the halfway point rounds UP; below it rounds DOWN.</p>"
+        },
+        {
+         "t": "<p>Step 3. Mark 4536.</p>"
+        },
+        {
+         "t": "<p>It is below the halfway point, nearer to 4500, so we round to 4500.</p>"
+        }
+       ],
+       "photo": true
       }
      ]
     },
@@ -1730,7 +1903,7 @@
             ]
            ],
            "a": "4 500",
-           "img": "g9c_numberline_ab005431"
+           "img": "fb9_3_6_t1_0_2"
           },
           {
            "k": "wk",
@@ -2217,7 +2390,7 @@
           },
           {
            "o": "w",
-           "t": "Mary estimates a length as 50 cm. It is",
+           "t": "Mary estimates a length as 50 cm. It is actually 48.6 cm. Find",
            "x": 60,
            "y": 135,
            "s": 30,
@@ -2225,19 +2398,11 @@
           },
           {
            "o": "w",
-           "t": "actually 48.6 cm. Find the absolute error.",
+           "t": "the absolute error.",
            "x": 60,
            "y": 169,
            "s": 30,
            "c": "yellow"
-          },
-          {
-           "o": "im",
-           "src": "g9c_numberline_ab005431",
-           "x": 850,
-           "y": 150,
-           "w": 380,
-           "h": 290
           }
          ],
          "clear": true
@@ -2250,7 +2415,7 @@
            "t": "Error = |estimate − actual|",
            "x": 90,
            "y": 263,
-           "s": 30,
+           "s": 34,
            "c": "blue"
           }
          ]
@@ -2263,7 +2428,7 @@
            "t": "= |50 − 48.6|",
            "x": 90,
            "y": 313,
-           "s": 30,
+           "s": 34,
            "c": "orange"
           }
          ]
@@ -2276,7 +2441,7 @@
            "t": "= 1.4 cm",
            "x": 90,
            "y": 363,
-           "s": 30,
+           "s": 34,
            "c": "green"
           }
          ]
@@ -2288,7 +2453,7 @@
            "o": "bx",
            "x": 70,
            "y": 379,
-           "w": 740,
+           "w": 1000,
            "h": 54,
            "c": "green"
           },
@@ -2297,7 +2462,7 @@
            "t": "Answer: 1.4 cm",
            "x": 90,
            "y": 419,
-           "s": 30,
+           "s": 36,
            "c": "green"
           }
          ]
@@ -2328,27 +2493,11 @@
           },
           {
            "o": "w",
-           "t": "A mass of 7.5 kg is estimated as 8 kg. Find",
+           "t": "A mass of 7.5 kg is estimated as 8 kg. Find the error.",
            "x": 60,
            "y": 135,
            "s": 30,
            "c": "yellow"
-          },
-          {
-           "o": "w",
-           "t": "the error.",
-           "x": 60,
-           "y": 169,
-           "s": 30,
-           "c": "yellow"
-          },
-          {
-           "o": "im",
-           "src": "g9c_numberline_ab005431",
-           "x": 850,
-           "y": 150,
-           "w": 380,
-           "h": 290
           }
          ],
          "clear": true
@@ -2360,8 +2509,8 @@
            "o": "w",
            "t": "Error = 8 − 7.5",
            "x": 90,
-           "y": 263,
-           "s": 30,
+           "y": 229,
+           "s": 34,
            "c": "blue"
           }
          ]
@@ -2373,8 +2522,8 @@
            "o": "w",
            "t": "= 0.5 kg",
            "x": 90,
-           "y": 313,
-           "s": 30,
+           "y": 279,
+           "s": 34,
            "c": "orange"
           }
          ]
@@ -2385,8 +2534,8 @@
           {
            "o": "bx",
            "x": 70,
-           "y": 329,
-           "w": 740,
+           "y": 295,
+           "w": 1000,
            "h": 54,
            "c": "green"
           },
@@ -2394,8 +2543,8 @@
            "o": "w",
            "t": "Answer: 0.5 kg",
            "x": 90,
-           "y": 369,
-           "s": 30,
+           "y": 335,
+           "s": 36,
            "c": "green"
           }
          ]
@@ -2900,6 +3049,214 @@
          ]
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 1: Error on a number line",
+       "beats": [
+        {
+         "say": "Step 1. Draw a number line and mark the ACTUAL value 48.6 and the ESTIMATE 50.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Error on a number line",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            160,
+            300
+           ],
+           "b": [
+            1120,
+            300
+           ],
+           "c": "white"
+          },
+          {
+           "o": "dt",
+           "x": 480.0,
+           "y": 300,
+           "c": "green",
+           "r": 10
+          },
+          {
+           "o": "w",
+           "t": "actual 48.6",
+           "x": 480.0,
+           "y": 266,
+           "s": 28,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "dt",
+           "x": 800.0,
+           "y": 300,
+           "c": "orange",
+           "r": 10
+          },
+          {
+           "o": "w",
+           "t": "estimate 50",
+           "x": 800.0,
+           "y": 356,
+           "s": 28,
+           "c": "orange",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. The absolute error is the distance between them, always positive: |50 − 48.6| = 1.4.",
+         "ops": [
+          {
+           "o": "ln",
+           "a": [
+            480.0,
+            400
+           ],
+           "b": [
+            800.0,
+            400
+           ],
+           "c": "pink",
+           "width": 6
+          },
+          {
+           "o": "w",
+           "t": "absolute error = 1.4",
+           "x": 640.0,
+           "y": 450,
+           "s": 34,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 2: Error on a number line",
+       "beats": [
+        {
+         "say": "Step 1. Draw a number line and mark the ACTUAL value 7.5 and the ESTIMATE 8.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Error on a number line",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            160,
+            300
+           ],
+           "b": [
+            1120,
+            300
+           ],
+           "c": "white"
+          },
+          {
+           "o": "dt",
+           "x": 480.0,
+           "y": 300,
+           "c": "green",
+           "r": 10
+          },
+          {
+           "o": "w",
+           "t": "actual 7.5",
+           "x": 480.0,
+           "y": 266,
+           "s": 28,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "dt",
+           "x": 800.0,
+           "y": 300,
+           "c": "orange",
+           "r": 10
+          },
+          {
+           "o": "w",
+           "t": "estimate 8",
+           "x": 800.0,
+           "y": 356,
+           "s": 28,
+           "c": "orange",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. The absolute error is the distance between them, always positive: |8 − 7.5| = 0.5.",
+         "ops": [
+          {
+           "o": "ln",
+           "a": [
+            480.0,
+            400
+           ],
+           "b": [
+            800.0,
+            400
+           ],
+           "c": "pink",
+           "width": 6
+          },
+          {
+           "o": "w",
+           "t": "absolute error = 0.5",
+           "x": 640.0,
+           "y": 450,
+           "s": 34,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -2955,7 +3312,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 6",
-        "diagram": "g9c_numberline_ab005431",
+        "diagram": "fb9_3_6_t2_0_1",
         "alabel": "Answer",
         "steps": [
          {
@@ -2986,7 +3343,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 6",
-        "diagram": "g9c_numberline_ab005431",
+        "diagram": "fb9_3_6_t2_1_1",
         "alabel": "Answer",
         "steps": [
          {
@@ -3141,6 +3498,62 @@
          "t": "<div class=\"wk-q\"><i>Question</i><span>A crowd of 4 650 people is estimated as 5 000.</span><span>Find the error and say whether it is an over- or under-estimate.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
         }
        ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 1: Error on a number line",
+       "pics": [
+        {
+         "img": "g9c_numberline_ab005431",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. Draw a number line and mark the <b>ACTUAL value</b> 48.6 and the <b>ESTIMATE</b> 50.</p>"
+        },
+        {
+         "t": "<p>Step 2. The absolute <b>error</b> is the distance between them, always positive: |50 − 48.6| = 1.4.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 2: Error on a number line",
+       "pics": [
+        {
+         "img": "g9c_numberline_ab005431",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. Draw a number line and mark the <b>ACTUAL value</b> 7.5 and the <b>ESTIMATE</b> 8.</p>"
+        },
+        {
+         "t": "<p>Step 2. The absolute <b>error</b> is the distance between them, always positive: |8 − 7.5| = 0.5.</p>"
+        }
+       ]
       }
      ]
     },
@@ -3276,7 +3689,7 @@
             ]
            ],
            "a": "1.4 cm",
-           "img": "g9c_numberline_ab005431"
+           "img": "fb9_3_6_t2_0_1"
           },
           {
            "k": "wk",
@@ -3296,7 +3709,7 @@
             ]
            ],
            "a": "0.5 kg",
-           "img": "g9c_numberline_ab005431"
+           "img": "fb9_3_6_t2_1_1"
           },
           {
            "k": "wk",
@@ -4387,6 +4800,124 @@
          ]
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 1: Error on a number line",
+       "beats": [
+        {
+         "say": "Step 1. Draw a number line and mark the ACTUAL value 48 and the ESTIMATE 50.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Error on a number line",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            586,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            160,
+            274.8
+           ],
+           "b": [
+            1120,
+            274.8
+           ],
+           "c": "white"
+          },
+          {
+           "o": "dt",
+           "x": 480.0,
+           "y": 274.8,
+           "c": "green",
+           "r": 10
+          },
+          {
+           "o": "w",
+           "t": "actual 48",
+           "x": 480.0,
+           "y": 240.8,
+           "s": 28,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "dt",
+           "x": 800.0,
+           "y": 274.8,
+           "c": "orange",
+           "r": 10
+          },
+          {
+           "o": "w",
+           "t": "estimate 50",
+           "x": 800.0,
+           "y": 330.8,
+           "s": 28,
+           "c": "orange",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. The absolute error is the distance between them, always positive: |50 − 48| = 2.",
+         "ops": [
+          {
+           "o": "ln",
+           "a": [
+            480.0,
+            374.8
+           ],
+           "b": [
+            800.0,
+            374.8
+           ],
+           "c": "pink",
+           "width": 6
+          },
+          {
+           "o": "w",
+           "t": "absolute error = 2",
+           "x": 640.0,
+           "y": 424.8,
+           "s": 34,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Percentage error = error ÷ actual value × 100 = 2 ÷ 48 × 100 = 4.167%.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "4.167% error",
+           "x": 640,
+           "y": 474.8,
+           "s": 36,
+           "c": "yellow",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -4448,7 +4979,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 6",
-        "diagram": "g9c_formula_746c2971",
+        "diagram": "fb9_3_6_t3_0_2",
         "alabel": "Answer",
         "steps": [
          {
@@ -4634,6 +5165,37 @@
          "t": "<div class=\"wk-q\"><i>Question</i><span>A length of 8 cm is measured as 7.6 cm.</span><span>Find the percentage error.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
         }
        ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 1: Error on a number line",
+       "pics": [
+        {
+         "img": "g9c_formula_746c2971",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. Draw a number line and mark the <b>ACTUAL value</b> 48 and the <b>ESTIMATE</b> 50.</p>"
+        },
+        {
+         "t": "<p>Step 2. The absolute <b>error</b> is the distance between them, always positive: |50 − 48| = 2.</p>"
+        },
+        {
+         "t": "<p>Step 3. <b>Percentage error</b> = <b>error</b> ÷ <b>actual value</b> × 100 = 2 ÷ 48 × 100 = 4.167%.</p>"
+        }
+       ]
       }
      ]
     },
@@ -4787,7 +5349,7 @@
             ]
            ],
            "a": "4.17%",
-           "img": "g9c_formula_746c2971"
+           "img": "fb9_3_6_t3_0_2"
           },
           {
            "k": "wk",

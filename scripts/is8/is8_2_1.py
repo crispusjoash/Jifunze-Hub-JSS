@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_is8
 from mathdraw import seq, W as _W, LN, CI, PG, DT, autofit, OV, BX
 
 ID, TITLE = "2-1", "The Cell"
@@ -58,4 +59,4 @@ T = [
 GAME = [("The basic unit of life", "cell"), ("The part that controls the cell", "nucleus"), ("The strong outer layer of a plant cell", "cell wall"), ("How many times bigger an image is than the real object", "magnification")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_is8.GLOSS.get(ID, []), more_is8.extend(ID, T), GAME, hero='zuri')

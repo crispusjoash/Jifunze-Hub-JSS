@@ -41,7 +41,7 @@ def build(ID, TITLE, KIQ, OUT, GLOSS, T, game, hero='amani'):
         NT[k] = [board(t['name'], beats)]
         PR[k] = [_prac(p) for p in t['prac']]
         _extra_boards = t.get('boards') or []
-        RV[k] = [_rev(t['rev'])]
+        RV[k] = [_rev(r) for r in (t.get('revs') or [t['rev']])]
         if t.get('worked'):
             from workedboard import worked_board, worked_rev
             NT[k] = NT[k] + [worked_board(t['name'], t['worked'])]; RV[k] = RV[k] + [worked_rev(t['worked'])]

@@ -333,3 +333,11 @@ try:
     import figboard3
     READERS += figboard3.READERS
 except ImportError: pass
+try:
+    import figboard4
+    READERS += figboard4.READERS
+except ImportError: pass
+try:
+    import figboard5
+    READERS += figboard5.READERS
+except ImportError: pass

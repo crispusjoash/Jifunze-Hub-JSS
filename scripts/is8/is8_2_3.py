@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_is8
 
 ID, TITLE = "2-3", "Reproduction in Human Beings"
 KIQ = ["How best can we manage challenges related to the menstrual cycle?", "How do we prevent sexually transmitted infections?"]
@@ -47,4 +48,4 @@ T = [
 GAME = [("The monthly bleeding when the uterus lining is shed", "menstruation"), ("The release of an egg from an ovary", "ovulation"), ("The joining of a sperm and an egg", "fertilisation"), ("An infection passed on through sexual contact", "sti")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_is8.GLOSS.get(ID, []), more_is8.extend(ID, T), GAME, hero='zuri')

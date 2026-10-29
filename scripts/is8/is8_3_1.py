@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_is8
 
 ID, TITLE = "3-1", "Transformation of Energy"
 KIQ = ["What are the sources of energy in the environment?", "How is energy transformation applied in day-to-day life?"]
@@ -37,4 +38,4 @@ T = [
 GAME = [("The ability to do work", "energy"), ("Energy from sources that are naturally replaced", "renewable energy"), ("The changing of energy from one form to another", "energy transformation"), ("The percentage of energy changed into useful energy", "efficiency")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_is8.GLOSS.get(ID, []), more_is8.extend(ID, T), GAME, hero='zuri')

@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_is8
 
 ID, TITLE = "3-2", "Pressure"
 KIQ = ["What are the applications of pressure in solids and liquids?"]
@@ -37,4 +38,4 @@ T = [
 GAME = [("The force acting on each unit of area", "pressure"), ("The unit of pressure", "pascal"), ("A push or a pull", "force"), ("The pressure of the air pressing on us", "atmospheric pressure")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_is8.GLOSS.get(ID, []), more_is8.extend(ID, T), GAME, hero='zuri')

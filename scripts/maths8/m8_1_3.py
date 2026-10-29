@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from mathspec import *
+import more_m8
 
 ID, TITLE = '1-3', 'Decimals'
 KIQ = ['How do we work out operations on decimals?', 'How do we use decimals in real life situations?']
@@ -59,6 +60,8 @@ T = [
   ex=('Work out 0.6 × 2.5 + 3.4 ÷ 2. (3 marks)', '1.5 + 1.7 = 3.2.'),
   quiz=[('m', '1.2 + 0.8 × 2 =', '2.8', ['4', '2', '3.2']), ('m', '(0.5 + 0.5) × 3.5 =', '3.5', ['4', '1.75', '7']), ('t', 'We line up decimal points when adding decimals.', True)])
 ]
+T = more_m8.extend(ID, T)
+GLOSS = GLOSS + more_m8.GLOSS.get(ID, [])
 GAME = [('A number with a decimal point', 'decimal'), ('A decimal that never ends in a repeating pattern', 'recurring decimal'), ('Digits counted from the first non-zero digit', 'significant figures'), ('A x 10 to a power with A from 1 to 10', 'standard form')]
 
 def module():

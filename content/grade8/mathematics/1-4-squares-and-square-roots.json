@@ -53,6 +53,18 @@
   {
    "term": "Calculator",
    "def": "A device used to do calculations quickly."
+  },
+  {
+   "term": "Mean difference",
+   "def": "The extra number read from the right-hand columns of a table to adjust the fourth figure."
+  },
+  {
+   "term": "Perfect square",
+   "def": "A number whose square root is an integer, such as 49."
+  },
+  {
+   "term": "Prime factor",
+   "def": "A prime number that divides exactly into a number."
   }
  ],
  "topics": [
@@ -195,6 +207,132 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Tables give squares of numbers from 1.000 to 9.999 to 4 figures. For a number outside the range, write it in standard form first: 42.5² = (4.25 × 10)² = 4.25² × 10² = 18.06 × 100 = 1806, and 0.425² = 18.06 ÷ 100 = 0.1806.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Numbers outside the table",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "4.25^2 = 18.06",
+           "x": 640,
+           "y": 180,
+           "s": 46,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "42.5^2 = 4.25^2 × 10^2",
+           "x": 640,
+           "y": 239,
+           "s": 46,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "= 18.06 × 100 = 1806",
+           "x": 640,
+           "y": 298,
+           "s": 46,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "0.425^2 = 0.1806",
+           "x": 640,
+           "y": 357,
+           "s": 46,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "The columns to the right of the thick line are the mean differences. To find 4.256², read 4.25² = 18.06, then add the mean difference for 6 in the same row (about 5) to the last digit: 18.06 + 0.05 = 18.11.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Mean differences",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            442,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "4.25^2 = 18.06",
+           "x": 640,
+           "y": 180,
+           "s": 46,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "mean difference for 6 is 5",
+           "x": 640,
+           "y": 239,
+           "s": 46,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "18.06 + 0.05",
+           "x": 640,
+           "y": 298,
+           "s": 46,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "4.256^2 = 18.11",
+           "x": 640,
+           "y": 357,
+           "s": 46,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true
         }
        ]
       },
@@ -203,7 +341,7 @@
        "title": "Squares of Numbers from Tables: worked examples",
        "beats": [
         {
-         "say": "Now let us solve problems. Here are 6 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
+         "say": "Now let us solve problems. Here are 7 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
          "ops": [
           {
            "o": "w",
@@ -228,7 +366,7 @@
           },
           {
            "o": "w",
-           "t": "6 worked problems",
+           "t": "7 worked problems",
            "x": 640,
            "y": 230,
            "s": 48,
@@ -261,7 +399,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 1 of 6",
+           "t": "Worked example 1 of 7",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -287,14 +425,6 @@
            "y": 135,
            "s": 30,
            "c": "yellow"
-          },
-          {
-           "o": "im",
-           "src": "g8c_rect_8f3d3f56",
-           "x": 850,
-           "y": 150,
-           "w": 380,
-           "h": 290
           }
          ],
          "clear": true
@@ -307,7 +437,7 @@
            "t": "Square = number × itself",
            "x": 90,
            "y": 229,
-           "s": 30,
+           "s": 34,
            "c": "blue"
           }
          ]
@@ -320,7 +450,7 @@
            "t": "8^2 = 8 × 8 = 64",
            "x": 90,
            "y": 279,
-           "s": 30,
+           "s": 34,
            "c": "orange"
           }
          ]
@@ -333,7 +463,7 @@
            "t": "12^2 = 12 × 12 = 144",
            "x": 90,
            "y": 329,
-           "s": 30,
+           "s": 34,
            "c": "green"
           }
          ]
@@ -345,7 +475,7 @@
            "o": "bx",
            "x": 70,
            "y": 345,
-           "w": 740,
+           "w": 1000,
            "h": 54,
            "c": "green"
           },
@@ -354,7 +484,7 @@
            "t": "Answer: 64 and 144",
            "x": 90,
            "y": 385,
-           "s": 30,
+           "s": 36,
            "c": "green"
           }
          ]
@@ -364,7 +494,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 2 of 6",
+           "t": "Worked example 2 of 7",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -467,7 +597,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 3 of 6",
+           "t": "Worked example 3 of 7",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -570,7 +700,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 4 of 6",
+           "t": "Worked example 4 of 7",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -681,7 +811,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 5 of 6",
+           "t": "Worked example 5 of 7",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -813,7 +943,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 6 of 6",
+           "t": "Worked example 6 of 7",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -931,6 +1061,781 @@
            "c": "green"
           }
          ]
+        },
+        {
+         "say": "Worked example 7. Use tables to find 42.5² and 0.425², given that 4.25² = 18.06.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 7 of 7",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Use tables to find 42.5² and 0.425², given",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "w",
+           "t": "that 4.25² = 18.06.",
+           "x": 60,
+           "y": 169,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "im",
+           "src": "g8c_rect_8f3d3f56",
+           "x": 850,
+           "y": 150,
+           "w": 380,
+           "h": 290
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. 42.5 = 4.25 × 10. Write in standard form.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "42.5 = 4.25 × 10",
+           "x": 90,
+           "y": 263,
+           "s": 30,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. 42.5² = 4.25² × 10². Square both parts.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "42.5^2 = 4.25^2 × 10^2",
+           "x": 90,
+           "y": 302,
+           "s": 30,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. = 18.06 × 100 = 1806. Multiply by 100.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "= 18.06 × 100 = 1806",
+           "x": 90,
+           "y": 341,
+           "s": 30,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Step 4. 0.425 = 4.25 ÷ 10. Now divide by 10.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "0.425 = 4.25 ÷ 10",
+           "x": 90,
+           "y": 380,
+           "s": 30,
+           "c": "pink"
+          }
+         ]
+        },
+        {
+         "say": "Step 5. 0.425² = 18.06 ÷ 100 = 0.1806. Divide by 100.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "0.425^2 = 18.06 ÷ 100 = 0.1806",
+           "x": 90,
+           "y": 419,
+           "s": 30,
+           "c": "yellow"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: 42.5² = 1806 and 0.425² = 0.1806",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 424,
+           "w": 740,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: 42.5^2 = 1806 and 0.425^2 = 0.1806",
+           "x": 90,
+           "y": 464,
+           "s": 30,
+           "c": "green"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 1: A square number as a square of squares",
+       "beats": [
+        {
+         "say": "Step 1. A square has equal sides. Draw a square 8 units by 8 units with a ruler and set square.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "A square number as a square of squares",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            970,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            280,
+            150.0
+           ],
+           "b": [
+            600,
+            150.0
+           ],
+           "c": "white"
+          },
+          {
+           "o": "ln",
+           "a": [
+            600,
+            150.0
+           ],
+           "b": [
+            600,
+            470.0
+           ],
+           "c": "white"
+          },
+          {
+           "o": "ln",
+           "a": [
+            600,
+            470.0
+           ],
+           "b": [
+            280,
+            470.0
+           ],
+           "c": "white"
+          },
+          {
+           "o": "ln",
+           "a": [
+            280,
+            470.0
+           ],
+           "b": [
+            280,
+            150.0
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "8",
+           "x": 440.0,
+           "y": 136.0,
+           "s": 30,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "8",
+           "x": 256,
+           "y": 318.0,
+           "s": 30,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "pg",
+           "pts": [
+            [
+             254.0,
+             150.0
+            ],
+            [
+             626.0,
+             150.0
+            ],
+            [
+             626.0,
+             184.0
+            ],
+            [
+             254.0,
+             184.0
+            ]
+           ],
+           "c": "white",
+           "close": true,
+           "fill": "rgba(255,236,170,.16)",
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            280,
+            150.0
+           ],
+           "b": [
+            600.0,
+            150.0
+           ],
+           "c": "grey",
+           "width": 1,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            280.0,
+            150.0
+           ],
+           "b": [
+            280.0,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            300.0,
+            150.0
+           ],
+           "b": [
+            300.0,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            320.0,
+            150.0
+           ],
+           "b": [
+            320.0,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            340.0,
+            150.0
+           ],
+           "b": [
+            340.0,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            360.0,
+            150.0
+           ],
+           "b": [
+            360.0,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            380.0,
+            150.0
+           ],
+           "b": [
+            380.0,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            400.0,
+            150.0
+           ],
+           "b": [
+            400.0,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            420.0,
+            150.0
+           ],
+           "b": [
+            420.0,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            440.0,
+            150.0
+           ],
+           "b": [
+            440.0,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            460.0,
+            150.0
+           ],
+           "b": [
+            460.0,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            480.0,
+            150.0
+           ],
+           "b": [
+            480.0,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            500.0,
+            150.0
+           ],
+           "b": [
+            500.0,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            520.0,
+            150.0
+           ],
+           "b": [
+            520.0,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            540.0,
+            150.0
+           ],
+           "b": [
+            540.0,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            560.0,
+            150.0
+           ],
+           "b": [
+            560.0,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            580.0,
+            150.0
+           ],
+           "b": [
+            580.0,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            600.0,
+            150.0
+           ],
+           "b": [
+            600.0,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Divide it into unit squares: 8 rows of 8 squares.",
+         "ops": [
+          {
+           "o": "ln",
+           "a": [
+            280,
+            150.0
+           ],
+           "b": [
+            600,
+            150.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            280,
+            190.0
+           ],
+           "b": [
+            600,
+            190.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            280,
+            230.0
+           ],
+           "b": [
+            600,
+            230.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            280,
+            270.0
+           ],
+           "b": [
+            600,
+            270.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            280,
+            310.0
+           ],
+           "b": [
+            600,
+            310.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            280,
+            350.0
+           ],
+           "b": [
+            600,
+            350.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            280,
+            390.0
+           ],
+           "b": [
+            600,
+            390.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            280,
+            430.0
+           ],
+           "b": [
+            600,
+            430.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            280,
+            470.0
+           ],
+           "b": [
+            600,
+            470.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            280,
+            150.0
+           ],
+           "b": [
+            280,
+            470.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            320,
+            150.0
+           ],
+           "b": [
+            320,
+            470.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            360,
+            150.0
+           ],
+           "b": [
+            360,
+            470.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            400,
+            150.0
+           ],
+           "b": [
+            400,
+            470.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            440,
+            150.0
+           ],
+           "b": [
+            440,
+            470.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            480,
+            150.0
+           ],
+           "b": [
+            480,
+            470.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            520,
+            150.0
+           ],
+           "b": [
+            520,
+            470.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            560,
+            150.0
+           ],
+           "b": [
+            560,
+            470.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            600,
+            150.0
+           ],
+           "b": [
+            600,
+            470.0
+           ],
+           "c": "white",
+           "width": 1
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Count the unit squares: 8 × 8 = 64. So the square of 8 is 64, and the square root of 64 is 8.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "8² = 64",
+           "x": 1000,
+           "y": 280.0,
+           "s": 44,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "√64 = 8",
+           "x": 1000,
+           "y": 360.0,
+           "s": 44,
+           "c": "green",
+           "k": "center"
+          }
+         ]
         }
        ]
       }
@@ -972,17 +1877,23 @@
         },
         {
          "t": "<p><b>Square</b> of 2.5 is 6.25.</p>"
+        },
+        {
+         "t": "<p>Tables give squares of numbers from 1.000 to 9.999 to 4 figures. For a number outside the range, write it in standard form first: 42.5² = (4.25 × 10)² = 4.25² × 10² = 18.06 × 100 = 1806, and 0.425² = 18.06 ÷ 100 = 0.1806.</p>"
+        },
+        {
+         "t": "<p>The columns to the right of the thick line are the mean differences. To find 4.256², read 4.25² = 18.06, then add the <b>mean difference</b> for 6 in the same row (about 5) to the last digit: 18.06 + 0.05 = 18.11.</p>"
         }
        ]
       },
       {
        "type": "npad",
-       "title": "Worked example 1 of 6",
+       "title": "Worked example 1 of 7",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 1 of 6",
-        "diagram": "g8c_rect_8f3d3f56",
+        "title": "Worked example 1 of 7",
+        "diagram": "fb8_1_4_t1_0_2",
         "alabel": "Answer",
         "steps": [
          {
@@ -1008,11 +1919,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 2 of 6",
+       "title": "Worked example 2 of 7",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 2 of 6",
+        "title": "Worked example 2 of 7",
         "diagram": "g8c_rect_8f3d3f56",
         "alabel": "Answer",
         "steps": [
@@ -1039,11 +1950,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 3 of 6",
+       "title": "Worked example 3 of 7",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 3 of 6",
+        "title": "Worked example 3 of 7",
         "diagram": "g8c_rect_8f3d3f56",
         "alabel": "Answer",
         "steps": [
@@ -1070,11 +1981,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 4 of 6",
+       "title": "Worked example 4 of 7",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 4 of 6",
+        "title": "Worked example 4 of 7",
         "diagram": "g8c_rect_c8359214",
         "alabel": "Answer",
         "steps": [
@@ -1101,11 +2012,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 5 of 6",
+       "title": "Worked example 5 of 7",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 5 of 6",
+        "title": "Worked example 5 of 7",
         "diagram": "g8c_rect_8edfe9e9",
         "alabel": "Answer",
         "steps": [
@@ -1136,11 +2047,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 6 of 6",
+       "title": "Worked example 6 of 7",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 6 of 6",
+        "title": "Worked example 6 of 7",
         "diagram": "g8c_rect_8fa68545",
         "alabel": "Answer",
         "steps": [
@@ -1166,6 +2077,82 @@
        "steps": [
         {
          "t": "<div class=\"wk-q\"><i>Question</i><span>A square field has sides of 25 m.</span><span>Use tables to find its area.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 7 of 7",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 7 of 7",
+        "diagram": "g8c_rect_8f3d3f56",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "42.5 = 4.25 × 10",
+          "why": "Write in standard form."
+         },
+         {
+          "line": "42.5² = 4.25² × 10²",
+          "why": "Square both parts."
+         },
+         {
+          "line": "= 18.06 × 100 = 1806",
+          "why": "Multiply by 100."
+         },
+         {
+          "line": "0.425 = 4.25 ÷ 10",
+          "why": "Now divide by 10."
+         },
+         {
+          "line": "0.425² = 18.06 ÷ 100 = 0.1806",
+          "why": "Divide by 100."
+         }
+        ],
+        "answer": "42.5² = 1806 and 0.425² = 0.1806"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Use tables to find 42.5² and 0.425², given that 4.25² = 18.06.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 1: A square number as a square of squares",
+       "pics": [
+        {
+         "img": "g8c_rect_8f3d3f56",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. A <b>square</b> has equal sides.</p>"
+        },
+        {
+         "t": "<p>Draw a <b>square</b> 8 units by 8 units with a ruler and set square.</p>"
+        },
+        {
+         "t": "<p>Step 2. Divide it into unit squares: 8 rows of 8 squares.</p>"
+        },
+        {
+         "t": "<p>Step 3. Count the unit squares: 8 × 8 = 64.</p>"
+        },
+        {
+         "t": "<p>So the <b>square</b> of 8 is 64, and the <b>square root</b> of 64 is 8.</p>"
         }
        ]
       }
@@ -1253,6 +2240,22 @@
         },
         {
          "t": "q",
+         "h": "How do we use the table of squares?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ol",
+           "items": [
+            "Round to <b>4 figures</b> and write the number as <b>A × 10ⁿ</b> with A between 1 and 10.",
+            "Read the row for the first two figures and the column for the third.",
+            "Add the <b>mean difference</b> for the fourth figure.",
+            "Square the power of 10: (10ⁿ)² = 10²ⁿ, then multiply."
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
          "h": "Worked examples",
          "kiq": false,
          "b": [
@@ -1277,7 +2280,7 @@
             ]
            ],
            "a": "64 and 144",
-           "img": "g8c_rect_8f3d3f56"
+           "img": "fb8_1_4_t1_0_2"
           },
           {
            "k": "wk",
@@ -1404,6 +2407,37 @@
            ],
            "a": "625 m²",
            "img": "g8c_rect_8fa68545"
+          },
+          {
+           "k": "wk",
+           "n": 7,
+           "q": [
+            "Use tables to find 42.5² and 0.425², given that 4.25² = 18.06."
+           ],
+           "steps": [
+            [
+             "42.5 = 4.25 × 10",
+             "Write in standard form."
+            ],
+            [
+             "42.5² = 4.25² × 10²",
+             "Square both parts."
+            ],
+            [
+             "= 18.06 × 100 = 1806",
+             "Multiply by 100."
+            ],
+            [
+             "0.425 = 4.25 ÷ 10",
+             "Now divide by 10."
+            ],
+            [
+             "0.425² = 18.06 ÷ 100 = 0.1806",
+             "Divide by 100."
+            ]
+           ],
+           "a": "42.5² = 1806 and 0.425² = 0.1806",
+           "img": "g8c_rect_8f3d3f56"
           }
          ]
         }
@@ -1421,7 +2455,7 @@
      "id": "t1q",
      "type": "quiz",
      "title": "Quick questions",
-     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "intro": "Let us check what you learned in this topic. Try the 5 questions that follow.",
      "questions": [
       {
        "topic": "Squares of Numbers from Tables",
@@ -1471,6 +2505,34 @@
        "topic": "Squares of Numbers from Tables",
        "type": "tf",
        "q": "The square of a number is the number multiplied by itself.",
+       "answer": true
+      },
+      {
+       "topic": "Squares of Numbers from Tables",
+       "q": "Given 4.25² = 18.06, 42.5² is:",
+       "options": [
+        {
+         "text": "1806",
+         "correct": true
+        },
+        {
+         "text": "180.6",
+         "correct": false
+        },
+        {
+         "text": "18 060",
+         "correct": false
+        },
+        {
+         "text": "18.06",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Squares of Numbers from Tables",
+       "type": "tf",
+       "q": "The mean difference columns help us read the fourth figure of a number.",
        "answer": true
       }
      ]
@@ -1616,6 +2678,195 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Every positive number has two square roots, one positive and one negative: the square roots of 25 are 5 and −5. The symbol √ means the positive root. A number whose square root is an integer is a perfect square, such as 1, 4, 9, 25 and 36.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Two square roots",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            442,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "5 × 5 = 25 and −5 × −5 = 25",
+           "x": 640,
+           "y": 180,
+           "s": 40,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "√25 = 5 (positive root)",
+           "x": 640,
+           "y": 232,
+           "s": 40,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "perfect squares: 1, 4, 9, 25, 36",
+           "x": 640,
+           "y": 284,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "integer root = perfect square",
+           "x": 640,
+           "y": 336,
+           "s": 40,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Square roots by factorisation: write the number as a product of prime factors, group them into two identical sets, and take one set. 81 = 3×3×3×3 = (3×3) × (3×3), so √81 = 3 × 3 = 9.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Prime factorisation",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            514,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "81 = 3 × 3 × 3 × 3",
+           "x": 640,
+           "y": 180,
+           "s": 46,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "= (3 × 3) × (3 × 3)",
+           "x": 640,
+           "y": 239,
+           "s": 46,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "pick one group: 3 × 3",
+           "x": 640,
+           "y": 298,
+           "s": 46,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "√81 = 9",
+           "x": 640,
+           "y": 357,
+           "s": 46,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Tables give square roots of numbers from 1 to 99.99. For other numbers, write them as a number in that range times an even power of 10. So √359 = √(3.59 × 100) = 1.895 × 10 = 18.95.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Outside the table range",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            610,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "359 = 3.59 × 10^2",
+           "x": 640,
+           "y": 180,
+           "s": 52,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "√359 = √3.59 × 10",
+           "x": 640,
+           "y": 247,
+           "s": 52,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "= 1.895 × 10",
+           "x": 640,
+           "y": 314,
+           "s": 52,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "= 18.95",
+           "x": 640,
+           "y": 381,
+           "s": 52,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true
         }
        ]
       },
@@ -1624,7 +2875,7 @@
        "title": "Square Roots of Numbers from Tables: worked examples",
        "beats": [
         {
-         "say": "Now let us solve problems. Here are 6 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
+         "say": "Now let us solve problems. Here are 8 worked problems about this topic. We start with an easy one and move to trickier real-life ones. Every step is written on the board, so follow each line and try it in your book.",
          "ops": [
           {
            "o": "w",
@@ -1649,7 +2900,7 @@
           },
           {
            "o": "w",
-           "t": "6 worked problems",
+           "t": "8 worked problems",
            "x": 640,
            "y": 230,
            "s": 48,
@@ -1682,7 +2933,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 1 of 6",
+           "t": "Worked example 1 of 8",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1708,14 +2959,6 @@
            "y": 135,
            "s": 30,
            "c": "yellow"
-          },
-          {
-           "o": "im",
-           "src": "g8c_rect_8f3d3f56",
-           "x": 850,
-           "y": 150,
-           "w": 380,
-           "h": 290
           }
          ],
          "clear": true
@@ -1728,7 +2971,7 @@
            "t": "Which number times itself is 81?",
            "x": 90,
            "y": 229,
-           "s": 30,
+           "s": 34,
            "c": "blue"
           }
          ]
@@ -1741,7 +2984,7 @@
            "t": "9 × 9 = 81",
            "x": 90,
            "y": 279,
-           "s": 30,
+           "s": 34,
            "c": "orange"
           }
          ]
@@ -1754,7 +2997,7 @@
            "t": "√81 = 9",
            "x": 90,
            "y": 329,
-           "s": 30,
+           "s": 34,
            "c": "green"
           }
          ]
@@ -1766,7 +3009,7 @@
            "o": "bx",
            "x": 70,
            "y": 345,
-           "w": 740,
+           "w": 1000,
            "h": 54,
            "c": "green"
           },
@@ -1775,7 +3018,7 @@
            "t": "Answer: 9",
            "x": 90,
            "y": 385,
-           "s": 30,
+           "s": 36,
            "c": "green"
           }
          ]
@@ -1785,7 +3028,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 2 of 6",
+           "t": "Worked example 2 of 8",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1811,14 +3054,6 @@
            "y": 135,
            "s": 30,
            "c": "yellow"
-          },
-          {
-           "o": "im",
-           "src": "g8c_rect_8f3d3f56",
-           "x": 850,
-           "y": 150,
-           "w": 380,
-           "h": 290
           }
          ],
          "clear": true
@@ -1831,7 +3066,7 @@
            "t": "13 × 13 = 169",
            "x": 90,
            "y": 229,
-           "s": 30,
+           "s": 34,
            "c": "blue"
           }
          ]
@@ -1844,7 +3079,7 @@
            "t": "√169 = 13",
            "x": 90,
            "y": 279,
-           "s": 30,
+           "s": 34,
            "c": "orange"
           }
          ]
@@ -1856,7 +3091,7 @@
            "o": "bx",
            "x": 70,
            "y": 295,
-           "w": 740,
+           "w": 1000,
            "h": 54,
            "c": "green"
           },
@@ -1865,7 +3100,7 @@
            "t": "Answer: 13",
            "x": 90,
            "y": 335,
-           "s": 30,
+           "s": 36,
            "c": "green"
           }
          ]
@@ -1875,7 +3110,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 3 of 6",
+           "t": "Worked example 3 of 8",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -1986,7 +3221,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 4 of 6",
+           "t": "Worked example 4 of 8",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2118,7 +3353,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 5 of 6",
+           "t": "Worked example 5 of 8",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2229,7 +3464,7 @@
          "ops": [
           {
            "o": "w",
-           "t": "Worked example 6 of 6",
+           "t": "Worked example 6 of 8",
            "x": 60,
            "y": 74,
            "s": 54,
@@ -2347,6 +3582,1670 @@
            "c": "green"
           }
          ]
+        },
+        {
+         "say": "Worked example 7. Find √1764 by factorisation.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 7 of 8",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Find √1764 by factorisation.",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "im",
+           "src": "g8c_rect_8f3d3f56",
+           "x": 850,
+           "y": 150,
+           "w": 380,
+           "h": 290
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. 1764 = 2 × 2 × 3 × 3 × 7 × 7. Divide by 2, 2, 3, 3, 7, 7.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "1764 = 2 × 2 × 3 × 3 × 7 × 7",
+           "x": 90,
+           "y": 229,
+           "s": 30,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. Group into two identical sets. (2 × 3 × 7) × (2 × 3 × 7).",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Group into two identical sets",
+           "x": 90,
+           "y": 279,
+           "s": 30,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. √1764 = 2 × 3 × 7. Take one set.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "√1764 = 2 × 3 × 7",
+           "x": 90,
+           "y": 329,
+           "s": 30,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Step 4. = 42. Check: 42 × 42 = 1764.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "= 42",
+           "x": 90,
+           "y": 379,
+           "s": 30,
+           "c": "pink"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: √1764 = 42",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 395,
+           "w": 740,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: √1764 = 42",
+           "x": 90,
+           "y": 435,
+           "s": 30,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Worked example 8. Find √441 by factorisation.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Worked example 8 of 8",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "pink"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Find √441 by factorisation.",
+           "x": 60,
+           "y": 135,
+           "s": 30,
+           "c": "yellow"
+          },
+          {
+           "o": "im",
+           "src": "g8c_rect_8f3d3f56",
+           "x": 850,
+           "y": 150,
+           "w": 380,
+           "h": 290
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 1. 441 = 3 × 3 × 7 × 7. Divide by 3, 3, 7, 7.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "441 = 3 × 3 × 7 × 7",
+           "x": 90,
+           "y": 229,
+           "s": 30,
+           "c": "blue"
+          }
+         ]
+        },
+        {
+         "say": "Step 2. Group into two identical sets. (3 × 7) × (3 × 7).",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Group into two identical sets",
+           "x": 90,
+           "y": 279,
+           "s": 30,
+           "c": "orange"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. √441 = 3 × 7. Take one set.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "√441 = 3 × 7",
+           "x": 90,
+           "y": 329,
+           "s": 30,
+           "c": "green"
+          }
+         ]
+        },
+        {
+         "say": "Step 4. = 21. Check: 21 × 21 = 441.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "= 21",
+           "x": 90,
+           "y": 379,
+           "s": 30,
+           "c": "pink"
+          }
+         ]
+        },
+        {
+         "say": "So the answer is: √441 = 21",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 70,
+           "y": 395,
+           "w": 740,
+           "h": 54,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "Answer: √441 = 21",
+           "x": 90,
+           "y": 435,
+           "s": 30,
+           "c": "green"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 1: A square number as a square of squares",
+       "beats": [
+        {
+         "say": "Step 1. A square has equal sides. Draw a square 9 units by 9 units with a ruler and set square.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "A square number as a square of squares",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            970,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            150.0
+           ],
+           "b": [
+            602,
+            150.0
+           ],
+           "c": "white"
+          },
+          {
+           "o": "ln",
+           "a": [
+            602,
+            150.0
+           ],
+           "b": [
+            602,
+            474.0
+           ],
+           "c": "white"
+          },
+          {
+           "o": "ln",
+           "a": [
+            602,
+            474.0
+           ],
+           "b": [
+            278,
+            474.0
+           ],
+           "c": "white"
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            474.0
+           ],
+           "b": [
+            278,
+            150.0
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "9",
+           "x": 440.0,
+           "y": 136.0,
+           "s": 30,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "9",
+           "x": 254,
+           "y": 320.0,
+           "s": 30,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "pg",
+           "pts": [
+            [
+             252.0,
+             150.0
+            ],
+            [
+             628.0,
+             150.0
+            ],
+            [
+             628.0,
+             184.0
+            ],
+            [
+             252.0,
+             184.0
+            ]
+           ],
+           "c": "white",
+           "close": true,
+           "fill": "rgba(255,236,170,.16)",
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            150.0
+           ],
+           "b": [
+            602.0,
+            150.0
+           ],
+           "c": "grey",
+           "width": 1,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            278.0,
+            150.0
+           ],
+           "b": [
+            278.0,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            298.25,
+            150.0
+           ],
+           "b": [
+            298.25,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            318.5,
+            150.0
+           ],
+           "b": [
+            318.5,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            338.75,
+            150.0
+           ],
+           "b": [
+            338.75,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            359.0,
+            150.0
+           ],
+           "b": [
+            359.0,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            379.25,
+            150.0
+           ],
+           "b": [
+            379.25,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            399.5,
+            150.0
+           ],
+           "b": [
+            399.5,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            419.75,
+            150.0
+           ],
+           "b": [
+            419.75,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            440.0,
+            150.0
+           ],
+           "b": [
+            440.0,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            460.25,
+            150.0
+           ],
+           "b": [
+            460.25,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            480.5,
+            150.0
+           ],
+           "b": [
+            480.5,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            500.75,
+            150.0
+           ],
+           "b": [
+            500.75,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            521.0,
+            150.0
+           ],
+           "b": [
+            521.0,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            541.25,
+            150.0
+           ],
+           "b": [
+            541.25,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            561.5,
+            150.0
+           ],
+           "b": [
+            561.5,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            581.75,
+            150.0
+           ],
+           "b": [
+            581.75,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            602.0,
+            150.0
+           ],
+           "b": [
+            602.0,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Divide it into unit squares: 9 rows of 9 squares.",
+         "ops": [
+          {
+           "o": "ln",
+           "a": [
+            278,
+            150.0
+           ],
+           "b": [
+            602,
+            150.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            186.0
+           ],
+           "b": [
+            602,
+            186.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            222.0
+           ],
+           "b": [
+            602,
+            222.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            258.0
+           ],
+           "b": [
+            602,
+            258.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            294.0
+           ],
+           "b": [
+            602,
+            294.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            330.0
+           ],
+           "b": [
+            602,
+            330.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            366.0
+           ],
+           "b": [
+            602,
+            366.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            402.0
+           ],
+           "b": [
+            602,
+            402.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            438.0
+           ],
+           "b": [
+            602,
+            438.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            474.0
+           ],
+           "b": [
+            602,
+            474.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            150.0
+           ],
+           "b": [
+            278,
+            474.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            314,
+            150.0
+           ],
+           "b": [
+            314,
+            474.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            350,
+            150.0
+           ],
+           "b": [
+            350,
+            474.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            386,
+            150.0
+           ],
+           "b": [
+            386,
+            474.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            422,
+            150.0
+           ],
+           "b": [
+            422,
+            474.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            458,
+            150.0
+           ],
+           "b": [
+            458,
+            474.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            494,
+            150.0
+           ],
+           "b": [
+            494,
+            474.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            530,
+            150.0
+           ],
+           "b": [
+            530,
+            474.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            566,
+            150.0
+           ],
+           "b": [
+            566,
+            474.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            602,
+            150.0
+           ],
+           "b": [
+            602,
+            474.0
+           ],
+           "c": "white",
+           "width": 1
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Count the unit squares: 9 × 9 = 81. So the square of 9 is 81, and the square root of 81 is 9.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "9² = 81",
+           "x": 1000,
+           "y": 280.0,
+           "s": 44,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "√81 = 9",
+           "x": 1000,
+           "y": 360.0,
+           "s": 44,
+           "c": "green",
+           "k": "center"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 2: A square number as a square of squares",
+       "beats": [
+        {
+         "say": "Step 1. A square has equal sides. Draw a square 13 units by 13 units with a ruler and set square.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "A square number as a square of squares",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            970,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            150.0
+           ],
+           "b": [
+            603,
+            150.0
+           ],
+           "c": "white"
+          },
+          {
+           "o": "ln",
+           "a": [
+            603,
+            150.0
+           ],
+           "b": [
+            603,
+            475.0
+           ],
+           "c": "white"
+          },
+          {
+           "o": "ln",
+           "a": [
+            603,
+            475.0
+           ],
+           "b": [
+            278,
+            475.0
+           ],
+           "c": "white"
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            475.0
+           ],
+           "b": [
+            278,
+            150.0
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "13",
+           "x": 440.5,
+           "y": 136.0,
+           "s": 30,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "13",
+           "x": 254,
+           "y": 320.5,
+           "s": 30,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "pg",
+           "pts": [
+            [
+             252.0,
+             150.0
+            ],
+            [
+             629.0,
+             150.0
+            ],
+            [
+             629.0,
+             184.0
+            ],
+            [
+             252.0,
+             184.0
+            ]
+           ],
+           "c": "white",
+           "close": true,
+           "fill": "rgba(255,236,170,.16)",
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            150.0
+           ],
+           "b": [
+            603.0,
+            150.0
+           ],
+           "c": "grey",
+           "width": 1,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            278.0,
+            150.0
+           ],
+           "b": [
+            278.0,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            298.3125,
+            150.0
+           ],
+           "b": [
+            298.3125,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            318.625,
+            150.0
+           ],
+           "b": [
+            318.625,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            338.9375,
+            150.0
+           ],
+           "b": [
+            338.9375,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            359.25,
+            150.0
+           ],
+           "b": [
+            359.25,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            379.5625,
+            150.0
+           ],
+           "b": [
+            379.5625,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            399.875,
+            150.0
+           ],
+           "b": [
+            399.875,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            420.1875,
+            150.0
+           ],
+           "b": [
+            420.1875,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            440.5,
+            150.0
+           ],
+           "b": [
+            440.5,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            460.8125,
+            150.0
+           ],
+           "b": [
+            460.8125,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            481.125,
+            150.0
+           ],
+           "b": [
+            481.125,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            501.4375,
+            150.0
+           ],
+           "b": [
+            501.4375,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            521.75,
+            150.0
+           ],
+           "b": [
+            521.75,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            542.0625,
+            150.0
+           ],
+           "b": [
+            542.0625,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            562.375,
+            150.0
+           ],
+           "b": [
+            562.375,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            582.6875,
+            150.0
+           ],
+           "b": [
+            582.6875,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            603.0,
+            150.0
+           ],
+           "b": [
+            603.0,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Divide it into unit squares: 13 rows of 13 squares.",
+         "ops": [
+          {
+           "o": "ln",
+           "a": [
+            278,
+            150.0
+           ],
+           "b": [
+            603,
+            150.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            175.0
+           ],
+           "b": [
+            603,
+            175.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            200.0
+           ],
+           "b": [
+            603,
+            200.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            225.0
+           ],
+           "b": [
+            603,
+            225.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            250.0
+           ],
+           "b": [
+            603,
+            250.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            275.0
+           ],
+           "b": [
+            603,
+            275.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            300.0
+           ],
+           "b": [
+            603,
+            300.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            325.0
+           ],
+           "b": [
+            603,
+            325.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            350.0
+           ],
+           "b": [
+            603,
+            350.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            375.0
+           ],
+           "b": [
+            603,
+            375.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            400.0
+           ],
+           "b": [
+            603,
+            400.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            425.0
+           ],
+           "b": [
+            603,
+            425.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            450.0
+           ],
+           "b": [
+            603,
+            450.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            475.0
+           ],
+           "b": [
+            603,
+            475.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            150.0
+           ],
+           "b": [
+            278,
+            475.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            303,
+            150.0
+           ],
+           "b": [
+            303,
+            475.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            328,
+            150.0
+           ],
+           "b": [
+            328,
+            475.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            353,
+            150.0
+           ],
+           "b": [
+            353,
+            475.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            378,
+            150.0
+           ],
+           "b": [
+            378,
+            475.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            403,
+            150.0
+           ],
+           "b": [
+            403,
+            475.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            428,
+            150.0
+           ],
+           "b": [
+            428,
+            475.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            453,
+            150.0
+           ],
+           "b": [
+            453,
+            475.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            478,
+            150.0
+           ],
+           "b": [
+            478,
+            475.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            503,
+            150.0
+           ],
+           "b": [
+            503,
+            475.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            528,
+            150.0
+           ],
+           "b": [
+            528,
+            475.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            553,
+            150.0
+           ],
+           "b": [
+            553,
+            475.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            578,
+            150.0
+           ],
+           "b": [
+            578,
+            475.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            603,
+            150.0
+           ],
+           "b": [
+            603,
+            475.0
+           ],
+           "c": "white",
+           "width": 1
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Count the unit squares: 13 × 13 = 169. So the square of 13 is 169, and the square root of 169 is 13.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "13² = 169",
+           "x": 1000,
+           "y": 280.0,
+           "s": 44,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "√169 = 13",
+           "x": 1000,
+           "y": 360.0,
+           "s": 44,
+           "c": "green",
+           "k": "center"
+          }
+         ]
         }
        ]
       }
@@ -2388,17 +5287,32 @@
         },
         {
          "t": "<p>To read it, find the number in the first column and read its <b>square root</b>. These values are approximate, so the answer is rounded.</p>"
+        },
+        {
+         "t": "<p>Every positive number has two <b>square</b> roots, one positive and one negative: the square roots of 25 are 5 and −5. The symbol √ means the positive root.</p>"
+        },
+        {
+         "t": "<p>A number whose <b>square root</b> is an integer is a <b>perfect square</b>, such as 1, 4, 9, 25 and 36.</p>"
+        },
+        {
+         "t": "<p><b>Square</b> roots by factorisation: write the number as a product of prime factors, group them into two identical sets, and take one set. 81 = 3×3×3×3 = (3×3) × (3×3), so √81 = 3 × 3 = 9.</p>"
+        },
+        {
+         "t": "<p>Tables give <b>square</b> roots of numbers from 1 to 99.99. For other numbers, write them as a number in that range times an even power of 10.</p>"
+        },
+        {
+         "t": "<p>So √359 = √(3.59 × 100) = 1.895 × 10 = 18.95.</p>"
         }
        ]
       },
       {
        "type": "npad",
-       "title": "Worked example 1 of 6",
+       "title": "Worked example 1 of 8",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 1 of 6",
-        "diagram": "g8c_rect_8f3d3f56",
+        "title": "Worked example 1 of 8",
+        "diagram": "fb8_1_4_t2_0_2",
         "alabel": "Answer",
         "steps": [
          {
@@ -2424,12 +5338,12 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 2 of 6",
+       "title": "Worked example 2 of 8",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 2 of 6",
-        "diagram": "g8c_rect_8f3d3f56",
+        "title": "Worked example 2 of 8",
+        "diagram": "fb8_1_4_t2_1_2",
         "alabel": "Answer",
         "steps": [
          {
@@ -2451,11 +5365,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 3 of 6",
+       "title": "Worked example 3 of 8",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 3 of 6",
+        "title": "Worked example 3 of 8",
         "diagram": "g8c_rect_8f3d3f56",
         "alabel": "Answer",
         "steps": [
@@ -2482,11 +5396,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 4 of 6",
+       "title": "Worked example 4 of 8",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 4 of 6",
+        "title": "Worked example 4 of 8",
         "diagram": "g8c_rect_8f3d3f56",
         "alabel": "Answer",
         "steps": [
@@ -2517,11 +5431,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 5 of 6",
+       "title": "Worked example 5 of 8",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 5 of 6",
+        "title": "Worked example 5 of 8",
         "diagram": "g8c_rect_8f3d3f56",
         "alabel": "Answer",
         "steps": [
@@ -2548,11 +5462,11 @@
       },
       {
        "type": "npad",
-       "title": "Worked example 6 of 6",
+       "title": "Worked example 6 of 8",
        "wide": true,
        "pics": [],
        "work": {
-        "title": "Worked example 6 of 6",
+        "title": "Worked example 6 of 8",
         "diagram": "g8c_rect_8f3d3f56",
         "alabel": "Answer",
         "steps": [
@@ -2578,6 +5492,150 @@
        "steps": [
         {
          "t": "<div class=\"wk-q\"><i>Question</i><span>A square farm has an area of 4 000 m².</span><span>Find its side.</span><span>Use √40 = 6.325.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 7 of 8",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 7 of 8",
+        "diagram": "g8c_rect_8f3d3f56",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "1764 = 2 × 2 × 3 × 3 × 7 × 7",
+          "why": "Divide by 2, 2, 3, 3, 7, 7."
+         },
+         {
+          "line": "Group into two identical sets",
+          "why": "(2 × 3 × 7) × (2 × 3 × 7)."
+         },
+         {
+          "line": "√1764 = 2 × 3 × 7",
+          "why": "Take one set."
+         },
+         {
+          "line": "= 42",
+          "why": "Check: 42 × 42 = 1764."
+         }
+        ],
+        "answer": "√1764 = 42"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Find √1764 by factorisation.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 8 of 8",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 8 of 8",
+        "diagram": "g8c_rect_8f3d3f56",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "441 = 3 × 3 × 7 × 7",
+          "why": "Divide by 3, 3, 7, 7."
+         },
+         {
+          "line": "Group into two identical sets",
+          "why": "(3 × 7) × (3 × 7)."
+         },
+         {
+          "line": "√441 = 3 × 7",
+          "why": "Take one set."
+         },
+         {
+          "line": "= 21",
+          "why": "Check: 21 × 21 = 441."
+         }
+        ],
+        "answer": "√441 = 21"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Find √441 by factorisation.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 1: A square number as a square of squares",
+       "pics": [
+        {
+         "img": "g8c_rect_8f3d3f56",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. A <b>square</b> has equal sides.</p>"
+        },
+        {
+         "t": "<p>Draw a <b>square</b> 9 units by 9 units with a ruler and set square.</p>"
+        },
+        {
+         "t": "<p>Step 2. Divide it into unit squares: 9 rows of 9 squares.</p>"
+        },
+        {
+         "t": "<p>Step 3. Count the unit squares: 9 × 9 = 81.</p>"
+        },
+        {
+         "t": "<p>So the <b>square</b> of 9 is 81, and the <b>square root</b> of 81 is 9.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 2: A square number as a square of squares",
+       "pics": [
+        {
+         "img": "g8c_rect_8f3d3f56",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. A <b>square</b> has equal sides.</p>"
+        },
+        {
+         "t": "<p>Draw a <b>square</b> 13 units by 13 units with a ruler and set square.</p>"
+        },
+        {
+         "t": "<p>Step 2. Divide it into unit squares: 13 rows of 13 squares.</p>"
+        },
+        {
+         "t": "<p>Step 3. Count the unit squares: 13 × 13 = 169.</p>"
+        },
+        {
+         "t": "<p>So the <b>square</b> of 13 is 169, and the <b>square root</b> of 169 is 13.</p>"
         }
        ]
       }
@@ -2631,6 +5689,28 @@
          "work": [
           "no"
          ]
+        },
+        {
+         "q": "Find √324 by prime factorisation.",
+         "a": [
+          "18"
+         ],
+         "hint": "324 = 2×2×3×3×3×3.",
+         "work": [
+          "324 = 2 × 2 × 3 × 3 × 3 × 3",
+          "2 × 3 × 3",
+          "18"
+         ]
+        },
+        {
+         "q": "What are the two square roots of 49?",
+         "a": [
+          "7 and −7"
+         ],
+         "hint": "Both 7 × 7 and −7 × −7 equal 49.",
+         "work": [
+          "7 and −7"
+         ]
         }
        ]
       }
@@ -2665,6 +5745,22 @@
         },
         {
          "t": "q",
+         "h": "How do we find a square root by prime factors?",
+         "kiq": false,
+         "b": [
+          {
+           "k": "ol",
+           "items": [
+            "Divide the number by <b>prime numbers</b> until you reach 1.",
+            "Group the prime factors into <b>two identical sets</b>.",
+            "Take <b>one</b> of the sets and multiply it.",
+            "Check: the answer multiplied by itself gives the original number."
+           ]
+          }
+         ]
+        },
+        {
+         "t": "q",
          "h": "Worked examples",
          "kiq": false,
          "b": [
@@ -2689,7 +5785,7 @@
             ]
            ],
            "a": "9",
-           "img": "g8c_rect_8f3d3f56"
+           "img": "fb8_1_4_t2_0_2"
           },
           {
            "k": "wk",
@@ -2708,7 +5804,7 @@
             ]
            ],
            "a": "13",
-           "img": "g8c_rect_8f3d3f56"
+           "img": "fb8_1_4_t2_1_2"
           },
           {
            "k": "wk",
@@ -2814,6 +5910,60 @@
            ],
            "a": "63.25 m",
            "img": "g8c_rect_8f3d3f56"
+          },
+          {
+           "k": "wk",
+           "n": 7,
+           "q": [
+            "Find √1764 by factorisation."
+           ],
+           "steps": [
+            [
+             "1764 = 2 × 2 × 3 × 3 × 7 × 7",
+             "Divide by 2, 2, 3, 3, 7, 7."
+            ],
+            [
+             "Group into two identical sets",
+             "(2 × 3 × 7) × (2 × 3 × 7)."
+            ],
+            [
+             "√1764 = 2 × 3 × 7",
+             "Take one set."
+            ],
+            [
+             "= 42",
+             "Check: 42 × 42 = 1764."
+            ]
+           ],
+           "a": "√1764 = 42",
+           "img": "g8c_rect_8f3d3f56"
+          },
+          {
+           "k": "wk",
+           "n": 8,
+           "q": [
+            "Find √441 by factorisation."
+           ],
+           "steps": [
+            [
+             "441 = 3 × 3 × 7 × 7",
+             "Divide by 3, 3, 7, 7."
+            ],
+            [
+             "Group into two identical sets",
+             "(3 × 7) × (3 × 7)."
+            ],
+            [
+             "√441 = 3 × 7",
+             "Take one set."
+            ],
+            [
+             "= 21",
+             "Check: 21 × 21 = 441."
+            ]
+           ],
+           "a": "√441 = 21",
+           "img": "g8c_rect_8f3d3f56"
           }
          ]
         }
@@ -2831,7 +5981,7 @@
      "id": "t2q",
      "type": "quiz",
      "title": "Quick questions",
-     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "intro": "Let us check what you learned in this topic. Try the 6 questions that follow.",
      "questions": [
       {
        "topic": "Square Roots of Numbers from Tables",
@@ -2881,6 +6031,56 @@
        "topic": "Square Roots of Numbers from Tables",
        "type": "tf",
        "q": "The square root of 100 is 10.",
+       "answer": true
+      },
+      {
+       "topic": "Square Roots of Numbers from Tables",
+       "q": "The two square roots of 36 are:",
+       "options": [
+        {
+         "text": "6 and −6",
+         "correct": true
+        },
+        {
+         "text": "6 only",
+         "correct": false
+        },
+        {
+         "text": "18 and −18",
+         "correct": false
+        },
+        {
+         "text": "36 and −36",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Square Roots of Numbers from Tables",
+       "q": "√441 =",
+       "options": [
+        {
+         "text": "21",
+         "correct": true
+        },
+        {
+         "text": "11",
+         "correct": false
+        },
+        {
+         "text": "22",
+         "correct": false
+        },
+        {
+         "text": "41",
+         "correct": false
+        }
+       ]
+      },
+      {
+       "topic": "Square Roots of Numbers from Tables",
+       "type": "tf",
+       "q": "A perfect square has an integer as its square root.",
        "answer": true
       }
      ]
@@ -4527,14 +7727,6 @@
            "y": 135,
            "s": 30,
            "c": "yellow"
-          },
-          {
-           "o": "im",
-           "src": "g8c_rect_67f4d9f7",
-           "x": 850,
-           "y": 150,
-           "w": 380,
-           "h": 290
           }
          ],
          "clear": true
@@ -4547,7 +7739,7 @@
            "t": "Area of a square = side^2",
            "x": 90,
            "y": 229,
-           "s": 30,
+           "s": 34,
            "c": "blue"
           }
          ]
@@ -4560,7 +7752,7 @@
            "t": "7 × 7 = 49",
            "x": 90,
            "y": 279,
-           "s": 30,
+           "s": 34,
            "c": "orange"
           }
          ]
@@ -4572,7 +7764,7 @@
            "o": "bx",
            "x": 70,
            "y": 295,
-           "w": 740,
+           "w": 1000,
            "h": 54,
            "c": "green"
           },
@@ -4581,7 +7773,7 @@
            "t": "Answer: 49 m^2",
            "x": 90,
            "y": 335,
-           "s": 30,
+           "s": 36,
            "c": "green"
           }
          ]
@@ -4821,7 +8013,7 @@
           },
           {
            "o": "w",
-           "t": "A square garden has an area of 144 m².",
+           "t": "A square garden has an area of 144 m². Fencing costs Ksh 150 a",
            "x": 60,
            "y": 135,
            "s": 30,
@@ -4829,27 +8021,11 @@
           },
           {
            "o": "w",
-           "t": "Fencing costs Ksh 150 a metre. Find the cost",
+           "t": "metre. Find the cost of fencing all round.",
            "x": 60,
            "y": 169,
            "s": 30,
            "c": "yellow"
-          },
-          {
-           "o": "w",
-           "t": "of fencing all round.",
-           "x": 60,
-           "y": 203,
-           "s": 30,
-           "c": "yellow"
-          },
-          {
-           "o": "im",
-           "src": "g8c_rect_8f3d3f56",
-           "x": 850,
-           "y": 150,
-           "w": 380,
-           "h": 290
           }
          ],
          "clear": true
@@ -4861,8 +8037,8 @@
            "o": "w",
            "t": "Side = √144 = 12 m",
            "x": 90,
-           "y": 297,
-           "s": 30,
+           "y": 263,
+           "s": 34,
            "c": "blue"
           }
          ]
@@ -4874,8 +8050,8 @@
            "o": "w",
            "t": "Perimeter = 4 × 12 = 48 m",
            "x": 90,
-           "y": 338,
-           "s": 30,
+           "y": 312,
+           "s": 34,
            "c": "orange"
           }
          ]
@@ -4887,8 +8063,8 @@
            "o": "w",
            "t": "Cost = 48 × 150",
            "x": 90,
-           "y": 379,
-           "s": 30,
+           "y": 361,
+           "s": 34,
            "c": "green"
           }
          ]
@@ -4900,8 +8076,8 @@
            "o": "w",
            "t": "= 7 200",
            "x": 90,
-           "y": 420,
-           "s": 30,
+           "y": 410,
+           "s": 34,
            "c": "pink"
           }
          ]
@@ -4912,8 +8088,8 @@
           {
            "o": "bx",
            "x": 70,
-           "y": 427,
-           "w": 740,
+           "y": 425,
+           "w": 1000,
            "h": 54,
            "c": "green"
           },
@@ -4921,8 +8097,8 @@
            "o": "w",
            "t": "Answer: Ksh 7 200",
            "x": 90,
-           "y": 467,
-           "s": 30,
+           "y": 465,
+           "s": 36,
            "c": "green"
           }
          ]
@@ -5184,6 +8360,1332 @@
          ]
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 1: A square number as a square of squares",
+       "beats": [
+        {
+         "say": "Step 1. A square has equal sides. Draw a square 7 units by 7 units with a ruler and set square.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "A square number as a square of squares",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            970,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            300,
+            150.0
+           ],
+           "b": [
+            580,
+            150.0
+           ],
+           "c": "white"
+          },
+          {
+           "o": "ln",
+           "a": [
+            580,
+            150.0
+           ],
+           "b": [
+            580,
+            430.0
+           ],
+           "c": "white"
+          },
+          {
+           "o": "ln",
+           "a": [
+            580,
+            430.0
+           ],
+           "b": [
+            300,
+            430.0
+           ],
+           "c": "white"
+          },
+          {
+           "o": "ln",
+           "a": [
+            300,
+            430.0
+           ],
+           "b": [
+            300,
+            150.0
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "7",
+           "x": 440.0,
+           "y": 136.0,
+           "s": 30,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "7",
+           "x": 276,
+           "y": 298.0,
+           "s": 30,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "pg",
+           "pts": [
+            [
+             274.0,
+             150.0
+            ],
+            [
+             606.0,
+             150.0
+            ],
+            [
+             606.0,
+             184.0
+            ],
+            [
+             274.0,
+             184.0
+            ]
+           ],
+           "c": "white",
+           "close": true,
+           "fill": "rgba(255,236,170,.16)",
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            300,
+            150.0
+           ],
+           "b": [
+            580.0,
+            150.0
+           ],
+           "c": "grey",
+           "width": 1,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            300.0,
+            150.0
+           ],
+           "b": [
+            300.0,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            320.0,
+            150.0
+           ],
+           "b": [
+            320.0,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            340.0,
+            150.0
+           ],
+           "b": [
+            340.0,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            360.0,
+            150.0
+           ],
+           "b": [
+            360.0,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            380.0,
+            150.0
+           ],
+           "b": [
+            380.0,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            400.0,
+            150.0
+           ],
+           "b": [
+            400.0,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            420.0,
+            150.0
+           ],
+           "b": [
+            420.0,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            440.0,
+            150.0
+           ],
+           "b": [
+            440.0,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            460.0,
+            150.0
+           ],
+           "b": [
+            460.0,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            480.0,
+            150.0
+           ],
+           "b": [
+            480.0,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            500.0,
+            150.0
+           ],
+           "b": [
+            500.0,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            520.0,
+            150.0
+           ],
+           "b": [
+            520.0,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            540.0,
+            150.0
+           ],
+           "b": [
+            540.0,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            560.0,
+            150.0
+           ],
+           "b": [
+            560.0,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            580.0,
+            150.0
+           ],
+           "b": [
+            580.0,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Divide it into unit squares: 7 rows of 7 squares.",
+         "ops": [
+          {
+           "o": "ln",
+           "a": [
+            300,
+            150.0
+           ],
+           "b": [
+            580,
+            150.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            300,
+            190.0
+           ],
+           "b": [
+            580,
+            190.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            300,
+            230.0
+           ],
+           "b": [
+            580,
+            230.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            300,
+            270.0
+           ],
+           "b": [
+            580,
+            270.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            300,
+            310.0
+           ],
+           "b": [
+            580,
+            310.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            300,
+            350.0
+           ],
+           "b": [
+            580,
+            350.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            300,
+            390.0
+           ],
+           "b": [
+            580,
+            390.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            300,
+            430.0
+           ],
+           "b": [
+            580,
+            430.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            300,
+            150.0
+           ],
+           "b": [
+            300,
+            430.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            340,
+            150.0
+           ],
+           "b": [
+            340,
+            430.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            380,
+            150.0
+           ],
+           "b": [
+            380,
+            430.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            420,
+            150.0
+           ],
+           "b": [
+            420,
+            430.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            460,
+            150.0
+           ],
+           "b": [
+            460,
+            430.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            500,
+            150.0
+           ],
+           "b": [
+            500,
+            430.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            540,
+            150.0
+           ],
+           "b": [
+            540,
+            430.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            580,
+            150.0
+           ],
+           "b": [
+            580,
+            430.0
+           ],
+           "c": "white",
+           "width": 1
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Count the unit squares: 7 × 7 = 49. So the square of 7 is 49, and the square root of 49 is 7.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "7² = 49",
+           "x": 1000,
+           "y": 280.0,
+           "s": 44,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "√49 = 7",
+           "x": 1000,
+           "y": 360.0,
+           "s": 44,
+           "c": "green",
+           "k": "center"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 4: A square number as a square of squares",
+       "beats": [
+        {
+         "say": "Step 1. A square has equal sides. Draw a square 12 units by 12 units with a ruler and set square.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "A square number as a square of squares",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            970,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            150.0
+           ],
+           "b": [
+            602,
+            150.0
+           ],
+           "c": "white"
+          },
+          {
+           "o": "ln",
+           "a": [
+            602,
+            150.0
+           ],
+           "b": [
+            602,
+            474.0
+           ],
+           "c": "white"
+          },
+          {
+           "o": "ln",
+           "a": [
+            602,
+            474.0
+           ],
+           "b": [
+            278,
+            474.0
+           ],
+           "c": "white"
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            474.0
+           ],
+           "b": [
+            278,
+            150.0
+           ],
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "12",
+           "x": 440.0,
+           "y": 136.0,
+           "s": 30,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "12",
+           "x": 254,
+           "y": 320.0,
+           "s": 30,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "pg",
+           "pts": [
+            [
+             252.0,
+             150.0
+            ],
+            [
+             628.0,
+             150.0
+            ],
+            [
+             628.0,
+             184.0
+            ],
+            [
+             252.0,
+             184.0
+            ]
+           ],
+           "c": "white",
+           "close": true,
+           "fill": "rgba(255,236,170,.16)",
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            150.0
+           ],
+           "b": [
+            602.0,
+            150.0
+           ],
+           "c": "grey",
+           "width": 1,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            278.0,
+            150.0
+           ],
+           "b": [
+            278.0,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            298.25,
+            150.0
+           ],
+           "b": [
+            298.25,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            318.5,
+            150.0
+           ],
+           "b": [
+            318.5,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            338.75,
+            150.0
+           ],
+           "b": [
+            338.75,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            359.0,
+            150.0
+           ],
+           "b": [
+            359.0,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            379.25,
+            150.0
+           ],
+           "b": [
+            379.25,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            399.5,
+            150.0
+           ],
+           "b": [
+            399.5,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            419.75,
+            150.0
+           ],
+           "b": [
+            419.75,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            440.0,
+            150.0
+           ],
+           "b": [
+            440.0,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            460.25,
+            150.0
+           ],
+           "b": [
+            460.25,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            480.5,
+            150.0
+           ],
+           "b": [
+            480.5,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            500.75,
+            150.0
+           ],
+           "b": [
+            500.75,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            521.0,
+            150.0
+           ],
+           "b": [
+            521.0,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            541.25,
+            150.0
+           ],
+           "b": [
+            541.25,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            561.5,
+            150.0
+           ],
+           "b": [
+            561.5,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            581.75,
+            150.0
+           ],
+           "b": [
+            581.75,
+            163.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            602.0,
+            150.0
+           ],
+           "b": [
+            602.0,
+            174.0
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Divide it into unit squares: 12 rows of 12 squares.",
+         "ops": [
+          {
+           "o": "ln",
+           "a": [
+            278,
+            150.0
+           ],
+           "b": [
+            602,
+            150.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            177.0
+           ],
+           "b": [
+            602,
+            177.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            204.0
+           ],
+           "b": [
+            602,
+            204.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            231.0
+           ],
+           "b": [
+            602,
+            231.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            258.0
+           ],
+           "b": [
+            602,
+            258.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            285.0
+           ],
+           "b": [
+            602,
+            285.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            312.0
+           ],
+           "b": [
+            602,
+            312.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            339.0
+           ],
+           "b": [
+            602,
+            339.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            366.0
+           ],
+           "b": [
+            602,
+            366.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            393.0
+           ],
+           "b": [
+            602,
+            393.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            420.0
+           ],
+           "b": [
+            602,
+            420.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            447.0
+           ],
+           "b": [
+            602,
+            447.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            474.0
+           ],
+           "b": [
+            602,
+            474.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            278,
+            150.0
+           ],
+           "b": [
+            278,
+            474.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            305,
+            150.0
+           ],
+           "b": [
+            305,
+            474.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            332,
+            150.0
+           ],
+           "b": [
+            332,
+            474.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            359,
+            150.0
+           ],
+           "b": [
+            359,
+            474.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            386,
+            150.0
+           ],
+           "b": [
+            386,
+            474.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            413,
+            150.0
+           ],
+           "b": [
+            413,
+            474.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            440,
+            150.0
+           ],
+           "b": [
+            440,
+            474.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            467,
+            150.0
+           ],
+           "b": [
+            467,
+            474.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            494,
+            150.0
+           ],
+           "b": [
+            494,
+            474.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            521,
+            150.0
+           ],
+           "b": [
+            521,
+            474.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            548,
+            150.0
+           ],
+           "b": [
+            548,
+            474.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            575,
+            150.0
+           ],
+           "b": [
+            575,
+            474.0
+           ],
+           "c": "white",
+           "width": 1
+          },
+          {
+           "o": "ln",
+           "a": [
+            602,
+            150.0
+           ],
+           "b": [
+            602,
+            474.0
+           ],
+           "c": "white",
+           "width": 1
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Count the unit squares: 12 × 12 = 144. So the square of 12 is 144, and the square root of 144 is 12.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "12² = 144",
+           "x": 1000,
+           "y": 280.0,
+           "s": 44,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "√144 = 12",
+           "x": 1000,
+           "y": 360.0,
+           "s": 44,
+           "c": "green",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -5233,7 +9735,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 6",
-        "diagram": "g8c_rect_67f4d9f7",
+        "diagram": "fb8_1_4_t4_0_2",
         "alabel": "Answer",
         "steps": [
          {
@@ -5318,7 +9820,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 4 of 6",
-        "diagram": "g8c_rect_8f3d3f56",
+        "diagram": "fb8_1_4_t4_3_2",
         "alabel": "Answer",
         "steps": [
          {
@@ -5413,6 +9915,80 @@
        "steps": [
         {
          "t": "<div class=\"wk-q\"><i>Question</i><span>A square shamba has an area of 2.25 hectares.</span><span>Find its side and the length of fence round it. (1 ha = 10 000 m²)</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 1: A square number as a square of squares",
+       "pics": [
+        {
+         "img": "g8c_rect_8f3d3f56",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. A <b>square</b> has equal sides.</p>"
+        },
+        {
+         "t": "<p>Draw a <b>square</b> 7 units by 7 units with a ruler and set square.</p>"
+        },
+        {
+         "t": "<p>Step 2. Divide it into unit squares: 7 rows of 7 squares.</p>"
+        },
+        {
+         "t": "<p>Step 3. Count the unit squares: 7 × 7 = 49.</p>"
+        },
+        {
+         "t": "<p>So the <b>square</b> of 7 is 49, and the <b>square root</b> of 49 is 7.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 4: A square number as a square of squares",
+       "pics": [
+        {
+         "img": "g8c_rect_8f3d3f56",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. A <b>square</b> has equal sides.</p>"
+        },
+        {
+         "t": "<p>Draw a <b>square</b> 12 units by 12 units with a ruler and set square.</p>"
+        },
+        {
+         "t": "<p>Step 2. Divide it into unit squares: 12 rows of 12 squares.</p>"
+        },
+        {
+         "t": "<p>Step 3. Count the unit squares: 12 × 12 = 144.</p>"
+        },
+        {
+         "t": "<p>So the <b>square</b> of 12 is 144, and the <b>square root</b> of 144 is 12.</p>"
         }
        ]
       }
@@ -5521,7 +10097,7 @@
             ]
            ],
            "a": "49 m²",
-           "img": "g8c_rect_67f4d9f7"
+           "img": "fb8_1_4_t4_0_2"
           },
           {
            "k": "wk",
@@ -5594,7 +10170,7 @@
             ]
            ],
            "a": "Ksh 7 200",
-           "img": "g8c_rect_8f3d3f56"
+           "img": "fb8_1_4_t4_3_2"
           },
           {
            "k": "wk",
@@ -5668,7 +10244,7 @@
      "id": "t4q",
      "type": "quiz",
      "title": "Quick questions",
-     "intro": "Let us check what you learned in this topic. Try the 3 questions that follow.",
+     "intro": "Let us check what you learned in this topic. Try the 4 questions that follow.",
      "questions": [
       {
        "topic": "Applying Squares and Square Roots",
@@ -5719,6 +10295,28 @@
        "type": "tf",
        "q": "Area of a square = side squared.",
        "answer": true
+      },
+      {
+       "topic": "Applying Squares and Square Roots",
+       "q": "Which of these is a perfect square?",
+       "options": [
+        {
+         "text": "1764",
+         "correct": true
+        },
+        {
+         "text": "1760",
+         "correct": false
+        },
+        {
+         "text": "1765",
+         "correct": false
+        },
+        {
+         "text": "1770",
+         "correct": false
+        }
+       ]
       }
      ]
     }
@@ -5793,6 +10391,28 @@
     ]
    },
    {
+    "topic": "Squares of Numbers from Tables",
+    "q": "Given 4.25² = 18.06, 42.5² is:",
+    "options": [
+     {
+      "text": "1806",
+      "correct": true
+     },
+     {
+      "text": "180.6",
+      "correct": false
+     },
+     {
+      "text": "18 060",
+      "correct": false
+     },
+     {
+      "text": "18.06",
+      "correct": false
+     }
+    ]
+   },
+   {
     "topic": "Square Roots of Numbers from Tables",
     "q": "√64 =",
     "options": [
@@ -5832,6 +10452,28 @@
      },
      {
       "text": "18",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Square Roots of Numbers from Tables",
+    "q": "The two square roots of 36 are:",
+    "options": [
+     {
+      "text": "6 and −6",
+      "correct": true
+     },
+     {
+      "text": "6 only",
+      "correct": false
+     },
+     {
+      "text": "18 and −18",
+      "correct": false
+     },
+     {
+      "text": "36 and −36",
       "correct": false
      }
     ]
@@ -5920,6 +10562,28 @@
      },
      {
       "text": "14 m",
+      "correct": false
+     }
+    ]
+   },
+   {
+    "topic": "Applying Squares and Square Roots",
+    "q": "Which of these is a perfect square?",
+    "options": [
+     {
+      "text": "1764",
+      "correct": true
+     },
+     {
+      "text": "1760",
+      "correct": false
+     },
+     {
+      "text": "1765",
+      "correct": false
+     },
+     {
+      "text": "1770",
       "correct": false
      }
     ]

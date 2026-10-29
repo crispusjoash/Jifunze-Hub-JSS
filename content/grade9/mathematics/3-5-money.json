@@ -8356,6 +8356,109 @@
       },
       {
        "type": "board",
+       "title": "Drawing example 2: Finding the price before VAT",
+       "beats": [
+        {
+         "say": "Step 1. The price with VAT is Ksh 34800. It is 100% + 16% = 116% of the price without VAT. Draw this as the whole bar.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Finding the price before VAT",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            730,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "bx",
+           "x": 180,
+           "y": 240,
+           "w": 880,
+           "h": 80,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "116% = Ksh 34800",
+           "x": 620.0,
+           "y": 220,
+           "s": 32,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Split the bar: the first part is the price without VAT (100%), the last part is the VAT (16%).",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 180,
+           "y": 240,
+           "w": 758.6206896551724,
+           "h": 80,
+           "c": "blue"
+          },
+          {
+           "o": "bx",
+           "x": 938.6206896551724,
+           "y": 240,
+           "w": 121.37931034482749,
+           "h": 80,
+           "c": "pink"
+          },
+          {
+           "o": "w",
+           "t": "100%",
+           "x": 559.3103448275863,
+           "y": 290,
+           "s": 30,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "VAT 16%",
+           "x": 999.3103448275862,
+           "y": 290,
+           "s": 24,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Price without VAT = 34800 ÷ 1.16 = Ksh 30000.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "without VAT = Ksh 30000",
+           "x": 640,
+           "y": 420,
+           "s": 38,
+           "c": "green",
+           "k": "center"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
        "title": "Drawing example 4: Percentage of an amount",
        "beats": [
         {
@@ -8590,7 +8693,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 6",
-        "diagram": "g9c_formula_fd5c3b95",
+        "diagram": "fb9_3_5_t5_1_2",
         "alabel": "Answer",
         "steps": [
          {
@@ -8791,6 +8894,40 @@
         },
         {
          "t": "<p>VAT = 16% of Ksh 20000 = 16 ÷ 100 × 20000 = Ksh 3200. With VAT the price is Ksh 23200.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 2: Finding the price before VAT",
+       "pics": [
+        {
+         "img": "g9c_formula_fd5c3b95",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. The price with VAT is Ksh 34800.</p>"
+        },
+        {
+         "t": "<p>It is 100% + 16% = 116% of the price without VAT. Draw this as the whole bar.</p>"
+        },
+        {
+         "t": "<p>Step 2. Split the bar: the first part is the price without VAT (100%), the last part is the VAT (16%).</p>"
+        },
+        {
+         "t": "<p>Step 3. Price without VAT = 34800 ÷ 1.16 = Ksh 30000.</p>"
         }
        ]
       },
@@ -8997,7 +9134,7 @@
             ]
            ],
            "a": "Ksh 30 000",
-           "img": "g9c_formula_fd5c3b95"
+           "img": "fb9_3_5_t5_1_2"
           },
           {
            "k": "wk",
@@ -12336,6 +12473,276 @@
          ]
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 2: Year-by-year growth (compound interest)",
+       "beats": [
+        {
+         "say": "Step 1. Start: Ksh 20000.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Year-by-year growth (compound interest)",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            994,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "bx",
+           "x": 250,
+           "y": 241.6528925619835,
+           "w": 150,
+           "h": 198.3471074380165,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "20000",
+           "x": 325.0,
+           "y": 229.6528925619835,
+           "s": 24,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "year 0",
+           "x": 325.0,
+           "y": 474,
+           "s": 24,
+           "c": "white",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. After year 1: Ksh 22000 (20000 × 1.1).",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 450,
+           "y": 221.81818181818184,
+           "w": 150,
+           "h": 218.18181818181816,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "22000",
+           "x": 525.0,
+           "y": 209.81818181818184,
+           "s": 24,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "year 1",
+           "x": 525.0,
+           "y": 474,
+           "s": 24,
+           "c": "white",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. After year 2: Ksh 24200 (22000 × 1.1).",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 650,
+           "y": 200.0,
+           "w": 150,
+           "h": 240.0,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "24200",
+           "x": 725.0,
+           "y": 188.0,
+           "s": 24,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "year 2",
+           "x": 725.0,
+           "y": 474,
+           "s": 24,
+           "c": "white",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "The amount after 2 years is 20000 × 1.1^2 = Ksh 24200. Compound interest = 24200 − 20000 = Ksh 4200.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Ksh 24200",
+           "x": 1000,
+           "y": 250,
+           "s": 34,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 3: Year-by-year growth (compound interest)",
+       "beats": [
+        {
+         "say": "Step 1. Start: Ksh 5000.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Year-by-year growth (compound interest)",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            994,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "bx",
+           "x": 250,
+           "y": 248.67346938775512,
+           "w": 150,
+           "h": 191.32653061224488,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "5000",
+           "x": 325.0,
+           "y": 236.67346938775512,
+           "s": 24,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "year 0",
+           "x": 325.0,
+           "y": 474,
+           "s": 24,
+           "c": "white",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. After year 1: Ksh 5600 (5000 × 1.12).",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 450,
+           "y": 225.71428571428572,
+           "w": 150,
+           "h": 214.28571428571428,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "5600",
+           "x": 525.0,
+           "y": 213.71428571428572,
+           "s": 24,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "year 1",
+           "x": 525.0,
+           "y": 474,
+           "s": 24,
+           "c": "white",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. After year 2: Ksh 6272 (5600 × 1.12).",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 650,
+           "y": 200.0,
+           "w": 150,
+           "h": 240.0,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "6272",
+           "x": 725.0,
+           "y": 188.0,
+           "s": 24,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "year 2",
+           "x": 725.0,
+           "y": 474,
+           "s": 24,
+           "c": "white",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "The amount after 2 years is 5000 × 1.12^2 = Ksh 6272. Compound interest = 6272 − 5000 = Ksh 1272.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Ksh 6272",
+           "x": 1000,
+           "y": 250,
+           "s": 34,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -12425,7 +12832,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 6",
-        "diagram": "g9c_formula_4144352e",
+        "diagram": "fb9_3_5_t7_1_3",
         "alabel": "Answer",
         "steps": [
          {
@@ -12460,7 +12867,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 3 of 6",
-        "diagram": "g9c_formula_4144352e",
+        "diagram": "fb9_3_5_t7_2_3",
         "alabel": "Answer",
         "steps": [
          {
@@ -12629,6 +13036,74 @@
          "t": "<p>(I = P × R × T ÷ 100 = 10000 × 8 × 3 ÷ 100.)</p>"
         }
        ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 2: Year-by-year growth (compound interest)",
+       "pics": [
+        {
+         "img": "g9c_formula_4144352e",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. Start: Ksh 20000.</p>"
+        },
+        {
+         "t": "<p>Step 2. After year 1: Ksh 22000 (20000 × 1.1).</p>"
+        },
+        {
+         "t": "<p>Step 3. After year 2: Ksh 24200 (22000 × 1.1).</p>"
+        },
+        {
+         "t": "<p>The amount after 2 years is 20000 × 1.1^2 = Ksh 24200. Compound interest = 24200 − 20000 = Ksh 4200.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 3: Year-by-year growth (compound interest)",
+       "pics": [
+        {
+         "img": "g9c_formula_4144352e",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. Start: Ksh 5000.</p>"
+        },
+        {
+         "t": "<p>Step 2. After year 1: Ksh 5600 (5000 × 1.12).</p>"
+        },
+        {
+         "t": "<p>Step 3. After year 2: Ksh 6272 (5600 × 1.12).</p>"
+        },
+        {
+         "t": "<p>The amount after 2 years is 5000 × 1.12^2 = Ksh 6272. Compound interest = 6272 − 5000 = Ksh 1272.</p>"
+        }
+       ]
       }
      ]
     },
@@ -12793,7 +13268,7 @@
             ]
            ],
            "a": "Ksh 4 200",
-           "img": "g9c_formula_4144352e"
+           "img": "fb9_3_5_t7_1_3"
           },
           {
            "k": "wk",
@@ -12820,7 +13295,7 @@
             ]
            ],
            "a": "Compound gives Ksh 72 more",
-           "img": "g9c_formula_4144352e"
+           "img": "fb9_3_5_t7_2_3"
           },
           {
            "k": "wk",

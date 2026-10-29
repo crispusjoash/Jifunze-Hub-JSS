@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_is8
 from mathdraw import seq, W as _W, LN, AR, CI, PG, autofit, named
 
 ID, TITLE = "1-3", "Classes of Fire"
@@ -46,4 +47,4 @@ T = [
 GAME = [("Burning: a fast reaction of fuel with oxygen", "combustion"), ("Heat, fuel and oxygen", "fire triangle"), ("A fire of flammable liquids", "class b fire"), ("A fire of solid materials such as wood", "class a fire")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_is8.GLOSS.get(ID, []), more_is8.extend(ID, T), GAME, hero='zuri')

@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from mathspec import *
+import more_m8
 
 ID, TITLE = '1-4', 'Squares and Square Roots'
 KIQ = ['What are squares and square roots of numbers?', 'Where do we apply squares and square roots in real life situations?']
@@ -38,6 +39,8 @@ T = [
   ex=('The area of a square plot is 900 m². Find the length of fence needed to go round it. (3 marks)', 'Side = √900 = 30 m; fence = 4 × 30 = 120 m.'),
   quiz=[('m', 'A square of side 6 cm has area:', '36 cm²', ['12 cm²', '24 cm²', '6 cm²']), ('m', 'A square of area 49 m² has side:', '7 m', ['24.5 m', '49 m', '14 m']), ('t', 'Area of a square = side squared.', True)])
 ]
+T = more_m8.extend(ID, T)
+GLOSS = GLOSS + more_m8.GLOSS.get(ID, [])
 GAME = [('A number multiplied by itself', 'square'), ('The opposite of squaring', 'square root'), ('A number such as 1, 4, 9, 16', 'perfect square'), ('A list of numbers and their squares', 'table of squares')]
 
 def module():

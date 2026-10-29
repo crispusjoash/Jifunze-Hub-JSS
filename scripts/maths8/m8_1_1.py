@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from mathspec import *
+import more_m8
 
 ID, TITLE = '1-1', 'Integers'
 KIQ = ['Where do we use integers in real life situations?', 'How do we carry out operations of integers?']
@@ -46,6 +47,8 @@ T = [
   ex=('Work out 7 − 10 + 6 − (−2). (2 marks)', '5.'),
   quiz=[('m', '8 − 12 + 3 =', M + '1', ['1', '7', M + '7']), ('m', '−5 + 2 − (−4) =', '1', [M + '1', '3', M + '7']), ('t', 'Combined operations are worked from left to right.', True)])
 ]
+T = more_m8.extend(ID, T)
+GLOSS = GLOSS + more_m8.GLOSS.get(ID, [])
 GAME = [('A whole number that may be positive, negative or zero', 'integer'), ('The integer that is neither positive nor negative', 'zero'), ('A line on which numbers are shown in order', 'number line'), ('An integer less than zero', 'negative integer')]
 
 def module():

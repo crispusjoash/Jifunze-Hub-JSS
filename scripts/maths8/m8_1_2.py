@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from mathspec import *
+import more_m8
 
 ID, TITLE = '1-2', 'Fractions'
 KIQ = ['How do we use fractions in real life situations?']
@@ -38,6 +39,8 @@ T = [
   ex=('A tank is 3/4 full. 1/3 of the water is used. What fraction of the tank is left? (3 marks)', 'Used: 3/4 × 1/3 = 1/4. Left: 3/4 − 1/4 = 1/2 of the tank.'),
   quiz=[('m', 'How many halves are in 5?', '10', ['2', '5', '25']), ('m', '2/5 of 20 is:', '8', ['4', '10', '50']), ('t', 'In fraction problems, "of" means multiply.', True)])
 ]
+T = more_m8.extend(ID, T)
+GLOSS = GLOSS + more_m8.GLOSS.get(ID, [])
 GAME = [('The fraction turned upside down', 'reciprocal'), ('The top number of a fraction', 'numerator'), ('The bottom number of a fraction', 'denominator'), ('The order of operations', 'bodmas')]
 
 def module():

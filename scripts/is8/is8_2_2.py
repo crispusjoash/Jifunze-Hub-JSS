@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_is8
 from mathdraw import seq, W as _W, LN, AR, CI, DT, BX, autofit
 
 ID, TITLE = "2-2", "Movement of Materials in and out of the Cell"
@@ -46,4 +47,4 @@ T = [
 GAME = [("Movement of particles from many to few", "diffusion"), ("Movement of water through a partially permeable membrane", "osmosis"), ("Firm and swollen with water", "turgid"), ("Soft and limp from losing water", "flaccid")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_is8.GLOSS.get(ID, []), more_is8.extend(ID, T), GAME, hero='zuri')

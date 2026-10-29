@@ -34,6 +34,7 @@ def clean_text(o):
     """the words of a piece of content, without the captions of its pictures and the lines that only announce them"""
     s = []; strings(o, s); lab = set(); labels(o, lab)
     txt = re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', ' '.join(x for x in s if not re.match(r'(Look at these pictures|Pictures for this part|Pictures:)', x)))).lower()
+    txt = re.sub(r'notes cards?|revision notes?|watch and learn|quick questions?|try it|worked examples?|let us work through it step by step|tufuate hatua kwa hatua|kadi za maelezo|maelezo ya marudio|mifano? iliyotatuliwa|jaribu mwenyewe|tazama na ujifunze|maswali mafupi|question|answer|swali|jibu|study|step by step', ' ', txt)      # words every lesson has prove nothing about its subject
     for l in sorted(lab, key=len, reverse=True):
         if len(l) > 2: txt = txt.replace(l.lower(), ' ')
     return txt

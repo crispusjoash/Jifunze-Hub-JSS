@@ -7,6 +7,7 @@ _SUB = {c: chr(0x2080 + int(c)) for c in '0123456789'}
 
 def to_text(t, subscripts=False):
     t = str(t).replace('\x0c{', '\f{')
+    t = t.replace(chr(92) + 'f{', chr(12) + '{')
     t = t.replace('<=>', '\u21cc').replace('-->', '\u2192').replace('->', '\u2192').replace('<=', '\u2264').replace('>=', '\u2265').replace('!=', '\u2260')
     t = re.sub(r'\f\{([^|}]*)\|([^}]*)\}', r'\1/\2', t)
     t = re.sub(r'(?<=[A-Za-z0-9)])\^\{?([\u2212+-]?\d+)\}?', lambda m: ''.join(_SUP.get(c, c) for c in m.group(1)), t)

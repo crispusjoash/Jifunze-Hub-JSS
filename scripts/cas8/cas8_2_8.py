@@ -3,6 +3,7 @@ import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from swmod import *
+import more_cas8
 import casdraw as D
 
 ID, TITLE = "2-8", "Swimming"
@@ -59,4 +60,4 @@ T = [
 GAME = [("A stroke on the front where arms and legs move alike", "breaststroke"), ("Stretching out and moving without pulling or kicking", "glide"), ("Staying upright with the head above water", "water treading"), ("A skill that can save your life", "survival skill")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='baraka')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_cas8.GLOSS.get(ID, []), more_cas8.extend(ID, T), GAME, hero='baraka')

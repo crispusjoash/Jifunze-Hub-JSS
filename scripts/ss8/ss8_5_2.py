@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_ss8
 
 ID, TITLE = "5-2", "Human Rights"
 KIQ = ["How can we promote respect for Children's Rights in the community?", "How can effective communication foster respect for human rights?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("Basic freedoms every person has", "human rights"), ("The chapter of the Constitution that lists rights", "bill of rights"), ("A person under 18", "child"), ("Sending and receiving a message so that it is understood", "communication")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_ss8.GLOSS.get(ID, []), more_ss8.extend(ID, T), GAME, hero='amani')

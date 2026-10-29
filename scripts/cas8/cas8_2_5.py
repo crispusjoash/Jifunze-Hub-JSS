@@ -3,6 +3,7 @@ import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from swmod import *
+import more_cas8
 import casdraw as D
 
 ID, TITLE = "2-5", "Descant Recorder"
@@ -53,4 +54,4 @@ T = [
 GAME = [("A small wind instrument with a thumb hole and seven finger holes", "descant recorder"), ("Starting a note with tu", "tonguing"), ("Notes played short and detached", "staccato"), ("Notes played smoothly joined", "slur")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='baraka')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_cas8.GLOSS.get(ID, []), more_cas8.extend(ID, T), GAME, hero='baraka')

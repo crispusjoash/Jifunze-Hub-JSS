@@ -87,7 +87,7 @@
        "title": "Listening for Details and Responding",
        "beats": [
         {
-         "say": "Look at this picture: Listening. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Listening, Lion. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -113,7 +113,7 @@
           {
            "o": "im",
            "src": "x_ear",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -121,7 +121,24 @@
           {
            "o": "w",
            "t": "Listening",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_lion",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Lion",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -249,6 +266,68 @@
          ],
          "clear": true,
          "full": "Respond appropriately: answer questions using details you heard, ask polite questions to clarify, agree or disagree with reasons, and thank the speaker. Show you are listening by looking at the speaker, nodding and not interrupting. Respond to a talk on protecting elephants."
+        },
+        {
+         "say": "Pictures for this part: Conversation, Observing.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Responding",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            311,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_bubble",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Conversation",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_eye",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Observing",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -498,9 +577,30 @@
         {
          "img": "x_ear",
          "label": "Listening",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_lion",
+         "label": "Lion",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_bubble",
+         "label": "Conversation",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_zebra",
+         "label": "Zebra",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -681,6 +781,10 @@
             {
              "img": "x_ear",
              "cap": "Listening"
+            },
+            {
+             "img": "x_lion",
+             "cap": "Lion"
             }
            ]
           },
@@ -698,6 +802,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Responding.</b> Respond appropriately: answer questions using details you heard, ask polite questions to clarify, agree or disagree with reasons, and thank the speaker. Show you are listening by looking at the speaker, nodding and not interrupting. Respond to a talk on protecting elephants."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Responding",
+           "imgs": [
+            {
+             "img": "x_bubble",
+             "cap": "Conversation"
+            },
+            {
+             "img": "x_eye",
+             "cap": "Observing"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -842,7 +962,7 @@
        "title": "Intensive Reading: Visuals",
        "beats": [
         {
-         "say": "Look at this picture: Observing. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Observing, A scenery painting. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -868,7 +988,7 @@
           {
            "o": "im",
            "src": "x_eye",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -876,7 +996,24 @@
           {
            "o": "w",
            "t": "Observing",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_landscape",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "A scenery painting",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1006,7 +1143,7 @@
          "full": "Then describe what the visual shows, compare items, and draw conclusions. For example, a bar chart of elephant numbers over five years can show a rise or a fall. Connect the visual to the text it goes with, and say what it adds. Present information from a visual in your own words."
         },
         {
-         "say": "Pictures for this part: Bar graph.",
+         "say": "Pictures for this part: Coding blocks, Calendar.",
          "ops": [
           {
            "o": "w",
@@ -1031,16 +1168,33 @@
           },
           {
            "o": "im",
-           "src": "x_graph",
-           "x": 360,
+           "src": "x_blocks",
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Bar graph",
-           "x": 640.0,
+           "t": "Coding blocks",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_calendar",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Calendar",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1309,25 +1463,32 @@
        "title": "Intensive Reading: Visuals",
        "pics": [
         {
-         "img": "x_d_food_chain",
-         "label": "Food chain",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
          "img": "x_eye",
          "label": "Observing",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_landscape",
+         "label": "A scenery painting",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_lion",
+         "label": "Lion",
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
          "img": "x_graph",
          "label": "Bar graph",
-         "x": 175,
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -1492,6 +1653,10 @@
             {
              "img": "x_eye",
              "cap": "Observing"
+            },
+            {
+             "img": "x_landscape",
+             "cap": "A scenery painting"
             }
            ]
           },
@@ -1517,8 +1682,12 @@
            "cap": "Pictures: Using a visual",
            "imgs": [
             {
-             "img": "x_graph",
-             "cap": "Bar graph"
+             "img": "x_blocks",
+             "cap": "Coding blocks"
+            },
+            {
+             "img": "x_calendar",
+             "cap": "Calendar"
             }
            ]
           },
@@ -1670,6 +1839,68 @@
        "title": "Pronouns",
        "beats": [
         {
+         "say": "Look at these pictures: A group of people, Helping hands. They show real examples that connect to this topic.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Pronouns",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            261,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_people",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "A group of people",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_hands",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Helping hands",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "A pronoun replaces a noun so that we do not repeat it. Personal pronouns: I, you, he, she, it, we, they (subject) and me, you, him, her, it, us, them (object). Example: The ranger saw the lion. He photographed it.",
          "ops": [
           {
@@ -1787,6 +2018,68 @@
          ],
          "clear": true,
          "full": "Possessive pronouns show ownership: mine, yours, his, hers, ours, theirs. Reflexive pronouns end in -self or -selves: myself, herself, ourselves. Demonstrative pronouns point: this, that, these, those. Interrogative pronouns ask: who, whom, whose, what, which."
+        },
+        {
+         "say": "Pictures for this part: Question, Mirror.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Other pronouns",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            413,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_qmark",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Question",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_mirror",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Mirror",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2082,11 +2375,32 @@
        "title": "Pronouns",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_people",
+         "label": "A group of people",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_hands",
+         "label": "Helping hands",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_qmark",
+         "label": "Question",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_arrowcycle",
+         "label": "A cycle",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -2112,6 +2426,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 3",
+        "diagram": "x_lion",
         "alabel": "Answer",
         "steps": [
          {
@@ -2135,6 +2450,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 3",
+        "diagram": "x_lion",
         "alabel": "Answer",
         "steps": [
          {
@@ -2162,6 +2478,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 3 of 3",
+        "diagram": "x_lion",
         "alabel": "Answer",
         "steps": [
          {
@@ -2319,8 +2636,12 @@
            "cap": "Pictures: Personal pronouns",
            "imgs": [
             {
-             "img": "x_lion",
-             "cap": "Lion"
+             "img": "x_people",
+             "cap": "A group of people"
+            },
+            {
+             "img": "x_hands",
+             "cap": "Helping hands"
             }
            ]
           },
@@ -2338,6 +2659,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Other pronouns.</b> Possessive pronouns show ownership: mine, yours, his, hers, ours, theirs. Reflexive pronouns end in -self or -selves: myself, herself, ourselves. Demonstrative pronouns point: this, that, these, those. Interrogative pronouns ask: who, whom, whose, what, which."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Other pronouns",
+           "imgs": [
+            {
+             "img": "x_qmark",
+             "cap": "Question"
+            },
+            {
+             "img": "x_mirror",
+             "cap": "Mirror"
+            }
+           ]
           },
           {
            "k": "dia",
@@ -2374,7 +2711,8 @@
              "her."
             ]
            ],
-           "a": "her"
+           "a": "her",
+           "img": "x_lion"
           },
           {
            "k": "wk",
@@ -2392,7 +2730,8 @@
              "John saw Mary and he waved."
             ]
            ],
-           "a": "John saw Mary and he waved."
+           "a": "John saw Mary and he waved.",
+           "img": "x_lion"
           },
           {
            "k": "wk",
@@ -2406,7 +2745,8 @@
              "mine."
             ]
            ],
-           "a": "mine"
+           "a": "mine",
+           "img": "x_lion"
           }
          ]
         }
@@ -2495,7 +2835,7 @@
        "title": "Class Reader: Relationship between Characters",
        "beats": [
         {
-         "say": "Look at this picture: A family. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: A family, Helping hands. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -2521,7 +2861,7 @@
           {
            "o": "im",
            "src": "x_family",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -2529,7 +2869,24 @@
           {
            "o": "w",
            "t": "A family",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_hands",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Helping hands",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2658,6 +3015,68 @@
          ],
          "clear": true,
          "full": "Relationships can change. Two rivals may become friends, or friends may fall out. Describe the relationship at the beginning, what causes the change and how it ends, with evidence from the story. A story about wildlife may show a bond between a ranger and an orphaned animal."
+        },
+        {
+         "say": "Pictures for this part: Lion, Zebra.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Changing relationships",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            616,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_lion",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Lion",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_zebra",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Zebra",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2907,9 +3326,30 @@
         {
          "img": "x_family",
          "label": "A family",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_hands",
+         "label": "Helping hands",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_lion",
+         "label": "Lion",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_zebra",
+         "label": "Zebra",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -3069,6 +3509,10 @@
             {
              "img": "x_family",
              "cap": "A family"
+            },
+            {
+             "img": "x_hands",
+             "cap": "Helping hands"
             }
            ]
           },
@@ -3086,6 +3530,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Changing relationships.</b> Relationships can change. Two rivals may become friends, or friends may fall out. Describe the relationship at the beginning, what causes the change and how it ends, with evidence from the story. A story about wildlife may show a bond between a ranger and an orphaned animal."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Changing relationships",
+           "imgs": [
+            {
+             "img": "x_lion",
+             "cap": "Lion"
+            },
+            {
+             "img": "x_zebra",
+             "cap": "Zebra"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -3230,7 +3690,7 @@
        "title": "The Writing Process: Narrative Composition",
        "beats": [
         {
-         "say": "Look at this picture: Exercise book. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Exercise book, Zebra. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -3256,7 +3716,7 @@
           {
            "o": "im",
            "src": "x_notebook",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -3264,7 +3724,24 @@
           {
            "o": "w",
            "t": "Exercise book",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_zebra",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Zebra",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -3393,6 +3870,68 @@
          ],
          "clear": true,
          "full": "A narrative composition tells a story with characters, a setting, a problem, a climax and a resolution. Use the past tense, time words, dialogue and descriptive words. A narrative about wildlife could be The Day I Saw a Lion. Ask a partner for feedback and revise before editing."
+        },
+        {
+         "say": "Pictures for this part: Clock, Lion.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Writing a narrative",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            540,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_clock",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Clock",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_lion",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Lion",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -3647,23 +4186,30 @@
         {
          "img": "x_notebook",
          "label": "Exercise book",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_brain",
-         "label": "Brain",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "img": "x_zebra",
+         "label": "Zebra",
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
-         "img": "x_punct",
-         "label": "Punctuation marks",
-         "x": 175,
+         "img": "x_clock",
+         "label": "Clock",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_lion",
+         "label": "Lion",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -3692,7 +4238,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_brain",
+        "diagram": "x_punct",
         "alabel": "Answer",
         "steps": [
          {
@@ -3728,7 +4274,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_brain",
+        "diagram": "x_punct",
         "alabel": "Answer",
         "steps": [
          {
@@ -3821,6 +4367,10 @@
             {
              "img": "x_notebook",
              "cap": "Exercise book"
+            },
+            {
+             "img": "x_zebra",
+             "cap": "Zebra"
             }
            ]
           },
@@ -3846,12 +4396,12 @@
            "cap": "Pictures: Writing a narrative",
            "imgs": [
             {
-             "img": "x_brain",
-             "cap": "Brain"
+             "img": "x_clock",
+             "cap": "Clock"
             },
             {
-             "img": "x_punct",
-             "cap": "Punctuation marks"
+             "img": "x_lion",
+             "cap": "Lion"
             }
            ]
           },
@@ -3898,7 +4448,7 @@
             ]
            ],
            "a": "Plan, draft, revise, edit, publish",
-           "img": "x_brain"
+           "img": "x_punct"
           },
           {
            "k": "wk",
@@ -3913,7 +4463,7 @@
             ]
            ],
            "a": "One cool morning, we entered the forest.",
-           "img": "x_brain"
+           "img": "x_punct"
           }
          ]
         }

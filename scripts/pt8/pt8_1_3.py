@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_pt8
 
 ID, TITLE = "1-3", "Consumer and Investor Protection"
 KIQ = ["Why should consumers and investors be protected?", "How does the government protect traders?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("A person who buys and uses goods", "consumer"), ("A person who puts money into a business to earn profit", "investor"), ("A promise to repair or replace a faulty product", "warranty"), ("Proof that you have paid", "receipt")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_pt8.GLOSS.get(ID, []), more_pt8.extend(ID, T), GAME, hero='zuri')

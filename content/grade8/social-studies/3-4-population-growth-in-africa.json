@@ -65,7 +65,7 @@
        "title": "Causes and Effects of Population Growth in Africa",
        "beats": [
         {
-         "say": "Look at this picture: A group of people. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: A group of people, Bar graph. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -91,7 +91,7 @@
           {
            "o": "im",
            "src": "x_people",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -99,7 +99,24 @@
           {
            "o": "w",
            "t": "A group of people",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_graph",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Bar graph",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -264,6 +281,163 @@
           {
            "o": "w",
            "t": "Soil layers",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 1: Speed = distance ÷ time",
+       "beats": [
+        {
+         "say": "Step 1. Draw the road as a bar for the whole journey: 120 km.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Speed = distance ÷ time",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            610,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "bx",
+           "x": 180,
+           "y": 240,
+           "w": 880,
+           "h": 80,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "120 km",
+           "x": 620.0,
+           "y": 220,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. The journey took 2 hours. Cut the bar into 2 equal parts, one for each hour.",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 180.0,
+           "y": 240,
+           "w": 440.0,
+           "h": 80,
+           "c": "blue"
+          },
+          {
+           "o": "bx",
+           "x": 620.0,
+           "y": 240,
+           "w": 440.0,
+           "h": 80,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "1 h",
+           "x": 400.0,
+           "y": 290,
+           "s": 28,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "1 h",
+           "x": 840.0,
+           "y": 290,
+           "s": 28,
+           "c": "white",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Speed = distance ÷ time = 120 ÷ 2 = 60 km/h. That is the length of ONE hour part.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "60 km in each hour",
+           "x": 640,
+           "y": 400,
+           "s": 36,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "speed = 60 km/h",
+           "x": 640,
+           "y": 450,
+           "s": 38,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Pictures for this part: Person running.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "60 km in each hour",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            514,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_runner",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Person running",
            "x": 640.0,
            "y": 470,
            "s": 34,
@@ -727,14 +901,21 @@
          "img": "x_people",
          "label": "A group of people",
          "x": 20,
-         "y": 70,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_graph",
+         "label": "Bar graph",
+         "x": 330,
+         "y": 20,
          "w": 290
         },
         {
          "img": "x_soil",
          "label": "Soil layers",
-         "x": 330,
-         "y": 70,
+         "x": 175,
+         "y": 240,
          "w": 290
         }
        ],
@@ -756,12 +937,432 @@
       },
       {
        "type": "npad",
+       "title": "Worked example 1 of 6",
+       "wide": true,
+       "pics": [
+        {
+         "img": "x_people",
+         "label": "A group of people",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_graph",
+         "label": "Bar graph",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_soil",
+         "label": "Soil layers",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_babyshoes",
+         "label": "Baby shoes",
+         "x": 350,
+         "y": 240,
+         "w": 260
+        }
+       ],
+       "work": {
+        "title": "Worked example 1 of 6",
+        "diagram": "fb9_3_4_t1_0_2",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Speed = distance ÷ time",
+          "why": "Formula."
+         },
+         {
+          "line": "= 120 ÷ 2",
+          "why": "Substitute."
+         },
+         {
+          "line": "= 60 km/h",
+          "why": "Divide."
+         }
+        ],
+        "answer": "60 km/h"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A bus travels 120 km in 2 hours.</span><span>Find its speed in km/h.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ],
+       "photo": true
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 6",
+       "wide": true,
+       "pics": [
+        {
+         "img": "x_people",
+         "label": "A group of people",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_graph",
+         "label": "Bar graph",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_soil",
+         "label": "Soil layers",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_babyshoes",
+         "label": "Baby shoes",
+         "x": 350,
+         "y": 240,
+         "w": 260
+        }
+       ],
+       "work": {
+        "title": "Worked example 2 of 6",
+        "diagram": "g9c_trio_878d6bf0",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "1 km = 1 000 m and 1 hour = 3 600 s",
+          "why": "The relations."
+         },
+         {
+          "line": "72 × 1 000 ÷ 3 600",
+          "why": "Metres per second."
+         },
+         {
+          "line": "= 20 m/s",
+          "why": "Calculate."
+         }
+        ],
+        "answer": "20 m/s"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Change 72 km/h to m/s.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ],
+       "photo": true
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 3 of 6",
+       "wide": true,
+       "pics": [
+        {
+         "img": "x_people",
+         "label": "A group of people",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_graph",
+         "label": "Bar graph",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_soil",
+         "label": "Soil layers",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_babyshoes",
+         "label": "Baby shoes",
+         "x": 350,
+         "y": 240,
+         "w": 260
+        }
+       ],
+       "work": {
+        "title": "Worked example 3 of 6",
+        "diagram": "g9c_trio_878d6bf0",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "(a) 20 × 3 600 ÷ 1 000 = 72 km/h",
+          "why": "Multiply by 3.6."
+         },
+         {
+          "line": "(b) Time = distance ÷ speed",
+          "why": "Rearrange."
+         },
+         {
+          "line": "= 150 ÷ 72 = 2.08 hours",
+          "why": "Divide."
+         },
+         {
+          "line": "= 2 hours 5 minutes",
+          "why": "0.08 × 60 is about 5."
+         }
+        ],
+        "answer": "72 km/h; about 2 hours 5 minutes"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A train travels at 20 m/s.</span><span>(a) Change this to km/h.</span><span>(b) How long does it take to travel 150 km?</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ],
+       "photo": true
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 4 of 6",
+       "wide": true,
+       "pics": [
+        {
+         "img": "x_people",
+         "label": "A group of people",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_graph",
+         "label": "Bar graph",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_soil",
+         "label": "Soil layers",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_babyshoes",
+         "label": "Baby shoes",
+         "x": 350,
+         "y": 240,
+         "w": 260
+        }
+       ],
+       "work": {
+        "title": "Worked example 4 of 6",
+        "diagram": "g9c_trio_878d6bf0",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Speed = distance ÷ time",
+          "why": "Formula."
+         },
+         {
+          "line": "= 480 ÷ 6",
+          "why": "Substitute."
+         },
+         {
+          "line": "= 80",
+          "why": "Divide."
+         },
+         {
+          "line": "Speed = 80 km/h",
+          "why": "Units."
+         }
+        ],
+        "answer": "80 km/h"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A bus travels from Nairobi to Mombasa, 480 km, in 6 hours.</span><span>Find its speed in km/h.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ],
+       "photo": true
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 5 of 6",
+       "wide": true,
+       "pics": [
+        {
+         "img": "x_people",
+         "label": "A group of people",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_graph",
+         "label": "Bar graph",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_soil",
+         "label": "Soil layers",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_babyshoes",
+         "label": "Baby shoes",
+         "x": 350,
+         "y": 240,
+         "w": 260
+        }
+       ],
+       "work": {
+        "title": "Worked example 5 of 6",
+        "diagram": "g9c_trio_878d6bf0",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Speed = 100 ÷ 10 = 10 m/s",
+          "why": "Metres per second."
+         },
+         {
+          "line": "In km/h: multiply by 3.6",
+          "why": "1 m/s = 3.6 km/h."
+         },
+         {
+          "line": "10 × 3.6 = 36",
+          "why": "Calculate."
+         },
+         {
+          "line": "Speed = 36 km/h",
+          "why": "Units."
+         }
+        ],
+        "answer": "10 m/s = 36 km/h"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>An athlete runs 100 m in 10 seconds.</span><span>Find her speed in m/s and in km/h.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ],
+       "photo": true
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 6 of 6",
+       "wide": true,
+       "pics": [
+        {
+         "img": "x_people",
+         "label": "A group of people",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_graph",
+         "label": "Bar graph",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_soil",
+         "label": "Soil layers",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_babyshoes",
+         "label": "Baby shoes",
+         "x": 350,
+         "y": 240,
+         "w": 260
+        }
+       ],
+       "work": {
+        "title": "Worked example 6 of 6",
+        "diagram": "g9c_trio_878d6bf0",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Time = distance ÷ speed",
+          "why": "Rearrange."
+         },
+         {
+          "line": "= 225 ÷ 90 = 2.5 hours",
+          "why": "Divide."
+         },
+         {
+          "line": "= 2 hours 30 minutes",
+          "why": "0.5 h = 30 min."
+         },
+         {
+          "line": "In m/s: 90 ÷ 3.6 = 25",
+          "why": "Convert."
+         }
+        ],
+        "answer": "2 h 30 min; 25 m/s"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A train moves at 90 km/h.</span><span>How long does it take to travel 225 km and what is its speed in m/s?</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ],
+       "photo": true
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 1: Speed = distance ÷ time",
+       "pics": [
+        {
+         "img": "x_people",
+         "label": "A group of people",
+         "x": 20,
+         "y": 70,
+         "w": 290
+        },
+        {
+         "img": "x_graph",
+         "label": "Bar graph",
+         "x": 330,
+         "y": 70,
+         "w": 290
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. Draw the road as a bar for the whole journey: 120 km.</p>"
+        },
+        {
+         "t": "<p>Step 2. The journey took 2 hours.</p>"
+        },
+        {
+         "t": "<p>Cut the bar into 2 equal parts, one for each hour.</p>"
+        },
+        {
+         "t": "<p>Step 3. Speed = distance ÷ time = 120 ÷ 2 = 60 km/h.</p>"
+        },
+        {
+         "t": "<p>That is the length of ONE hour part.</p>"
+        }
+       ],
+       "photo": true
+      },
+      {
+       "type": "npad",
        "title": "Worked example 1 of 2",
        "wide": true,
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_soil",
+        "diagram": "x_runner",
         "alabel": "Answer",
         "steps": [
          {
@@ -827,7 +1428,7 @@
      "pages": [
       {
        "type": "sort",
-       "bg": "bright-5",
+       "bg": "bright-8",
        "char": "amani",
        "prompt": "Is it a cause or an effect of population growth?",
        "bins": [
@@ -929,18 +1530,6 @@
            "p": "<b>Causes.</b> Africa's population has grown very fast. Causes: high birth rates, because of early marriages, cultural beliefs in large families and little family planning; falling death rates because of better health care, vaccines, clean water and food; immigration; and improved living standards. When births are more than deaths the population grows."
           },
           {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Pictures: Causes",
-           "imgs": [
-            {
-             "img": "x_people",
-             "cap": "A group of people"
-            }
-           ]
-          },
-          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -956,18 +1545,6 @@
            "p": "<b>Effects.</b> Effects: pressure on land, water, food, housing, health care and schools; unemployment and poverty; overcrowding and slums; pollution, deforestation and soil erosion; crime and conflict; and stress in families and communities. There are also benefits: a bigger labour force, bigger markets and new ideas, if the people are educated and employed. We can create awareness about the effects with posters, and manage stress by planning, talking to counsellors and teamwork."
           },
           {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Pictures: Effects",
-           "imgs": [
-            {
-             "img": "x_soil",
-             "cap": "Soil layers"
-            }
-           ]
-          },
-          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -976,6 +1553,21 @@
             "pollution and deforestation",
             "also a bigger labour force and market"
            ]
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>Speed = distance ÷ time.</b> Step 1. Draw the road as a bar for the whole journey: 120 km."
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>1 h.</b> Step 2. The journey took 2 hours. Cut the bar into 2 equal parts, one for each hour."
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>60 km in each hour.</b> Step 3. Speed = distance ÷ time = 120 ÷ 2 = 60 km/h. That is the length of ONE hour part."
           }
          ],
          "full": 1
@@ -1010,8 +1602,7 @@
              "Result."
             ]
            ],
-           "a": "30%",
-           "img": "x_soil"
+           "a": "30%"
           },
           {
            "k": "wk",
@@ -1029,8 +1620,7 @@
              "Schools, hospitals."
             ]
            ],
-           "a": "Birth rate and medicine; pressure on services",
-           "img": "x_hospital"
+           "a": "Birth rate and medicine; pressure on services"
           }
          ]
         }
@@ -1318,6 +1908,5179 @@
           {
            "o": "w",
            "t": "Workers sharing a job",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 1: A graph drawn point by point",
+       "beats": [
+        {
+         "say": "Step 1. Draw the axes. Time goes along the bottom (h), distance goes up the side (km). Choose an even scale on each axis.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "A graph drawn point by point",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            730,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "0",
+           "x": 270.3203020000001,
+           "y": 449.44110720000003,
+           "s": 20,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            424.5235872
+           ],
+           "b": [
+            270.3203020000001,
+            158.73670720000004
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "1",
+           "x": 432.28418200000004,
+           "y": 449.44110720000003,
+           "s": 20,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            432.28418200000004,
+            424.5235872
+           ],
+           "b": [
+            432.28418200000004,
+            158.73670720000004
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "2",
+           "x": 594.2480620000001,
+           "y": 449.44110720000003,
+           "s": 20,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            594.2480620000001,
+            424.5235872
+           ],
+           "b": [
+            594.2480620000001,
+            158.73670720000004
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "3",
+           "x": 756.211942,
+           "y": 449.44110720000003,
+           "s": 20,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            756.211942,
+            424.5235872
+           ],
+           "b": [
+            756.211942,
+            158.73670720000004
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "4",
+           "x": 918.1758219999999,
+           "y": 449.44110720000003,
+           "s": 20,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            918.1758219999999,
+            424.5235872
+           ],
+           "b": [
+            918.1758219999999,
+            158.73670720000004
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "0",
+           "x": 260.35329400000006,
+           "y": 431.1682592,
+           "s": 20,
+           "c": "grey",
+           "k": "right"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            424.5235872
+           ],
+           "b": [
+            918.1758219999999,
+            424.5235872
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "20",
+           "x": 260.35329400000006,
+           "y": 401.63638364444444,
+           "s": 20,
+           "c": "grey",
+           "k": "right"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            394.9917116444445
+           ],
+           "b": [
+            918.1758219999999,
+            394.9917116444445
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "40",
+           "x": 260.35329400000006,
+           "y": 372.1045080888889,
+           "s": 20,
+           "c": "grey",
+           "k": "right"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            365.45983608888895
+           ],
+           "b": [
+            918.1758219999999,
+            365.45983608888895
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "60",
+           "x": 260.35329400000006,
+           "y": 342.5726325333334,
+           "s": 20,
+           "c": "grey",
+           "k": "right"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            335.9279605333334
+           ],
+           "b": [
+            918.1758219999999,
+            335.9279605333334
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "80",
+           "x": 260.35329400000006,
+           "y": 313.04075697777785,
+           "s": 20,
+           "c": "grey",
+           "k": "right"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            306.39608497777783
+           ],
+           "b": [
+            918.1758219999999,
+            306.39608497777783
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "100",
+           "x": 260.35329400000006,
+           "y": 283.50888142222226,
+           "s": 20,
+           "c": "grey",
+           "k": "right"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            276.8642094222223
+           ],
+           "b": [
+            918.1758219999999,
+            276.8642094222223
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "120",
+           "x": 260.35329400000006,
+           "y": 253.97700586666673,
+           "s": 20,
+           "c": "grey",
+           "k": "right"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            247.33233386666672
+           ],
+           "b": [
+            918.1758219999999,
+            247.33233386666672
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "140",
+           "x": 260.35329400000006,
+           "y": 224.44513031111114,
+           "s": 20,
+           "c": "grey",
+           "k": "right"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            217.80045831111113
+           ],
+           "b": [
+            918.1758219999999,
+            217.80045831111113
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "160",
+           "x": 260.35329400000006,
+           "y": 194.9132547555556,
+           "s": 20,
+           "c": "grey",
+           "k": "right"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            188.2685827555556
+           ],
+           "b": [
+            918.1758219999999,
+            188.2685827555556
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "180",
+           "x": 260.35329400000006,
+           "y": 165.38137920000005,
+           "s": 20,
+           "c": "grey",
+           "k": "right"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            158.73670720000004
+           ],
+           "b": [
+            918.1758219999999,
+            158.73670720000004
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "ax",
+           "x": 270.3203020000001,
+           "y": 158.73670720000004,
+           "w": 647.8555199999998,
+           "h": 265.78687999999994,
+           "xmin": 0,
+           "xmax": 4,
+           "ymin": 0,
+           "ymax": 180,
+           "pts": [],
+           "ls": [],
+           "step": 1,
+           "grid": false,
+           "nolab": true
+          },
+          {
+           "o": "w",
+           "t": "time (h)",
+           "x": 884.952462,
+           "y": 477.6809632,
+           "s": 21.595183999999996,
+           "c": "yellow",
+           "k": "right"
+          },
+          {
+           "o": "w",
+           "t": "distance (km)",
+           "x": 278.6261420000001,
+           "y": 147.10853120000004,
+           "s": 21.595183999999996,
+           "c": "yellow",
+           "k": "left"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Pictures for this part: Bar graph.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "A graph drawn point by point",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            768,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_graph",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Bar graph",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "Step 2. Plot the point (0, 0).",
+         "ops": [
+          {
+           "o": "dt",
+           "x": 270.3203020000001,
+           "y": 424.5235872,
+           "c": "pink",
+           "r": 5.518958248447998
+          },
+          {
+           "o": "w",
+           "t": "(0, 0)",
+           "x": 281.948478,
+           "y": 412.8954112,
+           "s": 20,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Pictures for this part: A family.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "(0, 0)",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            210,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_family",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "A family",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "Step 3. Plot the point (1, 60) and join it to the last point with a ruler.",
+         "ops": [
+          {
+           "o": "dt",
+           "x": 432.28418200000004,
+           "y": 335.9279605333334,
+           "c": "pink",
+           "r": 5.518958248447998
+          },
+          {
+           "o": "w",
+           "t": "(1, 60)",
+           "x": 443.91235800000004,
+           "y": 324.29978453333337,
+           "s": 20,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            424.5235872
+           ],
+           "b": [
+            432.28418200000004,
+            335.9279605333334
+           ],
+           "c": "blue",
+           "width": 5
+          },
+          {
+           "o": "pg",
+           "pts": [
+            [
+             251.37437604043777,
+             434.8871706308717
+            ],
+            [
+             451.23010795956236,
+             325.5643771024618
+            ],
+            [
+             461.59369139043406,
+             344.51030306202404
+            ],
+            [
+             261.7379594713094,
+             453.8330965904341
+            ]
+           ],
+           "c": "white",
+           "close": true,
+           "fill": "rgba(255,236,170,.16)",
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            424.5235872
+           ],
+           "b": [
+            432.28418200000004,
+            335.9279605333334
+           ],
+           "c": "grey",
+           "width": 1,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            424.5235872
+           ],
+           "b": [
+            279.8866867054201,
+            442.01213423959604
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            286.5166900000001,
+            415.66402453333336
+           ],
+           "b": [
+            291.6984817154359,
+            425.1369875131145
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            302.71307800000005,
+            406.8044618666667
+           ],
+           "b": [
+            312.2794627054201,
+            424.2930089062626
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            318.90946600000007,
+            397.9448992
+           ],
+           "b": [
+            324.0912577154359,
+            407.4178621797812
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            335.1058540000001,
+            389.08533653333336
+           ],
+           "b": [
+            344.67223870542006,
+            406.5738835729294
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            351.3022420000001,
+            380.2257738666667
+           ],
+           "b": [
+            356.4840337154359,
+            389.69873684644784
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            367.49863000000005,
+            371.36621120000007
+           ],
+           "b": [
+            377.0650147054201,
+            388.85475823959604
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            383.69501800000006,
+            362.50664853333336
+           ],
+           "b": [
+            388.8768097154359,
+            371.97961151311455
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            399.891406,
+            353.6470858666667
+           ],
+           "b": [
+            409.45779070542005,
+            371.1356329062627
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            416.08779400000003,
+            344.78752320000007
+           ],
+           "b": [
+            421.2695857154359,
+            354.26048617978125
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            432.28418200000004,
+            335.9279605333334
+           ],
+           "b": [
+            441.85056670541996,
+            353.4165075729294
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          }
+         ]
+        },
+        {
+         "say": "Step 4. Plot the point (3, 150) and join it to the last point with a ruler.",
+         "ops": [
+          {
+           "o": "dt",
+           "x": 756.211942,
+           "y": 203.0345205333334,
+           "c": "pink",
+           "r": 5.518958248447998
+          },
+          {
+           "o": "w",
+           "t": "(3, 150)",
+           "x": 767.8401180000001,
+           "y": 191.40634453333337,
+           "s": 20,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            432.28418200000004,
+            335.9279605333334
+           ],
+           "b": [
+            756.211942,
+            203.0345205333334
+           ],
+           "c": "blue",
+           "width": 5
+          },
+          {
+           "o": "pg",
+           "pts": [
+            [
+             412.3049954551716,
+             344.1245498850579
+            ],
+            [
+             776.1911285448284,
+             194.83793118160887
+            ],
+            [
+             784.3877178965529,
+             214.8171177264373
+            ],
+            [
+             420.50158480689606,
+             364.1037364298862
+            ]
+           ],
+           "c": "white",
+           "close": true,
+           "fill": "rgba(255,236,170,.16)",
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            432.28418200000004,
+            335.9279605333334
+           ],
+           "b": [
+            756.211942,
+            203.0345205333334
+           ],
+           "c": "grey",
+           "width": 1,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            432.28418200000004,
+            335.9279605333334
+           ],
+           "b": [
+            439.850264478515,
+            354.3702865747135
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            448.48057000000006,
+            329.2832885333334
+           ],
+           "b": [
+            452.5788646758623,
+            339.2728818057476
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            464.676958,
+            322.6386165333334
+           ],
+           "b": [
+            472.2430404785149,
+            341.0809425747135
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            480.8733460000001,
+            315.9939445333334
+           ],
+           "b": [
+            484.97164067586226,
+            325.9835378057476
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            497.06973400000004,
+            309.3492725333334
+           ],
+           "b": [
+            504.6358164785149,
+            327.7915985747135
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            513.266122,
+            302.7046005333334
+           ],
+           "b": [
+            517.3644166758622,
+            312.6941938057476
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            529.4625100000001,
+            296.0599285333334
+           ],
+           "b": [
+            537.028592478515,
+            314.5022545747135
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            545.6588980000001,
+            289.4152565333334
+           ],
+           "b": [
+            549.7571926758623,
+            299.40484980574763
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            561.8552860000001,
+            282.7705845333334
+           ],
+           "b": [
+            569.421368478515,
+            301.2129105747135
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            578.051674,
+            276.1259125333334
+           ],
+           "b": [
+            582.1499686758623,
+            286.1155058057476
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            594.2480620000001,
+            269.48124053333345
+           ],
+           "b": [
+            601.8141444785149,
+            287.92356657471345
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            610.4444500000001,
+            262.8365685333334
+           ],
+           "b": [
+            614.5427446758623,
+            272.8261618057476
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            626.640838,
+            256.1918965333334
+           ],
+           "b": [
+            634.206920478515,
+            274.63422257471353
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            642.837226,
+            249.5472245333334
+           ],
+           "b": [
+            646.9355206758622,
+            259.5368178057476
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            659.033614,
+            242.9025525333334
+           ],
+           "b": [
+            666.5996964785149,
+            261.3448785747135
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            675.230002,
+            236.25788053333338
+           ],
+           "b": [
+            679.3282966758622,
+            246.24747380574763
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            691.42639,
+            229.61320853333336
+           ],
+           "b": [
+            698.9924724785149,
+            248.05553457471348
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            707.6227779999999,
+            222.96853653333335
+           ],
+           "b": [
+            711.7210726758622,
+            232.9581298057476
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            723.819166,
+            216.32386453333334
+           ],
+           "b": [
+            731.3852484785149,
+            234.76619057471345
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            740.0155540000001,
+            209.67919253333332
+           ],
+           "b": [
+            744.1138486758621,
+            219.66878580574758
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            756.211942,
+            203.0345205333334
+           ],
+           "b": [
+            763.778024478515,
+            221.47684657471342
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          }
+         ]
+        },
+        {
+         "say": "Pictures for this part: A family.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "(3, 150)",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            261,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_family",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "A family",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "The gradient of the line is the speed (or the acceleration on a speed-time graph): change in the up-axis ÷ change in time = (150 − 0) ÷ (3 − 0) = 50.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "gradient = 50",
+           "x": 992.928382,
+           "y": 216.87758720000005,
+           "s": 24.917519999999996,
+           "c": "green",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Pictures for this part: Person running.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "gradient = 50",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            387,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_runner",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Person running",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 2: A graph drawn point by point",
+       "beats": [
+        {
+         "say": "Step 1. Draw the axes. Time goes along the bottom (h), distance goes up the side (km). Choose an even scale on each axis.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "A graph drawn point by point",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            730,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "0",
+           "x": 270.3203020000001,
+           "y": 449.44110720000003,
+           "s": 20,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            424.5235872
+           ],
+           "b": [
+            270.3203020000001,
+            158.73670720000004
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "1",
+           "x": 378.29622200000006,
+           "y": 449.44110720000003,
+           "s": 20,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            378.29622200000006,
+            424.5235872
+           ],
+           "b": [
+            378.29622200000006,
+            158.73670720000004
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "2",
+           "x": 486.27214200000003,
+           "y": 449.44110720000003,
+           "s": 20,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            486.27214200000003,
+            424.5235872
+           ],
+           "b": [
+            486.27214200000003,
+            158.73670720000004
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "3",
+           "x": 594.2480620000001,
+           "y": 449.44110720000003,
+           "s": 20,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            594.2480620000001,
+            424.5235872
+           ],
+           "b": [
+            594.2480620000001,
+            158.73670720000004
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "4",
+           "x": 702.223982,
+           "y": 449.44110720000003,
+           "s": 20,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            702.223982,
+            424.5235872
+           ],
+           "b": [
+            702.223982,
+            158.73670720000004
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "5",
+           "x": 810.199902,
+           "y": 449.44110720000003,
+           "s": 20,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            810.199902,
+            424.5235872
+           ],
+           "b": [
+            810.199902,
+            158.73670720000004
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "6",
+           "x": 918.1758219999999,
+           "y": 449.44110720000003,
+           "s": 20,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            918.1758219999999,
+            424.5235872
+           ],
+           "b": [
+            918.1758219999999,
+            158.73670720000004
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "0",
+           "x": 260.35329400000006,
+           "y": 431.1682592,
+           "s": 20,
+           "c": "grey",
+           "k": "right"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            424.5235872
+           ],
+           "b": [
+            918.1758219999999,
+            424.5235872
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "50",
+           "x": 260.35329400000006,
+           "y": 393.1987049142857,
+           "s": 20,
+           "c": "grey",
+           "k": "right"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            386.55403291428576
+           ],
+           "b": [
+            918.1758219999999,
+            386.55403291428576
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "100",
+           "x": 260.35329400000006,
+           "y": 355.2291506285714,
+           "s": 20,
+           "c": "grey",
+           "k": "right"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            348.58447862857145
+           ],
+           "b": [
+            918.1758219999999,
+            348.58447862857145
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "150",
+           "x": 260.35329400000006,
+           "y": 317.2595963428572,
+           "s": 20,
+           "c": "grey",
+           "k": "right"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            310.6149243428572
+           ],
+           "b": [
+            918.1758219999999,
+            310.6149243428572
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "200",
+           "x": 260.35329400000006,
+           "y": 279.29004205714295,
+           "s": 20,
+           "c": "grey",
+           "k": "right"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            272.64537005714294
+           ],
+           "b": [
+            918.1758219999999,
+            272.64537005714294
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "250",
+           "x": 260.35329400000006,
+           "y": 241.3204877714286,
+           "s": 20,
+           "c": "grey",
+           "k": "right"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            234.67581577142857
+           ],
+           "b": [
+            918.1758219999999,
+            234.67581577142857
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "300",
+           "x": 260.35329400000006,
+           "y": 203.35093348571434,
+           "s": 20,
+           "c": "grey",
+           "k": "right"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            196.70626148571438
+           ],
+           "b": [
+            918.1758219999999,
+            196.70626148571438
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "350",
+           "x": 260.35329400000006,
+           "y": 165.38137920000005,
+           "s": 20,
+           "c": "grey",
+           "k": "right"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            158.73670720000004
+           ],
+           "b": [
+            918.1758219999999,
+            158.73670720000004
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "ax",
+           "x": 270.3203020000001,
+           "y": 158.73670720000004,
+           "w": 647.8555199999998,
+           "h": 265.78687999999994,
+           "xmin": 0,
+           "xmax": 6,
+           "ymin": 0,
+           "ymax": 350,
+           "pts": [],
+           "ls": [],
+           "step": 1,
+           "grid": false,
+           "nolab": true
+          },
+          {
+           "o": "w",
+           "t": "time (h)",
+           "x": 884.952462,
+           "y": 477.6809632,
+           "s": 21.595183999999996,
+           "c": "yellow",
+           "k": "right"
+          },
+          {
+           "o": "w",
+           "t": "distance (km)",
+           "x": 278.6261420000001,
+           "y": 147.10853120000004,
+           "s": 21.595183999999996,
+           "c": "yellow",
+           "k": "left"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Pictures for this part: A family.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "A graph drawn point by point",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            768,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_family",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "A family",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "Step 2. Plot the point (0, 0).",
+         "ops": [
+          {
+           "o": "dt",
+           "x": 270.3203020000001,
+           "y": 424.5235872,
+           "c": "pink",
+           "r": 5.518958248447998
+          },
+          {
+           "o": "w",
+           "t": "(0, 0)",
+           "x": 281.948478,
+           "y": 412.8954112,
+           "s": 20,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Pictures for this part: A family.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "(0, 0)",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            210,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_family",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "A family",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "Step 3. Plot the point (2, 80) and join it to the last point with a ruler.",
+         "ops": [
+          {
+           "o": "dt",
+           "x": 486.27214200000003,
+           "y": 363.77230034285725,
+           "c": "pink",
+           "r": 5.518958248447998
+          },
+          {
+           "o": "w",
+           "t": "(2, 80)",
+           "x": 497.900318,
+           "y": 352.1441243428572,
+           "s": 20,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            424.5235872
+           ],
+           "b": [
+            486.27214200000003,
+            363.77230034285725
+           ],
+           "c": "blue",
+           "width": 5
+          },
+          {
+           "o": "pg",
+           "pts": [
+            [
+             249.5320499849608,
+             430.3717108437913
+            ],
+            [
+             507.0603940150394,
+             357.92417669906587
+            ],
+            [
+             512.9085176588306,
+             378.7124287141052
+            ],
+            [
+             255.38017362875206,
+             451.1599628588306
+            ]
+           ],
+           "c": "white",
+           "close": true,
+           "fill": "rgba(255,236,170,.16)",
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            424.5235872
+           ],
+           "b": [
+            486.27214200000003,
+            363.77230034285725
+           ],
+           "c": "grey",
+           "width": 1,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            424.5235872
+           ],
+           "b": [
+            275.7185699788843,
+            443.71274290619016
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            288.3162886666667,
+            419.4609799619048
+           ],
+           "b": [
+            291.2403504885624,
+            429.85510596942447
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            306.31227533333345,
+            414.3983727238096
+           ],
+           "b": [
+            311.7105433122177,
+            433.5875284299996
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            324.308262,
+            409.3357654857143
+           ],
+           "b": [
+            327.2323238218957,
+            419.72989149323394
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            342.30424866666675,
+            404.27315824761905
+           ],
+           "b": [
+            347.70251664555104,
+            423.46231395380926
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            360.30023533333343,
+            399.21055100952384
+           ],
+           "b": [
+            363.22429715522907,
+            409.6046770170435
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            378.29622200000006,
+            394.1479437714286
+           ],
+           "b": [
+            383.6944899788843,
+            413.3370994776187
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            396.29220866666674,
+            389.08533653333336
+           ],
+           "b": [
+            399.2162704885624,
+            399.47946254085304
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            414.2881953333334,
+            384.0227292952381
+           ],
+           "b": [
+            419.6864633122177,
+            403.2118850014283
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            432.28418200000004,
+            378.9601220571429
+           ],
+           "b": [
+            435.2082438218957,
+            389.3542480646626
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            450.28016866666667,
+            373.8975148190477
+           ],
+           "b": [
+            455.678436645551,
+            393.08667052523776
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            468.27615533333335,
+            368.8349075809524
+           ],
+           "b": [
+            471.200217155229,
+            379.229033588472
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            486.27214200000014,
+            363.77230034285725
+           ],
+           "b": [
+            491.6704099788844,
+            382.96145604904734
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          }
+         ]
+        },
+        {
+         "say": "Pictures for this part: A family.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "(2, 80)",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            235,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_family",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "A family",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "Step 4. Plot the point (5, 260) and join it to the last point with a ruler.",
+         "ops": [
+          {
+           "o": "dt",
+           "x": 810.199902,
+           "y": 227.08190491428576,
+           "c": "pink",
+           "r": 5.518958248447998
+          },
+          {
+           "o": "w",
+           "t": "(5, 260)",
+           "x": 821.828078,
+           "y": 215.45372891428576,
+           "s": 20,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            486.27214200000003,
+            363.77230034285725
+           ],
+           "b": [
+            810.199902,
+            227.08190491428576
+           ],
+           "c": "blue",
+           "width": 5
+          },
+          {
+           "o": "pg",
+           "pts": [
+            [
+             466.3758475778265,
+             372.1680993078183
+            ],
+            [
+             830.0961964221735,
+             218.68610594932466
+            ],
+            [
+             838.4919953871347,
+             238.58240037149815
+            ],
+            [
+             474.7716465427876,
+             392.0643937299918
+            ]
+           ],
+           "c": "white",
+           "close": true,
+           "fill": "rgba(255,236,170,.16)",
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            486.27214200000003,
+            363.77230034285725
+           ],
+           "b": [
+            810.199902,
+            227.08190491428581
+           ],
+           "c": "grey",
+           "width": 1,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            486.27214200000003,
+            363.77230034285725
+           ],
+           "b": [
+            494.0221102753487,
+            382.1381105787097
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            502.46853,
+            356.9377805714286
+           ],
+           "b": [
+            506.6664294824806,
+            366.8859277825154
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            518.664918,
+            350.1032608000001
+           ],
+           "b": [
+            526.4148862753489,
+            368.4690710358525
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            534.861306,
+            343.26874102857147
+           ],
+           "b": [
+            539.0592054824807,
+            353.21688823965826
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            551.0576940000001,
+            336.43422125714295
+           ],
+           "b": [
+            558.8076622753489,
+            354.8000314929954
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            567.254082,
+            329.5997014857143
+           ],
+           "b": [
+            571.4519814824806,
+            339.5478486968011
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            583.4504700000001,
+            322.7651817142858
+           ],
+           "b": [
+            591.2004382753488,
+            341.13099195013825
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            599.646858,
+            315.93066194285717
+           ],
+           "b": [
+            603.8447574824805,
+            325.87880915394396
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            615.843246,
+            309.09614217142865
+           ],
+           "b": [
+            623.5932142753487,
+            327.4619524072811
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            632.0396340000001,
+            302.2616224
+           ],
+           "b": [
+            636.2375334824806,
+            312.2097696110868
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            648.2360219999999,
+            295.4271026285715
+           ],
+           "b": [
+            655.9859902753489,
+            313.79291286442395
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            664.43241,
+            288.5925828571429
+           ],
+           "b": [
+            668.6303094824807,
+            298.54073006822966
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            680.6287980000001,
+            281.75806308571435
+           ],
+           "b": [
+            688.3787662753488,
+            300.12387332156686
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            696.8251859999999,
+            274.9235433142858
+           ],
+           "b": [
+            701.0230854824806,
+            284.87169052537257
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            713.0215740000001,
+            268.0890235428572
+           ],
+           "b": [
+            720.7715422753488,
+            286.4548337787097
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            729.2179619999999,
+            261.2545037714286
+           ],
+           "b": [
+            733.4158614824806,
+            271.20265098251537
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            745.41435,
+            254.41998400000006
+           ],
+           "b": [
+            753.1643182753488,
+            272.7857942358526
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            761.6107380000001,
+            247.58546422857145
+           ],
+           "b": [
+            765.8086374824805,
+            257.5336114396582
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            777.8071259999999,
+            240.7509444571429
+           ],
+           "b": [
+            785.5570942753488,
+            259.1167546929954
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            794.003514,
+            233.9164246857144
+           ],
+           "b": [
+            798.2014134824806,
+            243.8645718968011
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            810.199902,
+            227.08190491428581
+           ],
+           "b": [
+            817.9498702753488,
+            245.44771515013827
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          }
+         ]
+        },
+        {
+         "say": "Pictures for this part: A family.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "(5, 260)",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            261,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_family",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "A family",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "The gradient of the line is the speed (or the acceleration on a speed-time graph): change in the up-axis ÷ change in time = (260 − 0) ÷ (5 − 0) = 52.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "gradient = 52",
+           "x": 992.928382,
+           "y": 216.87758720000005,
+           "s": 24.917519999999996,
+           "c": "green",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Pictures for this part: A family.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "gradient = 52",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            387,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_family",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "A family",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 3: Average speed from two parts",
+       "beats": [
+        {
+         "say": "Step 1. Draw a bar for the first part: 60 km at 30 km/h takes 60 ÷ 30 = 2 hours.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Average speed from two parts",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            730,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "bx",
+           "x": 180,
+           "y": 230,
+           "w": 586.6666666666666,
+           "h": 70,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "60 km, 2 h",
+           "x": 473.3333333333333,
+           "y": 275,
+           "s": 26,
+           "c": "white",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Draw the second part to the same scale: 60 km at 60 km/h takes 60 ÷ 60 = 1 hours.",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 766.6666666666666,
+           "y": 230,
+           "w": 293.3333333333333,
+           "h": 70,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "60 km, 1 h",
+           "x": 913.3333333333334,
+           "y": 275,
+           "s": 26,
+           "c": "white",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Pictures for this part: A family.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "60 km, 1 h",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            311,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_family",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "A family",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "Step 3. Average speed = TOTAL distance ÷ TOTAL time = (60 + 60) ÷ (2 + 1) = 120 ÷ 3 = 40 km/h. It is not the average of the two speeds.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "average speed = 40 km/h",
+           "x": 640,
+           "y": 400,
+           "s": 38,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 4: A graph drawn point by point",
+       "beats": [
+        {
+         "say": "Step 1. Draw the axes. Time goes along the bottom (h), distance goes up the side (km). Choose an even scale on each axis.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "A graph drawn point by point",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            730,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "0",
+           "x": 270.3203020000001,
+           "y": 449.44110720000003,
+           "s": 20,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            424.5235872
+           ],
+           "b": [
+            270.3203020000001,
+            158.73670720000004
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "1",
+           "x": 432.28418200000004,
+           "y": 449.44110720000003,
+           "s": 20,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            432.28418200000004,
+            424.5235872
+           ],
+           "b": [
+            432.28418200000004,
+            158.73670720000004
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "2",
+           "x": 594.2480620000001,
+           "y": 449.44110720000003,
+           "s": 20,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            594.2480620000001,
+            424.5235872
+           ],
+           "b": [
+            594.2480620000001,
+            158.73670720000004
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "3",
+           "x": 756.211942,
+           "y": 449.44110720000003,
+           "s": 20,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            756.211942,
+            424.5235872
+           ],
+           "b": [
+            756.211942,
+            158.73670720000004
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "4",
+           "x": 918.1758219999999,
+           "y": 449.44110720000003,
+           "s": 20,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            918.1758219999999,
+            424.5235872
+           ],
+           "b": [
+            918.1758219999999,
+            158.73670720000004
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "0",
+           "x": 260.35329400000006,
+           "y": 431.1682592,
+           "s": 20,
+           "c": "grey",
+           "k": "right"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            424.5235872
+           ],
+           "b": [
+            918.1758219999999,
+            424.5235872
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "20",
+           "x": 260.35329400000006,
+           "y": 393.1987049142857,
+           "s": 20,
+           "c": "grey",
+           "k": "right"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            386.55403291428576
+           ],
+           "b": [
+            918.1758219999999,
+            386.55403291428576
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "40",
+           "x": 260.35329400000006,
+           "y": 355.2291506285714,
+           "s": 20,
+           "c": "grey",
+           "k": "right"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            348.58447862857145
+           ],
+           "b": [
+            918.1758219999999,
+            348.58447862857145
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "60",
+           "x": 260.35329400000006,
+           "y": 317.2595963428572,
+           "s": 20,
+           "c": "grey",
+           "k": "right"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            310.6149243428572
+           ],
+           "b": [
+            918.1758219999999,
+            310.6149243428572
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "80",
+           "x": 260.35329400000006,
+           "y": 279.29004205714295,
+           "s": 20,
+           "c": "grey",
+           "k": "right"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            272.64537005714294
+           ],
+           "b": [
+            918.1758219999999,
+            272.64537005714294
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "100",
+           "x": 260.35329400000006,
+           "y": 241.3204877714286,
+           "s": 20,
+           "c": "grey",
+           "k": "right"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            234.67581577142857
+           ],
+           "b": [
+            918.1758219999999,
+            234.67581577142857
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "120",
+           "x": 260.35329400000006,
+           "y": 203.35093348571434,
+           "s": 20,
+           "c": "grey",
+           "k": "right"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            196.70626148571438
+           ],
+           "b": [
+            918.1758219999999,
+            196.70626148571438
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "140",
+           "x": 260.35329400000006,
+           "y": 165.38137920000005,
+           "s": 20,
+           "c": "grey",
+           "k": "right"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            158.73670720000004
+           ],
+           "b": [
+            918.1758219999999,
+            158.73670720000004
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "ax",
+           "x": 270.3203020000001,
+           "y": 158.73670720000004,
+           "w": 647.8555199999998,
+           "h": 265.78687999999994,
+           "xmin": 0,
+           "xmax": 4,
+           "ymin": 0,
+           "ymax": 140,
+           "pts": [],
+           "ls": [],
+           "step": 1,
+           "grid": false,
+           "nolab": true
+          },
+          {
+           "o": "w",
+           "t": "time (h)",
+           "x": 884.952462,
+           "y": 477.6809632,
+           "s": 21.595183999999996,
+           "c": "yellow",
+           "k": "right"
+          },
+          {
+           "o": "w",
+           "t": "distance (km)",
+           "x": 278.6261420000001,
+           "y": 147.10853120000004,
+           "s": 21.595183999999996,
+           "c": "yellow",
+           "k": "left"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Pictures for this part: A family.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "A graph drawn point by point",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            768,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_family",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "A family",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "Step 2. Plot the point (0, 0).",
+         "ops": [
+          {
+           "o": "dt",
+           "x": 270.3203020000001,
+           "y": 424.5235872,
+           "c": "pink",
+           "r": 5.518958248447998
+          },
+          {
+           "o": "w",
+           "t": "(0, 0)",
+           "x": 281.948478,
+           "y": 412.8954112,
+           "s": 20,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Pictures for this part: A family.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "(0, 0)",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            210,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_family",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "A family",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "Step 3. Plot the point (1, 40) and join it to the last point with a ruler.",
+         "ops": [
+          {
+           "o": "dt",
+           "x": 432.28418200000004,
+           "y": 348.58447862857145,
+           "c": "pink",
+           "r": 5.518958248447998
+          },
+          {
+           "o": "w",
+           "t": "(1, 40)",
+           "x": 443.91235800000004,
+           "y": 336.95630262857145,
+           "s": 20,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            424.5235872
+           ],
+           "b": [
+            432.28418200000004,
+            348.58447862857145
+           ],
+           "c": "blue",
+           "width": 5
+          },
+          {
+           "o": "pg",
+           "pts": [
+            [
+             250.76760990673574,
+             433.69114979317885
+            ],
+            [
+             451.8368740932644,
+             339.4169160353925
+            ],
+            [
+             461.0044366864432,
+             358.96960812865694
+            ],
+            [
+             259.9351724999146,
+             453.24384188644325
+            ]
+           ],
+           "c": "white",
+           "close": true,
+           "fill": "rgba(255,236,170,.16)",
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            424.5235872
+           ],
+           "b": [
+            432.28418200000004,
+            348.58447862857145
+           ],
+           "c": "grey",
+           "width": 1,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            424.5235872
+           ],
+           "b": [
+            278.7826674706268,
+            442.572226055321
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            286.5166900000001,
+            416.92967634285714
+           ],
+           "b": [
+            291.1004712965895,
+            426.7060223894893
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            302.71307800000005,
+            409.3357654857143
+           ],
+           "b": [
+            311.1754434706267,
+            427.3844043410353
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            318.90946600000007,
+            401.74185462857145
+           ],
+           "b": [
+            323.4932472965895,
+            411.5182006752036
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            335.1058540000001,
+            394.1479437714286
+           ],
+           "b": [
+            343.5682194706268,
+            412.19658262674955
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            351.3022420000001,
+            386.55403291428576
+           ],
+           "b": [
+            355.8860232965895,
+            396.3303789609179
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            367.49863000000005,
+            378.9601220571429
+           ],
+           "b": [
+            375.96099547062676,
+            397.0087609124638
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            383.69501800000006,
+            371.3662112
+           ],
+           "b": [
+            388.2787992965895,
+            381.1425572466322
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            399.891406,
+            363.77230034285714
+           ],
+           "b": [
+            408.3537714706267,
+            381.8209391981781
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            416.08779400000003,
+            356.17838948571426
+           ],
+           "b": [
+            420.6715752965895,
+            365.95473553234643
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            432.28418200000004,
+            348.58447862857145
+           ],
+           "b": [
+            440.74654747062675,
+            366.6331174838924
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          }
+         ]
+        },
+        {
+         "say": "Pictures for this part: A family.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "(1, 40)",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            235,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_family",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "A family",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "Step 4. Plot the point (2.5, 120) and join it to the last point with a ruler.",
+         "ops": [
+          {
+           "o": "dt",
+           "x": 675.230002,
+           "y": 196.70626148571438,
+           "c": "pink",
+           "r": 5.518958248447998
+          },
+          {
+           "o": "w",
+           "t": "(2.5, 120)",
+           "x": 686.8581780000001,
+           "y": 185.07808548571433,
+           "s": 20,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            432.28418200000004,
+            348.58447862857145
+           ],
+           "b": [
+            675.230002,
+            196.70626148571438
+           ],
+           "c": "blue",
+           "width": 5
+          },
+          {
+           "o": "pg",
+           "pts": [
+            [
+             413.97275878619166,
+             360.03191292096443
+            ],
+            [
+             693.5414252138085,
+             185.25882719332134
+            ],
+            [
+             704.9888595062015,
+             203.5702504071297
+            ],
+            [
+             425.42019307858476,
+             378.3433361347728
+            ]
+           ],
+           "c": "white",
+           "close": true,
+           "fill": "rgba(255,236,170,.16)",
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            432.28418200000004,
+            348.58447862857145
+           ],
+           "b": [
+            675.230002,
+            196.70626148571438
+           ],
+           "c": "grey",
+           "width": 1,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            432.28418200000004,
+            348.58447862857145
+           ],
+           "b": [
+            442.85104442374745,
+            365.48733082593304
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            447.46829575000004,
+            339.09209005714285
+           ],
+           "b": [
+            453.1920128961965,
+            348.247801664047
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            462.65240950000003,
+            329.5997014857143
+           ],
+           "b": [
+            473.2192719237475,
+            346.5025536830759
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            477.83652325,
+            320.1073129142857
+           ],
+           "b": [
+            483.5602403961965,
+            329.26302452118995
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            493.0206370000001,
+            310.61492434285714
+           ],
+           "b": [
+            503.58749942374743,
+            327.51777654021873
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            508.20475075,
+            301.1225357714286
+           ],
+           "b": [
+            513.9284678961966,
+            310.2782473783329
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            523.3888645,
+            291.6301472
+           ],
+           "b": [
+            533.9557269237474,
+            308.5329993973616
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            538.57297825,
+            282.1377586285715
+           ],
+           "b": [
+            544.2966953961966,
+            291.2934702354757
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            553.7570920000001,
+            272.64537005714294
+           ],
+           "b": [
+            564.3239544237474,
+            289.5482222545045
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            568.94120575,
+            263.15298148571435
+           ],
+           "b": [
+            574.6649228961966,
+            272.3086930926185
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            584.1253195,
+            253.6605929142858
+           ],
+           "b": [
+            594.6921819237474,
+            270.5634451116473
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            599.3094332500001,
+            244.16820434285722
+           ],
+           "b": [
+            605.0331503961966,
+            253.32391594976136
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            614.4935469999999,
+            234.67581577142863
+           ],
+           "b": [
+            625.0604094237474,
+            251.57866796879023
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            629.6776607500001,
+            225.1834272000001
+           ],
+           "b": [
+            635.4013778961964,
+            234.33913880690423
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            644.8617745,
+            215.6910386285715
+           ],
+           "b": [
+            655.4286369237475,
+            232.59389082593304
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            660.04588825,
+            206.1986500571429
+           ],
+           "b": [
+            665.7696053961967,
+            215.35436166404713
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            675.230002,
+            196.70626148571438
+           ],
+           "b": [
+            685.7968644237474,
+            213.60911368307592
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          }
+         ]
+        },
+        {
+         "say": "Pictures for this part: A family.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "(2.5, 120)",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            311,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_family",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "A family",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "The gradient of the line is the speed (or the acceleration on a speed-time graph): change in the up-axis ÷ change in time = (120 − 0) ÷ (2.5 − 0) = 48.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "gradient = 48",
+           "x": 992.928382,
+           "y": 216.87758720000005,
+           "s": 24.917519999999996,
+           "c": "green",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Pictures for this part: A family.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "gradient = 48",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            387,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_family",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "A family",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 5: Average speed from two parts",
+       "beats": [
+        {
+         "say": "Step 1. Draw a bar for the first part: 30 km at 15 km/h takes 30 ÷ 15 = 2 hours.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Average speed from two parts",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            730,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "bx",
+           "x": 180,
+           "y": 230,
+           "w": 352.0,
+           "h": 70,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "30 km, 2 h",
+           "x": 356.0,
+           "y": 275,
+           "s": 26,
+           "c": "white",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Pictures for this part: A family.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Average speed from two parts",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            768,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_family",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "A family",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "Step 2. Draw the second part to the same scale: 30 km at 10 km/h takes 30 ÷ 10 = 3 hours.",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 532.0,
+           "y": 230,
+           "w": 528.0,
+           "h": 70,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "30 km, 3 h",
+           "x": 796.0,
+           "y": 275,
+           "s": 26,
+           "c": "white",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Pictures for this part: A family.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "30 km, 3 h",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            311,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_family",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "A family",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "Step 3. Average speed = TOTAL distance ÷ TOTAL time = (30 + 30) ÷ (2 + 3) = 60 ÷ 5 = 12 km/h. It is not the average of the two speeds.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "average speed = 12 km/h",
+           "x": 640,
+           "y": 400,
+           "s": 38,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Pictures for this part: A family.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "average speed = 12 km/h",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            641,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_family",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "A family",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 6: A graph drawn point by point",
+       "beats": [
+        {
+         "say": "Step 1. Draw the axes. Time goes along the bottom (h), distance goes up the side (km). Choose an even scale on each axis.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "A graph drawn point by point",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            730,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "0",
+           "x": 270.3203020000001,
+           "y": 449.44110720000003,
+           "s": 20,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            424.5235872
+           ],
+           "b": [
+            270.3203020000001,
+            158.73670720000004
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "1",
+           "x": 432.28418200000004,
+           "y": 449.44110720000003,
+           "s": 20,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            432.28418200000004,
+            424.5235872
+           ],
+           "b": [
+            432.28418200000004,
+            158.73670720000004
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "2",
+           "x": 594.2480620000001,
+           "y": 449.44110720000003,
+           "s": 20,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            594.2480620000001,
+            424.5235872
+           ],
+           "b": [
+            594.2480620000001,
+            158.73670720000004
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "3",
+           "x": 756.211942,
+           "y": 449.44110720000003,
+           "s": 20,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            756.211942,
+            424.5235872
+           ],
+           "b": [
+            756.211942,
+            158.73670720000004
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "4",
+           "x": 918.1758219999999,
+           "y": 449.44110720000003,
+           "s": 20,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            918.1758219999999,
+            424.5235872
+           ],
+           "b": [
+            918.1758219999999,
+            158.73670720000004
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "0",
+           "x": 260.35329400000006,
+           "y": 431.1682592,
+           "s": 20,
+           "c": "grey",
+           "k": "right"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            424.5235872
+           ],
+           "b": [
+            918.1758219999999,
+            424.5235872
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "10",
+           "x": 260.35329400000006,
+           "y": 386.87044586666667,
+           "s": 20,
+           "c": "grey",
+           "k": "right"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            380.2257738666667
+           ],
+           "b": [
+            918.1758219999999,
+            380.2257738666667
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "20",
+           "x": 260.35329400000006,
+           "y": 342.5726325333334,
+           "s": 20,
+           "c": "grey",
+           "k": "right"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            335.9279605333334
+           ],
+           "b": [
+            918.1758219999999,
+            335.9279605333334
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "30",
+           "x": 260.35329400000006,
+           "y": 298.2748192000001,
+           "s": 20,
+           "c": "grey",
+           "k": "right"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            291.6301472
+           ],
+           "b": [
+            918.1758219999999,
+            291.6301472
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "40",
+           "x": 260.35329400000006,
+           "y": 253.97700586666673,
+           "s": 20,
+           "c": "grey",
+           "k": "right"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            247.33233386666672
+           ],
+           "b": [
+            918.1758219999999,
+            247.33233386666672
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "50",
+           "x": 260.35329400000006,
+           "y": 209.67919253333332,
+           "s": 20,
+           "c": "grey",
+           "k": "right"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            203.0345205333334
+           ],
+           "b": [
+            918.1758219999999,
+            203.0345205333334
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "w",
+           "t": "60",
+           "x": 260.35329400000006,
+           "y": 165.38137920000005,
+           "s": 20,
+           "c": "grey",
+           "k": "right"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            158.73670720000004
+           ],
+           "b": [
+            918.1758219999999,
+            158.73670720000004
+           ],
+           "c": "grey",
+           "width": 1
+          },
+          {
+           "o": "ax",
+           "x": 270.3203020000001,
+           "y": 158.73670720000004,
+           "w": 647.8555199999998,
+           "h": 265.78687999999994,
+           "xmin": 0,
+           "xmax": 4,
+           "ymin": 0,
+           "ymax": 60,
+           "pts": [],
+           "ls": [],
+           "step": 1,
+           "grid": false,
+           "nolab": true
+          },
+          {
+           "o": "w",
+           "t": "time (h)",
+           "x": 884.952462,
+           "y": 477.6809632,
+           "s": 21.595183999999996,
+           "c": "yellow",
+           "k": "right"
+          },
+          {
+           "o": "w",
+           "t": "distance (km)",
+           "x": 278.6261420000001,
+           "y": 147.10853120000004,
+           "s": 21.595183999999996,
+           "c": "yellow",
+           "k": "left"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Pictures for this part: A family.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "A graph drawn point by point",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            768,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_family",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "A family",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "Step 2. Plot the point (0, 0).",
+         "ops": [
+          {
+           "o": "dt",
+           "x": 270.3203020000001,
+           "y": 424.5235872,
+           "c": "pink",
+           "r": 5.518958248447998
+          },
+          {
+           "o": "w",
+           "t": "(0, 0)",
+           "x": 281.948478,
+           "y": 412.8954112,
+           "s": 20,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Pictures for this part: A family.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "(0, 0)",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            210,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_family",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "A family",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "Step 3. Plot the point (1, 21) and join it to the last point with a ruler.",
+         "ops": [
+          {
+           "o": "dt",
+           "x": 432.28418200000004,
+           "y": 331.49817920000004,
+           "c": "pink",
+           "r": 5.518958248447998
+          },
+          {
+           "o": "w",
+           "t": "(1, 21)",
+           "x": 443.91235800000004,
+           "y": 319.87000320000004,
+           "s": 20,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            424.5235872
+           ],
+           "b": [
+            432.28418200000004,
+            331.49817920000004
+           ],
+           "c": "blue",
+           "width": 5
+          },
+          {
+           "o": "pg",
+           "pts": [
+            [
+             251.59411580158832,
+             435.279140298575
+            ],
+            [
+             451.0103681984119,
+             320.74262610142495
+            ],
+            [
+             461.7659212969869,
+             339.4688122998369
+            ],
+            [
+             262.34966890016324,
+             454.0053264969868
+            ]
+           ],
+           "c": "white",
+           "close": true,
+           "fill": "rgba(255,236,170,.16)",
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            424.5235872
+           ],
+           "b": [
+            432.28418200000004,
+            331.49817920000004
+           ],
+           "c": "grey",
+           "width": 1,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            270.3203020000001,
+            424.5235872
+           ],
+           "b": [
+            280.2485048602232,
+            441.80929753699553
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            286.5166900000001,
+            415.22104640000003
+           ],
+           "b": [
+            291.89446654928753,
+            424.58413949920595
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            302.71307800000005,
+            405.91850560000006
+           ],
+           "b": [
+            312.6412808602231,
+            423.2042159369956
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            318.90946600000007,
+            396.6159648
+           ],
+           "b": [
+            324.28724254928755,
+            405.97905789920594
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            335.1058540000001,
+            387.313424
+           ],
+           "b": [
+            345.03405686022313,
+            404.5991343369956
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            351.3022420000001,
+            378.0108832
+           ],
+           "b": [
+            356.6800185492876,
+            387.37397629920594
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            367.49863000000005,
+            368.70834240000005
+           ],
+           "b": [
+            377.4268328602231,
+            385.99405273699557
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            383.69501800000006,
+            359.4058016
+           ],
+           "b": [
+            389.07279454928755,
+            368.768894699206
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            399.891406,
+            350.10326080000004
+           ],
+           "b": [
+            409.8196088602231,
+            367.38897113699556
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            416.08779400000003,
+            340.80072
+           ],
+           "b": [
+            421.4655705492876,
+            350.163813099206
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            432.28418200000004,
+            331.49817920000004
+           ],
+           "b": [
+            442.2123848602232,
+            348.78388953699556
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          }
+         ]
+        },
+        {
+         "say": "Pictures for this part: A family.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "(1, 21)",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            235,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_family",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "A family",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "Step 4. Plot the point (3, 42) and join it to the last point with a ruler.",
+         "ops": [
+          {
+           "o": "dt",
+           "x": 756.211942,
+           "y": 238.47277120000007,
+           "c": "pink",
+           "r": 5.518958248447998
+          },
+          {
+           "o": "w",
+           "t": "(3, 42)",
+           "x": 767.8401180000001,
+           "y": 226.84459520000001,
+           "s": 20,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            432.28418200000004,
+            331.49817920000004
+           ],
+           "b": [
+            756.211942,
+            238.47277120000007
+           ],
+           "c": "blue",
+           "width": 5
+          },
+          {
+           "o": "pg",
+           "pts": [
+            [
+             411.5279478422975,
+             337.4589438811864
+            ],
+            [
+             776.9681761577025,
+             232.51200651881368
+            ],
+            [
+             782.9289408388888,
+             253.26824067651626
+            ],
+            [
+             417.48871252348397,
+             358.21517803888895
+            ]
+           ],
+           "c": "white",
+           "close": true,
+           "fill": "rgba(255,236,170,.16)",
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            432.28418200000004,
+            331.49817920000004
+           ],
+           "b": [
+            756.211942,
+            238.47277120000007
+           ],
+           "c": "grey",
+           "width": 1,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            432.28418200000004,
+            331.49817920000004
+           ],
+           "b": [
+            437.7864263210952,
+            350.65777996095625
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            448.48057000000006,
+            326.8469088
+           ],
+           "b": [
+            451.4609523405933,
+            337.2250258788513
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            464.676958,
+            322.19563840000006
+           ],
+           "b": [
+            470.1792023210952,
+            341.35523916095616
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            480.8733460000001,
+            317.544368
+           ],
+           "b": [
+            483.8537283405932,
+            327.92248507885125
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            497.06973400000004,
+            312.89309760000003
+           ],
+           "b": [
+            502.5719783210951,
+            332.0526983609563
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            513.266122,
+            308.24182720000005
+           ],
+           "b": [
+            516.2465043405932,
+            318.61994427885134
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            529.4625100000001,
+            303.5905568
+           ],
+           "b": [
+            534.9647543210951,
+            322.7501575609562
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            545.6588980000001,
+            298.9392864
+           ],
+           "b": [
+            548.6392803405932,
+            309.31740347885125
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            561.8552860000001,
+            294.288016
+           ],
+           "b": [
+            567.3575303210952,
+            313.44761676095624
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            578.051674,
+            289.63674560000004
+           ],
+           "b": [
+            581.0320563405933,
+            300.01486267885133
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            594.2480620000001,
+            284.98547520000005
+           ],
+           "b": [
+            599.7503063210951,
+            304.1450759609562
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            610.4444500000001,
+            280.33420480000007
+           ],
+           "b": [
+            613.4248323405932,
+            290.7123218788513
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            626.640838,
+            275.6829344000001
+           ],
+           "b": [
+            632.143082321095,
+            294.84253516095623
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            642.837226,
+            271.03166400000003
+           ],
+           "b": [
+            645.8176083405932,
+            281.4097810788513
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            659.033614,
+            266.38039360000005
+           ],
+           "b": [
+            664.5358583210951,
+            285.53999436095626
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            675.230002,
+            261.7291232
+           ],
+           "b": [
+            678.2103843405932,
+            272.1072402788513
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            691.42639,
+            257.0778528000001
+           ],
+           "b": [
+            696.928634321095,
+            276.2374535609562
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            707.6227779999999,
+            252.42658240000006
+           ],
+           "b": [
+            710.6031603405931,
+            262.8046994788513
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            723.819166,
+            247.775312
+           ],
+           "b": [
+            729.3214103210951,
+            266.9349127609562
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            740.0155540000001,
+            243.12404160000008
+           ],
+           "b": [
+            742.9959363405931,
+            253.50215867885134
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          },
+          {
+           "o": "ln",
+           "a": [
+            756.211942,
+            238.47277120000007
+           ],
+           "b": [
+            761.7141863210952,
+            257.6323719609563
+           ],
+           "c": "white",
+           "width": 2,
+           "tmp": true
+          }
+         ]
+        },
+        {
+         "say": "Pictures for this part: A family.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "(3, 42)",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            235,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_family",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "A family",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
+         "say": "The gradient of the line is the speed (or the acceleration on a speed-time graph): change in the up-axis ÷ change in time = (42 − 0) ÷ (3 − 0) = 14.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "gradient = 14",
+           "x": 992.928382,
+           "y": 216.87758720000005,
+           "s": 24.917519999999996,
+           "c": "green",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Pictures for this part: A family.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "gradient = 14",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            387,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_family",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "A family",
            "x": 640.0,
            "y": 470,
            "s": 34,
@@ -2049,12 +7812,646 @@
       },
       {
        "type": "npad",
+       "title": "Worked example 1 of 6",
+       "wide": true,
+       "pics": [
+        {
+         "img": "x_family",
+         "label": "A family",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_passport",
+         "label": "Passport",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_workers",
+         "label": "Workers sharing a job",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_beads",
+         "label": "Beaded jewellery",
+         "x": 350,
+         "y": 240,
+         "w": 260
+        }
+       ],
+       "work": {
+        "title": "Worked example 1 of 6",
+        "diagram": "fb9_3_4_t2_0_4",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Total distance = 60 + 90 = 150 km",
+          "why": "Add the distances."
+         },
+         {
+          "line": "Total time = 1 + 2 = 3 hours",
+          "why": "Add the times."
+         },
+         {
+          "line": "Average speed = 150 ÷ 3 = 50 km/h",
+          "why": "Total distance over total time."
+         }
+        ],
+        "answer": "50 km/h"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A car travels 60 km in the first hour and 90 km in the next 2 hours.</span><span>Find the average speed.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ],
+       "photo": true
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 6",
+       "wide": true,
+       "pics": [
+        {
+         "img": "x_family",
+         "label": "A family",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_passport",
+         "label": "Passport",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_workers",
+         "label": "Workers sharing a job",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_beads",
+         "label": "Beaded jewellery",
+         "x": 350,
+         "y": 240,
+         "w": 260
+        }
+       ],
+       "work": {
+        "title": "Worked example 2 of 6",
+        "diagram": "fb9_3_4_t2_1_4",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Distance 1 = 40 × 2 = 80 km",
+          "why": "First part."
+         },
+         {
+          "line": "Distance 2 = 60 × 3 = 180 km",
+          "why": "Second part."
+         },
+         {
+          "line": "Total = 260 km in 5 hours",
+          "why": "Add."
+         },
+         {
+          "line": "Average speed = 260 ÷ 5 = 52 km/h",
+          "why": "Divide."
+         }
+        ],
+        "answer": "52 km/h"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A cyclist rides at 40 km/h for 2 hours and then at 60 km/h for 3 hours.</span><span>Find the average speed.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ],
+       "photo": true
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 3 of 6",
+       "wide": true,
+       "pics": [
+        {
+         "img": "x_family",
+         "label": "A family",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_passport",
+         "label": "Passport",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_workers",
+         "label": "Workers sharing a job",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_beads",
+         "label": "Beaded jewellery",
+         "x": 350,
+         "y": 240,
+         "w": 260
+        }
+       ],
+       "work": {
+        "title": "Worked example 3 of 6",
+        "diagram": "fb9_3_4_t2_2_2",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Going: 60 ÷ 30 = 2 hours",
+          "why": "Time out."
+         },
+         {
+          "line": "Returning: 60 ÷ 60 = 1 hour",
+          "why": "Time back."
+         },
+         {
+          "line": "Total distance = 120 km; total time = 3 hours",
+          "why": "Add."
+         },
+         {
+          "line": "Average speed = 120 ÷ 3 = 40 km/h",
+          "why": "Not 45, the simple mean of 30 and 60."
+         }
+        ],
+        "answer": "40 km/h"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A man drives 60 km to town at 30 km/h and returns at 60 km/h.</span><span>Find the average speed for the whole journey.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ],
+       "photo": true
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 4 of 6",
+       "wide": true,
+       "pics": [
+        {
+         "img": "x_family",
+         "label": "A family",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_passport",
+         "label": "Passport",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_workers",
+         "label": "Workers sharing a job",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_beads",
+         "label": "Beaded jewellery",
+         "x": 350,
+         "y": 240,
+         "w": 260
+        }
+       ],
+       "work": {
+        "title": "Worked example 4 of 6",
+        "diagram": "fb9_3_4_t2_3_4",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Total distance = 40 + 80 = 120 km",
+          "why": "Add."
+         },
+         {
+          "line": "Total time = 1 + 1.5 = 2.5 hours",
+          "why": "Add."
+         },
+         {
+          "line": "Average speed = 120 ÷ 2.5",
+          "why": "Total ÷ total."
+         },
+         {
+          "line": "= 48 km/h",
+          "why": "Result."
+         }
+        ],
+        "answer": "48 km/h"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A matatu travels 40 km in the first hour and 80 km in the next 1½ hours.</span><span>Find its average speed.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ],
+       "photo": true
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 5 of 6",
+       "wide": true,
+       "pics": [
+        {
+         "img": "x_family",
+         "label": "A family",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_passport",
+         "label": "Passport",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_workers",
+         "label": "Workers sharing a job",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_beads",
+         "label": "Beaded jewellery",
+         "x": 350,
+         "y": 240,
+         "w": 260
+        }
+       ],
+       "work": {
+        "title": "Worked example 5 of 6",
+        "diagram": "fb9_3_4_t2_4_2",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Time 1 = 30 ÷ 15 = 2 hours",
+          "why": "First part."
+         },
+         {
+          "line": "Time 2 = 30 ÷ 10 = 3 hours",
+          "why": "Second part."
+         },
+         {
+          "line": "Total = 60 km in 5 hours",
+          "why": "Add."
+         },
+         {
+          "line": "Average = 60 ÷ 5 = 12 km/h",
+          "why": "Not 12.5."
+         }
+        ],
+        "answer": "12 km/h"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A cyclist rides 30 km at 15 km/h and then 30 km at 10 km/h.</span><span>Find the average speed for the whole ride.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ],
+       "photo": true
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 6 of 6",
+       "wide": true,
+       "pics": [
+        {
+         "img": "x_family",
+         "label": "A family",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_passport",
+         "label": "Passport",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_workers",
+         "label": "Workers sharing a job",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_beads",
+         "label": "Beaded jewellery",
+         "x": 350,
+         "y": 240,
+         "w": 260
+        }
+       ],
+       "work": {
+        "title": "Worked example 6 of 6",
+        "diagram": "fb9_3_4_t2_5_4",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Total distance = 42 km",
+          "why": "Add."
+         },
+         {
+          "line": "Total time = 1 h 45 min + 2 h 15 min = 4 h",
+          "why": "Add."
+         },
+         {
+          "line": "Average = 42 ÷ 4",
+          "why": "Total ÷ total."
+         },
+         {
+          "line": "= 10.5 km/h",
+          "why": "Result."
+         }
+        ],
+        "answer": "10.5 km/h"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A runner covers 21 km in 1 h 45 min and the next 21 km in 2 h 15 min.</span><span>Find her average speed.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ],
+       "photo": true
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 1: A graph drawn point by point",
+       "pics": [
+        {
+         "img": "x_family",
+         "label": "A family",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_graph",
+         "label": "Bar graph",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_ruler",
+         "label": "Ruler",
+         "x": 175,
+         "y": 240,
+         "w": 290
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. Draw the axes.</p>"
+        },
+        {
+         "t": "<p>Time goes along the bottom (h), distance goes up the side (km). Choose an even scale on each axis.</p>"
+        },
+        {
+         "t": "<p>Step 2. Plot the point (0, 0).</p>"
+        },
+        {
+         "t": "<p>Step 3. Plot the point (1, 60) and join it to the last point with a ruler.</p>"
+        },
+        {
+         "t": "<p>Step 4. Plot the point (3, 150) and join it to the last point with a ruler.</p>"
+        },
+        {
+         "t": "<p>The gradient of the line is the speed (or the acceleration on a speed-time graph): change in the up-axis ÷ change in time = (150 − 0) ÷ (3 − 0) = 50.</p>"
+        }
+       ],
+       "photo": true
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 2: A graph drawn point by point",
+       "pics": [
+        {
+         "img": "x_family",
+         "label": "A family",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_graph",
+         "label": "Bar graph",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_ruler",
+         "label": "Ruler",
+         "x": 175,
+         "y": 240,
+         "w": 290
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. Draw the axes.</p>"
+        },
+        {
+         "t": "<p>Time goes along the bottom (h), distance goes up the side (km). Choose an even scale on each axis.</p>"
+        },
+        {
+         "t": "<p>Step 2. Plot the point (0, 0).</p>"
+        },
+        {
+         "t": "<p>Step 3. Plot the point (2, 80) and join it to the last point with a ruler.</p>"
+        },
+        {
+         "t": "<p>Step 4. Plot the point (5, 260) and join it to the last point with a ruler.</p>"
+        },
+        {
+         "t": "<p>The gradient of the line is the speed (or the acceleration on a speed-time graph): change in the up-axis ÷ change in time = (260 − 0) ÷ (5 − 0) = 52.</p>"
+        }
+       ],
+       "photo": true
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 3: Average speed from two parts",
+       "pics": [
+        {
+         "img": "x_family",
+         "label": "A family",
+         "x": 110,
+         "y": 30,
+         "w": 420
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. Draw a bar for the first part: 60 km at 30 km/h takes 60 ÷ 30 = 2 hours.</p>"
+        },
+        {
+         "t": "<p>Step 2. Draw the second part to the same scale: 60 km at 60 km/h takes 60 ÷ 60 = 1 hours.</p>"
+        },
+        {
+         "t": "<p>Step 3. Average speed = TOTAL distance ÷ TOTAL time = (60 + 60) ÷ (2 + 1) = 120 ÷ 3 = 40 km/h.</p>"
+        },
+        {
+         "t": "<p>It is not the average of the two speeds.</p>"
+        }
+       ],
+       "photo": true
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 4: A graph drawn point by point",
+       "pics": [
+        {
+         "img": "x_family",
+         "label": "A family",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_graph",
+         "label": "Bar graph",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_ruler",
+         "label": "Ruler",
+         "x": 175,
+         "y": 240,
+         "w": 290
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. Draw the axes.</p>"
+        },
+        {
+         "t": "<p>Time goes along the bottom (h), distance goes up the side (km). Choose an even scale on each axis.</p>"
+        },
+        {
+         "t": "<p>Step 2. Plot the point (0, 0).</p>"
+        },
+        {
+         "t": "<p>Step 3. Plot the point (1, 40) and join it to the last point with a ruler.</p>"
+        },
+        {
+         "t": "<p>Step 4. Plot the point (2.5, 120) and join it to the last point with a ruler.</p>"
+        },
+        {
+         "t": "<p>The gradient of the line is the speed (or the acceleration on a speed-time graph): change in the up-axis ÷ change in time = (120 − 0) ÷ (2.5 − 0) = 48.</p>"
+        }
+       ],
+       "photo": true
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 5: Average speed from two parts",
+       "pics": [
+        {
+         "img": "x_family",
+         "label": "A family",
+         "x": 110,
+         "y": 30,
+         "w": 420
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. Draw a bar for the first part: 30 km at 15 km/h takes 30 ÷ 15 = 2 hours.</p>"
+        },
+        {
+         "t": "<p>Step 2. Draw the second part to the same scale: 30 km at 10 km/h takes 30 ÷ 10 = 3 hours.</p>"
+        },
+        {
+         "t": "<p>Step 3. Average speed = TOTAL distance ÷ TOTAL time = (30 + 30) ÷ (2 + 3) = 60 ÷ 5 = 12 km/h.</p>"
+        },
+        {
+         "t": "<p>It is not the average of the two speeds.</p>"
+        }
+       ],
+       "photo": true
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 6: A graph drawn point by point",
+       "pics": [
+        {
+         "img": "x_family",
+         "label": "A family",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_graph",
+         "label": "Bar graph",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_ruler",
+         "label": "Ruler",
+         "x": 175,
+         "y": 240,
+         "w": 290
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. Draw the axes.</p>"
+        },
+        {
+         "t": "<p>Time goes along the bottom (h), distance goes up the side (km). Choose an even scale on each axis.</p>"
+        },
+        {
+         "t": "<p>Step 2. Plot the point (0, 0).</p>"
+        },
+        {
+         "t": "<p>Step 3. Plot the point (1, 21) and join it to the last point with a ruler.</p>"
+        },
+        {
+         "t": "<p>Step 4. Plot the point (3, 42) and join it to the last point with a ruler.</p>"
+        },
+        {
+         "t": "<p>The gradient of the line is the speed (or the acceleration on a speed-time graph): change in the up-axis ÷ change in time = (42 − 0) ÷ (3 − 0) = 14.</p>"
+        }
+       ],
+       "photo": true
+      },
+      {
+       "type": "npad",
        "title": "Worked example 1 of 3",
        "wide": true,
        "pics": [],
        "work": {
         "title": "Worked example 1 of 3",
-        "diagram": "x_workers",
+        "diagram": "x_graph",
         "alabel": "Answer",
         "steps": [
          {
@@ -2086,7 +8483,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 3",
-        "diagram": "x_workers",
+        "diagram": "x_graph",
         "alabel": "Answer",
         "steps": [
          {
@@ -2118,7 +8515,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 3 of 3",
-        "diagram": "x_workers",
+        "diagram": "x_graph",
         "alabel": "Answer",
         "steps": [
          {
@@ -2152,7 +8549,7 @@
      "pages": [
       {
        "type": "sort",
-       "bg": "bright-6",
+       "bg": "bright-1",
        "char": "amani",
        "prompt": "Is it a push factor or a pull factor?",
        "bins": [
@@ -2242,18 +8639,6 @@
            "p": "<b>Types.</b> Migration is the movement of people from one place to another to live. Types: internal migration, within a country, such as rural-urban migration; international migration, between countries; voluntary migration, when people choose to move for jobs or land; and forced migration, when people flee war, drought, famine or persecution, such as refugees and displaced persons. Others: seasonal migration of herders and temporary migration."
           },
           {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Pictures: Types",
-           "imgs": [
-            {
-             "img": "x_family",
-             "cap": "A family"
-            }
-           ]
-          },
-          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -2269,16 +8654,190 @@
            "p": "<b>Push and pull factors and effects.</b> Factors: push factors drive people away, such as unemployment, poverty, drought, insecurity and lack of services; pull factors attract people, such as jobs, fertile land, schools, safety and better health care. Effects: the destination gets labour, skills and new ideas but also crowding, slums, pressure on services and sometimes conflict; the area left behind loses workers but may receive money sent home (remittances). Migration also affects population growth and spreads cultures."
           },
           {
-           "k": "fig",
+           "k": "p",
            "auto": 1,
-           "apic": 1,
-           "cap": "Pictures: Push and pull factors and effects",
-           "imgs": [
-            {
-             "img": "x_workers",
-             "cap": "Workers sharing a job"
-            }
+           "p": "<b>A graph drawn point by point.</b> Step 1. Draw the axes. Time goes along the bottom (h), distance goes up the side (km). Choose an even scale on each axis."
+          },
+          {
+           "k": "ul",
+           "auto": 1,
+           "items": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "20",
+            "40",
+            "60"
            ]
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>(0, 0).</b> Step 2. Plot the point (0, 0)."
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>(1, 60).</b> Step 3. Plot the point (1, 60) and join it to the last point with a ruler."
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>(3, 150).</b> Step 4. Plot the point (3, 150) and join it to the last point with a ruler."
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>gradient = 50.</b> The gradient of the line is the speed (or the acceleration on a speed-time graph): change in the up-axis ÷ change in time = (150 − 0) ÷ (3 − 0) = 50."
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>A graph drawn point by point.</b> Step 1. Draw the axes. Time goes along the bottom (h), distance goes up the side (km). Choose an even scale on each axis."
+          },
+          {
+           "k": "ul",
+           "auto": 1,
+           "items": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "5",
+            "6",
+            "50"
+           ]
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>(0, 0).</b> Step 2. Plot the point (0, 0)."
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>(2, 80).</b> Step 3. Plot the point (2, 80) and join it to the last point with a ruler."
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>(5, 260).</b> Step 4. Plot the point (5, 260) and join it to the last point with a ruler."
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>gradient = 52.</b> The gradient of the line is the speed (or the acceleration on a speed-time graph): change in the up-axis ÷ change in time = (260 − 0) ÷ (5 − 0) = 52."
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>Average speed from two parts.</b> Step 1. Draw a bar for the first part: 60 km at 30 km/h takes 60 ÷ 30 = 2 hours."
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>60 km, 1 h.</b> Step 2. Draw the second part to the same scale: 60 km at 60 km/h takes 60 ÷ 60 = 1 hours."
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>average speed = 40 km/h.</b> Step 3. Average speed = TOTAL distance ÷ TOTAL time = (60 + 60) ÷ (2 + 1) = 120 ÷ 3 = 40 km/h. It is not the average of the two speeds."
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>A graph drawn point by point.</b> Step 1. Draw the axes. Time goes along the bottom (h), distance goes up the side (km). Choose an even scale on each axis."
+          },
+          {
+           "k": "ul",
+           "auto": 1,
+           "items": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "20",
+            "40",
+            "60"
+           ]
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>(0, 0).</b> Step 2. Plot the point (0, 0)."
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>(1, 40).</b> Step 3. Plot the point (1, 40) and join it to the last point with a ruler."
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>(2.5, 120).</b> Step 4. Plot the point (2.5, 120) and join it to the last point with a ruler."
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>gradient = 48.</b> The gradient of the line is the speed (or the acceleration on a speed-time graph): change in the up-axis ÷ change in time = (120 − 0) ÷ (2.5 − 0) = 48."
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>Average speed from two parts.</b> Step 1. Draw a bar for the first part: 30 km at 15 km/h takes 30 ÷ 15 = 2 hours."
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>30 km, 3 h.</b> Step 2. Draw the second part to the same scale: 30 km at 10 km/h takes 30 ÷ 10 = 3 hours."
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>average speed = 12 km/h.</b> Step 3. Average speed = TOTAL distance ÷ TOTAL time = (30 + 30) ÷ (2 + 3) = 60 ÷ 5 = 12 km/h. It is not the average of the two speeds."
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>A graph drawn point by point.</b> Step 1. Draw the axes. Time goes along the bottom (h), distance goes up the side (km). Choose an even scale on each axis."
+          },
+          {
+           "k": "ul",
+           "auto": 1,
+           "items": [
+            "0",
+            "1",
+            "2",
+            "3",
+            "4",
+            "10",
+            "20",
+            "30"
+           ]
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>(0, 0).</b> Step 2. Plot the point (0, 0)."
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>(1, 21).</b> Step 3. Plot the point (1, 21) and join it to the last point with a ruler."
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>(3, 42).</b> Step 4. Plot the point (3, 42) and join it to the last point with a ruler."
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>gradient = 14.</b> The gradient of the line is the speed (or the acceleration on a speed-time graph): change in the up-axis ÷ change in time = (42 − 0) ÷ (3 − 0) = 14."
           },
           {
            "k": "dia",
@@ -2324,8 +8883,7 @@
              "Gain."
             ]
            ],
-           "a": "+3 000",
-           "img": "x_workers"
+           "a": "+3 000"
           },
           {
            "k": "wk",
@@ -2348,8 +8906,7 @@
              "Interpretation."
             ]
            ],
-           "a": "−3 500",
-           "img": "x_workers"
+           "a": "−3 500"
           },
           {
            "k": "wk",
@@ -2372,8 +8929,7 @@
              "Calculate."
             ]
            ],
-           "a": "53 000; 6%",
-           "img": "x_workers"
+           "a": "53 000; 6%"
           }
          ]
         }
@@ -3101,6 +9657,388 @@
       },
       {
        "type": "npad",
+       "title": "Worked example 1 of 6",
+       "wide": true,
+       "pics": [
+        {
+         "img": "x_graph",
+         "label": "Bar graph",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_map",
+         "label": "Map",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_calendar",
+         "label": "Calendar",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_kenyaflag",
+         "label": "Kenyan flag",
+         "x": 350,
+         "y": 240,
+         "w": 260
+        }
+       ],
+       "work": {
+        "title": "Worked example 1 of 6",
+        "diagram": "g9c_dtgraph_fa66bb27",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Velocity = displacement ÷ time",
+          "why": "Formula."
+         },
+         {
+          "line": "= 100 ÷ 2 = 50 km/h",
+          "why": "Divide."
+         },
+         {
+          "line": "Add the direction: north",
+          "why": "Velocity has a direction."
+         }
+        ],
+        "answer": "50 km/h north"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A car moves 100 km north in 2 hours.</span><span>Find its velocity.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ],
+       "photo": true
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 6",
+       "wide": true,
+       "pics": [
+        {
+         "img": "x_graph",
+         "label": "Bar graph",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_map",
+         "label": "Map",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_calendar",
+         "label": "Calendar",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_kenyaflag",
+         "label": "Kenyan flag",
+         "x": 350,
+         "y": 240,
+         "w": 260
+        }
+       ],
+       "work": {
+        "title": "Worked example 2 of 6",
+        "diagram": "g9c_dtgraph_fa66bb27",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Speed = 400 ÷ 80 = 5 m/s",
+          "why": "Distance over time."
+         },
+         {
+          "line": "Displacement = 0 m",
+          "why": "She is back at the start."
+         },
+         {
+          "line": "Velocity = 0 ÷ 80 = 0 m/s",
+          "why": "Displacement over time."
+         }
+        ],
+        "answer": "Speed 5 m/s; velocity 0 m/s"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A runner runs once round a 400 m track in 80 s and ends where she started.</span><span>Find her speed and her velocity.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ],
+       "photo": true
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 3 of 6",
+       "wide": true,
+       "pics": [
+        {
+         "img": "x_graph",
+         "label": "Bar graph",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_map",
+         "label": "Map",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_calendar",
+         "label": "Calendar",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_kenyaflag",
+         "label": "Kenyan flag",
+         "x": 350,
+         "y": 240,
+         "w": 260
+        }
+       ],
+       "work": {
+        "title": "Worked example 3 of 6",
+        "diagram": "g9c_dtgraph_fa66bb27",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Total distance = 3 + 4 = 7 km, so speed = 7 km/h",
+          "why": "Distance over time."
+         },
+         {
+          "line": "Displacement² = 3² + 4² = 25",
+          "why": "Pythagoras for the straight-line distance."
+         },
+         {
+          "line": "Displacement = 5 km",
+          "why": "Square root."
+         },
+         {
+          "line": "Velocity = 5 km/h",
+          "why": "Displacement over time."
+         }
+        ],
+        "answer": "Speed 7 km/h; velocity 5 km/h"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A girl walks 3 km east then 4 km north in 1 hour.</span><span>Find her average speed and the size of her average velocity.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ],
+       "photo": true
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 4 of 6",
+       "wide": true,
+       "pics": [
+        {
+         "img": "x_graph",
+         "label": "Bar graph",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_map",
+         "label": "Map",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_calendar",
+         "label": "Calendar",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_kenyaflag",
+         "label": "Kenyan flag",
+         "x": 350,
+         "y": 240,
+         "w": 260
+        }
+       ],
+       "work": {
+        "title": "Worked example 4 of 6",
+        "diagram": "g9c_dtgraph_fa66bb27",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Velocity = displacement ÷ time",
+          "why": "Formula."
+         },
+         {
+          "line": "= 600 ÷ 2",
+          "why": "Substitute."
+         },
+         {
+          "line": "= 300 km/h",
+          "why": "Divide."
+         },
+         {
+          "line": "Direction: east",
+          "why": "Velocity has a direction."
+         }
+        ],
+        "answer": "300 km/h east"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A plane flies 600 km east in 2 hours.</span><span>Find its velocity.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ],
+       "photo": true
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 5 of 6",
+       "wide": true,
+       "pics": [
+        {
+         "img": "x_graph",
+         "label": "Bar graph",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_map",
+         "label": "Map",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_calendar",
+         "label": "Calendar",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_kenyaflag",
+         "label": "Kenyan flag",
+         "x": 350,
+         "y": 240,
+         "w": 260
+        }
+       ],
+       "work": {
+        "title": "Worked example 5 of 6",
+        "diagram": "g9c_dtgraph_fa66bb27",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Total displacement = 0 km",
+          "why": "It ends where it started."
+         },
+         {
+          "line": "Total time = 6 hours",
+          "why": "Add."
+         },
+         {
+          "line": "Velocity = 0 ÷ 6",
+          "why": "Displacement ÷ time."
+         },
+         {
+          "line": "= 0 km/h, although the speed is 8 km/h",
+          "why": "Compare with speed."
+         }
+        ],
+        "answer": "Velocity 0; speed 8 km/h"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A boat crosses part of Lake Victoria, 24 km north, in 3 hours and then returns to its starting port in 3 hours.</span><span>Find the velocity for the whole trip.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ],
+       "photo": true
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 6 of 6",
+       "wide": true,
+       "pics": [
+        {
+         "img": "x_graph",
+         "label": "Bar graph",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_map",
+         "label": "Map",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_calendar",
+         "label": "Calendar",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_kenyaflag",
+         "label": "Kenyan flag",
+         "x": 350,
+         "y": 240,
+         "w": 260
+        }
+       ],
+       "work": {
+        "title": "Worked example 6 of 6",
+        "diagram": "g9c_dtgraph_fa66bb27",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Speed = (6 + 8) ÷ 2 = 7 km/h",
+          "why": "Distance ÷ time."
+         },
+         {
+          "line": "Displacement² = 6² + 8² = 100",
+          "why": "Pythagoras."
+         },
+         {
+          "line": "Displacement = 10 km",
+          "why": "Square root."
+         },
+         {
+          "line": "Velocity = 10 ÷ 2 = 5 km/h",
+          "why": "Displacement ÷ time."
+         }
+        ],
+        "answer": "Speed 7 km/h; velocity 5 km/h"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>A boy walks 6 km east then 8 km north in 2 hours.</span><span>Find his average speed and the size of his velocity.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ],
+       "photo": true
+      },
+      {
+       "type": "npad",
        "title": "Worked example 1 of 3",
        "wide": true,
        "pics": [],
@@ -3208,7 +10146,7 @@
      "pages": [
       {
        "type": "match",
-       "bg": "bright-7",
+       "bg": "bright-2",
        "char": "amani",
        "prompt": "Match the census year to the population (in millions)",
        "pairs": [
@@ -3301,50 +10239,9 @@
            "p": "<b>Census data.</b> Kenya's population has been counted in a census since 1948. Recent census totals (in millions): 1969: 10.9; 1979: 15.3; 1989: 21.4; 1999: 28.7; 2009: 38.6; 2019: 47.6. The population has grown about four and a half times in 50 years. The Kenya National Bureau of Statistics carries out the census."
           },
           {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: Outline map of Kenya",
-           "imgs": [
-            {
-             "img": "ld_kenya_map",
-             "cap": "The finished drawing with labels"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Pictures: Census data",
-           "imgs": [
-            {
-             "img": "x_graph",
-             "cap": "Bar graph"
-            }
-           ]
-          },
-          {
            "k": "p",
            "auto": 1,
            "p": "<b>Drawing the trend.</b> To illustrate the trend draw a bar graph or line graph of the census years against the population. Notice that the population rose in every census period, by about 4 to 10 million every ten years. Kenya has a young population: most people are below 35. This means high demand for schools, jobs and health services. We can create awareness in the community on family planning, education, jobs for youth and the effects of rapid growth."
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Pictures: Drawing the trend",
-           "imgs": [
-            {
-             "img": "x_graph",
-             "cap": "Bar graph"
-            },
-            {
-             "img": "x_school",
-             "cap": "School"
-            }
-           ]
           },
           {
            "k": "ul",
@@ -3404,8 +10301,7 @@
              "Calculate."
             ]
            ],
-           "a": "9.0 million; 23.3%",
-           "img": "x_graph"
+           "a": "9.0 million; 23.3%"
           },
           {
            "k": "wk",
@@ -3427,8 +10323,7 @@
              "Calculate."
             ]
            ],
-           "a": "0.9 million a year",
-           "img": "x_graph"
+           "a": "0.9 million a year"
           },
           {
            "k": "wk",
@@ -3451,8 +10346,7 @@
              "Divide."
             ]
            ],
-           "a": "About 82 people per km²",
-           "img": "x_graph"
+           "a": "About 82 people per km²"
           }
          ]
         }

@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_pt8
 
 ID, TITLE = "5-1", "Bookkeeping"
 KIQ = ["Why is bookkeeping important to a business?", "How are the statement of financial position and the cash book prepared?"]
@@ -53,4 +54,4 @@ T = [
 GAME = [("Recording the money matters of a business", "bookkeeping"), ("Something of value that a business owns", "asset"), ("Money that a business owes", "liability"), ("A book recording money received and paid out", "cash book")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_pt8.GLOSS.get(ID, []), more_pt8.extend(ID, T), GAME, hero='zuri')

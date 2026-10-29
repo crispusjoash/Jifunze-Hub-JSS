@@ -12,7 +12,10 @@ def norm(t):
     t = (t or '').replace(M_, '-').replace('\u00a0', ' ').replace('\u202f', '').replace(chr(215), 'x').replace(chr(247), '/')
     t = re.sub('[' + ''.join(SUP) + ']+', lambda m: '^' + ''.join(SUP[c] for c in m.group(0)), t)
     return re.sub(r'(?<=\d) (?=\d{3}\b)', '', t)
-def _n(x): return ('%g' % round(x, 3))
+def _n(x):
+    r = round(x, 3)
+    if abs(r) >= 1e5 or r == int(r): return str(int(r)) if r == int(r) else ('%.3f' % r).rstrip('0').rstrip('.')
+    return '%g' % r
 def frac(a, b): f = Fraction(int(a), int(b)); return '%d/%d' % (f.numerator, f.denominator) if f.denominator != 1 else '%d' % f.numerator
 def F_(a, b): return '\\f{%d|%d}' % (Fraction(int(a), int(b)).numerator, Fraction(int(a), int(b)).denominator)
 COL = {'red': 'red', 'blue': 'blue', 'green': 'green', 'white': 'white', 'yellow': 'yellow', 'black': 'grey', 'orange': 'orange', 'pink': 'pink', 'purple': 'purple'}
@@ -345,7 +348,7 @@ def read_nets(grade, mid, t, q, steps, ans):
 
 # ------------------------------------------------------------------ data: mean, median, mode
 def data_list(q):
-    t = norm(q); head = re.split(r'\. |Find|find', t)[0]
+    t = norm(q); head = re.split(r'\. ', t)[0]
     nums = [float(x) for x in re.findall(r'(?<![\w.])(\d+(?:\.\d+)?)(?![\w.%])', head)]
     return nums
 def read_data(grade, mid, t, q, steps, ans):

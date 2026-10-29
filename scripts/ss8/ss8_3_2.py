@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_ss8
 
 ID, TITLE = "3-2", "Early Civilisations"
 KIQ = ["Why is cultural heritage important to society?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("An advanced society with cities, government and writing", "civilisation"), ("The people and culture of the East African coast", "swahili"), ("A town that rules itself", "city state"), ("Seasonal winds across the Indian Ocean", "monsoon winds")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_ss8.GLOSS.get(ID, []), more_ss8.extend(ID, T), GAME, hero='amani')

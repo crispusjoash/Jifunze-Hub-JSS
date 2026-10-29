@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_ss8
 
 ID, TITLE = "3-5", "Diversity and Interpersonal Skills"
 KIQ = ["How can we promote diversity and inclusion?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("Differences among people", "diversity"), ("Making sure everyone is welcome and respected", "inclusion"), ("Accepting others' differences", "tolerance"), ("Influence from friends of the same age", "peer pressure")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_ss8.GLOSS.get(ID, []), more_ss8.extend(ID, T), GAME, hero='amani')

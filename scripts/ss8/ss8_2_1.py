@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_ss8
 
 ID, TITLE = "2-1", "Community Service Learning Project"
 KIQ = ["How does one identify a problem in a community?", "How do we make adequate preparation before starting a project?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("A project using school learning to solve a community problem", "community service learning"), ("An action taken to solve a problem", "intervention"), ("Thinking back on what was done and learnt", "reflection"), ("Anything needed to do a project", "resource")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_ss8.GLOSS.get(ID, []), more_ss8.extend(ID, T), GAME, hero='amani')

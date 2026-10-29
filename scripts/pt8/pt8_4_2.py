@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_pt8
 
 ID, TITLE = "4-2", "Production Unit"
 KIQ = ["How is the size of a production unit determined?", "How is the location of a production unit chosen?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("A place where goods are made", "production unit"), ("Money and equipment used to run a business", "capital"), ("The materials used to make a product", "raw materials"), ("The people who want to buy a product", "market")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_pt8.GLOSS.get(ID, []), more_pt8.extend(ID, T), GAME, hero='zuri')

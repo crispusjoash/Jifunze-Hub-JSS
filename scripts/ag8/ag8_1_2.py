@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_ag8
 
 ID, TITLE = "1-2", "Water Harvesting and Storage"
 KIQ = ["Why should we harvest and store water?"]
@@ -37,4 +38,4 @@ T = [
 GAME = [("Collecting and storing rainwater for later use", "water harvesting"), ("A shallow pit that stores runoff", "water pan"), ("A channel along the edge of a roof", "gutter"), ("The first dirty rainwater from a roof", "first flush")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='baraka')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_ag8.GLOSS.get(ID, []), more_ag8.extend(ID, T), GAME, hero='baraka')

@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_pt8
 
 ID, TITLE = "1-2", "Computer Hardware"
 KIQ = ["How are computer hardware devices classified and used?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("The physical parts of a computer", "hardware"), ("A device used to enter data", "input device"), ("The brain of the computer", "cpu"), ("A device that keeps data for later use", "storage device")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_pt8.GLOSS.get(ID, []), more_pt8.extend(ID, T), GAME, hero='zuri')

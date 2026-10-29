@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_ss8
 
 ID, TITLE = "5-1", "The Constitution of Kenya"
 KIQ = ["Why is the Constitution important?", "How can leadership and integrity be shown?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("The supreme law of a country", "constitution"), ("The arm of government that makes laws", "legislature"), ("The arm that settles disputes in court", "judiciary"), ("Honesty and strong moral principles", "integrity")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_ss8.GLOSS.get(ID, []), more_ss8.extend(ID, T), GAME, hero='amani')

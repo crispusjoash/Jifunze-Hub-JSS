@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_pt8
 from mathdraw import seq, W as _W, LN, DT, BX, Y as _Y, autofit
 
 ID, TITLE = "2-2", "Plain Scale Drawing"
@@ -64,4 +65,4 @@ T = [
 GAME = [("The ratio of drawing length to real length", "scale"), ("A scale written as a ratio with no units", "representative fraction"), ("A scale line with main divisions and sub-divisions", "plain scale"), ("A smaller part of a main division", "sub-division")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_pt8.GLOSS.get(ID, []), more_pt8.extend(ID, T), GAME, hero='zuri')

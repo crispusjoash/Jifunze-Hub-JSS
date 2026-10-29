@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_ss8
 
 ID, TITLE = "5-3", "Citizenship"
 KIQ = ["How can we promote global citizenship?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("A person who legally belongs to a country", "citizen"), ("Love for one's country", "patriotism"), ("A duty one is expected to carry out", "responsibility"), ("A person who cares about the whole world", "global citizen")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_ss8.GLOSS.get(ID, []), more_ss8.extend(ID, T), GAME, hero='amani')

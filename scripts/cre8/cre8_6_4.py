@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_cre8
 
 ID, TITLE = "6-4", "Bullying"
 KIQ = ["Why is bullying unacceptable?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("Repeated unkind acts meant to hurt", "bullying"), ("A person hurt by bullying", "victim"), ("Bullying using phones or the internet", "cyberbullying"), ("Understanding another's feelings", "empathy")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_cre8.GLOSS.get(ID, []), more_cre8.extend(ID, T), GAME, hero='zuri')

@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_cre8
 
 ID, TITLE = "3-2", "Calming the Storm"
 KIQ = ["How does the miracle of calming the storm relate to challenges facing Christians today?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("A violent disturbance of wind and rain", "storm"), ("Followers of Jesus", "disciples"), ("A place of safety and protection", "refuge"), ("Firm belief in God's care", "trust")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_cre8.GLOSS.get(ID, []), more_cre8.extend(ID, T), GAME, hero='zuri')

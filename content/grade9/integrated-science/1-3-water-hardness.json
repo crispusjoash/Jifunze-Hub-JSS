@@ -942,14 +942,21 @@
          "img": "x_pot",
          "label": "Cooking pot",
          "x": 20,
-         "y": 70,
+         "y": 20,
          "w": 290
         },
         {
          "img": "x_states",
          "label": "Solid, liquid and gas",
          "x": 330,
-         "y": 70,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_river",
+         "label": "River",
+         "x": 175,
+         "y": 240,
          "w": 290
         }
        ],
@@ -2330,19 +2337,6 @@
            "p": "<b>Soap test:</b> add soap solution to equal samples and shake; the sample that lathers easily is soft."
           },
           {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: Test tubes, rack and holder",
-           "imgs": [
-            {
-             "img": "ld_test_tube_rack",
-             "cap": "The finished drawing with labels"
-            }
-           ]
-          },
-          {
            "k": "p",
            "auto": 1,
            "p": "<b>Hard or soft?</b> Hard water does not make a good lather with soap. It forms a grey scum instead. Soft water makes a good lather easily. Hardness is caused by dissolved salts of calcium and magnesium, which water picks up as it flows through rocks."
@@ -3568,7 +3562,15 @@
        "type": "npad",
        "title": "Worked example 1 of 2",
        "wide": true,
-       "pics": [],
+       "pics": [
+        {
+         "img": "x_limescale",
+         "label": "Scale in a kettle",
+         "x": 110,
+         "y": 30,
+         "w": 420
+        }
+       ],
        "work": {
         "title": "Worked example 1 of 2",
         "diagram": "ld_distillation",
@@ -3594,13 +3596,22 @@
          "t": "<div class=\"wk-q\"><i>Question</i><span>A kettle in a hard-water area gets a white crust (scale).</span><span>Why, and how can the water be softened?</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
         }
        ],
-       "worked": 1
+       "worked": 1,
+       "photo": true
       },
       {
        "type": "npad",
        "title": "Worked example 2 of 2",
        "wide": true,
-       "pics": [],
+       "pics": [
+        {
+         "img": "x_limescale",
+         "label": "Scale in a kettle",
+         "x": 110,
+         "y": 30,
+         "w": 420
+        }
+       ],
        "work": {
         "title": "Worked example 2 of 2",
         "diagram": "ld_distillation",
@@ -3626,7 +3637,8 @@
          "t": "<div class=\"wk-q\"><i>Question</i><span>Soap makes little lather in the water from a borehole.</span><span>How do you test and soften it?</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
         }
        ],
-       "worked": 1
+       "worked": 1,
+       "photo": true
       }
      ]
     },
@@ -3770,19 +3782,6 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Distillation.</b> Distillation boils the water, cools the steam in a condenser, and collects the pure water as drops. It removes all dissolved salts, so it softens any hard water, but it needs a lot of fuel and is slow, so it is used for small amounts."
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: Simple distillation",
-           "imgs": [
-            {
-             "img": "ld_distillation",
-             "cap": "The finished drawing with labels"
-            }
-           ]
           },
           {
            "k": "ul",
@@ -4492,8 +4491,8 @@
        "title": "Advantages and disadvantages",
        "pics": [
         {
-         "img": "x_bone",
-         "label": "Bone",
+         "img": "x_soap",
+         "label": "Soap",
          "x": 110,
          "y": 30,
          "w": 420
@@ -4531,7 +4530,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_soap",
+        "diagram": "x_bone",
         "alabel": "Answer",
         "steps": [
          {
@@ -4559,7 +4558,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_soap",
+        "diagram": "x_bone",
         "alabel": "Answer",
         "steps": [
          {
@@ -4769,7 +4768,7 @@
             ]
            ],
            "a": "Wastes soap; limescale",
-           "img": "x_soap"
+           "img": "x_bone"
           },
           {
            "k": "wk",
@@ -4788,7 +4787,7 @@
             ]
            ],
            "a": "Taste and calcium for health",
-           "img": "x_soap"
+           "img": "x_bone"
           }
          ]
         }
@@ -5466,8 +5465,8 @@
        "title": "Using hard and soft water",
        "pics": [
         {
-         "img": "x_bone",
-         "label": "Bone",
+         "img": "x_soap",
+         "label": "Soap",
          "x": 110,
          "y": 30,
          "w": 420
@@ -5496,7 +5495,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_soap",
+        "diagram": "x_bone",
         "alabel": "Answer",
         "steps": [
          {
@@ -5528,7 +5527,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_soap",
+        "diagram": "x_bone",
         "alabel": "Answer",
         "steps": [
          {
@@ -5670,7 +5669,7 @@
             ]
            ],
            "a": "Boil, drink the hard water, collect rainwater for washing",
-           "img": "x_soap"
+           "img": "x_bone"
           },
           {
            "k": "wk",
@@ -5693,7 +5692,7 @@
             ]
            ],
            "a": "Acid dissolves limescale",
-           "img": "x_soap"
+           "img": "x_bone"
           }
          ]
         }

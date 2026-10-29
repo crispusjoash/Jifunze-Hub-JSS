@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_cre8
 
 ID, TITLE = "5-1", "The Holy Spirit"
 KIQ = ["How do you experience the Holy Spirit in your day-to-day life?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("The third person of the Trinity", "holy spirit"), ("The feast when the Spirit came", "pentecost"), ("Good qualities the Spirit produces", "fruit of the spirit"), ("Abilities given by the Spirit to serve", "gifts of the spirit")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_cre8.GLOSS.get(ID, []), more_cre8.extend(ID, T), GAME, hero='zuri')

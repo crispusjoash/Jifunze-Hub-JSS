@@ -3,6 +3,7 @@ import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from swmod import *
+import more_cas8
 import casdraw as D
 
 ID, TITLE = "2-2", "Athletics"
@@ -48,4 +49,4 @@ T = [
 GAME = [("A picture made by joining parts of photographs", "photomontage"), ("Placing one picture over another", "superimposition"), ("The speed a runner keeps over a race", "pace"), ("A start where runners begin at different points", "staggered start")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='baraka')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_cas8.GLOSS.get(ID, []), more_cas8.extend(ID, T), GAME, hero='baraka')

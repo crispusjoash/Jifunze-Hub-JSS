@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_cre8
 
 ID, TITLE = "6-3", "Sacredness of Life"
 KIQ = ["Why is life sacred?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("Holy and to be respected because it belongs to God", "sacred"), ("Deliberately taking one's own life", "suicide"), ("Deliberate killing of another person", "murder"), ("The right of every person to live", "right to life")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_cre8.GLOSS.get(ID, []), more_cre8.extend(ID, T), GAME, hero='zuri')

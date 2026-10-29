@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_pt8
 
 ID, TITLE = "4-1", "Cutting Tools"
 KIQ = ["Why are cutting tools important?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("A tool with a sharp edge used to cut material", "cutting tool"), ("A saw used to cut metal", "hacksaw"), ("A tool used to smooth wood", "plane"), ("Strong scissors for thin sheet metal", "snips")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_pt8.GLOSS.get(ID, []), more_pt8.extend(ID, T), GAME, hero='zuri')

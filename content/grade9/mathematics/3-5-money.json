@@ -1376,6 +1376,358 @@
          ]
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 2: Changing money with a table",
+       "beats": [
+        {
+         "say": "Step 1. Write the exchange rate as a table: 1 Ksh is the same money as 28 UGX.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Changing money with a table",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            706,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Ksh",
+           "x": 440,
+           "y": 200,
+           "s": 36,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "UGX",
+           "x": 840,
+           "y": 200,
+           "s": 36,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            250,
+            220
+           ],
+           "b": [
+            1030,
+            220
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "w",
+           "t": "1",
+           "x": 440,
+           "y": 270,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "28",
+           "x": 840,
+           "y": 270,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "=",
+           "x": 640,
+           "y": 270,
+           "s": 40,
+           "c": "grey",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Write the amount we have under Ksh: 5000 Ksh. Under UGX put a question mark.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "5000",
+           "x": 440,
+           "y": 370,
+           "s": 40,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "?",
+           "x": 840,
+           "y": 370,
+           "s": 40,
+           "c": "orange",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Find the number that takes the rate row to the amount row: × 5000 (or ÷ 0). Do the same to the other column.",
+         "ops": [
+          {
+           "o": "ar",
+           "a": [
+            320,
+            290
+           ],
+           "b": [
+            320,
+            360
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "× 5000",
+           "x": 250,
+           "y": 335,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "ar",
+           "a": [
+            960,
+            290
+           ],
+           "b": [
+            960,
+            360
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "× 5000",
+           "x": 1035,
+           "y": 335,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "The answer: 140000 UGX.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "140000 UGX",
+           "x": 640,
+           "y": 450,
+           "s": 44,
+           "c": "green",
+           "k": "center"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 3: Changing money with a table",
+       "beats": [
+        {
+         "say": "Step 1. Write the exchange rate as a table: 1 Ksh is the same money as 9 RWF.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Changing money with a table",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            706,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "Ksh",
+           "x": 440,
+           "y": 200,
+           "s": 36,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "RWF",
+           "x": 840,
+           "y": 200,
+           "s": 36,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            250,
+            220
+           ],
+           "b": [
+            1030,
+            220
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "w",
+           "t": "1",
+           "x": 440,
+           "y": 270,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "9",
+           "x": 840,
+           "y": 270,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "=",
+           "x": 640,
+           "y": 270,
+           "s": 40,
+           "c": "grey",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Write the amount we have under Ksh: 12000 Ksh. Under RWF put a question mark.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "12000",
+           "x": 440,
+           "y": 370,
+           "s": 40,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "?",
+           "x": 840,
+           "y": 370,
+           "s": 40,
+           "c": "orange",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Find the number that takes the rate row to the amount row: × 12000 (or ÷ 0). Do the same to the other column.",
+         "ops": [
+          {
+           "o": "ar",
+           "a": [
+            320,
+            290
+           ],
+           "b": [
+            320,
+            360
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "× 12000",
+           "x": 250,
+           "y": 335,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "ar",
+           "a": [
+            960,
+            290
+           ],
+           "b": [
+            960,
+            360
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "× 12000",
+           "x": 1035,
+           "y": 335,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "The answer: 108000 RWF.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "108000 RWF",
+           "x": 640,
+           "y": 450,
+           "s": 44,
+           "c": "green",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -1474,7 +1826,7 @@
        ],
        "work": {
         "title": "Worked example 2 of 3",
-        "diagram": "g9c_formula_397ede95",
+        "diagram": "fb9_3_5_t1_1_3",
         "alabel": "Answer",
         "steps": [
          {
@@ -1518,7 +1870,7 @@
        ],
        "work": {
         "title": "Worked example 3 of 3",
-        "diagram": "g9c_formula_397ede95",
+        "diagram": "fb9_3_5_t1_2_3",
         "alabel": "Answer",
         "steps": [
          {
@@ -1571,6 +1923,74 @@
         },
         {
          "t": "<p>The same amount of money on the bottom line is 2000 × 19.5 = 39000 TZS.</p>"
+        }
+       ],
+       "photo": true
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 2: Changing money with a table",
+       "pics": [
+        {
+         "img": "x_shillings2",
+         "label": "Kenya shillings",
+         "x": 110,
+         "y": 30,
+         "w": 420
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. Write the <b>exchange rate</b> as a table: 1 Ksh is the same money as 28 UGX.</p>"
+        },
+        {
+         "t": "<p>Step 2. Write the amount we have under Ksh: 5000 Ksh.</p>"
+        },
+        {
+         "t": "<p>Under UGX put a question mark.</p>"
+        },
+        {
+         "t": "<p>Step 3. Find the number that takes the rate row to the amount row: × 5000 (or ÷ 0).</p>"
+        },
+        {
+         "t": "<p>Do the same to the other column.</p>"
+        },
+        {
+         "t": "<p>The answer: 140000 UGX.</p>"
+        }
+       ],
+       "photo": true
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 3: Changing money with a table",
+       "pics": [
+        {
+         "img": "x_shillings2",
+         "label": "Kenya shillings",
+         "x": 110,
+         "y": 30,
+         "w": 420
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. Write the <b>exchange rate</b> as a table: 1 Ksh is the same money as 9 RWF.</p>"
+        },
+        {
+         "t": "<p>Step 2. Write the amount we have under Ksh: 12000 Ksh.</p>"
+        },
+        {
+         "t": "<p>Under RWF put a question mark.</p>"
+        },
+        {
+         "t": "<p>Step 3. Find the number that takes the rate row to the amount row: × 12000 (or ÷ 0).</p>"
+        },
+        {
+         "t": "<p>Do the same to the other column.</p>"
+        },
+        {
+         "t": "<p>The answer: 108000 RWF.</p>"
         }
        ],
        "photo": true
@@ -1744,7 +2164,7 @@
             ]
            ],
            "a": "UGX 140 000",
-           "img": "g9c_formula_397ede95"
+           "img": "fb9_3_5_t1_1_3"
           },
           {
            "k": "wk",
@@ -1773,7 +2193,7 @@
             ]
            ],
            "a": "RWF 108 000",
-           "img": "g9c_formula_397ede95"
+           "img": "fb9_3_5_t1_2_3"
           }
          ]
         }
@@ -3199,6 +3619,534 @@
          ]
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 2: Changing money with a table",
+       "beats": [
+        {
+         "say": "Step 1. Write the exchange rate as a table: 1 USD is the same money as 130 Ksh.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Changing money with a table",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            706,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "USD",
+           "x": 440,
+           "y": 200,
+           "s": 36,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "Ksh",
+           "x": 840,
+           "y": 200,
+           "s": 36,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            250,
+            220
+           ],
+           "b": [
+            1030,
+            220
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "w",
+           "t": "1",
+           "x": 440,
+           "y": 270,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "130",
+           "x": 840,
+           "y": 270,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "=",
+           "x": 640,
+           "y": 270,
+           "s": 40,
+           "c": "grey",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Write the amount we have under Ksh: 13000 Ksh. Under USD put a question mark.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "?",
+           "x": 440,
+           "y": 370,
+           "s": 40,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "13000",
+           "x": 840,
+           "y": 370,
+           "s": 40,
+           "c": "orange",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Find the number that takes the rate row to the amount row: × 100 (or ÷ 0.01). Do the same to the other column.",
+         "ops": [
+          {
+           "o": "ar",
+           "a": [
+            320,
+            290
+           ],
+           "b": [
+            320,
+            360
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "× 100",
+           "x": 250,
+           "y": 335,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "ar",
+           "a": [
+            960,
+            290
+           ],
+           "b": [
+            960,
+            360
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "× 100",
+           "x": 1035,
+           "y": 335,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "The answer: 100 USD.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "100 USD",
+           "x": 640,
+           "y": 450,
+           "s": 44,
+           "c": "green",
+           "k": "center"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 4: Changing money with a table",
+       "beats": [
+        {
+         "say": "Step 1. Write the exchange rate as a table: 1 USD is the same money as 128 Ksh.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Changing money with a table",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            706,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "USD",
+           "x": 440,
+           "y": 200,
+           "s": 36,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "Ksh",
+           "x": 840,
+           "y": 200,
+           "s": 36,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            250,
+            220
+           ],
+           "b": [
+            1030,
+            220
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "w",
+           "t": "1",
+           "x": 440,
+           "y": 270,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "128",
+           "x": 840,
+           "y": 270,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "=",
+           "x": 640,
+           "y": 270,
+           "s": 40,
+           "c": "grey",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Write the amount we have under USD: 200 USD. Under Ksh put a question mark.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "200",
+           "x": 440,
+           "y": 370,
+           "s": 40,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "?",
+           "x": 840,
+           "y": 370,
+           "s": 40,
+           "c": "orange",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Find the number that takes the rate row to the amount row: × 200 (or ÷ 0.005). Do the same to the other column.",
+         "ops": [
+          {
+           "o": "ar",
+           "a": [
+            320,
+            290
+           ],
+           "b": [
+            320,
+            360
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "× 200",
+           "x": 250,
+           "y": 335,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "ar",
+           "a": [
+            960,
+            290
+           ],
+           "b": [
+            960,
+            360
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "× 200",
+           "x": 1035,
+           "y": 335,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "The answer: 25600 Ksh.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "25600 Ksh",
+           "x": 640,
+           "y": 450,
+           "s": 44,
+           "c": "green",
+           "k": "center"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 5: Changing money with a table",
+       "beats": [
+        {
+         "say": "Step 1. Write the exchange rate as a table: 1 USD is the same money as 132 Ksh.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Changing money with a table",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            706,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "USD",
+           "x": 440,
+           "y": 200,
+           "s": 36,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "Ksh",
+           "x": 840,
+           "y": 200,
+           "s": 36,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            250,
+            220
+           ],
+           "b": [
+            1030,
+            220
+           ],
+           "c": "grey"
+          },
+          {
+           "o": "w",
+           "t": "1",
+           "x": 440,
+           "y": 270,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "132",
+           "x": 840,
+           "y": 270,
+           "s": 40,
+           "c": "white",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "=",
+           "x": 640,
+           "y": 270,
+           "s": 40,
+           "c": "grey",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Write the amount we have under Ksh: 26400 Ksh. Under USD put a question mark.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "?",
+           "x": 440,
+           "y": 370,
+           "s": 40,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "26400",
+           "x": 840,
+           "y": 370,
+           "s": 40,
+           "c": "orange",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Find the number that takes the rate row to the amount row: × 200 (or ÷ 0.005). Do the same to the other column.",
+         "ops": [
+          {
+           "o": "ar",
+           "a": [
+            320,
+            290
+           ],
+           "b": [
+            320,
+            360
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "× 200",
+           "x": 250,
+           "y": 335,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "ar",
+           "a": [
+            960,
+            290
+           ],
+           "b": [
+            960,
+            360
+           ],
+           "c": "pink",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "× 200",
+           "x": 1035,
+           "y": 335,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "The answer: 200 USD.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "200 USD",
+           "x": 640,
+           "y": 450,
+           "s": 44,
+           "c": "green",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -3295,7 +4243,7 @@
        ],
        "work": {
         "title": "Worked example 2 of 6",
-        "diagram": "g9c_table_d025fb89",
+        "diagram": "fb9_3_5_t2_1_3",
         "alabel": "Answer",
         "steps": [
          {
@@ -3371,7 +4319,7 @@
        ],
        "work": {
         "title": "Worked example 4 of 6",
-        "diagram": "g9c_table_d025fb89",
+        "diagram": "fb9_3_5_t2_3_3",
         "alabel": "Answer",
         "steps": [
          {
@@ -3415,7 +4363,7 @@
        ],
        "work": {
         "title": "Worked example 5 of 6",
-        "diagram": "g9c_table_d025fb89",
+        "diagram": "fb9_3_5_t2_4_3",
         "alabel": "Answer",
         "steps": [
          {
@@ -3512,6 +4460,108 @@
         },
         {
          "t": "<p>The same amount of money on the bottom line is 50 × 130 = 6500 Ksh.</p>"
+        }
+       ],
+       "photo": true
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 2: Changing money with a table",
+       "pics": [
+        {
+         "img": "x_coin",
+         "label": "A coin",
+         "x": 110,
+         "y": 30,
+         "w": 420
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. Write the <b>exchange rate</b> as a table: 1 USD is the same money as 130 Ksh.</p>"
+        },
+        {
+         "t": "<p>Step 2. Write the amount we have under Ksh: 13000 Ksh.</p>"
+        },
+        {
+         "t": "<p>Under USD put a question mark.</p>"
+        },
+        {
+         "t": "<p>Step 3. Find the number that takes the rate row to the amount row: × 100 (or ÷ 0.01).</p>"
+        },
+        {
+         "t": "<p>Do the same to the other column.</p>"
+        },
+        {
+         "t": "<p>The answer: 100 USD.</p>"
+        }
+       ],
+       "photo": true
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 4: Changing money with a table",
+       "pics": [
+        {
+         "img": "x_coin",
+         "label": "A coin",
+         "x": 110,
+         "y": 30,
+         "w": 420
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. Write the <b>exchange rate</b> as a table: 1 USD is the same money as 128 Ksh.</p>"
+        },
+        {
+         "t": "<p>Step 2. Write the amount we have under USD: 200 USD.</p>"
+        },
+        {
+         "t": "<p>Under Ksh put a question mark.</p>"
+        },
+        {
+         "t": "<p>Step 3. Find the number that takes the rate row to the amount row: × 200 (or ÷ 0.005).</p>"
+        },
+        {
+         "t": "<p>Do the same to the other column.</p>"
+        },
+        {
+         "t": "<p>The answer: 25600 Ksh.</p>"
+        }
+       ],
+       "photo": true
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 5: Changing money with a table",
+       "pics": [
+        {
+         "img": "x_coin",
+         "label": "A coin",
+         "x": 110,
+         "y": 30,
+         "w": 420
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. Write the <b>exchange rate</b> as a table: 1 USD is the same money as 132 Ksh.</p>"
+        },
+        {
+         "t": "<p>Step 2. Write the amount we have under Ksh: 26400 Ksh.</p>"
+        },
+        {
+         "t": "<p>Under USD put a question mark.</p>"
+        },
+        {
+         "t": "<p>Step 3. Find the number that takes the rate row to the amount row: × 200 (or ÷ 0.005).</p>"
+        },
+        {
+         "t": "<p>Do the same to the other column.</p>"
+        },
+        {
+         "t": "<p>The answer: 200 USD.</p>"
         }
        ],
        "photo": true
@@ -3667,7 +4717,7 @@
             ]
            ],
            "a": "USD 100",
-           "img": "g9c_table_d025fb89"
+           "img": "fb9_3_5_t2_1_3"
           },
           {
            "k": "wk",
@@ -3719,7 +4769,7 @@
             ]
            ],
            "a": "Ksh 25 600",
-           "img": "g9c_table_d025fb89"
+           "img": "fb9_3_5_t2_3_3"
           },
           {
            "k": "wk",
@@ -3747,7 +4797,7 @@
             ]
            ],
            "a": "USD 200",
-           "img": "g9c_table_d025fb89"
+           "img": "fb9_3_5_t2_4_3"
           },
           {
            "k": "wk",
@@ -4901,6 +5951,384 @@
          ]
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 2: Percentage of an amount",
+       "beats": [
+        {
+         "say": "Step 1. The whole amount is Ksh 1200000: draw it as one bar, 100%.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Percentage of an amount",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            610,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "bx",
+           "x": 190,
+           "y": 250,
+           "w": 900,
+           "h": 78,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "Ksh 1200000",
+           "x": 640.0,
+           "y": 228,
+           "s": 36,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. duty 35%: Ksh 420000, which is 35% of the whole. Shade that part.",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 190,
+           "y": 250,
+           "w": 315.0,
+           "h": 78,
+           "c": "pink"
+          },
+          {
+           "o": "bx",
+           "x": 192,
+           "y": 252,
+           "w": 311.0,
+           "h": 74,
+           "c": "pink"
+          },
+          {
+           "o": "w",
+           "t": "duty 35%",
+           "x": 347.5,
+           "y": 368,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "420000",
+           "x": 347.5,
+           "y": 300,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. the rest: Ksh 780000, which is 65% of the whole. Shade that part.",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 505.0,
+           "y": 250,
+           "w": 585.0,
+           "h": 78,
+           "c": "blue"
+          },
+          {
+           "o": "bx",
+           "x": 507.0,
+           "y": 252,
+           "w": 581.0,
+           "h": 74,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "the rest",
+           "x": 797.5,
+           "y": 368,
+           "s": 28,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "780000",
+           "x": 797.5,
+           "y": 300,
+           "s": 28,
+           "c": "blue",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Duty = 35% of Ksh 1200000 = 35 ÷ 100 × 1200000 = Ksh 420000. Total cost = 1200000 + 420000 = Ksh 1620000.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "duty = Ksh 420000",
+           "x": 640,
+           "y": 440,
+           "s": 38,
+           "c": "yellow",
+           "k": "center"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 4: Percentage of an amount",
+       "beats": [
+        {
+         "say": "Step 1. The whole amount is Ksh 60000: draw it as one bar, 100%.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Percentage of an amount",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            610,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "bx",
+           "x": 190,
+           "y": 250,
+           "w": 900,
+           "h": 78,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "Ksh 60000",
+           "x": 640.0,
+           "y": 228,
+           "s": 36,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. duty 25%: Ksh 15000, which is 25% of the whole. Shade that part.",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 190,
+           "y": 250,
+           "w": 225.0,
+           "h": 78,
+           "c": "pink"
+          },
+          {
+           "o": "bx",
+           "x": 192,
+           "y": 252,
+           "w": 221.0,
+           "h": 74,
+           "c": "pink"
+          },
+          {
+           "o": "w",
+           "t": "duty 25%",
+           "x": 302.5,
+           "y": 368,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "15000",
+           "x": 302.5,
+           "y": 300,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. the rest: Ksh 45000, which is 75% of the whole. Shade that part.",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 415.0,
+           "y": 250,
+           "w": 675.0,
+           "h": 78,
+           "c": "blue"
+          },
+          {
+           "o": "bx",
+           "x": 417.0,
+           "y": 252,
+           "w": 671.0,
+           "h": 74,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "the rest",
+           "x": 752.5,
+           "y": 368,
+           "s": 28,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "45000",
+           "x": 752.5,
+           "y": 300,
+           "s": 28,
+           "c": "blue",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Duty = 25% of Ksh 60000 = 25 ÷ 100 × 60000 = Ksh 15000. Total cost = 60000 + 15000 = Ksh 75000.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "duty = Ksh 15000",
+           "x": 640,
+           "y": 440,
+           "s": 38,
+           "c": "yellow",
+           "k": "center"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 5: Finding the whole from a percentage",
+       "beats": [
+        {
+         "say": "Step 1. The duty Ksh 42000 is 35% of the whole. Draw the whole bar and shade the part that is 35%.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Finding the whole from a percentage",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            898,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "bx",
+           "x": 190,
+           "y": 250,
+           "w": 900,
+           "h": 78,
+           "c": "white"
+          },
+          {
+           "o": "bx",
+           "x": 190,
+           "y": 250,
+           "w": 315.0,
+           "h": 78,
+           "c": "pink"
+          },
+          {
+           "o": "bx",
+           "x": 192,
+           "y": 252,
+           "w": 311.0,
+           "h": 74,
+           "c": "pink"
+          },
+          {
+           "o": "w",
+           "t": "Ksh 42000 = 35%",
+           "x": 330,
+           "y": 362,
+           "s": 30,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Find 1%: Ksh 42000 ÷ 35 = Ksh 1200.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "1% = 1200",
+           "x": 640,
+           "y": 380,
+           "s": 38,
+           "c": "green",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. The whole is 100%, so multiply by 100: Ksh 1200 × 100 = Ksh 120000.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "whole = Ksh 120000",
+           "x": 640,
+           "y": 450,
+           "s": 40,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -4980,7 +6408,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 6",
-        "diagram": "g9c_table_d025fb89",
+        "diagram": "fb9_3_5_t3_1_3",
         "alabel": "Answer",
         "steps": [
          {
@@ -5042,7 +6470,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 4 of 6",
-        "diagram": "g9c_table_d025fb89",
+        "diagram": "fb9_3_5_t3_3_3",
         "alabel": "Answer",
         "steps": [
          {
@@ -5077,7 +6505,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 5 of 6",
-        "diagram": "g9c_table_d025fb89",
+        "diagram": "fb9_3_5_t3_4_2",
         "alabel": "Answer",
         "steps": [
          {
@@ -5177,6 +6605,120 @@
         },
         {
          "t": "<p>duty = 25% of Ksh 80000 = 25 ÷ 100 × 80000 = Ksh 20000.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 2: Percentage of an amount",
+       "pics": [
+        {
+         "img": "g9c_table_d025fb89",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. The whole amount is Ksh 1200000: draw it as one bar, 100%.</p>"
+        },
+        {
+         "t": "<p>Step 2. duty 35%: Ksh 420000, which is 35% of the whole.</p>"
+        },
+        {
+         "t": "<p>Shade that part.</p>"
+        },
+        {
+         "t": "<p>Step 3. the rest: Ksh 780000, which is 65% of the whole.</p>"
+        },
+        {
+         "t": "<p>Shade that part.</p>"
+        },
+        {
+         "t": "<p>Duty = 35% of Ksh 1200000 = 35 ÷ 100 × 1200000 = Ksh 420000. Total cost = 1200000 + 420000 = Ksh 1620000.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 4: Percentage of an amount",
+       "pics": [
+        {
+         "img": "g9c_table_d025fb89",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. The whole amount is Ksh 60000: draw it as one bar, 100%.</p>"
+        },
+        {
+         "t": "<p>Step 2. duty 25%: Ksh 15000, which is 25% of the whole.</p>"
+        },
+        {
+         "t": "<p>Shade that part.</p>"
+        },
+        {
+         "t": "<p>Step 3. the rest: Ksh 45000, which is 75% of the whole.</p>"
+        },
+        {
+         "t": "<p>Shade that part.</p>"
+        },
+        {
+         "t": "<p>Duty = 25% of Ksh 60000 = 25 ÷ 100 × 60000 = Ksh 15000. Total cost = 60000 + 15000 = Ksh 75000.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 5: Finding the whole from a percentage",
+       "pics": [
+        {
+         "img": "g9c_table_d025fb89",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. The duty Ksh 42000 is 35% of the whole.</p>"
+        },
+        {
+         "t": "<p>Draw the whole bar and shade the part that is 35%.</p>"
+        },
+        {
+         "t": "<p>Step 2. Find 1%: Ksh 42000 ÷ 35 = Ksh 1200.</p>"
+        },
+        {
+         "t": "<p>Step 3. The whole is 100%, so multiply by 100: Ksh 1200 × 100 = Ksh 120000.</p>"
         }
        ]
       }
@@ -5319,7 +6861,7 @@
             ]
            ],
            "a": "Ksh 1 620 000",
-           "img": "g9c_table_d025fb89"
+           "img": "fb9_3_5_t3_1_3"
           },
           {
            "k": "wk",
@@ -5372,7 +6914,7 @@
             ]
            ],
            "a": "Duty Ksh 15 000; total Ksh 75 000",
-           "img": "g9c_table_d025fb89"
+           "img": "fb9_3_5_t3_3_3"
           },
           {
            "k": "wk",
@@ -5400,7 +6942,7 @@
             ]
            ],
            "a": "Ksh 120 000",
-           "img": "g9c_table_d025fb89"
+           "img": "fb9_3_5_t3_4_2"
           },
           {
            "k": "wk",
@@ -6512,6 +8054,620 @@
          ]
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 2: Percentage of an amount",
+       "beats": [
+        {
+         "say": "Step 1. The whole amount is Ksh 50: draw it as one bar, 100%.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Percentage of an amount",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            610,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "bx",
+           "x": 190,
+           "y": 250,
+           "w": 900,
+           "h": 78,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "Ksh 50",
+           "x": 640.0,
+           "y": 228,
+           "s": 36,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. duty 10%: Ksh 5, which is 10% of the whole. Shade that part.",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 190,
+           "y": 250,
+           "w": 90.0,
+           "h": 78,
+           "c": "pink"
+          },
+          {
+           "o": "bx",
+           "x": 192,
+           "y": 252,
+           "w": 86.0,
+           "h": 74,
+           "c": "pink"
+          },
+          {
+           "o": "w",
+           "t": "duty 10%",
+           "x": 235.0,
+           "y": 368,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "5",
+           "x": 235.0,
+           "y": 300,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. the rest: Ksh 45, which is 90% of the whole. Shade that part.",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 280.0,
+           "y": 250,
+           "w": 810.0,
+           "h": 78,
+           "c": "blue"
+          },
+          {
+           "o": "bx",
+           "x": 282.0,
+           "y": 252,
+           "w": 806.0,
+           "h": 74,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "the rest",
+           "x": 685.0,
+           "y": 368,
+           "s": 28,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "45",
+           "x": 685.0,
+           "y": 300,
+           "s": 28,
+           "c": "blue",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Duty = 10% of Ksh 50 = 10 ÷ 100 × 50 = Ksh 5. Total cost = 50 + 5 = Ksh 55.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "duty = Ksh 5",
+           "x": 640,
+           "y": 440,
+           "s": 38,
+           "c": "yellow",
+           "k": "center"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 3: Finding the whole from a percentage",
+       "beats": [
+        {
+         "say": "Step 1. The duty Ksh 3600 is 18% of the whole. Draw the whole bar and shade the part that is 18%.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Finding the whole from a percentage",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            898,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "bx",
+           "x": 190,
+           "y": 250,
+           "w": 900,
+           "h": 78,
+           "c": "white"
+          },
+          {
+           "o": "bx",
+           "x": 190,
+           "y": 250,
+           "w": 162.0,
+           "h": 78,
+           "c": "pink"
+          },
+          {
+           "o": "bx",
+           "x": 192,
+           "y": 252,
+           "w": 158.0,
+           "h": 74,
+           "c": "pink"
+          },
+          {
+           "o": "w",
+           "t": "Ksh 3600 = 18%",
+           "x": 330,
+           "y": 362,
+           "s": 30,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Find 1%: Ksh 3600 ÷ 18 = Ksh 200.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "1% = 200",
+           "x": 640,
+           "y": 380,
+           "s": 38,
+           "c": "green",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. The whole is 100%, so multiply by 100: Ksh 200 × 100 = Ksh 20000.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "whole = Ksh 20000",
+           "x": 640,
+           "y": 450,
+           "s": 40,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 4: Percentage of an amount",
+       "beats": [
+        {
+         "say": "Step 1. The whole amount is Ksh 150: draw it as one bar, 100%.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Percentage of an amount",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            610,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "bx",
+           "x": 190,
+           "y": 250,
+           "w": 900,
+           "h": 78,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "Ksh 150",
+           "x": 640.0,
+           "y": 228,
+           "s": 36,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. duty 20%: Ksh 30, which is 20% of the whole. Shade that part.",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 190,
+           "y": 250,
+           "w": 180.0,
+           "h": 78,
+           "c": "pink"
+          },
+          {
+           "o": "bx",
+           "x": 192,
+           "y": 252,
+           "w": 176.0,
+           "h": 74,
+           "c": "pink"
+          },
+          {
+           "o": "w",
+           "t": "duty 20%",
+           "x": 280.0,
+           "y": 368,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "30",
+           "x": 280.0,
+           "y": 300,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. the rest: Ksh 120, which is 80% of the whole. Shade that part.",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 370.0,
+           "y": 250,
+           "w": 720.0,
+           "h": 78,
+           "c": "blue"
+          },
+          {
+           "o": "bx",
+           "x": 372.0,
+           "y": 252,
+           "w": 716.0,
+           "h": 74,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "the rest",
+           "x": 730.0,
+           "y": 368,
+           "s": 28,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "120",
+           "x": 730.0,
+           "y": 300,
+           "s": 28,
+           "c": "blue",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Duty = 20% of Ksh 150 = 20 ÷ 100 × 150 = Ksh 30. Total cost = 150 + 30 = Ksh 180.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "duty = Ksh 30",
+           "x": 640,
+           "y": 440,
+           "s": 38,
+           "c": "yellow",
+           "k": "center"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 5: Percentage of an amount",
+       "beats": [
+        {
+         "say": "Step 1. The whole amount is Ksh 100: draw it as one bar, 100%.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Percentage of an amount",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            610,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "bx",
+           "x": 190,
+           "y": 250,
+           "w": 900,
+           "h": 78,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "Ksh 100",
+           "x": 640.0,
+           "y": 228,
+           "s": 36,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. duty 15%: Ksh 15, which is 15% of the whole. Shade that part.",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 190,
+           "y": 250,
+           "w": 135.0,
+           "h": 78,
+           "c": "pink"
+          },
+          {
+           "o": "bx",
+           "x": 192,
+           "y": 252,
+           "w": 131.0,
+           "h": 74,
+           "c": "pink"
+          },
+          {
+           "o": "w",
+           "t": "duty 15%",
+           "x": 257.5,
+           "y": 368,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "15",
+           "x": 257.5,
+           "y": 300,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. the rest: Ksh 85, which is 85% of the whole. Shade that part.",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 325.0,
+           "y": 250,
+           "w": 765.0,
+           "h": 78,
+           "c": "blue"
+          },
+          {
+           "o": "bx",
+           "x": 327.0,
+           "y": 252,
+           "w": 761.0,
+           "h": 74,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "the rest",
+           "x": 707.5,
+           "y": 368,
+           "s": 28,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "85",
+           "x": 707.5,
+           "y": 300,
+           "s": 28,
+           "c": "blue",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Duty = 15% of Ksh 100 = 15 ÷ 100 × 100 = Ksh 15. Total cost = 100 + 15 = Ksh 115.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "duty = Ksh 15",
+           "x": 640,
+           "y": 440,
+           "s": 38,
+           "c": "yellow",
+           "k": "center"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 6: Finding the whole from a percentage",
+       "beats": [
+        {
+         "say": "Step 1. The duty Ksh 7500 is 15% of the whole. Draw the whole bar and shade the part that is 15%.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Finding the whole from a percentage",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            898,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "bx",
+           "x": 190,
+           "y": 250,
+           "w": 900,
+           "h": 78,
+           "c": "white"
+          },
+          {
+           "o": "bx",
+           "x": 190,
+           "y": 250,
+           "w": 135.0,
+           "h": 78,
+           "c": "pink"
+          },
+          {
+           "o": "bx",
+           "x": 192,
+           "y": 252,
+           "w": 131.0,
+           "h": 74,
+           "c": "pink"
+          },
+          {
+           "o": "w",
+           "t": "Ksh 7500 = 15%",
+           "x": 330,
+           "y": 362,
+           "s": 30,
+           "c": "pink",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Find 1%: Ksh 7500 ÷ 15 = Ksh 500.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "1% = 500",
+           "x": 640,
+           "y": 380,
+           "s": 38,
+           "c": "green",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. The whole is 100%, so multiply by 100: Ksh 500 × 100 = Ksh 50000.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "whole = Ksh 50000",
+           "x": 640,
+           "y": 450,
+           "s": 40,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -6588,7 +8744,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 6",
-        "diagram": "g9c_table_d025fb89",
+        "diagram": "fb9_3_5_t4_1_3",
         "alabel": "Answer",
         "steps": [
          {
@@ -6615,7 +8771,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 3 of 6",
-        "diagram": "g9c_table_d025fb89",
+        "diagram": "fb9_3_5_t4_2_2",
         "alabel": "Answer",
         "steps": [
          {
@@ -6646,7 +8802,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 4 of 6",
-        "diagram": "g9c_table_d025fb89",
+        "diagram": "fb9_3_5_t4_3_3",
         "alabel": "Answer",
         "steps": [
          {
@@ -6681,7 +8837,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 5 of 6",
-        "diagram": "g9c_table_d025fb89",
+        "diagram": "fb9_3_5_t4_4_3",
         "alabel": "Answer",
         "steps": [
          {
@@ -6716,7 +8872,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 6 of 6",
-        "diagram": "g9c_table_d025fb89",
+        "diagram": "fb9_3_5_t4_5_2",
         "alabel": "Answer",
         "steps": [
          {
@@ -6781,6 +8937,194 @@
         },
         {
          "t": "<p>duty = 20% of Ksh 5000 = 20 ÷ 100 × 5000 = Ksh 1000.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 2: Percentage of an amount",
+       "pics": [
+        {
+         "img": "g9c_table_d025fb89",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. The whole amount is Ksh 50: draw it as one bar, 100%.</p>"
+        },
+        {
+         "t": "<p>Step 2. duty 10%: Ksh 5, which is 10% of the whole.</p>"
+        },
+        {
+         "t": "<p>Shade that part.</p>"
+        },
+        {
+         "t": "<p>Step 3. the rest: Ksh 45, which is 90% of the whole.</p>"
+        },
+        {
+         "t": "<p>Shade that part.</p>"
+        },
+        {
+         "t": "<p>Duty = 10% of Ksh 50 = 10 ÷ 100 × 50 = Ksh 5. Total cost = 50 + 5 = Ksh 55.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 3: Finding the whole from a percentage",
+       "pics": [
+        {
+         "img": "g9c_table_d025fb89",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. The duty Ksh 3600 is 18% of the whole.</p>"
+        },
+        {
+         "t": "<p>Draw the whole bar and shade the part that is 18%.</p>"
+        },
+        {
+         "t": "<p>Step 2. Find 1%: Ksh 3600 ÷ 18 = Ksh 200.</p>"
+        },
+        {
+         "t": "<p>Step 3. The whole is 100%, so multiply by 100: Ksh 200 × 100 = Ksh 20000.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 4: Percentage of an amount",
+       "pics": [
+        {
+         "img": "g9c_table_d025fb89",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. The whole amount is Ksh 150: draw it as one bar, 100%.</p>"
+        },
+        {
+         "t": "<p>Step 2. duty 20%: Ksh 30, which is 20% of the whole.</p>"
+        },
+        {
+         "t": "<p>Shade that part.</p>"
+        },
+        {
+         "t": "<p>Step 3. the rest: Ksh 120, which is 80% of the whole.</p>"
+        },
+        {
+         "t": "<p>Shade that part.</p>"
+        },
+        {
+         "t": "<p>Duty = 20% of Ksh 150 = 20 ÷ 100 × 150 = Ksh 30. Total cost = 150 + 30 = Ksh 180.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 5: Percentage of an amount",
+       "pics": [
+        {
+         "img": "g9c_table_d025fb89",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. The whole amount is Ksh 100: draw it as one bar, 100%.</p>"
+        },
+        {
+         "t": "<p>Step 2. duty 15%: Ksh 15, which is 15% of the whole.</p>"
+        },
+        {
+         "t": "<p>Shade that part.</p>"
+        },
+        {
+         "t": "<p>Step 3. the rest: Ksh 85, which is 85% of the whole.</p>"
+        },
+        {
+         "t": "<p>Shade that part.</p>"
+        },
+        {
+         "t": "<p>Duty = 15% of Ksh 100 = 15 ÷ 100 × 100 = Ksh 15. Total cost = 100 + 15 = Ksh 115.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 6: Finding the whole from a percentage",
+       "pics": [
+        {
+         "img": "g9c_table_d025fb89",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. The duty Ksh 7500 is 15% of the whole.</p>"
+        },
+        {
+         "t": "<p>Draw the whole bar and shade the part that is 15%.</p>"
+        },
+        {
+         "t": "<p>Step 2. Find 1%: Ksh 7500 ÷ 15 = Ksh 500.</p>"
+        },
+        {
+         "t": "<p>Step 3. The whole is 100%, so multiply by 100: Ksh 500 × 100 = Ksh 50000.</p>"
         }
        ]
       }
@@ -6921,7 +9265,7 @@
             ]
            ],
            "a": "Ksh 1 000",
-           "img": "g9c_table_d025fb89"
+           "img": "fb9_3_5_t4_1_3"
           },
           {
            "k": "wk",
@@ -6945,7 +9289,7 @@
             ]
            ],
            "a": "Ksh 20 000",
-           "img": "g9c_table_d025fb89"
+           "img": "fb9_3_5_t4_2_2"
           },
           {
            "k": "wk",
@@ -6973,7 +9317,7 @@
             ]
            ],
            "a": "Ksh 30",
-           "img": "g9c_table_d025fb89"
+           "img": "fb9_3_5_t4_3_3"
           },
           {
            "k": "wk",
@@ -7002,7 +9346,7 @@
             ]
            ],
            "a": "Ksh 15",
-           "img": "g9c_table_d025fb89"
+           "img": "fb9_3_5_t4_4_3"
           },
           {
            "k": "wk",
@@ -7030,7 +9374,7 @@
             ]
            ],
            "a": "Ksh 50 000",
-           "img": "g9c_table_d025fb89"
+           "img": "fb9_3_5_t4_5_2"
           }
          ]
         }
@@ -8598,6 +10942,148 @@
          ]
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 5: VAT already in the price",
+       "beats": [
+        {
+         "say": "Step 1. The total Ksh 11600 includes VAT: draw it as one bar.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "VAT already in the price",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            634,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "bx",
+           "x": 190,
+           "y": 250,
+           "w": 900,
+           "h": 78,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "Ksh 11600",
+           "x": 640.0,
+           "y": 228,
+           "s": 36,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. price before VAT: Ksh 10000, which is 86.207% of the whole. Shade that part.",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 190,
+           "y": 250,
+           "w": 775.8620689655172,
+           "h": 78,
+           "c": "blue"
+          },
+          {
+           "o": "bx",
+           "x": 192,
+           "y": 252,
+           "w": 771.8620689655172,
+           "h": 74,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "price before VAT",
+           "x": 577.9310344827586,
+           "y": 368,
+           "s": 28,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "10000",
+           "x": 577.9310344827586,
+           "y": 300,
+           "s": 28,
+           "c": "blue",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. VAT 16% of the price: Ksh 1600, which is 13.793% of the whole. Shade that part.",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 965.8620689655172,
+           "y": 250,
+           "w": 124.13793103448276,
+           "h": 78,
+           "c": "pink"
+          },
+          {
+           "o": "bx",
+           "x": 967.8620689655172,
+           "y": 252,
+           "w": 120.13793103448276,
+           "h": 74,
+           "c": "pink"
+          },
+          {
+           "o": "w",
+           "t": "VAT 16% of the price",
+           "x": 1027.9310344827586,
+           "y": 368,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "1600",
+           "x": 1027.9310344827586,
+           "y": 300,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Price + VAT = 116% of the price, so price = 11600 ÷ 1.16 = Ksh 10000 and VAT = 11600 − 10000 = Ksh 1600.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "VAT = Ksh 1600",
+           "x": 640,
+           "y": 440,
+           "s": 38,
+           "c": "yellow",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -8794,7 +11280,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 5 of 6",
-        "diagram": "g9c_formula_fd5c3b95",
+        "diagram": "fb9_3_5_t5_4_3",
         "alabel": "Answer",
         "steps": [
          {
@@ -8968,6 +11454,46 @@
         },
         {
          "t": "<p>VAT = 16% of Ksh 5000 = 16 ÷ 100 × 5000 = Ksh 800. With VAT the price is Ksh 5800.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 5: VAT already in the price",
+       "pics": [
+        {
+         "img": "g9c_formula_fd5c3b95",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. The total Ksh 11600 includes VAT: draw it as one bar.</p>"
+        },
+        {
+         "t": "<p>Step 2. price before VAT: Ksh 10000, which is 86.207% of the whole.</p>"
+        },
+        {
+         "t": "<p>Shade that part.</p>"
+        },
+        {
+         "t": "<p>Step 3. VAT 16% of the price: Ksh 1600, which is 13.793% of the whole.</p>"
+        },
+        {
+         "t": "<p>Shade that part.</p>"
+        },
+        {
+         "t": "<p>Price + VAT = 116% of the price, so price = 11600 ÷ 1.16 = Ksh 10000 and VAT = 11600 − 10000 = Ksh 1600.</p>"
         }
        ]
       }
@@ -9220,7 +11746,7 @@
             ]
            ],
            "a": "Price Ksh 10 000; VAT Ksh 1 600",
-           "img": "g9c_formula_fd5c3b95"
+           "img": "fb9_3_5_t5_4_3"
           },
           {
            "k": "wk",
@@ -10488,6 +13014,432 @@
          ]
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 2: Percentage of an amount",
+       "beats": [
+        {
+         "say": "Step 1. The whole amount is Ksh 2500: draw it as one bar, 100%.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Percentage of an amount",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            610,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "bx",
+           "x": 190,
+           "y": 250,
+           "w": 900,
+           "h": 78,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "Ksh 2500",
+           "x": 640.0,
+           "y": 228,
+           "s": 36,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. discount 12%: Ksh 300, which is 12% of the whole. Shade that part.",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 190,
+           "y": 250,
+           "w": 108.0,
+           "h": 78,
+           "c": "pink"
+          },
+          {
+           "o": "bx",
+           "x": 192,
+           "y": 252,
+           "w": 104.0,
+           "h": 74,
+           "c": "pink"
+          },
+          {
+           "o": "w",
+           "t": "discount 12%",
+           "x": 244.0,
+           "y": 368,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "300",
+           "x": 244.0,
+           "y": 300,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. the rest: Ksh 2200, which is 88% of the whole. Shade that part.",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 298.0,
+           "y": 250,
+           "w": 792.0,
+           "h": 78,
+           "c": "blue"
+          },
+          {
+           "o": "bx",
+           "x": 300.0,
+           "y": 252,
+           "w": 788.0,
+           "h": 74,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "the rest",
+           "x": 694.0,
+           "y": 368,
+           "s": 28,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "2200",
+           "x": 694.0,
+           "y": 300,
+           "s": 28,
+           "c": "blue",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Discount = 12% of Ksh 2500 = 12 ÷ 100 × 2500 = Ksh 300. Selling price = 2500 − 300 = Ksh 2200.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "discount = Ksh 300",
+           "x": 640,
+           "y": 440,
+           "s": 38,
+           "c": "yellow",
+           "k": "center"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 3: Basic pay and commission",
+       "beats": [
+        {
+         "say": "Step 1. The whole amount is Ksh 350000: draw it as one bar, 100%.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Basic pay and commission",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            634,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "bx",
+           "x": 190,
+           "y": 250,
+           "w": 900,
+           "h": 78,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "Ksh 350000",
+           "x": 640.0,
+           "y": 228,
+           "s": 36,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. commission 4%: Ksh 14000, which is 4% of the whole. Shade that part.",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 190,
+           "y": 250,
+           "w": 36.0,
+           "h": 78,
+           "c": "pink"
+          },
+          {
+           "o": "bx",
+           "x": 192,
+           "y": 252,
+           "w": 32.0,
+           "h": 74,
+           "c": "pink"
+          },
+          {
+           "o": "w",
+           "t": "commission 4%",
+           "x": 208.0,
+           "y": 368,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "14000",
+           "x": 208.0,
+           "y": 300,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. the rest: Ksh 336000, which is 96% of the whole. Shade that part.",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 226.0,
+           "y": 250,
+           "w": 864.0,
+           "h": 78,
+           "c": "blue"
+          },
+          {
+           "o": "bx",
+           "x": 228.0,
+           "y": 252,
+           "w": 860.0,
+           "h": 74,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "the rest",
+           "x": 658.0,
+           "y": 368,
+           "s": 28,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "336000",
+           "x": 658.0,
+           "y": 300,
+           "s": 28,
+           "c": "blue",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Commission = 4% of Ksh 350000 = Ksh 14000. Total pay = basic + commission = 12000 + 14000 = Ksh 26000.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "total pay = Ksh 26000",
+           "x": 640,
+           "y": 440,
+           "s": 38,
+           "c": "yellow",
+           "k": "center"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 5: Percentage of an amount",
+       "beats": [
+        {
+         "say": "Step 1. The whole amount is Ksh 3600: draw it as one bar, 100%.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Percentage of an amount",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            610,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "bx",
+           "x": 190,
+           "y": 250,
+           "w": 900,
+           "h": 78,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "Ksh 3600",
+           "x": 640.0,
+           "y": 228,
+           "s": 36,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. discount 15%: Ksh 540, which is 15% of the whole. Shade that part.",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 190,
+           "y": 250,
+           "w": 135.0,
+           "h": 78,
+           "c": "pink"
+          },
+          {
+           "o": "bx",
+           "x": 192,
+           "y": 252,
+           "w": 131.0,
+           "h": 74,
+           "c": "pink"
+          },
+          {
+           "o": "w",
+           "t": "discount 15%",
+           "x": 257.5,
+           "y": 368,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "540",
+           "x": 257.5,
+           "y": 300,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. the rest: Ksh 3060, which is 85% of the whole. Shade that part.",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 325.0,
+           "y": 250,
+           "w": 765.0,
+           "h": 78,
+           "c": "blue"
+          },
+          {
+           "o": "bx",
+           "x": 327.0,
+           "y": 252,
+           "w": 761.0,
+           "h": 74,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "the rest",
+           "x": 707.5,
+           "y": 368,
+           "s": 28,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "3060",
+           "x": 707.5,
+           "y": 300,
+           "s": 28,
+           "c": "blue",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Discount = 15% of Ksh 3600 = 15 ÷ 100 × 3600 = Ksh 540. Selling price = 3600 − 540 = Ksh 3060.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "discount = Ksh 540",
+           "x": 640,
+           "y": 440,
+           "s": 38,
+           "c": "yellow",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -10589,7 +13541,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 6",
-        "diagram": "g9c_formula_723f9f31",
+        "diagram": "fb9_3_5_t6_1_3",
         "alabel": "Answer",
         "steps": [
          {
@@ -10620,7 +13572,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 3 of 6",
-        "diagram": "g9c_formula_723f9f31",
+        "diagram": "fb9_3_5_t6_2_3",
         "alabel": "Answer",
         "steps": [
          {
@@ -10686,7 +13638,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 5 of 6",
-        "diagram": "g9c_formula_723f9f31",
+        "diagram": "fb9_3_5_t6_4_3",
         "alabel": "Answer",
         "steps": [
          {
@@ -10780,6 +13732,126 @@
         },
         {
          "t": "<p>Step 4. Percentage profit = profit ÷ cost price × 100 = 200 ÷ 800 × 100 = 25%.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 2: Percentage of an amount",
+       "pics": [
+        {
+         "img": "g9c_formula_723f9f31",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. The whole amount is Ksh 2500: draw it as one bar, 100%.</p>"
+        },
+        {
+         "t": "<p>Step 2. discount 12%: Ksh 300, which is 12% of the whole.</p>"
+        },
+        {
+         "t": "<p>Shade that part.</p>"
+        },
+        {
+         "t": "<p>Step 3. the rest: Ksh 2200, which is 88% of the whole.</p>"
+        },
+        {
+         "t": "<p>Shade that part.</p>"
+        },
+        {
+         "t": "<p>Discount = 12% of Ksh 2500 = 12 ÷ 100 × 2500 = Ksh 300. Selling price = 2500 − 300 = Ksh 2200.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 3: Basic pay and commission",
+       "pics": [
+        {
+         "img": "g9c_formula_723f9f31",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. The whole amount is Ksh 350000: draw it as one bar, 100%.</p>"
+        },
+        {
+         "t": "<p>Step 2. commission 4%: Ksh 14000, which is 4% of the whole.</p>"
+        },
+        {
+         "t": "<p>Shade that part.</p>"
+        },
+        {
+         "t": "<p>Step 3. the rest: Ksh 336000, which is 96% of the whole.</p>"
+        },
+        {
+         "t": "<p>Shade that part.</p>"
+        },
+        {
+         "t": "<p>Commission = 4% of Ksh 350000 = Ksh 14000. Total pay = basic + commission = 12000 + 14000 = Ksh 26000.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 5: Percentage of an amount",
+       "pics": [
+        {
+         "img": "g9c_formula_723f9f31",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. The whole amount is Ksh 3600: draw it as one bar, 100%.</p>"
+        },
+        {
+         "t": "<p>Step 2. discount 15%: Ksh 540, which is 15% of the whole.</p>"
+        },
+        {
+         "t": "<p>Shade that part.</p>"
+        },
+        {
+         "t": "<p>Step 3. the rest: Ksh 3060, which is 85% of the whole.</p>"
+        },
+        {
+         "t": "<p>Shade that part.</p>"
+        },
+        {
+         "t": "<p>Discount = 15% of Ksh 3600 = 15 ÷ 100 × 3600 = Ksh 540. Selling price = 3600 − 540 = Ksh 3060.</p>"
         }
        ]
       }
@@ -10958,7 +14030,7 @@
             ]
            ],
            "a": "Ksh 2 200",
-           "img": "g9c_formula_723f9f31"
+           "img": "fb9_3_5_t6_1_3"
           },
           {
            "k": "wk",
@@ -10982,7 +14054,7 @@
             ]
            ],
            "a": "Ksh 26 000",
-           "img": "g9c_formula_723f9f31"
+           "img": "fb9_3_5_t6_2_3"
           },
           {
            "k": "wk",
@@ -11039,7 +14111,7 @@
             ]
            ],
            "a": "Discount Ksh 540; price Ksh 3 060",
-           "img": "g9c_formula_723f9f31"
+           "img": "fb9_3_5_t6_4_3"
           },
           {
            "k": "wk",
@@ -12743,6 +15815,261 @@
          ]
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 4: Simple interest year by year",
+       "beats": [
+        {
+         "say": "Step 1. Draw the money lent, Ksh 60000, as one block.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Simple interest year by year",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            730,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "bx",
+           "x": 150,
+           "y": 300,
+           "w": 200,
+           "h": 70,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "Ksh 60000",
+           "x": 250.0,
+           "y": 345,
+           "s": 28,
+           "c": "blue",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Each year earns 12% of Ksh 60000 = Ksh 7200. Draw one box of interest for each of the 2 years.",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 380,
+           "y": 300,
+           "w": 150,
+           "h": 70,
+           "c": "green"
+          },
+          {
+           "o": "bx",
+           "x": 550,
+           "y": 300,
+           "w": 150,
+           "h": 70,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "7200",
+           "x": 455,
+           "y": 345,
+           "s": 26,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "7200",
+           "x": 625,
+           "y": 345,
+           "s": 26,
+           "c": "green",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Interest = 2 × 7200 = Ksh 14400. Amount to repay = 60000 + 14400 = Ksh 74400.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "interest = Ksh 14400",
+           "x": 640,
+           "y": 440,
+           "s": 36,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 5: Compound interest year by year",
+       "beats": [
+        {
+         "say": "Step 1. At the start the amount is Ksh 100000.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Compound interest year by year",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            778,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "bx",
+           "x": 200,
+           "y": 257.418584565361,
+           "w": 150,
+           "h": 182.581415434639,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "100000",
+           "x": 275.0,
+           "y": 245.41858456536102,
+           "s": 28,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "year 0",
+           "x": 275.0,
+           "y": 472,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. After year 1 the amount is Ksh 108000 (100000 × 1.08: the interest is added each year).",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 410,
+           "y": 242.81207133058987,
+           "w": 150,
+           "h": 197.18792866941013,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "108000",
+           "x": 485.0,
+           "y": 230.81207133058987,
+           "s": 28,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "year 1",
+           "x": 485.0,
+           "y": 472,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. After year 2 the amount is Ksh 116640 (108000 × 1.08: the interest is added each year).",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 620,
+           "y": 227.03703703703704,
+           "w": 150,
+           "h": 212.96296296296296,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "116640",
+           "x": 695.0,
+           "y": 215.03703703703704,
+           "s": 28,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "year 2",
+           "x": 695.0,
+           "y": 472,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 4. After year 3 the amount is Ksh 125971.2 (116640 × 1.08: the interest is added each year).",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 830,
+           "y": 210.0,
+           "w": 150,
+           "h": 230.0,
+           "c": "pink"
+          },
+          {
+           "o": "w",
+           "t": "125971.2",
+           "x": 905.0,
+           "y": 198.0,
+           "s": 28,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "year 3",
+           "x": 905.0,
+           "y": 472,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -12902,7 +16229,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 4 of 6",
-        "diagram": "g9c_formula_4144352e",
+        "diagram": "fb9_3_5_t7_3_2",
         "alabel": "Answer",
         "steps": [
          {
@@ -12937,7 +16264,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 5 of 6",
-        "diagram": "g9c_formula_4144352e",
+        "diagram": "fb9_3_5_t7_4_3",
         "alabel": "Answer",
         "steps": [
          {
@@ -13102,6 +16429,77 @@
         },
         {
          "t": "<p>The amount after 2 years is 5000 × 1.12^2 = Ksh 6272. Compound interest = 6272 − 5000 = Ksh 1272.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 4: Simple interest year by year",
+       "pics": [
+        {
+         "img": "g9c_formula_4144352e",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. Draw the money lent, Ksh 60000, as one block.</p>"
+        },
+        {
+         "t": "<p>Step 2. Each year earns 12% of Ksh 60000 = Ksh 7200.</p>"
+        },
+        {
+         "t": "<p>Draw one box of interest for each of the 2 years.</p>"
+        },
+        {
+         "t": "<p>Step 3. Interest = 2 × 7200 = Ksh 14400.</p>"
+        },
+        {
+         "t": "<p>Amount to repay = 60000 + 14400 = Ksh 74400.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 5: Compound interest year by year",
+       "pics": [
+        {
+         "img": "g9c_formula_4144352e",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. At the start the amount is Ksh 100000.</p>"
+        },
+        {
+         "t": "<p>Step 2. After year 1 the amount is Ksh 108000 (100000 × 1.08: the interest is added each year).</p>"
+        },
+        {
+         "t": "<p>Step 3. After year 2 the amount is Ksh 116640 (108000 × 1.08: the interest is added each year).</p>"
+        },
+        {
+         "t": "<p>Step 4. After year 3 the amount is Ksh 125971.2 (116640 × 1.08: the interest is added each year).</p>"
         }
        ]
       }
@@ -13323,7 +16721,7 @@
             ]
            ],
            "a": "Interest Ksh 14 400; repay Ksh 74 400",
-           "img": "g9c_formula_4144352e"
+           "img": "fb9_3_5_t7_3_2"
           },
           {
            "k": "wk",
@@ -13351,7 +16749,7 @@
             ]
            ],
            "a": "Ksh 125 971.20; interest Ksh 25 971.20",
-           "img": "g9c_formula_4144352e"
+           "img": "fb9_3_5_t7_4_3"
           },
           {
            "k": "wk",
@@ -14423,6 +17821,521 @@
          ]
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 1: Value year by year",
+       "beats": [
+        {
+         "say": "Step 1. At the start the value is Ksh 400000.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Value year by year",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            490,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "bx",
+           "x": 200,
+           "y": 249.91735537190084,
+           "w": 150,
+           "h": 190.08264462809916,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "400000",
+           "x": 275.0,
+           "y": 237.91735537190084,
+           "s": 28,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "year 0",
+           "x": 275.0,
+           "y": 472,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. After year 1 the value is Ksh 440000 (400000 × 1.1).",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 410,
+           "y": 230.9090909090909,
+           "w": 150,
+           "h": 209.0909090909091,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "440000",
+           "x": 485.0,
+           "y": 218.9090909090909,
+           "s": 28,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "year 1",
+           "x": 485.0,
+           "y": 472,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. After year 2 the value is Ksh 484000 (440000 × 1.1).",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 620,
+           "y": 210.0,
+           "w": 150,
+           "h": 230.0,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "484000",
+           "x": 695.0,
+           "y": 198.0,
+           "s": 28,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "year 2",
+           "x": 695.0,
+           "y": 472,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 2: Value year by year",
+       "beats": [
+        {
+         "say": "Step 1. At the start the value is Ksh 800000.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Value year by year",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            490,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "bx",
+           "x": 200,
+           "y": 210.0,
+           "w": 150,
+           "h": 230.0,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "800000",
+           "x": 275.0,
+           "y": 198.0,
+           "s": 28,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "year 0",
+           "x": 275.0,
+           "y": 472,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. After year 1 the value is Ksh 680000 (800000 × 0.85).",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 410,
+           "y": 244.5,
+           "w": 150,
+           "h": 195.5,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "680000",
+           "x": 485.0,
+           "y": 232.5,
+           "s": 28,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "year 1",
+           "x": 485.0,
+           "y": 472,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. After year 2 the value is Ksh 578000 (680000 × 0.85).",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 620,
+           "y": 273.82500000000005,
+           "w": 150,
+           "h": 166.17499999999995,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "578000",
+           "x": 695.0,
+           "y": 261.82500000000005,
+           "s": 28,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "year 2",
+           "x": 695.0,
+           "y": 472,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 4: Value year by year",
+       "beats": [
+        {
+         "say": "Step 1. At the start the value is Ksh 1000000.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Value year by year",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            490,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "bx",
+           "x": 200,
+           "y": 256.6454081632653,
+           "w": 150,
+           "h": 183.35459183673467,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "1000000",
+           "x": 275.0,
+           "y": 244.6454081632653,
+           "s": 28,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "year 0",
+           "x": 275.0,
+           "y": 472,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. After year 1 the value is Ksh 1120000 (1000000 × 1.12).",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 410,
+           "y": 234.64285714285717,
+           "w": 150,
+           "h": 205.35714285714283,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "1120000",
+           "x": 485.0,
+           "y": 222.64285714285717,
+           "s": 28,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "year 1",
+           "x": 485.0,
+           "y": 472,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. After year 2 the value is Ksh 1254400 (1120000 × 1.12).",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 620,
+           "y": 210.0,
+           "w": 150,
+           "h": 230.0,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "1254400",
+           "x": 695.0,
+           "y": 198.0,
+           "s": 28,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "year 2",
+           "x": 695.0,
+           "y": 472,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 5: Value year by year",
+       "beats": [
+        {
+         "say": "Step 1. At the start the value is Ksh 3000000.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Value year by year",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            490,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "bx",
+           "x": 200,
+           "y": 210.0,
+           "w": 150,
+           "h": 230.0,
+           "c": "blue"
+          },
+          {
+           "o": "w",
+           "t": "3000000",
+           "x": 275.0,
+           "y": 198.0,
+           "s": 28,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "year 0",
+           "x": 275.0,
+           "y": 472,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. After year 1 the value is Ksh 2400000 (3000000 × 0.8).",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 410,
+           "y": 256.0,
+           "w": 150,
+           "h": 184.0,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "2400000",
+           "x": 485.0,
+           "y": 244.0,
+           "s": 28,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "year 1",
+           "x": 485.0,
+           "y": 472,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. After year 2 the value is Ksh 1920000 (2400000 × 0.8).",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 620,
+           "y": 292.79999999999995,
+           "w": 150,
+           "h": 147.20000000000005,
+           "c": "orange"
+          },
+          {
+           "o": "w",
+           "t": "1920000",
+           "x": 695.0,
+           "y": 280.79999999999995,
+           "s": 28,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "year 2",
+           "x": 695.0,
+           "y": 472,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 4. After year 3 the value is Ksh 1536000 (1920000 × 0.8).",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 830,
+           "y": 322.23999999999995,
+           "w": 150,
+           "h": 117.76000000000003,
+           "c": "pink"
+          },
+          {
+           "o": "w",
+           "t": "1536000",
+           "x": 905.0,
+           "y": 310.23999999999995,
+           "s": 28,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "year 3",
+           "x": 905.0,
+           "y": 472,
+           "s": 26,
+           "c": "grey",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -14487,7 +18400,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 6",
-        "diagram": "g9c_formula_e0b64b42",
+        "diagram": "fb9_3_5_t8_0_2",
         "alabel": "Answer",
         "steps": [
          {
@@ -14518,7 +18431,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 6",
-        "diagram": "g9c_formula_e0b64b42",
+        "diagram": "fb9_3_5_t8_1_2",
         "alabel": "Answer",
         "steps": [
          {
@@ -14580,7 +18493,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 4 of 6",
-        "diagram": "g9c_formula_e0b64b42",
+        "diagram": "fb9_3_5_t8_3_2",
         "alabel": "Answer",
         "steps": [
          {
@@ -14615,7 +18528,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 5 of 6",
-        "diagram": "g9c_formula_e0b64b42",
+        "diagram": "fb9_3_5_t8_4_3",
         "alabel": "Answer",
         "steps": [
          {
@@ -14675,6 +18588,133 @@
        "steps": [
         {
          "t": "<div class=\"wk-q\"><i>Question</i><span>A fridge has a cash price of Ksh 40 000.</span><span>On hire purchase the deposit is Ksh 10 000 and there are 12 instalments of Ksh 3 000.</span><span>Find the extra paid, and it as a % of cash.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 1: Value year by year",
+       "pics": [
+        {
+         "img": "g9c_formula_e0b64b42",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. At the start the value is Ksh 400000.</p>"
+        },
+        {
+         "t": "<p>Step 2. After year 1 the value is Ksh 440000 (400000 × 1.1).</p>"
+        },
+        {
+         "t": "<p>Step 3. After year 2 the value is Ksh 484000 (440000 × 1.1).</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 2: Value year by year",
+       "pics": [
+        {
+         "img": "g9c_formula_e0b64b42",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. At the start the value is Ksh 800000.</p>"
+        },
+        {
+         "t": "<p>Step 2. After year 1 the value is Ksh 680000 (800000 × 0.85).</p>"
+        },
+        {
+         "t": "<p>Step 3. After year 2 the value is Ksh 578000 (680000 × 0.85).</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 4: Value year by year",
+       "pics": [
+        {
+         "img": "g9c_formula_e0b64b42",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. At the start the value is Ksh 1000000.</p>"
+        },
+        {
+         "t": "<p>Step 2. After year 1 the value is Ksh 1120000 (1000000 × 1.12).</p>"
+        },
+        {
+         "t": "<p>Step 3. After year 2 the value is Ksh 1254400 (1120000 × 1.12).</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 5: Value year by year",
+       "pics": [
+        {
+         "img": "g9c_formula_e0b64b42",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. At the start the value is Ksh 3000000.</p>"
+        },
+        {
+         "t": "<p>Step 2. After year 1 the value is Ksh 2400000 (3000000 × 0.8).</p>"
+        },
+        {
+         "t": "<p>Step 3. After year 2 the value is Ksh 1920000 (2400000 × 0.8).</p>"
+        },
+        {
+         "t": "<p>Step 4. After year 3 the value is Ksh 1536000 (1920000 × 0.8).</p>"
         }
        ]
       }
@@ -14815,7 +18855,7 @@
             ]
            ],
            "a": "Ksh 484 000",
-           "img": "g9c_formula_e0b64b42"
+           "img": "fb9_3_5_t8_0_2"
           },
           {
            "k": "wk",
@@ -14839,7 +18879,7 @@
             ]
            ],
            "a": "Ksh 578 000",
-           "img": "g9c_formula_e0b64b42"
+           "img": "fb9_3_5_t8_1_2"
           },
           {
            "k": "wk",
@@ -14892,7 +18932,7 @@
             ]
            ],
            "a": "Ksh 1 254 400",
-           "img": "g9c_formula_e0b64b42"
+           "img": "fb9_3_5_t8_3_2"
           },
           {
            "k": "wk",
@@ -14920,7 +18960,7 @@
             ]
            ],
            "a": "Ksh 1 536 000",
-           "img": "g9c_formula_e0b64b42"
+           "img": "fb9_3_5_t8_4_3"
           },
           {
            "k": "wk",
@@ -15733,6 +19773,148 @@
          ]
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 3: Gross pay and net pay",
+       "beats": [
+        {
+         "say": "Step 1. The gross pay Ksh 45000 is the whole bar.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Gross pay and net pay",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            562,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "bx",
+           "x": 190,
+           "y": 250,
+           "w": 900,
+           "h": 78,
+           "c": "white"
+          },
+          {
+           "o": "w",
+           "t": "Ksh 45000",
+           "x": 640.0,
+           "y": 228,
+           "s": 36,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. deductions 18%: Ksh 8100, which is 18% of the whole. Shade that part.",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 190,
+           "y": 250,
+           "w": 162.0,
+           "h": 78,
+           "c": "pink"
+          },
+          {
+           "o": "bx",
+           "x": 192,
+           "y": 252,
+           "w": 158.0,
+           "h": 74,
+           "c": "pink"
+          },
+          {
+           "o": "w",
+           "t": "deductions 18%",
+           "x": 271.0,
+           "y": 368,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "8100",
+           "x": 271.0,
+           "y": 300,
+           "s": 28,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. net pay: Ksh 36900, which is 82% of the whole. Shade that part.",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 352.0,
+           "y": 250,
+           "w": 738.0,
+           "h": 78,
+           "c": "green"
+          },
+          {
+           "o": "bx",
+           "x": 354.0,
+           "y": 252,
+           "w": 734.0,
+           "h": 74,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "net pay",
+           "x": 721.0,
+           "y": 368,
+           "s": 28,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "36900",
+           "x": 721.0,
+           "y": 300,
+           "s": 28,
+           "c": "green",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Net pay = gross pay − deductions = 45000 − 8100 = Ksh 36900.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "net pay = Ksh 36900",
+           "x": 640,
+           "y": 440,
+           "s": 38,
+           "c": "yellow",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -15846,7 +20028,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 3 of 3",
-        "diagram": "g9c_table_f59f1cab",
+        "diagram": "fb9_3_5_t9_2_3",
         "alabel": "Answer",
         "steps": [
          {
@@ -15920,6 +20102,46 @@
         },
         {
          "t": "<p>Shade that part.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 3: Gross pay and net pay",
+       "pics": [
+        {
+         "img": "g9c_table_f59f1cab",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. The gross pay Ksh 45000 is the whole bar.</p>"
+        },
+        {
+         "t": "<p>Step 2. deductions 18%: Ksh 8100, which is 18% of the whole.</p>"
+        },
+        {
+         "t": "<p>Shade that part.</p>"
+        },
+        {
+         "t": "<p>Step 3. net pay: Ksh 36900, which is 82% of the whole.</p>"
+        },
+        {
+         "t": "<p>Shade that part.</p>"
+        },
+        {
+         "t": "<p>Net pay = gross pay − deductions = 45000 − 8100 = Ksh 36900.</p>"
         }
        ]
       }
@@ -16074,7 +20296,7 @@
             ]
            ],
            "a": "Ksh 36 900",
-           "img": "g9c_table_f59f1cab"
+           "img": "fb9_3_5_t9_2_3"
           }
          ]
         }

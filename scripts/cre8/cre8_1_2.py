@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_cre8
 
 ID, TITLE = "1-2", "God's Plan for Redemption"
 KIQ = ["Why is God's redemptive plan important to Christians today?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("Being bought back from sin", "redemption"), ("Being saved from sin and its punishment", "salvation"), ("God's free and undeserved favour", "grace"), ("Kindness shown to those who do not deserve it", "mercy")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_cre8.GLOSS.get(ID, []), more_cre8.extend(ID, T), GAME, hero='zuri')

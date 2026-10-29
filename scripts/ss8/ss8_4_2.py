@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_ss8
 
 ID, TITLE = "4-2", "Weather and Climate"
 KIQ = ["How does weather and climate affect human activities?", "How can we manage stress caused by weather and climate change?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("The condition of the air in a place over a short time", "weather"), ("The average weather over a long time", "climate"), ("How hot or cold the air is", "temperature"), ("A long-term change in the earth's climate", "climate change")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_ss8.GLOSS.get(ID, []), more_ss8.extend(ID, T), GAME, hero='amani')

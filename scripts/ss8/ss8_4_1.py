@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_ss8
 
 ID, TITLE = "4-1", "Map Reading and Interpretation"
 KIQ = ["How can map reading be useful in daily life?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("A detailed map of natural and man-made features", "topographical map"), ("A line joining places of equal height", "contour"), ("The shape and height of the land", "relief"), ("Numbers that give a place's position on a map", "grid reference")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_ss8.GLOSS.get(ID, []), more_ss8.extend(ID, T), GAME, hero='amani')

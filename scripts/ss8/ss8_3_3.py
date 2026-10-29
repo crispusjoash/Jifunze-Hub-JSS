@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_ss8
 
 ID, TITLE = "3-3", "Trans-Saharan Slave Trade"
 KIQ = ["Why do people subject others to slave trade?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("The buying and selling of people as property", "slave trade"), ("A group of traders and camels crossing the desert", "caravan"), ("The semi-dry land south of the Sahara", "sahel"), ("Fair treatment and equal rights for all", "social justice")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_ss8.GLOSS.get(ID, []), more_ss8.extend(ID, T), GAME, hero='amani')

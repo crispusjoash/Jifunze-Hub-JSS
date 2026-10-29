@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_ss8
 
 ID, TITLE = "4-4", "Historical Sites and Monuments in Africa"
 KIQ = ["Why should we conserve historical sites and monuments?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("A place where important events of the past happened", "historical site"), ("A structure that remembers a person or event", "monument"), ("Traditions and buildings passed down from the past", "cultural heritage"), ("A place protected internationally for humankind", "world heritage site")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_ss8.GLOSS.get(ID, []), more_ss8.extend(ID, T), GAME, hero='amani')

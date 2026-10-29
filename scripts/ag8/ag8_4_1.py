@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_ag8
 
 ID, TITLE = "4-1", "Sewing Skills: Constructing Household Items"
 KIQ = ["How can we make household items by sewing?"]
@@ -37,4 +38,4 @@ T = [
 GAME = [("A cloth made by weaving or knitting threads", "fabric"), ("The line where two pieces of fabric are sewn", "seam"), ("The extra cloth beyond the sewing line", "seam allowance"), ("A guide for cutting the pieces of an item", "pattern")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='baraka')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_ag8.GLOSS.get(ID, []), more_ag8.extend(ID, T), GAME, hero='baraka')

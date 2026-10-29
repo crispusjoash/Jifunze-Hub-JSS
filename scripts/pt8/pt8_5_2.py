@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_pt8
 
 ID, TITLE = "5-2", "Income and Budgeting"
 KIQ = ["Why is it important to prepare a personal budget?", "What are ethical issues in income and budgeting?"]
@@ -50,4 +51,4 @@ T = [
 GAME = [("Money that a person receives", "income"), ("A plan of expected income and planned spending", "budget"), ("A shortage when spending is more than income", "deficit"), ("Money left over when income is more than spending", "surplus")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_pt8.GLOSS.get(ID, []), more_pt8.extend(ID, T), GAME, hero='zuri')

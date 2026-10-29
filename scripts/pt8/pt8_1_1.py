@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_pt8
 
 ID, TITLE = "1-1", "Fire and Data Safety"
 KIQ = ["Why is fire safety important?", "How is data secured in an electronic device?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("Heat, fuel and oxygen", "fire triangle"), ("Easily set on fire", "flammable"), ("Harmful software such as a virus", "malware"), ("A spare copy of data", "backup")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_pt8.GLOSS.get(ID, []), more_pt8.extend(ID, T), GAME, hero='zuri')

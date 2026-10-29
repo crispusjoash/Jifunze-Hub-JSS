@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_ss8
 
 ID, TITLE = "3-6", "Peaceful Conflict Resolution"
 KIQ = ["How can resolving conflicts peacefully help in building a peaceful society?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("A serious disagreement", "conflict"), ("Talking to reach an agreement", "negotiation"), ("A neutral person helps two sides agree", "mediation"), ("Understanding the feelings of others", "empathy")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_ss8.GLOSS.get(ID, []), more_ss8.extend(ID, T), GAME, hero='amani')

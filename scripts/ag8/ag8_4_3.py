@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_ag8
 
 ID, TITLE = "4-3", "ICT Support Services"
 KIQ = ["How does ICT support agriculture and nutrition?"]
@@ -37,4 +38,4 @@ T = [
 GAME = [("Information and Communication Technology", "ict"), ("A program on a phone", "mobile app"), ("A program that records and calculates data in rows and columns", "spreadsheet"), ("A record kept on a computer or phone", "digital record")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='baraka')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_ag8.GLOSS.get(ID, []), more_ag8.extend(ID, T), GAME, hero='baraka')

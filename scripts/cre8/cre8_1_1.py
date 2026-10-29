@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_cre8
 
 ID, TITLE = "1-1", "Origin and Consequences of Sin"
 KIQ = ["Why is it important to consider the consequences of something before acting?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("Disobeying God's will", "sin"), ("A strong pull to do what is wrong", "temptation"), ("Being truly sorry and turning away from sin", "repentance"), ("Mastering our desires", "self-control")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_cre8.GLOSS.get(ID, []), more_cre8.extend(ID, T), GAME, hero='zuri')

@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_ss8
 
 ID, TITLE = "4-3", "Vegetation in Africa"
 KIQ = ["Why should we care for vegetation in our environment?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("The plants that grow naturally in an area", "vegetation"), ("Tropical grassland with scattered trees", "savanna"), ("Planting trees where there were none", "afforestation"), ("Protecting and wisely using natural resources", "conservation")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_ss8.GLOSS.get(ID, []), more_ss8.extend(ID, T), GAME, hero='amani')

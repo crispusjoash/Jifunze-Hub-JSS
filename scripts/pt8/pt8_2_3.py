@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_pt8
 
 ID, TITLE = "2-3", "Visual Programming"
 KIQ = ["How is visual programming used in daily life?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("Writing instructions for a computer", "programming"), ("A character or object in a visual program", "sprite"), ("A step-by-step set of instructions", "algorithm"), ("A block that repeats instructions", "loop")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_pt8.GLOSS.get(ID, []), more_pt8.extend(ID, T), GAME, hero='zuri')

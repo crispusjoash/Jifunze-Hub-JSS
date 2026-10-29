@@ -1,5 +1,6 @@
 DIR = 'social-studies'; AREA = 'Social Studies'; GRADE = 8; SOURCE = 'KICD Social Studies Grade 8 curriculum design (2024). Outcomes are paraphrased.'
-MAP = [('1', 'Social Studies and Personal Management', [('1.1', 'Self-Improvement', 4), ('1.2', 'Self-Esteem Assessment', 4)]), ('2', 'Community Service Learning', [('2.1', 'Community Service Learning Project', 8)]),
+MAP = [('1', 'Social Studies and Personal Management', [('1.1', 'Self-Improvement', 4), ('1.2', 'Self-Esteem Assessment', 4), ('1.3', 'Emotional Care and Resilience', 6)]), ('2', 'Community Service Learning', [('2.1', 'Community Service Learning Project', 8)]),
        ('3', 'People and Relationships', [('3.1', 'Scientific Theory about Human Origin', 6), ('3.2', 'Early Civilisations', 8), ('3.3', 'Trans-Saharan Slave Trade', 6), ('3.4', 'Population Growth in Africa', 6), ('3.5', 'Diversity and Interpersonal Skills', 8), ('3.6', 'Peaceful Conflict Resolution', 8)]),
        ('4', 'Natural and Historic Built Environments', [('4.1', 'Map Reading and Interpretation', 12), ('4.2', 'Weather and Climate', 10), ('4.3', 'Vegetation in Africa', 8), ('4.4', 'Historical Sites and Monuments in Africa', 8)]),
-       ('5', 'Political Developments and Governance', [('5.1', 'The Constitution of Kenya', 6), ('5.2', 'Human Rights', 8), ('5.3', 'Citizenship', 10)])]
+       ('5', 'Political Developments and Governance', [('5.1', 'The Constitution of Kenya', 6), ('5.2', 'Human Rights', 8), ('5.3', 'Citizenship', 10)]),
+       ('6', 'Thinking Skills', [('6.1', 'Critical Thinking, Creativity and Problem Solving', 8)])]

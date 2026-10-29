@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_cre8
 
 ID, TITLE = "4-2", "The Lost Sheep"
 KIQ = ["How does the parable of the lost sheep show God's love for the lost?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("A short story that teaches a spiritual truth", "parable"), ("A person who looks after sheep", "shepherd"), ("Turning away from sin to God", "repentance"), ("To be very happy", "rejoice")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_cre8.GLOSS.get(ID, []), more_cre8.extend(ID, T), GAME, hero='zuri')

@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_cre8
 
 ID, TITLE = "6-5", "Work: Talents and Abilities"
 KIQ = ["How do you use your talents and abilities?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("A natural ability or gift", "talent"), ("Looking after what God has given us", "stewardship"), ("A business that earns income", "enterprise"), ("The power to do something", "ability")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_cre8.GLOSS.get(ID, []), more_cre8.extend(ID, T), GAME, hero='zuri')

@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_pt8
 
 ID, TITLE = "3-1", "Composite Materials"
 KIQ = ["How can composite materials be identified?", "How are composite materials used in daily life?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("A material made by combining two or more materials", "composite material"), ("Cement, sand, aggregate and water", "concrete"), ("Thin layers of wood glued together", "plywood"), ("Concrete with steel bars inside", "reinforced concrete")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_pt8.GLOSS.get(ID, []), more_pt8.extend(ID, T), GAME, hero='zuri')

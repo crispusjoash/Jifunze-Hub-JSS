@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_ss8
 
 ID, TITLE = "3-1", "Scientific Theory about Human Origin"
 KIQ = ["Why is Africa referred to as the cradle of humankind?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("Slow changes in living things over a long time", "evolution"), ("The remains of a plant or animal preserved in rock", "fossil"), ("A scientist who studies the remains of past people", "archaeologist"), ("The place where humans are believed to have first appeared", "cradle of humankind")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_ss8.GLOSS.get(ID, []), more_ss8.extend(ID, T), GAME, hero='amani')

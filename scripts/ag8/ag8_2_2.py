@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_ag8
 
 ID, TITLE = "2-2", "Poultry Rearing in a Fold"
 KIQ = ["Why is poultry rearing in a fold important?"]
@@ -37,4 +38,4 @@ T = [
 GAME = [("Birds kept for meat and eggs", "poultry"), ("A movable house for birds on pasture", "fold"), ("Hens kept for eggs", "layers"), ("Chickens kept for meat", "broilers")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='baraka')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_ag8.GLOSS.get(ID, []), more_ag8.extend(ID, T), GAME, hero='baraka')

@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_pt8
 
 ID, TITLE = "3-2", "Ceramics"
 KIQ = ["How are ceramic materials used in day-to-day life?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("Materials made from clay hardened by heat", "ceramics"), ("A fine soil that becomes hard when fired", "clay"), ("A special oven used to fire clay", "kiln"), ("Hard but breaks easily when hit", "brittle")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_pt8.GLOSS.get(ID, []), more_pt8.extend(ID, T), GAME, hero='zuri')

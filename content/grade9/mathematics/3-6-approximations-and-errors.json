@@ -719,14 +719,6 @@
            "y": 135,
            "s": 30,
            "c": "yellow"
-          },
-          {
-           "o": "im",
-           "src": "g9c_numberline_ab005431",
-           "x": 850,
-           "y": 150,
-           "w": 380,
-           "h": 290
           }
          ],
          "clear": true
@@ -739,7 +731,7 @@
            "t": "The first significant figure is 4",
            "x": 90,
            "y": 229,
-           "s": 30,
+           "s": 34,
            "c": "blue"
           }
          ]
@@ -752,7 +744,7 @@
            "t": "The 2 s.f. are 4 and 7; the next digit is 5",
            "x": 90,
            "y": 279,
-           "s": 26,
+           "s": 34,
            "c": "orange"
           }
          ]
@@ -765,7 +757,7 @@
            "t": "5 rounds up: 0.048",
            "x": 90,
            "y": 329,
-           "s": 30,
+           "s": 34,
            "c": "green"
           }
          ]
@@ -777,7 +769,7 @@
            "o": "bx",
            "x": 70,
            "y": 345,
-           "w": 740,
+           "w": 1000,
            "h": 54,
            "c": "green"
           },
@@ -786,7 +778,7 @@
            "t": "Answer: 0.048",
            "x": 90,
            "y": 385,
-           "s": 30,
+           "s": 36,
            "c": "green"
           }
          ]
@@ -817,27 +809,11 @@
           },
           {
            "o": "w",
-           "t": "Round 3.14159 to 3 decimal places and 3",
+           "t": "Round 3.14159 to 3 decimal places and 3 significant figures.",
            "x": 60,
            "y": 135,
            "s": 30,
            "c": "yellow"
-          },
-          {
-           "o": "w",
-           "t": "significant figures.",
-           "x": 60,
-           "y": 169,
-           "s": 30,
-           "c": "yellow"
-          },
-          {
-           "o": "im",
-           "src": "g9c_numberline_ab005431",
-           "x": 850,
-           "y": 150,
-           "w": 380,
-           "h": 290
           }
          ],
          "clear": true
@@ -849,8 +825,8 @@
            "o": "w",
            "t": "3 d.p.: 3.141 and the next digit is 5",
            "x": 90,
-           "y": 263,
-           "s": 30,
+           "y": 229,
+           "s": 34,
            "c": "blue"
           }
          ]
@@ -862,8 +838,8 @@
            "o": "w",
            "t": "Round up: 3.142",
            "x": 90,
-           "y": 313,
-           "s": 30,
+           "y": 279,
+           "s": 34,
            "c": "orange"
           }
          ]
@@ -875,8 +851,8 @@
            "o": "w",
            "t": "3 s.f. is 3.14",
            "x": 90,
-           "y": 363,
-           "s": 30,
+           "y": 329,
+           "s": 34,
            "c": "green"
           }
          ]
@@ -887,8 +863,8 @@
           {
            "o": "bx",
            "x": 70,
-           "y": 379,
-           "w": 740,
+           "y": 345,
+           "w": 1000,
            "h": 54,
            "c": "green"
           },
@@ -896,8 +872,8 @@
            "o": "w",
            "t": "Answer: 3.142 and 3.14",
            "x": 90,
-           "y": 419,
-           "s": 30,
+           "y": 385,
+           "s": 36,
            "c": "green"
           }
          ]
@@ -1438,6 +1414,370 @@
          ]
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 2: Rounding on a number line",
+       "beats": [
+        {
+         "say": "Step 1. We round 0.04752 to 2 significant figures. Find the two neighbours with that accuracy: 0.047 and 0.048.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Rounding on a number line",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            220,
+            300
+           ],
+           "b": [
+            1060,
+            300
+           ],
+           "c": "white"
+          },
+          {
+           "o": "ln",
+           "a": [
+            220,
+            286
+           ],
+           "b": [
+            220,
+            314
+           ],
+           "c": "white",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            1060,
+            286
+           ],
+           "b": [
+            1060,
+            314
+           ],
+           "c": "white",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "0.047",
+           "x": 220,
+           "y": 352,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "0.048",
+           "x": 1060,
+           "y": 352,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Mark the halfway point 0.0475. Anything at or above it is nearer to 0.048.",
+         "ops": [
+          {
+           "o": "ln",
+           "a": [
+            640.0,
+            278
+           ],
+           "b": [
+            640.0,
+            322
+           ],
+           "c": "orange",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "0.0475",
+           "x": 640.0,
+           "y": 352,
+           "s": 30,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "halfway",
+           "x": 640.0,
+           "y": 256,
+           "s": 26,
+           "c": "orange",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Mark 0.04752 on the line.",
+         "ops": [
+          {
+           "o": "dt",
+           "x": 656.8,
+           "y": 300,
+           "c": "pink",
+           "r": 11
+          },
+          {
+           "o": "w",
+           "t": "0.04752",
+           "x": 656.8,
+           "y": 204,
+           "s": 34,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 4. The digit after the cut-off is 5 or more, so round UP. So 0.04752 rounds to 0.048.",
+         "ops": [
+          {
+           "o": "ar",
+           "a": [
+            656.8,
+            410
+           ],
+           "b": [
+            1060.0,
+            410
+           ],
+           "c": "green",
+           "width": 5
+          },
+          {
+           "o": "w",
+           "t": "round up",
+           "x": 858.4,
+           "y": 390,
+           "s": 28,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "= 0.048",
+           "x": 640,
+           "y": 460,
+           "s": 46,
+           "c": "green",
+           "k": "center"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 3: Rounding on a number line",
+       "beats": [
+        {
+         "say": "Step 1. We round 3.14159 to 3 decimal places. Find the two neighbours with that accuracy: 3.141 and 3.142.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Rounding on a number line",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            220,
+            300
+           ],
+           "b": [
+            1060,
+            300
+           ],
+           "c": "white"
+          },
+          {
+           "o": "ln",
+           "a": [
+            220,
+            286
+           ],
+           "b": [
+            220,
+            314
+           ],
+           "c": "white",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            1060,
+            286
+           ],
+           "b": [
+            1060,
+            314
+           ],
+           "c": "white",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "3.141",
+           "x": 220,
+           "y": 352,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "3.142",
+           "x": 1060,
+           "y": 352,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Mark the halfway point 3.1415. Anything at or above it is nearer to 3.142.",
+         "ops": [
+          {
+           "o": "ln",
+           "a": [
+            640.0,
+            278
+           ],
+           "b": [
+            640.0,
+            322
+           ],
+           "c": "orange",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "3.1415",
+           "x": 640.0,
+           "y": 352,
+           "s": 30,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "halfway",
+           "x": 640.0,
+           "y": 256,
+           "s": 26,
+           "c": "orange",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. Mark 3.14159 on the line.",
+         "ops": [
+          {
+           "o": "dt",
+           "x": 715.5999999999999,
+           "y": 300,
+           "c": "pink",
+           "r": 11
+          },
+          {
+           "o": "w",
+           "t": "3.14159",
+           "x": 715.5999999999999,
+           "y": 204,
+           "s": 34,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 4. The digit after the cut-off is 5 or more, so round UP. So 3.14159 rounds to 3.142.",
+         "ops": [
+          {
+           "o": "ar",
+           "a": [
+            715.5999999999999,
+            410
+           ],
+           "b": [
+            1060.0,
+            410
+           ],
+           "c": "green",
+           "width": 5
+          },
+          {
+           "o": "w",
+           "t": "round up",
+           "x": 887.8,
+           "y": 390,
+           "s": 28,
+           "c": "green",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "= 3.142",
+           "x": 640,
+           "y": 460,
+           "s": 46,
+           "c": "green",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -1538,7 +1878,7 @@
        ],
        "work": {
         "title": "Worked example 2 of 6",
-        "diagram": "g9c_numberline_ab005431",
+        "diagram": "fb9_3_6_t1_1_3",
         "alabel": "Answer",
         "steps": [
          {
@@ -1578,7 +1918,7 @@
        ],
        "work": {
         "title": "Worked example 3 of 6",
-        "diagram": "g9c_numberline_ab005431",
+        "diagram": "fb9_3_6_t1_2_3",
         "alabel": "Answer",
         "steps": [
          {
@@ -1768,6 +2108,80 @@
         }
        ],
        "photo": true
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 2: Rounding on a number line",
+       "pics": [
+        {
+         "img": "x_tapemeasure",
+         "label": "Tape measure",
+         "x": 110,
+         "y": 30,
+         "w": 420
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. We round 0.04752 to 2 <b>significant figures</b>.</p>"
+        },
+        {
+         "t": "<p>Find the two neighbours with that accuracy: 0.047 and 0.048.</p>"
+        },
+        {
+         "t": "<p>Step 2. Mark the halfway point 0.0475.</p>"
+        },
+        {
+         "t": "<p>Anything at or above it is nearer to 0.048.</p>"
+        },
+        {
+         "t": "<p>Step 3. Mark 0.04752 on the line.</p>"
+        },
+        {
+         "t": "<p>Step 4. The digit after the cut-off is 5 or more, so round UP.</p>"
+        },
+        {
+         "t": "<p>So 0.04752 rounds to 0.048.</p>"
+        }
+       ],
+       "photo": true
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 3: Rounding on a number line",
+       "pics": [
+        {
+         "img": "x_tapemeasure",
+         "label": "Tape measure",
+         "x": 110,
+         "y": 30,
+         "w": 420
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. We round 3.14159 to 3 decimal places.</p>"
+        },
+        {
+         "t": "<p>Find the two neighbours with that accuracy: 3.141 and 3.142.</p>"
+        },
+        {
+         "t": "<p>Step 2. Mark the halfway point 3.1415.</p>"
+        },
+        {
+         "t": "<p>Anything at or above it is nearer to 3.142.</p>"
+        },
+        {
+         "t": "<p>Step 3. Mark 3.14159 on the line.</p>"
+        },
+        {
+         "t": "<p>Step 4. The digit after the cut-off is 5 or more, so round UP.</p>"
+        },
+        {
+         "t": "<p>So 3.14159 rounds to 3.142.</p>"
+        }
+       ],
+       "photo": true
       }
      ]
     },
@@ -1926,7 +2340,7 @@
             ]
            ],
            "a": "0.048",
-           "img": "g9c_numberline_ab005431"
+           "img": "fb9_3_6_t1_1_3"
           },
           {
            "k": "wk",
@@ -1949,7 +2363,7 @@
             ]
            ],
            "a": "3.142 and 3.14",
-           "img": "g9c_numberline_ab005431"
+           "img": "fb9_3_6_t1_2_3"
           },
           {
            "k": "wk",
@@ -2575,7 +2989,7 @@
           },
           {
            "o": "w",
-           "t": "A length is measured as 12.4 cm to the",
+           "t": "A length is measured as 12.4 cm to the nearest 0.1 cm. State",
            "x": 60,
            "y": 135,
            "s": 30,
@@ -2583,27 +2997,11 @@
           },
           {
            "o": "w",
-           "t": "nearest 0.1 cm. State the greatest possible",
+           "t": "the greatest possible error and the range of the true length.",
            "x": 60,
            "y": 169,
            "s": 30,
            "c": "yellow"
-          },
-          {
-           "o": "w",
-           "t": "error and the range of the true length.",
-           "x": 60,
-           "y": 203,
-           "s": 30,
-           "c": "yellow"
-          },
-          {
-           "o": "im",
-           "src": "g9c_numberline_ab005431",
-           "x": 850,
-           "y": 150,
-           "w": 380,
-           "h": 290
           }
          ],
          "clear": true
@@ -2615,8 +3013,8 @@
            "o": "w",
            "t": "Greatest error = half of 0.1 = 0.05 cm",
            "x": 90,
-           "y": 297,
-           "s": 30,
+           "y": 263,
+           "s": 34,
            "c": "blue"
           }
          ]
@@ -2628,8 +3026,8 @@
            "o": "w",
            "t": "Lower limit = 12.4 − 0.05 = 12.35",
            "x": 90,
-           "y": 347,
-           "s": 30,
+           "y": 313,
+           "s": 34,
            "c": "orange"
           }
          ]
@@ -2641,8 +3039,8 @@
            "o": "w",
            "t": "Upper limit = 12.4 + 0.05 = 12.45",
            "x": 90,
-           "y": 397,
-           "s": 30,
+           "y": 363,
+           "s": 34,
            "c": "green"
           }
          ]
@@ -2653,8 +3051,8 @@
           {
            "o": "bx",
            "x": 70,
-           "y": 413,
-           "w": 740,
+           "y": 379,
+           "w": 1000,
            "h": 54,
            "c": "green"
           },
@@ -2662,8 +3060,8 @@
            "o": "w",
            "t": "Answer: Error 0.05 cm; 12.35 cm ≤ length < 12.45 cm",
            "x": 90,
-           "y": 453,
-           "s": 24,
+           "y": 419,
+           "s": 36,
            "c": "green"
           }
          ]
@@ -2694,7 +3092,7 @@
           },
           {
            "o": "w",
-           "t": "Otieno estimates a plot as 50 m long. The",
+           "t": "Otieno estimates a plot as 50 m long. The actual length is",
            "x": 60,
            "y": 135,
            "s": 30,
@@ -2702,19 +3100,11 @@
           },
           {
            "o": "w",
-           "t": "actual length is 47.8 m. Find the error.",
+           "t": "47.8 m. Find the error.",
            "x": 60,
            "y": 169,
            "s": 30,
            "c": "yellow"
-          },
-          {
-           "o": "im",
-           "src": "g9c_numberline_ab005431",
-           "x": 850,
-           "y": 150,
-           "w": 380,
-           "h": 290
           }
          ],
          "clear": true
@@ -2727,7 +3117,7 @@
            "t": "Error = |estimate − actual|",
            "x": 90,
            "y": 263,
-           "s": 30,
+           "s": 34,
            "c": "blue"
           }
          ]
@@ -2740,7 +3130,7 @@
            "t": "= |50 − 47.8|",
            "x": 90,
            "y": 312,
-           "s": 30,
+           "s": 34,
            "c": "orange"
           }
          ]
@@ -2753,7 +3143,7 @@
            "t": "= 2.2",
            "x": 90,
            "y": 361,
-           "s": 30,
+           "s": 34,
            "c": "green"
           }
          ]
@@ -2766,7 +3156,7 @@
            "t": "Error = 2.2 m",
            "x": 90,
            "y": 410,
-           "s": 30,
+           "s": 34,
            "c": "pink"
           }
          ]
@@ -2778,7 +3168,7 @@
            "o": "bx",
            "x": 70,
            "y": 425,
-           "w": 740,
+           "w": 1000,
            "h": 54,
            "c": "green"
           },
@@ -2787,7 +3177,7 @@
            "t": "Answer: 2.2 m",
            "x": 90,
            "y": 465,
-           "s": 30,
+           "s": 36,
            "c": "green"
           }
          ]
@@ -2818,7 +3208,7 @@
           },
           {
            "o": "w",
-           "t": "A scale shows 24.6 kg to the nearest 0.1 kg.",
+           "t": "A scale shows 24.6 kg to the nearest 0.1 kg. State the range",
            "x": 60,
            "y": 135,
            "s": 30,
@@ -2826,19 +3216,11 @@
           },
           {
            "o": "w",
-           "t": "State the range of the true mass.",
+           "t": "of the true mass.",
            "x": 60,
            "y": 169,
            "s": 30,
            "c": "yellow"
-          },
-          {
-           "o": "im",
-           "src": "g9c_numberline_ab005431",
-           "x": 850,
-           "y": 150,
-           "w": 380,
-           "h": 290
           }
          ],
          "clear": true
@@ -2851,7 +3233,7 @@
            "t": "Greatest error = half of 0.1 = 0.05",
            "x": 90,
            "y": 263,
-           "s": 30,
+           "s": 34,
            "c": "blue"
           }
          ]
@@ -2864,7 +3246,7 @@
            "t": "Lower limit = 24.6 − 0.05 = 24.55",
            "x": 90,
            "y": 312,
-           "s": 30,
+           "s": 34,
            "c": "orange"
           }
          ]
@@ -2877,7 +3259,7 @@
            "t": "Upper limit = 24.6 + 0.05 = 24.65",
            "x": 90,
            "y": 361,
-           "s": 30,
+           "s": 34,
            "c": "green"
           }
          ]
@@ -2890,7 +3272,7 @@
            "t": "24.55 ≤ mass < 24.65 kg",
            "x": 90,
            "y": 410,
-           "s": 30,
+           "s": 34,
            "c": "pink"
           }
          ]
@@ -2902,7 +3284,7 @@
            "o": "bx",
            "x": 70,
            "y": 425,
-           "w": 740,
+           "w": 1000,
            "h": 54,
            "c": "green"
           },
@@ -2911,7 +3293,7 @@
            "t": "Answer: 24.55 ≤ mass < 24.65",
            "x": 90,
            "y": 465,
-           "s": 30,
+           "s": 36,
            "c": "green"
           }
          ]
@@ -2942,7 +3324,7 @@
           },
           {
            "o": "w",
-           "t": "A crowd of 4 650 people is estimated as 5",
+           "t": "A crowd of 4 650 people is estimated as 5 000. Find the error",
            "x": 60,
            "y": 135,
            "s": 30,
@@ -2950,27 +3332,11 @@
           },
           {
            "o": "w",
-           "t": "000. Find the error and say whether it is an",
+           "t": "and say whether it is an over- or under-estimate.",
            "x": 60,
            "y": 169,
            "s": 30,
            "c": "yellow"
-          },
-          {
-           "o": "w",
-           "t": "over- or under-estimate.",
-           "x": 60,
-           "y": 203,
-           "s": 30,
-           "c": "yellow"
-          },
-          {
-           "o": "im",
-           "src": "g9c_numberline_ab005431",
-           "x": 850,
-           "y": 150,
-           "w": 380,
-           "h": 290
           }
          ],
          "clear": true
@@ -2982,8 +3348,8 @@
            "o": "w",
            "t": "Error = 5 000 − 4 650",
            "x": 90,
-           "y": 297,
-           "s": 30,
+           "y": 263,
+           "s": 34,
            "c": "blue"
           }
          ]
@@ -2995,8 +3361,8 @@
            "o": "w",
            "t": "= 350",
            "x": 90,
-           "y": 338,
-           "s": 30,
+           "y": 312,
+           "s": 34,
            "c": "orange"
           }
          ]
@@ -3008,8 +3374,8 @@
            "o": "w",
            "t": "Estimate is bigger",
            "x": 90,
-           "y": 379,
-           "s": 30,
+           "y": 361,
+           "s": 34,
            "c": "green"
           }
          ]
@@ -3021,8 +3387,8 @@
            "o": "w",
            "t": "The error is 350 people",
            "x": 90,
-           "y": 420,
-           "s": 30,
+           "y": 410,
+           "s": 34,
            "c": "pink"
           }
          ]
@@ -3033,8 +3399,8 @@
           {
            "o": "bx",
            "x": 70,
-           "y": 427,
-           "w": 740,
+           "y": 425,
+           "w": 1000,
            "h": 54,
            "c": "green"
           },
@@ -3042,8 +3408,8 @@
            "o": "w",
            "t": "Answer: 350 people (over-estimate)",
            "x": 90,
-           "y": 467,
-           "s": 30,
+           "y": 465,
+           "s": 36,
            "c": "green"
           }
          ]
@@ -3257,6 +3623,558 @@
          ]
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 3: Greatest possible error",
+       "beats": [
+        {
+         "say": "Step 1. The reading 12.4 is to the nearest 0.1. Mark it, and the neighbouring readings 12.3 and 12.5.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Greatest possible error",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            610,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            170,
+            310
+           ],
+           "b": [
+            1110,
+            310
+           ],
+           "c": "white"
+          },
+          {
+           "o": "ln",
+           "a": [
+            170.0,
+            296
+           ],
+           "b": [
+            170.0,
+            324
+           ],
+           "c": "white",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            639.9999999999983,
+            296
+           ],
+           "b": [
+            639.9999999999983,
+            324
+           ],
+           "c": "white",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            1109.9999999999966,
+            296
+           ],
+           "b": [
+            1109.9999999999966,
+            324
+           ],
+           "c": "white",
+           "width": 3
+          },
+          {
+           "o": "w",
+           "t": "12.3",
+           "x": 170.0,
+           "y": 360,
+           "s": 28,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "12.4",
+           "x": 639.9999999999983,
+           "y": 360,
+           "s": 28,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "12.5",
+           "x": 1109.9999999999966,
+           "y": 360,
+           "s": 28,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "dt",
+           "x": 639.9999999999983,
+           "y": 310,
+           "c": "orange",
+           "r": 10
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Every true value halfway to each neighbour rounds to 12.4. Half of 0.1 is 0.05, so the true value is between 12.35 and 12.45.",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 404.999999999995,
+           "y": 250,
+           "w": 470.0000000000067,
+           "h": 40,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "range of the true value",
+           "x": 639.9999999999983,
+           "y": 234,
+           "s": 26,
+           "c": "green",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "The greatest possible error is 0.05. The true value lies between 12.35 and 12.45.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "12.35 ≤ true value < 12.45",
+           "x": 640,
+           "y": 450,
+           "s": 38,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 4: Estimate and actual value",
+       "beats": [
+        {
+         "say": "Step 1. Draw a number line and mark the actual (true) value 47.8.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Estimate and actual value",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            170,
+            310
+           ],
+           "b": [
+            1110,
+            310
+           ],
+           "c": "white"
+          },
+          {
+           "o": "dt",
+           "x": 522.5,
+           "y": 310,
+           "c": "green",
+           "r": 11
+          },
+          {
+           "o": "w",
+           "t": "actual 47.8",
+           "x": 522.5,
+           "y": 362,
+           "s": 30,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Mark the estimate or measured value 50.",
+         "ops": [
+          {
+           "o": "dt",
+           "x": 757.5,
+           "y": 310,
+           "c": "orange",
+           "r": 11
+          },
+          {
+           "o": "w",
+           "t": "estimate 50",
+           "x": 757.5,
+           "y": 270,
+           "s": 30,
+           "c": "orange",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. The error is the gap between them: 50 − 47.8 = 2.2. The estimate is an over-estimate.",
+         "ops": [
+          {
+           "o": "ar",
+           "a": [
+            522.5,
+            380
+           ],
+           "b": [
+            757.5,
+            380
+           ],
+           "c": "pink",
+           "width": 5
+          },
+          {
+           "o": "ar",
+           "a": [
+            757.5,
+            380
+           ],
+           "b": [
+            522.5,
+            380
+           ],
+           "c": "pink",
+           "width": 5
+          },
+          {
+           "o": "w",
+           "t": "error = 2.2",
+           "x": 640.0,
+           "y": 422,
+           "s": 34,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 5: Greatest possible error",
+       "beats": [
+        {
+         "say": "Step 1. The reading 24.6 is to the nearest 0.1. Mark it, and the neighbouring readings 24.5 and 24.7.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Greatest possible error",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            610,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            170,
+            310
+           ],
+           "b": [
+            1110,
+            310
+           ],
+           "c": "white"
+          },
+          {
+           "o": "ln",
+           "a": [
+            170.0,
+            296
+           ],
+           "b": [
+            170.0,
+            324
+           ],
+           "c": "white",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            640.0000000000066,
+            296
+           ],
+           "b": [
+            640.0000000000066,
+            324
+           ],
+           "c": "white",
+           "width": 3
+          },
+          {
+           "o": "ln",
+           "a": [
+            1110.0000000000132,
+            296
+           ],
+           "b": [
+            1110.0000000000132,
+            324
+           ],
+           "c": "white",
+           "width": 3
+          },
+          {
+           "o": "w",
+           "t": "24.5",
+           "x": 170.0,
+           "y": 360,
+           "s": 28,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "24.6",
+           "x": 640.0000000000066,
+           "y": 360,
+           "s": 28,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "24.7",
+           "x": 1110.0000000000132,
+           "y": 360,
+           "s": 28,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "dt",
+           "x": 640.0000000000066,
+           "y": 310,
+           "c": "orange",
+           "r": 10
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Every true value halfway to each neighbour rounds to 24.6. Half of 0.1 is 0.05, so the true value is between 24.55 and 24.65.",
+         "ops": [
+          {
+           "o": "bx",
+           "x": 405.0000000000033,
+           "y": 250,
+           "w": 470.0000000000066,
+           "h": 40,
+           "c": "green"
+          },
+          {
+           "o": "w",
+           "t": "range of the true value",
+           "x": 640.0000000000066,
+           "y": 234,
+           "s": 26,
+           "c": "green",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "The greatest possible error is 0.05. The true value lies between 24.55 and 24.65.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "24.55 ≤ true value < 24.65",
+           "x": 640,
+           "y": 450,
+           "s": 38,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 6: Estimate and actual value",
+       "beats": [
+        {
+         "say": "Step 1. Draw a number line and mark the actual (true) value 4650.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Estimate and actual value",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            170,
+            310
+           ],
+           "b": [
+            1110,
+            310
+           ],
+           "c": "white"
+          },
+          {
+           "o": "dt",
+           "x": 522.5,
+           "y": 310,
+           "c": "green",
+           "r": 11
+          },
+          {
+           "o": "w",
+           "t": "actual 4650",
+           "x": 522.5,
+           "y": 362,
+           "s": 30,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Mark the estimate or measured value 5000.",
+         "ops": [
+          {
+           "o": "dt",
+           "x": 757.5,
+           "y": 310,
+           "c": "orange",
+           "r": 11
+          },
+          {
+           "o": "w",
+           "t": "estimate 5000",
+           "x": 757.5,
+           "y": 270,
+           "s": 30,
+           "c": "orange",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. The error is the gap between them: 5000 − 4650 = 350. The estimate is an over-estimate.",
+         "ops": [
+          {
+           "o": "ar",
+           "a": [
+            522.5,
+            380
+           ],
+           "b": [
+            757.5,
+            380
+           ],
+           "c": "pink",
+           "width": 5
+          },
+          {
+           "o": "ar",
+           "a": [
+            757.5,
+            380
+           ],
+           "b": [
+            522.5,
+            380
+           ],
+           "c": "pink",
+           "width": 5
+          },
+          {
+           "o": "w",
+           "t": "error = 350",
+           "x": 640.0,
+           "y": 422,
+           "s": 34,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -3370,7 +4288,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 3 of 6",
-        "diagram": "g9c_numberline_ab005431",
+        "diagram": "fb9_3_6_t2_2_2",
         "alabel": "Answer",
         "steps": [
          {
@@ -3401,7 +4319,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 4 of 6",
-        "diagram": "g9c_numberline_ab005431",
+        "diagram": "fb9_3_6_t2_3_2",
         "alabel": "Answer",
         "steps": [
          {
@@ -3436,7 +4354,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 5 of 6",
-        "diagram": "g9c_numberline_ab005431",
+        "diagram": "fb9_3_6_t2_4_2",
         "alabel": "Answer",
         "steps": [
          {
@@ -3471,7 +4389,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 6 of 6",
-        "diagram": "g9c_numberline_ab005431",
+        "diagram": "fb9_3_6_t2_5_2",
         "alabel": "Answer",
         "steps": [
          {
@@ -3552,6 +4470,148 @@
         },
         {
          "t": "<p>Step 2. The absolute <b>error</b> is the distance between them, always positive: |8 − 7.5| = 0.5.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 3: Greatest possible error",
+       "pics": [
+        {
+         "img": "g9c_numberline_ab005431",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. The reading 12.4 is to the nearest 0.1.</p>"
+        },
+        {
+         "t": "<p>Mark it, and the neighbouring readings 12.3 and 12.5.</p>"
+        },
+        {
+         "t": "<p>Step 2. Every true value halfway to each neighbour rounds to 12.4.</p>"
+        },
+        {
+         "t": "<p>Half of 0.1 is 0.05, so the true value is between 12.35 and 12.45.</p>"
+        },
+        {
+         "t": "<p>The greatest possible <b>error</b> is 0.05. The true value lies between 12.35 and 12.45.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 4: Estimate and actual value",
+       "pics": [
+        {
+         "img": "g9c_numberline_ab005431",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. Draw a number line and mark the actual (true) value 47.8.</p>"
+        },
+        {
+         "t": "<p>Step 2. Mark the <b>estimate</b> or measured value 50.</p>"
+        },
+        {
+         "t": "<p>Step 3. The <b>error</b> is the gap between them: 50 − 47.8 = 2.2.</p>"
+        },
+        {
+         "t": "<p>The <b>estimate</b> is an over-estimate.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 5: Greatest possible error",
+       "pics": [
+        {
+         "img": "g9c_numberline_ab005431",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. The reading 24.6 is to the nearest 0.1.</p>"
+        },
+        {
+         "t": "<p>Mark it, and the neighbouring readings 24.5 and 24.7.</p>"
+        },
+        {
+         "t": "<p>Step 2. Every true value halfway to each neighbour rounds to 24.6.</p>"
+        },
+        {
+         "t": "<p>Half of 0.1 is 0.05, so the true value is between 24.55 and 24.65.</p>"
+        },
+        {
+         "t": "<p>The greatest possible <b>error</b> is 0.05. The true value lies between 24.55 and 24.65.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 6: Estimate and actual value",
+       "pics": [
+        {
+         "img": "g9c_numberline_ab005431",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. Draw a number line and mark the actual (true) value 4650.</p>"
+        },
+        {
+         "t": "<p>Step 2. Mark the <b>estimate</b> or measured value 5000.</p>"
+        },
+        {
+         "t": "<p>Step 3. The <b>error</b> is the gap between them: 5000 − 4650 = 350.</p>"
+        },
+        {
+         "t": "<p>The <b>estimate</b> is an over-estimate.</p>"
         }
        ]
       }
@@ -3733,7 +4793,7 @@
             ]
            ],
            "a": "Error 0.05 cm; 12.35 cm ≤ length &lt; 12.45 cm",
-           "img": "g9c_numberline_ab005431"
+           "img": "fb9_3_6_t2_2_2"
           },
           {
            "k": "wk",
@@ -3762,7 +4822,7 @@
             ]
            ],
            "a": "2.2 m",
-           "img": "g9c_numberline_ab005431"
+           "img": "fb9_3_6_t2_3_2"
           },
           {
            "k": "wk",
@@ -3790,7 +4850,7 @@
             ]
            ],
            "a": "24.55 ≤ mass &lt; 24.65",
-           "img": "g9c_numberline_ab005431"
+           "img": "fb9_3_6_t2_4_2"
           },
           {
            "k": "wk",
@@ -3818,7 +4878,7 @@
             ]
            ],
            "a": "350 people (over-estimate)",
-           "img": "g9c_numberline_ab005431"
+           "img": "fb9_3_6_t2_5_2"
           }
          ]
         }
@@ -4918,6 +5978,706 @@
          ]
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 2: Percentage error",
+       "beats": [
+        {
+         "say": "Step 1. The measured value is 2.5. The true value is within 0.05 of it: between 2.45 and 2.55.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Percentage error",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            442,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            170,
+            304.0
+           ],
+           "b": [
+            1110,
+            304.0
+           ],
+           "c": "white"
+          },
+          {
+           "o": "dt",
+           "x": 640.0,
+           "y": 304.0,
+           "c": "orange",
+           "r": 11
+          },
+          {
+           "o": "w",
+           "t": "2.5",
+           "x": 640.0,
+           "y": 264.0,
+           "s": 32,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            405.0,
+            288.0
+           ],
+           "b": [
+            405.0,
+            320.0
+           ],
+           "c": "white",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            875.0,
+            288.0
+           ],
+           "b": [
+            875.0,
+            320.0
+           ],
+           "c": "white",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "2.45",
+           "x": 405.0,
+           "y": 356.0,
+           "s": 28,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "2.55",
+           "x": 875.0,
+           "y": 356.0,
+           "s": 28,
+           "c": "grey",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. The error is 0.05. Percentage error = error ÷ value × 100.",
+         "ops": [
+          {
+           "o": "ar",
+           "a": [
+            640.0,
+            374.0
+           ],
+           "b": [
+            875.0,
+            374.0
+           ],
+           "c": "pink",
+           "width": 5
+          },
+          {
+           "o": "w",
+           "t": "error 0.05",
+           "x": 757.5,
+           "y": 412.0,
+           "s": 30,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. 0.05 ÷ 2.5 × 100 = 2%.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "percentage error = 2%",
+           "x": 640,
+           "y": 474.0,
+           "s": 40,
+           "c": "yellow",
+           "k": "center"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 3: Estimate and actual value",
+       "beats": [
+        {
+         "say": "Step 1. Draw a number line and mark the actual (true) value 120.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Estimate and actual value",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            170,
+            304.4
+           ],
+           "b": [
+            1110,
+            304.4
+           ],
+           "c": "white"
+          },
+          {
+           "o": "dt",
+           "x": 522.5,
+           "y": 304.4,
+           "c": "green",
+           "r": 11
+          },
+          {
+           "o": "w",
+           "t": "actual 120",
+           "x": 522.5,
+           "y": 356.4,
+           "s": 30,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Mark the estimate or measured value 126.",
+         "ops": [
+          {
+           "o": "dt",
+           "x": 757.5,
+           "y": 304.4,
+           "c": "orange",
+           "r": 11
+          },
+          {
+           "o": "w",
+           "t": "estimate 126",
+           "x": 757.5,
+           "y": 264.4,
+           "s": 30,
+           "c": "orange",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. The error is the gap between them: 126 − 120 = 6. The estimate is an over-estimate.",
+         "ops": [
+          {
+           "o": "ar",
+           "a": [
+            522.5,
+            374.4
+           ],
+           "b": [
+            757.5,
+            374.4
+           ],
+           "c": "pink",
+           "width": 5
+          },
+          {
+           "o": "ar",
+           "a": [
+            757.5,
+            374.4
+           ],
+           "b": [
+            522.5,
+            374.4
+           ],
+           "c": "pink",
+           "width": 5
+          },
+          {
+           "o": "w",
+           "t": "error = 6",
+           "x": 640.0,
+           "y": 416.4,
+           "s": 34,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Percentage error = error ÷ actual value × 100 = 6 ÷ 120 × 100 = 5%.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "percentage error = 5%",
+           "x": 640,
+           "y": 474.4,
+           "s": 38,
+           "c": "yellow",
+           "k": "center"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 4: Estimate and actual value",
+       "beats": [
+        {
+         "say": "Step 1. Draw a number line and mark the actual (true) value 4650.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Estimate and actual value",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            170,
+            304.4
+           ],
+           "b": [
+            1110,
+            304.4
+           ],
+           "c": "white"
+          },
+          {
+           "o": "dt",
+           "x": 522.5,
+           "y": 304.4,
+           "c": "green",
+           "r": 11
+          },
+          {
+           "o": "w",
+           "t": "actual 4650",
+           "x": 522.5,
+           "y": 356.4,
+           "s": 30,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Mark the estimate or measured value 5000.",
+         "ops": [
+          {
+           "o": "dt",
+           "x": 757.5,
+           "y": 304.4,
+           "c": "orange",
+           "r": 11
+          },
+          {
+           "o": "w",
+           "t": "estimate 5000",
+           "x": 757.5,
+           "y": 264.4,
+           "s": 30,
+           "c": "orange",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. The error is the gap between them: 5000 − 4650 = 350. The estimate is an over-estimate.",
+         "ops": [
+          {
+           "o": "ar",
+           "a": [
+            522.5,
+            374.4
+           ],
+           "b": [
+            757.5,
+            374.4
+           ],
+           "c": "pink",
+           "width": 5
+          },
+          {
+           "o": "ar",
+           "a": [
+            757.5,
+            374.4
+           ],
+           "b": [
+            522.5,
+            374.4
+           ],
+           "c": "pink",
+           "width": 5
+          },
+          {
+           "o": "w",
+           "t": "error = 350",
+           "x": 640.0,
+           "y": 416.4,
+           "s": 34,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Percentage error = error ÷ actual value × 100 = 350 ÷ 4650 × 100 = 7.527%.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "percentage error = 7.527%",
+           "x": 640,
+           "y": 474.4,
+           "s": 38,
+           "c": "yellow",
+           "k": "center"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 5: Percentage error",
+       "beats": [
+        {
+         "say": "Step 1. The measured value is 12.5. The true value is within 0.05 of it: between 12.45 and 12.55.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Percentage error",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            442,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            170,
+            304.0
+           ],
+           "b": [
+            1110,
+            304.0
+           ],
+           "c": "white"
+          },
+          {
+           "o": "dt",
+           "x": 640.0,
+           "y": 304.0,
+           "c": "orange",
+           "r": 11
+          },
+          {
+           "o": "w",
+           "t": "12.5",
+           "x": 640.0,
+           "y": 264.0,
+           "s": 32,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            405.0,
+            288.0
+           ],
+           "b": [
+            405.0,
+            320.0
+           ],
+           "c": "white",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            874.9999999999999,
+            288.0
+           ],
+           "b": [
+            874.9999999999999,
+            320.0
+           ],
+           "c": "white",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "12.45",
+           "x": 405.0,
+           "y": 356.0,
+           "s": 28,
+           "c": "grey",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "12.55",
+           "x": 874.9999999999999,
+           "y": 356.0,
+           "s": 28,
+           "c": "grey",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. The error is 0.05. Percentage error = error ÷ value × 100.",
+         "ops": [
+          {
+           "o": "ar",
+           "a": [
+            640.0,
+            374.0
+           ],
+           "b": [
+            874.9999999999999,
+            374.0
+           ],
+           "c": "pink",
+           "width": 5
+          },
+          {
+           "o": "w",
+           "t": "error 0.05",
+           "x": 757.5,
+           "y": 412.0,
+           "s": 30,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. 0.05 ÷ 12.5 × 100 = 0.4%.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "percentage error = 0.4%",
+           "x": 640,
+           "y": 474.0,
+           "s": 40,
+           "c": "yellow",
+           "k": "center"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 6: Estimate and actual value",
+       "beats": [
+        {
+         "say": "Step 1. Draw a number line and mark the actual (true) value 8.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Estimate and actual value",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            170,
+            304.4
+           ],
+           "b": [
+            1110,
+            304.4
+           ],
+           "c": "white"
+          },
+          {
+           "o": "dt",
+           "x": 757.4999999999997,
+           "y": 304.4,
+           "c": "green",
+           "r": 11
+          },
+          {
+           "o": "w",
+           "t": "actual 8",
+           "x": 757.4999999999997,
+           "y": 356.4,
+           "s": 30,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Mark the estimate or measured value 7.6.",
+         "ops": [
+          {
+           "o": "dt",
+           "x": 522.4999999999998,
+           "y": 304.4,
+           "c": "orange",
+           "r": 11
+          },
+          {
+           "o": "w",
+           "t": "estimate 7.6",
+           "x": 522.4999999999998,
+           "y": 264.4,
+           "s": 30,
+           "c": "orange",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. The error is the gap between them: 8 − 7.6 = 0.4. The estimate is an under-estimate.",
+         "ops": [
+          {
+           "o": "ar",
+           "a": [
+            522.4999999999998,
+            374.4
+           ],
+           "b": [
+            757.4999999999997,
+            374.4
+           ],
+           "c": "pink",
+           "width": 5
+          },
+          {
+           "o": "ar",
+           "a": [
+            757.4999999999997,
+            374.4
+           ],
+           "b": [
+            522.4999999999998,
+            374.4
+           ],
+           "c": "pink",
+           "width": 5
+          },
+          {
+           "o": "w",
+           "t": "error = 0.4",
+           "x": 639.9999999999998,
+           "y": 416.4,
+           "s": 34,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Percentage error = error ÷ actual value × 100 = 0.4 ÷ 8 × 100 = 5%.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "percentage error = 5%",
+           "x": 640,
+           "y": 474.4,
+           "s": 38,
+           "c": "yellow",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -5010,7 +6770,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 6",
-        "diagram": "g9c_formula_746c2971",
+        "diagram": "fb9_3_6_t3_1_2",
         "alabel": "Answer",
         "steps": [
          {
@@ -5037,7 +6797,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 3 of 6",
-        "diagram": "g9c_formula_746c2971",
+        "diagram": "fb9_3_6_t3_2_3",
         "alabel": "Answer",
         "steps": [
          {
@@ -5068,7 +6828,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 4 of 6",
-        "diagram": "g9c_formula_746c2971",
+        "diagram": "fb9_3_6_t3_3_3",
         "alabel": "Answer",
         "steps": [
          {
@@ -5103,7 +6863,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 5 of 6",
-        "diagram": "g9c_formula_746c2971",
+        "diagram": "fb9_3_6_t3_4_2",
         "alabel": "Answer",
         "steps": [
          {
@@ -5138,7 +6898,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 6 of 6",
-        "diagram": "g9c_formula_746c2971",
+        "diagram": "fb9_3_6_t3_5_3",
         "alabel": "Answer",
         "steps": [
          {
@@ -5194,6 +6954,191 @@
         },
         {
          "t": "<p>Step 3. <b>Percentage error</b> = <b>error</b> ÷ <b>actual value</b> × 100 = 2 ÷ 48 × 100 = 4.167%.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 2: Percentage error",
+       "pics": [
+        {
+         "img": "g9c_formula_746c2971",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. The measured value is 2.5.</p>"
+        },
+        {
+         "t": "<p>The true value is within 0.05 of it: between 2.45 and 2.55.</p>"
+        },
+        {
+         "t": "<p>Step 2. The <b>error</b> is 0.05.</p>"
+        },
+        {
+         "t": "<p><b>Percentage error</b> = <b>error</b> ÷ value × 100.</p>"
+        },
+        {
+         "t": "<p>Step 3. 0.05 ÷ 2.5 × 100 = 2%.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 3: Estimate and actual value",
+       "pics": [
+        {
+         "img": "g9c_formula_746c2971",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. Draw a number line and mark the actual (true) value 120.</p>"
+        },
+        {
+         "t": "<p>Step 2. Mark the <b>estimate</b> or measured value 126.</p>"
+        },
+        {
+         "t": "<p>Step 3. The <b>error</b> is the gap between them: 126 − 120 = 6.</p>"
+        },
+        {
+         "t": "<p>The <b>estimate</b> is an over-estimate.</p>"
+        },
+        {
+         "t": "<p><b>Percentage error</b> = <b>error</b> ÷ <b>actual value</b> × 100 = 6 ÷ 120 × 100 = 5%.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 4: Estimate and actual value",
+       "pics": [
+        {
+         "img": "g9c_formula_746c2971",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. Draw a number line and mark the actual (true) value 4650.</p>"
+        },
+        {
+         "t": "<p>Step 2. Mark the <b>estimate</b> or measured value 5000.</p>"
+        },
+        {
+         "t": "<p>Step 3. The <b>error</b> is the gap between them: 5000 − 4650 = 350.</p>"
+        },
+        {
+         "t": "<p>The <b>estimate</b> is an over-estimate.</p>"
+        },
+        {
+         "t": "<p><b>Percentage error</b> = <b>error</b> ÷ <b>actual value</b> × 100 = 350 ÷ 4650 × 100 = 7.527%.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 5: Percentage error",
+       "pics": [
+        {
+         "img": "g9c_formula_746c2971",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. The measured value is 12.5.</p>"
+        },
+        {
+         "t": "<p>The true value is within 0.05 of it: between 12.45 and 12.55.</p>"
+        },
+        {
+         "t": "<p>Step 2. The <b>error</b> is 0.05.</p>"
+        },
+        {
+         "t": "<p><b>Percentage error</b> = <b>error</b> ÷ value × 100.</p>"
+        },
+        {
+         "t": "<p>Step 3. 0.05 ÷ 12.5 × 100 = 0.4%.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 6: Estimate and actual value",
+       "pics": [
+        {
+         "img": "g9c_formula_746c2971",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. Draw a number line and mark the actual (true) value 8.</p>"
+        },
+        {
+         "t": "<p>Step 2. Mark the <b>estimate</b> or measured value 7.6.</p>"
+        },
+        {
+         "t": "<p>Step 3. The <b>error</b> is the gap between them: 8 − 7.6 = 0.4.</p>"
+        },
+        {
+         "t": "<p>The <b>estimate</b> is an under-estimate.</p>"
+        },
+        {
+         "t": "<p><b>Percentage error</b> = <b>error</b> ÷ <b>actual value</b> × 100 = 0.4 ÷ 8 × 100 = 5%.</p>"
         }
        ]
       }
@@ -5369,7 +7314,7 @@
             ]
            ],
            "a": "2%",
-           "img": "g9c_formula_746c2971"
+           "img": "fb9_3_6_t3_1_2"
           },
           {
            "k": "wk",
@@ -5393,7 +7338,7 @@
             ]
            ],
            "a": "5%, an over-estimate",
-           "img": "g9c_formula_746c2971"
+           "img": "fb9_3_6_t3_2_3"
           },
           {
            "k": "wk",
@@ -5421,7 +7366,7 @@
             ]
            ],
            "a": "7.53%",
-           "img": "g9c_formula_746c2971"
+           "img": "fb9_3_6_t3_3_3"
           },
           {
            "k": "wk",
@@ -5449,7 +7394,7 @@
             ]
            ],
            "a": "0.4%",
-           "img": "g9c_formula_746c2971"
+           "img": "fb9_3_6_t3_4_2"
           },
           {
            "k": "wk",
@@ -5477,7 +7422,7 @@
             ]
            ],
            "a": "5%",
-           "img": "g9c_formula_746c2971"
+           "img": "fb9_3_6_t3_5_3"
           }
          ]
         }
@@ -6015,27 +7960,11 @@
           },
           {
            "o": "w",
-           "t": "Truncate 3.78 to 1 decimal place and find",
+           "t": "Truncate 3.78 to 1 decimal place and find the error.",
            "x": 60,
            "y": 135,
            "s": 30,
            "c": "yellow"
-          },
-          {
-           "o": "w",
-           "t": "the error.",
-           "x": 60,
-           "y": 169,
-           "s": 30,
-           "c": "yellow"
-          },
-          {
-           "o": "im",
-           "src": "g9c_numberline_ab005431",
-           "x": 850,
-           "y": 150,
-           "w": 380,
-           "h": 290
           }
          ],
          "clear": true
@@ -6047,8 +7976,8 @@
            "o": "w",
            "t": "Cut off after 1 decimal place: 3.7",
            "x": 90,
-           "y": 263,
-           "s": 30,
+           "y": 229,
+           "s": 34,
            "c": "blue"
           }
          ]
@@ -6060,8 +7989,8 @@
            "o": "w",
            "t": "Error = 3.78 − 3.7",
            "x": 90,
-           "y": 313,
-           "s": 30,
+           "y": 279,
+           "s": 34,
            "c": "orange"
           }
          ]
@@ -6073,8 +8002,8 @@
            "o": "w",
            "t": "= 0.08",
            "x": 90,
-           "y": 363,
-           "s": 30,
+           "y": 329,
+           "s": 34,
            "c": "green"
           }
          ]
@@ -6085,8 +8014,8 @@
           {
            "o": "bx",
            "x": 70,
-           "y": 379,
-           "w": 740,
+           "y": 345,
+           "w": 1000,
            "h": 54,
            "c": "green"
           },
@@ -6094,8 +8023,8 @@
            "o": "w",
            "t": "Answer: 3.7; error 0.08",
            "x": 90,
-           "y": 419,
-           "s": 30,
+           "y": 385,
+           "s": 36,
            "c": "green"
           }
          ]
@@ -6369,27 +8298,11 @@
           },
           {
            "o": "w",
-           "t": "Truncate 6.789 to 2 decimal places and find",
+           "t": "Truncate 6.789 to 2 decimal places and find the error.",
            "x": 60,
            "y": 135,
            "s": 30,
            "c": "yellow"
-          },
-          {
-           "o": "w",
-           "t": "the error.",
-           "x": 60,
-           "y": 169,
-           "s": 30,
-           "c": "yellow"
-          },
-          {
-           "o": "im",
-           "src": "g9c_numberline_ab005431",
-           "x": 850,
-           "y": 150,
-           "w": 380,
-           "h": 290
           }
          ],
          "clear": true
@@ -6401,8 +8314,8 @@
            "o": "w",
            "t": "Cut off after 2 decimals: 6.78",
            "x": 90,
-           "y": 263,
-           "s": 30,
+           "y": 229,
+           "s": 34,
            "c": "blue"
           }
          ]
@@ -6414,8 +8327,8 @@
            "o": "w",
            "t": "Error = 6.789 − 6.78",
            "x": 90,
-           "y": 312,
-           "s": 30,
+           "y": 279,
+           "s": 34,
            "c": "orange"
           }
          ]
@@ -6427,8 +8340,8 @@
            "o": "w",
            "t": "= 0.009",
            "x": 90,
-           "y": 361,
-           "s": 30,
+           "y": 329,
+           "s": 34,
            "c": "green"
           }
          ]
@@ -6440,8 +8353,8 @@
            "o": "w",
            "t": "Truncating always rounds down",
            "x": 90,
-           "y": 410,
-           "s": 30,
+           "y": 379,
+           "s": 34,
            "c": "pink"
           }
          ]
@@ -6452,8 +8365,8 @@
           {
            "o": "bx",
            "x": 70,
-           "y": 425,
-           "w": 740,
+           "y": 395,
+           "w": 1000,
            "h": 54,
            "c": "green"
           },
@@ -6461,8 +8374,8 @@
            "o": "w",
            "t": "Answer: 6.78; error 0.009",
            "x": 90,
-           "y": 465,
-           "s": 30,
+           "y": 435,
+           "s": 36,
            "c": "green"
           }
          ]
@@ -6740,6 +8653,298 @@
          ]
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 1: Truncating a number",
+       "beats": [
+        {
+         "say": "Step 1. To truncate 3.78 to 1 decimal place, cut the number off after that digit and drop the rest. No rounding up.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Truncating a number",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            514,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            220,
+            295.2
+           ],
+           "b": [
+            1060,
+            295.2
+           ],
+           "c": "white"
+          },
+          {
+           "o": "ln",
+           "a": [
+            220,
+            281.2
+           ],
+           "b": [
+            220,
+            309.2
+           ],
+           "c": "white",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            1060,
+            281.2
+           ],
+           "b": [
+            1060,
+            309.2
+           ],
+           "c": "white",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "3.7",
+           "x": 220,
+           "y": 347.2,
+           "s": 32,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "3.8",
+           "x": 1060,
+           "y": 347.2,
+           "s": 32,
+           "c": "grey",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Mark 3.78. Truncating always goes back to the left, to 3.7.",
+         "ops": [
+          {
+           "o": "dt",
+           "x": 892.0,
+           "y": 295.2,
+           "c": "pink",
+           "r": 11
+          },
+          {
+           "o": "w",
+           "t": "3.78",
+           "x": 892.0,
+           "y": 251.2,
+           "s": 32,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "ar",
+           "a": [
+            892.0,
+            395.2
+           ],
+           "b": [
+            220.0,
+            395.2
+           ],
+           "c": "green",
+           "width": 5
+          },
+          {
+           "o": "w",
+           "t": "truncated = 3.7",
+           "x": 640,
+           "y": 435.2,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. The error is the part that was cut off: 3.78 − 3.7 = 0.08.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "error = 0.08",
+           "x": 640,
+           "y": 475.2,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ]
+        }
+       ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 4: Truncating a number",
+       "beats": [
+        {
+         "say": "Step 1. To truncate 6.789 to 2 decimal places, cut the number off after that digit and drop the rest. No rounding up.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Truncating a number",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            514,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            220,
+            295.2
+           ],
+           "b": [
+            1060,
+            295.2
+           ],
+           "c": "white"
+          },
+          {
+           "o": "ln",
+           "a": [
+            220,
+            281.2
+           ],
+           "b": [
+            220,
+            309.2
+           ],
+           "c": "white",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            1060,
+            281.2
+           ],
+           "b": [
+            1060,
+            309.2
+           ],
+           "c": "white",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "6.78",
+           "x": 220,
+           "y": 347.2,
+           "s": 32,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "6.79",
+           "x": 1060,
+           "y": 347.2,
+           "s": 32,
+           "c": "grey",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Mark 6.789. Truncating always goes back to the left, to 6.78.",
+         "ops": [
+          {
+           "o": "dt",
+           "x": 976.0,
+           "y": 295.2,
+           "c": "pink",
+           "r": 11
+          },
+          {
+           "o": "w",
+           "t": "6.789",
+           "x": 976.0,
+           "y": 251.2,
+           "s": 32,
+           "c": "pink",
+           "k": "center"
+          },
+          {
+           "o": "ar",
+           "a": [
+            976.0,
+            395.2
+           ],
+           "b": [
+            220.0,
+            395.2
+           ],
+           "c": "green",
+           "width": 5
+          },
+          {
+           "o": "w",
+           "t": "truncated = 6.78",
+           "x": 640,
+           "y": 435.2,
+           "s": 40,
+           "c": "green",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. The error is the part that was cut off: 6.789 − 6.78 = 0.009.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "error = 0.009",
+           "x": 640,
+           "y": 475.2,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -6801,7 +9006,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 6",
-        "diagram": "g9c_numberline_ab005431",
+        "diagram": "fb9_3_6_t4_0_2",
         "alabel": "Answer",
         "steps": [
          {
@@ -6898,7 +9103,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 4 of 6",
-        "diagram": "g9c_numberline_ab005431",
+        "diagram": "fb9_3_6_t4_3_2",
         "alabel": "Answer",
         "steps": [
          {
@@ -6993,6 +9198,80 @@
        "steps": [
         {
          "t": "<div class=\"wk-q\"><i>Question</i><span>A plot is 12.8 m by 4.9 m.</span><span>Truncating to whole metres, find the error in the area and the percentage error.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 1: Truncating a number",
+       "pics": [
+        {
+         "img": "g9c_numberline_ab005431",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. To truncate 3.78 to 1 decimal place, cut the number off after that digit and drop the rest.</p>"
+        },
+        {
+         "t": "<p>No rounding up.</p>"
+        },
+        {
+         "t": "<p>Step 2. Mark 3.78.</p>"
+        },
+        {
+         "t": "<p>Truncating always goes back to the left, to 3.7.</p>"
+        },
+        {
+         "t": "<p>Step 3. The <b>error</b> is the part that was cut off: 3.78 − 3.7 = 0.08.</p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 4: Truncating a number",
+       "pics": [
+        {
+         "img": "g9c_numberline_ab005431",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. To truncate 6.789 to 2 decimal places, cut the number off after that digit and drop the rest.</p>"
+        },
+        {
+         "t": "<p>No rounding up.</p>"
+        },
+        {
+         "t": "<p>Step 2. Mark 6.789.</p>"
+        },
+        {
+         "t": "<p>Truncating always goes back to the left, to 6.78.</p>"
+        },
+        {
+         "t": "<p>Step 3. The <b>error</b> is the part that was cut off: 6.789 − 6.78 = 0.009.</p>"
         }
        ]
       }
@@ -7137,7 +9416,7 @@
             ]
            ],
            "a": "3.7; error 0.08",
-           "img": "g9c_numberline_ab005431"
+           "img": "fb9_3_6_t4_0_2"
           },
           {
            "k": "wk",
@@ -7216,7 +9495,7 @@
             ]
            ],
            "a": "6.78; error 0.009",
-           "img": "g9c_numberline_ab005431"
+           "img": "fb9_3_6_t4_3_2"
           },
           {
            "k": "wk",
@@ -7589,7 +9868,7 @@
           },
           {
            "o": "w",
-           "t": "A fence is measured as 100 m but is really",
+           "t": "A fence is measured as 100 m but is really 98.6 m. Fencing",
            "x": 60,
            "y": 135,
            "s": 30,
@@ -7597,27 +9876,11 @@
           },
           {
            "o": "w",
-           "t": "98.6 m. Fencing costs Ksh 450 per metre. How",
+           "t": "costs Ksh 450 per metre. How much extra is paid?",
            "x": 60,
            "y": 169,
            "s": 30,
            "c": "yellow"
-          },
-          {
-           "o": "w",
-           "t": "much extra is paid?",
-           "x": 60,
-           "y": 203,
-           "s": 30,
-           "c": "yellow"
-          },
-          {
-           "o": "im",
-           "src": "g9c_numberline_ab005431",
-           "x": 850,
-           "y": 150,
-           "w": 380,
-           "h": 290
           }
          ],
          "clear": true
@@ -7629,8 +9892,8 @@
            "o": "w",
            "t": "Error = 100 − 98.6 = 1.4 m",
            "x": 90,
-           "y": 297,
-           "s": 30,
+           "y": 263,
+           "s": 34,
            "c": "blue"
           }
          ]
@@ -7642,8 +9905,8 @@
            "o": "w",
            "t": "Extra cost = 1.4 × 450",
            "x": 90,
-           "y": 338,
-           "s": 30,
+           "y": 312,
+           "s": 34,
            "c": "orange"
           }
          ]
@@ -7655,8 +9918,8 @@
            "o": "w",
            "t": "= 630",
            "x": 90,
-           "y": 379,
-           "s": 30,
+           "y": 361,
+           "s": 34,
            "c": "green"
           }
          ]
@@ -7668,8 +9931,8 @@
            "o": "w",
            "t": "Extra Ksh 630",
            "x": 90,
-           "y": 420,
-           "s": 30,
+           "y": 410,
+           "s": 34,
            "c": "pink"
           }
          ]
@@ -7680,8 +9943,8 @@
           {
            "o": "bx",
            "x": 70,
-           "y": 427,
-           "w": 740,
+           "y": 425,
+           "w": 1000,
            "h": 54,
            "c": "green"
           },
@@ -7689,8 +9952,8 @@
            "o": "w",
            "t": "Answer: Ksh 630",
            "x": 90,
-           "y": 467,
-           "s": 30,
+           "y": 465,
+           "s": 36,
            "c": "green"
           }
          ]
@@ -7960,6 +10223,128 @@
          ]
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Drawing example 1: Estimate and actual value",
+       "beats": [
+        {
+         "say": "Step 1. Draw a number line and mark the actual (true) value 98.6 m.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Estimate and actual value",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            658,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "ln",
+           "a": [
+            170,
+            310
+           ],
+           "b": [
+            1110,
+            310
+           ],
+           "c": "white"
+          },
+          {
+           "o": "dt",
+           "x": 550.0601421541824,
+           "y": 310,
+           "c": "green",
+           "r": 11
+          },
+          {
+           "o": "w",
+           "t": "actual 98.6",
+           "x": 550.0601421541824,
+           "y": 362,
+           "s": 30,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Mark the estimate or measured value 100 m.",
+         "ops": [
+          {
+           "o": "dt",
+           "x": 729.9398578458178,
+           "y": 310,
+           "c": "orange",
+           "r": 11
+          },
+          {
+           "o": "w",
+           "t": "estimate 100",
+           "x": 729.9398578458178,
+           "y": 270,
+           "s": 30,
+           "c": "orange",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. The error is the gap between them: 100 − 98.6 = 1.4 m. The estimate is an over-estimate.",
+         "ops": [
+          {
+           "o": "ar",
+           "a": [
+            550.0601421541824,
+            380
+           ],
+           "b": [
+            729.9398578458178,
+            380
+           ],
+           "c": "pink",
+           "width": 5
+          },
+          {
+           "o": "ar",
+           "a": [
+            729.9398578458178,
+            380
+           ],
+           "b": [
+            550.0601421541824,
+            380
+           ],
+           "c": "pink",
+           "width": 5
+          },
+          {
+           "o": "w",
+           "t": "error = 1.4",
+           "x": 640.0,
+           "y": 422,
+           "s": 34,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -8006,7 +10391,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 3",
-        "diagram": "g9c_numberline_ab005431",
+        "diagram": "fb9_3_6_t5_0_2",
         "alabel": "Answer",
         "steps": [
          {
@@ -8101,6 +10486,40 @@
        "steps": [
         {
          "t": "<div class=\"wk-q\"><i>Question</i><span>A shopkeeper rounds the bill Ksh 1 234.56 to the nearest Ksh 5.</span><span>Find the rounded bill and the error.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Drawing example 1: Estimate and actual value",
+       "pics": [
+        {
+         "img": "g9c_numberline_ab005431",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<p>Step 1. Draw a number line and mark the actual (true) value 98.6 m.</p>"
+        },
+        {
+         "t": "<p>Step 2. Mark the <b>estimate</b> or measured value 100 m.</p>"
+        },
+        {
+         "t": "<p>Step 3. The <b>error</b> is the gap between them: 100 − 98.6 = 1.4 m.</p>"
+        },
+        {
+         "t": "<p>The <b>estimate</b> is an over-estimate.</p>"
         }
        ]
       }
@@ -8199,7 +10618,7 @@
             ]
            ],
            "a": "Ksh 630",
-           "img": "g9c_numberline_ab005431"
+           "img": "fb9_3_6_t5_0_2"
           },
           {
            "k": "wk",

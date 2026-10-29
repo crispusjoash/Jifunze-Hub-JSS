@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_ss8
 
 ID, TITLE = "3-4", "Population Growth in Africa"
 KIQ = ["Why is it important to study demographic changes?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("The total number of people living in a place", "population"), ("An official count of the people in a country", "census"), ("The movement of people from one place to another", "migration"), ("The study of populations", "demography")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_ss8.GLOSS.get(ID, []), more_ss8.extend(ID, T), GAME, hero='amani')

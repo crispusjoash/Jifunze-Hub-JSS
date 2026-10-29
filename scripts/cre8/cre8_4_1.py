@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_cre8
 
 ID, TITLE = "4-1", "Teaching on Prayer"
 KIQ = ["How does the teaching of Jesus Christ on prayer help you in your day-to-day life?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("Talking and listening to God", "prayer"), ("A person who pretends to be good", "hypocrite"), ("Praying on behalf of others", "intercession"), ("Pardoning those who wrong us", "forgiveness")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='zuri')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_cre8.GLOSS.get(ID, []), more_cre8.extend(ID, T), GAME, hero='zuri')

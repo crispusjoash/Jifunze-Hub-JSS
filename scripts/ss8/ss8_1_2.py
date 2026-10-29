@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from swmod import *
+import more_ss8
 
 ID, TITLE = "1-2", "Self-Esteem Assessment"
 KIQ = ["How does self-esteem contribute to personal development?"]
@@ -34,4 +35,4 @@ T = [
 GAME = [("How we value and feel about ourselves", "self-esteem"), ("What we say to ourselves in our minds", "self-talk"), ("A poor opinion of oneself", "low self-esteem"), ("Speaking up for oneself respectfully", "assertiveness")]
 
 def module():
-    return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani')
+    return build(ID, TITLE, KIQ, OUT, GLOSS + more_ss8.GLOSS.get(ID, []), more_ss8.extend(ID, T), GAME, hero='amani')

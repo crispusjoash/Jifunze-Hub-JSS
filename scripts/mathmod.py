@@ -142,14 +142,14 @@ def _is_maths_caller():
     import inspect, os
     for fr in inspect.stack()[2:5]:
         f = fr.filename.replace(chr(92), '/')
-        if '/scripts/maths/' in f or '/scripts/maths8/' in f or f.endswith('/mathspec.py') or f.endswith('/mathmod.py'): return True
+        if '/scripts/maths/' in f or '/scripts/maths8/' in f or '/scripts/maths7/' in f or f.endswith('/mathspec.py') or f.endswith('/mathmod.py'): return True
         if f.endswith(('/swmod.py', '/build-lang.py')) or '/scripts/' in f: return False
     return False
 
 def assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EXAM, QZ, ROUNDS, hero='amani', groups=None, grade=9, maths=None):
     if maths is None: maths = _is_maths_caller()
     if maths:
-        add_worked(ID, OUT, NT, RV)
+        if grade != 7: add_worked(ID, OUT, NT, RV)      # Grade 7 modules carry their own worked examples (scripts/maths7/worked7*.py via mathspec.build); worked9 is keyed by the same ids
         import toolsreg; toolsreg.add(grade, ID, NT, RV, FRAMES)
     topics = []
     for i, (oid, otext) in enumerate(OUT):

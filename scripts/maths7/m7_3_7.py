@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from mathspec import *
+import more_m7
 
 ID, TITLE = '3-7', 'Money'
 KIQ = ['Why do we calculate profit, loss, discount and commission?', 'Where do we use bills, postal charges and mobile money?']
@@ -48,6 +49,9 @@ T = [
   quiz=[('m', 'Which is secret?', 'your PIN', ['your name', 'the amount', 'the date']), ('m', 'Balance Sh 1 000, send Sh 400 with Sh 12 fee. New balance:', 'Sh 588', ['Sh 600', 'Sh 612', 'Sh 400']), ('t', 'Mobile money services may charge fees.', True)])
 ]
 GAME = [('Money gained when SP is more than BP', 'profit'), ('A reduction in the price of goods', 'discount'), ('A payment to an agent for selling', 'commission'), ('A way of sending money using a phone', 'mobile money')]
+
+T = more_m7.extend(ID, T)
+GLOSS = GLOSS + more_m7.GLOSS.get(ID, [])
 
 def module():
     return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME)

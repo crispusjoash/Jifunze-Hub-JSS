@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from mathspec import *
+import more_m7
 
 ID, TITLE = '1-2', 'Factors'
 KIQ = ['Why do we find factors of numbers?', 'Where do we use factors, GCD and LCM in real life?']
@@ -41,6 +42,9 @@ T = [
   quiz=[('m', 'Events that repeat together again use the:', 'LCM', ['GCD', 'sum', 'difference']), ('m', 'The most equal packs from 18 and 27 items is:', '9', ['18', '3', '54']), ('t', 'GCD is used to share things into the biggest equal groups.', True)])
 ]
 GAME = [('A number that divides another exactly', 'factor'), ('Largest number dividing all given numbers', 'gcd'), ('Smallest number all given numbers divide into', 'lcm'), ('A factor that is a prime number', 'prime factor')]
+
+T = more_m7.extend(ID, T)
+GLOSS = GLOSS + more_m7.GLOSS.get(ID, [])
 
 def module():
     return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME)

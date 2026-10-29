@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from mathspec import *
+import more_m7
 
 ID, TITLE = '5-1', 'Data Handling'
 KIQ = ['Why do we collect and present data?', 'Where do we use data in real life?']
@@ -48,6 +49,9 @@ T = [
   quiz=[('m', 'On a travel graph a steeper line means:', 'a higher speed', ['a rest', 'a lower speed', 'no journey']), ('m', 'A travel graph shows distance against:', 'time', ['mass', 'colour', 'area']), ('t', 'A flat line on a travel graph shows the person has stopped.', True)])
 ]
 GAME = [('Facts and numbers collected', 'data'), ('How many times an item occurs', 'frequency'), ('A circle divided into sectors', 'pie chart'), ('A graph of distance against time', 'travel graph')]
+
+T = more_m7.extend(ID, T)
+GLOSS = GLOSS + more_m7.GLOSS.get(ID, [])
 
 def module():
     return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME)

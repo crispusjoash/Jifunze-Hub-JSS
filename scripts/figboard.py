@@ -345,3 +345,7 @@ try:
     import figboard6
     READERS += figboard6.READERS
 except ImportError: pass
+try:
+    import figboard7
+    READERS += figboard7.READERS
+except ImportError: pass

@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from mathspec import *
+import more_m7
 
 ID, TITLE = '2-1', 'Algebraic Expressions'
 KIQ = ['Why do we use letters to stand for numbers?', 'Where do we use algebraic expressions in real life?']
@@ -34,6 +35,9 @@ T = [
   quiz=[('m', 'If n = 3, then 4n − 2 =', '10', ['14', '5', '12']), ('m', 'Perimeter of a square of side s is:', '4s', ['s²', '2s', 's + 4']), ('t', 'Substitution means replacing letters with numbers.', True)])
 ]
 GAME = [('A letter that stands for a number', 'variable'), ('Terms with the same letters', 'like terms'), ('The number in front of a letter', 'coefficient'), ('To write in a shorter way by collecting like terms', 'simplify')]
+
+T = more_m7.extend(ID, T)
+GLOSS = GLOSS + more_m7.GLOSS.get(ID, [])
 
 def module():
     return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME)

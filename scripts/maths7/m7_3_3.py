@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from mathspec import *
+import more_m7
 
 ID, TITLE = '3-3', 'Area'
 KIQ = ['Why do we work out area?', 'Where do we use area in real life?']
@@ -41,6 +42,9 @@ T = [
   quiz=[('m', 'Area of a border is:', 'outer area − inner area', ['outer + inner', 'outer × inner', 'inner − outer']), ('m', 'A shape made of two rectangles of area 24 cm² and 16 cm² has area:', '40 cm²', ['8 cm²', '384 cm²', '20 cm²']), ('t', 'We can split a combined shape into simple shapes.', True)])
 ]
 GAME = [('The amount of surface a shape covers', 'area'), ('A unit equal to 10 000 square metres', 'hectare'), ('A shape with one pair of parallel sides', 'trapezium'), ('A parallelogram with four equal sides', 'rhombus')]
+
+T = more_m7.extend(ID, T)
+GLOSS = GLOSS + more_m7.GLOSS.get(ID, [])
 
 def module():
     return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME)

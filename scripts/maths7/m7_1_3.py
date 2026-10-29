@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from mathspec import *
+import more_m7
 
 ID, TITLE = '1-3', 'Fractions'
 KIQ = ['Why do we compare, add, subtract, multiply and divide fractions?', 'Where do we use fractions in real life?']
@@ -48,6 +49,9 @@ T = [
   quiz=[('m', 'In the sequence 1/4, 1/2, 3/4, the next term is:', '1', ['1 1/4', '7/8', '2']), ('m', '1/3 of Sh 60 is:', 'Sh 20', ['Sh 180', 'Sh 3', 'Sh 30']), ('t', 'A sequence can be made by multiplying by 1/2 each time.', True)])
 ]
 GAME = [('The top number of a fraction', 'numerator'), ('The bottom number of a fraction', 'denominator'), ('A fraction turned upside down', 'reciprocal'), ('Fractions with the same value', 'equivalent fractions')]
+
+T = more_m7.extend(ID, T)
+GLOSS = GLOSS + more_m7.GLOSS.get(ID, [])
 
 def module():
     return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME)

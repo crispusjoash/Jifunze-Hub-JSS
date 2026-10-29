@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from mathspec import *
+import more_m7
 
 ID, TITLE = '1-4', 'Decimals'
 KIQ = ['Where do we use decimals in real life?']
@@ -41,6 +42,9 @@ T = [
   quiz=[('m', '5 books cost Sh 12.50 each. The total is:', 'Sh 62.50', ['Sh 17.50', 'Sh 6.25', 'Sh 625']), ('m', '10.5 ÷ 3 =', '3.5', ['35', '7.5', '0.35']), ('t', 'Decimals are used in prices.', True)])
 ]
 GAME = [('A number with a decimal point', 'decimal'), ('The first place after the decimal point', 'tenths'), ('The second place after the decimal point', 'hundredths'), ('The dot in 3.25', 'decimal point')]
+
+T = more_m7.extend(ID, T)
+GLOSS = GLOSS + more_m7.GLOSS.get(ID, [])
 
 def module():
     return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME)

@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from mathspec import *
+import more_m7
 
 ID, TITLE = '3-4', 'Volume and Capacity'
 KIQ = ['Why do we measure volume and capacity?', 'Where do we use volume and capacity in real life?']
@@ -41,6 +42,9 @@ T = [
   quiz=[('m', 'A tank 100 cm × 100 cm × 100 cm holds:', '1 000 litres', ['100 litres', '10 litres', '1 litre']), ('m', 'A 2 litre bottle fills how many 200 ml cups?', '10', ['100', '2', '20']), ('t', 'To find capacity we first find the volume.', True)])
 ]
 GAME = [('The space an object takes up', 'volume'), ('How much liquid a container can hold', 'capacity'), ('A solid like a box with six rectangular faces', 'cuboid'), ('A unit equal to 1 000 cm³', 'litre')]
+
+T = more_m7.extend(ID, T)
+GLOSS = GLOSS + more_m7.GLOSS.get(ID, [])
 
 def module():
     return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME)

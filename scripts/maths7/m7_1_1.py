@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from mathspec import *
+import more_m7
 
 ID, TITLE = '1-1', 'Whole Numbers'
 KIQ = ['Why do we write numbers in words and symbols?', 'Where do we use whole numbers in real life?']
@@ -49,6 +50,9 @@ T = [
   quiz=[('m', '6 + 2 × 5 =', '16', ['40', '30', '26']), ('m', 'The next number in 5, 10, 20, 40 is:', '80', ['50', '60', '45']), ('t', 'Multiplication is done before addition.', True)])
 ]
 GAME = [('The value a digit has by its position', 'place value'), ('A number with exactly two factors', 'prime number'), ('A list of numbers that follow a rule', 'sequence'), ('Changing a number to the nearest hundred, for example', 'rounding off')]
+
+T = more_m7.extend(ID, T)
+GLOSS = GLOSS + more_m7.GLOSS.get(ID, [])
 
 def module():
     return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME)

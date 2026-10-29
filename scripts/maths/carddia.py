@@ -440,6 +440,8 @@ FORM.update({
 def spec(grade, mid, t, q='', ans='', name=''):
     """the diagram for one worked example (or, with q='', for the topic)"""
     txt = q + ' ' + ans
+    if grade == 7:
+        import carddia7; return carddia7.spec7(mid, t, q, ans, name)
     if grade == 9:
         if mid == '1-1': j = _jumps(q) or _jumps(ans); return ('numberline', j) if j else ('numberline', dict(lo=-8, hi=8, points=[(-3, M + '3'), (4, '4')]))
         if mid == '2-3':
@@ -657,6 +659,8 @@ def _axis_spec(q):
 def example_extra(grade, mid, q):
     """a per-example diagram (gen, args) for scale, data and graph questions; None when the question has none"""
     if not q: return None
+    if grade == 7:
+        import carddia7; return carddia7.example_extra7(mid, q)
     if (grade, mid) == (9, '4-1') and re.search(r'scale|axis', q):
         a_ = _axis_spec(q)
         if a_: return ('scalebar', dict(cm=a_['cm'], per=a_['per'], unit=a_['unit'] or 'units', real=None))

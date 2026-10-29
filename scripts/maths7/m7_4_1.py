@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from mathspec import *
+import more_m7
 
 ID, TITLE = '4-1', 'Angles'
 KIQ = ['How are angles related in lines, shapes and polygons?', 'Where do we use angles in real life?']
@@ -41,6 +42,9 @@ T = [
   quiz=[('m', 'Sum of interior angles of a quadrilateral:', '360°', ['180°', '540°', '720°']), ('m', 'Each exterior angle of a regular pentagon:', '72°', ['108°', '60°', '90°']), ('t', 'Exterior angles of a polygon add up to 360°.', True)])
 ]
 GAME = [('A line that crosses two other lines', 'transversal'), ('Lines that never meet', 'parallel lines'), ('A closed shape with straight sides', 'polygon'), ('An angle inside a polygon', 'interior angle')]
+
+T = more_m7.extend(ID, T)
+GLOSS = GLOSS + more_m7.GLOSS.get(ID, [])
 
 def module():
     return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME)

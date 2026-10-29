@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from mathspec import *
+import more_m7
 
 ID, TITLE = '2-3', 'Linear Inequalities'
 KIQ = ['Why do we use inequalities?', 'Where do we use inequalities in real life?']
@@ -45,6 +46,9 @@ T = [
   quiz=[('m', '"Spend not more than Sh 500" is:', 's ≤ 500', ['s ≥ 500', 's > 500', 's = 500']), ('m', 'A hall holds at most 200. A group of 45 is already in. At most how many more?', '155', ['245', '200', '165']), ('t', 'Inequalities can describe limits such as capacity.', True)])
 ]
 GAME = [('A statement comparing two unequal quantities', 'inequality'), ('A line with numbers marked in order', 'number line'), ('Shows an end number is not included', 'open circle'), ('Two inequalities joined together', 'compound inequality')]
+
+T = more_m7.extend(ID, T)
+GLOSS = GLOSS + more_m7.GLOSS.get(ID, [])
 
 def module():
     return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME)

@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from mathspec import *
+import more_m7
 
 ID, TITLE = '4-2', 'Geometrical Constructions'
 KIQ = ['How do we construct angles, triangles and circles accurately?', 'Where do we use geometrical constructions in real life?']
@@ -38,6 +39,9 @@ T = [
   quiz=[('m', 'The compasses are set to the:', 'radius', ['diameter', 'circumference', 'area']), ('m', 'A circle with radius 2.5 cm has a diameter of:', '5 cm', ['2.5 cm', '10 cm', '1.25 cm']), ('t', 'A circle can be drawn with a pair of compasses.', True)])
 ]
 GAME = [('An instrument for measuring angles', 'protractor'), ('An instrument for drawing circles', 'compasses'), ('To divide into two equal parts', 'bisect'), ('Part of a circle drawn as a curve', 'arc')]
+
+T = more_m7.extend(ID, T)
+GLOSS = GLOSS + more_m7.GLOSS.get(ID, [])
 
 def module():
     return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME)

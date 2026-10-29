@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from mathspec import *
+import more_m7
 
 ID, TITLE = '2-2', 'Linear Equations'
 KIQ = ['Why do we form and solve linear equations?', 'Where do we use linear equations in real life?']
@@ -34,6 +35,9 @@ T = [
   quiz=[('m', 'Three times a number is 27. The number is:', '9', ['24', '81', '30']), ('m', 'If 2x + 5 = 17 then x =', '6', ['11', '22', '5']), ('t', 'We should check an answer by substituting it back.', True)])
 ]
 GAME = [('A statement that two expressions are equal', 'equation'), ('The letter whose value we want to find', 'unknown'), ('To find the value that makes it true', 'solve'), ('The operation that undoes another', 'inverse operation')]
+
+T = more_m7.extend(ID, T)
+GLOSS = GLOSS + more_m7.GLOSS.get(ID, [])
 
 def module():
     return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME)

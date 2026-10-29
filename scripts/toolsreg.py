@@ -2,7 +2,7 @@
 as the first board of 'Watch and learn' and as step pictures in the revision notes.   add(grade, module id, NT, RV, FRAMES) is called by mathmod.assemble."""
 import os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
-TOOLS = {(8, '4-1'), (8, '4-3'), (8, '3-1'), (9, '4-2'), (9, '4-3'), (9, '4-4')}
+TOOLS = {(7, '4-2'), (8, '4-1'), (8, '4-3'), (8, '3-1'), (9, '4-2'), (9, '4-3'), (9, '4-4')}
 def add(grade, ID, NT, RV, FRAMES):
     if (grade, ID) not in TOOLS: return
     import instruments, mathdraw

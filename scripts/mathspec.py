@@ -113,7 +113,7 @@ def build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani'):
             if short != say: bb['full'] = say
             bs.append(bb)
         NT[k] = [board(t['name'], bs)]
-        if t.get('worked'): wb = worked_board(t['name'], t['worked'], plot=(ID in PLOT_MODS), figs=example_figs(GRADE, ID, i + 1, t['name'], t['worked'])); WKREG[id(wb)] = t['worked']; NT[k].append(wb); NT[k] += drawn_boards(GRADE, ID, i + 1, t['worked'])
+        if t.get('worked'): wb = worked_board(t['name'], t['worked'], plot=(GRADE == 8 and ID in PLOT_MODS), figs=example_figs(GRADE, ID, i + 1, t['name'], t['worked'])); WKREG[id(wb)] = t['worked']; NT[k].append(wb); NT[k] += drawn_boards(GRADE, ID, i + 1, t['worked'])
         PR[k] = solve(t['name'], [P_(q, a, h, w) for q, a, h, w in t['prac']])
         revs = t['revs'] if 'revs' in t else [t['rev']]
         sec = []
@@ -131,7 +131,7 @@ def build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani'):
             else: qs.append(tf(t['name'], q[1], q[2]))
         QZ[k] = qs
     try:
-        import drawreg
+        drawreg = __import__('drawreg7' if GRADE == 7 else 'drawreg')
         from mathdraw import frames
         cut = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'art', 'web', 'cut')
         for ti, fs in drawreg.REG.get(ID, {}).items():

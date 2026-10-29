@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from mathspec import *
+import more_m7
 
 ID, TITLE = '3-5', 'Time, Distance and Speed'
 KIQ = ['How are time, distance and speed related?', 'Where do we use time, distance and speed in real life?']
@@ -41,6 +42,9 @@ T = [
   quiz=[('m', 'Average speed is found by:', 'total distance ÷ total time', ['adding the speeds', 'time ÷ distance', 'speed × time']), ('m', 'A train leaves at 09:00 and takes 3 h 20 min. It arrives at:', '12:20', ['12:00', '13:20', '11:40']), ('t', 'We can find travel time from distance and speed.', True)])
 ]
 GAME = [('The distance covered in one unit of time', 'speed'), ('Total distance divided by total time', 'average speed'), ('A clock that uses 0 to 24 hours', '24-hour clock'), ('A unit of speed written km/h', 'kilometres per hour')]
+
+T = more_m7.extend(ID, T)
+GLOSS = GLOSS + more_m7.GLOSS.get(ID, [])
 
 def module():
     return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME)

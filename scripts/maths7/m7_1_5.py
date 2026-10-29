@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from mathspec import *
+import more_m7
 
 ID, TITLE = '1-5', 'Squares and Square Roots'
 KIQ = ['How do we work out squares and square roots?', 'Where do we use squares and square roots in real life?']
@@ -34,6 +35,9 @@ T = [
   quiz=[('m', 'A square of area 100 cm² has side:', '10 cm', ['50 cm', '25 cm', '1 000 cm']), ('m', 'A square of side 12 cm has area:', '144 cm²', ['48 cm²', '24 cm²', '122 cm²']), ('t', 'We find the side of a square by taking the square root of its area.', True)])
 ]
 GAME = [('A number multiplied by itself', 'square'), ('The opposite of squaring', 'square root'), ('A number with a whole number square root', 'perfect square'), ('A method that pairs prime factors', 'factor method')]
+
+T = more_m7.extend(ID, T)
+GLOSS = GLOSS + more_m7.GLOSS.get(ID, [])
 
 def module():
     return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME)

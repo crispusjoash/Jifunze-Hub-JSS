@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from mathspec import *
+import more_m7
 
 ID, TITLE = '3-2', 'Length'
 KIQ = ['Why do we measure length in different units?', 'Where do we use length in real life?']
@@ -41,6 +42,9 @@ T = [
   quiz=[('m', 'Circumference C of a circle with d = 7 cm (π = 22/7):', '22 cm', ['44 cm', '154 cm', '11 cm']), ('m', 'Radius is:', 'half the diameter', ['twice the diameter', 'the same as diameter', 'a third of diameter']), ('t', 'C = πd.', True)])
 ]
 GAME = [('The distance around a plane figure', 'perimeter'), ('The distance around a circle', 'circumference'), ('Half the diameter', 'radius'), ('About 3.14', 'pi')]
+
+T = more_m7.extend(ID, T)
+GLOSS = GLOSS + more_m7.GLOSS.get(ID, [])
 
 def module():
     return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME)

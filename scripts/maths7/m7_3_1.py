@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from mathspec import *
+import more_m7
 
 ID, TITLE = '3-1', 'Pythagorean Relationship'
 KIQ = ['How are the sides of a right-angled triangle related?', 'Where do we use the Pythagorean relationship in real life?']
@@ -34,6 +35,9 @@ T = [
   quiz=[('m', 'The hypotenuse when the sides are 6 and 8 is:', '10', ['14', '48', '2']), ('m', 'If c = 5 and a = 3, then b =', '4', ['2', '8', '16']), ('t', 'To find a shorter side we subtract the squares.', True)])
 ]
 GAME = [('The longest side of a right-angled triangle', 'hypotenuse'), ('A triangle with a 90 degree angle', 'right-angled triangle'), ('Three whole numbers like 3, 4, 5', 'pythagorean triple'), ('The angle of 90 degrees', 'right angle')]
+
+T = more_m7.extend(ID, T)
+GLOSS = GLOSS + more_m7.GLOSS.get(ID, [])
 
 def module():
     return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME)

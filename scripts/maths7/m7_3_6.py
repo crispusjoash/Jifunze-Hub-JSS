@@ -2,6 +2,7 @@
 import sys, os
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'))
 from mathspec import *
+import more_m7
 
 ID, TITLE = '3-6', 'Temperature'
 KIQ = ['Why do we measure temperature?', 'Where do we use temperature in real life?']
@@ -41,6 +42,9 @@ T = [
   quiz=[('m', 'A day with a maximum of 25 °C and a minimum of 11 °C has a range of:', '14 °C', ['36 °C', '11 °C', '25 °C']), ('m', 'A fever is a body temperature above:', '38 °C', ['30 °C', '20 °C', '100 °C']), ('t', 'Temperature usually falls as we climb higher.', True)])
 ]
 GAME = [('How hot or cold something is', 'temperature'), ('An instrument for measuring temperature', 'thermometer'), ('A unit of temperature written K', 'kelvin'), ('Water turns to ice at this temperature', 'freezing point')]
+
+T = more_m7.extend(ID, T)
+GLOSS = GLOSS + more_m7.GLOSS.get(ID, [])
 
 def module():
     return build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME)

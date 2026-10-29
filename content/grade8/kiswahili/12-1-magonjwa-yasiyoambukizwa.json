@@ -81,7 +81,7 @@
        "title": "Kusikiliza kwa Makini",
        "beats": [
         {
-         "say": "Tazama picha: Kusikiliza, Stetoskopu. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Stetoskopu. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -106,25 +106,8 @@
           },
           {
            "o": "im",
-           "src": "x_ear",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Kusikiliza",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
            "src": "x_stethoscope",
-           "x": 650,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -132,7 +115,7 @@
           {
            "o": "w",
            "t": "Stetoskopu",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -263,7 +246,7 @@
          "full": "Magonjwa kama kisukari na shinikizo la damu mara nyingi hutokana na lishe mbaya, kukosa mazoezi na msongo wa mawazo. Kinga ni lishe bora, mazoezi, kulala vya kutosha na kuepuka sigara na pombe. Baada ya kusikiliza, rudia mambo makuu kwa maneno yako na ujibu maswali."
         },
         {
-         "say": "Picha za sehemu hii: Taji, Kisu.",
+         "say": "Picha za sehemu hii: Ubongo.",
          "ops": [
           {
            "o": "w",
@@ -288,33 +271,16 @@
           },
           {
            "o": "im",
-           "src": "x_crown",
-           "x": 70,
+           "src": "x_brain",
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Taji",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_knife",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Kisu",
-           "x": 930.0,
+           "t": "Ubongo",
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -546,30 +512,16 @@
         {
          "img": "x_ear",
          "label": "Kusikiliza",
-         "x": 30,
-         "y": 26,
-         "w": 260
+         "x": 20,
+         "y": 70,
+         "w": 290
         },
         {
          "img": "x_stethoscope",
          "label": "Stetoskopu",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
-         "img": "x_qmark",
-         "label": "Swali",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_crown",
-         "label": "Taji",
-         "x": 350,
-         "y": 240,
-         "w": 260
+         "x": 330,
+         "y": 70,
+         "w": 290
         }
        ],
        "steps": [
@@ -607,7 +559,7 @@
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Swali</i><span>Sikiliza: \"Kisukari husababishwa na mlo mbaya.\" Sababu ni nini?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Sikiliza: \"Kisukari husababishwa na mlo mbaya.\" Sababu ni nini?</span></div><p class=\"wk-go\"><b>Tufuate hatua kwa hatua kutatua swali hili.</b></p>"
         }
        ],
        "worked": 1
@@ -631,7 +583,7 @@
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Swali</i><span>Taja ugonjwa mmoja usioambukizwa.</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Taja ugonjwa mmoja usioambukizwa.</span></div><p class=\"wk-go\"><b>Tufuate hatua kwa hatua kutatua swali hili.</b></p>"
         }
        ],
        "worked": 1
@@ -740,10 +692,6 @@
            "cap": "Picha: Kusikiliza kwa makini",
            "imgs": [
             {
-             "img": "x_ear",
-             "cap": "Kusikiliza"
-            },
-            {
              "img": "x_stethoscope",
              "cap": "Stetoskopu"
             }
@@ -763,22 +711,6 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Visababishi na kinga.</b> Magonjwa kama kisukari na shinikizo la damu mara nyingi hutokana na lishe mbaya, kukosa mazoezi na msongo wa mawazo. Kinga ni lishe bora, mazoezi, kulala vya kutosha na kuepuka sigara na pombe. Baada ya kusikiliza, rudia mambo makuu kwa maneno yako na ujibu maswali."
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Picha: Visababishi na kinga",
-           "imgs": [
-            {
-             "img": "x_crown",
-             "cap": "Taji"
-            },
-            {
-             "img": "x_knife",
-             "cap": "Kisu"
-            }
-           ]
           },
           {
            "k": "ul",
@@ -913,68 +845,6 @@
        "title": "Kusoma kwa Ufasaha",
        "beats": [
         {
-         "say": "Tazama picha: Kitabu kilichofunguliwa, Mlo kamili. Zinaonyesha mifano halisi inayohusiana na mada hii.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Kusoma kwa Ufasaha",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            514,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_openbook",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Kitabu kilichofunguliwa",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_plate",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Mlo kamili",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
-        {
          "say": "Kusoma kwa ufasaha kunahitaji kasi ifaayo, matamshi sahihi, kiimbo na kuzingatia alama za uakifishaji. Unaposoma kifungu kuhusu afya, tamka maneno kama virutubisho, kisukari na shinikizo wazi, na usome sentensi kwa mtiririko.",
          "ops": [
           {
@@ -1093,7 +963,7 @@
          "clear": true
         },
         {
-         "say": "Picha za sehemu hii: Kalenda, Kioo cha kukuzia.",
+         "say": "Picha za sehemu hii: Kioo cha kukuzia.",
          "ops": [
           {
            "o": "w",
@@ -1118,25 +988,8 @@
           },
           {
            "o": "im",
-           "src": "x_calendar",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Kalenda",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
            "src": "x_magnifier",
-           "x": 650,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -1144,7 +997,7 @@
           {
            "o": "w",
            "t": "Kioo cha kukuzia",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1415,30 +1268,9 @@
         {
          "img": "x_openbook",
          "label": "Kitabu kilichofunguliwa",
-         "x": 30,
-         "y": 26,
-         "w": 260
-        },
-        {
-         "img": "x_plate",
-         "label": "Mlo kamili",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
-         "img": "x_brain",
-         "label": "Ubongo",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_calendar",
-         "label": "Kalenda",
-         "x": 350,
-         "y": 240,
-         "w": 260
+         "x": 110,
+         "y": 30,
+         "w": 420
         }
        ],
        "steps": [
@@ -1481,7 +1313,7 @@
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Swali</i><span>Soma kwa ufasaha: \"Mboga huimarisha kinga ya mwili.\" Taja kinachofanya usomaji kuwa fasaha.</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Soma kwa ufasaha: \"Mboga huimarisha kinga ya mwili.\" Taja kinachofanya usomaji kuwa fasaha.</span></div><p class=\"wk-go\"><b>Tufuate hatua kwa hatua kutatua swali hili.</b></p>"
         }
        ],
        "worked": 1
@@ -1509,7 +1341,7 @@
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Swali</i><span>Maneno 100 kwa dakika 2.</span><span>Maneno kwa dakika?</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Maneno 100 kwa dakika 2.</span><span>Maneno kwa dakika?</span></div><p class=\"wk-go\"><b>Tufuate hatua kwa hatua kutatua swali hili.</b></p>"
         }
        ],
        "worked": 1
@@ -1580,22 +1412,6 @@
            "p": "<b>Ufasaha.</b> Kusoma kwa ufasaha kunahitaji kasi ifaayo, matamshi sahihi, kiimbo na kuzingatia alama za uakifishaji. Unaposoma kifungu kuhusu afya, tamka maneno kama virutubisho, kisukari na shinikizo wazi, na usome sentensi kwa mtiririko."
           },
           {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Picha: Ufasaha",
-           "imgs": [
-            {
-             "img": "x_openbook",
-             "cap": "Kitabu kilichofunguliwa"
-            },
-            {
-             "img": "x_plate",
-             "cap": "Mlo kamili"
-            }
-           ]
-          },
-          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -1616,10 +1432,6 @@
            "apic": 1,
            "cap": "Picha: Mazoezi ya ufasaha",
            "imgs": [
-            {
-             "img": "x_calendar",
-             "cap": "Kalenda"
-            },
             {
              "img": "x_magnifier",
              "cap": "Kioo cha kukuzia"
@@ -1772,68 +1584,6 @@
        "title": "Insha za Kiuamilifu: Hotuba ya Kutoa Ufafanuzi",
        "beats": [
         {
-         "say": "Tazama picha: Mzungumzaji jukwaani, Kipaza sauti. Zinaonyesha mifano halisi inayohusiana na mada hii.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Insha za Kiuamilifu: Hotuba ya Kutoa Ufafanuzi",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            1225,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_podium",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Mzungumzaji jukwaani",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_megaphone",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Kipaza sauti",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
-        {
          "say": "Hotuba ya kutoa ufafanuzi inaeleza jambo kwa undani kwa hadhira. Ina salamu, utangulizi, ufafanuzi wenye hoja na mifano, hitimisho na shukrani. Mfano: Waheshimiwa wageni, leo nitafafanua kuhusu magonjwa yasiyoambukizwa.",
          "ops": [
           {
@@ -1953,7 +1703,7 @@
          "full": "Katika ufafanuzi, eleza maana ya jambo, visababishi, dalili na kinga, ukitumia mifano. Mfano: Kisukari ni ugonjwa wa sukari nyingi mwilini. Husababishwa na lishe mbaya. Dalili ni kiu na kukojoa mara kwa mara. Kinga ni mazoezi na lishe bora. Maliza kwa Asanteni kwa kunisikiliza."
         },
         {
-         "say": "Picha za sehemu hii: Taji, Kisu.",
+         "say": "Picha za sehemu hii: Taji.",
          "ops": [
           {
            "o": "w",
@@ -1979,7 +1729,7 @@
           {
            "o": "im",
            "src": "x_crown",
-           "x": 70,
+           "x": 360,
            "y": 140,
            "w": 560,
            "h": 290
@@ -1987,24 +1737,7 @@
           {
            "o": "w",
            "t": "Taji",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_knife",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Kisu",
-           "x": 930.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2415,30 +2148,9 @@
         {
          "img": "x_podium",
          "label": "Mzungumzaji jukwaani",
-         "x": 30,
-         "y": 26,
-         "w": 260
-        },
-        {
-         "img": "x_megaphone",
-         "label": "Kipaza sauti",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
-         "img": "x_bubble",
-         "label": "Mazungumzo",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_crown",
-         "label": "Taji",
-         "x": 350,
-         "y": 240,
-         "w": 260
+         "x": 110,
+         "y": 30,
+         "w": 420
         }
        ],
        "steps": [
@@ -2487,7 +2199,7 @@
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Swali</i><span>Andika hotuba ya kufafanua kisukari: sehemu tatu.</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Andika hotuba ya kufafanua kisukari: sehemu tatu.</span></div><p class=\"wk-go\"><b>Tufuate hatua kwa hatua kutatua swali hili.</b></p>"
         }
        ],
        "worked": 1
@@ -2515,7 +2227,7 @@
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Swali</i><span>Andika sentensi ya kufafanua.</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Andika sentensi ya kufafanua.</span></div><p class=\"wk-go\"><b>Tufuate hatua kwa hatua kutatua swali hili.</b></p>"
         }
        ],
        "worked": 1
@@ -2586,22 +2298,6 @@
            "p": "<b>Sehemu za hotuba.</b> Hotuba ya kutoa ufafanuzi inaeleza jambo kwa undani kwa hadhira. Ina salamu, utangulizi, ufafanuzi wenye hoja na mifano, hitimisho na shukrani. Mfano: Waheshimiwa wageni, leo nitafafanua kuhusu magonjwa yasiyoambukizwa."
           },
           {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Picha: Sehemu za hotuba",
-           "imgs": [
-            {
-             "img": "x_podium",
-             "cap": "Mzungumzaji jukwaani"
-            },
-            {
-             "img": "x_megaphone",
-             "cap": "Kipaza sauti"
-            }
-           ]
-          },
-          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -2615,22 +2311,6 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Kufafanua.</b> Katika ufafanuzi, eleza maana ya jambo, visababishi, dalili na kinga, ukitumia mifano. Mfano: Kisukari ni ugonjwa wa sukari nyingi mwilini. Husababishwa na lishe mbaya. Dalili ni kiu na kukojoa mara kwa mara. Kinga ni mazoezi na lishe bora. Maliza kwa Asanteni kwa kunisikiliza."
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Picha: Kufafanua",
-           "imgs": [
-            {
-             "img": "x_crown",
-             "cap": "Taji"
-            },
-            {
-             "img": "x_knife",
-             "cap": "Kisu"
-            }
-           ]
           },
           {
            "k": "ul",
@@ -2777,68 +2457,6 @@
        "title": "Aina za Sentensi: Sentensi Changamano",
        "beats": [
         {
-         "say": "Tazama picha: Penseli, Mazungumzo. Zinaonyesha mifano halisi inayohusiana na mada hii.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Aina za Sentensi: Sentensi Changamano",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            997,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_pencil",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Penseli",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_bubble",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Mazungumzo",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
-        {
          "say": "Sentensi changamano ina kishazi huru na kishazi tegemezi. Kishazi huru kina maana kamili: Mgonjwa alipona. Kishazi tegemezi hakina maana kamili peke yake: ambaye alikula vizuri. Pamoja: Mgonjwa ambaye alikula vizuri alipona.",
          "ops": [
           {
@@ -2956,51 +2574,6 @@
          ],
          "clear": true,
          "full": "Viunganishi vya sentensi changamano ni ambaye, ambao, ambacho, ili, kwamba, kwa sababu, ingawa na kama. Mifano: Alifanya mazoezi ili awe na afya. Anajua kwamba sigara ni hatari. Ingawa alikuwa amechoka, alikimbia. Tunga sentensi changamano kuhusu afya."
-        },
-        {
-         "say": "Picha za sehemu hii: Penseli.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Viunganishi",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            337,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_pencil",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Penseli",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -3250,23 +2823,9 @@
         {
          "img": "x_pencil",
          "label": "Penseli",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_bubble",
-         "label": "Mazungumzo",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_justice",
-         "label": "Mizani ya haki",
-         "x": 175,
-         "y": 240,
-         "w": 290
+         "x": 110,
+         "y": 30,
+         "w": 420
         }
        ],
        "steps": [
@@ -3311,7 +2870,7 @@
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Swali</i><span>Tambua sentensi changamano: \"Mtoto aliyecheza amechoka kwa sababu mchezo ulikuwa mrefu.\"</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Tambua sentensi changamano: \"Mtoto aliyecheza amechoka kwa sababu mchezo ulikuwa mrefu.\"</span></div><p class=\"wk-go\"><b>Tufuate hatua kwa hatua kutatua swali hili.</b></p>"
         }
        ],
        "worked": 1
@@ -3339,7 +2898,7 @@
        },
        "steps": [
         {
-         "t": "<div class=\"wk-q\"><i>Swali</i><span>Tunga sentensi changamano kuhusu afya.</span></div><p class=\"wk-go\"><b>Soma hatua za utatuzi upande wa kulia.</b></p>"
+         "t": "<div class=\"wk-q\"><i>Swali</i><span>Tunga sentensi changamano kuhusu afya.</span></div><p class=\"wk-go\"><b>Tufuate hatua kwa hatua kutatua swali hili.</b></p>"
         }
        ],
        "worked": 1
@@ -3437,37 +2996,9 @@
            "p": "<b>Sentensi changamano.</b> Sentensi changamano ina kishazi huru na kishazi tegemezi. Kishazi huru kina maana kamili: Mgonjwa alipona. Kishazi tegemezi hakina maana kamili peke yake: ambaye alikula vizuri. Pamoja: Mgonjwa ambaye alikula vizuri alipona."
           },
           {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Picha: Sentensi changamano",
-           "imgs": [
-            {
-             "img": "x_pencil",
-             "cap": "Penseli"
-            },
-            {
-             "img": "x_bubble",
-             "cap": "Mazungumzo"
-            }
-           ]
-          },
-          {
            "k": "p",
            "auto": 1,
            "p": "<b>Viunganishi.</b> Viunganishi vya sentensi changamano ni ambaye, ambao, ambacho, ili, kwamba, kwa sababu, ingawa na kama. Mifano: Alifanya mazoezi ili awe na afya. Anajua kwamba sigara ni hatari. Ingawa alikuwa amechoka, alikimbia. Tunga sentensi changamano kuhusu afya."
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Picha: Viunganishi",
-           "imgs": [
-            {
-             "img": "x_pencil",
-             "cap": "Penseli"
-            }
-           ]
           },
           {
            "k": "ul",

@@ -6,8 +6,8 @@ import os, re, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE); sys.path.insert(0, os.path.join(HERE, 'maths'))
 import carddia
 
-LBL = {'en': dict(ex='Worked example %d of %d', q='Question', step='Step', ans='Answer', read='Read the question carefully, then follow each step.', study='Study the working on the right.', intro='Now let us solve problems'),
-       'sw': dict(ex='Mfano %d%.0s', q='Swali', step='Hatua', ans='Jibu', read='Soma swali kwa makini, kisha fuata kila hatua.', study='Soma hatua za utatuzi upande wa kulia.', intro='Sasa tutatue maswali')}
+LBL = {'en': dict(ex='Worked example %d of %d', q='Question', step='Step', ans='Answer', read='Read the question carefully, then follow each step.', study='Let us work through it step by step.', intro='Now let us solve problems'),
+       'sw': dict(ex='Mfano %d%.0s', q='Swali', step='Hatua', ans='Jibu', read='Soma swali kwa makini, kisha fuata kila hatua.', study='Tufuate hatua kwa hatua kutatua swali hili.', intro='Sasa tutatue maswali')}
 
 def _plain(t):
     t = re.sub(r'\\f\{([^|]*)\|([^}]*)\}', r'\1/\2', t)

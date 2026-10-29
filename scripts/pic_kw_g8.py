@@ -125,7 +125,8 @@ KW = {
  'wallet': 'wallet money cash spend budget income pesa',
  'receipt': 'receipt invoice voucher bill payment risiti',
  'soap': 'soap wash hygiene clean sanitiz sabuni',
- 'brain': 'brain think mind mental emotion stress ubongo hisia',
+ # Keep the anatomy/mental-health cue specific; generic reading and grammar text often says "think" or "feel".
+ 'brain': 'brain brainstem cerebrum cerebellum mental stress anxiety ubongo msongo',
  'bone': 'bone skeleton fracture mfupa',
  'lungs': 'lung breath respiratory pulmonary mapafu',
  'tooth': 'tooth teeth dental jino meno',

@@ -75,7 +75,7 @@
        "title": "Sources of Electricity",
        "beats": [
         {
-         "say": "Look at these pictures: Battery, Turbine, Atom. They show real examples that connect to this topic.",
+         "say": "Look at these pictures: Battery, Turbine, Electrical appliances. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -134,7 +134,7 @@
           },
           {
            "o": "im",
-           "src": "x_atom",
+           "src": "x_s7_appliances",
            "x": 860,
            "y": 140,
            "w": 400,
@@ -142,7 +142,7 @@
           },
           {
            "o": "w",
-           "t": "Atom",
+           "t": "Electrical appliances",
            "x": 1060.0,
            "y": 470,
            "s": 34,
@@ -272,6 +272,68 @@
          ],
          "clear": true,
          "full": "Non-renewable sources run out: fossil fuels (coal, petroleum) and natural gas are burned to heat water into steam that turns turbines; nuclear power uses the heat of uranium atoms. Burning fossil fuels pollutes the air. Cells and batteries make electricity from chemicals and are used for torches, radios and phones. Use electricity wisely and switch off unused appliances."
+        },
+        {
+         "say": "Pictures for this part: Causes of soil pollution, Lightning.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Non-renewable sources and cells",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            844,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_soilpoll",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Causes of soil pollution",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_lightning",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Lightning",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       }
@@ -287,25 +349,32 @@
        "title": "Sources of Electricity",
        "pics": [
         {
-         "img": "x_sun",
-         "label": "Sun",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "img": "x_battery",
+         "label": "Battery",
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_atom",
-         "label": "Atom",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "img": "x_turbine",
+         "label": "Turbine",
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
-         "img": "x_wind",
-         "label": "Wind",
-         "x": 175,
+         "img": "x_ag7_soilpoll",
+         "label": "Causes of soil pollution",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_boat",
+         "label": "Boat on the waves",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -462,12 +531,12 @@
            "cap": "Pictures: Renewable sources",
            "imgs": [
             {
-             "img": "x_sun",
-             "cap": "Sun"
+             "img": "x_battery",
+             "cap": "Battery"
             },
             {
-             "img": "x_wind",
-             "cap": "Wind"
+             "img": "x_turbine",
+             "cap": "Turbine"
             }
            ]
           },
@@ -493,8 +562,12 @@
            "cap": "Pictures: Non-renewable sources and cells",
            "imgs": [
             {
-             "img": "x_turbine",
-             "cap": "Turbine"
+             "img": "x_ag7_soilpoll",
+             "cap": "Causes of soil pollution"
+            },
+            {
+             "img": "x_lightning",
+             "cap": "Lightning"
             }
            ]
           },
@@ -596,7 +669,7 @@
        "title": "Simple Electric Circuits",
        "beats": [
         {
-         "say": "Look at these pictures: Battery, Copper wire. They show real examples that connect to this topic.",
+         "say": "Look at these pictures: A simple electric circuit, Battery, Properties of materials. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -621,16 +694,16 @@
           },
           {
            "o": "im",
-           "src": "x_battery",
-           "x": 70,
+           "src": "x_s7_circuit",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Battery",
-           "x": 350.0,
+           "t": "A simple electric circuit",
+           "x": 220.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -638,16 +711,33 @@
           },
           {
            "o": "im",
-           "src": "x_copperwire",
-           "x": 650,
+           "src": "x_battery",
+           "x": 440,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Copper wire",
-           "x": 930.0,
+           "t": "Battery",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ptnonmetalprops",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Properties of materials",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -778,7 +868,7 @@
          "full": "In a series circuit, the parts are in one line with one path for the current; if one bulb is removed, the others go off, and the bulbs are dimmer when more are added. In a parallel circuit, there are separate branches; if one bulb is removed, the others stay on, and each is brighter. Houses are wired in parallel. A material that lets current pass is a conductor (metals, graphite, salt water); one that does not is an insulator (plastic, rubber, dry wood, glass). Test materials by placing them in a circuit gap."
         },
         {
-         "say": "Pictures for this part: Bar graph.",
+         "say": "Pictures for this part: Properties of materials, Copper wire.",
          "ops": [
           {
            "o": "w",
@@ -803,16 +893,33 @@
           },
           {
            "o": "im",
-           "src": "x_graph",
-           "x": 360,
+           "src": "x_ptnonmetalprops",
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Bar graph",
-           "x": 640.0,
+           "t": "Properties of materials",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_copperwire",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Copper wire",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -836,11 +943,25 @@
        "title": "Simple Electric Circuits",
        "pics": [
         {
-         "img": "ld_electric_cell_circuit",
-         "label": "Draw it: A simple electric circuit with symbols",
-         "x": 50,
-         "y": 40,
-         "w": 540
+         "img": "x_d_circuit_series",
+         "label": "Series circuit",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_d_circuit_parallel",
+         "label": "Parallel circuit",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_s7_circuit",
+         "label": "A simple electric circuit",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
        ],
        "steps": [
@@ -991,12 +1112,12 @@
            "cap": "Pictures: A simple circuit",
            "imgs": [
             {
-             "img": "x_battery",
-             "cap": "Battery"
+             "img": "x_s7_circuit",
+             "cap": "A simple electric circuit"
             },
             {
-             "img": "x_copperwire",
-             "cap": "Copper wire"
+             "img": "x_battery",
+             "cap": "Battery"
             }
            ]
           },
@@ -1018,6 +1139,22 @@
           {
            "k": "fig",
            "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Series, parallel, conductors and insulators",
+           "imgs": [
+            {
+             "img": "x_ptnonmetalprops",
+             "cap": "Properties of materials"
+            },
+            {
+             "img": "x_copperwire",
+             "cap": "Copper wire"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
            "ld": 1,
            "big": true,
            "cap": "Draw it: A simple electric circuit with symbols",
@@ -1025,18 +1162,6 @@
             {
              "img": "ld_electric_cell_circuit",
              "cap": "The finished drawing with labels"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Pictures: Series, parallel, conductors and insulators",
-           "imgs": [
-            {
-             "img": "x_graph",
-             "cap": "Bar graph"
             }
            ]
           },
@@ -1143,7 +1268,7 @@
        "title": "Common Electrical Appliances",
        "beats": [
         {
-         "say": "Look at this picture: Diya lamp. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Electrical appliances, Battery. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -1168,16 +1293,33 @@
           },
           {
            "o": "im",
-           "src": "x_diya",
-           "x": 360,
+           "src": "x_s7_appliances",
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Diya lamp",
-           "x": 640.0,
+           "t": "Electrical appliances",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_battery",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Battery",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1306,6 +1448,68 @@
          ],
          "clear": true,
          "full": "Sound and cooling appliances: electric speaker and electric guitar produce sound; television gives light and sound; the refrigerator and air conditioner cool. Electrical energy is converted to other forms in each. Use appliances according to their instructions, choose energy-saving ones and switch off when not in use to save money and energy."
+        },
+        {
+         "say": "Pictures for this part: Adding value to produce, Coding blocks.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Sound, cooling and wise use",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            743,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_valueadd",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Adding value to produce",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_blocks",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Coding blocks",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       }
@@ -1321,11 +1525,32 @@
        "title": "Common Electrical Appliances",
        "pics": [
         {
-         "img": "x_diya",
-         "label": "Diya lamp",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "img": "x_s7_appliances",
+         "label": "Electrical appliances",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_battery",
+         "label": "Battery",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_valueadd",
+         "label": "Adding value to produce",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_blocks",
+         "label": "Coding blocks",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1445,8 +1670,12 @@
            "cap": "Pictures: Heat, light and movement",
            "imgs": [
             {
-             "img": "x_diya",
-             "cap": "Diya lamp"
+             "img": "x_s7_appliances",
+             "cap": "Electrical appliances"
+            },
+            {
+             "img": "x_battery",
+             "cap": "Battery"
             }
            ]
           },
@@ -1462,12 +1691,12 @@
            "cap": "Pictures: Sound, cooling and wise use",
            "imgs": [
             {
-             "img": "x_tv",
-             "cap": "Television"
+             "img": "x_ag7_valueadd",
+             "cap": "Adding value to produce"
             },
             {
-             "img": "x_diya",
-             "cap": "Diya lamp"
+             "img": "x_blocks",
+             "cap": "Coding blocks"
             }
            ]
           },
@@ -1584,7 +1813,7 @@
        "title": "Safety and Uses of Electricity",
        "beats": [
         {
-         "say": "Look at these pictures: Lightning, Helping hands, Television. They show real examples that connect to this topic.",
+         "say": "Look at these pictures: Electrical appliances, Lightning, Computers at work. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -1609,7 +1838,7 @@
           },
           {
            "o": "im",
-           "src": "x_lightning",
+           "src": "x_s7_appliances",
            "x": 20,
            "y": 140,
            "w": 400,
@@ -1617,7 +1846,7 @@
           },
           {
            "o": "w",
-           "t": "Lightning",
+           "t": "Electrical appliances",
            "x": 220.0,
            "y": 470,
            "s": 34,
@@ -1626,7 +1855,7 @@
           },
           {
            "o": "im",
-           "src": "x_hands",
+           "src": "x_lightning",
            "x": 440,
            "y": 140,
            "w": 400,
@@ -1634,7 +1863,7 @@
           },
           {
            "o": "w",
-           "t": "Helping hands",
+           "t": "Lightning",
            "x": 640.0,
            "y": 470,
            "s": 34,
@@ -1643,7 +1872,7 @@
           },
           {
            "o": "im",
-           "src": "x_tv",
+           "src": "x_ptcompeverywhere",
            "x": 860,
            "y": 140,
            "w": 400,
@@ -1651,7 +1880,7 @@
           },
           {
            "o": "w",
-           "t": "Television",
+           "t": "Computers at work",
            "x": 1060.0,
            "y": 470,
            "s": 34,
@@ -1781,6 +2010,68 @@
          ],
          "clear": true,
          "full": "Electricity is used for lighting at home, school and on streets, for cooking and heating, for running machines in industries, for communication (phones, radios, television, computers), in hospitals for equipment, in transport such as electric trains, and for pumping water and security. It makes life easier, creates jobs and supports development; it must be used safely and sensibly."
+        },
+        {
+         "say": "Pictures for this part: ICT tools, Factory.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Uses of electricity",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            540,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ptictdevices",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "ICT tools",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_factory",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Factory",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       }
@@ -1796,25 +2087,32 @@
        "title": "Safety and Uses of Electricity",
        "pics": [
         {
+         "img": "x_s7_appliances",
+         "label": "Electrical appliances",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
          "img": "x_lightning",
          "label": "Lightning",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
-         "img": "x_hands",
-         "label": "Helping hands",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "img": "x_ptictdevices",
+         "label": "ICT tools",
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
-         "img": "x_tv",
-         "label": "Television",
-         "x": 175,
+         "img": "x_factory",
+         "label": "Factory",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -1941,12 +2239,12 @@
            "cap": "Pictures: Safety measures",
            "imgs": [
             {
-             "img": "x_lightning",
-             "cap": "Lightning"
+             "img": "x_s7_appliances",
+             "cap": "Electrical appliances"
             },
             {
-             "img": "x_hands",
-             "cap": "Helping hands"
+             "img": "x_lightning",
+             "cap": "Lightning"
             }
            ]
           },
@@ -1972,12 +2270,12 @@
            "cap": "Pictures: Uses of electricity",
            "imgs": [
             {
-             "img": "x_tv",
-             "cap": "Television"
+             "img": "x_ptictdevices",
+             "cap": "ICT tools"
             },
             {
-             "img": "x_fireext",
-             "cap": "Fire extinguisher"
+             "img": "x_factory",
+             "cap": "Factory"
             }
            ]
           },

@@ -70,7 +70,7 @@
        "title": "Hazards and Their Symbols",
        "beats": [
         {
-         "say": "Look at these pictures: Flame, Skull, Fire extinguisher. They show real examples that connect to this topic.",
+         "say": "Look at these pictures: Hazard warning signs, Flame, Safety signs. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -95,7 +95,7 @@
           },
           {
            "o": "im",
-           "src": "x_flame",
+           "src": "x_s7_hazards",
            "x": 20,
            "y": 140,
            "w": 400,
@@ -103,7 +103,7 @@
           },
           {
            "o": "w",
-           "t": "Flame",
+           "t": "Hazard warning signs",
            "x": 220.0,
            "y": 470,
            "s": 34,
@@ -112,7 +112,7 @@
           },
           {
            "o": "im",
-           "src": "x_skull",
+           "src": "x_flame",
            "x": 440,
            "y": 140,
            "w": 400,
@@ -120,7 +120,7 @@
           },
           {
            "o": "w",
-           "t": "Skull",
+           "t": "Flame",
            "x": 640.0,
            "y": 470,
            "s": 34,
@@ -129,7 +129,7 @@
           },
           {
            "o": "im",
-           "src": "x_fireext",
+           "src": "x_ptsafetysigns",
            "x": 860,
            "y": 140,
            "w": 400,
@@ -137,7 +137,7 @@
           },
           {
            "o": "w",
-           "t": "Fire extinguisher",
+           "t": "Safety signs",
            "x": 1060.0,
            "y": 470,
            "s": 34,
@@ -267,6 +267,68 @@
          ],
          "clear": true,
          "full": "Carcinogenic substances can cause cancer after long exposure, so they must be handled very carefully; the symbol shows a person with a star-shaped mark on the chest. Radioactive substances give off harmful radiation; the symbol is a three-bladed trefoil. Always read the label, keep hazardous chemicals away from heat and children, and never taste or smell chemicals directly."
+        },
+        {
+         "say": "Pictures for this part: Safety signs, Symbols and abbreviations.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "More symbols and care",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            590,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ptsafetysigns",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Safety signs",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ptsymbolsabbr",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Symbols and abbreviations",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       }
@@ -282,11 +344,32 @@
        "title": "Hazards and Their Symbols",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_s7_hazards",
+         "label": "Hazard warning signs",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_flame",
+         "label": "Flame",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_ptsafetysigns",
+         "label": "Safety signs",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ptsymbolsabbr",
+         "label": "Symbols and abbreviations",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -415,8 +498,12 @@
            "cap": "Pictures: Common hazard symbols",
            "imgs": [
             {
-             "img": "x_periodic",
-             "cap": "Periodic table"
+             "img": "x_s7_hazards",
+             "cap": "Hazard warning signs"
+            },
+            {
+             "img": "x_flame",
+             "cap": "Flame"
             }
            ]
           },
@@ -432,12 +519,12 @@
            "cap": "Pictures: More symbols and care",
            "imgs": [
             {
-             "img": "x_flame",
-             "cap": "Flame"
+             "img": "x_ptsafetysigns",
+             "cap": "Safety signs"
             },
             {
-             "img": "x_periodic",
-             "cap": "Periodic table"
+             "img": "x_ptsymbolsabbr",
+             "cap": "Symbols and abbreviations"
             }
            ]
           },
@@ -553,6 +640,85 @@
        "type": "board",
        "title": "Laboratory Accidents and First Aid",
        "beats": [
+        {
+         "say": "Look at these pictures: Broken glass and spills, First aid kit, First aid box. They show real examples that connect to this topic.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Laboratory Accidents and First Aid",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            920,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_s7_spill",
+           "x": 20,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Broken glass and spills",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_s7_firstaid",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "First aid kit",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ptfirstaid",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "First aid box",
+           "x": 1060.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
         {
          "say": "Accidents in the laboratory are caused by carelessness, running or playing, not reading labels, wrong handling of heat and chemicals, broken glass and wet floors. Burns and scalds come from hot objects, flames, hot liquids and steam.",
          "ops": [
@@ -672,6 +838,68 @@
          ],
          "clear": true,
          "full": "First aid for burns and scalds: cool the burn under clean running water for at least 10 minutes, remove tight items near it, cover it loosely with a clean cloth, and do not burst blisters or put oil or butter on it. For cuts: press firmly on the wound with a clean cloth to stop bleeding, then clean and cover it. If someone swallows a harmful substance: do not make them vomit, keep the container or label, and get medical help at once. Always tell the teacher immediately."
+        },
+        {
+         "say": "Pictures for this part: Sports, Bandage.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Basic first aid",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            438,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_athlete",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Sports",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_bandage",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Bandage",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       }
@@ -687,11 +915,32 @@
        "title": "Laboratory Accidents and First Aid",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_s7_spill",
+         "label": "Broken glass and spills",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_s7_firstaid",
+         "label": "First aid kit",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_flame",
+         "label": "Flame",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ptfirstaid",
+         "label": "First aid box",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -789,6 +1038,22 @@
            "p": "<b>Causes of accidents.</b> Accidents in the laboratory are caused by carelessness, running or playing, not reading labels, wrong handling of heat and chemicals, broken glass and wet floors. Burns and scalds come from hot objects, flames, hot liquids and steam. Cuts come from broken glassware or sharp tools. Harmful substances may be swallowed by tasting or by eating in the laboratory."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Causes of accidents",
+           "imgs": [
+            {
+             "img": "x_s7_spill",
+             "cap": "Broken glass and spills"
+            },
+            {
+             "img": "x_s7_firstaid",
+             "cap": "First aid kit"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -802,6 +1067,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Basic first aid.</b> First aid for burns and scalds: cool the burn under clean running water for at least 10 minutes, remove tight items near it, cover it loosely with a clean cloth, and do not burst blisters or put oil or butter on it. For cuts: press firmly on the wound with a clean cloth to stop bleeding, then clean and cover it. If someone swallows a harmful substance: do not make them vomit, keep the container or label, and get medical help at once. Always tell the teacher immediately."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Basic first aid",
+           "imgs": [
+            {
+             "img": "x_athlete",
+             "cap": "Sports"
+            },
+            {
+             "img": "x_bandage",
+             "cap": "Bandage"
+            }
+           ]
           },
           {
            "k": "dia",
@@ -906,7 +1187,7 @@
        "title": "Safety Measures and Waste Management",
        "beats": [
         {
-         "say": "Look at these pictures: Fire extinguisher, Kitchen sink, School. They show real examples that connect to this topic.",
+         "say": "Look at these pictures: First aid kit, Fire extinguisher, Broken glass and spills. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -931,7 +1212,7 @@
           },
           {
            "o": "im",
-           "src": "x_fireext",
+           "src": "x_s7_firstaid",
            "x": 20,
            "y": 140,
            "w": 400,
@@ -939,7 +1220,7 @@
           },
           {
            "o": "w",
-           "t": "Fire extinguisher",
+           "t": "First aid kit",
            "x": 220.0,
            "y": 470,
            "s": 34,
@@ -948,7 +1229,7 @@
           },
           {
            "o": "im",
-           "src": "x_kitchen",
+           "src": "x_fireext",
            "x": 440,
            "y": 140,
            "w": 400,
@@ -956,7 +1237,7 @@
           },
           {
            "o": "w",
-           "t": "Kitchen sink",
+           "t": "Fire extinguisher",
            "x": 640.0,
            "y": 470,
            "s": 34,
@@ -965,7 +1246,7 @@
           },
           {
            "o": "im",
-           "src": "x_school",
+           "src": "x_s7_spill",
            "x": 860,
            "y": 140,
            "w": 400,
@@ -973,7 +1254,7 @@
           },
           {
            "o": "w",
-           "t": "School",
+           "t": "Broken glass and spills",
            "x": 1060.0,
            "y": 470,
            "s": 34,
@@ -1103,6 +1384,68 @@
          ],
          "clear": true,
          "full": "Laboratory waste must be handled responsibly. Put broken glass and sharp items in a special container, not in the ordinary bin. Do not pour chemicals down the sink unless the teacher says so; put them in labelled waste containers. Dispose of plant extracts and used paper properly. A clean laboratory protects people and the environment."
+        },
+        {
+         "say": "Pictures for this part: Broken glass and spills, Causes of soil pollution.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Waste management",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            464,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_s7_spill",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Broken glass and spills",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_soilpoll",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Causes of soil pollution",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       }
@@ -1118,18 +1461,32 @@
        "title": "Safety Measures and Waste Management",
        "pics": [
         {
-         "img": "x_fireext",
-         "label": "Fire extinguisher",
-         "x": 20,
-         "y": 70,
-         "w": 290
+         "img": "x_s7_firstaid",
+         "label": "First aid kit",
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_kitchen",
-         "label": "Kitchen sink",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "img": "x_fireext",
+         "label": "Fire extinguisher",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_s7_spill",
+         "label": "Broken glass and spills",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_soilpoll",
+         "label": "Causes of soil pollution",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1262,12 +1619,12 @@
            "cap": "Pictures: Safety rules",
            "imgs": [
             {
-             "img": "x_fireext",
-             "cap": "Fire extinguisher"
+             "img": "x_s7_firstaid",
+             "cap": "First aid kit"
             },
             {
-             "img": "x_kitchen",
-             "cap": "Kitchen sink"
+             "img": "x_fireext",
+             "cap": "Fire extinguisher"
             }
            ]
           },
@@ -1293,12 +1650,12 @@
            "cap": "Pictures: Waste management",
            "imgs": [
             {
-             "img": "x_fireext",
-             "cap": "Fire extinguisher"
+             "img": "x_s7_spill",
+             "cap": "Broken glass and spills"
             },
             {
-             "img": "x_kitchen",
-             "cap": "Kitchen sink"
+             "img": "x_ag7_soilpoll",
+             "cap": "Causes of soil pollution"
             }
            ]
           },

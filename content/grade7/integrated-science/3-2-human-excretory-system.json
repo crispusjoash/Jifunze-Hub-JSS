@@ -75,7 +75,7 @@
        "title": "The Human Skin",
        "beats": [
         {
-         "say": "Look at these pictures: Sun, Plywood layers, Lungs. They show real examples that connect to this topic.",
+         "say": "Look at these pictures: Layers of the skin, Kidneys and ureters, Sun. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -100,7 +100,7 @@
           },
           {
            "o": "im",
-           "src": "x_sun",
+           "src": "x_s7_skin",
            "x": 20,
            "y": 140,
            "w": 400,
@@ -108,7 +108,7 @@
           },
           {
            "o": "w",
-           "t": "Sun",
+           "t": "Layers of the skin",
            "x": 220.0,
            "y": 470,
            "s": 34,
@@ -117,7 +117,7 @@
           },
           {
            "o": "im",
-           "src": "x_plywood",
+           "src": "x_s7_kidney",
            "x": 440,
            "y": 140,
            "w": 400,
@@ -125,7 +125,7 @@
           },
           {
            "o": "w",
-           "t": "Plywood layers",
+           "t": "Kidneys and ureters",
            "x": 640.0,
            "y": 470,
            "s": 34,
@@ -134,7 +134,7 @@
           },
           {
            "o": "im",
-           "src": "x_lungs",
+           "src": "x_sun",
            "x": 860,
            "y": 140,
            "w": 400,
@@ -142,7 +142,7 @@
           },
           {
            "o": "w",
-           "t": "Lungs",
+           "t": "Sun",
            "x": 1060.0,
            "y": 470,
            "s": 34,
@@ -272,6 +272,68 @@
          ],
          "clear": true,
          "full": "Sweat glands make sweat from the blood. It travels up the sweat duct and leaves through a sweat pore on the surface. Sweat contains water, salts and a little urea. Functions of the skin: it protects against germs, injury and the sun; it senses touch, heat, cold and pain; it excretes sweat; it helps control body temperature, because sweat cools the body as it evaporates; and sunlight on the skin makes vitamin D. Hair on the skin traps warmth."
+        },
+        {
+         "say": "Pictures for this part: Sun, Surface run-off down a slope.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Sweat glands and functions of the skin",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            1022,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_sun",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Sun",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_runoff",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Surface run-off down a slope",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       }
@@ -287,11 +349,32 @@
        "title": "The Human Skin",
        "pics": [
         {
-         "img": "ld_skin",
-         "label": "Draw it: A section of the skin",
-         "x": 50,
-         "y": 40,
-         "w": 540
+         "img": "x_s7_skin",
+         "label": "Layers of the skin",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_s7_kidney",
+         "label": "Kidneys and ureters",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_sun",
+         "label": "Sun",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_runoff",
+         "label": "Surface run-off down a slope",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -413,6 +496,22 @@
           {
            "k": "fig",
            "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Excretion and skin layers",
+           "imgs": [
+            {
+             "img": "x_s7_skin",
+             "cap": "Layers of the skin"
+            },
+            {
+             "img": "x_s7_kidney",
+             "cap": "Kidneys and ureters"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
            "ld": 1,
            "big": true,
            "cap": "Draw it: A section of the skin",
@@ -420,18 +519,6 @@
             {
              "img": "ld_skin",
              "cap": "The finished drawing with labels"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Pictures: Excretion and skin layers",
-           "imgs": [
-            {
-             "img": "x_plywood",
-             "cap": "Plywood layers"
             }
            ]
           },
@@ -451,8 +538,8 @@
              "cap": "Sun"
             },
             {
-             "img": "x_lungs",
-             "cap": "Lungs"
+             "img": "x_ag7_runoff",
+             "cap": "Surface run-off down a slope"
             }
            ]
           },
@@ -569,7 +656,7 @@
        "title": "Excretion by the Skin, Lungs and Kidneys",
        "beats": [
         {
-         "say": "Look at these pictures: Bean, Balanced plate, Lungs. They show real examples that connect to this topic.",
+         "say": "Look at these pictures: Kidneys and ureters, Bean, Lungs. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -594,7 +681,7 @@
           },
           {
            "o": "im",
-           "src": "x_bean",
+           "src": "x_s7_kidney",
            "x": 20,
            "y": 140,
            "w": 400,
@@ -602,7 +689,7 @@
           },
           {
            "o": "w",
-           "t": "Bean",
+           "t": "Kidneys and ureters",
            "x": 220.0,
            "y": 470,
            "s": 34,
@@ -611,7 +698,7 @@
           },
           {
            "o": "im",
-           "src": "x_plate",
+           "src": "x_bean",
            "x": 440,
            "y": 140,
            "w": 400,
@@ -619,7 +706,7 @@
           },
           {
            "o": "w",
-           "t": "Balanced plate",
+           "t": "Bean",
            "x": 640.0,
            "y": 470,
            "s": 34,
@@ -766,6 +853,68 @@
          ],
          "clear": true,
          "full": "The urinary system has two kidneys, two ureters, a bladder and a urethra. Blood carries wastes to the kidneys, which filter them out. Each kidney is bean-shaped. Urine moves down the ureters to the bladder, where it is stored, and leaves the body through the urethra. The kidneys also keep the amount of water and salts in the body balanced. We do not need details of the working of the nephron."
+        },
+        {
+         "say": "Pictures for this part: Balanced scale, Scientific calculator.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "The urinary system",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            514,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_balancescale",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Balanced scale",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_calculator",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Scientific calculator",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       }
@@ -781,11 +930,32 @@
        "title": "Excretion by the Skin, Lungs and Kidneys",
        "pics": [
         {
-         "img": "ld_lungs",
-         "label": "Draw it: The lungs and breathing system",
-         "x": 50,
-         "y": 40,
-         "w": 540
+         "img": "x_s7_kidney",
+         "label": "Kidneys and ureters",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_bean",
+         "label": "Bean",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_lungs",
+         "label": "Lungs",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_plate",
+         "label": "Balanced plate",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -901,8 +1071,12 @@
            "cap": "Pictures: Wastes and the organs that remove them",
            "imgs": [
             {
-             "img": "x_plate",
-             "cap": "Balanced plate"
+             "img": "x_s7_kidney",
+             "cap": "Kidneys and ureters"
+            },
+            {
+             "img": "x_bean",
+             "cap": "Bean"
             }
            ]
           },
@@ -914,6 +1088,22 @@
           {
            "k": "fig",
            "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: The urinary system",
+           "imgs": [
+            {
+             "img": "x_balancescale",
+             "cap": "Balanced scale"
+            },
+            {
+             "img": "x_calculator",
+             "cap": "Scientific calculator"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
            "ld": 1,
            "big": true,
            "cap": "Draw it: The kidney (section)",
@@ -921,22 +1111,6 @@
             {
              "img": "ld_kidney",
              "cap": "The finished drawing with labels"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Pictures: The urinary system",
-           "imgs": [
-            {
-             "img": "x_bean",
-             "cap": "Bean"
-            },
-            {
-             "img": "x_lungs",
-             "cap": "Lungs"
             }
            ]
           },
@@ -1053,7 +1227,7 @@
        "title": "Kidney Disorders",
        "beats": [
         {
-         "say": "Look at these pictures: Germ, Medicine, Bowl of food. They show real examples that connect to this topic.",
+         "say": "Look at these pictures: Kidneys and ureters, Germ, Drugs and medicines. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -1078,7 +1252,7 @@
           },
           {
            "o": "im",
-           "src": "x_germ",
+           "src": "x_s7_kidney",
            "x": 20,
            "y": 140,
            "w": 400,
@@ -1086,7 +1260,7 @@
           },
           {
            "o": "w",
-           "t": "Germ",
+           "t": "Kidneys and ureters",
            "x": 220.0,
            "y": 470,
            "s": 34,
@@ -1095,7 +1269,7 @@
           },
           {
            "o": "im",
-           "src": "x_pills",
+           "src": "x_germ",
            "x": 440,
            "y": 140,
            "w": 400,
@@ -1103,7 +1277,7 @@
           },
           {
            "o": "w",
-           "t": "Medicine",
+           "t": "Germ",
            "x": 640.0,
            "y": 470,
            "s": 34,
@@ -1112,7 +1286,7 @@
           },
           {
            "o": "im",
-           "src": "x_bowl",
+           "src": "x_pills2",
            "x": 860,
            "y": 140,
            "w": 400,
@@ -1120,7 +1294,7 @@
           },
           {
            "o": "w",
-           "t": "Bowl of food",
+           "t": "Drugs and medicines",
            "x": 1060.0,
            "y": 470,
            "s": 34,
@@ -1252,7 +1426,7 @@
          "full": "Kidney failure is when the kidneys can no longer filter blood properly. It may be caused by long-term diabetes, high blood pressure, repeated infections, injury, or harm from misuse of drugs and medicines. Wastes then build up in the body. Treatment may need dialysis or a kidney transplant. Prevention: drink enough clean water, eat less salt, keep hygiene, use medicine only as prescribed and have regular check-ups."
         },
         {
-         "say": "Pictures for this part: Bowl of food.",
+         "say": "Pictures for this part: Pills, Medicine.",
          "ops": [
           {
            "o": "w",
@@ -1277,16 +1451,33 @@
           },
           {
            "o": "im",
-           "src": "x_bowl",
-           "x": 360,
+           "src": "x_i7pills",
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Bowl of food",
-           "x": 640.0,
+           "t": "Pills",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_pills",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Medicine",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1310,11 +1501,32 @@
        "title": "Kidney Disorders",
        "pics": [
         {
-         "img": "ld_kidney",
-         "label": "Draw it: The kidney (section)",
-         "x": 50,
-         "y": 40,
-         "w": 540
+         "img": "x_s7_kidney",
+         "label": "Kidneys and ureters",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_germ",
+         "label": "Germ",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_handwash",
+         "label": "Washing hands",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_i7pills",
+         "label": "Pills",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1429,6 +1641,22 @@
           {
            "k": "fig",
            "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Stones and infections",
+           "imgs": [
+            {
+             "img": "x_s7_kidney",
+             "cap": "Kidneys and ureters"
+            },
+            {
+             "img": "x_germ",
+             "cap": "Germ"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
            "ld": 1,
            "big": true,
            "cap": "Draw it: The kidney (section)",
@@ -1436,18 +1664,6 @@
             {
              "img": "ld_kidney",
              "cap": "The finished drawing with labels"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Pictures: Stones and infections",
-           "imgs": [
-            {
-             "img": "x_bowl",
-             "cap": "Bowl of food"
             }
            ]
           },
@@ -1463,8 +1679,12 @@
            "cap": "Pictures: Kidney failure and prevention",
            "imgs": [
             {
-             "img": "x_bowl",
-             "cap": "Bowl of food"
+             "img": "x_i7pills",
+             "cap": "Pills"
+            },
+            {
+             "img": "x_pills",
+             "cap": "Medicine"
             }
            ]
           },
@@ -1586,7 +1806,7 @@
        "title": "A Healthy Lifestyle for Skin and Kidneys",
        "beats": [
         {
-         "say": "Look at these pictures: Balanced plate, Soap, Basket of fruit. They show real examples that connect to this topic.",
+         "say": "Look at these pictures: Layers of the skin, Kidneys and ureters, Balanced plate. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -1611,7 +1831,7 @@
           },
           {
            "o": "im",
-           "src": "x_plate",
+           "src": "x_s7_skin",
            "x": 20,
            "y": 140,
            "w": 400,
@@ -1619,7 +1839,7 @@
           },
           {
            "o": "w",
-           "t": "Balanced plate",
+           "t": "Layers of the skin",
            "x": 220.0,
            "y": 470,
            "s": 34,
@@ -1628,7 +1848,7 @@
           },
           {
            "o": "im",
-           "src": "x_soap",
+           "src": "x_s7_kidney",
            "x": 440,
            "y": 140,
            "w": 400,
@@ -1636,7 +1856,7 @@
           },
           {
            "o": "w",
-           "t": "Soap",
+           "t": "Kidneys and ureters",
            "x": 640.0,
            "y": 470,
            "s": 34,
@@ -1645,7 +1865,7 @@
           },
           {
            "o": "im",
-           "src": "x_fruitbasket",
+           "src": "x_plate",
            "x": 860,
            "y": 140,
            "w": 400,
@@ -1653,7 +1873,7 @@
           },
           {
            "o": "w",
-           "t": "Basket of fruit",
+           "t": "Balanced plate",
            "x": 1060.0,
            "y": 470,
            "s": 34,
@@ -1783,6 +2003,68 @@
          ],
          "clear": true,
          "full": "Healthy kidneys: drink enough clean water throughout the day, eat less salt and balanced meals, exercise regularly, do not hold urine for too long, avoid taking medicines without a prescription, and visit a clinic for check-ups. Keep a daily log of the activities you do for skin and kidney health, such as glasses of water, bathing and exercise, and review it each week."
+        },
+        {
+         "say": "Pictures for this part: Bowl of food, Balanced plate.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Kidney health and a daily log",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            794,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_bowl",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Bowl of food",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_plate",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Balanced plate",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       }
@@ -1798,25 +2080,32 @@
        "title": "A Healthy Lifestyle for Skin and Kidneys",
        "pics": [
         {
+         "img": "x_s7_skin",
+         "label": "Layers of the skin",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_s7_kidney",
+         "label": "Kidneys and ureters",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
          "img": "x_plate",
          "label": "Balanced plate",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
-         "img": "x_fruitbasket",
-         "label": "Basket of fruit",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_pills",
-         "label": "Medicine",
-         "x": 175,
+         "img": "x_bowl",
+         "label": "Bowl of food",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -1949,8 +2238,12 @@
            "cap": "Pictures: Skin health",
            "imgs": [
             {
-             "img": "x_plate",
-             "cap": "Balanced plate"
+             "img": "x_s7_skin",
+             "cap": "Layers of the skin"
+            },
+            {
+             "img": "x_s7_kidney",
+             "cap": "Kidneys and ureters"
             }
            ]
           },
@@ -1976,12 +2269,12 @@
            "cap": "Pictures: Kidney health and a daily log",
            "imgs": [
             {
-             "img": "x_plate",
-             "cap": "Balanced plate"
+             "img": "x_bowl",
+             "cap": "Bowl of food"
             },
             {
-             "img": "x_soap",
-             "cap": "Soap"
+             "img": "x_plate",
+             "cap": "Balanced plate"
             }
            ]
           },

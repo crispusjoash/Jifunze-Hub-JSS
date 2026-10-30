@@ -65,7 +65,7 @@
        "title": "Zakatul Maal and Zakatul Fitr",
        "beats": [
         {
-         "say": "Look at these pictures: Heart rate, Prayer mat. They show real examples that connect to this topic.",
+         "say": "Look at these pictures: Zakat, Harvest, Dates. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -90,16 +90,16 @@
           },
           {
            "o": "im",
-           "src": "x_heartbeat",
-           "x": 70,
+           "src": "x_i7zakatbox",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Heart rate",
-           "x": 350.0,
+           "t": "Zakat",
+           "x": 220.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -107,16 +107,33 @@
           },
           {
            "o": "im",
-           "src": "x_prayermat",
-           "x": 650,
+           "src": "x_i7harvest",
+           "x": 440,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Prayer mat",
-           "x": 930.0,
+           "t": "Harvest",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_i7dates",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Dates",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -245,6 +262,68 @@
          ],
          "clear": true,
          "full": "Zakatul Fitr is a fixed measure of staple food, or its value, given by every Muslim, including children, for themselves and their dependants at the end of Ramadan before the Eid prayer. It purifies the fasting person from small mistakes and feeds the poor on Eid. It does not depend on owning wealth for a year."
+        },
+        {
+         "say": "Pictures for this part: Savings, Calendar.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Zakatul Fitr",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            362,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_i7piggybank",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Savings",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_calendar",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Calendar",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -662,18 +741,32 @@
        "title": "Zakatul Maal and Zakatul Fitr",
        "pics": [
         {
-         "img": "x_heartbeat",
-         "label": "Heart rate",
-         "x": 20,
-         "y": 70,
-         "w": 290
+         "img": "x_i7zakatbox",
+         "label": "Zakat",
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_prayermat",
-         "label": "Prayer mat",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "img": "x_i7harvest",
+         "label": "Harvest",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_i7piggybank",
+         "label": "Savings",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_crescent",
+         "label": "Crescent and star",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -850,12 +943,12 @@
            "cap": "Pictures: Zakatul Maal",
            "imgs": [
             {
-             "img": "x_heartbeat",
-             "cap": "Heart rate"
+             "img": "x_i7zakatbox",
+             "cap": "Zakat"
             },
             {
-             "img": "x_prayermat",
-             "cap": "Prayer mat"
+             "img": "x_i7harvest",
+             "cap": "Harvest"
             }
            ]
           },
@@ -873,6 +966,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Zakatul Fitr.</b> Zakatul Fitr is a fixed measure of staple food, or its value, given by every Muslim, including children, for themselves and their dependants at the end of Ramadan before the Eid prayer. It purifies the fasting person from small mistakes and feeds the poor on Eid. It does not depend on owning wealth for a year."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Zakatul Fitr",
+           "imgs": [
+            {
+             "img": "x_i7piggybank",
+             "cap": "Savings"
+            },
+            {
+             "img": "x_calendar",
+             "cap": "Calendar"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -1021,6 +1130,85 @@
        "title": "Items Exempted from Zakat",
        "beats": [
         {
+         "say": "Look at these pictures: Checklist, Family home, Savings. They show real examples that connect to this topic.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Items Exempted from Zakat",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            692,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_i7checkitems",
+           "x": 20,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Checklist",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_i7familyhouse",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Family home",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_i7piggybank",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Savings",
+           "x": 1060.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "Some things are not subject to Zakat: a person's house to live in, clothes, household furniture, the car or bicycle used for personal travel, tools used for work, and wealth below the nisab.",
          "ops": [
           {
@@ -1139,6 +1327,68 @@
          ],
          "clear": true,
          "full": "A person who owes debts may subtract them in some cases before calculating. Zakat is given to those entitled: the poor, the needy, those who collect it, new Muslims, those in debt, freeing captives, in the cause of Allah and the stranded traveller (9:60). Anyone who is not eligible must not receive it."
+        },
+        {
+         "say": "Pictures for this part: Zakat, Scientific calculator.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Who receives it",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            438,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_i7zakatbox",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Zakat",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_calculator",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Scientific calculator",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -1481,11 +1731,32 @@
        "title": "Items Exempted from Zakat",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_i7checkitems",
+         "label": "Checklist",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_i7familyhouse",
+         "label": "Family home",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_i7piggybank",
+         "label": "Savings",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_i7zakatbox",
+         "label": "Zakat",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1659,6 +1930,22 @@
            "p": "<b>Exempted items.</b> Some things are not subject to Zakat: a person's house to live in, clothes, household furniture, the car or bicycle used for personal travel, tools used for work, and wealth below the nisab. Wealth that has not been held for a full year is also exempt."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Exempted items",
+           "imgs": [
+            {
+             "img": "x_i7checkitems",
+             "cap": "Checklist"
+            },
+            {
+             "img": "x_i7familyhouse",
+             "cap": "Family home"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -1672,6 +1959,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Who receives it.</b> A person who owes debts may subtract them in some cases before calculating. Zakat is given to those entitled: the poor, the needy, those who collect it, new Muslims, those in debt, freeing captives, in the cause of Allah and the stranded traveller (9:60). Anyone who is not eligible must not receive it."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Who receives it",
+           "imgs": [
+            {
+             "img": "x_i7zakatbox",
+             "cap": "Zakat"
+            },
+            {
+             "img": "x_calculator",
+             "cap": "Scientific calculator"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -1814,7 +2117,7 @@
        "title": "Importance of Zakat to Society",
        "beats": [
         {
-         "say": "Look at this picture: Bag of money. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Zakat, Handshake, Savings. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -1839,16 +2142,50 @@
           },
           {
            "o": "im",
-           "src": "x_moneybag",
-           "x": 360,
+           "src": "x_i7zakatbox",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Bag of money",
+           "t": "Zakat",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_i7handshake",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Handshake",
            "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_i7piggybank",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Savings",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1977,6 +2314,68 @@
          ],
          "clear": true,
          "full": "Zakat supports the development of the Muslim society: it can pay for schools, health, water and small businesses for those who qualify, and it keeps money moving in the economy. The giver earns reward and increase in blessing. A person who refuses to pay Zakat commits a grave sin. We link this to business skills in Pre-Technical Studies."
+        },
+        {
+         "say": "Pictures for this part: Savings, Apple.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Development",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            337,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_i7piggybank",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Savings",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_apple",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Apple",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2343,11 +2742,32 @@
        "title": "Importance of Zakat to Society",
        "pics": [
         {
+         "img": "x_i7zakatbox",
+         "label": "Zakat",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_i7handshake",
+         "label": "Handshake",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_i7piggybank",
+         "label": "Savings",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
          "img": "x_moneybag",
          "label": "Bag of money",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -2502,8 +2922,12 @@
            "cap": "Pictures: Importance",
            "imgs": [
             {
-             "img": "x_moneybag",
-             "cap": "Bag of money"
+             "img": "x_i7zakatbox",
+             "cap": "Zakat"
+            },
+            {
+             "img": "x_i7handshake",
+             "cap": "Handshake"
             }
            ]
           },
@@ -2529,12 +2953,12 @@
            "cap": "Pictures: Development",
            "imgs": [
             {
-             "img": "x_moneybag",
-             "cap": "Bag of money"
+             "img": "x_i7piggybank",
+             "cap": "Savings"
             },
             {
-             "img": "x_heart",
-             "cap": "Heart"
+             "img": "x_apple",
+             "cap": "Apple"
             }
            ]
           },

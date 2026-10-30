@@ -97,7 +97,7 @@ THEMES = [
   dlg=["Mara: Entschuldigung, wie komme ich zur Kirche?", "Paul: Geh vom Markt geradeaus.", "Mara: Und dann?", "Paul: Bieg an der Schule links ab. Dort ist die Kirche."],
   txt=["Das Krankenhaus liegt auf der Hauptstraße.", "Die Kirche liegt hinter dem Markt.", "Die Schule ist einen Kilometer entfernt.", "Geh geradeaus und dann bieg links ab."],
   tr=["The hospital is on the main street.", "The church is behind the market.", "The school is one kilometre away.", "Go straight ahead and then turn left."],
-  tip=("Place words such as auf, hinter and vor (on, behind, in front of) are followed by the dative: der and das become dem, die becomes der. So: hinter dem Markt, auf der Straße. Begin a question politely with Entschuldigung.", ["hinter dem Markt", "auf der Straße", "nach links, nach rechts", "Entschuldigung, ..."]),
+  tip=("To say where something is, place words such as auf, hinter and vor (on, behind, in front of) take the dative: der and das become dem, die becomes der. So: hinter dem Markt, auf der Straße. Begin a question politely with Entschuldigung.", ["hinter dem Markt", "auf der Straße", "nach links, nach rechts", "Entschuldigung, ..."]),
   q=[("Where is the hospital?", "On the main street", ["Behind the market", "At the school", "Next to the mosque"]), ("How far away is the school?", "One kilometre", ["One metre", "Ten kilometres", "It is next door"])],
   qt=("The church is behind the market.", True),
   pron=[("Straße", "SHTRAH-seh (ß = ss, st = sht)"), ("geradeaus", "geh-RAH-deh-OWS"), ("Kirche", "KEER-kheh (soft ch)"), ("Entschuldigung", "ent-SHOOL-di-goong")],

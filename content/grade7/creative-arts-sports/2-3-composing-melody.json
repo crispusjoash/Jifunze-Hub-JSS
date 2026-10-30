@@ -70,7 +70,7 @@
        "title": "Qualities of a Good Melody",
        "beats": [
         {
-         "say": "Look at this picture: Music note. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Music note, Music staff. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -96,7 +96,7 @@
           {
            "o": "im",
            "src": "x_note",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -104,7 +104,24 @@
           {
            "o": "w",
            "t": "Music note",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_staff",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Music staff",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -233,6 +250,51 @@
          ],
          "clear": true,
          "full": "A good melody in C major usually starts on doh, mi or soh (C, E or G) and ends on doh (C), the home note, so it sounds finished. Tunes that begin and end on different, odd notes feel unfinished. Test a melody by singing it: does it start well, move smoothly and end on doh?"
+        },
+        {
+         "say": "Pictures for this part: Speaking.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Starting and ending",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            540,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_mouth",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Speaking",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -577,16 +639,30 @@
         {
          "img": "x_note",
          "label": "Music note",
-         "x": 20,
-         "y": 70,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_plate",
-         "label": "Balanced plate",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "img": "x_staff",
+         "label": "Music staff",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_checklist",
+         "label": "Checklist",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_family",
+         "label": "A family",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -751,6 +827,10 @@
             {
              "img": "x_note",
              "cap": "Music note"
+            },
+            {
+             "img": "x_staff",
+             "cap": "Music staff"
             }
            ]
           },
@@ -776,12 +856,8 @@
            "cap": "Pictures: Starting and ending",
            "imgs": [
             {
-             "img": "x_note",
-             "cap": "Music note"
-            },
-            {
-             "img": "x_plate",
-             "cap": "Balanced plate"
+             "img": "x_mouth",
+             "cap": "Speaking"
             }
            ]
           },
@@ -1108,6 +1184,68 @@
          ],
          "clear": true,
          "full": "Notate the melody on the treble staff in C major: put the clef at the start, then the time signature, then the notes with correct note values and bar lines, ending with a double bar line. Check that every bar adds up. Sing it and play it on a keyboard or recorder. Change a note or two if it is hard to sing and sing it again."
+        },
+        {
+         "say": "Pictures for this part: Keyboard, Piano keys.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Writing it down",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            438,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_keyboard",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Keyboard",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_piano",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Piano keys",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -1573,16 +1711,30 @@
         {
          "img": "x_staff",
          "label": "Music staff",
-         "x": 20,
-         "y": 70,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
          "img": "x_note",
          "label": "Music note",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_keyboard",
+         "label": "Keyboard",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_piano",
+         "label": "Piano keys",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1774,12 +1926,12 @@
            "cap": "Pictures: Writing it down",
            "imgs": [
             {
-             "img": "x_staff",
-             "cap": "Music staff"
+             "img": "x_keyboard",
+             "cap": "Keyboard"
             },
             {
-             "img": "x_note",
-             "cap": "Music note"
+             "img": "x_piano",
+             "cap": "Piano keys"
             }
            ]
           },
@@ -3134,6 +3286,51 @@
          ],
          "clear": true,
          "full": "Perform melodies with Curwen hand signs and body movements such as clapping, tapping, marching, swaying and swinging to make a warm-up routine. Perform for the class and appreciate how melody expresses feelings. Give kind feedback on pitch, rhythm and expression."
+        },
+        {
+         "say": "Pictures for this part: Dancers.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Hand signs and movement",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            641,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_dancers",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Dancers",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -3511,11 +3708,32 @@
        "title": "Performing Melodies in C Major",
        "pics": [
         {
-         "img": "ld_recorder",
-         "label": "Draw it: A descant recorder",
-         "x": 50,
-         "y": 40,
-         "w": 540
+         "img": "x_staff",
+         "label": "Music staff",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_note",
+         "label": "Music note",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_compassrose",
+         "label": "Compass",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_dancers",
+         "label": "Dancers",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -3686,19 +3904,6 @@
           {
            "k": "fig",
            "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: A descant recorder",
-           "imgs": [
-            {
-             "img": "ld_recorder",
-             "cap": "The finished drawing with labels"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
            "apic": 1,
            "cap": "Pictures: Singing and playing",
            "imgs": [
@@ -3709,6 +3914,19 @@
             {
              "img": "x_note",
              "cap": "Music note"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "ld": 1,
+           "big": true,
+           "cap": "Draw it: A descant recorder",
+           "imgs": [
+            {
+             "img": "ld_recorder",
+             "cap": "The finished drawing with labels"
             }
            ]
           },
@@ -3726,6 +3944,18 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Hand signs and movement.</b> Perform melodies with Curwen hand signs and body movements such as clapping, tapping, marching, swaying and swinging to make a warm-up routine. Perform for the class and appreciate how melody expresses feelings. Give kind feedback on pitch, rhythm and expression."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Hand signs and movement",
+           "imgs": [
+            {
+             "img": "x_dancers",
+             "cap": "Dancers"
+            }
+           ]
           },
           {
            "k": "ul",

@@ -71,7 +71,7 @@
        "title": "Painting a Football Match",
        "beats": [
         {
-         "say": "Look at this picture: An artist painting. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: An artist painting, Goal. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -97,7 +97,7 @@
           {
            "o": "im",
            "src": "x_palette",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -105,7 +105,24 @@
           {
            "o": "w",
            "t": "An artist painting",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_target",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Goal",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -234,6 +251,68 @@
          ],
          "clear": true,
          "full": "Plan the picture: sketch the field, the goalposts, the crowd and players in action, kicking, running and trapping. Paint the background first, then the middle and last the near players. Show movement with bent legs and swinging arms. Display the paintings and give feedback on colour, distance and action. Keep your working area clean."
+        },
+        {
+         "say": "Pictures for this part: Sports, Bread.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Planning and painting",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            590,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_athlete",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Sports",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_bread2",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Bread",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -613,16 +692,30 @@
         {
          "img": "x_palette",
          "label": "An artist painting",
-         "x": 20,
-         "y": 70,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_runner",
-         "label": "Person running",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "img": "x_target",
+         "label": "Goal",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_athlete",
+         "label": "Sports",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_bread2",
+         "label": "Bread",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -809,6 +902,10 @@
             {
              "img": "x_palette",
              "cap": "An artist painting"
+            },
+            {
+             "img": "x_target",
+             "cap": "Goal"
             }
            ]
           },
@@ -834,12 +931,12 @@
            "cap": "Pictures: Planning and painting",
            "imgs": [
             {
-             "img": "x_palette",
-             "cap": "An artist painting"
+             "img": "x_athlete",
+             "cap": "Sports"
             },
             {
-             "img": "x_target",
-             "cap": "Goal"
+             "img": "x_bread2",
+             "cap": "Bread"
             }
            ]
           },
@@ -1592,14 +1689,21 @@
          "img": "x_football",
          "label": "A sphere",
          "x": 20,
-         "y": 70,
+         "y": 20,
          "w": 290
         },
         {
          "img": "x_box",
          "label": "Ball above a box",
          "x": 330,
-         "y": 70,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_punct",
+         "label": "Punctuation marks",
+         "x": 175,
+         "y": 240,
          "w": 290
         }
        ],
@@ -2114,7 +2218,7 @@
          "full": "Practise in groups: dribble in a straight line, then around cones, then change direction and speed. Use both feet. Dribbling keeps possession and helps you pass defenders. Observe safety by warming up, wearing proper shoes and playing without dangerous tackles. Give each other feedback on control and speed."
         },
         {
-         "say": "Pictures for this part: Observing.",
+         "say": "Pictures for this part: Compass, Observing.",
          "ops": [
           {
            "o": "w",
@@ -2139,8 +2243,25 @@
           },
           {
            "o": "im",
+           "src": "x_compassrose",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Compass",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
            "src": "x_eye",
-           "x": 360,
+           "x": 650,
            "y": 140,
            "w": 560,
            "h": 290
@@ -2148,7 +2269,7 @@
           {
            "o": "w",
            "t": "Observing",
-           "x": 640.0,
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2501,23 +2622,30 @@
         {
          "img": "x_football",
          "label": "A sphere",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
          "img": "x_box",
          "label": "Ball above a box",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
          "img": "x_eye",
          "label": "Observing",
-         "x": 175,
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_compassrose",
+         "label": "Compass",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -2719,6 +2847,10 @@
            "cap": "Pictures: Practising dribbling",
            "imgs": [
             {
+             "img": "x_compassrose",
+             "cap": "Compass"
+            },
+            {
              "img": "x_eye",
              "cap": "Observing"
             }
@@ -2867,7 +2999,7 @@
        "title": "A Conditioned Game",
        "beats": [
         {
-         "say": "Look at this picture: A sphere. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: A sphere, Music staff. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -2893,7 +3025,7 @@
           {
            "o": "im",
            "src": "x_football",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -2901,7 +3033,24 @@
           {
            "o": "w",
            "t": "A sphere",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_staff",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Music staff",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -3030,6 +3179,51 @@
          ],
          "clear": true,
          "full": "During the game, use the skills of trapping and dribbling. Play safely: warm up, wear shin guards if you have them, avoid dangerous tackles and play fair. After the game, give each other feedback, say what each player did well and what to improve. Value team effort: football is won by working together, and friendships form through play."
+        },
+        {
+         "say": "Pictures for this part: Lion.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Playing and team effort",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            641,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_lion",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Lion",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -3374,9 +3568,30 @@
         {
          "img": "x_football",
          "label": "A sphere",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_staff",
+         "label": "Music staff",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_clock",
+         "label": "Clock",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_lion",
+         "label": "Lion",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -3549,6 +3764,10 @@
             {
              "img": "x_football",
              "cap": "A sphere"
+            },
+            {
+             "img": "x_staff",
+             "cap": "Music staff"
             }
            ]
           },
@@ -3574,8 +3793,8 @@
            "cap": "Pictures: Playing and team effort",
            "imgs": [
             {
-             "img": "x_football",
-             "cap": "A sphere"
+             "img": "x_lion",
+             "cap": "Lion"
             }
            ]
           },

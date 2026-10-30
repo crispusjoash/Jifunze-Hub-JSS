@@ -255,6 +255,68 @@
          ],
          "clear": true,
          "full": "Paint the swimmer in water using a wash and brush strokes. Wet the paper, spread thin blue and green paint for the water and let the colours blend. Use flowing strokes to show water movement. Then paint the body, showing the straight position. Display your painting and give kind feedback on the body position and balance. Clean the brushes and keep the table tidy."
+        },
+        {
+         "say": "Pictures for this part: Paintbrush, Dancers.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Painting the water",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            514,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_paintbrush",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Paintbrush",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_dancers",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Dancers",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -599,16 +661,30 @@
         {
          "img": "x_facepaint",
          "label": "Body make-up",
-         "x": 20,
-         "y": 70,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
          "img": "x_palette",
          "label": "An artist painting",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_paintbrush",
+         "label": "Paintbrush",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_dancers",
+         "label": "Dancers",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -813,12 +889,12 @@
            "cap": "Pictures: Painting the water",
            "imgs": [
             {
-             "img": "x_facepaint",
-             "cap": "Body make-up"
+             "img": "x_paintbrush",
+             "cap": "Paintbrush"
             },
             {
-             "img": "x_palette",
-             "cap": "An artist painting"
+             "img": "x_dancers",
+             "cap": "Dancers"
             }
            ]
           },
@@ -965,7 +1041,7 @@
        "title": "The Pencil Dive and Water Safety",
        "beats": [
         {
-         "say": "Look at this picture: Swimming goggles. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Swimming goggles, River. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -991,7 +1067,7 @@
           {
            "o": "im",
            "src": "x_goggles",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -999,7 +1075,24 @@
           {
            "o": "w",
            "t": "Swimming goggles",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_river",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "River",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1128,6 +1221,68 @@
          ],
          "clear": true,
          "full": "Water safety rules: never swim alone; swim only where an adult or lifeguard is watching; check the water depth before entering; do not run on the pool side; never push others into the water; and learn to float. Know where the rescue equipment is. Do not enter rivers, dams or lakes without an adult. Listening to the instructor keeps everyone safe."
+        },
+        {
+         "say": "Pictures for this part: Sports, Boat on the waves.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Water safety rules",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            514,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_athlete",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Sports",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_boat",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Boat on the waves",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -1534,9 +1689,30 @@
         {
          "img": "x_goggles",
          "label": "Swimming goggles",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_river",
+         "label": "River",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_athlete",
+         "label": "Sports",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_boat",
+         "label": "Boat on the waves",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1725,6 +1901,10 @@
             {
              "img": "x_goggles",
              "cap": "Swimming goggles"
+            },
+            {
+             "img": "x_river",
+             "cap": "River"
             }
            ]
           },
@@ -1750,12 +1930,12 @@
            "cap": "Pictures: Water safety rules",
            "imgs": [
             {
-             "img": "x_goggles",
-             "cap": "Swimming goggles"
+             "img": "x_athlete",
+             "cap": "Sports"
             },
             {
-             "img": "x_river",
-             "cap": "River"
+             "img": "x_boat",
+             "cap": "Boat on the waves"
             }
            ]
           },
@@ -1910,7 +2090,7 @@
        "title": "Performing the Backstroke",
        "beats": [
         {
-         "say": "Look at this picture: Swimming goggles. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Swimming goggles, Lungs. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -1936,7 +2116,7 @@
           {
            "o": "im",
            "src": "x_goggles",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -1944,7 +2124,24 @@
           {
            "o": "w",
            "t": "Swimming goggles",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_lungs",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Lungs",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2073,6 +2270,68 @@
          ],
          "clear": true,
          "full": "Add the arm action: one arm at a time reaches back over the head, enters the water little finger first, and pulls down the side to the thigh while the other arm recovers. Coordinate arms and legs in a steady rhythm. Practise drills like kicking with a float, one-arm backstroke and full stroke. Join water games for fun. Give feedback to each other on coordination."
+        },
+        {
+         "say": "Pictures for this part: A sphere, Lion.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Arm action and drills",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            590,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_football",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "A sphere",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_lion",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Lion",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2425,16 +2684,30 @@
         {
          "img": "x_goggles",
          "label": "Swimming goggles",
-         "x": 20,
-         "y": 70,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_lungs",
+         "label": "Lungs",
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
          "img": "x_facepaint",
          "label": "Body make-up",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_football",
+         "label": "A sphere",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -2594,6 +2867,10 @@
             {
              "img": "x_goggles",
              "cap": "Swimming goggles"
+            },
+            {
+             "img": "x_lungs",
+             "cap": "Lungs"
             }
            ]
           },
@@ -2619,8 +2896,12 @@
            "cap": "Pictures: Arm action and drills",
            "imgs": [
             {
-             "img": "x_facepaint",
-             "cap": "Body make-up"
+             "img": "x_football",
+             "cap": "A sphere"
+            },
+            {
+             "img": "x_lion",
+             "cap": "Lion"
             }
            ]
           },
@@ -2947,6 +3228,51 @@
          ],
          "clear": true,
          "full": "Give feedback that is kind and helpful: say what the swimmer did well, such as a straight body, and one thing to improve, such as pointing the toes. Take responsibility for safety and for keeping the changing area clean. Show unity by following the rules together."
+        },
+        {
+         "say": "Pictures for this part: Ledger book.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Giving feedback",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            438,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ledger",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Ledger book",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -3334,16 +3660,30 @@
         {
          "img": "x_heartbeat",
          "label": "Heart rate",
-         "x": 20,
-         "y": 70,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
          "img": "x_goggles",
          "label": "Swimming goggles",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_germ",
+         "label": "Germ",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_insect",
+         "label": "Insect pest",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -3539,8 +3879,8 @@
            "cap": "Pictures: Giving feedback",
            "imgs": [
             {
-             "img": "x_goggles",
-             "cap": "Swimming goggles"
+             "img": "x_ledger",
+             "cap": "Ledger book"
             }
            ]
           },

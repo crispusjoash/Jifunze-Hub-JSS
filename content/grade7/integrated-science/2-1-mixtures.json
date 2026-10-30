@@ -175,25 +175,6 @@
            "width": 4
           },
           {
-           "o": "im",
-           "src": "x_ph7_sci_cylinder",
-           "x": 891.0,
-           "y": 158,
-           "w": 330,
-           "h": 283,
-           "blend": true
-          },
-          {
-           "o": "w",
-           "t": "Measuring cylinder",
-           "x": 1056.0,
-           "y": 479,
-           "s": 28,
-           "c": "yellow",
-           "k": "center",
-           "blend": true
-          },
-          {
            "o": "w",
            "t": "solute dissolves",
            "x": 160,
@@ -245,30 +226,23 @@
         {
          "img": "x_s7_homohetero",
          "label": "Types of mixtures",
-         "x": 30,
-         "y": 26,
-         "w": 260
+         "x": 20,
+         "y": 20,
+         "w": 290
         },
         {
          "img": "x_s7_solution",
          "label": "Making a solution",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
-         "img": "x_ptmetals",
-         "label": "Metals",
-         "x": 30,
-         "y": 247,
-         "w": 260
+         "x": 330,
+         "y": 20,
+         "w": 290
         },
         {
          "img": "x_states",
          "label": "Solid, liquid and gas",
-         "x": 350,
+         "x": 175,
          "y": 240,
-         "w": 260
+         "w": 290
         }
        ],
        "steps": [
@@ -439,12 +413,12 @@
            "cap": "Measuring cylinder, Drugs",
            "imgs": [
             {
-             "img": "x_ph7_sci_cylinder",
-             "cap": "Measuring cylinder"
+             "img": "x_s7_homohetero",
+             "cap": "Types of mixtures"
             },
             {
-             "img": "x_pills2",
-             "cap": "Drugs"
+             "img": "x_s7_solution",
+             "cap": "Making a solution"
             }
            ]
           },
@@ -452,6 +426,7 @@
            "k": "ul",
            "auto": 1,
            "items": [
+            "Measuring cylinder",
             "solute dissolves",
             "solvent does the dissolving",
             "solution: solute + solvent",
@@ -722,25 +697,11 @@
        "title": "Evaporation, Crystallisation and Simple Distillation",
        "pics": [
         {
-         "img": "x_d_water_cycle",
-         "label": "Water cycle",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_s7_crystals",
-         "label": "Crystals from evaporation",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_s7_distill",
-         "label": "Simple distillation",
-         "x": 175,
-         "y": 240,
-         "w": 290
+         "img": "ld_distillation",
+         "label": "Draw it: Simple distillation",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -875,6 +836,19 @@
           {
            "k": "fig",
            "auto": 1,
+           "ld": 1,
+           "big": true,
+           "cap": "Draw it: Simple distillation",
+           "imgs": [
+            {
+             "img": "ld_distillation",
+             "cap": "The finished drawing with labels"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
            "apic": 1,
            "cap": "Making a solution, Solid, liquid and gas",
            "imgs": [
@@ -885,19 +859,6 @@
             {
              "img": "x_states",
              "cap": "Solid, liquid and gas"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "ld": 1,
-           "big": true,
-           "cap": "Draw it: Simple distillation",
-           "imgs": [
-            {
-             "img": "ld_distillation",
-             "cap": "The finished drawing with labels"
             }
            ]
           },
@@ -1022,15 +983,6 @@
            ],
            "c": "yellow",
            "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_s7_chromato",
-           "x": 962,
-           "y": 10,
-           "w": 300,
-           "h": 160,
-           "blend": true
           },
           {
            "o": "w",
@@ -1221,32 +1173,11 @@
        "title": "Fractional Distillation, Sublimation, Solvent Extraction and Chromatography",
        "pics": [
         {
-         "img": "x_s7_chromato",
-         "label": "Chromatography",
-         "x": 30,
-         "y": 26,
-         "w": 260
-        },
-        {
-         "img": "x_s7_sublim",
-         "label": "Sublimation",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
-         "img": "x_states",
-         "label": "Solid, liquid and gas",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_s7_distill",
-         "label": "Simple distillation",
-         "x": 350,
-         "y": 240,
-         "w": 260
+         "img": "ld_distillation",
+         "label": "Draw it: Simple distillation",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -1369,22 +1300,6 @@
           {
            "k": "fig",
            "auto": 1,
-           "apic": 1,
-           "cap": "Chromatography, Sublimation",
-           "imgs": [
-            {
-             "img": "x_s7_chromato",
-             "cap": "Chromatography"
-            },
-            {
-             "img": "x_s7_sublim",
-             "cap": "Sublimation"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
            "ld": 1,
            "big": true,
            "cap": "Draw it: Simple distillation",
@@ -1392,6 +1307,18 @@
             {
              "img": "ld_distillation",
              "cap": "The finished drawing with labels"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Chromatography, Sublimation",
+           "imgs": [
+            {
+             "img": "x_s7_sublim",
+             "cap": "Sublimation"
             }
            ]
           },
@@ -1449,12 +1376,12 @@
            "cap": "Drugs, Testing materials",
            "imgs": [
             {
-             "img": "x_pills2",
-             "cap": "Drugs"
+             "img": "x_s7_distill",
+             "cap": "Simple distillation"
             },
             {
-             "img": "x_ptmaterialtests",
-             "cap": "Testing materials"
+             "img": "x_s7_sublim",
+             "cap": "Sublimation"
             }
            ]
           },

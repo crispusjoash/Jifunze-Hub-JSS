@@ -155,25 +155,6 @@
            "width": 4
           },
           {
-           "o": "im",
-           "src": "x_compassrose",
-           "x": 916.0,
-           "y": 158,
-           "w": 330,
-           "h": 283,
-           "blend": true
-          },
-          {
-           "o": "w",
-           "t": "Compass",
-           "x": 1081.0,
-           "y": 479,
-           "s": 28,
-           "c": "yellow",
-           "k": "center",
-           "blend": true
-          },
-          {
            "o": "w",
            "t": "Egypt and Nubia (Nile Valley)",
            "x": 160,
@@ -576,30 +557,23 @@
         {
          "img": "x_ss_earlyfarmmap",
          "label": "Early farming areas",
-         "x": 30,
-         "y": 26,
-         "w": 260
+         "x": 20,
+         "y": 20,
+         "w": 290
         },
         {
-         "img": "x_ss_shaduf",
-         "label": "A shaduf",
-         "x": 350,
-         "y": 14,
-         "w": 260
+         "img": "x_mappin",
+         "label": "Place on a map",
+         "x": 330,
+         "y": 20,
+         "w": 290
         },
         {
-         "img": "x_ag7_treegrow",
-         "label": "Trees help us",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_compassrose",
-         "label": "Compass",
-         "x": 350,
+         "img": "x_ss_nilepyramids",
+         "label": "Pyramids beside the Nile",
+         "x": 175,
          "y": 240,
-         "w": 260
+         "w": 290
         }
        ],
        "steps": [
@@ -739,15 +713,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Early farming areas, A shaduf",
+           "cap": "Early farming areas, Place on a map",
            "imgs": [
             {
              "img": "x_ss_earlyfarmmap",
              "cap": "Early farming areas"
             },
             {
-             "img": "x_ss_shaduf",
-             "cap": "A shaduf"
+             "img": "x_mappin",
+             "cap": "Place on a map"
             }
            ]
           },
@@ -770,11 +744,11 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Compass, Early crops, animals",
+           "cap": "A shaduf, Compass",
            "imgs": [
             {
-             "img": "x_compassrose",
-             "cap": "Compass"
+             "img": "x_ss_nilepyramids",
+             "cap": "Pyramids beside the Nile"
             },
             {
              "img": "x_ss_cropsanimals",
@@ -786,6 +760,7 @@
            "k": "ul",
            "auto": 1,
            "items": [
+            "Compass",
             "Egypt and Nubia (Nile Valley)",
             "Rift Valley of Eastern Africa",
             "wetter Sahara, West Africa",
@@ -1016,25 +991,6 @@
            ],
            "c": "yellow",
            "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_handaxe",
-           "x": 916.0,
-           "y": 158,
-           "w": 330,
-           "h": 283,
-           "blend": true
-          },
-          {
-           "o": "w",
-           "t": "Stone hand axe",
-           "x": 1081.0,
-           "y": 479,
-           "s": 28,
-           "c": "yellow",
-           "k": "center",
-           "blend": true
           },
           {
            "o": "w",
@@ -1423,30 +1379,23 @@
         {
          "img": "x_ph7_ss_maize",
          "label": "Maize cobs",
-         "x": 30,
-         "y": 26,
-         "w": 260
+         "x": 20,
+         "y": 20,
+         "w": 290
         },
         {
          "img": "x_ss_cropsanimals",
          "label": "Early crops, animals",
-         "x": 350,
-         "y": 14,
-         "w": 260
+         "x": 330,
+         "y": 20,
+         "w": 290
         },
         {
-         "img": "x_i7harvest",
-         "label": "Harvest",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_barn",
-         "label": "Barn",
-         "x": 350,
+         "img": "x_ph7_agri_hoe",
+         "label": "Hoe (jembe)",
+         "x": 175,
          "y": 240,
-         "w": 260
+         "w": 290
         }
        ],
        "steps": [
@@ -1466,7 +1415,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_ss_cropsanimals",
+        "diagram": "x_ph7_ss_maize",
         "alabel": "Answer",
         "steps": [
          {
@@ -1490,7 +1439,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_ss_cropsanimals",
+        "diagram": "x_ph7_ss_maize",
         "alabel": "Answer",
         "steps": [
          {
@@ -1626,10 +1575,6 @@
             {
              "img": "x_ph7_ss_maize",
              "cap": "Maize cobs"
-            },
-            {
-             "img": "x_ss_cropsanimals",
-             "cap": "Early crops, animals"
             }
            ]
           },
@@ -1645,12 +1590,12 @@
            "cap": "Stone hand axe, Harvest",
            "imgs": [
             {
-             "img": "x_handaxe",
-             "cap": "Stone hand axe"
+             "img": "x_ss_cropsanimals",
+             "cap": "Early crops, animals"
             },
             {
-             "img": "x_i7harvest",
-             "cap": "Harvest"
+             "img": "x_ph7_agri_hoe",
+             "cap": "Hoe (jembe)"
             }
            ]
           },
@@ -1658,6 +1603,7 @@
            "k": "ul",
            "auto": 1,
            "items": [
+            "Stone hand axe",
             "subsistence farming",
             "digging sticks, hoes, sickles",
             "manure and fallow",
@@ -1700,7 +1646,7 @@
             ]
            ],
            "a": "Wheat and barley (also flax, beans).",
-           "img": "x_ss_cropsanimals"
+           "img": "x_ph7_ss_maize"
           },
           {
            "k": "wk",
@@ -1723,7 +1669,7 @@
             ]
            ],
            "a": "Summary: Crops: wheat, barley, flax, beans, sorghum, millet.; Animals: cattle, sheep, goats, donkeys.; Subsistence farming with simple tools.",
-           "img": "x_ss_cropsanimals"
+           "img": "x_ph7_ss_maize"
           }
          ]
         }
@@ -1913,25 +1859,6 @@
            ],
            "c": "yellow",
            "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_i7harvest",
-           "x": 1021.76,
-           "y": 197,
-           "w": 240.24,
-           "h": 206,
-           "blend": true
-          },
-          {
-           "o": "w",
-           "t": "Harvest",
-           "x": 1141.88,
-           "y": 441,
-           "s": 28,
-           "c": "yellow",
-           "k": "center",
-           "blend": true
           },
           {
            "o": "w",
@@ -2344,30 +2271,23 @@
         {
          "img": "x_ss_shaduf",
          "label": "A shaduf",
-         "x": 30,
-         "y": 26,
-         "w": 260
+         "x": 20,
+         "y": 20,
+         "w": 290
         },
         {
          "img": "x_ss_nilepyramids",
          "label": "Pyramids beside the Nile",
-         "x": 350,
-         "y": 14,
-         "w": 260
+         "x": 330,
+         "y": 20,
+         "w": 290
         },
         {
-         "img": "x_calendar",
-         "label": "Calendar",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_creation",
-         "label": "Creation",
-         "x": 350,
+         "img": "x_ss_civgift",
+         "label": "Gifts to the world",
+         "x": 175,
          "y": 240,
-         "w": 260
+         "w": 290
         }
        ],
        "steps": [
@@ -2554,10 +2474,6 @@
            "cap": "Harvest, World civilisation",
            "imgs": [
             {
-             "img": "x_i7harvest",
-             "cap": "Harvest"
-            },
-            {
              "img": "x_i7worldcivil",
              "cap": "World civilisation"
             }
@@ -2567,6 +2483,7 @@
            "k": "ul",
            "auto": 1,
            "items": [
+            "Harvest",
             "irrigation and calendar",
             "surplus food: towns and trade",
             "wheat and barley spread",

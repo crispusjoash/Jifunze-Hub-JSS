@@ -182,25 +182,6 @@
            "width": 4
           },
           {
-           "o": "im",
-           "src": "x_bubble",
-           "x": 768.0,
-           "y": 158,
-           "w": 330,
-           "h": 283,
-           "blend": true
-          },
-          {
-           "o": "w",
-           "t": "Conversation",
-           "x": 933.0,
-           "y": 479,
-           "s": 28,
-           "c": "yellow",
-           "k": "center",
-           "blend": true
-          },
-          {
            "o": "w",
            "t": "wait for a pause",
            "x": 160,
@@ -571,30 +552,16 @@
         {
          "img": "x_speechturns",
          "label": "Taking turns",
-         "x": 30,
-         "y": 26,
-         "w": 260
-        },
-        {
-         "img": "x_quotes",
-         "label": "Dialogue",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
-         "img": "x_bubble",
-         "label": "Conversation",
-         "x": 30,
-         "y": 247,
-         "w": 260
+         "x": 20,
+         "y": 70,
+         "w": 290
         },
         {
          "img": "x_listenphones",
          "label": "Listening carefully",
-         "x": 350,
-         "y": 240,
-         "w": 260
+         "x": 330,
+         "y": 70,
+         "w": 290
         }
        ],
        "steps": [
@@ -748,10 +715,6 @@
             {
              "img": "x_speechturns",
              "cap": "Taking turns"
-            },
-            {
-             "img": "x_quotes",
-             "cap": "Dialogue"
             }
            ]
           },
@@ -778,12 +741,12 @@
            "cap": "Conversation, Greeting and introducing",
            "imgs": [
             {
-             "img": "x_bubble",
-             "cap": "Conversation"
+             "img": "x_speechturns",
+             "cap": "Taking turns"
             },
             {
-             "img": "x_greeting",
-             "cap": "Greeting and introducing"
+             "img": "x_listenphones",
+             "cap": "Listening carefully"
             }
            ]
           },
@@ -791,6 +754,7 @@
            "k": "ul",
            "auto": 1,
            "items": [
+            "Conversation",
             "wait for a pause",
             "say excuse me",
             "give a reason",
@@ -1413,30 +1377,16 @@
         {
          "img": "x_speedgauge",
          "label": "Reading speed",
-         "x": 30,
-         "y": 26,
-         "w": 260
-        },
-        {
-         "img": "x_readerkid",
-         "label": "A learner reading",
-         "x": 350,
-         "y": 14,
-         "w": 260
+         "x": 20,
+         "y": 70,
+         "w": 290
         },
         {
          "img": "x_punct",
          "label": "Punctuation marks",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_endmarks",
-         "label": "End marks",
-         "x": 350,
-         "y": 240,
-         "w": 260
+         "x": 330,
+         "y": 70,
+         "w": 290
         }
        ],
        "steps": [
@@ -1590,10 +1540,6 @@
             {
              "img": "x_speedgauge",
              "cap": "Reading speed"
-            },
-            {
-             "img": "x_readerkid",
-             "cap": "A learner reading"
             }
            ]
           },
@@ -1622,10 +1568,6 @@
             {
              "img": "x_punct",
              "cap": "Punctuation marks"
-            },
-            {
-             "img": "x_endmarks",
-             "cap": "End marks"
             }
            ]
           },
@@ -2264,30 +2206,16 @@
         {
          "img": "x_adverbs",
          "label": "Slowly and quickly",
-         "x": 30,
-         "y": 26,
-         "w": 260
-        },
-        {
-         "img": "x_tenseline",
-         "label": "Past, present and later",
-         "x": 350,
-         "y": 14,
-         "w": 260
+         "x": 20,
+         "y": 70,
+         "w": 290
         },
         {
          "img": "x_adjective",
          "label": "Adjectives describe nouns",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_runner",
-         "label": "Person running",
-         "x": 350,
-         "y": 240,
-         "w": 260
+         "x": 330,
+         "y": 70,
+         "w": 290
         }
        ],
        "steps": [
@@ -2441,10 +2369,6 @@
             {
              "img": "x_adverbs",
              "cap": "Slowly and quickly"
-            },
-            {
-             "img": "x_tenseline",
-             "cap": "Past, present and later"
             }
            ]
           },
@@ -2473,10 +2397,6 @@
             {
              "img": "x_adjective",
              "cap": "Adjectives describe nouns"
-            },
-            {
-             "img": "x_runner",
-             "cap": "Person running"
             }
            ]
           },
@@ -2484,7 +2404,7 @@
            "k": "ul",
            "auto": 1,
            "items": [
-            "Adjectives describe nouns",
+            "Adjectives describe no.",
             "how an action is done",
             "add ly to adjectives",
             "well is irregular",
@@ -2724,25 +2644,6 @@
            ],
            "c": "yellow",
            "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_pills2",
-           "x": 891.0,
-           "y": 158,
-           "w": 330,
-           "h": 283,
-           "blend": true
-          },
-          {
-           "o": "w",
-           "t": "Drugs",
-           "x": 1056.0,
-           "y": 479,
-           "s": 28,
-           "c": "yellow",
-           "k": "center",
-           "blend": true
           },
           {
            "o": "w",
@@ -3106,30 +3007,23 @@
         {
          "img": "x_lullaby",
          "label": "A lullaby",
-         "x": 30,
-         "y": 26,
-         "w": 260
+         "x": 20,
+         "y": 20,
+         "w": 290
         },
         {
          "img": "x_rhyme",
          "label": "Rhyming words",
-         "x": 350,
-         "y": 14,
-         "w": 260
+         "x": 330,
+         "y": 20,
+         "w": 290
         },
         {
-         "img": "x_campfire",
-         "label": "Stories round the fire",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_pills2",
-         "label": "Drugs",
-         "x": 350,
+         "img": "x_poemlines",
+         "label": "A short poem",
+         "x": 175,
          "y": 240,
-         "w": 260
+         "w": 290
         }
        ],
        "steps": [
@@ -3313,10 +3207,6 @@
            "cap": "Drugs, A short poem",
            "imgs": [
             {
-             "img": "x_pills2",
-             "cap": "Drugs"
-            },
-            {
              "img": "x_poemlines",
              "cap": "A short poem"
             }
@@ -3326,6 +3216,7 @@
            "k": "ul",
            "auto": 1,
            "items": [
+            "Drugs",
             "rhythm and repetition",
             "like poems",
             "messages of care or warning",
@@ -3566,25 +3457,6 @@
            ],
            "c": "yellow",
            "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_abc",
-           "x": 805.0,
-           "y": 158,
-           "w": 330,
-           "h": 283,
-           "blend": true
-          },
-          {
-           "o": "w",
-           "t": "Letters",
-           "x": 970.0,
-           "y": 479,
-           "s": 28,
-           "c": "yellow",
-           "k": "center",
-           "blend": true
           },
           {
            "o": "w",
@@ -3948,30 +3820,23 @@
         {
          "img": "x_spellcheck",
          "label": "Spelling correctly",
-         "x": 30,
-         "y": 26,
-         "w": 260
+         "x": 20,
+         "y": 20,
+         "w": 290
         },
         {
-         "img": "x_vowels",
-         "label": "Vowels and consonants",
-         "x": 350,
-         "y": 14,
-         "w": 260
+         "img": "x_dictionary2",
+         "label": "Dictionary",
+         "x": 330,
+         "y": 20,
+         "w": 290
         },
         {
-         "img": "x_abc",
-         "label": "Letters",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_ag7_weeding",
-         "label": "Weeding between crop rows",
-         "x": 350,
+         "img": "x_dictionary",
+         "label": "Dictionary",
+         "x": 175,
          "y": 240,
-         "w": 260
+         "w": 290
         }
        ],
        "steps": [
@@ -4125,10 +3990,6 @@
             {
              "img": "x_spellcheck",
              "cap": "Spelling correctly"
-            },
-            {
-             "img": "x_vowels",
-             "cap": "Vowels and consonants"
             }
            ]
           },
@@ -4155,12 +4016,12 @@
            "cap": "Letters, Weeding between crop rows",
            "imgs": [
             {
-             "img": "x_abc",
-             "cap": "Letters"
+             "img": "x_spellcheck",
+             "cap": "Spelling correctly"
             },
             {
-             "img": "x_ag7_weeding",
-             "cap": "Weeding between crop rows"
+             "img": "x_dictionary2",
+             "cap": "Dictionary"
             }
            ]
           },
@@ -4168,6 +4029,7 @@
            "k": "ul",
            "auto": 1,
            "items": [
+            "Letters",
             "keep a spelling list",
             "check the dictionary",
             "do dictation",

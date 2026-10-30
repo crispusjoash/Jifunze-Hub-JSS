@@ -459,6 +459,10 @@
             {
              "img": "x_states",
              "cap": "Solid, liquid and gas"
+            },
+            {
+             "img": "x_kitchen",
+             "cap": "Kitchen sink"
             }
            ]
           },
@@ -473,6 +477,10 @@
            "apic": 1,
            "cap": "Camel, Hammer",
            "imgs": [
+            {
+             "img": "x_knife",
+             "cap": "Knife"
+            },
             {
              "img": "x_states",
              "cap": "Solid, liquid and gas"
@@ -902,9 +910,16 @@
         {
          "img": "x_watertank",
          "label": "A water tank",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 20,
+         "y": 70,
+         "w": 290
+        },
+        {
+         "img": "x_tank2",
+         "label": "A water tank",
+         "x": 330,
+         "y": 70,
+         "w": 290
         }
        ],
        "steps": [
@@ -1083,6 +1098,22 @@
            "p": "<b>Pressure in a liquid and depth.</b> Make several holes of the same size round a bottle at the same height and fill it with water. The jets land the same distance away on every side, so a liquid presses equally on the walls at the same depth. Now make holes at different heights: the lowest jet goes farthest, so pressure increases with depth. The weight of the water above pushes down, and the deeper the point, the more water is above it."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Balance, Ruler",
+           "imgs": [
+            {
+             "img": "x_watertank",
+             "cap": "A water tank"
+            },
+            {
+             "img": "x_tank2",
+             "cap": "A water tank"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -1096,6 +1127,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Pressure = depth × density × g.</b> Take a column of liquid of height h, base area A and density ρ. Its volume is A × h. Its mass is ρ × A × h. Its weight, the force on the base, is ρ × A × h × g. Pressure = force ÷ area = ρAhg ÷ A, so pressure = h × ρ × g. Pressure in a liquid depends on the depth, the density of the liquid and gravity, not on the shape of the container."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Weighing scale, Spring balance",
+           "imgs": [
+            {
+             "img": "x_watertank",
+             "cap": "A water tank"
+            },
+            {
+             "img": "x_tank2",
+             "cap": "A water tank"
+            }
+           ]
           },
           {
            "k": "dia",
@@ -1481,22 +1528,22 @@
        "title": "Applications of Pressure",
        "pics": [
         {
-         "img": "x_handaxe",
-         "label": "Stone hand axe",
+         "img": "x_saw",
+         "label": "Saw",
          "x": 20,
          "y": 20,
          "w": 290
         },
         {
-         "img": "x_syringe",
-         "label": "Syringe",
+         "img": "x_handaxe",
+         "label": "Stone hand axe",
          "x": 330,
          "y": 20,
          "w": 290
         },
         {
-         "img": "x_bicycle",
-         "label": "Bicycle",
+         "img": "x_kitchen",
+         "label": "Kitchen sink",
          "x": 175,
          "y": 240,
          "w": 290
@@ -1614,6 +1661,10 @@
            "cap": "Syringe, Bicycle",
            "imgs": [
             {
+             "img": "x_saw",
+             "cap": "Saw"
+            },
+            {
              "img": "x_handaxe",
              "cap": "Stone hand axe"
             }
@@ -1641,12 +1692,12 @@
            "cap": "Boat on the waves, Camel",
            "imgs": [
             {
-             "img": "x_saw",
-             "cap": "Saw"
+             "img": "x_syringe",
+             "cap": "Syringe"
             },
             {
-             "img": "x_knife",
-             "cap": "Knife"
+             "img": "x_bicycle",
+             "cap": "Bicycle"
             }
            ]
           },
@@ -1672,6 +1723,10 @@
            "cap": "Shovel, Spring balance",
            "imgs": [
             {
+             "img": "x_camel",
+             "cap": "Camel"
+            },
+            {
              "img": "x_handaxe",
              "cap": "Stone hand axe"
             }
@@ -1691,6 +1746,10 @@
             {
              "img": "x_handaxe",
              "cap": "Stone hand axe"
+            },
+            {
+             "img": "x_knife",
+             "cap": "Knife"
             }
            ]
           },

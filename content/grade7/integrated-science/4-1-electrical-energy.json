@@ -99,25 +99,6 @@
            "width": 4
           },
           {
-           "o": "im",
-           "src": "x_battery",
-           "x": 1021.76,
-           "y": 197,
-           "w": 240.24,
-           "h": 206,
-           "blend": true
-          },
-          {
-           "o": "w",
-           "t": "Battery",
-           "x": 1141.88,
-           "y": 441,
-           "s": 28,
-           "c": "yellow",
-           "k": "center",
-           "blend": true
-          },
-          {
            "o": "w",
            "t": "hydro: falling water",
            "x": 160,
@@ -246,32 +227,25 @@
        "title": "Sources of Electricity",
        "pics": [
         {
-         "img": "x_battery",
-         "label": "Battery",
-         "x": 30,
-         "y": 26,
-         "w": 260
-        },
-        {
          "img": "x_ptkenyaresources",
          "label": "Kenya resources",
-         "x": 350,
-         "y": 14,
-         "w": 260
+         "x": 20,
+         "y": 20,
+         "w": 290
         },
         {
          "img": "x_ag7_soilpoll",
          "label": "Causes of soil pollution",
-         "x": 30,
-         "y": 247,
-         "w": 260
+         "x": 330,
+         "y": 20,
+         "w": 290
         },
         {
-         "img": "x_boat",
-         "label": "Boat on the waves",
-         "x": 350,
+         "img": "x_turbine",
+         "label": "Turbine",
+         "x": 175,
          "y": 240,
-         "w": 260
+         "w": 290
         }
        ],
        "steps": [
@@ -428,10 +402,6 @@
            "cap": "Battery, Kenya resources",
            "imgs": [
             {
-             "img": "x_battery",
-             "cap": "Battery"
-            },
-            {
              "img": "x_ptkenyaresources",
              "cap": "Kenya resources"
             }
@@ -441,7 +411,7 @@
            "k": "ul",
            "auto": 1,
            "items": [
-            "Kenya resources",
+            "Battery",
             "hydro: falling water",
             "geothermal: steam from underground",
             "solar, wind, tidal and wave",
@@ -462,10 +432,6 @@
             {
              "img": "x_ag7_soilpoll",
              "cap": "Causes of soil pollution"
-            },
-            {
-             "img": "x_lightning",
-             "cap": "Lightning"
             }
            ]
           },
@@ -473,6 +439,7 @@
            "k": "ul",
            "auto": 1,
            "items": [
+            "Kenya resources",
             "fossil fuels: coal, petroleum",
             "natural gas and nuclear",
             "burning fuels pollutes",
@@ -738,25 +705,11 @@
        "title": "Simple Electric Circuits",
        "pics": [
         {
-         "img": "x_d_circuit_series",
-         "label": "Series circuit",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_d_circuit_parallel",
-         "label": "Parallel circuit",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_ptnonmetalprops",
-         "label": "Properties of materials",
-         "x": 175,
-         "y": 240,
-         "w": 290
+         "img": "ld_electric_cell_circuit",
+         "label": "Draw it: A simple electric circuit with symbols",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -920,12 +873,17 @@
            "k": "ul",
            "auto": 1,
            "items": [
-            "A simple electric circuit",
+            "A simple electric circ.",
             "cell, wires, switch, bulb",
             "closed switch: bulb lights",
             "open switch: bulb off",
             "circuit symbols"
            ]
+          },
+          {
+           "k": "p",
+           "auto": 1,
+           "p": "<b>Series, parallel, conductors and insulators.</b> In a series circuit, the parts are in one line with one path for the current; if one bulb is removed, the others go off, and the bulbs are dimmer when more are added. In a parallel circuit, there are separate branches; if one bulb is removed, the others stay on, and each is brighter. Houses are wired in parallel. A material that lets current pass is a conductor (metals, graphite, salt water); one that does not is an insulator (plastic, rubber, dry wood, glass). Test materials by placing them in a circuit gap."
           },
           {
            "k": "fig",
@@ -939,11 +897,6 @@
              "cap": "The finished drawing with labels"
             }
            ]
-          },
-          {
-           "k": "p",
-           "auto": 1,
-           "p": "<b>Series, parallel, conductors and insulators.</b> In a series circuit, the parts are in one line with one path for the current; if one bulb is removed, the others go off, and the bulbs are dimmer when more are added. In a parallel circuit, there are separate branches; if one bulb is removed, the others stay on, and each is brighter. Houses are wired in parallel. A material that lets current pass is a conductor (metals, graphite, salt water); one that does not is an insulator (plastic, rubber, dry wood, glass). Test materials by placing them in a circuit gap."
           },
           {
            "k": "fig",
@@ -969,7 +922,7 @@
             "type": "hub",
             "centre": "Series, parallel, conductors and",
             "items": [
-             "Uses of materials",
+             "Uses of materi.",
              "series: one path, bulbs dimmer",
              "parallel: branches, others stay on",
              "conductors: metals, graphite",
@@ -1168,15 +1121,6 @@
            "width": 4
           },
           {
-           "o": "im",
-           "src": "x_battery",
-           "x": 962,
-           "y": 10,
-           "w": 300,
-           "h": 160,
-           "blend": true
-          },
-          {
            "o": "w",
            "t": "speaker, guitar, TV: sound",
            "x": 160,
@@ -1228,30 +1172,23 @@
         {
          "img": "x_s7_appliances",
          "label": "Electrical appliances",
-         "x": 30,
-         "y": 26,
-         "w": 260
+         "x": 20,
+         "y": 20,
+         "w": 290
         },
         {
-         "img": "x_ph7_sci_socket",
-         "label": "Extension lead",
-         "x": 350,
-         "y": 14,
-         "w": 260
+         "img": "x_tv",
+         "label": "Television",
+         "x": 330,
+         "y": 20,
+         "w": 290
         },
         {
-         "img": "x_battery",
-         "label": "Battery",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_ag7_valueadd",
-         "label": "Adding value to produce",
-         "x": 350,
+         "img": "x_ptdrawfields",
+         "label": "Drawings in many fields",
+         "x": 175,
          "y": 240,
-         "w": 260
+         "w": 290
         }
        ],
        "steps": [
@@ -1373,10 +1310,6 @@
             {
              "img": "x_s7_appliances",
              "cap": "Electrical appliances"
-            },
-            {
-             "img": "x_ph7_sci_socket",
-             "cap": "Extension lead"
             }
            ]
           },
@@ -1392,12 +1325,12 @@
            "cap": "Battery, Adding value to produce",
            "imgs": [
             {
-             "img": "x_battery",
-             "cap": "Battery"
+             "img": "x_s7_appliances",
+             "cap": "Electrical appliances"
             },
             {
-             "img": "x_ag7_valueadd",
-             "cap": "Adding value to produce"
+             "img": "x_tv",
+             "cap": "Television"
             }
            ]
           },
@@ -1606,25 +1539,6 @@
            ],
            "c": "yellow",
            "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_ptictdevices",
-           "x": 891.0,
-           "y": 158,
-           "w": 330,
-           "h": 283,
-           "blend": true
-          },
-          {
-           "o": "w",
-           "t": "ICT tools",
-           "x": 1056.0,
-           "y": 479,
-           "s": 28,
-           "c": "yellow",
-           "k": "center",
-           "blend": true
           },
           {
            "o": "w",
@@ -1859,12 +1773,12 @@
            "cap": "ICT tools, Factory",
            "imgs": [
             {
-             "img": "x_ptictdevices",
-             "cap": "ICT tools"
+             "img": "x_ph7_sci_socket",
+             "cap": "Extension lead"
             },
             {
-             "img": "x_factory",
-             "cap": "Factory"
+             "img": "x_s7_appliances",
+             "cap": "Electrical appliances"
             }
            ]
           },
@@ -1872,6 +1786,7 @@
            "k": "ul",
            "auto": 1,
            "items": [
+            "ICT tools",
             "lighting and cooking",
             "industry and hospitals",
             "communication",

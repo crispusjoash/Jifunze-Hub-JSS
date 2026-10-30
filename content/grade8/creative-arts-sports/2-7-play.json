@@ -375,25 +375,6 @@
          "say": "Dialogue is written as the speaker's name followed by the words spoken. One act is a large part of a play, and a scene is a smaller part set in one place.",
          "ops": [
           {
-           "o": "im",
-           "src": "x_mask",
-           "x": 929.0,
-           "y": 158,
-           "w": 330,
-           "h": 283,
-           "blend": true
-          },
-          {
-           "o": "w",
-           "t": "Mask",
-           "x": 1094.0,
-           "y": 479,
-           "s": 28,
-           "c": "yellow",
-           "k": "center",
-           "blend": true
-          },
-          {
            "o": "w",
            "t": "WANJIRU: Have you seen my goat?",
            "x": 640,
@@ -936,7 +917,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_actors",
+        "diagram": "x_landscape",
         "alabel": "Answer",
         "steps": [
          {
@@ -1117,7 +1098,6 @@
            "k": "ul",
            "auto": 1,
            "items": [
-            "Compass",
             "TITLE: The Lost Goat",
             "By: playwright"
            ]
@@ -1125,7 +1105,7 @@
           {
            "k": "p",
            "auto": 1,
-           "p": "<b>Place on a map.</b> Characters are listed at the start. The setting says where and when the scene happens. Stage directions are in brackets and tell the actor what to do."
+           "p": "<b>A scenery painting.</b> Characters are listed at the start. The setting says where and when the scene happens. Stage directions are in brackets and tell the actor what to do."
           },
           {
            "k": "ul",
@@ -1155,22 +1135,15 @@
            "p": "<b>Parts of the stage.</b> A stage is the place where actors perform. Draw a rectangle for the stage and mark the audience below. Divide the stage into nine areas."
           },
           {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "Stage",
-            "audience"
-           ]
-          },
-          {
            "k": "p",
            "auto": 1,
-           "p": "<b>upstage.</b> Upstage is the back of the stage, away from the audience. Downstage is the front, nearest the audience. Centre stage is the middle."
+           "p": "<b>Stage.</b> Upstage is the back of the stage, away from the audience. Downstage is the front, nearest the audience. Centre stage is the middle."
           },
           {
            "k": "ul",
            "auto": 1,
            "items": [
+            "upstage",
             "centre",
             "downstage"
            ]
@@ -1178,15 +1151,7 @@
           {
            "k": "p",
            "auto": 1,
-           "p": "<b>Observing.</b> Stage left and stage right are from the actor's point of view, facing the audience. Stage directions in a script use these words to tell the actor where to move."
-          },
-          {
-           "k": "ul",
-           "auto": 1,
-           "items": [
-            "stage right",
-            "stage left"
-           ]
+           "p": "<b>stage right.</b> Stage left and stage right are from the actor's point of view, facing the audience. Stage directions in a script use these words to tell the actor where to move."
           }
          ],
          "full": 1
@@ -1293,7 +1258,7 @@
             ]
            ],
            "a": "Title, cast, scenes, dialogue",
-           "img": "x_actors"
+           "img": "x_landscape"
           },
           {
            "k": "wk",
@@ -2505,9 +2470,16 @@
         {
          "img": "x_actors",
          "label": "Theatre",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 20,
+         "y": 70,
+         "w": 290
+        },
+        {
+         "img": "x_curtains",
+         "label": "Stage",
+         "x": 330,
+         "y": 70,
+         "w": 290
         }
        ],
        "steps": [
@@ -2759,6 +2731,18 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Writing the script.</b> Build the plot: a beginning that introduces the characters and setting, a problem (conflict), rising action, a climax and a resolution that gives the message. Write the script in the correct format: title, characters, setting, then scenes with dialogue and stage directions. Use simple language that suits the characters. Select the props, costumes and music that will help the performance, read the script aloud and improve it."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Conversation, Compass",
+           "imgs": [
+            {
+             "img": "x_curtains",
+             "cap": "Stage"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -3670,12 +3654,12 @@
            "cap": "Stage, Dancers",
            "imgs": [
             {
-             "img": "x_actors",
-             "cap": "Theatre"
-            },
-            {
              "img": "x_facepaint",
              "cap": "Body make-up"
+            },
+            {
+             "img": "x_actors",
+             "cap": "Theatre"
             }
            ]
           },
@@ -4352,15 +4336,15 @@
        "title": "Decorating a Stage Prop with Collage",
        "pics": [
         {
-         "img": "x_actors",
-         "label": "Theatre",
+         "img": "x_crown",
+         "label": "Crown",
          "x": 20,
          "y": 70,
          "w": 290
         },
         {
-         "img": "x_collage",
-         "label": "Collage",
+         "img": "x_actors",
+         "label": "Theatre",
          "x": 330,
          "y": 70,
          "w": 290
@@ -4387,15 +4371,15 @@
        "title": "Making a prop with collage",
        "pics": [
         {
-         "img": "x_actors",
-         "label": "Theatre",
+         "img": "x_crown",
+         "label": "Crown",
          "x": 20,
          "y": 70,
          "w": 290
         },
         {
-         "img": "x_collage",
-         "label": "Collage",
+         "img": "x_actors",
+         "label": "Theatre",
          "x": 330,
          "y": 70,
          "w": 290
@@ -4578,6 +4562,10 @@
            "cap": "An artist painting, Clock",
            "imgs": [
             {
+             "img": "x_collage",
+             "cap": "Collage"
+            },
+            {
              "img": "x_actors",
              "cap": "Theatre"
             }
@@ -4601,7 +4589,7 @@
           {
            "k": "p",
            "auto": 1,
-           "p": "<b>Theatre.</b> Paste each piece, press firmly, and paint over parts to join the colours. Let it dry, and check that the prop is light and safe for the actors."
+           "p": "<b>painted and dry.</b> Paste each piece, press firmly, and paint over parts to join the colours. Let it dry, and check that the prop is light and safe for the actors."
           },
           {
            "k": "p",
@@ -4615,12 +4603,8 @@
            "cap": "Stage, Crown",
            "imgs": [
             {
-             "img": "x_collage",
-             "cap": "Collage"
-            },
-            {
-             "img": "x_crown",
-             "cap": "Crown"
+             "img": "x_actors",
+             "cap": "Theatre"
             }
            ]
           }

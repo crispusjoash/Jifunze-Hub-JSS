@@ -16,7 +16,7 @@ CUT = set(os.listdir(os.path.join(R, 'art', 'web', 'cut')))
 HAVE = lambda k: k in PICS and 'x_%s.png' % k in CUT
 STEM = {k: re.compile(r'(?<![a-z])(?:' + '|'.join(re.escape(w) for w in v.split()) + ')') for k, v in KW.items()}
 LAY = {1: [(110, 30, 420)], 2: [(20, 70, 290), (330, 70, 290)], 3: [(20, 20, 290), (330, 20, 290), (175, 240, 290)], 4: [(30, 26, 260), (350, 14, 260), (30, 247, 260), (350, 240, 260)]}
-GENERIC = {'english': ['books', 'diary', 'megaphone', 'microphone'],  'german': ['books', 'diary', 'megaphone', 'headphones'], 'indigenous-languages': ['books', 'diary', 'megaphone', 'microphone'], 'mandarin': ['books', 'globe', 'megaphone', 'diary'],'kiswahili': ['books', 'diary', 'megaphone', 'headphones'], 'arabic': ['books', 'diary', 'megaphone', 'headphones'], 'christian-religious-education': ['bible', 'cross', 'dove2', 'candle'],
+GENERIC = {'english': ['books', 'diary', 'megaphone', 'microphone'],  'german': ['books', 'diary', 'megaphone', 'headphones'], 'french': ['books', 'diary', 'megaphone', 'headphones'], 'mandarin': ['books', 'globe', 'megaphone', 'diary'],'kiswahili': ['books', 'diary', 'megaphone', 'headphones'], 'arabic': ['books', 'diary', 'megaphone', 'headphones'], 'christian-religious-education': ['bible', 'cross', 'dove2', 'candle'],
            'islamic-religious-education': ['quran', 'mosque', 'minaret', 'tasbih'], 'hindu-religious-education': ['diya', 'lotus', 'incense', 'bangle'],
            'social-studies': ['globe', 'compassrose', 'kenyaflag', 'baobab'], 'agriculture-nutrition': ['maize', 'seedling', 'kale', 'compost'],
            'integrated-science': ['lightbulb', 'thermometer', 'leaf', 'globe'], 'pre-technical': ['hammer', 'tapemeasure', 'laptop', 'clock'],

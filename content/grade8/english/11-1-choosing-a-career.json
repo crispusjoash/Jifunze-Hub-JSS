@@ -111,6 +111,15 @@
            "width": 4
           },
           {
+           "o": "im",
+           "src": "x_microphone",
+           "x": 962,
+           "y": 10,
+           "w": 300,
+           "h": 160,
+           "blend": true
+          },
+          {
            "o": "w",
            "t": "interviewer asks, interviewee answers",
            "x": 160,
@@ -613,11 +622,25 @@
        "title": "Interviews",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_microphone",
+         "label": "Microphone",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_people",
+         "label": "A group of people",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_bubble",
+         "label": "Conversation",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
        ],
        "steps": [
@@ -786,6 +809,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>What an interview is.</b> An interview is a conversation in which an interviewer asks questions and an interviewee answers. You may interview a person about a career, or be interviewed for a school role. Prepare by learning about the job or person, planning clear questions and practising answers."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Microphone, A group of people",
+           "imgs": [
+            {
+             "img": "x_microphone",
+             "cap": "Microphone"
+            },
+            {
+             "img": "x_people",
+             "cap": "A group of people"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -1322,9 +1361,9 @@
         {
          "img": "x_newspaper",
          "label": "Newspaper",
-         "x": 20,
-         "y": 70,
-         "w": 290
+         "x": 110,
+         "y": 30,
+         "w": 420
         }
        ],
        "steps": [
@@ -1490,15 +1529,11 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Newspaper, Briefcase",
+           "cap": "Newspaper",
            "imgs": [
             {
              "img": "x_newspaper",
              "cap": "Newspaper"
-            },
-            {
-             "img": "x_briefcase",
-             "cap": "Briefcase"
             }
            ]
           },
@@ -3534,16 +3569,9 @@
         {
          "img": "x_updown",
          "label": "Opposites",
-         "x": 20,
-         "y": 70,
-         "w": 290
-        },
-        {
-         "img": "x_fort",
-         "label": "Fort",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "x": 110,
+         "y": 30,
+         "w": 420
         }
        ],
        "steps": [
@@ -3610,7 +3638,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_fort",
+        "diagram": "x_updown",
         "alabel": "Answer",
         "steps": [
          {
@@ -3786,18 +3814,6 @@
            "p": "<b>Number words.</b> Spell number words correctly: one, two, three, four, five, six, seven, eight, nine, ten, eleven, twelve, thirteen, fourteen, fifteen, twenty, forty (no u), fifty, hundred, thousand. Ordinals: first, second, third, fifth, eighth, ninth, twelfth. Compound numbers use a hyphen: twenty-one, sixty-five."
           },
           {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Loaves, Letters",
-           "imgs": [
-            {
-             "img": "x_fort",
-             "cap": "Fort"
-            }
-           ]
-          },
-          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -3855,7 +3871,7 @@
             ]
            ],
            "a": "fifteen, forty",
-           "img": "x_fort"
+           "img": "x_updown"
           }
          ]
         }

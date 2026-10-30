@@ -7,6 +7,8 @@ import json, os, glob, re
 HERE = os.path.dirname(os.path.abspath(__file__)); R = os.path.join(HERE, '..')
 PLAN = json.load(open(os.path.join(R, 'art', 'pic-plan-linedraw.json'), encoding='utf-8'))['drawings']
 CUT = set(os.listdir(os.path.join(R, 'art', 'web', 'cut')))
+DENY = {k: set(v) for k, v in json.load(open(os.path.join(R, 'art', 'pic-plan-g8.json'), encoding='utf-8')).get('deny', {}).items()}      # 'g8:<folder>:<module>:<topic>': ['ld_<key>', ...] drawings that must not be cued onto that topic
+CURLD = set()
 RX = {k: (re.compile(r'\b(?:' + v['rx'] + r')\b', re.I), re.compile(r'\b(?:' + v['rx_sw'] + r')\b', re.I) if v.get('rx_sw') else None) for k, v in PLAN.items()}
 def sw(d): return d == 'kiswahili'
 def plain(t): return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', t or ''))
@@ -15,6 +17,7 @@ def best(text, d, head=''):
     out = []
     for k, (rx, rxs) in RX.items():
         v = PLAN[k]
+        if 'ld_' + k in CURLD: continue
         if sw(d):
             if not (v.get('sw') and rxs): continue
             pat = rxs
@@ -54,7 +57,7 @@ MAP = {
  'hammer': [(9, PT, '4-2', [1, 3])], 'screwdriver_spanner': [(9, PT, '4-2', [1, 2, 3]), (9, PT, '4-1', [1])], 'saw': [(8, PT, '4-1', [1, 2])], 'try_square': [(8, PT, '4-1', [1]), (9, PT, '3-1', [2])],
  'wood_joints': [(9, PT, '3-1', [2, 3])], 'oblique_cube': [(9, PT, '2-1', [1, 2, 3])], 'electric_plug': [(8, IS, '3-1', [3])],
  'netball_court': [(8, CAS, '2-4', [1, 2, 3, 4])], 'volleyball_court': [(8, CAS, '2-6', [1, 3, 4])], 'athletics_track': [(8, CAS, '2-2', [3])], 'swimming_pool': [(8, CAS, '2-8', [1, 2, 3, 4])],
- 'football_pitch': [(8, CAS, '2-4', [5])], 'basketball_court': [(9, CA, '2-9', [1, 2])], 'piano_keys': [(8, CAS, '1-2', [4]), (8, CAS, '2-3', [2])], 'staff': [(8, CAS, '1-2', [4]), (8, CAS, '2-1', [2]), (8, CAS, '2-3', [2, 3]), (9, CA, '1-2', [3, 5])],
+ 'basketball_court': [(9, CA, '2-9', [1, 2])], 'piano_keys': [(8, CAS, '1-2', [4]), (8, CAS, '2-3', [2])], 'staff': [(8, CAS, '1-2', [4]), (8, CAS, '2-1', [2]), (8, CAS, '2-3', [2, 3]), (9, CA, '1-2', [3, 5])],
  'recorder': [(8, CAS, '2-5', [1, 3, 4]), (9, CA, '2-7', [1, 2])], 'drum': [(8, CAS, '2-1', [1])], 'stage_plan': [(8, CAS, '2-7', [1, 3]), (9, CA, '2-8', [1, 3])], 'dance_formations': [(8, CAS, '2-9', [2, 4]), (8, CAS, '1-2', [5])],
  'figure_proportions': [(8, CAS, '2-6', [2]), (8, CAS, '1-2', [1])], 'human_body': [(8, CAS, '2-6', [2])], 'one_point_perspective': [(9, CA, '2-1', [4])],
  'cross': [(8, CRE, '1-2', [2])], 'church': [(8, CRE, '5-1', [3]), (8, CRE, '5-2', [2]), (9, CRE, '4-1', [1])], 'quran_stand': [(8, IRE, '1-1', [1, 3]), (8, IRE, '1-2', [1, 3])],
@@ -84,6 +87,7 @@ for g in ('grade7', 'grade8', 'grade9'):
             if 'topics' not in m: continue
             mid = re.match(r'(\d+-\d+)-', os.path.basename(f)).group(1); ch = False
             for ti, t in enumerate(m['topics'], 1):
+                CURLD = DENY.get('g%s:%s:%s:%s' % (g[5:], d, mid, t['id']), set())
                 nc = next((i for i in t['items'] if i['id'] == 'nc'), None); rv = next((i for i in t['items'] if i['id'] == 'rv'), None); nt = next((i for i in t['items'] if i['id'] == 'nt'), None)
                 exp = [k for k in EXPL.get((g, d, mid, ti), []) if name(k, d) in CUT and (not sw(d) or PLAN[k].get('sw'))]
                 if exp: total['mapped_topics'] += 1
@@ -115,7 +119,9 @@ for g in ('grade7', 'grade8', 'grade9'):
                         if pg.get('type') != 'revnotes': continue
                         used = set(); done = 0
                         for sec in pg['sections']:
-                            sec['b'] = [b for b in sec['b'] if not b.get('ld')]
+                            nb_ = [b for b in sec['b'] if not b.get('ld')]
+                            if len(nb_) != len(sec['b']): ch = True
+                            sec['b'] = nb_
                         for sec in pg['sections']:
                             i = 0
                             while i < len(sec['b']) and done < 3:

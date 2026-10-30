@@ -11,6 +11,9 @@ HERE = os.path.dirname(os.path.abspath(__file__)); R = os.path.join(HERE, '..')
 G8 = json.load(open(os.path.join(R, 'art', 'pic-plan-g8.json'), encoding='utf-8')); P9 = json.load(open(os.path.join(R, 'art', 'pic-plan.json'), encoding='utf-8'))
 KW = {k: [w for w in v.split() if len(w) >= 2] for k, v in G8['kw'].items()}
 PICS = {**P9['pics'], **G8['pics']}
+DENY = {k: set(v) for k, v in G8.get('deny', {}).items()}      # 'g8:<folder>:<module>:<topic>': pictures that must not be used on that topic
+KEEP = {k: set(v) for k, v in G8.get('keep', {}).items()}      # same key: pictures that stay on that topic although the word test is too strict for them
+CURD, CURK = set(), set()
 import g7plan; _g7kw = {k: ' '.join(v) for k, v in KW.items()}; G7ONLY = g7plan.load(PICS, _g7kw)
 for _k, _v in _g7kw.items(): KW.setdefault(_k, [w for w in _v.split() if len(w) >= 2])
 CURG7 = False        # the Grade 7-only pictures are offered to Grade 7 sections only
@@ -68,6 +71,8 @@ def score(k, tk):
 def ok(img, tk):
     """does the picture x_<key> belong in a section with these words?"""
     k = img[2:] if img.startswith('x_') else None
+    if k in CURD: return False
+    if k in CURK: return True
     if k not in KW: return True          # not a keyword picture: keep
     if k in G7ONLY and not CURG7: return True      # Grade 7-only picture: never judged by (or placed in) Grade 8/9 sections
     sc, n = score(k, tk); anchor = any(has(tk, a) for a in ANCHOR[k])
@@ -75,7 +80,7 @@ def ok(img, tk):
 def candidates(tk, have, want):
     out = []
     for k in KW:
-        if 'x_' + k in have or 'x_%s.png' % k not in CUT or (k in G7ONLY and not CURG7): continue
+        if 'x_' + k in have or 'x_%s.png' % k not in CUT or (k in G7ONLY and not CURG7) or k in CURD: continue
         sc, n = score(k, tk)
         if any(has(tk, a) for a in ANCHOR[k]) and sc >= 4.0: out.append((sc, k))
     return ['x_' + k for sc, k in sorted(out, reverse=True)[:want]]
@@ -92,6 +97,7 @@ for f in TOPICS:
     if 'topics' not in m: continue
     ch = False
     for t in m['topics']:
+        _key = 'g%s:%s:%s:%s' % (f.replace(chr(92), '/').split('/')[-3][5:], f.replace(chr(92), '/').split('/')[-2], '-'.join(os.path.basename(f).split('-')[:2]), t['id']); CURD = DENY.get(_key, set()); CURK = KEEP.get(_key, set())
         ttk = toks(clean_text(t))
         for it in t['items']:
             for p in it.get('pages', []):

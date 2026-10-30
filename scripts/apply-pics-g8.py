@@ -12,6 +12,8 @@ R = os.path.join(HERE, '..'); G8 = json.load(open(os.path.join(R, 'art', 'pic-pl
 GN = os.environ.get('PICS_GRADE', '8')            # '7': Grade 7 (art/pic-plan-g7.json, built by make-plan-g7.py); the shared pictures keep the Grade 8 meaning
 GDIR = 'grade' + GN
 PICS, KW = dict(G8['pics']), dict(G8['kw'])
+DENY = {k: set(v) for k, v in G8.get('deny', {}).items()}      # 'g8:<folder>:<module>:<topic>': pictures that must not be used on that topic (a keyword hit that means something else there)
+CUR = set()
 if GN == '7':
     import g7plan; G7 = g7plan.plan(); g7plan.load(PICS, KW); G8 = dict(G8, place=G7['place'])
 DIRS = {'sci': 'integrated-science', 'agri': 'agriculture-nutrition', 'ss': 'social-studies', 'sw': 'kiswahili', 'en': 'english', 'cre': 'christian-religious-education', 'hre': 'hindu-religious-education', 'ire': 'islamic-religious-education', 'pt': 'pre-technical', 'cas': 'creative-arts-sports'}
@@ -43,11 +45,16 @@ AUDIT = []
 
 def lab(k, sub): return PICS[k].get('label_sw') or PICS[k]['label'] if sub == 'sw' else PICS[k]['label']
 def usable(k, sub): return HAVE(k) and (sub != 'sw' or PICS[k].get('label_sw'))
+FIGOPS = ('ci', 'bx', 'ar', 'dt', 'ov', 'pg', 'arc', 'im')
+def is_fig(b):
+    """a drawn figure beat (note heads on a staff, a pulse diagram, a plot arc ...): its few words label the drawing, so no keyword picture is blended into it"""
+    return any(o.get('o') in FIGOPS and not o.get('blend') for o in b['ops']) or sum(o.get('o') == 'ln' for o in b['ops']) > 1
 def texts(b): return [o['t'] for o in b['ops'] if o.get('o') == 'w' and o.get('t') and not o.get('blend')]
 def scored(text, sub):
     text = text.lower(); out = []
     for k, pats in STEM.items():
         if pats is None or not usable(k, sub): continue
+        if k in CUR: continue
         sc = len(set(pats.findall(text)))
         if sc: out.append((sc, k))
     return sorted(out, key=lambda x: (-x[0], x[1]))
@@ -80,7 +87,8 @@ for sub, mods in G8['place'].items():
         if not fs: continue
         m = json.load(open(fs[0], encoding='utf-8'))
         for tid, base in topics.items():
-            t = next((x for x in m['topics'] if x['id'] == tid), None); base = [k for k in base if usable(k, sub)]
+            CUR = DENY.get('g%s:%s:%s:%s' % (GN, DIRS[sub], mid, tid), set())
+            t = next((x for x in m['topics'] if x['id'] == tid), None); base = [k for k in base if usable(k, sub) and k not in CUR]
             if not t or not base: continue
             nc = next((i for i in t['items'] if i['id'] == 'nc'), None); nt = next((i for i in t['items'] if i['id'] == 'nt'), None); rv = next((i for i in t['items'] if i['id'] == 'rv'), None)
             boards = [p for p in nt['pages'] if p['type'] == 'board' and not p['title'].endswith(('worked examples', 'mifano iliyotatuliwa'))]   # worked-example boards get no picture beats
@@ -90,7 +98,7 @@ for sub, mods in G8['place'].items():
                 out = []
                 for b in bd['beats']:
                     tx = texts(b); out.append(b)
-                    if not tx: continue
+                    if not tx or is_fig(b): continue
                     text = ' '.join([tx[0], tx[0]] + tx[1:] + [b.get('full', b['say'])])
                     keys = base[:2] if not plan else pick(text, base, used, sub)
                     used.update(keys); plan.append(keys); AUDIT.append((sub, mid, tid, tx[0][:50], ','.join(keys), len(plan) == 1 or bool(scored(text, sub))))
@@ -107,7 +115,7 @@ for sub, mods in G8['place'].items():
             pg = next((p for p in (rv['pages'] if rv else []) if p['type'] == 'revnotes'), None)
             if pg and pg.get('sections'):
                 sec = pg['sections'][0]; sec['b'] = [b for b in sec['b'] if not b.get('apic')]
-                heads = [texts(b)[0].rstrip('.:;, ') for bd in boards for b in bd['beats'] if not b.get('photo') and texts(b)]
+                heads = [texts(b)[0].rstrip('.:;, ') for bd in boards for b in bd['beats'] if not b.get('photo') and texts(b) and not is_fig(b)]
                 at, pos = [], 0                                                                       # paragraph that belongs to each content beat, matched by its heading
                 for h in heads:
                     j = next((i for i in range(pos, len(sec['b'])) if sec['b'][i].get('k') == 'p' and sec['b'][i].get('auto') and sec['b'][i]['p'].startswith('<b>' + h)), None)

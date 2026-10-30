@@ -5,7 +5,7 @@ MD = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content', '
 def tw(t, s):
     t = re.sub(r'\\f\{([^|]*)\|([^}]*)\}', lambda m: m.group(1) if len(m.group(1)) > len(m.group(2)) else m.group(2), t)
     t = re.sub(r'[\^_]\{?([^}\s]*)\}?', lambda m: m.group(1), t)
-    return len(t) * s * 0.47
+    return (len(t) + sum(1 for ch in t if '⺀' <= ch <= '鿿' or '＀' <= ch <= '￯')) * s * 0.47   # Chinese characters are about twice as wide as Latin letters
 def check(path):
     m = json.load(open(path, encoding='utf-8')); bad = []; nb = 0
     for t in m['topics']:

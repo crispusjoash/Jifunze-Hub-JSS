@@ -6,7 +6,7 @@
 // ops: w write | ln line | ar arrow | ov oval | bx box | ck tick | pg polygon | ci circle | dt dot | arc | fr text with fractions | nl number line | ax axes | mat matrix | bar bars
 // In the text of a write op:  x^2  x_1  x^{n+1}  \f{3|4} (a fraction).   Each op may carry wt: how much of the beat it takes (do not use w, which some ops use for their width).
 (function () {
-  const W = 1280, H = 640, SCALE = 1, FONT = '"Kalam","Chalkboard SE","Segoe Print",cursive';
+  const W = 1280, H = 640, SCALE = 1, FONT = '"Kalam","Chalkboard SE","Segoe Print","Microsoft YaHei","Noto Sans SC","PingFang SC",cursive';
   const C = { yellow: '#ffe066', blue: '#4fc3f7', orange: '#ffb74d', pink: '#f48fb1', green: '#81c784', red: '#ef5350', purple: '#b39ddb', white: '#f2f2f2', grey: '#9aa7a2' };
   const clamp = (v) => Math.max(0, Math.min(1, v));
   const col = (c) => C[c] || c || C.white;

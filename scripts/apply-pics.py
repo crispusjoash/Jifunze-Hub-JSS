@@ -6,6 +6,7 @@ Run after build-math.py / build-arts.py / build-sci.py (they rebuild the json wi
 import json, os, sys, glob
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from mathboard import W, B, IM, LN, head, Y, GY
+import blendpic
 R = os.path.join(HERE, '..'); PLAN = json.load(open(os.path.join(R, 'art', 'pic-plan.json'), encoding='utf-8'))
 if sys.argv[1:] == ['7']: os.environ['PICS_GRADE'] = '7'; __import__('runpy').run_path(os.path.join(HERE, 'apply-pics-g8.py'), run_name='__main__'); sys.exit(0)
 GRADE = 'grade8' if sys.argv[1:] == ['8'] else 'grade9'
@@ -47,7 +48,10 @@ for sub, mods in PLAN['place'].items():
             nc = next((i for i in t['items'] if i['id'] == 'nc'), None); nt = next((i for i in t['items'] if i['id'] == 'nt'), None)
             for p in (nc['pages'] if nc else []):
                 if p['type'] == 'npad' and not p.get('photo'): p['pics'] = card_pics(keys, sub); p.pop('poses', None); p['photo'] = True; changed = True; total += 1
-            if nt and nt['pages'] and nt['pages'][0]['type'] == 'board' and not nt['pages'][0]['beats'][0].get('photo'):
-                nt['pages'][0]['beats'].insert(0, board_beat(nt['pages'][0]['title'], keys, sub)); changed = True; total += 1
+            if nt and nt['pages'] and nt['pages'][0]['type'] == 'board':
+                bd = nt['pages'][0]; had = len(bd['beats']); bd['beats'] = blendpic.strip(bd['beats'])
+                tgt = next((b for b in bd['beats'] if not b.get('photo') and any(o.get('o') == 'w' for o in b['ops'])), None)
+                if tgt and blendpic.blend(tgt, [(k, _L(k, sub)) for k in keys]): total += 1
+                changed = changed or had != len(bd['beats']) or bool(tgt)
         if changed: json.dump(m, open(fs[0], 'w', encoding='utf-8'), indent=1, ensure_ascii=False); print('patched', os.path.basename(fs[0]))
 print(total, 'pages changed')

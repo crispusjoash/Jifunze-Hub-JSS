@@ -70,68 +70,6 @@
        "title": "Qualities of a Good Melody",
        "beats": [
         {
-         "say": "Look at these pictures: Music note, Music staff. They show real examples that connect to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Qualities of a Good Melody",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            717,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_note",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Music note",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_staff",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Music staff",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
-        {
          "say": "A melody is a tune. A good melody can be sung easily, so most steps are small and the leaps are mostly of a third. It has a clear shape or contour, rising and falling in a way that pleases the ear.",
          "ops": [
           {
@@ -154,6 +92,25 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_cas_melody",
+           "x": 879.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "A melody rises and fal.",
+           "x": 1044.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
           },
           {
            "o": "w",
@@ -250,51 +207,6 @@
          ],
          "clear": true,
          "full": "A good melody in C major usually starts on doh, mi or soh (C, E or G) and ends on doh (C), the home note, so it sounds finished. Tunes that begin and end on different, odd notes feel unfinished. Test a melody by singing it: does it start well, move smoothly and end on doh?"
-        },
-        {
-         "say": "Pictures for this part: Speaking.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Starting and ending",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            540,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_mouth",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Speaking",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -637,32 +549,25 @@
        "title": "Qualities of a Good Melody",
        "pics": [
         {
-         "img": "x_note",
-         "label": "Music note",
-         "x": 30,
-         "y": 26,
-         "w": 260
+         "img": "x_cas_melody",
+         "label": "A melody rises and falls",
+         "x": 20,
+         "y": 20,
+         "w": 290
         },
         {
-         "img": "x_staff",
-         "label": "Music staff",
-         "x": 350,
-         "y": 14,
-         "w": 260
+         "img": "x_cas_melodymove",
+         "label": "Moving to a melody",
+         "x": 330,
+         "y": 20,
+         "w": 290
         },
         {
-         "img": "x_checklist",
-         "label": "Checklist",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_family",
-         "label": "A family",
-         "x": 350,
+         "img": "x_balancescale",
+         "label": "Balanced scale",
+         "x": 175,
          "y": 240,
-         "w": 260
+         "w": 290
         }
        ],
        "steps": [
@@ -685,7 +590,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_note",
+        "diagram": "x_cas_melody",
         "alabel": "Answer",
         "steps": [
          {
@@ -709,7 +614,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_note",
+        "diagram": "x_cas_melody",
         "alabel": "Answer",
         "steps": [
          {
@@ -822,15 +727,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Pictures: Singable, shaped, balanced",
+           "cap": "A melody rises and falls, Moving to a melody",
            "imgs": [
             {
-             "img": "x_note",
-             "cap": "Music note"
+             "img": "x_cas_melody",
+             "cap": "A melody rises and falls"
             },
             {
-             "img": "x_staff",
-             "cap": "Music staff"
+             "img": "x_cas_melodymove",
+             "cap": "Moving to a melody"
             }
            ]
           },
@@ -838,6 +743,7 @@
            "k": "ul",
            "auto": 1,
            "items": [
+            "A melody rises and falls",
             "singable, with small leaps",
             "clear shape (contour)",
             "symmetry: parts balance",
@@ -853,11 +759,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Pictures: Starting and ending",
+           "cap": "C major scale, A solo instrument player",
            "imgs": [
             {
-             "img": "x_mouth",
-             "cap": "Speaking"
+             "img": "x_cas_melody",
+             "cap": "A melody rises and falls"
+            },
+            {
+             "img": "x_cas_melodymove",
+             "cap": "Moving to a melody"
             }
            ]
           },
@@ -892,7 +802,7 @@
             ]
            ],
            "a": "It is singable, has a clear shape and ends on doh.",
-           "img": "x_note"
+           "img": "x_cas_melody"
           },
           {
            "k": "wk",
@@ -915,7 +825,7 @@
             ]
            ],
            "a": "Summary: Singable with leaps of a third.; Clear contour and symmetry.; Starts on doh, mi or soh; ends on doh.",
-           "img": "x_note"
+           "img": "x_cas_melody"
           }
          ]
         }
@@ -1004,68 +914,6 @@
        "title": "Composing and Notating Four-Bar Melodies",
        "beats": [
         {
-         "say": "Look at these pictures: Music staff, Music note. They show real examples that connect to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Composing and Notating Four-Bar Melodies",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            1073,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_staff",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Music staff",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_note",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Music note",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
-        {
          "say": "Compose a melody as two phrases of two bars each: a question phrase and an answer phrase. The question phrase ends on a note that feels unfinished, such as re or soh. The answer phrase may begin like the question but ends on doh.",
          "ops": [
           {
@@ -1088,6 +936,15 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_cas_cmajor",
+           "x": 962,
+           "y": 10,
+           "w": 300,
+           "h": 160,
+           "blend": true
           },
           {
            "o": "w",
@@ -1150,6 +1007,25 @@
            "width": 4
           },
           {
+           "o": "im",
+           "src": "x_cas_melodymove",
+           "x": 997.12,
+           "y": 186,
+           "w": 264.88,
+           "h": 227,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Moving to a mel.",
+           "x": 1129.56,
+           "y": 451,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
+          },
+          {
            "o": "w",
            "t": "clef, time signature, notes",
            "x": 160,
@@ -1184,68 +1060,6 @@
          ],
          "clear": true,
          "full": "Notate the melody on the treble staff in C major: put the clef at the start, then the time signature, then the notes with correct note values and bar lines, ending with a double bar line. Check that every bar adds up. Sing it and play it on a keyboard or recorder. Change a note or two if it is hard to sing and sing it again."
-        },
-        {
-         "say": "Pictures for this part: Keyboard, Piano keys.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Writing it down",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            438,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_keyboard",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Keyboard",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_piano",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Piano keys",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -1709,32 +1523,25 @@
        "title": "Composing and Notating Four-Bar Melodies",
        "pics": [
         {
+         "img": "x_cas_cmajor",
+         "label": "C major scale",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
          "img": "x_staff",
          "label": "Music staff",
-         "x": 30,
-         "y": 26,
-         "w": 260
+         "x": 330,
+         "y": 20,
+         "w": 290
         },
         {
-         "img": "x_note",
-         "label": "Music note",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
-         "img": "x_keyboard",
-         "label": "Keyboard",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_piano",
-         "label": "Piano keys",
-         "x": 350,
+         "img": "x_cas_melodymove",
+         "label": "Moving to a melody",
+         "x": 175,
          "y": 240,
-         "w": 260
+         "w": 290
         }
        ],
        "steps": [
@@ -1788,7 +1595,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_staff",
+        "diagram": "x_cas_cmajor",
         "alabel": "Answer",
         "steps": [
          {
@@ -1892,15 +1699,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Pictures: Question and answer",
+           "cap": "C major scale, Music staff",
            "imgs": [
+            {
+             "img": "x_cas_cmajor",
+             "cap": "C major scale"
+            },
             {
              "img": "x_staff",
              "cap": "Music staff"
-            },
-            {
-             "img": "x_note",
-             "cap": "Music note"
             }
            ]
           },
@@ -1923,15 +1730,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Pictures: Writing it down",
+           "cap": "Moving to a melody, Descant recorder",
            "imgs": [
             {
-             "img": "x_keyboard",
-             "cap": "Keyboard"
+             "img": "x_cas_melodymove",
+             "cap": "Moving to a melody"
             },
             {
-             "img": "x_piano",
-             "cap": "Piano keys"
+             "img": "x_cas_descant",
+             "cap": "Descant recorder"
             }
            ]
           },
@@ -1939,6 +1746,7 @@
            "k": "ul",
            "auto": 1,
            "items": [
+            "Moving to a melody",
             "clef, time signature, notes",
             "correct note values and bar lines",
             "double bar line at the end",
@@ -2001,7 +1809,7 @@
             ]
            ],
            "a": "Summary: Choose the time signature.; Make a 2-bar question.; Make a 2-bar answer ending on doh.; Notate it on the treble staff.; Sing and improve it.",
-           "img": "x_staff"
+           "img": "x_cas_cmajor"
           }
          ]
         }
@@ -2090,68 +1898,6 @@
        "title": "A Window Card Inspired by the Melody",
        "beats": [
         {
-         "say": "Look at these pictures: Music staff, Music note. They show real examples that connect to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "A Window Card Inspired by the Melody",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            971,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_staff",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Music staff",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_note",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Music note",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
-        {
          "say": "A one-fold window card is made from a piece of card folded in half. Cut a window shape in the front page. Inside the window, draw or paint a picture inspired by the melody, such as the mood or the story of the tune.",
          "ops": [
           {
@@ -2174,6 +1920,25 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_cas_windowcard",
+           "x": 947.84,
+           "y": 165,
+           "w": 314.15999999999997,
+           "h": 270,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "A window card",
+           "x": 1104.92,
+           "y": 473,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
           },
           {
            "o": "w",
@@ -2236,6 +2001,25 @@
            "width": 4
           },
           {
+           "o": "im",
+           "src": "x_note",
+           "x": 891.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Music note",
+           "x": 1056.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
+          },
+          {
            "o": "w",
            "t": "decorate with found objects",
            "x": 160,
@@ -2270,68 +2054,6 @@
          ],
          "clear": true,
          "full": "Decorate around the window with found objects such as paper, buttons, beads and straws, and add music signs like clefs and notes. Write your melody inside the card, and sign the card with calligraphy. Use found materials to conserve the environment. Display the cards and give each other feedback."
-        },
-        {
-         "say": "Pictures for this part: Beaded jewellery, Ball above a box.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Decorating and signing",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            616,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_beads",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Beaded jewellery",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_box",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Ball above a box",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -2752,32 +2474,25 @@
        "title": "A Window Card Inspired by the Melody",
        "pics": [
         {
+         "img": "x_cas_windowcard",
+         "label": "A window card",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
          "img": "x_staff",
          "label": "Music staff",
-         "x": 30,
-         "y": 26,
-         "w": 260
+         "x": 330,
+         "y": 20,
+         "w": 290
         },
         {
          "img": "x_note",
          "label": "Music note",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
-         "img": "x_beads",
-         "label": "Beaded jewellery",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_box",
-         "label": "Ball above a box",
-         "x": 350,
+         "x": 175,
          "y": 240,
-         "w": 260
+         "w": 290
         }
        ],
        "steps": [
@@ -2797,7 +2512,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_staff",
+        "diagram": "x_cas_windowcard",
         "alabel": "Answer",
         "steps": [
          {
@@ -2821,7 +2536,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_staff",
+        "diagram": "x_cas_windowcard",
         "alabel": "Answer",
         "steps": [
          {
@@ -2912,15 +2627,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Pictures: Making the window",
+           "cap": "A window card, Music staff",
            "imgs": [
+            {
+             "img": "x_cas_windowcard",
+             "cap": "A window card"
+            },
             {
              "img": "x_staff",
              "cap": "Music staff"
-            },
-            {
-             "img": "x_note",
-             "cap": "Music note"
             }
            ]
           },
@@ -2928,6 +2643,7 @@
            "k": "ul",
            "auto": 1,
            "items": [
+            "A window card",
             "fold card in half",
             "cut a window in the front",
             "illustrate the mood of the tune",
@@ -2943,15 +2659,11 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Pictures: Decorating and signing",
+           "cap": "Music note, Mulch and compost",
            "imgs": [
             {
-             "img": "x_beads",
-             "cap": "Beaded jewellery"
-            },
-            {
-             "img": "x_box",
-             "cap": "Ball above a box"
+             "img": "x_note",
+             "cap": "Music note"
             }
            ]
           },
@@ -2959,6 +2671,7 @@
            "k": "ul",
            "auto": 1,
            "items": [
+            "Music note",
             "decorate with found objects",
             "add notes and clefs",
             "write the melody inside",
@@ -2986,7 +2699,7 @@
             ]
            ],
            "a": "Buttons and beads (or straws, paper).",
-           "img": "x_staff"
+           "img": "x_cas_windowcard"
           },
           {
            "k": "wk",
@@ -3017,7 +2730,7 @@
             ]
            ],
            "a": "Summary: Fold the card in half.; Cut a window in the front.; Illustrate inside the window.; Decorate with found objects.; Add the melody and sign.",
-           "img": "x_staff"
+           "img": "x_cas_windowcard"
           }
          ]
         }
@@ -3106,68 +2819,6 @@
        "title": "Performing Melodies in C Major",
        "beats": [
         {
-         "say": "Look at these pictures: Music staff, Music note. They show real examples that connect to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Performing Melodies in C Major",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            819,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_staff",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Music staff",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_note",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Music note",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
-        {
          "say": "Sight read four-bar melodies in C major using your voice, a descant recorder or another Western instrument. Look at the time signature and key, find doh, and check the rhythm first.",
          "ops": [
           {
@@ -3190,6 +2841,25 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_cas_melodymove",
+           "x": 947.84,
+           "y": 165,
+           "w": 314.15999999999997,
+           "h": 270,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Moving to a melody",
+           "x": 1104.92,
+           "y": 473,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
           },
           {
            "o": "w",
@@ -3252,6 +2922,25 @@
            "width": 4
           },
           {
+           "o": "im",
+           "src": "x_cas_warmup",
+           "x": 916.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Body warm-up",
+           "x": 1081.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
+          },
+          {
            "o": "w",
            "t": "use Curwen hand signs",
            "x": 160,
@@ -3286,51 +2975,6 @@
          ],
          "clear": true,
          "full": "Perform melodies with Curwen hand signs and body movements such as clapping, tapping, marching, swaying and swinging to make a warm-up routine. Perform for the class and appreciate how melody expresses feelings. Give kind feedback on pitch, rhythm and expression."
-        },
-        {
-         "say": "Pictures for this part: Dancers.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Hand signs and movement",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            641,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_dancers",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Dancers",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -3708,32 +3352,11 @@
        "title": "Performing Melodies in C Major",
        "pics": [
         {
-         "img": "x_staff",
-         "label": "Music staff",
-         "x": 30,
-         "y": 26,
-         "w": 260
-        },
-        {
-         "img": "x_note",
-         "label": "Music note",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
-         "img": "x_compassrose",
-         "label": "Compass",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_dancers",
-         "label": "Dancers",
-         "x": 350,
-         "y": 240,
-         "w": 260
+         "img": "ld_recorder",
+         "label": "Draw it: A descant recorder",
+         "x": 50,
+         "y": 40,
+         "w": 540
         }
        ],
        "steps": [
@@ -3756,7 +3379,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_staff",
+        "diagram": "x_cas_melodymove",
         "alabel": "Answer",
         "steps": [
          {
@@ -3784,7 +3407,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_staff",
+        "diagram": "x_cas_melodymove",
         "alabel": "Answer",
         "steps": [
          {
@@ -3904,22 +3527,6 @@
           {
            "k": "fig",
            "auto": 1,
-           "apic": 1,
-           "cap": "Pictures: Singing and playing",
-           "imgs": [
-            {
-             "img": "x_staff",
-             "cap": "Music staff"
-            },
-            {
-             "img": "x_note",
-             "cap": "Music note"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
            "ld": 1,
            "big": true,
            "cap": "Draw it: A descant recorder",
@@ -3931,9 +3538,22 @@
            ]
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Moving to a melody, Descant recorder",
+           "imgs": [
+            {
+             "img": "x_cas_melodymove",
+             "cap": "Moving to a melody"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
+            "Moving to a melody",
             "find doh and the time signature",
             "check the rhythm first",
             "breathe at the end of phrases",
@@ -3949,11 +3569,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Pictures: Hand signs and movement",
+           "cap": "Body warm-up, Music staff",
            "imgs": [
             {
-             "img": "x_dancers",
-             "cap": "Dancers"
+             "img": "x_cas_warmup",
+             "cap": "Body warm-up"
+            },
+            {
+             "img": "x_staff",
+             "cap": "Music staff"
             }
            ]
           },
@@ -3961,6 +3585,7 @@
            "k": "ul",
            "auto": 1,
            "items": [
+            "Body warm-up",
             "use Curwen hand signs",
             "clap, tap, march, sway, swing",
             "perform for the class",
@@ -3992,7 +3617,7 @@
             ]
            ],
            "a": "The time signature and the key (where doh is); also the rhythm.",
-           "img": "x_staff"
+           "img": "x_cas_melodymove"
           },
           {
            "k": "wk",
@@ -4015,7 +3640,7 @@
             ]
            ],
            "a": "Summary: Sight read in C major, rhythm first.; Use hand signs and movements.; Give kind feedback.",
-           "img": "x_staff"
+           "img": "x_cas_melodymove"
           }
          ]
         }

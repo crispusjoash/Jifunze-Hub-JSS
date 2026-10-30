@@ -71,68 +71,6 @@
        "title": "Painting a Football Match",
        "beats": [
         {
-         "say": "Look at these pictures: An artist painting, Goal. They show real examples that connect to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Painting a Football Match",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            692,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_palette",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "An artist painting",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_target",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Goal",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
-        {
          "say": "A pictorial composition shows a scene. In a painting of a football field we can show distance with colour. Warm colours such as red, orange and yellow seem to come forward, so use them for things near you, like the nearest players.",
          "ops": [
           {
@@ -155,6 +93,25 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_cas_footballfield",
+           "x": 866.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Painting of a football field",
+           "x": 1031.0,
+           "y": 479,
+           "s": 22,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
           },
           {
            "o": "w",
@@ -251,68 +208,6 @@
          ],
          "clear": true,
          "full": "Plan the picture: sketch the field, the goalposts, the crowd and players in action, kicking, running and trapping. Paint the background first, then the middle and last the near players. Show movement with bent legs and swinging arms. Display the paintings and give feedback on colour, distance and action. Keep your working area clean."
-        },
-        {
-         "say": "Pictures for this part: Sports, Bread.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Planning and painting",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            590,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_athlete",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Sports",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_bread2",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Bread",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -690,32 +585,18 @@
        "title": "Painting a Football Match",
        "pics": [
         {
-         "img": "x_palette",
-         "label": "An artist painting",
-         "x": 30,
-         "y": 26,
-         "w": 260
+         "img": "x_cas_footballfield",
+         "label": "Painting of a football field",
+         "x": 20,
+         "y": 70,
+         "w": 290
         },
         {
-         "img": "x_target",
-         "label": "Goal",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
-         "img": "x_athlete",
-         "label": "Sports",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_bread2",
-         "label": "Bread",
-         "x": 350,
-         "y": 240,
-         "w": 260
+         "img": "x_cas_trap",
+         "label": "Trapping the ball",
+         "x": 330,
+         "y": 70,
+         "w": 290
         }
        ],
        "steps": [
@@ -738,7 +619,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_palette",
+        "diagram": "x_cas_footballfield",
         "alabel": "Answer",
         "steps": [
          {
@@ -766,7 +647,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_palette",
+        "diagram": "x_cas_footballfield",
         "alabel": "Answer",
         "steps": [
          {
@@ -897,15 +778,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Pictures: Colour and distance",
+           "cap": "Painting of a football field, Trapping the ball",
            "imgs": [
             {
-             "img": "x_palette",
-             "cap": "An artist painting"
+             "img": "x_cas_footballfield",
+             "cap": "Painting of a football field"
             },
             {
-             "img": "x_target",
-             "cap": "Goal"
+             "img": "x_cas_trap",
+             "cap": "Trapping the ball"
             }
            ]
           },
@@ -913,6 +794,7 @@
            "k": "ul",
            "auto": 1,
            "items": [
+            "Painting of a football field",
             "warm colours come forward",
             "cool colours go back",
             "near: strong and warm",
@@ -928,15 +810,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Pictures: Planning and painting",
+           "cap": "Sports, Bread",
            "imgs": [
             {
-             "img": "x_athlete",
-             "cap": "Sports"
+             "img": "x_cas_footballfield",
+             "cap": "Painting of a football field"
             },
             {
-             "img": "x_bread2",
-             "cap": "Bread"
+             "img": "x_cas_trap",
+             "cap": "Trapping the ball"
             }
            ]
           },
@@ -975,7 +857,7 @@
             ]
            ],
            "a": "Warm colours come forward for near objects; cool colours go back for far objects.",
-           "img": "x_palette"
+           "img": "x_cas_footballfield"
           },
           {
            "k": "wk",
@@ -998,7 +880,7 @@
             ]
            ],
            "a": "Summary: Warm colours for things near.; Cool colours for things far.; Show players in action.",
-           "img": "x_palette"
+           "img": "x_cas_footballfield"
           }
          ]
         }
@@ -1087,68 +969,6 @@
        "title": "Trapping the Ball",
        "beats": [
         {
-         "say": "Look at these pictures: A sphere, Ball above a box. They show real examples that connect to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Trapping the Ball",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            489,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_football",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "A sphere",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_box",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Ball above a box",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
-        {
          "say": "Trapping is stopping the ball and bringing it under control so you can play it next. There are three common ways: with the foot, the thigh and the chest.",
          "ops": [
           {
@@ -1171,6 +991,15 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_cas_trap",
+           "x": 962,
+           "y": 10,
+           "w": 300,
+           "h": 160,
+           "blend": true
           },
           {
            "o": "w",
@@ -1267,51 +1096,6 @@
          ],
          "clear": true,
          "full": "For the thigh trap, raise the thigh and let it drop as the ball lands, cushioning it. For the chest trap, lean back a little, push the chest out and let the ball hit it, then draw the chest in so the ball drops at your feet. Practise in pairs with gentle throws, then with kicks. Use safe pairs and soft balls and keep the area clear."
-        },
-        {
-         "say": "Pictures for this part: A sphere.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Thigh and chest traps",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            590,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_football",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "A sphere",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -1686,25 +1470,32 @@
        "title": "Trapping the Ball",
        "pics": [
         {
-         "img": "x_football",
-         "label": "A sphere",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "img": "x_cas_trap",
+         "label": "Trapping the ball",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_cas_javthrow",
+         "label": "Javelin throw",
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
          "img": "x_box",
          "label": "Ball above a box",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
-         "img": "x_punct",
-         "label": "Punctuation marks",
-         "x": 175,
+         "img": "x_cas_conditioned",
+         "label": "A conditioned small-sided game",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -1724,7 +1515,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_football",
+        "diagram": "x_cas_trap",
         "alabel": "Answer",
         "steps": [
          {
@@ -1748,7 +1539,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_football",
+        "diagram": "x_cas_trap",
         "alabel": "Answer",
         "steps": [
          {
@@ -1849,15 +1640,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Pictures: Foot trap",
+           "cap": "Trapping the ball, Javelin throw",
            "imgs": [
             {
-             "img": "x_football",
-             "cap": "A sphere"
+             "img": "x_cas_trap",
+             "cap": "Trapping the ball"
             },
             {
-             "img": "x_box",
-             "cap": "Ball above a box"
+             "img": "x_cas_javthrow",
+             "cap": "Javelin throw"
             }
            ]
           },
@@ -1880,11 +1671,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Pictures: Thigh and chest traps",
+           "cap": "The strands, Measuring volume",
            "imgs": [
             {
-             "img": "x_football",
-             "cap": "A sphere"
+             "img": "x_cas_trap",
+             "cap": "Trapping the ball"
+            },
+            {
+             "img": "x_box",
+             "cap": "Ball above a box"
             }
            ]
           },
@@ -1924,7 +1719,7 @@
             ]
            ],
            "a": "Lean back a little, let the ball hit the chest, then draw the chest in so the ball drops to the feet.",
-           "img": "x_football"
+           "img": "x_cas_trap"
           },
           {
            "k": "wk",
@@ -1947,7 +1742,7 @@
             ]
            ],
            "a": "Summary: Foot: inside of the foot, give back.; Thigh: cushion as the ball drops.; Chest: lean back, then draw in.",
-           "img": "x_football"
+           "img": "x_cas_trap"
           }
          ]
         }
@@ -2036,68 +1831,6 @@
        "title": "Dribbling the Ball",
        "beats": [
         {
-         "say": "Look at these pictures: A sphere, Ball above a box. They show real examples that connect to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Dribbling the Ball",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            514,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_football",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "A sphere",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_box",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Ball above a box",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
-        {
          "say": "Dribbling is moving with the ball under control by taking small touches with the feet. You can use the inside of the foot and the outside of the foot. Keep the ball close, your head up so that you see opponents, and your body slightly bent.",
          "ops": [
           {
@@ -2120,6 +1853,25 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_cas_footdribble",
+           "x": 928.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Dribbling the footba.",
+           "x": 1093.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
           },
           {
            "o": "w",
@@ -2216,68 +1968,6 @@
          ],
          "clear": true,
          "full": "Practise in groups: dribble in a straight line, then around cones, then change direction and speed. Use both feet. Dribbling keeps possession and helps you pass defenders. Observe safety by warming up, wearing proper shoes and playing without dangerous tackles. Give each other feedback on control and speed."
-        },
-        {
-         "say": "Pictures for this part: Compass, Observing.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Practising dribbling",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            565,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_compassrose",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Compass",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_eye",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Observing",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -2620,32 +2310,25 @@
        "title": "Dribbling the Ball",
        "pics": [
         {
-         "img": "x_football",
-         "label": "A sphere",
-         "x": 30,
-         "y": 26,
-         "w": 260
+         "img": "x_cas_footdribble",
+         "label": "Dribbling the football",
+         "x": 20,
+         "y": 20,
+         "w": 290
         },
         {
          "img": "x_box",
          "label": "Ball above a box",
-         "x": 350,
-         "y": 14,
-         "w": 260
+         "x": 330,
+         "y": 20,
+         "w": 290
         },
         {
          "img": "x_eye",
          "label": "Observing",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_compassrose",
-         "label": "Compass",
-         "x": 350,
+         "x": 175,
          "y": 240,
-         "w": 260
+         "w": 290
         }
        ],
        "steps": [
@@ -2668,7 +2351,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_football",
+        "diagram": "x_cas_footdribble",
         "alabel": "Answer",
         "steps": [
          {
@@ -2692,7 +2375,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_football",
+        "diagram": "x_cas_footdribble",
         "alabel": "Answer",
         "steps": [
          {
@@ -2813,11 +2496,11 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Pictures: Inside and outside of the foot",
+           "cap": "Dribbling the football, Ball above a box",
            "imgs": [
             {
-             "img": "x_football",
-             "cap": "A sphere"
+             "img": "x_cas_footdribble",
+             "cap": "Dribbling the football"
             },
             {
              "img": "x_box",
@@ -2829,6 +2512,7 @@
            "k": "ul",
            "auto": 1,
            "items": [
+            "Dribbling the football",
             "small, light touches",
             "inside and outside of the foot",
             "ball close, head up",
@@ -2844,15 +2528,11 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Pictures: Practising dribbling",
+           "cap": "Protective equipment, A conditioned small-sided game",
            "imgs": [
             {
-             "img": "x_compassrose",
-             "cap": "Compass"
-            },
-            {
-             "img": "x_eye",
-             "cap": "Observing"
+             "img": "x_cas_conditioned",
+             "cap": "A conditioned small-sided game"
             }
            ]
           },
@@ -2887,7 +2567,7 @@
             ]
            ],
            "a": "Keep the ball close and keep the head up.",
-           "img": "x_football"
+           "img": "x_cas_footdribble"
           },
           {
            "k": "wk",
@@ -2910,7 +2590,7 @@
             ]
            ],
            "a": "Summary: Use small touches of the inside and outside of the foot.; Keep the ball close, head up.; Practise with both feet.",
-           "img": "x_football"
+           "img": "x_cas_footdribble"
           }
          ]
         }
@@ -2999,68 +2679,6 @@
        "title": "A Conditioned Game",
        "beats": [
         {
-         "say": "Look at these pictures: A sphere, Music staff. They show real examples that connect to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "A Conditioned Game",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            514,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_football",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "A sphere",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_staff",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Music staff",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
-        {
          "say": "A conditioned game is a small game with special rules to practise particular skills. For example, a player must trap the ball before passing, or must dribble past a cone before shooting.",
          "ops": [
           {
@@ -3083,6 +2701,25 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_cas_conditioned",
+           "x": 916.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "A conditioned small-sided ga.",
+           "x": 1081.0,
+           "y": 479,
+           "s": 22,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
           },
           {
            "o": "w",
@@ -3145,6 +2782,25 @@
            "width": 4
           },
           {
+           "o": "im",
+           "src": "x_cas_footballanalysis",
+           "x": 879.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Analysing a football g.",
+           "x": 1044.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
+          },
+          {
            "o": "w",
            "t": "use trapping and dribbling",
            "x": 160,
@@ -3179,51 +2835,6 @@
          ],
          "clear": true,
          "full": "During the game, use the skills of trapping and dribbling. Play safely: warm up, wear shin guards if you have them, avoid dangerous tackles and play fair. After the game, give each other feedback, say what each player did well and what to improve. Value team effort: football is won by working together, and friendships form through play."
-        },
-        {
-         "say": "Pictures for this part: Lion.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Playing and team effort",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            641,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_lion",
-           "x": 360,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Lion",
-           "x": 640.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -3566,29 +3177,29 @@
        "title": "A Conditioned Game",
        "pics": [
         {
-         "img": "x_football",
-         "label": "A sphere",
+         "img": "x_cas_conditioned",
+         "label": "A conditioned small-sided game",
          "x": 30,
          "y": 26,
          "w": 260
         },
         {
-         "img": "x_staff",
-         "label": "Music staff",
+         "img": "x_cas_trap",
+         "label": "Trapping the ball",
          "x": 350,
          "y": 14,
          "w": 260
         },
         {
-         "img": "x_clock",
-         "label": "Clock",
+         "img": "x_cas_footballanalysis",
+         "label": "Analysing a football game",
          "x": 30,
          "y": 247,
          "w": 260
         },
         {
-         "img": "x_lion",
-         "label": "Lion",
+         "img": "x_cas_footdribble",
+         "label": "Dribbling the football",
          "x": 350,
          "y": 240,
          "w": 260
@@ -3614,7 +3225,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_football",
+        "diagram": "x_cas_conditioned",
         "alabel": "Answer",
         "steps": [
          {
@@ -3638,7 +3249,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_football",
+        "diagram": "x_cas_conditioned",
         "alabel": "Answer",
         "steps": [
          {
@@ -3759,15 +3370,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Pictures: What a conditioned game is",
+           "cap": "A conditioned small-sided game, Trapping the ball",
            "imgs": [
             {
-             "img": "x_football",
-             "cap": "A sphere"
+             "img": "x_cas_conditioned",
+             "cap": "A conditioned small-sided game"
             },
             {
-             "img": "x_staff",
-             "cap": "Music staff"
+             "img": "x_cas_trap",
+             "cap": "Trapping the ball"
             }
            ]
           },
@@ -3775,6 +3386,7 @@
            "k": "ul",
            "auto": 1,
            "items": [
+            "A conditioned small-sided game",
             "small game with special rules",
             "trap before passing",
             "dribble past a cone",
@@ -3790,11 +3402,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Pictures: Playing and team effort",
+           "cap": "Analysing a football game, Dribbling the football",
            "imgs": [
             {
-             "img": "x_lion",
-             "cap": "Lion"
+             "img": "x_cas_footballanalysis",
+             "cap": "Analysing a football game"
+            },
+            {
+             "img": "x_cas_footdribble",
+             "cap": "Dribbling the football"
             }
            ]
           },
@@ -3802,6 +3418,7 @@
            "k": "ul",
            "auto": 1,
            "items": [
+            "Analysing a football game",
             "use trapping and dribbling",
             "safe, fair play",
             "feedback after the game",
@@ -3829,7 +3446,7 @@
             ]
            ],
            "a": "Players must trap the ball before passing.",
-           "img": "x_football"
+           "img": "x_cas_conditioned"
           },
           {
            "k": "wk",
@@ -3852,7 +3469,7 @@
             ]
            ],
            "a": "Summary: A game with special rules to practise skills.; Play in small teams, safely.; Feedback and team effort matter.",
-           "img": "x_football"
+           "img": "x_cas_conditioned"
           }
          ]
         }

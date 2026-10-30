@@ -7,6 +7,7 @@ Kiswahili modules only use pictures that have a Swahili label, and every caption
 import json, os, sys, glob, re, functools
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from mathboard import W, B, IM, LN, head, Y
+import blendpic       # pictures are blended into the teaching beats (no picture-only screens)
 R = os.path.join(HERE, '..'); G8 = json.load(open(os.path.join(R, 'art', 'pic-plan-g8.json'), encoding='utf-8'))
 GN = os.environ.get('PICS_GRADE', '8')            # '7': Grade 7 (art/pic-plan-g7.json, built by make-plan-g7.py); the shared pictures keep the Grade 8 meaning
 GDIR = 'grade' + GN
@@ -27,7 +28,7 @@ def _beat_texts():
                     if p['type'] != 'board' or p['title'].endswith(('worked examples', 'mifano iliyotatuliwa')): continue
                     for b in p['beats']:
                         if b.get('photo'): continue
-                        tx = [o['t'] for o in b['ops'] if o.get('o') == 'w' and o.get('t')]
+                        tx = [o['t'] for o in b['ops'] if o.get('o') == 'w' and o.get('t') and not o.get('blend')]
                         if tx: out.append(' '.join(tx + [b.get('full', b['say'])]).lower())
     return out
 # a stem that matches many beats says nothing about one beat (and, time, group ...): drop it; stems shorter than 4 letters must be a whole word
@@ -42,7 +43,7 @@ AUDIT = []
 
 def lab(k, sub): return PICS[k].get('label_sw') or PICS[k]['label'] if sub == 'sw' else PICS[k]['label']
 def usable(k, sub): return HAVE(k) and (sub != 'sw' or PICS[k].get('label_sw'))
-def texts(b): return [o['t'] for o in b['ops'] if o.get('o') == 'w' and o.get('t')]
+def texts(b): return [o['t'] for o in b['ops'] if o.get('o') == 'w' and o.get('t') and not o.get('blend')]
 def scored(text, sub):
     text = text.lower(); out = []
     for k, pats in STEM.items():
@@ -83,7 +84,7 @@ for sub, mods in G8['place'].items():
             if not t or not base: continue
             nc = next((i for i in t['items'] if i['id'] == 'nc'), None); nt = next((i for i in t['items'] if i['id'] == 'nt'), None); rv = next((i for i in t['items'] if i['id'] == 'rv'), None)
             boards = [p for p in nt['pages'] if p['type'] == 'board' and not p['title'].endswith(('worked examples', 'mifano iliyotatuliwa'))]   # worked-example boards get no picture beats
-            for bd in boards: bd['beats'] = [b for b in bd['beats'] if not b.get('photo')]          # start from the text beats only
+            for bd in boards: bd['beats'] = blendpic.strip([b for b in bd['beats'] if not b.get('photo')])          # start from the text beats only
             used, plan, newbeats = set(), [], {}                                                     # plan: pictures of every content beat, in order
             for bi, bd in enumerate(boards):
                 out = []
@@ -93,9 +94,8 @@ for sub, mods in G8['place'].items():
                     text = ' '.join([tx[0], tx[0]] + tx[1:] + [b.get('full', b['say'])])
                     keys = base[:2] if not plan else pick(text, base, used, sub)
                     used.update(keys); plan.append(keys); AUDIT.append((sub, mid, tid, tx[0][:50], ','.join(keys), len(plan) == 1 or bool(scored(text, sub))))
-                    if len(plan) > 1: out.append(pic_beat(tx[0].rstrip('.:;, '), keys, sub, False)); total['beat'] += 1
+                    if blendpic.blend(b, [(k, lab(k, sub)) for k in keys]): total['beat'] += 1
                 bd['beats'] = out
-            first = boards[0]; first['beats'].insert(0, pic_beat(first['title'], base[:3], sub, True)); total['lead'] += 1
             # Notes cards: one card per board; pictures that suit that board
             for pg in (nc['pages'] if nc else []):
                 if pg['type'] != 'npad' or pg.get('worked') or pg['title'].endswith(('worked examples', 'mifano iliyotatuliwa')): continue
@@ -115,7 +115,7 @@ for sub, mods in G8['place'].items():
                     if j is not None: pos = j + 1
                 if len(heads) == len(plan) and None not in at:
                     for i in reversed(range(len(at))):
-                        figs = {'k': 'fig', 'auto': 1, 'apic': 1, 'cap': ('Picha: ' if sub == 'sw' else 'Pictures: ') + heads[i], 'imgs': [{'img': 'x_' + k, 'cap': lab(k, sub)} for k in plan[i]]}
+                        figs = {'k': 'fig', 'auto': 1, 'apic': 1, 'cap': ', '.join(lab(k, sub) for k in plan[i]), 'imgs': [{'img': 'x_' + k, 'cap': lab(k, sub)} for k in plan[i]]}
                         sec['b'].insert(at[i] + 1, figs); total['fig'] += 1
                 else: print('  paragraphs not matched in', os.path.basename(fs[0]), tid)
         if not os.environ.get('DRY'): json.dump(m, open(fs[0], 'w', encoding='utf-8'), indent=1, ensure_ascii=False)

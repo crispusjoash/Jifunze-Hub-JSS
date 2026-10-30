@@ -79,68 +79,6 @@
        "title": "Listening for the Main Idea",
        "beats": [
         {
-         "say": "Look at these pictures: Washing hands, Pencil. They show real examples that connect to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Listening for the Main Idea",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            743,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_handwash",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Washing hands",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_pencil",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Pencil",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
-        {
          "say": "The main idea is the most important point in a talk. Listen to a recording on hygiene, such as washing hands, and decide what it is mostly about.",
          "ops": [
           {
@@ -163,6 +101,25 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_mainidea",
+           "x": 891.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Main idea and details",
+           "x": 1056.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
           },
           {
            "o": "w",
@@ -258,68 +215,6 @@
           }
          ],
          "clear": true
-        },
-        {
-         "say": "Pictures for this part: Coding blocks, Checklist.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Specific details",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            464,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_blocks",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Coding blocks",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_checklist",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Checklist",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -646,32 +541,25 @@
        "title": "Listening for the Main Idea",
        "pics": [
         {
+         "img": "x_mainidea",
+         "label": "Main idea and details",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_listenphones",
+         "label": "Listening carefully",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
          "img": "x_handwash",
          "label": "Washing hands",
-         "x": 30,
-         "y": 26,
-         "w": 260
-        },
-        {
-         "img": "x_pencil",
-         "label": "Pencil",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
-         "img": "x_blocks",
-         "label": "Coding blocks",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_bubble",
-         "label": "Conversation",
-         "x": 350,
+         "x": 175,
          "y": 240,
-         "w": 260
+         "w": 290
         }
        ],
        "steps": [
@@ -691,6 +579,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
+        "diagram": "x_mainidea",
         "alabel": "Answer",
         "steps": [
          {
@@ -714,6 +603,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
+        "diagram": "x_mainidea",
         "alabel": "Answer",
         "steps": [
          {
@@ -818,15 +708,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Pictures: Finding the main idea",
+           "cap": "Main idea and details, Listening carefully",
            "imgs": [
             {
-             "img": "x_handwash",
-             "cap": "Washing hands"
+             "img": "x_mainidea",
+             "cap": "Main idea and details"
             },
             {
-             "img": "x_pencil",
-             "cap": "Pencil"
+             "img": "x_listenphones",
+             "cap": "Listening carefully"
             }
            ]
           },
@@ -834,6 +724,7 @@
            "k": "ul",
            "auto": 1,
            "items": [
+            "Main idea and details",
             "listen to the whole talk",
             "ask what it is mostly about",
             "notice signal phrases",
@@ -849,15 +740,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Pictures: Specific details",
+           "cap": "Talking at work, Coding blocks",
            "imgs": [
             {
-             "img": "x_blocks",
-             "cap": "Coding blocks"
+             "img": "x_mainidea",
+             "cap": "Main idea and details"
             },
             {
-             "img": "x_checklist",
-             "cap": "Checklist"
+             "img": "x_handwash",
+             "cap": "Washing hands"
             }
            ]
           },
@@ -891,7 +782,8 @@
              ""
             ]
            ],
-           "a": "The most important point it makes."
+           "a": "The most important point it makes.",
+           "img": "x_mainidea"
           },
           {
            "k": "wk",
@@ -913,7 +805,8 @@
              ""
             ]
            ],
-           "a": "Summary: Ask what the talk is mostly about.; Notice signal phrases.; Write key words as notes."
+           "a": "Summary: Ask what the talk is mostly about.; Notice signal phrases.; Write key words as notes.",
+           "img": "x_mainidea"
           }
          ]
         }
@@ -1001,68 +894,6 @@
        "type": "board",
        "title": "Reading: Information and Meaning",
        "beats": [
-        {
-         "say": "Look at these pictures: Dictionary, Dictionary. They show real examples that connect to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Reading: Information and Meaning",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            870,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_dictionary2",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Dictionary",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_dictionary",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Dictionary",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
         {
          "say": "To find information in a text, first read the title and any headings, then skim to get the general idea and scan for the facts you need, such as dates, names and numbers. Texts about hygiene often include steps, tables or labels.",
          "ops": [
@@ -1180,68 +1011,6 @@
           }
          ],
          "clear": true
-        },
-        {
-         "say": "Pictures for this part: Collage, Exercise book.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Working out meaning",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            540,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_collage",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Collage",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_notebook",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Exercise book",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -1568,32 +1337,25 @@
        "title": "Reading: Information and Meaning",
        "pics": [
         {
+         "img": "x_funnel",
+         "label": "From general to specific",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
          "img": "x_dictionary2",
          "label": "Dictionary",
-         "x": 30,
-         "y": 26,
-         "w": 260
+         "x": 330,
+         "y": 20,
+         "w": 290
         },
         {
          "img": "x_dictionary",
          "label": "Dictionary",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
-         "img": "x_calendar",
-         "label": "Calendar",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_cas_larkknot",
-         "label": "Lark's head knot",
-         "x": 350,
+         "x": 175,
          "y": 240,
-         "w": 260
+         "w": 290
         }
        ],
        "steps": [
@@ -1613,7 +1375,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_dictionary2",
+        "diagram": "x_summarise",
         "alabel": "Answer",
         "steps": [
          {
@@ -1637,7 +1399,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_dictionary2",
+        "diagram": "x_summarise",
         "alabel": "Answer",
         "steps": [
          {
@@ -1742,7 +1504,7 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Pictures: Finding information",
+           "cap": "Reading closely, Understanding a passage",
            "imgs": [
             {
              "img": "x_dictionary2",
@@ -1773,15 +1535,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Pictures: Working out meaning",
+           "cap": "Collage, Joining with and",
            "imgs": [
             {
-             "img": "x_collage",
-             "cap": "Collage"
+             "img": "x_funnel",
+             "cap": "From general to specific"
             },
             {
-             "img": "x_notebook",
-             "cap": "Exercise book"
+             "img": "x_summarise",
+             "cap": "Making it shorter"
             }
            ]
           },
@@ -1816,7 +1578,7 @@
             ]
            ],
            "a": "Looking through a text for a specific fact.",
-           "img": "x_dictionary2"
+           "img": "x_summarise"
           },
           {
            "k": "wk",
@@ -1839,7 +1601,7 @@
             ]
            ],
            "a": "Summary: Skim then scan.; Use context clues and a dictionary.; Summarise in your own words.",
-           "img": "x_dictionary2"
+           "img": "x_summarise"
           }
          ]
         }
@@ -1928,68 +1690,6 @@
        "title": "Verbs and Tense",
        "beats": [
         {
-         "say": "Look at these pictures: Washing hands, Clock. They show real examples that connect to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Verbs and Tense",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            438,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_handwash",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Washing hands",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_clock",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Clock",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
-        {
          "say": "A verb names an action or state. The simple present tense tells of habits and facts: I wash my hands every day. The simple past tense tells of finished actions: I washed my hands yesterday.",
          "ops": [
           {
@@ -2012,6 +1712,25 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_tenseline",
+           "x": 866.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Past, present and later",
+           "x": 1031.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
           },
           {
            "o": "w",
@@ -2074,6 +1793,25 @@
            "width": 4
           },
           {
+           "o": "im",
+           "src": "x_sentenceblocks",
+           "x": 854.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Parts of a simple sentence",
+           "x": 1019.0,
+           "y": 479,
+           "s": 22,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
+          },
+          {
            "o": "w",
            "t": "go, went",
            "x": 160,
@@ -2108,68 +1846,6 @@
          ],
          "clear": true,
          "full": "Irregular verbs change in other ways: go, went; eat, ate; see, saw; drink, drank. Learn them by practice. Match the tense to the time word, such as yesterday or every day. Write sentences about hygiene, such as We boiled the water before drinking."
-        },
-        {
-         "say": "Pictures for this part: Boiled eggs, Steaming vegetables with a lid on.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Irregular verbs",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            438,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_ag7_egg",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Boiled eggs",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_ag7_veggiesteam",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Steaming vegetables with a lid on",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -2504,32 +2180,25 @@
        "title": "Verbs and Tense",
        "pics": [
         {
-         "img": "x_handwash",
-         "label": "Washing hands",
-         "x": 30,
-         "y": 26,
-         "w": 260
+         "img": "x_tenseline",
+         "label": "Past, present and later",
+         "x": 20,
+         "y": 20,
+         "w": 290
         },
         {
-         "img": "x_clock",
-         "label": "Clock",
-         "x": 350,
-         "y": 14,
-         "w": 260
+         "img": "x_phrasal",
+         "label": "Phrasal verbs",
+         "x": 330,
+         "y": 20,
+         "w": 290
         },
         {
-         "img": "x_ag7_egg",
-         "label": "Boiled eggs",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_ag7_veggiesteam",
-         "label": "Steaming vegetables with a lid on",
-         "x": 350,
+         "img": "x_sentenceblocks",
+         "label": "Parts of a simple sentence",
+         "x": 175,
          "y": 240,
-         "w": 260
+         "w": 290
         }
        ],
        "steps": [
@@ -2549,7 +2218,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_handwash",
+        "diagram": "x_tenseline",
         "alabel": "Answer",
         "steps": [
          {
@@ -2573,7 +2242,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_handwash",
+        "diagram": "x_tenseline",
         "alabel": "Answer",
         "steps": [
          {
@@ -2678,15 +2347,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Pictures: Present and past",
+           "cap": "Past, present and later, Phrasal verbs",
            "imgs": [
             {
-             "img": "x_handwash",
-             "cap": "Washing hands"
+             "img": "x_tenseline",
+             "cap": "Past, present and later"
             },
             {
-             "img": "x_clock",
-             "cap": "Clock"
+             "img": "x_phrasal",
+             "cap": "Phrasal verbs"
             }
            ]
           },
@@ -2694,6 +2363,7 @@
            "k": "ul",
            "auto": 1,
            "items": [
+            "Past, present and later",
             "present: habits and facts",
             "past: finished actions",
             "regular verbs add ed",
@@ -2709,15 +2379,11 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Pictures: Irregular verbs",
+           "cap": "Parts of a simple sentence, Adjectives describe nouns",
            "imgs": [
             {
-             "img": "x_ag7_egg",
-             "cap": "Boiled eggs"
-            },
-            {
-             "img": "x_ag7_veggiesteam",
-             "cap": "Steaming vegetables with a lid on"
+             "img": "x_sentenceblocks",
+             "cap": "Parts of a simple sentence"
             }
            ]
           },
@@ -2725,6 +2391,7 @@
            "k": "ul",
            "auto": 1,
            "items": [
+            "Parts of a simple sentence",
             "go, went",
             "eat, ate",
             "drink, drank",
@@ -2752,7 +2419,7 @@
             ]
            ],
            "a": "Went.",
-           "img": "x_handwash"
+           "img": "x_tenseline"
           },
           {
            "k": "wk",
@@ -2775,7 +2442,7 @@
             ]
            ],
            "a": "Summary: Tense shows when something happens.; Regular verbs add ed.; Irregular verbs change form.",
-           "img": "x_handwash"
+           "img": "x_tenseline"
           }
          ]
         }
@@ -2864,68 +2531,6 @@
        "title": "Intensive Reading: Poetry",
        "beats": [
         {
-         "say": "Look at these pictures: Poem, Observing. They show real examples that connect to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Intensive Reading: Poetry",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            692,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_scroll",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Poem",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_eye",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Observing",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
-        {
          "say": "A poem has a theme, which is its main message. The theme of a poem about hygiene may be that cleanliness protects health. Read the poem aloud, look at its title and say what it is about. Note the feelings it creates.",
          "ops": [
           {
@@ -2948,6 +2553,25 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_poemlines",
+           "x": 768.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "A short poem",
+           "x": 933.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
           },
           {
            "o": "w",
@@ -3042,68 +2666,6 @@
           }
          ],
          "clear": true
-        },
-        {
-         "say": "Pictures for this part: Balanced scale, Flipbook animation.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Rhyme and imagery",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            489,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_balancescale",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Balanced scale",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_cas_flipbook",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Flipbook animation",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -3430,32 +2992,18 @@
        "title": "Intensive Reading: Poetry",
        "pics": [
         {
-         "img": "x_scroll",
-         "label": "Poem",
-         "x": 30,
-         "y": 26,
-         "w": 260
+         "img": "x_poemlines",
+         "label": "A short poem",
+         "x": 20,
+         "y": 70,
+         "w": 290
         },
         {
-         "img": "x_eye",
-         "label": "Observing",
-         "x": 350,
-         "y": 14,
-         "w": 260
-        },
-        {
-         "img": "x_balancescale",
-         "label": "Balanced scale",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_cas_flipbook",
-         "label": "Flipbook animation",
-         "x": 350,
-         "y": 240,
-         "w": 260
+         "img": "x_rhyme",
+         "label": "Rhyming words",
+         "x": 330,
+         "y": 70,
+         "w": 290
         }
        ],
        "steps": [
@@ -3475,7 +3023,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_scroll",
+        "diagram": "x_poemlines",
         "alabel": "Answer",
         "steps": [
          {
@@ -3499,7 +3047,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_scroll",
+        "diagram": "x_poemlines",
         "alabel": "Answer",
         "steps": [
          {
@@ -3604,15 +3152,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Pictures: Theme",
+           "cap": "A short poem, Rhyming words",
            "imgs": [
             {
-             "img": "x_scroll",
-             "cap": "Poem"
+             "img": "x_poemlines",
+             "cap": "A short poem"
             },
             {
-             "img": "x_eye",
-             "cap": "Observing"
+             "img": "x_rhyme",
+             "cap": "Rhyming words"
             }
            ]
           },
@@ -3620,6 +3168,7 @@
            "k": "ul",
            "auto": 1,
            "items": [
+            "A short poem",
             "main message",
             "read aloud",
             "look at the title",
@@ -3635,15 +3184,11 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Pictures: Rhyme and imagery",
+           "cap": "Poem, Observing",
            "imgs": [
             {
-             "img": "x_balancescale",
-             "cap": "Balanced scale"
-            },
-            {
-             "img": "x_cas_flipbook",
-             "cap": "Flipbook animation"
+             "img": "x_rhyme",
+             "cap": "Rhyming words"
             }
            ]
           },
@@ -3678,7 +3223,7 @@
             ]
            ],
            "a": "Words that create pictures in the mind.",
-           "img": "x_scroll"
+           "img": "x_poemlines"
           },
           {
            "k": "wk",
@@ -3701,7 +3246,7 @@
             ]
            ],
            "a": "Summary: To share feelings and messages.; A poem has a theme.; It uses rhyme and imagery.",
-           "img": "x_scroll"
+           "img": "x_poemlines"
           }
          ]
         }
@@ -3790,68 +3335,6 @@
        "title": "Writing Narrative Paragraphs",
        "beats": [
         {
-         "say": "Look at these pictures: Clock, Pencil. They show real examples that connect to this topic.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Writing Narrative Paragraphs",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            768,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_clock",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Clock",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_pencil",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Pencil",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
-        },
-        {
          "say": "A narrative paragraph tells what happened in order. It has a topic sentence, which gives the main idea, supporting sentences that tell events in order, and a closing sentence. Use time words such as first, then, after that and finally.",
          "ops": [
           {
@@ -3874,6 +3357,25 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_paragraph",
+           "x": 756.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "A paragraph",
+           "x": 921.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
           },
           {
            "o": "w",
@@ -3968,68 +3470,6 @@
           }
          ],
          "clear": true
-        },
-        {
-         "say": "Pictures for this part: Letters, Bread.",
-         "ops": [
-          {
-           "o": "w",
-           "t": "Writing and checking",
-           "x": 60,
-           "y": 74,
-           "s": 54,
-           "c": "yellow"
-          },
-          {
-           "o": "ln",
-           "a": [
-            58,
-            94
-           ],
-           "b": [
-            565,
-            98
-           ],
-           "c": "yellow",
-           "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_abc",
-           "x": 70,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Letters",
-           "x": 350.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          },
-          {
-           "o": "im",
-           "src": "x_bread2",
-           "x": 650,
-           "y": 140,
-           "w": 560,
-           "h": 290
-          },
-          {
-           "o": "w",
-           "t": "Bread",
-           "x": 930.0,
-           "y": 470,
-           "s": 34,
-           "c": "yellow",
-           "k": "center"
-          }
-         ],
-         "clear": true,
-         "photo": true
         }
        ]
       },
@@ -4356,32 +3796,25 @@
        "title": "Writing Narrative Paragraphs",
        "pics": [
         {
-         "img": "x_clock",
-         "label": "Clock",
-         "x": 30,
-         "y": 26,
-         "w": 260
+         "img": "x_paragraph",
+         "label": "A paragraph",
+         "x": 20,
+         "y": 20,
+         "w": 290
         },
         {
-         "img": "x_pencil",
-         "label": "Pencil",
-         "x": 350,
-         "y": 14,
-         "w": 260
+         "img": "x_parastack",
+         "label": "Building a paragraph",
+         "x": 330,
+         "y": 20,
+         "w": 290
         },
         {
-         "img": "x_abc",
-         "label": "Letters",
-         "x": 30,
-         "y": 247,
-         "w": 260
-        },
-        {
-         "img": "x_bread2",
-         "label": "Bread",
-         "x": 350,
+         "img": "x_tenseline",
+         "label": "Past, present and later",
+         "x": 175,
          "y": 240,
-         "w": 260
+         "w": 290
         }
        ],
        "steps": [
@@ -4401,7 +3834,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_states",
+        "diagram": "x_spellcheck",
         "alabel": "Answer",
         "steps": [
          {
@@ -4425,7 +3858,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_pencil",
+        "diagram": "x_paragraph",
         "alabel": "Answer",
         "steps": [
          {
@@ -4530,15 +3963,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Pictures: Parts of a narrative paragraph",
+           "cap": "A paragraph, Building a paragraph",
            "imgs": [
             {
-             "img": "x_clock",
-             "cap": "Clock"
+             "img": "x_paragraph",
+             "cap": "A paragraph"
             },
             {
-             "img": "x_pencil",
-             "cap": "Pencil"
+             "img": "x_parastack",
+             "cap": "Building a paragraph"
             }
            ]
           },
@@ -4546,6 +3979,7 @@
            "k": "ul",
            "auto": 1,
            "items": [
+            "A paragraph",
             "topic sentence",
             "events in order",
             "time words",
@@ -4561,15 +3995,11 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Pictures: Writing and checking",
+           "cap": "Clock, Past, present and later",
            "imgs": [
             {
-             "img": "x_abc",
-             "cap": "Letters"
-            },
-            {
-             "img": "x_bread2",
-             "cap": "Bread"
+             "img": "x_tenseline",
+             "cap": "Past, present and later"
             }
            ]
           },
@@ -4604,7 +4034,7 @@
             ]
            ],
            "a": "First.",
-           "img": "x_states"
+           "img": "x_spellcheck"
           },
           {
            "k": "wk",
@@ -4627,7 +4057,7 @@
             ]
            ],
            "a": "Summary: To tell events in order.; Start with a topic sentence.; Use time words and past tense.",
-           "img": "x_pencil"
+           "img": "x_paragraph"
           }
          ]
         }

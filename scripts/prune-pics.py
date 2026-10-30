@@ -133,6 +133,9 @@ for f in TOPICS:
                                     if o.get('o') == 'im': o['x'] = 360
                                     elif o.get('o') == 'w' and o.get('t') == new: o['x'] = 640.0
                                 b['say'] = b['say'].replace(', '.join(old), new).replace('these pictures', 'this picture').replace('They show', 'It shows')
+                        imb = next((o for o in b.get('ops', []) if o.get('blend') and o.get('o') == 'im'), None)
+                        if imb and imb['src'].startswith('x_') and not ok(imb['src'], ttk):      # a picture blended into a teaching beat that does not suit the topic
+                            b['ops'] = [o for o in b['ops'] if not o.get('blend')]; total['pics'] += 1; total['boards'] += 1; ch = True
                         keep_beats.append(b)
                     p['beats'] = keep_beats
                 if p.get('type') == 'revnotes':

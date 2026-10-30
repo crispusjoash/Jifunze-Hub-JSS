@@ -73,7 +73,7 @@
        "title": "Kusikiliza Habari na Kujibu",
        "beats": [
         {
-         "say": "Tazama picha: Kusikiliza. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Kusikiliza, Swali. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -99,7 +99,7 @@
           {
            "o": "im",
            "src": "x_ear",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -107,7 +107,24 @@
           {
            "o": "w",
            "t": "Kusikiliza",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_qmark",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Swali",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -234,6 +251,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Tumia tena, Mto.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Kujibu maswali",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            413,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_recycle3",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Tumia tena",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_river",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Mto",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -570,9 +649,30 @@
         {
          "img": "x_ear",
          "label": "Kusikiliza",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_qmark",
+         "label": "Swali",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_notebook",
+         "label": "Daftari",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_pencil",
+         "label": "Penseli",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -715,6 +815,10 @@
             {
              "img": "x_ear",
              "cap": "Kusikiliza"
+            },
+            {
+             "img": "x_qmark",
+             "cap": "Swali"
             }
            ]
           },
@@ -732,6 +836,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Kujibu maswali.</b> Baada ya kusikiliza, jibu maswali kwa usahihi kwa kutumia vidokezo vyako. Jibu kwa sentensi kamili na kwa lugha ya adabu. Jadili majibu yako na wenzako ili kuthibitisha ulichosikia."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Kujibu maswali",
+           "imgs": [
+            {
+             "img": "x_recycle3",
+             "cap": "Tumia tena"
+            },
+            {
+             "img": "x_river",
+             "cap": "Mto"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -876,7 +996,7 @@
        "title": "Ufupisho",
        "beats": [
         {
-         "say": "Tazama picha: Daftari. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Daftari, Mizani ya haki. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -902,7 +1022,7 @@
           {
            "o": "im",
            "src": "x_notebook",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -910,7 +1030,24 @@
           {
            "o": "w",
            "t": "Daftari",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_justice",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Mizani ya haki",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1037,6 +1174,51 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Kitabu kilichofunguliwa.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Kuunganisha",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            337,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_openbook",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kitabu kilichofunguliwa",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -1389,9 +1571,30 @@
         {
          "img": "x_notebook",
          "label": "Daftari",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_justice",
+         "label": "Mizani ya haki",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_checklist",
+         "label": "Orodha",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_magnifier",
+         "label": "Kioo cha kukuzia",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1561,6 +1764,10 @@
             {
              "img": "x_notebook",
              "cap": "Daftari"
+            },
+            {
+             "img": "x_justice",
+             "cap": "Mizani ya haki"
             }
            ]
           },
@@ -1578,6 +1785,18 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Kuunganisha.</b> Unganisha sentensi zako kwa mpangilio ule ule wa kifungu. Usinakili sentensi za kifungu na usiongeze mawazo yako. Hakikisha ufupisho unasomeka vizuri, una ujumbe kamili na ni mfupi kuliko kifungu asilia."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Kuunganisha",
+           "imgs": [
+            {
+             "img": "x_openbook",
+             "cap": "Kitabu kilichofunguliwa"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -1722,7 +1941,7 @@
        "title": "Kuandika Kidijitali: Baruapepe",
        "beats": [
         {
-         "say": "Tazama picha: Penseli. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Penseli, Bahasha. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -1748,7 +1967,7 @@
           {
            "o": "im",
            "src": "x_pencil",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -1756,7 +1975,24 @@
           {
            "o": "w",
            "t": "Penseli",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_envelope",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Bahasha",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1884,6 +2120,68 @@
          ],
          "clear": true,
          "full": "Sehemu zake ni: Kwa (anwani ya mpokeaji), Mada (kichwa kifupi), salamu, mwili wa ujumbe, kimalizio na jina lako. Tumia lugha ya kirafiki lakini yenye heshima na isiyo na makosa ya tahajia. Andika baruapepe fupi kwa rafiki ukimshukuru kwa uaminifu wake."
+        },
+        {
+         "say": "Picha za sehemu hii: Mazungumzo, Daftari.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Muundo",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            210,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_bubble",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Mazungumzo",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_notebook",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Daftari",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2255,9 +2553,30 @@
         {
          "img": "x_pencil",
          "label": "Penseli",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_envelope",
+         "label": "Bahasha",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_bubble",
+         "label": "Mazungumzo",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_footprints",
+         "label": "Nyayo",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -2405,6 +2724,10 @@
             {
              "img": "x_pencil",
              "cap": "Penseli"
+            },
+            {
+             "img": "x_envelope",
+             "cap": "Bahasha"
             }
            ]
           },
@@ -2422,6 +2745,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Muundo.</b> Sehemu zake ni: Kwa (anwani ya mpokeaji), Mada (kichwa kifupi), salamu, mwili wa ujumbe, kimalizio na jina lako. Tumia lugha ya kirafiki lakini yenye heshima na isiyo na makosa ya tahajia. Andika baruapepe fupi kwa rafiki ukimshukuru kwa uaminifu wake."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Muundo",
+           "imgs": [
+            {
+             "img": "x_bubble",
+             "cap": "Mazungumzo"
+            },
+            {
+             "img": "x_notebook",
+             "cap": "Daftari"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -2570,7 +2909,7 @@
        "title": "Usemi Halisi na Usemi wa Taarifa",
        "beats": [
         {
-         "say": "Tazama picha: Mazungumzo. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Mazungumzo, Mpira juu ya sanduku. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -2596,7 +2935,7 @@
           {
            "o": "im",
            "src": "x_bubble",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -2604,7 +2943,24 @@
           {
            "o": "w",
            "t": "Mazungumzo",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_box",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Mpira juu ya sanduku",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2731,6 +3087,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Saa, Nyayo.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Kanuni",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            210,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_clock",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Saa",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_footprints",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Nyayo",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -3083,9 +3501,30 @@
         {
          "img": "x_bubble",
          "label": "Mazungumzo",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_box",
+         "label": "Mpira juu ya sanduku",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_clock",
+         "label": "Saa",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_footprints",
+         "label": "Nyayo",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -3279,6 +3718,10 @@
             {
              "img": "x_bubble",
              "cap": "Mazungumzo"
+            },
+            {
+             "img": "x_box",
+             "cap": "Mpira juu ya sanduku"
             }
            ]
           },
@@ -3296,6 +3739,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Kanuni.</b> Kanuni za kubadilisha halisi kuwa taarifa: ondoa alama za nukuu na koma, tumia kwamba au kuwa, badilisha nafsi (mimi kuwa yeye) na wakati (nitakuwa kuwa atakuwa). Mfano: Mama alisema, Nitakusaidia. Mama alisema kuwa atanisaidia."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Kanuni",
+           "imgs": [
+            {
+             "img": "x_clock",
+             "cap": "Saa"
+            },
+            {
+             "img": "x_footprints",
+             "cap": "Nyayo"
+            }
+           ]
           },
           {
            "k": "ul",

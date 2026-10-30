@@ -73,7 +73,7 @@
        "title": "Lugha katika Nyimbo",
        "beats": [
         {
-         "say": "Tazama picha: Noti ya muziki. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Noti ya muziki, Herufi. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -99,7 +99,7 @@
           {
            "o": "im",
            "src": "x_note",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -107,7 +107,24 @@
           {
            "o": "w",
            "t": "Noti ya muziki",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_abc",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Herufi",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -234,6 +251,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Kioo cha kukuzia, Kibubu.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Takriri na methali",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            514,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_magnifier",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kioo cha kukuzia",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_piggybank",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kibubu",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -570,9 +649,30 @@
         {
          "img": "x_note",
          "label": "Noti ya muziki",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_abc",
+         "label": "Herufi",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_bubble",
+         "label": "Mazungumzo",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_hen",
+         "label": "Kuku",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -742,6 +842,10 @@
             {
              "img": "x_note",
              "cap": "Noti ya muziki"
+            },
+            {
+             "img": "x_abc",
+             "cap": "Herufi"
             }
            ]
           },
@@ -759,6 +863,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Takriri na methali.</b> Takriri ni marudio ya neno au mstari, kama Weka akiba, weka akiba. Marudio husisitiza ujumbe. Nyimbo pia hutumia vihisishi na methali. Soma au imba wimbo kisha utaje lugha iliyotumika: takriri, tamathali na methali."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Takriri na methali",
+           "imgs": [
+            {
+             "img": "x_magnifier",
+             "cap": "Kioo cha kukuzia"
+            },
+            {
+             "img": "x_piggybank",
+             "cap": "Kibubu"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -903,7 +1023,7 @@
        "title": "Kusoma kwa Ufahamu: Kifungu cha Mjadala",
        "beats": [
         {
-         "say": "Tazama picha: Kioo cha kukuzia. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Kioo cha kukuzia, Mazungumzo. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -929,7 +1049,7 @@
           {
            "o": "im",
            "src": "x_magnifier",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -937,7 +1057,24 @@
           {
            "o": "w",
            "t": "Kioo cha kukuzia",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_bubble",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Mazungumzo",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1064,6 +1201,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Noti ya pesa, Kamusi.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Msamiati na mitazamo",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            565,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_banknote",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Noti ya pesa",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_dictionary",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kamusi",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -1400,9 +1599,30 @@
         {
          "img": "x_magnifier",
          "label": "Kioo cha kukuzia",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_bubble",
+         "label": "Mazungumzo",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_banknote",
+         "label": "Noti ya pesa",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_dictionary",
+         "label": "Kamusi",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1583,6 +1803,10 @@
             {
              "img": "x_magnifier",
              "cap": "Kioo cha kukuzia"
+            },
+            {
+             "img": "x_bubble",
+             "cap": "Mazungumzo"
             }
            ]
           },
@@ -1600,6 +1824,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Msamiati na mitazamo.</b> Dondoa habari mahususi, tambua msamiati mpya kuhusu pesa kama bajeti, faida na hasara, na uueleze kimuktadha au kwa kutumia kamusi. Andika habari za kifungu kwa ufupi, kisha ueleze mtazamo wako kwa sababu."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Msamiati na mitazamo",
+           "imgs": [
+            {
+             "img": "x_banknote",
+             "cap": "Noti ya pesa"
+            },
+            {
+             "img": "x_dictionary",
+             "cap": "Kamusi"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -1744,7 +1984,7 @@
        "title": "Insha ya Maelekezo",
        "beats": [
         {
-         "say": "Tazama picha: Penseli. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Penseli, Orodha. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -1770,7 +2010,7 @@
           {
            "o": "im",
            "src": "x_pencil",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -1778,7 +2018,24 @@
           {
            "o": "w",
            "t": "Penseli",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_checklist",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Orodha",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1905,6 +2162,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Noti ya pesa, Kikokotoo.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Hatua",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            184,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_banknote",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Noti ya pesa",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_calculator",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kikokotoo",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2268,9 +2587,30 @@
         {
          "img": "x_pencil",
          "label": "Penseli",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_checklist",
+         "label": "Orodha",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_notebook",
+         "label": "Daftari",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_banknote",
+         "label": "Noti ya pesa",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -2418,6 +2758,10 @@
             {
              "img": "x_pencil",
              "cap": "Penseli"
+            },
+            {
+             "img": "x_checklist",
+             "cap": "Orodha"
             }
            ]
           },
@@ -2435,6 +2779,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Hatua.</b> Hatua huandikwa kwa mpangilio kwa kutumia viunganishi: kwanza, kisha, halafu, baadaye, mwishowe. Tumia vitenzi vya amri: andika, weka, hesabu. Mfano: Kwanza, andika kiasi cha pesa ulichonacho. Kisha, orodhesha matumizi muhimu."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Hatua",
+           "imgs": [
+            {
+             "img": "x_banknote",
+             "cap": "Noti ya pesa"
+            },
+            {
+             "img": "x_calculator",
+             "cap": "Kikokotoo"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -2583,7 +2943,7 @@
        "title": "Ukubwa wa Nomino",
        "beats": [
         {
-         "say": "Tazama picha: Sanduku la safari. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Sanduku la safari, Mti. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -2609,7 +2969,7 @@
           {
            "o": "im",
            "src": "x_suitcase",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -2617,7 +2977,24 @@
           {
            "o": "w",
            "t": "Sanduku la safari",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_tree",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Mti",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2744,6 +3121,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Noti ya pesa, Nyumba.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Ukubwa",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            210,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_banknote",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Noti ya pesa",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_house",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Nyumba",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -3037,9 +3476,30 @@
         {
          "img": "x_suitcase",
          "label": "Sanduku la safari",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_tree",
+         "label": "Mti",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_banknote",
+         "label": "Noti ya pesa",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_house",
+         "label": "Nyumba",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -3225,6 +3685,10 @@
             {
              "img": "x_suitcase",
              "cap": "Sanduku la safari"
+            },
+            {
+             "img": "x_tree",
+             "cap": "Mti"
             }
            ]
           },
@@ -3242,6 +3706,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Ukubwa.</b> Hali ya ukubwa hutumia ji- au ma-: nyumba - jumba, mti - jiti, sanduku - jisanduku, kikapu - jikapu. Mfano: Jumba kubwa lilijengwa kwa pesa nyingi. Badilisha nomino kuwa ndogo au kubwa, kisha ufanye upatanisho wa kisarufi."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Ukubwa",
+           "imgs": [
+            {
+             "img": "x_banknote",
+             "cap": "Noti ya pesa"
+            },
+            {
+             "img": "x_house",
+             "cap": "Nyumba"
+            }
+           ]
           },
           {
            "k": "ul",

@@ -73,7 +73,7 @@
        "title": "Kusikiliza kwa Ufahamu",
        "beats": [
         {
-         "say": "Tazama picha: Kusikiliza. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Kusikiliza, Shule. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -99,7 +99,7 @@
           {
            "o": "im",
            "src": "x_ear",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -107,7 +107,24 @@
           {
            "o": "w",
            "t": "Kusikiliza",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_school",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Shule",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -234,6 +251,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Mikono ya kusaidiana, Kioo cha kukuzia.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Msamiati na ufasiri",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            540,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_hands",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Mikono ya kusaidiana",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_magnifier",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kioo cha kukuzia",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -570,9 +649,30 @@
         {
          "img": "x_ear",
          "label": "Kusikiliza",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_school",
+         "label": "Shule",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_hands",
+         "label": "Mikono ya kusaidiana",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_magnifier",
+         "label": "Kioo cha kukuzia",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -726,6 +826,10 @@
             {
              "img": "x_ear",
              "cap": "Kusikiliza"
+            },
+            {
+             "img": "x_school",
+             "cap": "Shule"
             }
            ]
           },
@@ -743,6 +847,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Msamiati na ufasiri.</b> Eleza maana ya msamiati ulioutambua katika matini. Fasiri ujumbe kwa maneno yako, ukieleza kauli au sentensi zilizotumiwa. Mfano: Kujitolea ni kutoa huduma kwa hiari. Jibu maswali ya ufahamu."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Msamiati na ufasiri",
+           "imgs": [
+            {
+             "img": "x_hands",
+             "cap": "Mikono ya kusaidiana"
+            },
+            {
+             "img": "x_magnifier",
+             "cap": "Kioo cha kukuzia"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -887,7 +1007,7 @@
        "title": "Ufupisho",
        "beats": [
         {
-         "say": "Tazama picha: Daftari. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Daftari, Mikono ya kusaidiana. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -913,7 +1033,7 @@
           {
            "o": "im",
            "src": "x_notebook",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -921,7 +1041,24 @@
           {
            "o": "w",
            "t": "Daftari",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_hands",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Mikono ya kusaidiana",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1048,6 +1185,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Orodha, Kioo cha kukuzia.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Hatua za kufupisha",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            514,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_checklist",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Orodha",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_magnifier",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kioo cha kukuzia",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -1400,9 +1599,30 @@
         {
          "img": "x_notebook",
          "label": "Daftari",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_hands",
+         "label": "Mikono ya kusaidiana",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_checklist",
+         "label": "Orodha",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_magnifier",
+         "label": "Kioo cha kukuzia",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1572,6 +1792,10 @@
             {
              "img": "x_notebook",
              "cap": "Daftari"
+            },
+            {
+             "img": "x_hands",
+             "cap": "Mikono ya kusaidiana"
             }
            ]
           },
@@ -1589,6 +1813,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Hatua za kufupisha.</b> Eleza habari kuu ya kila aya kwa sentensi moja. Panga sentensi hizo kwa mpangilio ule ule wa kifungu. Usinakili sentensi za kifungu, tumia maneno yako, na usiongeze mawazo yako."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Hatua za kufupisha",
+           "imgs": [
+            {
+             "img": "x_checklist",
+             "cap": "Orodha"
+            },
+            {
+             "img": "x_magnifier",
+             "cap": "Kioo cha kukuzia"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -1733,7 +1973,7 @@
        "title": "Insha za Kubuni: Maelezo",
        "beats": [
         {
-         "say": "Tazama picha: Shule. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Shule, Penseli. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -1759,7 +1999,7 @@
           {
            "o": "im",
            "src": "x_school",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -1767,7 +2007,24 @@
           {
            "o": "w",
            "t": "Shule",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_pencil",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Penseli",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1896,7 +2153,7 @@
          "clear": true
         },
         {
-         "say": "Picha za sehemu hii: Mwarobaini.",
+         "say": "Picha za sehemu hii: Moyo, Mwarobaini.",
          "ops": [
           {
            "o": "w",
@@ -1921,8 +2178,25 @@
           },
           {
            "o": "im",
+           "src": "x_heart",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Moyo",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
            "src": "x_neem",
-           "x": 360,
+           "x": 650,
            "y": 140,
            "w": 560,
            "h": 290
@@ -1930,7 +2204,7 @@
           {
            "o": "w",
            "t": "Mwarobaini",
-           "x": 640.0,
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2310,16 +2584,30 @@
         {
          "img": "x_school",
          "label": "Shule",
-         "x": 20,
-         "y": 70,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_neem",
-         "label": "Mwarobaini",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "img": "x_pencil",
+         "label": "Penseli",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_hands",
+         "label": "Mikono ya kusaidiana",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_heart",
+         "label": "Moyo",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -2503,6 +2791,10 @@
             {
              "img": "x_school",
              "cap": "Shule"
+            },
+            {
+             "img": "x_pencil",
+             "cap": "Penseli"
             }
            ]
           },
@@ -2527,6 +2819,10 @@
            "apic": 1,
            "cap": "Picha: Msamiati ufaao",
            "imgs": [
+            {
+             "img": "x_heart",
+             "cap": "Moyo"
+            },
             {
              "img": "x_neem",
              "cap": "Mwarobaini"
@@ -2680,7 +2976,7 @@
        "title": "Vitenzi Vishirikishi",
        "beats": [
         {
-         "say": "Tazama picha: Shule. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Shule, Kikundi cha watu. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -2706,7 +3002,7 @@
           {
            "o": "im",
            "src": "x_school",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -2714,7 +3010,24 @@
           {
            "o": "w",
            "t": "Shule",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_people",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kikundi cha watu",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2842,6 +3155,51 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Mahali kwenye ramani.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Vishirikishi vya ndi-",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            590,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_mappin",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Mahali kwenye ramani",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -3221,9 +3579,23 @@
         {
          "img": "x_school",
          "label": "Shule",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_people",
+         "label": "Kikundi cha watu",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_mappin",
+         "label": "Mahali kwenye ramani",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
        ],
        "steps": [
@@ -3425,6 +3797,10 @@
             {
              "img": "x_school",
              "cap": "Shule"
+            },
+            {
+             "img": "x_people",
+             "cap": "Kikundi cha watu"
             }
            ]
           },
@@ -3442,6 +3818,18 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Vishirikishi vya ndi-.</b> Vishirikishi vya kusisitiza huanza na ndi-: ndiye (mtu), ndio (vitu), ndicho (kitu), ndipo (mahali). Mfano: Yeye ndiye kiongozi wetu. Hapa ndipo tunapofagia. Tambua na utunge sentensi zenye vishirikishi hivi."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Vishirikishi vya ndi-",
+           "imgs": [
+            {
+             "img": "x_mappin",
+             "cap": "Mahali kwenye ramani"
+            }
+           ]
           },
           {
            "k": "ul",

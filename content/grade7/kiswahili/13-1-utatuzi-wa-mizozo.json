@@ -73,7 +73,7 @@
        "title": "Wahusika katika Nyimbo",
        "beats": [
         {
-         "say": "Tazama picha: Noti ya muziki. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Noti ya muziki, Kutazama. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -99,7 +99,7 @@
           {
            "o": "im",
            "src": "x_note",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -107,7 +107,24 @@
           {
            "o": "w",
            "t": "Noti ya muziki",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_eye",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kutazama",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -234,6 +251,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Kioo cha kukuzia, Barakoa ya maigizo.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Kuchambua wahusika",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            514,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_magnifier",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kioo cha kukuzia",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_mask",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Barakoa ya maigizo",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -562,9 +641,30 @@
         {
          "img": "x_note",
          "label": "Noti ya muziki",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_eye",
+         "label": "Kutazama",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_magnifier",
+         "label": "Kioo cha kukuzia",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_mask",
+         "label": "Barakoa ya maigizo",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -734,6 +834,10 @@
             {
              "img": "x_note",
              "cap": "Noti ya muziki"
+            },
+            {
+             "img": "x_eye",
+             "cap": "Kutazama"
             }
            ]
           },
@@ -751,6 +855,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Kuchambua wahusika.</b> Chambua wahusika kwa kutazama matendo yao na maneno yanayowahusu. Eleza mafunzo kutokana nao: mwenye kusamehe ni mwema, mwenye kugombana huleta shida. Shiriki katika kuchanganua wahusika wa wimbo uliosikiliza."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Kuchambua wahusika",
+           "imgs": [
+            {
+             "img": "x_magnifier",
+             "cap": "Kioo cha kukuzia"
+            },
+            {
+             "img": "x_mask",
+             "cap": "Barakoa ya maigizo"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -895,7 +1015,7 @@
        "title": "Kusoma kwa Kina: Mbinu za Lugha",
        "beats": [
         {
-         "say": "Tazama picha: Simba. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Simba, Upepo. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -921,7 +1041,7 @@
           {
            "o": "im",
            "src": "x_lion",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -929,7 +1049,24 @@
           {
            "o": "w",
            "t": "Simba",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_wind",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Upepo",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1056,6 +1193,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Vitabu, Moto.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Umuhimu wake",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            362,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_books",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Vitabu",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_flame",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Moto",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -1384,9 +1583,30 @@
         {
          "img": "x_lion",
          "label": "Simba",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_wind",
+         "label": "Upepo",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_books",
+         "label": "Vitabu",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_careers",
+         "label": "Kazi",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1580,6 +1800,10 @@
             {
              "img": "x_lion",
              "cap": "Simba"
+            },
+            {
+             "img": "x_wind",
+             "cap": "Upepo"
             }
            ]
           },
@@ -1587,6 +1811,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Umuhimu wake.</b> Tambua mbinu za lugha katika novela, kisha ueleze umuhimu wake: husaidia kujenga picha, kusisitiza ujumbe na kuvutia msomaji. Mfano: Ugomvi ni moto, ukiuzima mapema, hautaleta madhara. Eleza mbinu iliyotumika."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Umuhimu wake",
+           "imgs": [
+            {
+             "img": "x_books",
+             "cap": "Vitabu"
+            },
+            {
+             "img": "x_flame",
+             "cap": "Moto"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -1746,7 +1986,7 @@
        "title": "Insha ya Kubuni: Maelezo ya Sifa za Mtu",
        "beats": [
         {
-         "say": "Tazama picha: Penseli. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Penseli, Shule. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -1772,7 +2012,7 @@
           {
            "o": "im",
            "src": "x_pencil",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -1780,7 +2020,24 @@
           {
            "o": "w",
            "t": "Penseli",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_school",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Shule",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1907,6 +2164,51 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Tumia tena.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Kueleza sifa",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            362,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_recycle3",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Tumia tena",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2235,9 +2537,30 @@
         {
          "img": "x_pencil",
          "label": "Penseli",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_school",
+         "label": "Shule",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_boat",
+         "label": "Mashua kwenye mawimbi",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_notebook",
+         "label": "Daftari",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -2380,6 +2703,10 @@
             {
              "img": "x_pencil",
              "cap": "Penseli"
+            },
+            {
+             "img": "x_school",
+             "cap": "Shule"
             }
            ]
           },
@@ -2397,6 +2724,18 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Kueleza sifa.</b> Eleza sifa za mtu kwa mifano, si kwa kusema tu. Mfano: Bi. Amina ni mpatanishi mwema; aliwapatanisha wanafunzi waliokuwa wakigombana. Tumia vivumishi, tashbihi na vielezi. Malizia kwa kueleza kwa nini unampenda au kumheshimu."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Kueleza sifa",
+           "imgs": [
+            {
+             "img": "x_recycle3",
+             "cap": "Tumia tena"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -2541,7 +2880,7 @@
        "title": "Ukanushaji kwa Kuzingatia Nyakati",
        "beats": [
         {
-         "say": "Tazama picha: Kalenda. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Kalenda, Saa. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -2567,7 +2906,7 @@
           {
            "o": "im",
            "src": "x_calendar",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -2575,7 +2914,24 @@
           {
            "o": "w",
            "t": "Kalenda",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_clock",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Saa",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -3075,9 +3431,16 @@
         {
          "img": "x_calendar",
          "label": "Kalenda",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 20,
+         "y": 70,
+         "w": 290
+        },
+        {
+         "img": "x_clock",
+         "label": "Saa",
+         "x": 330,
+         "y": 70,
+         "w": 290
         }
        ],
        "steps": [
@@ -3286,6 +3649,10 @@
             {
              "img": "x_calendar",
              "cap": "Kalenda"
+            },
+            {
+             "img": "x_clock",
+             "cap": "Saa"
             }
            ]
           },

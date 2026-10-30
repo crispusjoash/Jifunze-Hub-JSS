@@ -73,7 +73,7 @@
        "title": "Kusikiliza kwa Kina: Sauti /dh/ na /th/",
        "beats": [
         {
-         "say": "Tazama picha: Kuzungumza. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Sauti na matamshi, Kuzungumza, Kusikiliza. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -98,16 +98,50 @@
           },
           {
            "o": "im",
-           "src": "x_mouth",
-           "x": 360,
+           "src": "x_sauti",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Sauti na matamshi",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_kuzungumza",
+           "x": 440,
+           "y": 140,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
            "t": "Kuzungumza",
            "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_kusikiliza",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kusikiliza",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -234,6 +268,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Bakuli la chakula, Kusikiliza.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Sauti /th/",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            311,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_bowl",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Bakuli la chakula",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ear",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kusikiliza",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -541,11 +637,32 @@
        "title": "Kusikiliza kwa Kina: Sauti /dh/ na /th/",
        "pics": [
         {
-         "img": "x_mouth",
+         "img": "x_sauti",
+         "label": "Sauti na matamshi",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_kuzungumza",
          "label": "Kuzungumza",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_bowl",
+         "label": "Bakuli la chakula",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ear",
+         "label": "Kusikiliza",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -728,7 +845,11 @@
            "cap": "Picha: Sauti /dh/",
            "imgs": [
             {
-             "img": "x_mouth",
+             "img": "x_sauti",
+             "cap": "Sauti na matamshi"
+            },
+            {
+             "img": "x_kuzungumza",
              "cap": "Kuzungumza"
             }
            ]
@@ -747,6 +868,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Sauti /th/.</b> Sauti /th/ hutamkwa kwa kuweka ncha ya ulimi kati ya meno bila kutoa sauti. Mifano ni thamani, thawabu, thelathini na thabiti. Mfano: Chakula bora kina thamani kubwa. Soma maneno kwa sauti ili kuyatofautisha."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Sauti /th/",
+           "imgs": [
+            {
+             "img": "x_bowl",
+             "cap": "Bakuli la chakula"
+            },
+            {
+             "img": "x_ear",
+             "cap": "Kusikiliza"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -887,7 +1024,7 @@
        "title": "Kusoma kwa Mapana: Matini ya Kujichagulia",
        "beats": [
         {
-         "say": "Tazama picha: Kioo cha kukuzia. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Kusoma, Msamiati, Dhamira na ujumbe. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -912,16 +1049,50 @@
           },
           {
            "o": "im",
-           "src": "x_magnifier",
-           "x": 360,
+           "src": "x_kusoma",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Kioo cha kukuzia",
+           "t": "Kusoma",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_msamiati",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Msamiati",
            "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_dhamira",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Dhamira na ujumbe",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1048,6 +1219,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Kalenda, Matunda.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Ujumbe wa matini",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            464,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_calendar",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kalenda",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_fruit",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Matunda",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -1390,11 +1623,32 @@
        "title": "Kusoma kwa Mapana: Matini ya Kujichagulia",
        "pics": [
         {
+         "img": "x_kusoma",
+         "label": "Kusoma",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_msamiati",
+         "label": "Msamiati",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
          "img": "x_magnifier",
          "label": "Kioo cha kukuzia",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_books",
+         "label": "Vitabu",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1546,8 +1800,12 @@
            "cap": "Picha: Kuchagua matini",
            "imgs": [
             {
-             "img": "x_magnifier",
-             "cap": "Kioo cha kukuzia"
+             "img": "x_kusoma",
+             "cap": "Kusoma"
+            },
+            {
+             "img": "x_msamiati",
+             "cap": "Msamiati"
             }
            ]
           },
@@ -1565,6 +1823,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Ujumbe wa matini.</b> Baada ya kusoma, eleza ujumbe wa matini kwa maneno yako. Andika ujumbe huo kwenye kijitabu chako kwa marejeleo ya baadaye. Mfano wa ujumbe: Kula matunda na mboga kila siku huimarisha afya."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Ujumbe wa matini",
+           "imgs": [
+            {
+             "img": "x_calendar",
+             "cap": "Kalenda"
+            },
+            {
+             "img": "x_fruit",
+             "cap": "Matunda"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -1709,7 +1983,7 @@
        "title": "Barua ya Kirafiki ya Kutoa Mwaliko",
        "beats": [
         {
-         "say": "Tazama picha: Kalenda. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Barua, Kuandika, Insha. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -1734,16 +2008,50 @@
           },
           {
            "o": "im",
-           "src": "x_calendar",
-           "x": 360,
+           "src": "x_barua",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Kalenda",
+           "t": "Barua",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_kuandika",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kuandika",
            "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_insha",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Insha",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1870,6 +2178,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Baruapepe, Bakuli la chakula.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Muundo",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            210,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_baruapepe",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Baruapepe",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_bowl",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Bakuli la chakula",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2247,11 +2617,32 @@
        "title": "Barua ya Kirafiki ya Kutoa Mwaliko",
        "pics": [
         {
+         "img": "x_barua",
+         "label": "Barua",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_kuandika",
+         "label": "Kuandika",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_baruapepe",
+         "label": "Baruapepe",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
          "img": "x_calendar",
          "label": "Kalenda",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -2400,8 +2791,12 @@
            "cap": "Picha: Barua ya mwaliko",
            "imgs": [
             {
-             "img": "x_calendar",
-             "cap": "Kalenda"
+             "img": "x_barua",
+             "cap": "Barua"
+            },
+            {
+             "img": "x_kuandika",
+             "cap": "Kuandika"
             }
            ]
           },
@@ -2419,6 +2814,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Muundo.</b> Muundo wake: anwani ya mwandishi na tarehe kulia juu, salamu, utangulizi, ujumbe wa mwaliko, hitimisho na kimalizio kama Rafiki yako wa dhati, kisha jina. Mfano wa mwili: Nakukaribisha kwenye chakula cha mchana nyumbani kwetu Jumamosi."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Muundo",
+           "imgs": [
+            {
+             "img": "x_baruapepe",
+             "cap": "Baruapepe"
+            },
+            {
+             "img": "x_bowl",
+             "cap": "Bakuli la chakula"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -2567,7 +2978,7 @@
        "title": "Vihusishi: Vya -a Unganifu na Vya Sababu",
        "beats": [
         {
-         "say": "Tazama picha: Matunda. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Vihusishi, Sentensi, Nomino. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -2592,16 +3003,50 @@
           },
           {
            "o": "im",
-           "src": "x_fruit",
-           "x": 360,
+           "src": "x_vihusishi",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Matunda",
+           "t": "Vihusishi",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_sentensi",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Sentensi",
            "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_nomino",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Nomino",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2728,6 +3173,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Sukuma wiki, Msamiati.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Vya sababu",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            311,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_kale",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Sukuma wiki",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_msamiati",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Msamiati",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -3051,11 +3558,32 @@
        "title": "Vihusishi: Vya -a Unganifu na Vya Sababu",
        "pics": [
         {
+         "img": "x_vihusishi",
+         "label": "Vihusishi",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_sentensi",
+         "label": "Sentensi",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
          "img": "x_fruit",
          "label": "Matunda",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_nomino",
+         "label": "Nomino",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -3249,8 +3777,12 @@
            "cap": "Picha: -a unganifu",
            "imgs": [
             {
-             "img": "x_fruit",
-             "cap": "Matunda"
+             "img": "x_vihusishi",
+             "cap": "Vihusishi"
+            },
+            {
+             "img": "x_sentensi",
+             "cap": "Sentensi"
             }
            ]
           },
@@ -3268,6 +3800,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Vya sababu.</b> Vihusishi vya sababu hutoa sababu ya jambo. Mifano ni kwa sababu ya, kwa ajili ya, kutokana na na kwa maana. Mfano: Alikula mboga kwa ajili ya afya yake. Mtoto alidhoofika kutokana na njaa."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Vya sababu",
+           "imgs": [
+            {
+             "img": "x_kale",
+             "cap": "Sukuma wiki"
+            },
+            {
+             "img": "x_msamiati",
+             "cap": "Msamiati"
+            }
+           ]
           },
           {
            "k": "ul",

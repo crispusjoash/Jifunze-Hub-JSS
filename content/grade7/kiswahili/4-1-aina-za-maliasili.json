@@ -73,7 +73,7 @@
        "title": "Nyimbo: Nyimbo za Watoto na Bembelezi",
        "beats": [
         {
-         "say": "Tazama picha: Usingizi. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Wimbo wa bembelezi, Nyimbo, Kusikiliza. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -98,16 +98,50 @@
           },
           {
            "o": "im",
-           "src": "x_bed",
-           "x": 360,
+           "src": "x_bembelezi",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Usingizi",
+           "t": "Wimbo wa bembelezi",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_nyimbo",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Nyimbo",
            "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_kusikiliza",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kusikiliza",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -234,6 +268,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Usingizi, Kusikiliza.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Nyimbo za bembelezi",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            540,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_bed",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Usingizi",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ear",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kusikiliza",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -549,11 +645,32 @@
        "title": "Nyimbo: Nyimbo za Watoto na Bembelezi",
        "pics": [
         {
+         "img": "x_bembelezi",
+         "label": "Wimbo wa bembelezi",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_nyimbo",
+         "label": "Nyimbo",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
          "img": "x_bed",
          "label": "Usingizi",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ear",
+         "label": "Kusikiliza",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -726,8 +843,12 @@
            "cap": "Picha: Nyimbo za watoto",
            "imgs": [
             {
-             "img": "x_bed",
-             "cap": "Usingizi"
+             "img": "x_bembelezi",
+             "cap": "Wimbo wa bembelezi"
+            },
+            {
+             "img": "x_nyimbo",
+             "cap": "Nyimbo"
             }
            ]
           },
@@ -745,6 +866,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Nyimbo za bembelezi.</b> Nyimbo za bembelezi huimbwa kumtuliza mtoto alale, kama Lala mtoto lala. Huimbwa kwa sauti ya taratibu na polepole. Waimbaji huweza kuimba kwa pamoja au mmoja mmoja, wakitumia sauti, ishara na mdundo."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Nyimbo za bembelezi",
+           "imgs": [
+            {
+             "img": "x_bed",
+             "cap": "Usingizi"
+            },
+            {
+             "img": "x_ear",
+             "cap": "Kusikiliza"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -885,7 +1022,7 @@
        "title": "Kusoma kwa Ufasaha",
        "beats": [
         {
-         "say": "Tazama picha: Mpira juu ya sanduku. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Kusoma, Sauti na matamshi, Ishara. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -910,16 +1047,50 @@
           },
           {
            "o": "im",
-           "src": "x_box",
-           "x": 360,
+           "src": "x_kusoma",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Mpira juu ya sanduku",
+           "t": "Kusoma",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_sauti",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Sauti na matamshi",
            "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ishara",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Ishara",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1046,6 +1217,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Mpira juu ya sanduku, Kusikiliza.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Sauti na ishara",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            438,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_box",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Mpira juu ya sanduku",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ear",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kusikiliza",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -1380,11 +1613,32 @@
        "title": "Kusoma kwa Ufasaha",
        "pics": [
         {
+         "img": "x_kusoma",
+         "label": "Kusoma",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_sauti",
+         "label": "Sauti na matamshi",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
          "img": "x_box",
          "label": "Mpira juu ya sanduku",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_magnifier",
+         "label": "Kioo cha kukuzia",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1552,8 +1806,12 @@
            "cap": "Picha: Matamshi na kasi",
            "imgs": [
             {
-             "img": "x_box",
-             "cap": "Mpira juu ya sanduku"
+             "img": "x_kusoma",
+             "cap": "Kusoma"
+            },
+            {
+             "img": "x_sauti",
+             "cap": "Sauti na matamshi"
             }
            ]
           },
@@ -1571,6 +1829,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Sauti na ishara.</b> Tumia sauti ipasavyo: inayosikika, ya juu au chini kulingana na ujumbe. Ambatanisha ishara zifaazo kama kuinua mkono au kuonyesha kwa kidole. Zingatia viakifishi, na usimame kwenye kikomo."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Sauti na ishara",
+           "imgs": [
+            {
+             "img": "x_box",
+             "cap": "Mpira juu ya sanduku"
+            },
+            {
+             "img": "x_ear",
+             "cap": "Kusikiliza"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -1715,7 +1989,7 @@
        "title": "Insha za Kubuni: Masimulizi",
        "beats": [
         {
-         "say": "Tazama picha: Penseli. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Insha, Wahusika, Ploti ya hadithi. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -1740,16 +2014,50 @@
           },
           {
            "o": "im",
-           "src": "x_pencil",
-           "x": 360,
+           "src": "x_insha",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Penseli",
+           "t": "Insha",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_wahusika",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Wahusika",
            "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ploti",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Ploti ya hadithi",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1876,6 +2184,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Kuandika, Daftari.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Wahusika na mandhari",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            565,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_kuandika",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kuandika",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_notebook",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Daftari",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2218,11 +2588,32 @@
        "title": "Insha za Kubuni: Masimulizi",
        "pics": [
         {
-         "img": "x_pencil",
-         "label": "Penseli",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "img": "x_insha",
+         "label": "Insha",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_wahusika",
+         "label": "Wahusika",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_kuandika",
+         "label": "Kuandika",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_notebook",
+         "label": "Daftari",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -2374,8 +2765,12 @@
            "cap": "Picha: Lugha ya kiubunifu",
            "imgs": [
             {
-             "img": "x_pencil",
-             "cap": "Penseli"
+             "img": "x_insha",
+             "cap": "Insha"
+            },
+            {
+             "img": "x_wahusika",
+             "cap": "Wahusika"
             }
            ]
           },
@@ -2393,6 +2788,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Wahusika na mandhari.</b> Wahusika ni watu au wanyama wanaotenda katika kisa. Mandhari ni mahali na wakati wa kisa, kwa mfano msitu wa Kakamega asubuhi. Andika insha kuhusu safari ya kwenda msituni ukitumia lugha, wahusika na mandhari."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Wahusika na mandhari",
+           "imgs": [
+            {
+             "img": "x_kuandika",
+             "cap": "Kuandika"
+            },
+            {
+             "img": "x_notebook",
+             "cap": "Daftari"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -2537,7 +2948,7 @@
        "title": "Nyakati na Hali: Wakati Uliopo, Uliopita na Ujao",
        "beats": [
         {
-         "say": "Tazama picha: Mti. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Wakati uliopita, uliopo na ujao, Vitenzi, Sentensi. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -2562,16 +2973,50 @@
           },
           {
            "o": "im",
-           "src": "x_tree",
-           "x": 360,
+           "src": "x_wakati",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Mti",
+           "t": "Wakati uliopita, uliopo na ujao",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_vitenzi",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Vitenzi",
            "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_sentensi",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Sentensi",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2698,6 +3143,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Saa, Kuandika.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Kubadilisha nyakati",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            540,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_clock",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Saa",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_kuandika",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kuandika",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -3032,11 +3539,32 @@
        "title": "Nyakati na Hali: Wakati Uliopo, Uliopita na Ujao",
        "pics": [
         {
-         "img": "x_tree",
-         "label": "Mti",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "img": "x_wakati",
+         "label": "Wakati uliopita, uliopo na ujao",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_vitenzi",
+         "label": "Vitenzi",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_clock",
+         "label": "Saa",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_kuandika",
+         "label": "Kuandika",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -3243,8 +3771,12 @@
            "cap": "Picha: Viambishi vya nyakati",
            "imgs": [
             {
-             "img": "x_tree",
-             "cap": "Mti"
+             "img": "x_wakati",
+             "cap": "Wakati uliopita, uliopo na ujao"
+            },
+            {
+             "img": "x_vitenzi",
+             "cap": "Vitenzi"
             }
            ]
           },
@@ -3252,6 +3784,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Kubadilisha nyakati.</b> Tambua wakati wa kitenzi kwa kiambishi chake. Badilisha wakati wa sentensi: Anachimba kisima (uliopo), alichimba kisima (uliopita), atachimba kisima (ujao). Andika sentensi tatu kuhusu maji, ardhi na misitu."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Kubadilisha nyakati",
+           "imgs": [
+            {
+             "img": "x_clock",
+             "cap": "Saa"
+            },
+            {
+             "img": "x_kuandika",
+             "cap": "Kuandika"
+            }
+           ]
           },
           {
            "k": "ul",

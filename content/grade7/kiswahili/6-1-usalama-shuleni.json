@@ -73,7 +73,7 @@
        "title": "Kusikiliza kwa Kufasiri",
        "beats": [
         {
-         "say": "Tazama picha: Kusikiliza. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Kusikiliza, Shule. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -99,7 +99,7 @@
           {
            "o": "im",
            "src": "x_ear",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -107,7 +107,24 @@
           {
            "o": "w",
            "t": "Kusikiliza",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_school",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Shule",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -234,6 +251,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Khanda, nembo ya Wasikh, Mzungumzaji jukwaani.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Msamiati na utabiri",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            540,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_khanda",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Khanda, nembo ya Wasikh",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_podium",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Mzungumzaji jukwaani",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -562,9 +641,30 @@
         {
          "img": "x_ear",
          "label": "Kusikiliza",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_school",
+         "label": "Shule",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_clock",
+         "label": "Saa",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_flame",
+         "label": "Moto",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -718,6 +818,10 @@
             {
              "img": "x_ear",
              "cap": "Kusikiliza"
+            },
+            {
+             "img": "x_school",
+             "cap": "Shule"
             }
            ]
           },
@@ -735,6 +839,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Msamiati na utabiri.</b> Eleza maana ya msamiati kama ulivyotumika katika matini. Tabiri kitakachotokea kwa kutumia vidokezo kama picha, kichwa cha habari na toni ya mzungumzaji. Mfano: Mwalimu akipiga kengele ya hatari, tabiri kuwa wanafunzi watatoka darasani."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Msamiati na utabiri",
+           "imgs": [
+            {
+             "img": "x_khanda",
+             "cap": "Khanda, nembo ya Wasikh"
+            },
+            {
+             "img": "x_podium",
+             "cap": "Mzungumzaji jukwaani"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -879,7 +999,7 @@
        "title": "Kusoma kwa Kina: Maudhui na Dhamira",
        "beats": [
         {
-         "say": "Tazama picha: Shule. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Shule, Lengo. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -905,7 +1025,7 @@
           {
            "o": "im",
            "src": "x_school",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -913,7 +1033,24 @@
           {
            "o": "w",
            "t": "Shule",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_target",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Lengo",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1041,6 +1178,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Moto, Daftari.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Dhamira",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            235,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_flame",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Moto",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_notebook",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Daftari",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -1366,9 +1565,30 @@
         {
          "img": "x_school",
          "label": "Shule",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_target",
+         "label": "Lengo",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_books",
+         "label": "Vitabu",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_bubble",
+         "label": "Mazungumzo",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1543,6 +1763,10 @@
             {
              "img": "x_school",
              "cap": "Shule"
+            },
+            {
+             "img": "x_target",
+             "cap": "Lengo"
             }
            ]
           },
@@ -1560,6 +1784,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Dhamira.</b> Dhamira ni lengo kuu la mwandishi, yaani ujumbe anaotaka kuufikisha. Mfano: dhamira ya kisa cha moto shuleni ni kuwafunza watu kuchukua tahadhari. Jadili maudhui na dhamira, kisha uandike muhtasari wa uchambuzi wako."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Dhamira",
+           "imgs": [
+            {
+             "img": "x_flame",
+             "cap": "Moto"
+            },
+            {
+             "img": "x_notebook",
+             "cap": "Daftari"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -1700,7 +1940,7 @@
        "title": "Insha za Kubuni: Picha",
        "beats": [
         {
-         "say": "Tazama picha: Penseli. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Penseli, Daftari. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -1726,7 +1966,7 @@
           {
            "o": "im",
            "src": "x_pencil",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -1734,7 +1974,24 @@
           {
            "o": "w",
            "t": "Penseli",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_notebook",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Daftari",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1861,6 +2118,51 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Tumia tena.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Kuandika kisa",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            387,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_recycle3",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Tumia tena",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2240,9 +2542,30 @@
         {
          "img": "x_pencil",
          "label": "Penseli",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_notebook",
+         "label": "Daftari",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_recycle3",
+         "label": "Tumia tena",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_road",
+         "label": "Barabara",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -2390,6 +2713,10 @@
             {
              "img": "x_pencil",
              "cap": "Penseli"
+            },
+            {
+             "img": "x_notebook",
+             "cap": "Daftari"
             }
            ]
           },
@@ -2407,6 +2734,18 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Kuandika kisa.</b> Toa maelezo dhahiri kuhusu matukio yaliyo kwenye picha. Andika kisa chenye mwanzo, kati na mwisho, ukitumia maelezo hayo. Mfano: Wanafunzi walingoja polisi awape ishara ya kuvuka. Kila mmoja alivuka kwa utaratibu."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Kuandika kisa",
+           "imgs": [
+            {
+             "img": "x_recycle3",
+             "cap": "Tumia tena"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -2555,7 +2894,7 @@
        "title": "Vitenzi Vikuu na Vitenzi Visaidizi",
        "beats": [
         {
-         "say": "Tazama picha: Ngao. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Ngao, Mizani ya haki. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -2581,7 +2920,7 @@
           {
            "o": "im",
            "src": "x_shield",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -2589,7 +2928,24 @@
           {
            "o": "w",
            "t": "Ngao",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_justice",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Mizani ya haki",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2718,7 +3074,7 @@
          "clear": true
         },
         {
-         "say": "Picha za sehemu hii: Ngao.",
+         "say": "Picha za sehemu hii: Khanda, nembo ya Wasikh.",
          "ops": [
           {
            "o": "w",
@@ -2743,7 +3099,7 @@
           },
           {
            "o": "im",
-           "src": "x_shield",
+           "src": "x_khanda",
            "x": 360,
            "y": 140,
            "w": 560,
@@ -2751,7 +3107,7 @@
           },
           {
            "o": "w",
-           "t": "Ngao",
+           "t": "Khanda, nembo ya Wasikh",
            "x": 640.0,
            "y": 470,
            "s": 34,
@@ -3062,9 +3418,23 @@
         {
          "img": "x_shield",
          "label": "Ngao",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_justice",
+         "label": "Mizani ya haki",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_khanda",
+         "label": "Khanda, nembo ya Wasikh",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
        ],
        "steps": [
@@ -3260,6 +3630,10 @@
             {
              "img": "x_shield",
              "cap": "Ngao"
+            },
+            {
+             "img": "x_justice",
+             "cap": "Mizani ya haki"
             }
            ]
           },
@@ -3285,8 +3659,8 @@
            "cap": "Picha: Kutambua vitenzi",
            "imgs": [
             {
-             "img": "x_shield",
-             "cap": "Ngao"
+             "img": "x_khanda",
+             "cap": "Khanda, nembo ya Wasikh"
             }
            ]
           },

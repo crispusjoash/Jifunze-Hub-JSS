@@ -73,7 +73,7 @@
        "title": "Kusikiliza kwa Kina: Sauti /d/ na /nd/",
        "beats": [
         {
-         "say": "Tazama picha: Kuzungumza. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Kuzungumza, Kusikiliza. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -99,7 +99,7 @@
           {
            "o": "im",
            "src": "x_mouth",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -107,7 +107,24 @@
           {
            "o": "w",
            "t": "Kuzungumza",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ear",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kusikiliza",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -234,6 +251,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Ndege, Ndege.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Sauti /nd/",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            311,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_bird",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Ndege",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_plane",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Ndege",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -527,9 +606,30 @@
         {
          "img": "x_mouth",
          "label": "Kuzungumza",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_ear",
+         "label": "Kusikiliza",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_bird",
+         "label": "Ndege",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_box",
+         "label": "Mpira juu ya sanduku",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -714,6 +814,10 @@
             {
              "img": "x_mouth",
              "cap": "Kuzungumza"
+            },
+            {
+             "img": "x_ear",
+             "cap": "Kusikiliza"
             }
            ]
           },
@@ -731,6 +835,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Sauti /nd/.</b> Sauti /nd/ hutamkwa kwa kuanza na sauti ya pua kisha /d/. Mifano: ndizi, ndoo, ndege, ndugu na ndama. Mfano: Ndugu yangu ana simu mpya. Tofautisha matamshi: duka na nduguni. Tamka kwa makini ili kuwasiliana vizuri."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Sauti /nd/",
+           "imgs": [
+            {
+             "img": "x_bird",
+             "cap": "Ndege"
+            },
+            {
+             "img": "x_plane",
+             "cap": "Ndege"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -871,7 +991,7 @@
        "title": "Kusoma kwa Ufahamu: Kifungu cha Kushawishi",
        "beats": [
         {
-         "say": "Tazama picha: Kioo cha kukuzia. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Kioo cha kukuzia, Balbu. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -897,7 +1017,7 @@
           {
            "o": "im",
            "src": "x_magnifier",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -905,7 +1025,24 @@
           {
            "o": "w",
            "t": "Kioo cha kukuzia",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_lightbulb",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Balbu",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1032,6 +1169,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Orodha, Kitabu kilichofunguliwa.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Habari na msamiati",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            514,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_checklist",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Orodha",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_openbook",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kitabu kilichofunguliwa",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -1368,9 +1567,30 @@
         {
          "img": "x_magnifier",
          "label": "Kioo cha kukuzia",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_lightbulb",
+         "label": "Balbu",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_checklist",
+         "label": "Orodha",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_openbook",
+         "label": "Kitabu kilichofunguliwa",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1524,6 +1744,10 @@
             {
              "img": "x_magnifier",
              "cap": "Kioo cha kukuzia"
+            },
+            {
+             "img": "x_lightbulb",
+             "cap": "Balbu"
             }
            ]
           },
@@ -1541,6 +1765,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Habari na msamiati.</b> Dondoa habari mahususi kama nani, nini na kwa nini. Eleza maana ya msamiati na vifungu vya maneno kama nahau. Mfano: kuchukua hatua ni kufanya jambo. Eleza habari za kifungu kwa ufupi kwa maneno yako."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Habari na msamiati",
+           "imgs": [
+            {
+             "img": "x_checklist",
+             "cap": "Orodha"
+            },
+            {
+             "img": "x_openbook",
+             "cap": "Kitabu kilichofunguliwa"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -1685,7 +1925,7 @@
        "title": "Insha za Kubuni: Masimulizi",
        "beats": [
         {
-         "say": "Tazama picha: Penseli. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Penseli, Daftari. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -1711,7 +1951,7 @@
           {
            "o": "im",
            "src": "x_pencil",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -1719,7 +1959,24 @@
           {
            "o": "w",
            "t": "Penseli",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_notebook",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Daftari",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1846,6 +2103,51 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Tumia tena.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Mpangilio wa insha",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            514,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_recycle3",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Tumia tena",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2174,9 +2476,30 @@
         {
          "img": "x_pencil",
          "label": "Penseli",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_notebook",
+         "label": "Daftari",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_hen",
+         "label": "Kuku",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_lightbulb",
+         "label": "Balbu",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -2319,6 +2642,10 @@
             {
              "img": "x_pencil",
              "cap": "Penseli"
+            },
+            {
+             "img": "x_notebook",
+             "cap": "Daftari"
             }
            ]
           },
@@ -2336,6 +2663,18 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Mpangilio wa insha.</b> Insha ina utangulizi, mwili na hitimisho. Kila aya mpya huanza mstari mpya. Tumia viunganishi kama kwanza, baadaye na mwishowe ili mawazo yaonekane yamepangwa. Andika insha: Jinsi nilivyotumia kifaa cha kidijitali kwa manufaa."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Mpangilio wa insha",
+           "imgs": [
+            {
+             "img": "x_recycle3",
+             "cap": "Tumia tena"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -2480,6 +2819,68 @@
        "title": "Ngeli na Upatanisho wa Kisarufi: Ngeli ya KI-VI na LI-YA",
        "beats": [
         {
+         "say": "Tazama picha: Matunda, Vitabu. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Ngeli na Upatanisho wa Kisarufi: Ngeli ya KI-VI na LI-YA",
+           "x": 60,
+           "y": 74,
+           "s": 44,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            1216,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_fruit",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Matunda",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_books",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Vitabu",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "Ngeli ya KI-VI ina nomino za vitu na viumbe. Umoja hutumia ki-, wingi hutumia vi-. Mifano: Kifaa kimeharibika. Vifaa vimeharibika. Kitabu kimefunguliwa. Vitabu vimefunguliwa. Kioo kinameremeta. Vioo vinameremeta.",
          "ops": [
           {
@@ -2596,6 +2997,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Herufi, Ndege.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Ngeli ya LI-YA",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            413,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_abc",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Herufi",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_bird",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Ndege",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2895,11 +3358,32 @@
        "title": "Ngeli na Upatanisho wa Kisarufi: Ngeli ya KI-VI na LI-YA",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_fruit",
+         "label": "Matunda",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_books",
+         "label": "Vitabu",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_abc",
+         "label": "Herufi",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_bird",
+         "label": "Ndege",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -3091,6 +3575,22 @@
            "p": "<b>Ngeli ya KI-VI.</b> Ngeli ya KI-VI ina nomino za vitu na viumbe. Umoja hutumia ki-, wingi hutumia vi-. Mifano: Kifaa kimeharibika. Vifaa vimeharibika. Kitabu kimefunguliwa. Vitabu vimefunguliwa. Kioo kinameremeta. Vioo vinameremeta."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Ngeli ya KI-VI",
+           "imgs": [
+            {
+             "img": "x_fruit",
+             "cap": "Matunda"
+            },
+            {
+             "img": "x_books",
+             "cap": "Vitabu"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -3104,6 +3604,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Ngeli ya LI-YA.</b> Ngeli ya LI-YA ina nomino zenye ji- au ma-. Umoja hutumia li-, wingi hutumia ya-. Mifano: Jina limeandikwa. Majina yameandikwa. Dirisha limefunguliwa. Madirisha yamefunguliwa. Tunda limeiva. Matunda yameiva."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Ngeli ya LI-YA",
+           "imgs": [
+            {
+             "img": "x_abc",
+             "cap": "Herufi"
+            },
+            {
+             "img": "x_bird",
+             "cap": "Ndege"
+            }
+           ]
           },
           {
            "k": "ul",

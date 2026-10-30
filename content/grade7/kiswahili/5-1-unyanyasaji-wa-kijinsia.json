@@ -73,7 +73,7 @@
        "title": "Mazungumzo Mahususi: Maamkuzi na Majibu",
        "beats": [
         {
-         "say": "Tazama picha: Kutazama. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Maamkuzi, Kuzungumza, Mawasiliano. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -98,16 +98,50 @@
           },
           {
            "o": "im",
-           "src": "x_eye",
-           "x": 360,
+           "src": "x_maamkuzi",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Kutazama",
+           "t": "Maamkuzi",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_kuzungumza",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kuzungumza",
            "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_mawasiliano",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Mawasiliano",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -234,6 +268,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Kutazama, Tumia tena.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Maagano",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            235,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_eye",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kutazama",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_recycle3",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Tumia tena",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -560,11 +656,32 @@
        "title": "Mazungumzo Mahususi: Maamkuzi na Majibu",
        "pics": [
         {
+         "img": "x_maamkuzi",
+         "label": "Maamkuzi",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_kuzungumza",
+         "label": "Kuzungumza",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
          "img": "x_eye",
          "label": "Kutazama",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_people",
+         "label": "Kikundi cha watu",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -732,8 +849,12 @@
            "cap": "Picha: Maamkuzi na majibu",
            "imgs": [
             {
-             "img": "x_eye",
-             "cap": "Kutazama"
+             "img": "x_maamkuzi",
+             "cap": "Maamkuzi"
+            },
+            {
+             "img": "x_kuzungumza",
+             "cap": "Kuzungumza"
             }
            ]
           },
@@ -751,6 +872,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Maagano.</b> Maagano hutumiwa kuagana. Mifano: Kwaheri - Kwaheri ya kuonana. Usiku mwema - Nawe pia. Tutaonana kesho. Tumia maamkuzi kwa heshima kwa kila mtu, wavulana kwa wasichana, bila kudharau mtu."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Maagano",
+           "imgs": [
+            {
+             "img": "x_eye",
+             "cap": "Kutazama"
+            },
+            {
+             "img": "x_recycle3",
+             "cap": "Tumia tena"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -895,7 +1032,7 @@
        "title": "Kusoma kwa Ufahamu",
        "beats": [
         {
-         "say": "Tazama picha: Kioo cha kukuzia. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Kusoma, Ufupisho, Msamiati. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -920,16 +1057,50 @@
           },
           {
            "o": "im",
-           "src": "x_magnifier",
-           "x": 360,
+           "src": "x_kusoma",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Kioo cha kukuzia",
+           "t": "Kusoma",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ufupisho",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Ufupisho",
            "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_msamiati",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Msamiati",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1056,6 +1227,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Msamiati, Mikono ya kusaidiana.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Ufupi na msamiati",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            489,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_msamiati",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Msamiati",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_hands",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Mikono ya kusaidiana",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -1382,11 +1615,32 @@
        "title": "Kusoma kwa Ufahamu",
        "pics": [
         {
+         "img": "x_kusoma",
+         "label": "Kusoma",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_ufupisho",
+         "label": "Ufupisho",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
          "img": "x_magnifier",
          "label": "Kioo cha kukuzia",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_msamiati",
+         "label": "Msamiati",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1538,8 +1792,12 @@
            "cap": "Picha: Kudondoa habari",
            "imgs": [
             {
-             "img": "x_magnifier",
-             "cap": "Kioo cha kukuzia"
+             "img": "x_kusoma",
+             "cap": "Kusoma"
+            },
+            {
+             "img": "x_ufupisho",
+             "cap": "Ufupisho"
             }
            ]
           },
@@ -1557,6 +1815,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Ufupi na msamiati.</b> Eleza habari za kifungu kwa ufupi kwa maneno yako. Eleza maana ya msamiati kulingana na muktadha wa kifungu. Mfano: Ushauri nasaha ni mwongozo wa kusaidia mtu mwenye shida."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Ufupi na msamiati",
+           "imgs": [
+            {
+             "img": "x_msamiati",
+             "cap": "Msamiati"
+            },
+            {
+             "img": "x_hands",
+             "cap": "Mikono ya kusaidiana"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -1701,7 +1975,7 @@
        "title": "Insha ya Maelekezo",
        "beats": [
         {
-         "say": "Tazama picha: Penseli. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Maelekezo kwa hatua, Kuandika, Insha. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -1726,16 +2000,50 @@
           },
           {
            "o": "im",
-           "src": "x_pencil",
-           "x": 360,
+           "src": "x_maelekezo",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Penseli",
+           "t": "Maelekezo kwa hatua",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_kuandika",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kuandika",
            "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_insha",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Insha",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1862,6 +2170,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Orodha, Insha.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Sifa",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            159,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_checklist",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Orodha",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_insha",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Insha",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2196,11 +2566,32 @@
        "title": "Insha ya Maelekezo",
        "pics": [
         {
-         "img": "x_pencil",
-         "label": "Penseli",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "img": "x_maelekezo",
+         "label": "Maelekezo kwa hatua",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_kuandika",
+         "label": "Kuandika",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_insha",
+         "label": "Insha",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_checklist",
+         "label": "Orodha",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -2341,8 +2732,12 @@
            "cap": "Picha: Maana na aina",
            "imgs": [
             {
-             "img": "x_pencil",
-             "cap": "Penseli"
+             "img": "x_maelekezo",
+             "cap": "Maelekezo kwa hatua"
+            },
+            {
+             "img": "x_kuandika",
+             "cap": "Kuandika"
             }
            ]
           },
@@ -2360,6 +2755,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Sifa.</b> Sifa zake ni anwani inayoeleza, utangulizi mfupi, hatua zilizopangwa, viunganishi kama kwanza, kisha, halafu na mwishowe, na vitenzi vya amri. Mfano: Kwanza, mwambie mtu mzima unayemwamini. Kisha, toa ripoti kwa mwalimu."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Sifa",
+           "imgs": [
+            {
+             "img": "x_checklist",
+             "cap": "Orodha"
+            },
+            {
+             "img": "x_insha",
+             "cap": "Insha"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -2504,7 +2915,7 @@
        "title": "Nyakati na Hali: Uliopita na Ujao Hali ya Kuendelea",
        "beats": [
         {
-         "say": "Tazama picha: Ngao. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Wakati uliopita, uliopo na ujao, Vitenzi, Sentensi. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -2529,16 +2940,50 @@
           },
           {
            "o": "im",
-           "src": "x_shield",
-           "x": 360,
+           "src": "x_wakati",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Ngao",
+           "t": "Wakati uliopita, uliopo na ujao",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_vitenzi",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Vitenzi",
            "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_sentensi",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Sentensi",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2665,6 +3110,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Saa, Ngao.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Ujao hali ya kuendelea",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            616,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_clock",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Saa",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_shield",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Ngao",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2972,11 +3479,32 @@
        "title": "Nyakati na Hali: Uliopita na Ujao Hali ya Kuendelea",
        "pics": [
         {
-         "img": "x_shield",
-         "label": "Ngao",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "img": "x_wakati",
+         "label": "Wakati uliopita, uliopo na ujao",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_vitenzi",
+         "label": "Vitenzi",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_bembelezi",
+         "label": "Wimbo wa bembelezi",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_clock",
+         "label": "Saa",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -3160,8 +3688,12 @@
            "cap": "Picha: Uliopita hali ya kuendelea",
            "imgs": [
             {
-             "img": "x_shield",
-             "cap": "Ngao"
+             "img": "x_wakati",
+             "cap": "Wakati uliopita, uliopo na ujao"
+            },
+            {
+             "img": "x_vitenzi",
+             "cap": "Vitenzi"
             }
            ]
           },
@@ -3179,6 +3711,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Ujao hali ya kuendelea.</b> Wakati ujao hali ya kuendelea huonyesha kitendo kitakachokuwa kikiendelea baadaye. Hutumia atakuwa na -ki-: Atakuwa akisoma. Watakuwa wakicheza. Nitakuwa nikiimba. Mfano: Kesho wanafunzi watakuwa wakijadili kuhusu usalama."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Ujao hali ya kuendelea",
+           "imgs": [
+            {
+             "img": "x_clock",
+             "cap": "Saa"
+            },
+            {
+             "img": "x_shield",
+             "cap": "Ngao"
+            }
+           ]
           },
           {
            "k": "ul",

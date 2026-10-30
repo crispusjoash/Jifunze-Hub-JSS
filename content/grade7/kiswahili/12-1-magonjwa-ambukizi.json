@@ -73,7 +73,7 @@
        "title": "Kusikiliza kwa Makini",
        "beats": [
         {
-         "say": "Tazama picha: Kunawa mikono. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Kunawa mikono, Mikono ya kusaidiana. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -99,7 +99,7 @@
           {
            "o": "im",
            "src": "x_handwash",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -107,7 +107,24 @@
           {
            "o": "w",
            "t": "Kunawa mikono",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_hands",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Mikono ya kusaidiana",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -234,6 +251,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Kusikiliza, Mto.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Kuwasilisha hoja",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            464,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ear",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kusikiliza",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_river",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Mto",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -570,9 +649,30 @@
         {
          "img": "x_handwash",
          "label": "Kunawa mikono",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_hands",
+         "label": "Mikono ya kusaidiana",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_ear",
+         "label": "Kusikiliza",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_notebook",
+         "label": "Daftari",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -742,6 +842,10 @@
             {
              "img": "x_handwash",
              "cap": "Kunawa mikono"
+            },
+            {
+             "img": "x_hands",
+             "cap": "Mikono ya kusaidiana"
             }
            ]
           },
@@ -759,6 +863,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Kuwasilisha hoja.</b> Baada ya kusikiliza, wasilisha hoja muhimu kwa maneno yako: ugonjwa huenea kwa hewa, kwa mikono michafu au maji machafu; hujikinga kwa kunawa mikono, kuvaa barakoa na chanjo. Jenga mazoea ya kutambua hoja ili kusikiliza vizuri."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Kuwasilisha hoja",
+           "imgs": [
+            {
+             "img": "x_ear",
+             "cap": "Kusikiliza"
+            },
+            {
+             "img": "x_river",
+             "cap": "Mto"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -903,7 +1023,7 @@
        "title": "Kusoma kwa Ufasaha",
        "beats": [
         {
-         "say": "Tazama picha: Kuzungumza. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Kuzungumza, Kioo cha kukuzia. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -929,7 +1049,7 @@
           {
            "o": "im",
            "src": "x_mouth",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -937,7 +1057,24 @@
           {
            "o": "w",
            "t": "Kuzungumza",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_magnifier",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kioo cha kukuzia",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1064,6 +1201,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Kusikiliza, Mikono ya kusaidiana.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Sauti na ishara",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            438,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ear",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kusikiliza",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_hands",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Mikono ya kusaidiana",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -1400,9 +1599,30 @@
         {
          "img": "x_mouth",
          "label": "Kuzungumza",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_magnifier",
+         "label": "Kioo cha kukuzia",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_ear",
+         "label": "Kusikiliza",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_hands",
+         "label": "Mikono ya kusaidiana",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1572,6 +1792,10 @@
             {
              "img": "x_mouth",
              "cap": "Kuzungumza"
+            },
+            {
+             "img": "x_magnifier",
+             "cap": "Kioo cha kukuzia"
             }
            ]
           },
@@ -1589,6 +1813,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Sauti na ishara.</b> Tumia sauti ipasavyo: inayosikika na yenye hisia zinazofaa ujumbe. Ambatanisha ishara zinazofaa, kama kuonyesha jinsi ya kunawa mikono. Fanya mazoezi mara kwa mara ili uboreshe usomaji wako."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Sauti na ishara",
+           "imgs": [
+            {
+             "img": "x_ear",
+             "cap": "Kusikiliza"
+            },
+            {
+             "img": "x_hands",
+             "cap": "Mikono ya kusaidiana"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -1733,7 +1973,7 @@
        "title": "Hotuba ya Kupasha Habari",
        "beats": [
         {
-         "say": "Tazama picha: Penseli. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Penseli, Mzungumzaji jukwaani. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -1759,7 +1999,7 @@
           {
            "o": "im",
            "src": "x_pencil",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -1767,7 +2007,24 @@
           {
            "o": "w",
            "t": "Penseli",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_podium",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Mzungumzaji jukwaani",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1894,6 +2151,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Mazungumzo, Daftari.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Muundo wa hotuba",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            464,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_bubble",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Mazungumzo",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_notebook",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Daftari",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2257,9 +2576,30 @@
         {
          "img": "x_pencil",
          "label": "Penseli",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_podium",
+         "label": "Mzungumzaji jukwaani",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_bubble",
+         "label": "Mazungumzo",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_notebook",
+         "label": "Daftari",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -2410,6 +2750,10 @@
             {
              "img": "x_pencil",
              "cap": "Penseli"
+            },
+            {
+             "img": "x_podium",
+             "cap": "Mzungumzaji jukwaani"
             }
            ]
           },
@@ -2427,6 +2771,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Muundo wa hotuba.</b> Muundo wake: anza kwa kuwasalimu wageni (Mheshimiwa mgeni rasmi, walimu na wanafunzi), utangulizi wa mada, mwili wenye hoja zilizopangwa, hitimisho na shukrani. Andika hotuba fupi kwa muundo huu."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Muundo wa hotuba",
+           "imgs": [
+            {
+             "img": "x_bubble",
+             "cap": "Mazungumzo"
+            },
+            {
+             "img": "x_notebook",
+             "cap": "Daftari"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -2575,7 +2935,7 @@
        "title": "Aina za Sentensi: Sentensi Sahili",
        "beats": [
         {
-         "say": "Tazama picha: Balbu. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Balbu, Sukuma wiki. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -2601,7 +2961,7 @@
           {
            "o": "im",
            "src": "x_lightbulb",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -2609,7 +2969,24 @@
           {
            "o": "w",
            "t": "Balbu",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_kale",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Sukuma wiki",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2736,6 +3113,51 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Familia.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Kiima na kiarifu",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            464,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_family",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Familia",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -3029,9 +3451,30 @@
         {
          "img": "x_lightbulb",
          "label": "Balbu",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_kale",
+         "label": "Sukuma wiki",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_family",
+         "label": "Familia",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_hands",
+         "label": "Mikono ya kusaidiana",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -3206,6 +3649,10 @@
             {
              "img": "x_lightbulb",
              "cap": "Balbu"
+            },
+            {
+             "img": "x_kale",
+             "cap": "Sukuma wiki"
             }
            ]
           },
@@ -3223,6 +3670,18 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Kiima na kiarifu.</b> Tambua kiima na kiarifu katika sentensi: Mama (kiima) anaosha mboga (kiarifu). Tunga sentensi sahili kuhusu afya. Mfano: Chanjo hulinda watoto. Sentensi sahili inaweza kuwa fupi au ndefu ikiwa ina wazo moja."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Kiima na kiarifu",
+           "imgs": [
+            {
+             "img": "x_family",
+             "cap": "Familia"
+            }
+           ]
           },
           {
            "k": "ul",

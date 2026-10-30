@@ -73,6 +73,68 @@
        "title": "Nyimbo: Nyimbo za Kazi na Nyimbo za Dini",
        "beats": [
         {
+         "say": "Tazama picha: Tilapia, Samaki. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Nyimbo: Nyimbo za Kazi na Nyimbo za Dini",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            1073,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_tilapia",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Tilapia",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_fish",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Samaki",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "Nyimbo za kazi huimbwa wakati wa kufanya kazi, kama kulima, kuvua samaki na kubeba mizigo. Hupunguza uchovu, huleta ushirikiano na kuhimiza bidii. Mfano ni nyimbo za wakulima wakilima pamoja na kujithamini kazi yao.",
          "ops": [
           {
@@ -189,6 +251,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Kazi, Saa.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Nyimbo za dini",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            413,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_careers",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kazi",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_clock",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Saa",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -504,11 +628,32 @@
        "title": "Nyimbo: Nyimbo za Kazi na Nyimbo za Dini",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_tilapia",
+         "label": "Tilapia",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_fish",
+         "label": "Samaki",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_careers",
+         "label": "Kazi",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_clock",
+         "label": "Saa",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -675,6 +820,22 @@
            "p": "<b>Nyimbo za kazi.</b> Nyimbo za kazi huimbwa wakati wa kufanya kazi, kama kulima, kuvua samaki na kubeba mizigo. Hupunguza uchovu, huleta ushirikiano na kuhimiza bidii. Mfano ni nyimbo za wakulima wakilima pamoja na kujithamini kazi yao."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Nyimbo za kazi",
+           "imgs": [
+            {
+             "img": "x_tilapia",
+             "cap": "Tilapia"
+            },
+            {
+             "img": "x_fish",
+             "cap": "Samaki"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -688,6 +849,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Nyimbo za dini.</b> Nyimbo za dini huimbwa ibadani kusifu Mungu, kuomba na kushukuru. Zina lugha ya heshima, huleta amani na hufundisha maadili. Linganisha nyimbo za kazi na za dini kwa maudhui, wakati wa kuimbwa na mdundo."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Nyimbo za dini",
+           "imgs": [
+            {
+             "img": "x_careers",
+             "cap": "Kazi"
+            },
+            {
+             "img": "x_clock",
+             "cap": "Saa"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -828,7 +1005,7 @@
        "title": "Kusoma kwa Kina: Wahusika",
        "beats": [
         {
-         "say": "Tazama picha: Mwarobaini. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Mwarobaini, Barakoa ya maigizo. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -854,7 +1031,7 @@
           {
            "o": "im",
            "src": "x_neem",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -862,7 +1039,24 @@
           {
            "o": "w",
            "t": "Mwarobaini",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_mask",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Barakoa ya maigizo",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1370,9 +1564,30 @@
         {
          "img": "x_neem",
          "label": "Mwarobaini",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_mask",
+         "label": "Barakoa ya maigizo",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_books",
+         "label": "Vitabu",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_people",
+         "label": "Kikundi cha watu",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1553,6 +1768,10 @@
             {
              "img": "x_neem",
              "cap": "Mwarobaini"
+            },
+            {
+             "img": "x_mask",
+             "cap": "Barakoa ya maigizo"
             }
            ]
           },
@@ -1726,7 +1945,7 @@
        "title": "Barua ya Kuomba Msamaha",
        "beats": [
         {
-         "say": "Tazama picha: Kalenda. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Kalenda, Bahasha. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -1752,7 +1971,7 @@
           {
            "o": "im",
            "src": "x_calendar",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -1760,7 +1979,24 @@
           {
            "o": "w",
            "t": "Kalenda",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_envelope",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Bahasha",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1887,6 +2123,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Mazungumzo, Mkeka wa sala.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Muundo",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            210,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_bubble",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Mazungumzo",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_prayermat",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Mkeka wa sala",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2250,9 +2548,30 @@
         {
          "img": "x_calendar",
          "label": "Kalenda",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_envelope",
+         "label": "Bahasha",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_bubble",
+         "label": "Mazungumzo",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_prayermat",
+         "label": "Mkeka wa sala",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -2400,6 +2719,10 @@
             {
              "img": "x_calendar",
              "cap": "Kalenda"
+            },
+            {
+             "img": "x_envelope",
+             "cap": "Bahasha"
             }
            ]
           },
@@ -2417,6 +2740,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Muundo.</b> Muundo wake: anwani ya mwandishi, tarehe, anwani ya mwandikiwa, salamu (Bw. au Bi.), kichwa kama YAH: KUOMBA MSAMAHA, mwili wenye kosa na ahadi ya kujirekebisha, kimalizio (Wako mtiifu) na jina. Lugha ni ya heshima."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Muundo",
+           "imgs": [
+            {
+             "img": "x_bubble",
+             "cap": "Mazungumzo"
+            },
+            {
+             "img": "x_prayermat",
+             "cap": "Mkeka wa sala"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -2565,7 +2904,7 @@
        "title": "Vinyume vya Maneno",
        "beats": [
         {
-         "say": "Tazama picha: Herufi. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Herufi, Vinyume. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -2591,7 +2930,7 @@
           {
            "o": "im",
            "src": "x_abc",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -2599,7 +2938,24 @@
           {
            "o": "w",
            "t": "Herufi",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_updown",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Vinyume",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2726,6 +3082,51 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Tumia tena.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Vinyume vya vivumishi",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            590,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_recycle3",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Tumia tena",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -3089,9 +3490,30 @@
         {
          "img": "x_abc",
          "label": "Herufi",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_updown",
+         "label": "Vinyume",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_calendar",
+         "label": "Kalenda",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_lightbulb",
+         "label": "Balbu",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -3293,6 +3715,10 @@
             {
              "img": "x_abc",
              "cap": "Herufi"
+            },
+            {
+             "img": "x_updown",
+             "cap": "Vinyume"
             }
            ]
           },
@@ -3310,6 +3736,18 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Vinyume vya vivumishi.</b> Vinyume vya vivumishi: refu - fupi, safi - chafu, jasiri - mwoga, mwema - mwovu, kubwa - dogo. Mfano: Mtoto jasiri hajidharau, lakini mwoga hujidharau. Tumia vinyume katika sentensi zako."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Vinyume vya vivumishi",
+           "imgs": [
+            {
+             "img": "x_recycle3",
+             "cap": "Tumia tena"
+            }
+           ]
           },
           {
            "k": "ul",

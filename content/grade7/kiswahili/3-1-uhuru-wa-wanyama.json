@@ -73,6 +73,85 @@
        "title": "Tanzu za Fasihi: Fasihi Andishi na Simulizi",
        "beats": [
         {
+         "say": "Tazama picha: Hadithi simulizi, Novela, Kusoma. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Tanzu za Fasihi: Fasihi Andishi na Simulizi",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            1149,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_simulizi",
+           "x": 20,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Hadithi simulizi",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_novela",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Novela",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_kusoma",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kusoma",
+           "x": 1060.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "Fasihi ni sanaa inayotumia lugha kuwasilisha ujumbe kwa njia ya kuvutia. Ina tanzu mbili kuu: fasihi simulizi na fasihi andishi. Fasihi simulizi hupitishwa kwa mdomo na kusimuliwa kutoka kizazi hadi kizazi.",
          "ops": [
           {
@@ -189,6 +268,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Wimbo wa bembelezi, Vitabu.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Mifano",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            210,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_bembelezi",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Wimbo wa bembelezi",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_books",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Vitabu",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -504,11 +645,32 @@
        "title": "Tanzu za Fasihi: Fasihi Andishi na Simulizi",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_simulizi",
+         "label": "Hadithi simulizi",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_novela",
+         "label": "Novela",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_bembelezi",
+         "label": "Wimbo wa bembelezi",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_books",
+         "label": "Vitabu",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -684,6 +846,22 @@
            "p": "<b>Maana ya fasihi.</b> Fasihi ni sanaa inayotumia lugha kuwasilisha ujumbe kwa njia ya kuvutia. Ina tanzu mbili kuu: fasihi simulizi na fasihi andishi. Fasihi simulizi hupitishwa kwa mdomo na kusimuliwa kutoka kizazi hadi kizazi."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Maana ya fasihi",
+           "imgs": [
+            {
+             "img": "x_simulizi",
+             "cap": "Hadithi simulizi"
+            },
+            {
+             "img": "x_novela",
+             "cap": "Novela"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -697,6 +875,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Mifano.</b> Mifano ya fasihi simulizi ni hadithi, methali, vitendawili na nyimbo. Mifano ya fasihi andishi ni novela, riwaya, tamthilia na mashairi. Hadithi ya Sungura na Fisi kuhusu wanyama ni fasihi simulizi iwapo husimuliwa kwa mdomo."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Mifano",
+           "imgs": [
+            {
+             "img": "x_bembelezi",
+             "cap": "Wimbo wa bembelezi"
+            },
+            {
+             "img": "x_books",
+             "cap": "Vitabu"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -836,7 +1030,7 @@
        "title": "Kusoma kwa Kina: Novela",
        "beats": [
         {
-         "say": "Tazama picha: Kitabu kilichofunguliwa. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Novela, Wahusika, Ploti ya hadithi. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -861,16 +1055,50 @@
           },
           {
            "o": "im",
-           "src": "x_openbook",
-           "x": 360,
+           "src": "x_novela",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Kitabu kilichofunguliwa",
+           "t": "Novela",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_wahusika",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Wahusika",
            "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ploti",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Ploti ya hadithi",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -997,6 +1225,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Vitabu, Picha na anwani.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Sifa za novela",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            413,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_books",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Vitabu",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_kisa",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Picha na anwani",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -1331,11 +1621,32 @@
        "title": "Kusoma kwa Kina: Novela",
        "pics": [
         {
+         "img": "x_novela",
+         "label": "Novela",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_wahusika",
+         "label": "Wahusika",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_books",
+         "label": "Vitabu",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
          "img": "x_openbook",
          "label": "Kitabu kilichofunguliwa",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1503,8 +1814,12 @@
            "cap": "Picha: Maana ya novela",
            "imgs": [
             {
-             "img": "x_openbook",
-             "cap": "Kitabu kilichofunguliwa"
+             "img": "x_novela",
+             "cap": "Novela"
+            },
+            {
+             "img": "x_wahusika",
+             "cap": "Wahusika"
             }
            ]
           },
@@ -1522,6 +1837,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Sifa za novela.</b> Sifa za novela ni wahusika wachache, mandhari machache, kisa kimoja kikuu na ujumbe wazi. Tafiti maktabani au mtandaoni kuhusu sifa za novela na uwaelezee wenzako. Kusoma novela hukuza stadi ya kusoma."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Sifa za novela",
+           "imgs": [
+            {
+             "img": "x_books",
+             "cap": "Vitabu"
+            },
+            {
+             "img": "x_kisa",
+             "cap": "Picha na anwani"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -1666,7 +1997,7 @@
        "title": "Insha za Kubuni",
        "beats": [
         {
-         "say": "Tazama picha: Penseli. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Vidokezo, Insha, Kuandika. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -1691,16 +2022,50 @@
           },
           {
            "o": "im",
-           "src": "x_pencil",
-           "x": 360,
+           "src": "x_vidokezo",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Penseli",
+           "t": "Vidokezo",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_insha",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Insha",
            "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_kuandika",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kuandika",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1827,6 +2192,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Kuandika, Penseli.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Vidokezo",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            261,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_kuandika",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kuandika",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_pencil",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Penseli",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2188,11 +2615,32 @@
        "title": "Insha za Kubuni",
        "pics": [
         {
+         "img": "x_vidokezo",
+         "label": "Vidokezo",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_insha",
+         "label": "Insha",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_kuandika",
+         "label": "Kuandika",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
          "img": "x_pencil",
          "label": "Penseli",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -2338,8 +2786,12 @@
            "cap": "Picha: Mada na ujumbe",
            "imgs": [
             {
-             "img": "x_pencil",
-             "cap": "Penseli"
+             "img": "x_vidokezo",
+             "cap": "Vidokezo"
+            },
+            {
+             "img": "x_insha",
+             "cap": "Insha"
             }
            ]
           },
@@ -2357,6 +2809,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Vidokezo.</b> Vidokezo ni mawazo mafupi ya kukuongoza. Jadiliana na wenzako, kisha uandike vidokezo kama kukutana na mnyama, kumsaidia, kumwachia huru na kufurahi. Tumia vidokezo hivyo kuandika insha nzima kwa aya."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Vidokezo",
+           "imgs": [
+            {
+             "img": "x_kuandika",
+             "cap": "Kuandika"
+            },
+            {
+             "img": "x_pencil",
+             "cap": "Penseli"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -2505,7 +2973,7 @@
        "title": "Nomino za Wingi na za Vitenzi-jina",
        "beats": [
         {
-         "say": "Tazama picha: Mti. Zinaonyesha mifano halisi inayohusiana na mada hii.",
+         "say": "Tazama picha: Nomino, Vitenzi, Sentensi. Zinaonyesha mifano halisi inayohusiana na mada hii.",
          "ops": [
           {
            "o": "w",
@@ -2530,16 +2998,50 @@
           },
           {
            "o": "im",
-           "src": "x_tree",
-           "x": 360,
+           "src": "x_nomino",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Mti",
+           "t": "Nomino",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_vitenzi",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Vitenzi",
            "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_sentensi",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Sentensi",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2666,6 +3168,51 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Picha za sehemu hii: Ngao.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Vitenzi-jina",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            362,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_shield",
+           "x": 360,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Ngao",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2965,11 +3512,32 @@
        "title": "Nomino za Wingi na za Vitenzi-jina",
        "pics": [
         {
-         "img": "x_tree",
-         "label": "Mti",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "img": "x_nomino",
+         "label": "Nomino",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_vitenzi",
+         "label": "Vitenzi",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_bird",
+         "label": "Ndege",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_books",
+         "label": "Vitabu",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -3153,8 +3721,12 @@
            "cap": "Picha: Nomino za wingi",
            "imgs": [
             {
-             "img": "x_tree",
-             "cap": "Mti"
+             "img": "x_nomino",
+             "cap": "Nomino"
+            },
+            {
+             "img": "x_vitenzi",
+             "cap": "Vitenzi"
             }
            ]
           },
@@ -3172,6 +3744,18 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Vitenzi-jina.</b> Nomino za vitenzi-jina hutumia kitenzi kama nomino kwa kuongeza ku-. Mifano ni kulinda, kulisha, kuwinda na kucheza. Mfano: Kulinda wanyama ni wajibu wetu. Kuwinda ovyo ni kosa."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Picha: Vitenzi-jina",
+           "imgs": [
+            {
+             "img": "x_shield",
+             "cap": "Ngao"
+            }
+           ]
           },
           {
            "k": "ul",

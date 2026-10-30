@@ -15,7 +15,7 @@ cd "$(dirname "$0")/.." || exit 1
 export PYTHONIOENCODING=utf-8
 set -e
 if [ "$1" = "--rebuild" ]; then
-  for k in sw en cre ire hre; do python scripts/build-lang.py $k > /dev/null; done
+  for k in sw en cre ire hre il9 ar9; do python scripts/build-lang.py $k > /dev/null; done
   for b in build-arts build-sci build-agri build-ss; do python scripts/$b.py > /dev/null; done
   bash scripts/rebuild-g9.sh
   python scripts/build-math.py > /dev/null
@@ -36,6 +36,7 @@ python scripts/apply-mirrors.py
 python scripts/apply-solids.py
 python scripts/prune-pics.py
 python scripts/add-rev-diagrams.py
+python scripts/apply-g9-review.py
 python scripts/swlabels.py
 python scripts/audit-pics.py --fix
 set +e

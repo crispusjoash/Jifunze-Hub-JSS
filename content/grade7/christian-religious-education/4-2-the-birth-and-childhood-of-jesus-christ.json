@@ -70,6 +70,85 @@
        "title": "The Annunciation and Birth of Jesus",
        "beats": [
         {
+         "say": "Look at these pictures: The angel Gabriel appears, Baby Jesus in the manger, Star over Bethlehem. They show real examples that connect to this topic.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "The Annunciation and Birth of Jesus",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            946,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_angel",
+           "x": 20,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "The angel Gabriel appears",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_manger",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Baby Jesus in the manger",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_starbethlehem",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Star over Bethlehem",
+           "x": 1060.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "The angel Gabriel visited Mary in Nazareth and told her she would conceive by the Holy Spirit and bear a son named Jesus (Luke 1:26-38). Mary accepted God's will humbly, saying she was the Lord's servant.",
          "ops": [
           {
@@ -188,6 +267,68 @@
          ],
          "clear": true,
          "full": "Because of a census called by Caesar Augustus, Mary and Joseph travelled to Bethlehem. There Jesus was born and laid in a manger because there was no room at the inn (Luke 2:1-7). Angels announced His birth to shepherds, who went to see Him and praised God (Luke 2:8-20)."
+        },
+        {
+         "say": "Pictures for this part: Star over Bethlehem, Jesus with Mary and Joseph.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Birth",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            184,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_starbethlehem",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Star over Bethlehem",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_holyfamily",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Jesus with Mary and Joseph",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -581,11 +722,32 @@
        "title": "The Annunciation and Birth of Jesus",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_angel",
+         "label": "The angel Gabriel appears",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_manger",
+         "label": "Baby Jesus in the manger",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_holyfamily",
+         "label": "Jesus with Mary and Joseph",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_starbethlehem",
+         "label": "Star over Bethlehem",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -725,6 +887,22 @@
            "p": "<b>Annunciation.</b> The angel Gabriel visited Mary in Nazareth and told her she would conceive by the Holy Spirit and bear a son named Jesus (Luke 1:26-38). Mary accepted God's will humbly, saying she was the Lord's servant. Joseph, who was engaged to Mary, was told in a dream not to fear (Matthew 1:18-25)."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Annunciation",
+           "imgs": [
+            {
+             "img": "x_angel",
+             "cap": "The angel Gabriel appears"
+            },
+            {
+             "img": "x_manger",
+             "cap": "Baby Jesus in the manger"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -738,6 +916,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Birth.</b> Because of a census called by Caesar Augustus, Mary and Joseph travelled to Bethlehem. There Jesus was born and laid in a manger because there was no room at the inn (Luke 2:1-7). Angels announced His birth to shepherds, who went to see Him and praised God (Luke 2:8-20)."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Birth",
+           "imgs": [
+            {
+             "img": "x_starbethlehem",
+             "cap": "Star over Bethlehem"
+            },
+            {
+             "img": "x_holyfamily",
+             "cap": "Jesus with Mary and Joseph"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -886,7 +1080,7 @@
        "title": "Dedication of Baby Jesus",
        "beats": [
         {
-         "say": "Look at this picture: Baby shoes. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Dedication of baby Jesus in the temple, Jesus with Mary and Joseph, Baby Jesus in the manger. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -911,16 +1105,50 @@
           },
           {
            "o": "im",
-           "src": "x_babyshoes",
-           "x": 360,
+           "src": "x_dedication",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Baby shoes",
+           "t": "Dedication of baby Jesus in the temple",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_holyfamily",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Jesus with Mary and Joseph",
            "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_manger",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Baby Jesus in the manger",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1049,6 +1277,68 @@
          ],
          "clear": true,
          "full": "Simeon, who was devout, took the child in his arms and praised God for the salvation he had seen. Anna the prophetess also gave thanks and spoke about the child (Luke 2:25-38). Today parents bring children to church for dedication or christening, thank God and promise to bring them up in the faith."
+        },
+        {
+         "say": "Pictures for this part: Church, Bible in Kiswahili.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Simeon, Anna and today",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            616,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_church",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Church",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_kenyabible",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Bible in Kiswahili",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -1442,18 +1732,32 @@
        "title": "Dedication of Baby Jesus",
        "pics": [
         {
-         "img": "x_babyshoes",
-         "label": "Baby shoes",
-         "x": 20,
-         "y": 70,
-         "w": 290
+         "img": "x_dedication",
+         "label": "Dedication of baby Jesus in the temple",
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_temple",
-         "label": "Temple",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "img": "x_holyfamily",
+         "label": "Jesus with Mary and Joseph",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_boytemple",
+         "label": "Jesus in the temple at twelve",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_fort",
+         "label": "Fort",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1610,8 +1914,12 @@
            "cap": "Pictures: At the Temple",
            "imgs": [
             {
-             "img": "x_babyshoes",
-             "cap": "Baby shoes"
+             "img": "x_dedication",
+             "cap": "Dedication of baby Jesus in the temple"
+            },
+            {
+             "img": "x_holyfamily",
+             "cap": "Jesus with Mary and Joseph"
             }
            ]
           },
@@ -1637,12 +1945,12 @@
            "cap": "Pictures: Simeon, Anna and today",
            "imgs": [
             {
-             "img": "x_dove2",
-             "cap": "Dove"
+             "img": "x_church",
+             "cap": "Church"
             },
             {
-             "img": "x_fort",
-             "cap": "Fort"
+             "img": "x_kenyabible",
+             "cap": "Bible in Kiswahili"
             }
            ]
           },
@@ -1793,7 +2101,7 @@
        "title": "Jesus in the Temple at Twelve",
        "beats": [
         {
-         "say": "Look at these pictures: Baby shoes, A family. They show real examples that connect to this topic.",
+         "say": "Look at these pictures: Jesus in the temple at twelve, Open Bible, Dedication of baby Jesus in the temple. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -1818,16 +2126,16 @@
           },
           {
            "o": "im",
-           "src": "x_babyshoes",
-           "x": 70,
+           "src": "x_boytemple",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Baby shoes",
-           "x": 350.0,
+           "t": "Jesus in the temple at twelve",
+           "x": 220.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1835,16 +2143,33 @@
           },
           {
            "o": "im",
-           "src": "x_family",
-           "x": 650,
+           "src": "x_openbible",
+           "x": 440,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "A family",
-           "x": 930.0,
+           "t": "Open Bible",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_dedication",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Dedication of baby Jesus in the temple",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1972,6 +2297,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Pictures for this part: Jesus with Mary and Joseph, Understanding a passage.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Lessons",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            235,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_holyfamily",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Jesus with Mary and Joseph",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_compstrat",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Understanding a passage",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2381,25 +2768,32 @@
        "title": "Jesus in the Temple at Twelve",
        "pics": [
         {
-         "img": "x_babyshoes",
-         "label": "Baby shoes",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "img": "x_boytemple",
+         "label": "Jesus in the temple at twelve",
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_family",
-         "label": "A family",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "img": "x_openbible",
+         "label": "Open Bible",
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
-         "img": "x_temple",
-         "label": "Temple",
-         "x": 175,
+         "img": "x_holyfamily",
+         "label": "Jesus with Mary and Joseph",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_angel",
+         "label": "The angel Gabriel appears",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -2545,12 +2939,12 @@
            "cap": "Pictures: The story",
            "imgs": [
             {
-             "img": "x_babyshoes",
-             "cap": "Baby shoes"
+             "img": "x_boytemple",
+             "cap": "Jesus in the temple at twelve"
             },
             {
-             "img": "x_family",
-             "cap": "A family"
+             "img": "x_openbible",
+             "cap": "Open Bible"
             }
            ]
           },
@@ -2576,8 +2970,12 @@
            "cap": "Pictures: Lessons",
            "imgs": [
             {
-             "img": "x_temple",
-             "cap": "Temple"
+             "img": "x_holyfamily",
+             "cap": "Jesus with Mary and Joseph"
+            },
+            {
+             "img": "x_compstrat",
+             "cap": "Understanding a passage"
             }
            ]
           },
@@ -2728,7 +3126,7 @@
        "title": "Values from the Birth and Childhood of Jesus",
        "beats": [
         {
-         "say": "Look at these pictures: A family, Prayer mat. They show real examples that connect to this topic.",
+         "say": "Look at these pictures: Jesus with Mary and Joseph, Jesus in the temple at twelve, Values from the heart. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -2753,16 +3151,16 @@
           },
           {
            "o": "im",
-           "src": "x_family",
-           "x": 70,
+           "src": "x_holyfamily",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "A family",
-           "x": 350.0,
+           "t": "Jesus with Mary and Joseph",
+           "x": 220.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2770,16 +3168,33 @@
           },
           {
            "o": "im",
-           "src": "x_prayermat",
-           "x": 650,
+           "src": "x_boytemple",
+           "x": 440,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Prayer mat",
-           "x": 930.0,
+           "t": "Jesus in the temple at twelve",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_heartvalues",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Values from the heart",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2907,6 +3322,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Pictures for this part: Harvest from plants, Values from the heart.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Values from His childhood",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            692,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_harvest",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Harvest from plants",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_heartvalues",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Values from the heart",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -3284,18 +3761,32 @@
        "title": "Values from the Birth and Childhood of Jesus",
        "pics": [
         {
-         "img": "x_family",
-         "label": "A family",
-         "x": 20,
-         "y": 70,
-         "w": 290
+         "img": "x_holyfamily",
+         "label": "Jesus with Mary and Joseph",
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_prayermat",
-         "label": "Prayer mat",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "img": "x_boytemple",
+         "label": "Jesus in the temple at twelve",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_manger",
+         "label": "Baby Jesus in the manger",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_angel",
+         "label": "The angel Gabriel appears",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -3473,12 +3964,12 @@
            "cap": "Pictures: Values from His birth",
            "imgs": [
             {
-             "img": "x_family",
-             "cap": "A family"
+             "img": "x_holyfamily",
+             "cap": "Jesus with Mary and Joseph"
             },
             {
-             "img": "x_prayermat",
-             "cap": "Prayer mat"
+             "img": "x_boytemple",
+             "cap": "Jesus in the temple at twelve"
             }
            ]
           },
@@ -3504,8 +3995,12 @@
            "cap": "Pictures: Values from His childhood",
            "imgs": [
             {
-             "img": "x_family",
-             "cap": "A family"
+             "img": "x_harvest",
+             "cap": "Harvest from plants"
+            },
+            {
+             "img": "x_heartvalues",
+             "cap": "Values from the heart"
             }
            ]
           },

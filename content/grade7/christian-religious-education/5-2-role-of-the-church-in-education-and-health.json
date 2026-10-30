@@ -65,6 +65,85 @@
        "title": "The Church and Education",
        "beats": [
         {
+         "say": "Look at these pictures: Church and school, Mission hospital, Friends helping each other. They show real examples that connect to this topic.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "The Church and Education",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            667,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_schoolchurch",
+           "x": 20,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Church and school",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_hospital2",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Mission hospital",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_helping",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Friends helping each other",
+           "x": 1060.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "The Church was one of the first to bring formal education to Kenya. Missionaries built schools, trained teachers, taught reading and writing and introduced skills in farming and trades.",
          "ops": [
           {
@@ -183,6 +262,68 @@
          ],
          "clear": true,
          "full": "The Church also provides bursaries and scholarships, teaches moral and religious education, builds libraries and boarding facilities, runs vocational training and offers guidance and counselling. Jesus taught that the Church should help people to grow (Matthew 28:19-20)."
+        },
+        {
+         "say": "Pictures for this part: Jesus in the temple at twelve, Church.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "More contributions",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            514,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_boytemple",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Jesus in the temple at twelve",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_church",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Church",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -568,11 +709,32 @@
        "title": "The Church and Education",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_schoolchurch",
+         "label": "Church and school",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_hospital2",
+         "label": "Mission hospital",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_boytemple",
+         "label": "Jesus in the temple at twelve",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_kenyabible",
+         "label": "Bible in Kiswahili",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -744,6 +906,22 @@
            "p": "<b>Contribution to education.</b> The Church was one of the first to bring formal education to Kenya. Missionaries built schools, trained teachers, taught reading and writing and introduced skills in farming and trades. Today churches sponsor primary and secondary schools, colleges and universities."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Contribution to education",
+           "imgs": [
+            {
+             "img": "x_schoolchurch",
+             "cap": "Church and school"
+            },
+            {
+             "img": "x_hospital2",
+             "cap": "Mission hospital"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -757,6 +935,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>More contributions.</b> The Church also provides bursaries and scholarships, teaches moral and religious education, builds libraries and boarding facilities, runs vocational training and offers guidance and counselling. Jesus taught that the Church should help people to grow (Matthew 28:19-20)."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: More contributions",
+           "imgs": [
+            {
+             "img": "x_boytemple",
+             "cap": "Jesus in the temple at twelve"
+            },
+            {
+             "img": "x_church",
+             "cap": "Church"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -905,7 +1099,7 @@
        "title": "The Church and Health",
        "beats": [
         {
-         "say": "Look at this picture: Prayer mat. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: A barrier on the road, Church and school, Mission hospital. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -930,16 +1124,50 @@
           },
           {
            "o": "im",
-           "src": "x_prayermat",
-           "x": 360,
+           "src": "x_barrier",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Prayer mat",
+           "t": "A barrier on the road",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_schoolchurch",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Church and school",
            "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_hospital2",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Mission hospital",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1068,6 +1296,68 @@
          ],
          "clear": true,
          "full": "Churches also visit the sick, run children's homes and rehabilitation programmes, and provide counselling and prayer. This follows Jesus' healing ministry and His command to care for the sick (Matthew 25:36). We use maps, online searches and visits to identify church health facilities near us."
+        },
+        {
+         "say": "Pictures for this part: Counselling, Jesus in the temple at twelve.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Care and healing",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            464,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_i7helpline",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Counselling",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_boytemple",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Jesus in the temple at twelve",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -1453,18 +1743,32 @@
        "title": "The Church and Health",
        "pics": [
         {
-         "img": "x_prayermat",
-         "label": "Prayer mat",
-         "x": 20,
-         "y": 70,
-         "w": 290
+         "img": "x_barrier",
+         "label": "A barrier on the road",
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_pills",
-         "label": "Medicine",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "img": "x_schoolchurch",
+         "label": "Church and school",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_hospital",
+         "label": "Hospital",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_hospital2",
+         "label": "Mission hospital",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1621,8 +1925,12 @@
            "cap": "Pictures: Contribution to health",
            "imgs": [
             {
-             "img": "x_prayermat",
-             "cap": "Prayer mat"
+             "img": "x_barrier",
+             "cap": "A barrier on the road"
+            },
+            {
+             "img": "x_schoolchurch",
+             "cap": "Church and school"
             }
            ]
           },
@@ -1648,12 +1956,12 @@
            "cap": "Pictures: Care and healing",
            "imgs": [
             {
-             "img": "x_hospital",
-             "cap": "Hospital"
+             "img": "x_i7helpline",
+             "cap": "Counselling"
             },
             {
-             "img": "x_pills",
-             "cap": "Medicine"
+             "img": "x_boytemple",
+             "cap": "Jesus in the temple at twelve"
             }
            ]
           },
@@ -1804,7 +2112,7 @@
        "title": "Barriers to Church Mission Work",
        "beats": [
         {
-         "say": "Look at this picture: Helping hands. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Church and school, Mission hospital, Friends helping each other. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -1828,9 +2136,51 @@
            "width": 4
           },
           {
+           "o": "im",
+           "src": "x_schoolchurch",
+           "x": 20,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
            "o": "w",
-           "t": "Helping hands",
+           "t": "Church and school",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_hospital2",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Mission hospital",
            "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_helping",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Friends helping each other",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1959,6 +2309,68 @@
          ],
          "clear": true,
          "full": "The Church can overcome these barriers by working together with other churches and faiths, training more workers, using technology and the media, working with the government and communities, being transparent in the use of funds, and showing love and respect to all. We appreciate what the Church does in education and health."
+        },
+        {
+         "say": "Pictures for this part: A barrier on the road, Creative Arts and Sports: art, music and sport.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Overcoming barriers",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            540,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_barrier",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "A barrier on the road",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_cas_catarts",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Creative Arts and Sports: art, music and sport",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2344,11 +2756,32 @@
        "title": "Barriers to Church Mission Work",
        "pics": [
         {
-         "img": "char:zuri:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_schoolchurch",
+         "label": "Church and school",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_hospital2",
+         "label": "Mission hospital",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_sadfamily",
+         "label": "A family without money",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_barrier",
+         "label": "A barrier on the road",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -2526,8 +2959,12 @@
            "cap": "Pictures: Barriers",
            "imgs": [
             {
-             "img": "x_hands",
-             "cap": "Helping hands"
+             "img": "x_schoolchurch",
+             "cap": "Church and school"
+            },
+            {
+             "img": "x_hospital2",
+             "cap": "Mission hospital"
             }
            ]
           },
@@ -2545,6 +2982,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Overcoming barriers.</b> The Church can overcome these barriers by working together with other churches and faiths, training more workers, using technology and the media, working with the government and communities, being transparent in the use of funds, and showing love and respect to all. We appreciate what the Church does in education and health."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Overcoming barriers",
+           "imgs": [
+            {
+             "img": "x_barrier",
+             "cap": "A barrier on the road"
+            },
+            {
+             "img": "x_cas_catarts",
+             "cap": "Creative Arts and Sports: art, music and sport"
+            }
+           ]
           },
           {
            "k": "ul",

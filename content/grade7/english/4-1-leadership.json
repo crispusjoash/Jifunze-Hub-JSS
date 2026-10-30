@@ -79,7 +79,7 @@
        "title": "Listening Comprehension: Selective Listening",
        "beats": [
         {
-         "say": "Look at this picture: Listening. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Listening, Choosing leaders by voting. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -105,7 +105,7 @@
           {
            "o": "im",
            "src": "x_ear",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -113,7 +113,24 @@
           {
            "o": "w",
            "t": "Listening",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ballot",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Choosing leaders by voting",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -241,6 +258,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Pictures for this part: Conversation, Body make-up.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Listening skills",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            464,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_bubble",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Conversation",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_facepaint",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Body make-up",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -577,9 +656,30 @@
         {
          "img": "x_ear",
          "label": "Listening",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_ballot",
+         "label": "Choosing leaders by voting",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_bubble",
+         "label": "Conversation",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_burningbush",
+         "label": "Moses and the burning bush",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -733,6 +833,10 @@
             {
              "img": "x_ear",
              "cap": "Listening"
+            },
+            {
+             "img": "x_ballot",
+             "cap": "Choosing leaders by voting"
             }
            ]
           },
@@ -750,6 +854,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Listening skills.</b> Take short notes of the specific information you hear. Look at the speaker, avoid distractions and think about what is said. After listening, answer questions about the talk. Listening well is a mark of a good leader."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Listening skills",
+           "imgs": [
+            {
+             "img": "x_bubble",
+             "cap": "Conversation"
+            },
+            {
+             "img": "x_facepaint",
+             "cap": "Body make-up"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -894,6 +1014,68 @@
        "title": "Intensive Reading: Main Ideas and Details",
        "beats": [
         {
+         "say": "Look at these pictures: Choosing leaders by voting, Question. They show real examples that connect to this topic.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Intensive Reading: Main Ideas and Details",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            1098,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ballot",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Choosing leaders by voting",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_qmark",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Question",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "Every paragraph has a main idea, often found in the first or last sentence. The details are the facts, examples and reasons that support it. Read a text on gender and leadership, then underline the main idea in each paragraph.",
          "ops": [
           {
@@ -1010,6 +1192,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Pictures for this part: Drugs harm the brain, Map.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Details and mind maps",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            590,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_i7braindrug",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Drugs harm the brain",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_map",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Map",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -1336,11 +1580,32 @@
        "title": "Intensive Reading: Main Ideas and Details",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_ballot",
+         "label": "Choosing leaders by voting",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_qmark",
+         "label": "Question",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_bread2",
+         "label": "Bread",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_burningbush",
+         "label": "Moses and the burning bush",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1484,6 +1749,22 @@
            "p": "<b>Main ideas.</b> Every paragraph has a main idea, often found in the first or last sentence. The details are the facts, examples and reasons that support it. Read a text on gender and leadership, then underline the main idea in each paragraph."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Main ideas",
+           "imgs": [
+            {
+             "img": "x_ballot",
+             "cap": "Choosing leaders by voting"
+            },
+            {
+             "img": "x_qmark",
+             "cap": "Question"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -1497,6 +1778,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Details and mind maps.</b> To read for details, ask who, what, when, where, why and how. Fill in a mind map with the main idea in the centre and the details around it. Share how you read: previewing, skimming and rereading help you understand more."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Details and mind maps",
+           "imgs": [
+            {
+             "img": "x_i7braindrug",
+             "cap": "Drugs harm the brain"
+            },
+            {
+             "img": "x_map",
+             "cap": "Map"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -1639,7 +1936,7 @@
        "title": "Verbs and Tense: Present and Past",
        "beats": [
         {
-         "say": "Look at this picture: Clock. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Choosing leaders by voting, Clock. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -1664,8 +1961,25 @@
           },
           {
            "o": "im",
+           "src": "x_ballot",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Choosing leaders by voting",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
            "src": "x_clock",
-           "x": 360,
+           "x": 650,
            "y": 140,
            "w": 560,
            "h": 290
@@ -1673,7 +1987,7 @@
           {
            "o": "w",
            "t": "Clock",
-           "x": 640.0,
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1801,6 +2115,68 @@
          ],
          "clear": true,
          "full": "Make questions and negatives with do and did: Does she lead? She does not lead. Did he speak? He did not speak. After did, the verb returns to its base form. Write sentences about leadership issues, such as how leaders treat everyone fairly."
+        },
+        {
+         "say": "Pictures for this part: Moses and the burning bush, Telling a story.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Questions and negatives",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            641,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_burningbush",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Moses and the burning bush",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_cas_story",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Telling a story",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2143,11 +2519,32 @@
        "title": "Verbs and Tense: Present and Past",
        "pics": [
         {
+         "img": "x_ballot",
+         "label": "Choosing leaders by voting",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
          "img": "x_clock",
          "label": "Clock",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_burningbush",
+         "label": "Moses and the burning bush",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_cas_story",
+         "label": "Telling a story",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -2302,6 +2699,10 @@
            "cap": "Pictures: Present and past",
            "imgs": [
             {
+             "img": "x_ballot",
+             "cap": "Choosing leaders by voting"
+            },
+            {
              "img": "x_clock",
              "cap": "Clock"
             }
@@ -2321,6 +2722,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Questions and negatives.</b> Make questions and negatives with do and did: Does she lead? She does not lead. Did he speak? He did not speak. After did, the verb returns to its base form. Write sentences about leadership issues, such as how leaders treat everyone fairly."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Questions and negatives",
+           "imgs": [
+            {
+             "img": "x_burningbush",
+             "cap": "Moses and the burning bush"
+            },
+            {
+             "img": "x_cas_story",
+             "cap": "Telling a story"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -2465,7 +2882,7 @@
        "title": "Intensive Reading: Class Readers",
        "beats": [
         {
-         "say": "Look at this picture: Open book. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Open book, Choosing leaders by voting. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -2491,7 +2908,7 @@
           {
            "o": "im",
            "src": "x_openbook",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -2499,7 +2916,24 @@
           {
            "o": "w",
            "t": "Open book",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ballot",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Choosing leaders by voting",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2628,7 +3062,7 @@
          "clear": true
         },
         {
-         "say": "Pictures for this part: Exercise book.",
+         "say": "Pictures for this part: Mask, Exercise book.",
          "ops": [
           {
            "o": "w",
@@ -2653,8 +3087,25 @@
           },
           {
            "o": "im",
+           "src": "x_mask",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Mask",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
            "src": "x_notebook",
-           "x": 360,
+           "x": 650,
            "y": 140,
            "w": 560,
            "h": 290
@@ -2662,7 +3113,7 @@
           {
            "o": "w",
            "t": "Exercise book",
-           "x": 640.0,
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -3007,16 +3458,30 @@
         {
          "img": "x_openbook",
          "label": "Open book",
-         "x": 20,
-         "y": 70,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_notebook",
-         "label": "Exercise book",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "img": "x_ballot",
+         "label": "Choosing leaders by voting",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_mask",
+         "label": "Mask",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_runoff",
+         "label": "Surface run-off down a slope",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -3170,6 +3635,10 @@
             {
              "img": "x_openbook",
              "cap": "Open book"
+            },
+            {
+             "img": "x_ballot",
+             "cap": "Choosing leaders by voting"
             }
            ]
           },
@@ -3194,6 +3663,10 @@
            "apic": 1,
            "cap": "Pictures: Predicting and summarising",
            "imgs": [
+            {
+             "img": "x_mask",
+             "cap": "Mask"
+            },
             {
              "img": "x_notebook",
              "cap": "Exercise book"
@@ -3343,6 +3816,68 @@
        "title": "Paragraphing: Using Examples and Incidents",
        "beats": [
         {
+         "say": "Look at these pictures: Pencil, Choosing leaders by voting. They show real examples that connect to this topic.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Paragraphing: Using Examples and Incidents",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            1123,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_pencil",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Pencil",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ballot",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Choosing leaders by voting",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "A paragraph develops one idea. It begins with a topic sentence, followed by supporting sentences that give examples and incidents, then a closing sentence.",
          "ops": [
           {
@@ -3460,6 +3995,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Pictures for this part: An unhealthy relationship, Bread.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Writing a paragraph",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            540,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_badrelations",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "An unhealthy relationship",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_bread2",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Bread",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -3786,11 +4383,32 @@
        "title": "Paragraphing: Using Examples and Incidents",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_pencil",
+         "label": "Pencil",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_ballot",
+         "label": "Choosing leaders by voting",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_badrelations",
+         "label": "An unhealthy relationship",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_bread2",
+         "label": "Bread",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -3934,6 +4552,22 @@
            "p": "<b>Developing a paragraph.</b> A paragraph develops one idea. It begins with a topic sentence, followed by supporting sentences that give examples and incidents, then a closing sentence. An example is a case that shows the idea; an incident is a particular event that happened."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Developing a paragraph",
+           "imgs": [
+            {
+             "img": "x_pencil",
+             "cap": "Pencil"
+            },
+            {
+             "img": "x_ballot",
+             "cap": "Choosing leaders by voting"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -3947,6 +4581,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Writing a paragraph.</b> Topic sentence: A good leader sets a good example. Example: The head girl always arrives early. Incident: Last term she cleaned the dining hall with the others. Plan ideas on a mind map, write the paragraph and ask a classmate to review it."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Writing a paragraph",
+           "imgs": [
+            {
+             "img": "x_badrelations",
+             "cap": "An unhealthy relationship"
+            },
+            {
+             "img": "x_bread2",
+             "cap": "Bread"
+            }
+           ]
           },
           {
            "k": "ul",

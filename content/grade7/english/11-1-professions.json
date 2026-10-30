@@ -79,7 +79,7 @@
        "title": "Interviews",
        "beats": [
         {
-         "say": "Look at this picture: Conversation. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Conversation, Question, Career path. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -105,15 +105,49 @@
           {
            "o": "im",
            "src": "x_bubble",
-           "x": 360,
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
            "t": "Conversation",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_qmark",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Question",
            "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ptcareerpath",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Career path",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -241,6 +275,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Pictures for this part: Visual Arts, Moral compass.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Conducting an interview",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            641,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_careers",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Visual Arts",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_i7moralcompass",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Moral compass",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -569,9 +665,30 @@
         {
          "img": "x_bubble",
          "label": "Conversation",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_qmark",
+         "label": "Question",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_careers",
+         "label": "Visual Arts",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ptcareerpath",
+         "label": "Career path",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -725,6 +842,10 @@
             {
              "img": "x_bubble",
              "cap": "Conversation"
+            },
+            {
+             "img": "x_qmark",
+             "cap": "Question"
             }
            ]
           },
@@ -742,6 +863,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Conducting an interview.</b> Open questions begin with what, why and how and invite longer answers: Why did you choose this career? Greet politely, listen carefully, take brief notes, and thank the person at the end. Afterwards, share what you learned with the class."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Conducting an interview",
+           "imgs": [
+            {
+             "img": "x_careers",
+             "cap": "Visual Arts"
+            },
+            {
+             "img": "x_i7moralcompass",
+             "cap": "Moral compass"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -886,7 +1023,7 @@
        "title": "Extensive Reading: Non-Fiction Materials",
        "beats": [
         {
-         "say": "Look at these pictures: Newspaper, Visual Arts. They show real examples that connect to this topic.",
+         "say": "Look at these pictures: Newspaper, Career path. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -928,7 +1065,7 @@
           },
           {
            "o": "im",
-           "src": "x_careers",
+           "src": "x_ptcareerpath",
            "x": 650,
            "y": 140,
            "w": 560,
@@ -936,7 +1073,7 @@
           },
           {
            "o": "w",
-           "t": "Visual Arts",
+           "t": "Career path",
            "x": 930.0,
            "y": 470,
            "s": 34,
@@ -1064,6 +1201,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Pictures for this part: Conversation, Visual Arts.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Reading for information",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            641,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_bubble",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Conversation",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_careers",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Visual Arts",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -1392,16 +1591,30 @@
         {
          "img": "x_newspaper",
          "label": "Newspaper",
-         "x": 20,
-         "y": 70,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_ptcareerpath",
+         "label": "Career path",
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
          "img": "x_careers",
          "label": "Visual Arts",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_s7_scientist",
+         "label": "A scientist at work",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1557,8 +1770,8 @@
              "cap": "Newspaper"
             },
             {
-             "img": "x_careers",
-             "cap": "Visual Arts"
+             "img": "x_ptcareerpath",
+             "cap": "Career path"
             }
            ]
           },
@@ -1576,6 +1789,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Reading for information.</b> Read for information: skim, scan and note the main points. Use the contents page and index to find parts quickly. Decide whether the source can be trusted, then share what you learned about a career in a short talk."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Reading for information",
+           "imgs": [
+            {
+             "img": "x_bubble",
+             "cap": "Conversation"
+            },
+            {
+             "img": "x_careers",
+             "cap": "Visual Arts"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -1720,7 +1949,7 @@
        "title": "Formation of Adjectives",
        "beats": [
         {
-         "say": "Look at this picture: Visual Arts. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Career path, Visual Arts. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -1745,8 +1974,25 @@
           },
           {
            "o": "im",
+           "src": "x_ptcareerpath",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Career path",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
            "src": "x_careers",
-           "x": 360,
+           "x": 650,
            "y": 140,
            "w": 560,
            "h": 290
@@ -1754,7 +2000,7 @@
           {
            "o": "w",
            "t": "Visual Arts",
-           "x": 640.0,
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1882,6 +2128,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Pictures for this part: Letters, Conversation.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Adjectives from verbs",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            590,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_abc",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Letters",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_bubble",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Conversation",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2208,11 +2516,32 @@
        "title": "Formation of Adjectives",
        "pics": [
         {
+         "img": "x_ptcareerpath",
+         "label": "Career path",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
          "img": "x_careers",
          "label": "Visual Arts",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_abc",
+         "label": "Letters",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_balancescale",
+         "label": "Balanced scale",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -2370,6 +2699,10 @@
            "cap": "Pictures: Adjectives from nouns",
            "imgs": [
             {
+             "img": "x_ptcareerpath",
+             "cap": "Career path"
+            },
+            {
              "img": "x_careers",
              "cap": "Visual Arts"
             }
@@ -2389,6 +2722,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Adjectives from verbs.</b> Adjectives can also be formed from verbs: enjoy, enjoyable; create, creative; talk, talkative; depend, dependable. Check the spelling when you add a suffix: drop the silent e, change y to i. Play word games to practise forming adjectives."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Adjectives from verbs",
+           "imgs": [
+            {
+             "img": "x_abc",
+             "cap": "Letters"
+            },
+            {
+             "img": "x_bubble",
+             "cap": "Conversation"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -2533,7 +2882,7 @@
        "title": "Intensive Reading: Dilemma Narratives",
        "beats": [
         {
-         "say": "Look at this picture: Magnifying glass. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Two paths, Magnifying glass. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -2558,8 +2907,25 @@
           },
           {
            "o": "im",
+           "src": "x_i7twopaths",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Two paths",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
            "src": "x_magnifier",
-           "x": 360,
+           "x": 650,
            "y": 140,
            "w": 560,
            "h": 290
@@ -2567,7 +2933,7 @@
           {
            "o": "w",
            "t": "Magnifying glass",
-           "x": 640.0,
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2695,6 +3061,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Pictures for this part: Conversation, Telling a story to an audience.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Closing formula and discussion",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            819,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_bubble",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Conversation",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_cas_audience",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Telling a story to an audience",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -3021,11 +3449,32 @@
        "title": "Intensive Reading: Dilemma Narratives",
        "pics": [
         {
+         "img": "x_i7twopaths",
+         "label": "Two paths",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
          "img": "x_magnifier",
          "label": "Magnifying glass",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_balancescale",
+         "label": "Balanced scale",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_bubble",
+         "label": "Conversation",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -3177,6 +3626,10 @@
            "cap": "Pictures: Dilemma narratives",
            "imgs": [
             {
+             "img": "x_i7twopaths",
+             "cap": "Two paths"
+            },
+            {
              "img": "x_magnifier",
              "cap": "Magnifying glass"
             }
@@ -3196,6 +3649,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Closing formula and discussion.</b> These stories end with a closing formula, a fixed phrase that tells the audience it is their turn, such as What would you have done? Discuss different answers and give reasons. Dilemma stories make us think about right and wrong."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Closing formula and discussion",
+           "imgs": [
+            {
+             "img": "x_bubble",
+             "cap": "Conversation"
+            },
+            {
+             "img": "x_cas_audience",
+             "cap": "Telling a story to an audience"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -3340,6 +3809,68 @@
        "title": "Spelling: Antonyms, Synonyms and Numbers in Words",
        "beats": [
         {
+         "say": "Look at these pictures: Receipt, Jesus in the temple at twelve. They show real examples that connect to this topic.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Spelling: Antonyms, Synonyms and Numbers in Words",
+           "x": 60,
+           "y": 74,
+           "s": 50,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            1209,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_receipt",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Receipt",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_boytemple",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Jesus in the temple at twelve",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "Spell antonyms and synonyms correctly when writing about professions: skilled and unskilled, employ and hire, begin and start, difficult and easy. Check each in a dictionary. Dictation helps you remember how they are spelt.",
          "ops": [
           {
@@ -3456,6 +3987,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Pictures for this part: Letters, Fort.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Numbers in words",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            464,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_abc",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Letters",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_fort",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Fort",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -3790,25 +4383,32 @@
        "title": "Spelling: Antonyms, Synonyms and Numbers in Words",
        "pics": [
         {
-         "img": "x_dictionary2",
-         "label": "Dictionary",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "img": "x_receipt",
+         "label": "Receipt",
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_dictionary",
-         "label": "Dictionary",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "img": "x_boytemple",
+         "label": "Jesus in the temple at twelve",
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
-         "img": "x_fort",
-         "label": "Fort",
-         "x": 175,
+         "img": "x_updown",
+         "label": "Opposites",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_abc",
+         "label": "Letters",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -3963,12 +4563,12 @@
            "cap": "Pictures: Spelling antonyms and synonyms",
            "imgs": [
             {
-             "img": "x_dictionary2",
-             "cap": "Dictionary"
+             "img": "x_receipt",
+             "cap": "Receipt"
             },
             {
-             "img": "x_dictionary",
-             "cap": "Dictionary"
+             "img": "x_boytemple",
+             "cap": "Jesus in the temple at twelve"
             }
            ]
           },
@@ -3994,8 +4594,12 @@
            "cap": "Pictures: Numbers in words",
            "imgs": [
             {
-             "img": "x_receipt",
-             "cap": "Receipt"
+             "img": "x_abc",
+             "cap": "Letters"
+            },
+            {
+             "img": "x_fort",
+             "cap": "Fort"
             }
            ]
           },

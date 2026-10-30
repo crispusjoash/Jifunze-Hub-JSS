@@ -278,7 +278,7 @@
          "full": "Word stress is the force on one syllable of a word. In family the stress is on the first syllable; in relation it is on the second. Stress can change meaning: a present and to present. Use a dictionary to find stress marks and practise with family words."
         },
         {
-         "say": "Pictures for this part: Letters.",
+         "say": "Pictures for this part: Letters, Brain.",
          "ops": [
           {
            "o": "w",
@@ -304,7 +304,7 @@
           {
            "o": "im",
            "src": "x_abc",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -312,7 +312,24 @@
           {
            "o": "w",
            "t": "Letters",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_brain",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Brain",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -657,23 +674,30 @@
         {
          "img": "x_mouth",
          "label": "Speaking",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_dictionary2",
+         "label": "Dictionary",
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
          "img": "x_abc",
          "label": "Letters",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
-         "img": "x_sheep",
-         "label": "Sheep",
-         "x": 175,
+         "img": "x_bean",
+         "label": "Bean",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -827,6 +851,10 @@
             {
              "img": "x_mouth",
              "cap": "Speaking"
+            },
+            {
+             "img": "x_dictionary2",
+             "cap": "Dictionary"
             }
            ]
           },
@@ -854,6 +882,10 @@
             {
              "img": "x_abc",
              "cap": "Letters"
+            },
+            {
+             "img": "x_brain",
+             "cap": "Brain"
             }
            ]
           },
@@ -1000,6 +1032,68 @@
        "title": "Synonyms and Antonyms",
        "beats": [
         {
+         "say": "Look at these pictures: Dictionary, Dictionary. They show real examples that connect to this topic.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Synonyms and Antonyms",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            590,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_dictionary2",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Dictionary",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_dictionary",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Dictionary",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "A synonym is a word that means nearly the same as another: big and large, happy and glad, begin and start. Use a dictionary or thesaurus to find synonyms. Synonyms make writing less repetitive. Spell them correctly.",
          "ops": [
           {
@@ -1116,6 +1210,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Pictures for this part: Opposites, Cross.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Antonyms",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            261,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_updown",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Opposites",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_cross",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Cross",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -1442,11 +1598,32 @@
        "title": "Synonyms and Antonyms",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_dictionary2",
+         "label": "Dictionary",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_dictionary",
+         "label": "Dictionary",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_updown",
+         "label": "Opposites",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_abc",
+         "label": "Letters",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1592,6 +1769,22 @@
            "p": "<b>Synonyms.</b> A synonym is a word that means nearly the same as another: big and large, happy and glad, begin and start. Use a dictionary or thesaurus to find synonyms. Synonyms make writing less repetitive. Spell them correctly."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Synonyms",
+           "imgs": [
+            {
+             "img": "x_dictionary2",
+             "cap": "Dictionary"
+            },
+            {
+             "img": "x_dictionary",
+             "cap": "Dictionary"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -1605,6 +1798,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Antonyms.</b> An antonym is a word with the opposite meaning: old and young, love and hate, strong and weak. Use both in sentences about the family: My grandmother is old but my cousin is young. Make a crossword using synonyms and antonyms."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Antonyms",
+           "imgs": [
+            {
+             "img": "x_updown",
+             "cap": "Opposites"
+            },
+            {
+             "img": "x_cross",
+             "cap": "Cross"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -1749,6 +1958,68 @@
        "title": "Comparative and Superlative Adjectives",
        "beats": [
         {
+         "say": "Look at these pictures: How the earth began, Two accounts of creation. They show real examples that connect to this topic.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Comparative and Superlative Adjectives",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            1022,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ss_bigbang",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "How the earth began",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_twoaccounts",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Two accounts of creation",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "Adjectives describe nouns. To compare two things use the comparative: tall, taller; big, bigger. To compare three or more use the superlative: tallest, biggest. Short adjectives add er and est.",
          "ops": [
           {
@@ -1866,6 +2137,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Pictures for this part: Cracked house, Blacksmith forge.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "More, most and irregular forms",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            819,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_i7crackedhouse",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Cracked house",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_i7forge",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Blacksmith forge",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2192,11 +2525,32 @@
        "title": "Comparative and Superlative Adjectives",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_ss_bigbang",
+         "label": "How the earth began",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_twoaccounts",
+         "label": "Two accounts of creation",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_balancescale",
+         "label": "Balanced scale",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_dharmawheel",
+         "label": "Dharma wheel",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -2340,6 +2694,22 @@
            "p": "<b>Comparing with er and est.</b> Adjectives describe nouns. To compare two things use the comparative: tall, taller; big, bigger. To compare three or more use the superlative: tallest, biggest. Short adjectives add er and est. Example: My father is taller than my uncle, and Grandfather is the tallest."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Comparing with er and est",
+           "imgs": [
+            {
+             "img": "x_ss_bigbang",
+             "cap": "How the earth began"
+            },
+            {
+             "img": "x_twoaccounts",
+             "cap": "Two accounts of creation"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -2353,6 +2723,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>More, most and irregular forms.</b> Longer adjectives use more and most: more beautiful, most beautiful. Some are irregular: good, better, best; bad, worse, worst. Compare members of your family using these forms, and use the before the superlative."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: More, most and irregular forms",
+           "imgs": [
+            {
+             "img": "x_i7crackedhouse",
+             "cap": "Cracked house"
+            },
+            {
+             "img": "x_i7forge",
+             "cap": "Blacksmith forge"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -2495,7 +2881,7 @@
        "title": "Intensive Reading: Oral Narratives",
        "beats": [
         {
-         "say": "Look at this picture: Speaking. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Speaking, Kinds of folk songs. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -2521,7 +2907,7 @@
           {
            "o": "im",
            "src": "x_mouth",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -2529,7 +2915,24 @@
           {
            "o": "w",
            "t": "Speaking",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_cas_folkclassify",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kinds of folk songs",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2656,6 +3059,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Pictures for this part: Conversation, Friends helping each other.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Features and messages",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            590,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_bubble",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Conversation",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_helping",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Friends helping each other",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2984,9 +3449,30 @@
         {
          "img": "x_mouth",
          "label": "Speaking",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_cas_folkclassify",
+         "label": "Kinds of folk songs",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_bubble",
+         "label": "Conversation",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_cas_folkperform",
+         "label": "Performing a folk song",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -3140,6 +3626,10 @@
             {
              "img": "x_mouth",
              "cap": "Speaking"
+            },
+            {
+             "img": "x_cas_folkclassify",
+             "cap": "Kinds of folk songs"
             }
            ]
           },
@@ -3165,8 +3655,12 @@
            "cap": "Pictures: Features and messages",
            "imgs": [
             {
-             "img": "x_mouth",
-             "cap": "Speaking"
+             "img": "x_bubble",
+             "cap": "Conversation"
+            },
+            {
+             "img": "x_helping",
+             "cap": "Friends helping each other"
             }
            ]
           },
@@ -3313,7 +3807,7 @@
        "title": "Functional Writing: Friendly Letters",
        "beats": [
         {
-         "say": "Look at this picture: Letters. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Letters, Question. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -3339,7 +3833,7 @@
           {
            "o": "im",
            "src": "x_abc",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -3347,7 +3841,24 @@
           {
            "o": "w",
            "t": "Letters",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_qmark",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Question",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -3475,6 +3986,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Pictures for this part: Conversation, Envelope.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Writing the letter",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            514,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_bubble",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Conversation",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_envelope",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Envelope",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -3811,16 +4384,30 @@
         {
          "img": "x_abc",
          "label": "Letters",
-         "x": 20,
-         "y": 70,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_punct",
-         "label": "Punctuation marks",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "img": "x_qmark",
+         "label": "Question",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_envelope",
+         "label": "Envelope",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_bubble",
+         "label": "Conversation",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -3974,6 +4561,10 @@
             {
              "img": "x_abc",
              "cap": "Letters"
+            },
+            {
+             "img": "x_qmark",
+             "cap": "Question"
             }
            ]
           },
@@ -3999,8 +4590,12 @@
            "cap": "Pictures: Writing the letter",
            "imgs": [
             {
-             "img": "x_punct",
-             "cap": "Punctuation marks"
+             "img": "x_bubble",
+             "cap": "Conversation"
+            },
+            {
+             "img": "x_envelope",
+             "cap": "Envelope"
             }
            ]
           },

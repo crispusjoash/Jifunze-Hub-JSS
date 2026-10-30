@@ -79,7 +79,7 @@
        "title": "Conversation Skills: Turn-taking and Polite Interruption",
        "beats": [
         {
-         "say": "Look at this picture: Conversation. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Conversation, Drugs and medicines, Question. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -105,15 +105,49 @@
           {
            "o": "im",
            "src": "x_bubble",
-           "x": 360,
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
            "t": "Conversation",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_pills2",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Drugs and medicines",
            "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_qmark",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Question",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -242,6 +276,68 @@
          ],
          "clear": true,
          "full": "Sometimes you must interrupt. Do it politely: Excuse me, may I add something? or Sorry to interrupt, but ... Wait for a short pause where you can, and thank the speaker. Avoid shouting or cutting in rudely. Role-play a dialogue where a friend is pressured to try drugs."
+        },
+        {
+         "say": "Pictures for this part: No alcohol, Drugs harm the brain.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Interrupting politely",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            590,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_i7bottle",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "No alcohol",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_i7braindrug",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Drugs harm the brain",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -578,9 +674,30 @@
         {
          "img": "x_bubble",
          "label": "Conversation",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_pills2",
+         "label": "Drugs and medicines",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_ptteamtalk",
+         "label": "Talking at work",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_i7bottle",
+         "label": "No alcohol",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -734,6 +851,10 @@
             {
              "img": "x_bubble",
              "cap": "Conversation"
+            },
+            {
+             "img": "x_pills2",
+             "cap": "Drugs and medicines"
             }
            ]
           },
@@ -751,6 +872,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Interrupting politely.</b> Sometimes you must interrupt. Do it politely: Excuse me, may I add something? or Sorry to interrupt, but ... Wait for a short pause where you can, and thank the speaker. Avoid shouting or cutting in rudely. Role-play a dialogue where a friend is pressured to try drugs."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Interrupting politely",
+           "imgs": [
+            {
+             "img": "x_i7bottle",
+             "cap": "No alcohol"
+            },
+            {
+             "img": "x_i7braindrug",
+             "cap": "Drugs harm the brain"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -895,7 +1032,7 @@
        "title": "Reading: Fluency",
        "beats": [
         {
-         "say": "Look at this picture: Punctuation marks. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Punctuation marks, Drugs and medicines, Drugs harm the brain. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -921,15 +1058,49 @@
           {
            "o": "im",
            "src": "x_punct",
-           "x": 360,
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
            "t": "Punctuation marks",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_pills2",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Drugs and medicines",
            "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_i7braindrug",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Drugs harm the brain",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1057,6 +1228,68 @@
          ],
          "clear": true,
          "full": "Use expression: pause at commas and full stops, raise your voice at questions and change tone for feeling. Practise paired reading, echo reading and choral reading. Time yourself and check how many words you read correctly. Read a text on the harm of drugs aloud."
+        },
+        {
+         "say": "Pictures for this part: No alcohol, Drugs harm the brain.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Reading with expression",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            641,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_i7bottle",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "No alcohol",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_i7braindrug",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Drugs harm the brain",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -1385,9 +1618,30 @@
         {
          "img": "x_punct",
          "label": "Punctuation marks",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_pills2",
+         "label": "Drugs and medicines",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_i7bottle",
+         "label": "No alcohol",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_i7braindrug",
+         "label": "Drugs harm the brain",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1541,6 +1795,10 @@
             {
              "img": "x_punct",
              "cap": "Punctuation marks"
+            },
+            {
+             "img": "x_pills2",
+             "cap": "Drugs and medicines"
             }
            ]
           },
@@ -1566,8 +1824,12 @@
            "cap": "Pictures: Reading with expression",
            "imgs": [
             {
-             "img": "x_punct",
-             "cap": "Punctuation marks"
+             "img": "x_i7bottle",
+             "cap": "No alcohol"
+            },
+            {
+             "img": "x_i7braindrug",
+             "cap": "Drugs harm the brain"
             }
            ]
           },
@@ -1714,7 +1976,7 @@
        "title": "Word Classes: Adverbs",
        "beats": [
         {
-         "say": "Look at this picture: Person running. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Person running, Drugs and medicines. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -1740,7 +2002,7 @@
           {
            "o": "im",
            "src": "x_runner",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -1748,7 +2010,24 @@
           {
            "o": "w",
            "t": "Person running",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_pills2",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Drugs and medicines",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1876,6 +2155,68 @@
          ],
          "clear": true,
          "full": "Adverbs of manner say how an action is done: quickly, carefully, loudly, well. Many are formed by adding ly to an adjective (quick, quickly). Use them to describe events: The counsellor spoke gently to the youth. Place an adverb after the verb or at the start or end of a sentence."
+        },
+        {
+         "say": "Pictures for this part: Balanced scale, Dharma wheel.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Manner",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            210,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_balancescale",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Balanced scale",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_dharmawheel",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Dharma wheel",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2212,9 +2553,30 @@
         {
          "img": "x_runner",
          "label": "Person running",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_pills2",
+         "label": "Drugs and medicines",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_balancescale",
+         "label": "Balanced scale",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_dharmawheel",
+         "label": "Dharma wheel",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -2368,6 +2730,10 @@
             {
              "img": "x_runner",
              "cap": "Person running"
+            },
+            {
+             "img": "x_pills2",
+             "cap": "Drugs and medicines"
             }
            ]
           },
@@ -2385,6 +2751,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Manner.</b> Adverbs of manner say how an action is done: quickly, carefully, loudly, well. Many are formed by adding ly to an adjective (quick, quickly). Use them to describe events: The counsellor spoke gently to the youth. Place an adverb after the verb or at the start or end of a sentence."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Manner",
+           "imgs": [
+            {
+             "img": "x_balancescale",
+             "cap": "Balanced scale"
+            },
+            {
+             "img": "x_dharmawheel",
+             "cap": "Dharma wheel"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -2529,7 +2911,7 @@
        "title": "Oral Literature: Songs and Lullabies",
        "beats": [
         {
-         "say": "Look at this picture: Poem. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Poem, Sleep. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -2555,7 +2937,7 @@
           {
            "o": "im",
            "src": "x_scroll",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -2563,7 +2945,24 @@
           {
            "o": "w",
            "t": "Poem",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_bed",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Sleep",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2690,6 +3089,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Pictures for this part: Drugs and medicines, An unhealthy relationship.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Songs and messages",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            514,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_pills2",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Drugs and medicines",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_badrelations",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "An unhealthy relationship",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -3018,16 +3479,30 @@
         {
          "img": "x_scroll",
          "label": "Poem",
-         "x": 20,
-         "y": 70,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_babyshoes",
-         "label": "Baby shoes",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "img": "x_bed",
+         "label": "Sleep",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_pills2",
+         "label": "Drugs and medicines",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_arrowcycle",
+         "label": "A cycle",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -3181,6 +3656,10 @@
             {
              "img": "x_scroll",
              "cap": "Poem"
+            },
+            {
+             "img": "x_bed",
+             "cap": "Sleep"
             }
            ]
           },
@@ -3206,8 +3685,12 @@
            "cap": "Pictures: Songs and messages",
            "imgs": [
             {
-             "img": "x_babyshoes",
-             "cap": "Baby shoes"
+             "img": "x_pills2",
+             "cap": "Drugs and medicines"
+            },
+            {
+             "img": "x_badrelations",
+             "cap": "An unhealthy relationship"
             }
            ]
           },
@@ -3354,7 +3837,7 @@
        "title": "Commonly Misspelt Words",
        "beats": [
         {
-         "say": "Look at this picture: Letters. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Drugs and medicines, Letters. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -3379,8 +3862,25 @@
           },
           {
            "o": "im",
+           "src": "x_pills2",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Drugs and medicines",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
            "src": "x_abc",
-           "x": 360,
+           "x": 650,
            "y": 140,
            "w": 560,
            "h": 290
@@ -3388,7 +3888,7 @@
           {
            "o": "w",
            "t": "Letters",
-           "x": 640.0,
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -3516,6 +4016,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Pictures for this part: Weeding between crop rows, Dictionary.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Practice and dictation",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            616,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_weeding",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Weeding between crop rows",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_dictionary",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Dictionary",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -3842,11 +4404,32 @@
        "title": "Commonly Misspelt Words",
        "pics": [
         {
+         "img": "x_pills2",
+         "label": "Drugs and medicines",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
          "img": "x_abc",
          "label": "Letters",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_soilcare",
+         "label": "Mulch and compost protect the soil",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_weeding",
+         "label": "Weeding between crop rows",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -3998,6 +4581,10 @@
            "cap": "Pictures: Spelling tricky words",
            "imgs": [
             {
+             "img": "x_pills2",
+             "cap": "Drugs and medicines"
+            },
+            {
              "img": "x_abc",
              "cap": "Letters"
             }
@@ -4017,6 +4604,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Practice and dictation.</b> Keep a personal list of words you misspell. Use a dictionary to check. Practise with dictation: a partner reads a text aloud and you write it, then you mark it together. Write a short report about avoiding drugs using the words correctly."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Practice and dictation",
+           "imgs": [
+            {
+             "img": "x_ag7_weeding",
+             "cap": "Weeding between crop rows"
+            },
+            {
+             "img": "x_dictionary",
+             "cap": "Dictionary"
+            }
+           ]
           },
           {
            "k": "ul",

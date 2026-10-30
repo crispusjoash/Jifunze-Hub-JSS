@@ -79,7 +79,7 @@
        "title": "Oral Presentations: Delivering Speeches",
        "beats": [
         {
-         "say": "Look at this picture: Speaking. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Speaking, Speaker at a podium. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -105,7 +105,7 @@
           {
            "o": "im",
            "src": "x_mouth",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -113,7 +113,24 @@
           {
            "o": "w",
            "t": "Speaking",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_podium",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Speaker at a podium",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -242,6 +259,68 @@
          ],
          "clear": true,
          "full": "When delivering, stand straight, look at the audience, speak clearly and not too fast, vary your voice and use gestures. Practise before you speak and welcome questions afterward. Give feedback to classmates by naming one good thing and one thing to improve."
+        },
+        {
+         "say": "Pictures for this part: Baby shoes, Telling a story to an audience.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Delivering well",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            438,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_babyshoes",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Baby shoes",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_cas_audience",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Telling a story to an audience",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -570,16 +649,30 @@
         {
          "img": "x_mouth",
          "label": "Speaking",
-         "x": 20,
-         "y": 70,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_states",
-         "label": "Solid, liquid and gas",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "img": "x_podium",
+         "label": "Speaker at a podium",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_babyshoes",
+         "label": "Baby shoes",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_bubble",
+         "label": "Conversation",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -733,6 +826,10 @@
             {
              "img": "x_mouth",
              "cap": "Speaking"
+            },
+            {
+             "img": "x_podium",
+             "cap": "Speaker at a podium"
             }
            ]
           },
@@ -758,8 +855,12 @@
            "cap": "Pictures: Delivering well",
            "imgs": [
             {
-             "img": "x_states",
-             "cap": "Solid, liquid and gas"
+             "img": "x_babyshoes",
+             "cap": "Baby shoes"
+            },
+            {
+             "img": "x_cas_audience",
+             "cap": "Telling a story to an audience"
             }
            ]
           },
@@ -906,7 +1007,7 @@
        "title": "Study Skills: Note Making",
        "beats": [
         {
-         "say": "Look at this picture: Open book. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Symbols and abbreviations, Open book. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -931,8 +1032,25 @@
           },
           {
            "o": "im",
+           "src": "x_ptsymbolsabbr",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Symbols and abbreviations",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
            "src": "x_openbook",
-           "x": 360,
+           "x": 650,
            "y": 140,
            "w": 560,
            "h": 290
@@ -940,7 +1058,7 @@
           {
            "o": "w",
            "t": "Open book",
-           "x": 640.0,
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1067,6 +1185,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Pictures for this part: Kenyan flag, Map.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Brief notes",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            337,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_kenyaflag",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kenyan flag",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_map",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Map",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -1393,11 +1573,32 @@
        "title": "Study Skills: Note Making",
        "pics": [
         {
+         "img": "x_ptsymbolsabbr",
+         "label": "Symbols and abbreviations",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
          "img": "x_openbook",
          "label": "Open book",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_bubble",
+         "label": "Conversation",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_cas_larkknot",
+         "label": "Lark's head knot",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1549,6 +1750,10 @@
            "cap": "Pictures: Making notes",
            "imgs": [
             {
+             "img": "x_ptsymbolsabbr",
+             "cap": "Symbols and abbreviations"
+            },
+            {
              "img": "x_openbook",
              "cap": "Open book"
             }
@@ -1568,6 +1773,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Brief notes.</b> Use abbreviations and symbols such as e.g., etc., & and no. Write in your own words. Check that your notes are brief and clear enough to revise from later. Make notes from a short passage on the history of music."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Brief notes",
+           "imgs": [
+            {
+             "img": "x_kenyaflag",
+             "cap": "Kenyan flag"
+            },
+            {
+             "img": "x_map",
+             "cap": "Map"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -1712,6 +1933,68 @@
        "title": "Determiners",
        "beats": [
         {
+         "say": "Look at these pictures: Pencil, A diverse group of people. They show real examples that connect to this topic.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Determiners",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            337,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_pencil",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Pencil",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ss_diverse",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "A diverse group of people",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "A determiner comes before a noun and tells which or how many. Articles are a, an and the. Demonstratives are this, that, these and those. Possessives are my, your, his, her, our and their. Example: These drums are my brother's.",
          "ops": [
           {
@@ -1829,6 +2112,68 @@
          ],
          "clear": true,
          "full": "Quantifiers show how much or how many: some, any, many, much, few, a little, all, several. Use many and few with count nouns and much and a little with non-count nouns. Numbers such as two and first are also determiners. Write sentences about a music event."
+        },
+        {
+         "say": "Pictures for this part: Music note, Piano keys.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Quantifiers",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            337,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_note",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Music note",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_piano",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Piano keys",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2163,11 +2508,32 @@
        "title": "Determiners",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_pencil",
+         "label": "Pencil",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_ss_diverse",
+         "label": "A diverse group of people",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_knitting",
+         "label": "Wool and knitting needles",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_laundry",
+         "label": "Washing coloured clothes",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -2311,6 +2677,22 @@
            "p": "<b>Articles, demonstratives, possessives.</b> A determiner comes before a noun and tells which or how many. Articles are a, an and the. Demonstratives are this, that, these and those. Possessives are my, your, his, her, our and their. Example: These drums are my brother's."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Articles, demonstratives, possessives",
+           "imgs": [
+            {
+             "img": "x_pencil",
+             "cap": "Pencil"
+            },
+            {
+             "img": "x_ss_diverse",
+             "cap": "A diverse group of people"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -2324,6 +2706,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Quantifiers.</b> Quantifiers show how much or how many: some, any, many, much, few, a little, all, several. Use many and few with count nouns and much and a little with non-count nouns. Numbers such as two and first are also determiners. Write sentences about a music event."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Quantifiers",
+           "imgs": [
+            {
+             "img": "x_note",
+             "cap": "Music note"
+            },
+            {
+             "img": "x_piano",
+             "cap": "Piano keys"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -2466,7 +2864,7 @@
        "title": "Characters and their Traits",
        "beats": [
         {
-         "say": "Look at this picture: Piano keys. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Piano keys, A diverse group of people. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -2492,7 +2890,7 @@
           {
            "o": "im",
            "src": "x_piano",
-           "x": 360,
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
@@ -2500,7 +2898,24 @@
           {
            "o": "w",
            "t": "Piano keys",
-           "x": 640.0,
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ss_diverse",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "A diverse group of people",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2627,6 +3042,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Pictures for this part: Conversation, Charter.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Traits and evidence",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            540,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_bubble",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Conversation",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_i7treaty",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Charter",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2955,9 +3432,30 @@
         {
          "img": "x_piano",
          "label": "Piano keys",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_ss_diverse",
+         "label": "A diverse group of people",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_bubble",
+         "label": "Conversation",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_cas_melody",
+         "label": "A melody rises and falls",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -3111,6 +3609,10 @@
             {
              "img": "x_piano",
              "cap": "Piano keys"
+            },
+            {
+             "img": "x_ss_diverse",
+             "cap": "A diverse group of people"
             }
            ]
           },
@@ -3128,6 +3630,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Traits and evidence.</b> State the trait and then prove it with evidence: Mwende is determined because she practises every day. Compare two characters and discuss which one you admire and why. Write a short character sketch."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Traits and evidence",
+           "imgs": [
+            {
+             "img": "x_bubble",
+             "cap": "Conversation"
+            },
+            {
+             "img": "x_i7treaty",
+             "cap": "Charter"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -3272,6 +3790,68 @@
        "title": "Functional Writing: Packing and Shopping Lists",
        "beats": [
         {
+         "say": "Look at these pictures: Suitcase, Shop. They show real examples that connect to this topic.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Functional Writing: Packing and Shopping Lists",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            1225,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_suitcase",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Suitcase",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_shop",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Shop",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "A list is a set of items written one under another. A packing list tells what to take on a trip, such as for a music festival: water, a hat, a jersey, money and a ticket. A shopping list names the things to buy with quantities.",
          "ops": [
           {
@@ -3388,6 +3968,68 @@
           }
          ],
          "clear": true
+        },
+        {
+         "say": "Pictures for this part: Letters, Checklist.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Writing a list",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            413,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_abc",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Letters",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_i7checkitems",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Checklist",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -3714,11 +4356,32 @@
        "title": "Functional Writing: Packing and Shopping Lists",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_suitcase",
+         "label": "Suitcase",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_shop",
+         "label": "Shop",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_abc",
+         "label": "Letters",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_i7checkitems",
+         "label": "Checklist",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -3863,6 +4526,22 @@
            "p": "<b>Kinds of lists.</b> A list is a set of items written one under another. A packing list tells what to take on a trip, such as for a music festival: water, a hat, a jersey, money and a ticket. A shopping list names the things to buy with quantities."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Kinds of lists",
+           "imgs": [
+            {
+             "img": "x_suitcase",
+             "cap": "Suitcase"
+            },
+            {
+             "img": "x_shop",
+             "cap": "Shop"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -3876,6 +4555,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Writing a list.</b> Write a heading, number or bullet each item and keep items short. Group related things, such as food together. Tick items off as you pack or buy. Check spelling. Plan a budget so that the shopping list fits your money."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Writing a list",
+           "imgs": [
+            {
+             "img": "x_abc",
+             "cap": "Letters"
+            },
+            {
+             "img": "x_i7checkitems",
+             "cap": "Checklist"
+            }
+           ]
           },
           {
            "k": "ul",

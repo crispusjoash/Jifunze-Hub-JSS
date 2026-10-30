@@ -86,7 +86,7 @@
           },
           {
            "o": "im",
-           "src": "x_ss_bigbang",
+           "src": "x_ph7_ss_sun",
            "x": 962,
            "y": 10,
            "w": 300,
@@ -152,6 +152,25 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ss_creator",
+           "x": 891.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "The Creator",
+           "x": 1056.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
           },
           {
            "o": "w",
@@ -554,25 +573,32 @@
        "title": "Origin of the Earth",
        "pics": [
         {
+         "img": "x_ph7_ss_sun",
+         "label": "The Sun",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
          "img": "x_ss_bigbang",
          "label": "How the earth began",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
-         "img": "x_s7_scientist",
-         "label": "A scientist at work",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "img": "x_creation",
+         "label": "Creation",
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
-         "img": "x_hospital2",
-         "label": "Mission hospital",
-         "x": 175,
+         "img": "x_ptsymbolsabbr",
+         "label": "Symbols and abbreviations",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -721,8 +747,12 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "How the earth began, Sun",
+           "cap": "The Sun, How the earth began",
            "imgs": [
+            {
+             "img": "x_ph7_ss_sun",
+             "cap": "The Sun"
+            },
             {
              "img": "x_ss_bigbang",
              "cap": "How the earth began"
@@ -748,15 +778,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "The Creator, Barrier",
+           "cap": "The Creator, Sun",
            "imgs": [
             {
-             "img": "x_s7_scientist",
-             "cap": "A scientist at work"
+             "img": "x_ss_creator",
+             "cap": "The Creator"
             },
             {
-             "img": "x_ss_bigbang",
-             "cap": "How the earth began"
+             "img": "x_sun",
+             "cap": "Sun"
             }
            ]
           },
@@ -928,7 +958,7 @@
           },
           {
            "o": "im",
-           "src": "x_ss_solarsystem",
+           "src": "x_ph7_ss_earth",
            "x": 891.0,
            "y": 158,
            "w": 330,
@@ -937,7 +967,7 @@
           },
           {
            "o": "w",
-           "t": "The solar system",
+           "t": "Planet Earth",
            "x": 1056.0,
            "y": 479,
            "s": 28,
@@ -1383,11 +1413,32 @@
        "title": "The Earth in the Solar System",
        "pics": [
         {
-         "img": "ld_solar_system",
-         "label": "Draw it: The solar system",
-         "x": 50,
-         "y": 40,
-         "w": 540
+         "img": "x_ph7_ss_earth",
+         "label": "Planet Earth",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_ss_solarsystem",
+         "label": "The solar system",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_creation",
+         "label": "Creation",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_i7lunareclipse",
+         "label": "Lunar eclipse",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1523,6 +1574,22 @@
           {
            "k": "fig",
            "auto": 1,
+           "apic": 1,
+           "cap": "Planet Earth, The solar system",
+           "imgs": [
+            {
+             "img": "x_ph7_ss_earth",
+             "cap": "Planet Earth"
+            },
+            {
+             "img": "x_ss_solarsystem",
+             "cap": "The solar system"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
            "ld": 1,
            "big": true,
            "cap": "Draw it: The solar system",
@@ -1530,22 +1597,6 @@
             {
              "img": "ld_solar_system",
              "cap": "The finished drawing with labels"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "The solar system, Shape of the earth",
-           "imgs": [
-            {
-             "img": "x_ss_solarsystem",
-             "cap": "The solar system"
-            },
-            {
-             "img": "x_ss_earthtilt",
-             "cap": "Shape of the earth"
             }
            ]
           },
@@ -1569,10 +1620,14 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Lunar eclipse, Creation",
+           "cap": "Lunar eclipse, Lunar eclipse",
            "imgs": [
             {
              "img": "x_i7lunareclipse",
+             "cap": "Lunar eclipse"
+            },
+            {
+             "img": "x_ph7_ire_lunar",
              "cap": "Lunar eclipse"
             }
            ]
@@ -1745,7 +1800,7 @@
           },
           {
            "o": "im",
-           "src": "x_states",
+           "src": "x_ph7_ss_earth",
            "x": 879.0,
            "y": 158,
            "w": 330,
@@ -1754,7 +1809,7 @@
           },
           {
            "o": "w",
-           "t": "Solid, liquid and gas",
+           "t": "Planet Earth",
            "x": 1044.0,
            "y": 479,
            "s": 28,
@@ -1821,6 +1876,25 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ph7_en_bicycle",
+           "x": 891.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "A bicycle",
+           "x": 1056.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
           },
           {
            "o": "w",
@@ -2148,11 +2222,32 @@
        "title": "Rotation, Revolution and Internal Structure",
        "pics": [
         {
-         "img": "ld_earth_layers",
-         "label": "Draw it: Layers of the Earth",
-         "x": 50,
-         "y": 40,
-         "w": 540
+         "img": "x_ph7_ss_earth",
+         "label": "Planet Earth",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_sun",
+         "label": "Sun",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_creation",
+         "label": "Creation",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_box",
+         "label": "Ball above a box",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -2336,11 +2431,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Solid, liquid and gas, Sun",
+           "cap": "Planet Earth, Sun",
            "imgs": [
             {
-             "img": "x_states",
-             "cap": "Solid, liquid and gas"
+             "img": "x_ph7_ss_earth",
+             "cap": "Planet Earth"
+            },
+            {
+             "img": "x_sun",
+             "cap": "Sun"
             }
            ]
           },
@@ -2363,6 +2462,22 @@
           {
            "k": "fig",
            "auto": 1,
+           "apic": 1,
+           "cap": "A bicycle, Solid, liquid and gas",
+           "imgs": [
+            {
+             "img": "x_ph7_en_bicycle",
+             "cap": "A bicycle"
+            },
+            {
+             "img": "x_states",
+             "cap": "Solid, liquid and gas"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
            "ld": 1,
            "big": true,
            "cap": "Draw it: Layers of the Earth",
@@ -2370,22 +2485,6 @@
             {
              "img": "ld_earth_layers",
              "cap": "The finished drawing with labels"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Sports, Ball above a box",
-           "imgs": [
-            {
-             "img": "x_states",
-             "cap": "Solid, liquid and gas"
-            },
-            {
-             "img": "x_sun",
-             "cap": "Sun"
             }
            ]
           },

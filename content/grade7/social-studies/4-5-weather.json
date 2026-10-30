@@ -91,7 +91,7 @@
           },
           {
            "o": "im",
-           "src": "x_ss_weatherel",
+           "src": "x_ph7_ss_thermometer",
            "x": 854.0,
            "y": 158,
            "w": 330,
@@ -100,7 +100,7 @@
           },
           {
            "o": "w",
-           "t": "Elements of weather",
+           "t": "A thermometer",
            "x": 1019.0,
            "y": 479,
            "s": 28,
@@ -167,6 +167,15 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ph7_ss_anemometer",
+           "x": 962,
+           "y": 10,
+           "w": 300,
+           "h": 160,
+           "blend": true
           },
           {
            "o": "w",
@@ -553,25 +562,32 @@
        "title": "Elements of Weather",
        "pics": [
         {
+         "img": "x_ph7_ss_thermometer",
+         "label": "A thermometer",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
          "img": "x_ss_weatherel",
          "label": "Elements of weather",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
-         "img": "x_raincloud",
-         "label": "Rain cloud",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "img": "x_ph7_ss_anemometer",
+         "label": "An anemometer",
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
-         "img": "x_cas_descant",
-         "label": "Descant recorder",
-         "x": 175,
+         "img": "x_ph7_ss_raingauge",
+         "label": "A rain gauge",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -730,15 +746,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Elements of weather, Rain cloud",
+           "cap": "A thermometer, Elements of weather",
            "imgs": [
+            {
+             "img": "x_ph7_ss_thermometer",
+             "cap": "A thermometer"
+            },
             {
              "img": "x_ss_weatherel",
              "cap": "Elements of weather"
-            },
-            {
-             "img": "x_raincloud",
-             "cap": "Rain cloud"
             }
            ]
           },
@@ -762,11 +778,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Thermometer, Descant recorder",
+           "cap": "An anemometer, A rain gauge",
            "imgs": [
             {
-             "img": "x_cas_descant",
-             "cap": "Descant recorder"
+             "img": "x_ph7_ss_anemometer",
+             "cap": "An anemometer"
+            },
+            {
+             "img": "x_ph7_ss_raingauge",
+             "cap": "A rain gauge"
             }
            ]
           },
@@ -943,7 +963,7 @@
           },
           {
            "o": "im",
-           "src": "x_compassrose",
+           "src": "x_ph7_ss_windvane",
            "x": 972.48,
            "y": 176,
            "w": 289.52,
@@ -952,7 +972,7 @@
           },
           {
            "o": "w",
-           "t": "Compass",
+           "t": "A wind vane",
            "x": 1117.24,
            "y": 462,
            "s": 28,
@@ -1022,7 +1042,7 @@
           },
           {
            "o": "im",
-           "src": "x_raincloud",
+           "src": "x_ph7_ss_raingauge",
            "x": 962,
            "y": 10,
            "w": 300,
@@ -1446,25 +1466,32 @@
        "title": "Constructing Weather Instruments and a Weather Station",
        "pics": [
         {
+         "img": "x_ph7_ss_windvane",
+         "label": "A wind vane",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_ph7_ss_anemometer",
+         "label": "An anemometer",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
          "img": "x_compassrose",
          "label": "Compass",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
-         "img": "x_raincloud",
-         "label": "Rain cloud",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_thermometer",
-         "label": "Thermometer",
-         "x": 175,
+         "img": "x_ph7_ss_raingauge",
+         "label": "A rain gauge",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -1604,11 +1631,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Compass, Elements of weather",
+           "cap": "A wind vane, An anemometer",
            "imgs": [
             {
-             "img": "x_compassrose",
-             "cap": "Compass"
+             "img": "x_ph7_ss_windvane",
+             "cap": "A wind vane"
+            },
+            {
+             "img": "x_ph7_ss_anemometer",
+             "cap": "An anemometer"
             }
            ]
           },
@@ -1632,8 +1663,12 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Rain cloud, Surface run-off",
+           "cap": "A rain gauge, Rain cloud",
            "imgs": [
+            {
+             "img": "x_ph7_ss_raingauge",
+             "cap": "A rain gauge"
+            },
             {
              "img": "x_raincloud",
              "cap": "Rain cloud"
@@ -1884,6 +1919,25 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ptcommunitybenefit",
+           "x": 947.84,
+           "y": 165,
+           "w": 314.15999999999997,
+           "h": 270,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Production benefits",
+           "x": 1104.92,
+           "y": 473,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
           },
           {
            "o": "w",
@@ -2288,23 +2342,30 @@
         {
          "img": "x_ss_weatherwear",
          "label": "Dressing for the weather",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
          "img": "x_raincloud",
          "label": "Rain cloud",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
-         "img": "x_ptsafetysigns",
-         "label": "Safety signs",
-         "x": 175,
+         "img": "x_ph7_en_bicycle",
+         "label": "A bicycle",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_lightning",
+         "label": "Lightning",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -2491,12 +2552,12 @@
            "cap": "Production benefits, Production",
            "imgs": [
             {
-             "img": "x_raincloud",
-             "cap": "Rain cloud"
+             "img": "x_ptcommunitybenefit",
+             "cap": "Production benefits"
             },
             {
-             "img": "x_lightning",
-             "cap": "Lightning"
+             "img": "x_ptproduction",
+             "cap": "Production"
             }
            ]
           },

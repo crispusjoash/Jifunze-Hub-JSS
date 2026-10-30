@@ -92,7 +92,7 @@
           },
           {
            "o": "im",
-           "src": "x_compassrose",
+           "src": "x_ph7_ss_globe",
            "x": 879.0,
            "y": 158,
            "w": 330,
@@ -101,7 +101,7 @@
           },
           {
            "o": "w",
-           "t": "Compass",
+           "t": "A globe",
            "x": 1044.0,
            "y": 479,
            "s": 28,
@@ -573,25 +573,32 @@
        "title": "Position, Shape and Size of Africa",
        "pics": [
         {
-         "img": "x_compassrose",
-         "label": "Compass",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "img": "x_ph7_ss_globe",
+         "label": "A globe",
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_ss_africafeatures",
-         "label": "Key features of Africa",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "img": "x_compassrose",
+         "label": "Compass",
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
          "img": "x_boat",
          "label": "Boat on the waves",
-         "x": 175,
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_cross",
+         "label": "Cross",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -740,15 +747,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Compass, Key features of Africa",
+           "cap": "A globe, Compass",
            "imgs": [
+            {
+             "img": "x_ph7_ss_globe",
+             "cap": "A globe"
+            },
             {
              "img": "x_compassrose",
              "cap": "Compass"
-            },
-            {
-             "img": "x_ss_africafeatures",
-             "cap": "Key features of Africa"
             }
            ]
           },
@@ -777,6 +784,10 @@
             {
              "img": "x_boat",
              "cap": "Boat on the waves"
+            },
+            {
+             "img": "x_ptkenyaresources",
+             "cap": "Kenya resources"
             }
            ]
           },
@@ -947,6 +958,25 @@
            "width": 4
           },
           {
+           "o": "im",
+           "src": "x_ph7_ss_compass",
+           "x": 854.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "A magnetic compass",
+           "x": 1019.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
+          },
+          {
            "o": "w",
            "t": "run east to west",
            "x": 160,
@@ -1008,7 +1038,7 @@
           },
           {
            "o": "im",
-           "src": "x_s7_barmagnet",
+           "src": "x_compassrose",
            "x": 928.0,
            "y": 158,
            "w": 330,
@@ -1017,7 +1047,7 @@
           },
           {
            "o": "w",
-           "t": "Bar magnet and its p.",
+           "t": "Compass",
            "x": 1093.0,
            "y": 479,
            "s": 28,
@@ -1394,11 +1424,32 @@
        "title": "Latitudes and Longitudes",
        "pics": [
         {
-         "img": "ld_africa_map",
-         "label": "Draw it: Outline map of Africa",
-         "x": 50,
-         "y": 40,
-         "w": 540
+         "img": "x_ph7_ss_compass",
+         "label": "A magnetic compass",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_ph7_ss_globe",
+         "label": "A globe",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_compassrose",
+         "label": "Compass",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ss_latlong",
+         "label": "Latitudes and longitudes",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1595,6 +1646,22 @@
           {
            "k": "fig",
            "auto": 1,
+           "apic": 1,
+           "cap": "A magnetic compass, A globe",
+           "imgs": [
+            {
+             "img": "x_ph7_ss_compass",
+             "cap": "A magnetic compass"
+            },
+            {
+             "img": "x_ph7_ss_globe",
+             "cap": "A globe"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
            "ld": 1,
            "big": true,
            "cap": "Draw it: Outline map of Africa",
@@ -1602,18 +1669,6 @@
             {
              "img": "ld_africa_map",
              "cap": "The finished drawing with labels"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Latitudes and longitudes, Compass",
-           "imgs": [
-            {
-             "img": "x_compassrose",
-             "cap": "Compass"
             }
            ]
           },
@@ -1635,6 +1690,22 @@
           {
            "k": "fig",
            "auto": 1,
+           "apic": 1,
+           "cap": "Compass, Latitudes and longitudes",
+           "imgs": [
+            {
+             "img": "x_compassrose",
+             "cap": "Compass"
+            },
+            {
+             "img": "x_ss_latlong",
+             "cap": "Latitudes and longitudes"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
            "ld": 1,
            "big": true,
            "cap": "Draw it: A bar magnet and its field",
@@ -1642,18 +1713,6 @@
             {
              "img": "ld_magnet_field",
              "cap": "The finished drawing with labels"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Bar magnet and its poles, Sports",
-           "imgs": [
-            {
-             "img": "x_s7_barmagnet",
-             "cap": "Bar magnet and its poles"
             }
            ]
           },
@@ -1902,6 +1961,25 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_calculator",
+           "x": 947.84,
+           "y": 165,
+           "w": 314.15999999999997,
+           "h": 270,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Scientific calculat.",
+           "x": 1104.92,
+           "y": 473,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
           },
           {
            "o": "w",
@@ -2282,9 +2360,30 @@
         {
          "img": "x_ss_timezones",
          "label": "Time zones",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_compassrose",
+         "label": "Compass",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_creation",
+         "label": "Creation",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_calculator",
+         "label": "Scientific calculator",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -2457,11 +2556,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Time zones, Scientific calculator",
+           "cap": "Time zones, Compass",
            "imgs": [
             {
              "img": "x_ss_timezones",
              "cap": "Time zones"
+            },
+            {
+             "img": "x_compassrose",
+             "cap": "Compass"
             }
            ]
           },
@@ -2485,11 +2588,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Compass, Clock",
+           "cap": "Scientific calculator, Clock",
            "imgs": [
             {
-             "img": "x_ss_timezones",
-             "cap": "Time zones"
+             "img": "x_calculator",
+             "cap": "Scientific calculator"
+            },
+            {
+             "img": "x_clock",
+             "cap": "Clock"
             }
            ]
           },
@@ -2737,6 +2844,25 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_map",
+           "x": 997.12,
+           "y": 186,
+           "w": 264.88,
+           "h": 227,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Map",
+           "x": 1129.56,
+           "y": 451,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
           },
           {
            "o": "w",
@@ -3125,23 +3251,30 @@
         {
          "img": "x_ss_africafeatures",
          "label": "Key features of Africa",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
          "img": "x_mappin",
          "label": "Place on a map",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
-         "img": "x_ptdrawtools",
-         "label": "Technical drawing",
-         "x": 175,
+         "img": "x_map",
+         "label": "Map",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ss_diasporadots",
+         "label": "Diasporas on a map",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -3325,12 +3458,12 @@
            "cap": "Map, Diasporas on a map",
            "imgs": [
             {
-             "img": "x_ss_africafeatures",
-             "cap": "Key features of Africa"
+             "img": "x_map",
+             "cap": "Map"
             },
             {
-             "img": "x_ptdrawtools",
-             "cap": "Technical drawing"
+             "img": "x_ss_diasporadots",
+             "cap": "Diasporas on a map"
             }
            ]
           },

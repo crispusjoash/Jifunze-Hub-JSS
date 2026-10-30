@@ -170,6 +170,25 @@
            "width": 4
           },
           {
+           "o": "im",
+           "src": "x_ptqualities",
+           "x": 1021.76,
+           "y": 197,
+           "w": 240.24,
+           "h": 206,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Qualities",
+           "x": 1141.88,
+           "y": 441,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
+          },
+          {
            "o": "w",
            "t": "clear instructions, fewer mistakes",
            "x": 160,
@@ -634,16 +653,30 @@
         {
          "img": "x_ptcommloop",
          "label": "Communication",
-         "x": 20,
-         "y": 70,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
          "img": "x_ptteamtalk",
          "label": "Talking at work",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_lostmoney",
+         "label": "Money lost",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ptqualities",
+         "label": "Qualities",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -812,8 +845,12 @@
            "cap": "Qualities, Video call",
            "imgs": [
             {
-             "img": "x_ptteamtalk",
-             "cap": "Talking at work"
+             "img": "x_ptqualities",
+             "cap": "Qualities"
+            },
+            {
+             "img": "x_ptvideocall",
+             "cap": "Video call"
             }
            ]
           },
@@ -993,7 +1030,7 @@
           },
           {
            "o": "im",
-           "src": "x_ptictdevices",
+           "src": "x_ph7_pt_phones",
            "x": 962,
            "y": 10,
            "w": 300,
@@ -1523,29 +1560,29 @@
        "title": "ICT Tools Used in Communication",
        "pics": [
         {
-         "img": "x_ptictdevices",
-         "label": "ICT tools",
+         "img": "x_ph7_pt_phones",
+         "label": "Smartphones",
          "x": 30,
          "y": 26,
          "w": 260
         },
         {
-         "img": "x_ptvideocall",
-         "label": "Video call",
+         "img": "x_ptictdevices",
+         "label": "ICT tools",
          "x": 350,
          "y": 14,
          "w": 260
         },
         {
-         "img": "x_i7distancing",
-         "label": "Keeping distance",
+         "img": "x_ptvideocall",
+         "label": "Video call",
          "x": 30,
          "y": 247,
          "w": 260
         },
         {
-         "img": "x_laptop",
-         "label": "Laptop",
+         "img": "x_i7distancing",
+         "label": "Keeping distance",
          "x": 350,
          "y": 240,
          "w": 260
@@ -1692,15 +1729,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "ICT tools, Video call",
+           "cap": "Smartphones, ICT tools",
            "imgs": [
+            {
+             "img": "x_ph7_pt_phones",
+             "cap": "Smartphones"
+            },
             {
              "img": "x_ptictdevices",
              "cap": "ICT tools"
-            },
-            {
-             "img": "x_ptvideocall",
-             "cap": "Video call"
             }
            ]
           },
@@ -1723,11 +1760,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Using a computer, Chisels",
+           "cap": "Using a computer, Video call",
            "imgs": [
             {
              "img": "x_ptcomputertask",
              "cap": "Using a computer"
+            },
+            {
+             "img": "x_ptvideocall",
+             "cap": "Video call"
             }
            ]
           },
@@ -3438,23 +3479,30 @@
         {
          "img": "x_ptteamtalk",
          "label": "Talking at work",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_ptcommloop",
+         "label": "Communication",
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
          "img": "x_ptdatalock",
          "label": "Protecting personal data",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
-         "img": "x_ptsafeonline",
-         "label": "Staying safe online",
-         "x": 175,
+         "img": "x_ptvideocall",
+         "label": "Video call",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -3623,6 +3671,10 @@
             {
              "img": "x_ptteamtalk",
              "cap": "Talking at work"
+            },
+            {
+             "img": "x_ptcommloop",
+             "cap": "Communication"
             }
            ]
           },
@@ -3651,6 +3703,10 @@
             {
              "img": "x_ptdatalock",
              "cap": "Protecting personal data"
+            },
+            {
+             "img": "x_ptvideocall",
+             "cap": "Video call"
             }
            ]
           },

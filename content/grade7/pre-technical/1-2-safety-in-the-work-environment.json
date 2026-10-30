@@ -92,7 +92,7 @@
           },
           {
            "o": "im",
-           "src": "x_ptworkhazard",
+           "src": "x_ph7_pt_extinguisher",
            "x": 891.0,
            "y": 158,
            "w": 330,
@@ -101,7 +101,7 @@
           },
           {
            "o": "w",
-           "t": "Work place hazards",
+           "t": "Fire extinguisher",
            "x": 1056.0,
            "y": 479,
            "s": 28,
@@ -171,7 +171,7 @@
           },
           {
            "o": "im",
-           "src": "x_ptsafetysigns",
+           "src": "x_ptdevicethreat",
            "x": 854.0,
            "y": 158,
            "w": 330,
@@ -180,7 +180,7 @@
           },
           {
            "o": "w",
-           "t": "Safety signs",
+           "t": "Threats to devices",
            "x": 1019.0,
            "y": 479,
            "s": 28,
@@ -616,29 +616,29 @@
        "title": "Physical Safety Threats",
        "pics": [
         {
-         "img": "x_ptworkhazard",
-         "label": "Work place hazards",
+         "img": "x_ph7_pt_extinguisher",
+         "label": "Fire extinguisher",
          "x": 30,
          "y": 26,
          "w": 260
         },
         {
-         "img": "x_ptdevicethreat",
-         "label": "Threats to devices",
+         "img": "x_ptworkhazard",
+         "label": "Work place hazards",
          "x": 350,
          "y": 14,
          "w": 260
         },
         {
-         "img": "x_ptsafetysigns",
-         "label": "Safety signs",
+         "img": "x_ptdevicethreat",
+         "label": "Threats to devices",
          "x": 30,
          "y": 247,
          "w": 260
         },
         {
-         "img": "x_lock",
-         "label": "Padlock",
+         "img": "x_ptsafetysigns",
+         "label": "Safety signs",
          "x": 350,
          "y": 240,
          "w": 260
@@ -803,15 +803,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Work place hazards, Threats to devices",
+           "cap": "Fire extinguisher, Work place hazards",
            "imgs": [
+            {
+             "img": "x_ph7_pt_extinguisher",
+             "cap": "Fire extinguisher"
+            },
             {
              "img": "x_ptworkhazard",
              "cap": "Work place hazards"
-            },
-            {
-             "img": "x_ptdevicethreat",
-             "cap": "Threats to devices"
             }
            ]
           },
@@ -835,15 +835,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Safety signs, Padlock",
+           "cap": "Threats to devices, Safety signs",
            "imgs": [
+            {
+             "img": "x_ptdevicethreat",
+             "cap": "Threats to devices"
+            },
             {
              "img": "x_ptsafetysigns",
              "cap": "Safety signs"
-            },
-            {
-             "img": "x_lock",
-             "cap": "Padlock"
             }
            ]
           },
@@ -1020,7 +1020,7 @@
           },
           {
            "o": "im",
-           "src": "x_ptsafetysigns",
+           "src": "x_ph7_pt_goggles",
            "x": 962,
            "y": 10,
            "w": 300,
@@ -1585,25 +1585,32 @@
        "title": "Online Threats",
        "pics": [
         {
-         "img": "x_ptsafetysigns",
-         "label": "Safety signs",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "img": "x_ph7_pt_goggles",
+         "label": "Safety goggles",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_ph7_pt_hardhat",
+         "label": "A hard hat",
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
          "img": "x_ptsafeonline",
          "label": "Staying safe online",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
          "img": "x_ptdatalock",
          "label": "Protecting personal data",
-         "x": 175,
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -1751,11 +1758,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Safety signs, Protective equipment",
+           "cap": "Safety goggles, A hard hat",
            "imgs": [
             {
-             "img": "x_ptsafetysigns",
-             "cap": "Safety signs"
+             "img": "x_ph7_pt_goggles",
+             "cap": "Safety goggles"
+            },
+            {
+             "img": "x_ph7_pt_hardhat",
+             "cap": "A hard hat"
             }
            ]
           },
@@ -1967,7 +1978,7 @@
           },
           {
            "o": "im",
-           "src": "x_ptdatalock",
+           "src": "x_ph7_pt_gloves",
            "x": 817.0,
            "y": 158,
            "w": 330,
@@ -1976,7 +1987,7 @@
           },
           {
            "o": "w",
-           "t": "Protecting personal da.",
+           "t": "Work gloves",
            "x": 982.0,
            "y": 479,
            "s": 28,
@@ -2043,6 +2054,25 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ptdatalock",
+           "x": 854.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Protecting personal da.",
+           "x": 1019.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
           },
           {
            "o": "w",
@@ -2647,25 +2677,32 @@
        "title": "Safety Rules and Regulations",
        "pics": [
         {
+         "img": "x_ph7_pt_gloves",
+         "label": "Work gloves",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_ph7_pt_earmuffs",
+         "label": "Ear muffs",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
          "img": "x_ptdatalock",
          "label": "Protecting personal data",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
-         "img": "x_ptcompeverywhere",
-         "label": "Computers at work",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_ptsafetysigns",
-         "label": "Safety signs",
-         "x": 175,
+         "img": "x_laptop",
+         "label": "Laptop",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -2854,11 +2891,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Protecting personal data, Protective equipment",
+           "cap": "Work gloves, Ear muffs",
            "imgs": [
             {
-             "img": "x_ptdatalock",
-             "cap": "Protecting personal data"
+             "img": "x_ph7_pt_gloves",
+             "cap": "Work gloves"
+            },
+            {
+             "img": "x_ph7_pt_earmuffs",
+             "cap": "Ear muffs"
             }
            ]
           },
@@ -2882,11 +2923,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Laptop, Shutting down",
+           "cap": "Protecting personal data, Laptop",
            "imgs": [
             {
-             "img": "x_ptshutdown",
-             "cap": "Shutting down"
+             "img": "x_ptdatalock",
+             "cap": "Protecting personal data"
+            },
+            {
+             "img": "x_laptop",
+             "cap": "Laptop"
             }
            ]
           },
@@ -3082,7 +3127,7 @@
           },
           {
            "o": "im",
-           "src": "x_ptfirstaid",
+           "src": "x_ph7_pt_firstaid",
            "x": 972.48,
            "y": 176,
            "w": 289.52,
@@ -3091,7 +3136,7 @@
           },
           {
            "o": "w",
-           "t": "First aid box",
+           "t": "A first aid kit",
            "x": 1117.24,
            "y": 462,
            "s": 28,
@@ -3158,6 +3203,25 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ptfirstaid",
+           "x": 830.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "First aid box",
+           "x": 995.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
           },
           {
            "o": "w",
@@ -3614,25 +3678,32 @@
        "title": "Observing Safety at Work",
        "pics": [
         {
+         "img": "x_ph7_pt_firstaid",
+         "label": "A first aid kit",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_ph7_pt_extinguisher",
+         "label": "Fire extinguisher",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
          "img": "x_ptfirstaid",
          "label": "First aid box",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
-         "img": "x_ptsafetysigns",
-         "label": "Safety signs",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_pttoolmatch",
-         "label": "Choosing the right tool",
-         "x": 175,
+         "img": "x_ptdevicethreat",
+         "label": "Threats to devices",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -3769,15 +3840,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "First aid box, Safety signs",
+           "cap": "A first aid kit, Fire extinguisher",
            "imgs": [
             {
-             "img": "x_ptfirstaid",
-             "cap": "First aid box"
+             "img": "x_ph7_pt_firstaid",
+             "cap": "A first aid kit"
             },
             {
-             "img": "x_ptsafetysigns",
-             "cap": "Safety signs"
+             "img": "x_ph7_pt_extinguisher",
+             "cap": "Fire extinguisher"
             }
            ]
           },
@@ -3801,15 +3872,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Threats to devices, Coarse and fine tilth",
+           "cap": "First aid box, Threats to devices",
            "imgs": [
             {
              "img": "x_ptfirstaid",
              "cap": "First aid box"
             },
             {
-             "img": "x_ptsafetysigns",
-             "cap": "Safety signs"
+             "img": "x_ptdevicethreat",
+             "cap": "Threats to devices"
             }
            ]
           },

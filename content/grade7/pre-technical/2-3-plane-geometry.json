@@ -574,23 +574,30 @@
         {
          "img": "x_ptdimensions",
          "label": "Dimensioning",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
          "img": "x_ptdrawtools",
          "label": "Technical drawing",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
          "img": "x_ptdimkinds",
          "label": "Kinds of dimensions",
-         "x": 175,
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ph7_pt_compasses",
+         "label": "Drawing compasses",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -758,11 +765,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Kinds of dimensions, Combined shape",
+           "cap": "Kinds of dimensions, Drawing compasses",
            "imgs": [
             {
              "img": "x_ptdimkinds",
              "cap": "Kinds of dimensions"
+            },
+            {
+             "img": "x_ph7_pt_compasses",
+             "cap": "Drawing compasses"
             }
            ]
           },
@@ -940,7 +951,7 @@
           },
           {
            "o": "im",
-           "src": "x_ptcombinedshape",
+           "src": "x_ph7_pt_compasses",
            "x": 928.0,
            "y": 158,
            "w": 330,
@@ -949,7 +960,7 @@
           },
           {
            "o": "w",
-           "t": "Combined shape",
+           "t": "Drawing compasses",
            "x": 1093.0,
            "y": 479,
            "s": 28,
@@ -1019,7 +1030,7 @@
           },
           {
            "o": "im",
-           "src": "x_ptlinetypes",
+           "src": "x_ptcombinedshape",
            "x": 891.0,
            "y": 158,
            "w": 330,
@@ -1028,7 +1039,7 @@
           },
           {
            "o": "w",
-           "t": "Types of lines",
+           "t": "Combined shape",
            "x": 1056.0,
            "y": 479,
            "s": 28,
@@ -1448,29 +1459,29 @@
        "title": "Constructing Combined Shapes",
        "pics": [
         {
-         "img": "x_ptcombinedshape",
-         "label": "Combined shape",
+         "img": "x_ph7_pt_compasses",
+         "label": "Drawing compasses",
          "x": 30,
          "y": 26,
          "w": 260
         },
         {
-         "img": "x_ptplanegeo",
-         "label": "Plane shapes",
+         "img": "x_ph7_pt_setsquare",
+         "label": "A set square",
          "x": 350,
          "y": 14,
          "w": 260
         },
         {
-         "img": "x_ptgeoworkplace",
-         "label": "Shapes in buildings",
+         "img": "x_ptcombinedshape",
+         "label": "Combined shape",
          "x": 30,
          "y": 247,
          "w": 260
         },
         {
-         "img": "x_ptlinetypes",
-         "label": "Types of lines",
+         "img": "x_ptgeoworkplace",
+         "label": "Shapes in buildings",
          "x": 350,
          "y": 240,
          "w": 260
@@ -1603,15 +1614,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Combined shape, Plane shapes",
+           "cap": "Drawing compasses, A set square",
            "imgs": [
             {
-             "img": "x_ptcombinedshape",
-             "cap": "Combined shape"
+             "img": "x_ph7_pt_compasses",
+             "cap": "Drawing compasses"
             },
             {
-             "img": "x_ptplanegeo",
-             "cap": "Plane shapes"
+             "img": "x_ph7_pt_setsquare",
+             "cap": "A set square"
             }
            ]
           },
@@ -1635,8 +1646,12 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Types of lines, Dimensioning",
+           "cap": "Combined shape, Types of lines",
            "imgs": [
+            {
+             "img": "x_ptcombinedshape",
+             "cap": "Combined shape"
+            },
             {
              "img": "x_ptlinetypes",
              "cap": "Types of lines"

@@ -85,6 +85,25 @@
            "width": 4
           },
           {
+           "o": "im",
+           "src": "x_ph7_ss_cowrie",
+           "x": 1021.76,
+           "y": 197,
+           "w": 240.24,
+           "h": 206,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Cowrie shells",
+           "x": 1141.88,
+           "y": 441,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
+          },
+          {
            "o": "w",
            "t": "goods exchanged directly",
            "x": 160,
@@ -146,7 +165,7 @@
           },
           {
            "o": "im",
-           "src": "x_beads",
+           "src": "x_ph7_pt_coin",
            "x": 962,
            "y": 10,
            "w": 300,
@@ -581,25 +600,32 @@
        "title": "Barter Trade and Currency",
        "pics": [
         {
-         "img": "x_ptbarterexchange",
-         "label": "Barter and money",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_ptmoneyuses",
-         "label": "Uses of money",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "img": "x_ph7_ss_cowrie",
+         "label": "Cowrie shells",
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
          "img": "x_ss_barter",
          "label": "Barter trade",
-         "x": 175,
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_ph7_pt_coin",
+         "label": "A Kenyan shilling",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ph7_ss_coin",
+         "label": "A Kenyan coin",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -801,15 +827,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Barter trade, Cowrie shells",
+           "cap": "Cowrie shells, Barter trade",
            "imgs": [
+            {
+             "img": "x_ph7_ss_cowrie",
+             "cap": "Cowrie shells"
+            },
             {
              "img": "x_ss_barter",
              "cap": "Barter trade"
-            },
-            {
-             "img": "x_ss_cowrie",
-             "cap": "Cowrie shells"
             }
            ]
           },
@@ -832,11 +858,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Beaded jewellery, Cash",
+           "cap": "A Kenyan shilling, A Kenyan coin",
            "imgs": [
             {
-             "img": "x_beads",
-             "cap": "Beaded jewellery"
+             "img": "x_ph7_pt_coin",
+             "cap": "A Kenyan shilling"
+            },
+            {
+             "img": "x_ph7_ss_coin",
+             "cap": "A Kenyan coin"
             }
            ]
           },
@@ -1012,7 +1042,7 @@
           },
           {
            "o": "im",
-           "src": "x_ss_slaveroutes",
+           "src": "x_ph7_ss_coin",
            "x": 891.0,
            "y": 158,
            "w": 330,
@@ -1021,7 +1051,7 @@
           },
           {
            "o": "w",
-           "t": "Slave trade routes",
+           "t": "A Kenyan coin",
            "x": 1056.0,
            "y": 479,
            "s": 28,
@@ -1088,6 +1118,15 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ph7_ire_coin",
+           "x": 962,
+           "y": 10,
+           "w": 300,
+           "h": 160,
+           "blend": true
           },
           {
            "o": "w",
@@ -1482,25 +1521,32 @@
        "title": "Factors that Led to Introducing Money",
        "pics": [
         {
+         "img": "x_ph7_ss_coin",
+         "label": "A Kenyan coin",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
          "img": "x_ss_slaveroutes",
          "label": "Slave trade routes",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
-         "img": "x_coin",
-         "label": "A coin",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "img": "x_ph7_ire_coin",
+         "label": "Kenyan shilling",
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
-         "img": "x_ptbarterexchange",
-         "label": "Barter and money",
-         "x": 175,
+         "img": "x_banknote",
+         "label": "Banknote",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -1637,15 +1683,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Slave trade routes, A coin",
+           "cap": "A Kenyan coin, Slave trade routes",
            "imgs": [
+            {
+             "img": "x_ph7_ss_coin",
+             "cap": "A Kenyan coin"
+            },
             {
              "img": "x_ss_slaveroutes",
              "cap": "Slave trade routes"
-            },
-            {
-             "img": "x_coin",
-             "cap": "A coin"
             }
            ]
           },
@@ -1669,11 +1715,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Banknote, Bag of money",
+           "cap": "Kenyan shilling, Banknote",
            "imgs": [
             {
-             "img": "x_moneybag",
-             "cap": "Bag of money"
+             "img": "x_ph7_ire_coin",
+             "cap": "Kenyan shilling"
+            },
+            {
+             "img": "x_banknote",
+             "cap": "Banknote"
             }
            ]
           },
@@ -1845,7 +1895,7 @@
           },
           {
            "o": "im",
-           "src": "x_ss_moneyeffects",
+           "src": "x_ph7_ss_coin",
            "x": 916.0,
            "y": 158,
            "w": 330,
@@ -1854,7 +1904,7 @@
           },
           {
            "o": "w",
-           "t": "Money changes trade",
+           "t": "A Kenyan coin",
            "x": 1081.0,
            "y": 479,
            "s": 28,
@@ -1921,6 +1971,25 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_i7piggybank",
+           "x": 891.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Savings",
+           "x": 1056.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
           },
           {
            "o": "w",
@@ -2358,25 +2427,32 @@
        "title": "Impact of the Introduction of Money",
        "pics": [
         {
+         "img": "x_ph7_ss_coin",
+         "label": "A Kenyan coin",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
          "img": "x_ss_moneyeffects",
          "label": "Money changes trade",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
          "img": "x_ptproduction",
          "label": "Production",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
-         "img": "x_ptgoodsservices",
-         "label": "Goods and services",
-         "x": 175,
+         "img": "x_ptcommunitybenefit",
+         "label": "Production benefits",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -2556,15 +2632,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Money changes trade, Production",
+           "cap": "A Kenyan coin, Money changes trade",
            "imgs": [
+            {
+             "img": "x_ph7_ss_coin",
+             "cap": "A Kenyan coin"
+            },
             {
              "img": "x_ss_moneyeffects",
              "cap": "Money changes trade"
-            },
-            {
-             "img": "x_ptproduction",
-             "cap": "Production"
             }
            ]
           },
@@ -2590,6 +2666,10 @@
            "apic": 1,
            "cap": "Savings, Money lost",
            "imgs": [
+            {
+             "img": "x_i7piggybank",
+             "cap": "Savings"
+            },
             {
              "img": "x_lostmoney",
              "cap": "Money lost"

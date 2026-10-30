@@ -618,23 +618,30 @@
         {
          "img": "x_ptscarcity",
          "label": "Scarce resources",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_pteconres",
+         "label": "Economic resources",
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
          "img": "x_ptproduction",
          "label": "Production",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
          "img": "x_ptbarterexchange",
          "label": "Barter and money",
-         "x": 175,
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -776,6 +783,10 @@
             {
              "img": "x_ptscarcity",
              "cap": "Scarce resources"
+            },
+            {
+             "img": "x_pteconres",
+             "cap": "Economic resources"
             }
            ]
           },
@@ -1467,23 +1478,30 @@
         {
          "img": "x_ptkenyaresources",
          "label": "Kenya resources",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
          "img": "x_pteconres",
          "label": "Economic resources",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
          "img": "x_ptproduction",
          "label": "Production",
-         "x": 175,
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ptfactorsprod",
+         "label": "Factors of production",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -1676,6 +1694,10 @@
             {
              "img": "x_resources",
              "cap": "Natural resources"
+            },
+            {
+             "img": "x_ss_slaveroutes",
+             "cap": "Slave trade routes"
             }
            ]
           },
@@ -2461,15 +2483,15 @@
          "w": 260
         },
         {
-         "img": "x_ptmaterialuses",
-         "label": "Uses of materials",
+         "img": "x_ph7_pt_copper",
+         "label": "Copper wire",
          "x": 30,
          "y": 247,
          "w": 260
         },
         {
-         "img": "x_copperwire",
-         "label": "Copper wire",
+         "img": "x_ptmaterialuses",
+         "label": "Uses of materials",
          "x": 350,
          "y": 240,
          "w": 260
@@ -2675,11 +2697,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Uses of materials, Natural and synthetic",
+           "cap": "Uses of materials, Copper wire",
            "imgs": [
             {
              "img": "x_ptmaterialuses",
              "cap": "Uses of materials"
+            },
+            {
+             "img": "x_ph7_pt_copper",
+             "cap": "Copper wire"
             }
            ]
           },
@@ -2936,6 +2962,25 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_stumps",
+           "x": 854.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Cut-down trees",
+           "x": 1019.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
           },
           {
            "o": "w",
@@ -3367,23 +3412,30 @@
         {
          "img": "x_ptkenyaresources",
          "label": "Kenya resources",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_stumps",
-         "label": "Cut-down trees",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "img": "x_pollution",
+         "label": "Pollution",
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
-         "img": "x_cas_javthrow",
-         "label": "Javelin throw",
-         "x": 175,
+         "img": "x_pttoolcare",
+         "label": "Caring for tools",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_lightning",
+         "label": "Lightning",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -3533,11 +3585,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Kenya resources, Caring for tools",
+           "cap": "Kenya resources, Pollution",
            "imgs": [
             {
              "img": "x_ptkenyaresources",
              "cap": "Kenya resources"
+            },
+            {
+             "img": "x_pollution",
+             "cap": "Pollution"
             }
            ]
           },
@@ -3561,11 +3617,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Pollution, Cut-down trees",
+           "cap": "Cut-down trees, Causes of soil pollution",
            "imgs": [
             {
              "img": "x_stumps",
              "cap": "Cut-down trees"
+            },
+            {
+             "img": "x_ag7_soilpoll",
+             "cap": "Causes of soil pollution"
             }
            ]
           },

@@ -164,6 +164,25 @@
            "width": 4
           },
           {
+           "o": "im",
+           "src": "x_gourd",
+           "x": 842.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Calabash",
+           "x": 1007.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
+          },
+          {
            "o": "w",
            "t": "war captives",
            "x": 160,
@@ -590,23 +609,30 @@
         {
          "img": "x_ss_chains",
          "label": "Chains of slavery",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
          "img": "x_i7brokenchain",
          "label": "Broken chain",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
          "img": "x_i7chainsbroken",
          "label": "Chains broken",
-         "x": 175,
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_bed",
+         "label": "Sleep",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -817,12 +843,12 @@
            "cap": "Calabash, House",
            "imgs": [
             {
-             "img": "x_ss_chains",
-             "cap": "Chains of slavery"
+             "img": "x_gourd",
+             "cap": "Calabash"
             },
             {
-             "img": "x_ss_dignity",
-             "cap": "Human dignity for all"
+             "img": "x_house",
+             "cap": "House"
             }
            ]
           },
@@ -994,7 +1020,7 @@
           },
           {
            "o": "im",
-           "src": "x_ss_slaveroutes",
+           "src": "x_ph7_ss_fortjesus",
            "x": 972.48,
            "y": 176,
            "w": 289.52,
@@ -1003,7 +1029,7 @@
           },
           {
            "o": "w",
-           "t": "Slave trade routes",
+           "t": "Fort Jesus, Momba.",
            "x": 1117.24,
            "y": 462,
            "s": 28,
@@ -1550,25 +1576,32 @@
        "title": "The Indian Ocean Slave Trade",
        "pics": [
         {
+         "img": "x_ph7_ss_fortjesus",
+         "label": "Fort Jesus, Mombasa",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
          "img": "x_ss_slaveroutes",
          "label": "Slave trade routes",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_dhow",
+         "label": "Dhow",
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
          "img": "x_boat",
          "label": "Boat on the waves",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_ship",
-         "label": "Ship",
-         "x": 175,
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -1725,8 +1758,12 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Slave trade routes, Dhow",
+           "cap": "Fort Jesus, Mombasa, Slave trade routes",
            "imgs": [
+            {
+             "img": "x_ph7_ss_fortjesus",
+             "cap": "Fort Jesus, Mombasa"
+            },
             {
              "img": "x_ss_slaveroutes",
              "cap": "Slave trade routes"
@@ -1758,6 +1795,10 @@
             {
              "img": "x_boat",
              "cap": "Boat on the waves"
+            },
+            {
+             "img": "x_camel",
+             "cap": "Camel"
             }
            ]
           },

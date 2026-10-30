@@ -89,6 +89,25 @@
            "width": 4
           },
           {
+           "o": "im",
+           "src": "x_ph7_cre_seedling",
+           "x": 916.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Tree seedling",
+           "x": 1081.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
+          },
+          {
            "o": "w",
            "t": "Genesis 1:11-12: plants made",
            "x": 160,
@@ -146,6 +165,25 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_apple",
+           "x": 866.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Apple",
+           "x": 1031.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
           },
           {
            "o": "w",
@@ -591,25 +629,32 @@
        "title": "Biblical Responsibilities over Plants",
        "pics": [
         {
+         "img": "x_ph7_cre_seedling",
+         "label": "Tree seedling",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_cseedling",
+         "label": "Seedling",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_apple",
+         "label": "Apple",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
          "img": "x_eden",
          "label": "Garden of Eden",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_i7responsibility",
-         "label": "Rights and duties",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_stumps",
-         "label": "Cut-down trees",
-         "x": 175,
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -763,11 +808,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Seedling, Garden of Eden",
+           "cap": "Tree seedling, Seedling",
            "imgs": [
             {
-             "img": "x_eden",
-             "cap": "Garden of Eden"
+             "img": "x_ph7_cre_seedling",
+             "cap": "Tree seedling"
+            },
+            {
+             "img": "x_cseedling",
+             "cap": "Seedling"
             }
            ]
           },
@@ -780,11 +829,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Apple, Rights and duties",
+           "cap": "Apple, Garden of Eden",
            "imgs": [
             {
-             "img": "x_i7responsibility",
-             "cap": "Rights and duties"
+             "img": "x_apple",
+             "cap": "Apple"
+            },
+            {
+             "img": "x_eden",
+             "cap": "Garden of Eden"
             }
            ]
           },
@@ -975,7 +1028,7 @@
           },
           {
            "o": "im",
-           "src": "x_stumps",
+           "src": "x_ph7_cre_seedling",
            "x": 854.0,
            "y": 158,
            "w": 330,
@@ -984,7 +1037,7 @@
           },
           {
            "o": "w",
-           "t": "Cut-down trees",
+           "t": "Tree seedling",
            "x": 1019.0,
            "y": 479,
            "s": 28,
@@ -1050,6 +1103,15 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_creation",
+           "x": 962,
+           "y": 10,
+           "w": 300,
+           "h": 160,
+           "blend": true
           },
           {
            "o": "w",
@@ -1463,11 +1525,32 @@
        "title": "Conserving the Environment",
        "pics": [
         {
-         "img": "ld_terrace",
-         "label": "Draw it: Terraces on a slope",
-         "x": 50,
-         "y": 40,
-         "w": 540
+         "img": "x_ph7_cre_seedling",
+         "label": "Tree seedling",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_stumps",
+         "label": "Cut-down trees",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_soilcare",
+         "label": "Mulch and compost",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_treegrow",
+         "label": "Trees help us",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1642,8 +1725,12 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Cut-down trees, Creation",
+           "cap": "Tree seedling, Cut-down trees",
            "imgs": [
+            {
+             "img": "x_ph7_cre_seedling",
+             "cap": "Tree seedling"
+            },
             {
              "img": "x_stumps",
              "cap": "Cut-down trees"
@@ -1670,15 +1757,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Kenya resources, Coarse and fine tilth",
+           "cap": "Creation, Kenya resources",
            "imgs": [
-            {
-             "img": "x_stumps",
-             "cap": "Cut-down trees"
-            },
             {
              "img": "x_creation",
              "cap": "Creation"
+            },
+            {
+             "img": "x_ptkenyaresources",
+             "cap": "Kenya resources"
             }
            ]
           },
@@ -1930,6 +2017,25 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_runoff",
+           "x": 854.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Surface run-off",
+           "x": 1019.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
           },
           {
            "o": "w",
@@ -2369,23 +2475,30 @@
         {
          "img": "x_harvest",
          "label": "Harvest",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_cseedling",
+         "label": "Seedling",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_ptcommunitybenefit",
+         "label": "Production benefits",
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
          "img": "x_ptkenyaresources",
          "label": "Kenya resources",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_ag7_treegrow",
-         "label": "Trees help us",
-         "x": 175,
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -2544,6 +2657,10 @@
             {
              "img": "x_harvest",
              "cap": "Harvest"
+            },
+            {
+             "img": "x_cseedling",
+             "cap": "Seedling"
             }
            ]
           },
@@ -2569,6 +2686,10 @@
            "apic": 1,
            "cap": "Surface run-off, Trees help us",
            "imgs": [
+            {
+             "img": "x_ag7_runoff",
+             "cap": "Surface run-off"
+            },
             {
              "img": "x_ag7_treegrow",
              "cap": "Trees help us"

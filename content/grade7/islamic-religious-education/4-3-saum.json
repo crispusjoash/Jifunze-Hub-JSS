@@ -90,7 +90,7 @@
           },
           {
            "o": "im",
-           "src": "x_i7fastcalendar",
+           "src": "x_ph7_ire_lantern",
            "x": 962,
            "y": 10,
            "w": 300,
@@ -156,6 +156,15 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_i7fastcalendar",
+           "x": 962,
+           "y": 10,
+           "w": 300,
+           "h": 160,
+           "blend": true
           },
           {
            "o": "w",
@@ -534,25 +543,32 @@
        "title": "Types of Saum",
        "pics": [
         {
+         "img": "x_ph7_ire_lantern",
+         "label": "Ramadan lantern",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_ph7_ire_dates",
+         "label": "Dates",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
          "img": "x_i7fastcalendar",
          "label": "Days of fasting",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
-         "img": "x_i7sunsetclock",
-         "label": "Time of day",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_fastingplate",
-         "label": "Fasting",
-         "x": 175,
+         "img": "x_cas_larkknot",
+         "label": "Lark's head knot",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -701,11 +717,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Days of fasting, Food to feed the needy",
+           "cap": "Ramadan lantern, Dates",
            "imgs": [
             {
-             "img": "x_i7fastcalendar",
-             "cap": "Days of fasting"
+             "img": "x_ph7_ire_lantern",
+             "cap": "Ramadan lantern"
+            },
+            {
+             "img": "x_ph7_ire_dates",
+             "cap": "Dates"
             }
            ]
           },
@@ -728,15 +748,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Lark's head knot, Creation",
+           "cap": "Days of fasting, Lark's head knot",
            "imgs": [
             {
              "img": "x_i7fastcalendar",
              "cap": "Days of fasting"
             },
             {
-             "img": "x_i7sunsetclock",
-             "cap": "Time of day"
+             "img": "x_cas_larkknot",
+             "cap": "Lark's head knot"
             }
            ]
           },
@@ -913,7 +933,7 @@
           },
           {
            "o": "im",
-           "src": "x_i7sunsetclock",
+           "src": "x_ph7_ire_lantern",
            "x": 879.0,
            "y": 158,
            "w": 330,
@@ -922,7 +942,7 @@
           },
           {
            "o": "w",
-           "t": "Time of day",
+           "t": "Ramadan lantern",
            "x": 1044.0,
            "y": 479,
            "s": 28,
@@ -1384,29 +1404,29 @@
        "title": "Significance of Saum",
        "pics": [
         {
-         "img": "x_i7sunsetclock",
-         "label": "Time of day",
+         "img": "x_ph7_ire_lantern",
+         "label": "Ramadan lantern",
          "x": 30,
          "y": 26,
          "w": 260
         },
         {
-         "img": "x_i7fastcalendar",
-         "label": "Days of fasting",
+         "img": "x_i7sunsetclock",
+         "label": "Time of day",
          "x": 350,
          "y": 14,
          "w": 260
         },
         {
-         "img": "x_i7lantern",
-         "label": "Lantern of guidance",
+         "img": "x_i7fastcalendar",
+         "label": "Days of fasting",
          "x": 30,
          "y": 247,
          "w": 260
         },
         {
-         "img": "x_i7womenbook",
-         "label": "Education for women",
+         "img": "x_i7lantern",
+         "label": "Lantern of guidance",
          "x": 350,
          "y": 240,
          "w": 260
@@ -1579,15 +1599,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Time of day, Days of fasting",
+           "cap": "Ramadan lantern, Time of day",
            "imgs": [
+            {
+             "img": "x_ph7_ire_lantern",
+             "cap": "Ramadan lantern"
+            },
             {
              "img": "x_i7sunsetclock",
              "cap": "Time of day"
-            },
-            {
-             "img": "x_i7fastcalendar",
-             "cap": "Days of fasting"
             }
            ]
           },
@@ -1616,6 +1636,10 @@
             {
              "img": "x_i7womenbook",
              "cap": "Education for women"
+            },
+            {
+             "img": "x_ptontrack",
+             "cap": "Staying on track"
             }
            ]
           },
@@ -1784,6 +1808,25 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ph7_ire_dates",
+           "x": 854.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Dates",
+           "x": 1019.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
           },
           {
            "o": "w",
@@ -2284,25 +2327,32 @@
        "title": "Observing Saum and Earning Taqwa",
        "pics": [
         {
+         "img": "x_ph7_ire_dates",
+         "label": "Dates",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_i7iftar",
+         "label": "Iftar",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
          "img": "x_i7sunsetclock",
          "label": "Time of day",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
-         "img": "x_i7fastcalendar",
-         "label": "Days of fasting",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_i7morningsun",
-         "label": "Morning sun",
-         "x": 175,
+         "img": "x_i7dates",
+         "label": "Dates",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -2446,15 +2496,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Iftar, Dates",
+           "cap": "Dates, Iftar",
            "imgs": [
             {
-             "img": "x_i7morningsun",
-             "cap": "Morning sun"
+             "img": "x_ph7_ire_dates",
+             "cap": "Dates"
             },
             {
-             "img": "x_i7fastcalendar",
-             "cap": "Days of fasting"
+             "img": "x_i7iftar",
+             "cap": "Iftar"
             }
            ]
           },
@@ -2482,6 +2532,10 @@
             {
              "img": "x_i7fastcalendar",
              "cap": "Days of fasting"
+            },
+            {
+             "img": "x_cas_catarts",
+             "cap": "Art, music and sport"
             }
            ]
           },

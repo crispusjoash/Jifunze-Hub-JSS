@@ -173,6 +173,25 @@
            "width": 4
           },
           {
+           "o": "im",
+           "src": "x_cas_cmajor",
+           "x": 866.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "C major scale",
+           "x": 1031.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
+          },
+          {
            "o": "w",
            "t": "start on doh, mi or soh",
            "x": 160,
@@ -551,23 +570,30 @@
         {
          "img": "x_cas_melody",
          "label": "A melody rises and falls",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
          "img": "x_cas_melodymove",
          "label": "Moving to a melody",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
          "img": "x_balancescale",
          "label": "Balanced scale",
-         "x": 175,
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ptcomputertask",
+         "label": "Using a computer",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -762,12 +788,12 @@
            "cap": "C major scale, A solo instrument player",
            "imgs": [
             {
-             "img": "x_cas_melody",
-             "cap": "A melody rises and falls"
+             "img": "x_cas_cmajor",
+             "cap": "C major scale"
             },
             {
-             "img": "x_cas_melodymove",
-             "cap": "Moving to a melody"
+             "img": "x_cas_solo",
+             "cap": "A solo instrument player"
             }
            ]
           },
@@ -1525,23 +1551,30 @@
         {
          "img": "x_cas_cmajor",
          "label": "C major scale",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
          "img": "x_staff",
          "label": "Music staff",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_cas_fourbar",
+         "label": "A four-bar rhythm",
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
          "img": "x_cas_melodymove",
          "label": "Moving to a melody",
-         "x": 175,
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -2476,23 +2509,30 @@
         {
          "img": "x_cas_windowcard",
          "label": "A window card",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
          "img": "x_staff",
          "label": "Music staff",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
          "img": "x_note",
          "label": "Music note",
-         "x": 175,
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ph7_cas_beads",
+         "label": "Beaded necklace",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -2659,11 +2699,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Music note, Mulch and compost",
+           "cap": "Music note, Beaded necklace",
            "imgs": [
             {
              "img": "x_note",
              "cap": "Music note"
+            },
+            {
+             "img": "x_ph7_cas_beads",
+             "cap": "Beaded necklace"
             }
            ]
           },
@@ -3352,11 +3396,32 @@
        "title": "Performing Melodies in C Major",
        "pics": [
         {
-         "img": "ld_recorder",
-         "label": "Draw it: A descant recorder",
-         "x": 50,
-         "y": 40,
-         "w": 540
+         "img": "x_cas_melodymove",
+         "label": "Moving to a melody",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_ph7_cas_recorder",
+         "label": "Descant recorder",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_cas_cmajor",
+         "label": "C major scale",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_cas_descant",
+         "label": "Descant recorder",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -3527,6 +3592,22 @@
           {
            "k": "fig",
            "auto": 1,
+           "apic": 1,
+           "cap": "Moving to a melody, Descant recorder",
+           "imgs": [
+            {
+             "img": "x_cas_melodymove",
+             "cap": "Moving to a melody"
+            },
+            {
+             "img": "x_ph7_cas_recorder",
+             "cap": "Descant recorder"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
            "ld": 1,
            "big": true,
            "cap": "Draw it: A descant recorder",
@@ -3534,18 +3615,6 @@
             {
              "img": "ld_recorder",
              "cap": "The finished drawing with labels"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Moving to a melody, Descant recorder",
-           "imgs": [
-            {
-             "img": "x_cas_melodymove",
-             "cap": "Moving to a melody"
             }
            ]
           },

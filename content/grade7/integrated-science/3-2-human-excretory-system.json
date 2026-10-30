@@ -168,6 +168,25 @@
            "width": 4
           },
           {
+           "o": "im",
+           "src": "x_sun",
+           "x": 997.12,
+           "y": 186,
+           "w": 264.88,
+           "h": 227,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Sun",
+           "x": 1129.56,
+           "y": 451,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
+          },
+          {
            "o": "w",
            "t": "sweat gland, duct, pore",
            "x": 160,
@@ -217,11 +236,32 @@
        "title": "The Human Skin",
        "pics": [
         {
-         "img": "ld_skin",
-         "label": "Draw it: A section of the skin",
-         "x": 50,
-         "y": 40,
-         "w": 540
+         "img": "x_s7_skin",
+         "label": "Layers of the skin",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_ptfirstaid",
+         "label": "First aid box",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_s7_kidney",
+         "label": "Kidneys and ureters",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_sun",
+         "label": "Sun",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -343,6 +383,22 @@
           {
            "k": "fig",
            "auto": 1,
+           "apic": 1,
+           "cap": "Layers of the skin, First aid box",
+           "imgs": [
+            {
+             "img": "x_s7_skin",
+             "cap": "Layers of the skin"
+            },
+            {
+             "img": "x_ptfirstaid",
+             "cap": "First aid box"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
            "ld": 1,
            "big": true,
            "cap": "Draw it: A section of the skin",
@@ -350,22 +406,6 @@
             {
              "img": "ld_skin",
              "cap": "The finished drawing with labels"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Layers of the skin, Kidneys and ureters",
-           "imgs": [
-            {
-             "img": "x_s7_skin",
-             "cap": "Layers of the skin"
-            },
-            {
-             "img": "x_s7_kidney",
-             "cap": "Kidneys and ureters"
             }
            ]
           },
@@ -378,15 +418,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "First aid box, Sun",
+           "cap": "Sun, Surface run-off",
            "imgs": [
             {
-             "img": "x_s7_skin",
-             "cap": "Layers of the skin"
+             "img": "x_sun",
+             "cap": "Sun"
             },
             {
-             "img": "x_s7_kidney",
-             "cap": "Kidneys and ureters"
+             "img": "x_ag7_runoff",
+             "cap": "Surface run-off"
             }
            ]
           },
@@ -655,11 +695,32 @@
        "title": "Excretion by the Skin, Lungs and Kidneys",
        "pics": [
         {
-         "img": "ld_lungs",
-         "label": "Draw it: The lungs and breathing system",
-         "x": 50,
-         "y": 40,
-         "w": 540
+         "img": "x_s7_kidney",
+         "label": "Kidneys and ureters",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_bean",
+         "label": "Bean",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_lungs",
+         "label": "Lungs",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_plate",
+         "label": "Balanced plate",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -777,6 +838,10 @@
             {
              "img": "x_s7_kidney",
              "cap": "Kidneys and ureters"
+            },
+            {
+             "img": "x_bean",
+             "cap": "Bean"
             }
            ]
           },
@@ -788,6 +853,22 @@
           {
            "k": "fig",
            "auto": 1,
+           "apic": 1,
+           "cap": "Balanced scale, Scientific calculator",
+           "imgs": [
+            {
+             "img": "x_balancescale",
+             "cap": "Balanced scale"
+            },
+            {
+             "img": "x_calculator",
+             "cap": "Scientific calculator"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
            "ld": 1,
            "big": true,
            "cap": "Draw it: The kidney (section)",
@@ -795,18 +876,6 @@
             {
              "img": "ld_kidney",
              "cap": "The finished drawing with labels"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Balanced scale, Scientific calculator",
-           "imgs": [
-            {
-             "img": "x_balancescale",
-             "cap": "Balanced scale"
             }
            ]
           },
@@ -1017,6 +1086,15 @@
            "width": 4
           },
           {
+           "o": "im",
+           "src": "x_i7pills",
+           "x": 962,
+           "y": 10,
+           "w": 300,
+           "h": 160,
+           "blend": true
+          },
+          {
            "o": "w",
            "t": "failure: kidneys cannot filter blood",
            "x": 160,
@@ -1066,11 +1144,32 @@
        "title": "Kidney Disorders",
        "pics": [
         {
-         "img": "ld_kidney",
-         "label": "Draw it: The kidney (section)",
-         "x": 50,
-         "y": 40,
-         "w": 540
+         "img": "x_s7_kidney",
+         "label": "Kidneys and ureters",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_germ",
+         "label": "Germ",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_handwash",
+         "label": "Washing hands",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_i7pills",
+         "label": "Pills",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1185,6 +1284,22 @@
           {
            "k": "fig",
            "auto": 1,
+           "apic": 1,
+           "cap": "Kidneys and ureters, Germ",
+           "imgs": [
+            {
+             "img": "x_s7_kidney",
+             "cap": "Kidneys and ureters"
+            },
+            {
+             "img": "x_germ",
+             "cap": "Germ"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
            "ld": 1,
            "big": true,
            "cap": "Draw it: The kidney (section)",
@@ -1192,18 +1307,6 @@
             {
              "img": "ld_kidney",
              "cap": "The finished drawing with labels"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Kidneys and ureters, Germ",
-           "imgs": [
-            {
-             "img": "x_s7_kidney",
-             "cap": "Kidneys and ureters"
             }
            ]
           },
@@ -1219,12 +1322,12 @@
            "cap": "Pills, Medicine",
            "imgs": [
             {
-             "img": "x_s7_kidney",
-             "cap": "Kidneys and ureters"
+             "img": "x_i7pills",
+             "cap": "Pills"
             },
             {
-             "img": "x_s7_crystals",
-             "cap": "Crystals from evaporation"
+             "img": "x_pills",
+             "cap": "Medicine"
             }
            ]
           },
@@ -1449,6 +1552,25 @@
            "width": 4
           },
           {
+           "o": "im",
+           "src": "x_bowl",
+           "x": 866.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Bowl of food",
+           "x": 1031.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
+          },
+          {
            "o": "w",
            "t": "drink enough clean water",
            "x": 160,
@@ -1500,23 +1622,30 @@
         {
          "img": "x_s7_skin",
          "label": "Layers of the skin",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
          "img": "x_s7_kidney",
          "label": "Kidneys and ureters",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
          "img": "x_plate",
          "label": "Balanced plate",
-         "x": 175,
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_bowl",
+         "label": "Bowl of food",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -1678,11 +1807,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Bowl of food, Balanced plate",
+           "cap": "Bowl of food, Yoga mat",
            "imgs": [
             {
-             "img": "x_plate",
-             "cap": "Balanced plate"
+             "img": "x_bowl",
+             "cap": "Bowl of food"
+            },
+            {
+             "img": "x_ph7_hre_yogamat",
+             "cap": "Yoga mat"
             }
            ]
           },

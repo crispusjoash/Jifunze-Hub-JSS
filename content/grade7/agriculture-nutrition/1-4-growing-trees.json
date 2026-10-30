@@ -1583,11 +1583,32 @@
        "title": "Planting Trees from Seeds, Seedlings and Cuttings",
        "pics": [
         {
-         "img": "ld_soil_layers",
-         "label": "Draw it: Soil profile (horizons)",
-         "x": 50,
-         "y": 40,
-         "w": 540
+         "img": "x_ag7_treehole",
+         "label": "Planting a tree seedling",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_seedling",
+         "label": "Seedling",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_soilcare",
+         "label": "Mulch and compost",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_treegrow",
+         "label": "Trees help us",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1770,6 +1791,22 @@
           {
            "k": "fig",
            "auto": 1,
+           "apic": 1,
+           "cap": "Mulch and compost, Surface run-off",
+           "imgs": [
+            {
+             "img": "x_ag7_soilcare",
+             "cap": "Mulch and compost"
+            },
+            {
+             "img": "x_ag7_runoff",
+             "cap": "Surface run-off"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
            "ld": 1,
            "big": true,
            "cap": "Draw it: Soil profile (horizons)",
@@ -1777,18 +1814,6 @@
             {
              "img": "ld_soil_layers",
              "cap": "The finished drawing with labels"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Mulch and compost, Surface run-off",
-           "imgs": [
-            {
-             "img": "x_ag7_soilcare",
-             "cap": "Mulch and compost"
             }
            ]
           },
@@ -2040,6 +2065,25 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ptproduction",
+           "x": 891.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Production",
+           "x": 1056.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
           },
           {
            "o": "w",
@@ -2463,23 +2507,30 @@
         {
          "img": "x_ag7_treegrow",
          "label": "Trees help us",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
          "img": "x_ag7_treehole",
          "label": "Planting a tree seedling",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_ptproduction",
+         "label": "Production",
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
          "img": "x_pttoolcare",
          "label": "Caring for tools",
-         "x": 175,
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -2674,12 +2725,12 @@
            "cap": "Production, Coarse and fine tilth",
            "imgs": [
             {
-             "img": "x_ag7_weeding",
-             "cap": "Weeding between crop rows"
+             "img": "x_ptproduction",
+             "cap": "Production"
             },
             {
-             "img": "x_cseedling",
-             "cap": "Seedling"
+             "img": "x_ag7_tilth",
+             "cap": "Coarse and fine tilth"
             }
            ]
           },

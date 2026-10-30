@@ -89,6 +89,15 @@
            "width": 4
           },
           {
+           "o": "im",
+           "src": "x_handwash",
+           "x": 962,
+           "y": 10,
+           "w": 300,
+           "h": 160,
+           "blend": true
+          },
+          {
            "o": "w",
            "t": "clean, dry, well-ventilated housing",
            "x": 160,
@@ -147,6 +156,15 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_valueadd",
+           "x": 962,
+           "y": 10,
+           "w": 300,
+           "h": 160,
+           "blend": true
           },
           {
            "o": "w",
@@ -608,25 +626,32 @@
        "title": "Hygiene Practices in Rearing Domestic Animals",
        "pics": [
         {
+         "img": "x_handwash",
+         "label": "Washing hands",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_germ",
+         "label": "Germ",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
          "img": "x_insect",
          "label": "Insect pest",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
-         "img": "x_trough",
-         "label": "Animal waterer",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_ss_cropsanimals",
-         "label": "Early crops, animals",
-         "x": 175,
+         "img": "x_ph7_en_toothbrush",
+         "label": "A toothbrush",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -810,12 +835,12 @@
            "cap": "Washing hands, Germ",
            "imgs": [
             {
-             "img": "x_trough",
-             "cap": "Animal waterer"
+             "img": "x_handwash",
+             "cap": "Washing hands"
             },
             {
-             "img": "x_insect",
-             "cap": "Insect pest"
+             "img": "x_germ",
+             "cap": "Germ"
             }
            ]
           },
@@ -841,12 +866,12 @@
            "cap": "Adding value to produce, Bowl of food",
            "imgs": [
             {
-             "img": "x_trough",
-             "cap": "Animal waterer"
+             "img": "x_ag7_valueadd",
+             "cap": "Adding value to produce"
             },
             {
-             "img": "x_germ",
-             "cap": "Germ"
+             "img": "x_bowl",
+             "cap": "Bowl of food"
             }
            ]
           },
@@ -1022,7 +1047,7 @@
           },
           {
            "o": "im",
-           "src": "x_kitchen",
+           "src": "x_ptppekit",
            "x": 972.48,
            "y": 176,
            "w": 289.52,
@@ -1031,7 +1056,7 @@
           },
           {
            "o": "w",
-           "t": "Kitchen sink",
+           "t": "Protective equipm.",
            "x": 1117.24,
            "y": 462,
            "s": 28,
@@ -1101,7 +1126,7 @@
           },
           {
            "o": "im",
-           "src": "x_ptppekit",
+           "src": "x_ag7_soilcare",
            "x": 1021.76,
            "y": 197,
            "w": 240.24,
@@ -1110,10 +1135,10 @@
           },
           {
            "o": "w",
-           "t": "Protective equipme.",
+           "t": "Mulch and comp.",
            "x": 1141.88,
            "y": 441,
-           "s": 22,
+           "s": 28,
            "c": "yellow",
            "k": "center",
            "blend": true
@@ -1562,11 +1587,32 @@
        "title": "Cleaning Feeders, Waterers and Animal Houses",
        "pics": [
         {
-         "img": "ld_jembe",
-         "label": "Draw it: A hoe (jembe) and a panga",
-         "x": 50,
-         "y": 40,
-         "w": 540
+         "img": "x_ptppekit",
+         "label": "Protective equipment",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_kitchen",
+         "label": "Kitchen sink",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_soilcare",
+         "label": "Mulch and compost",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_creation",
+         "label": "Creation",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1721,8 +1767,12 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Kitchen sink, Soap",
+           "cap": "Protective equipment, Kitchen sink",
            "imgs": [
+            {
+             "img": "x_ptppekit",
+             "cap": "Protective equipment"
+            },
             {
              "img": "x_kitchen",
              "cap": "Kitchen sink"
@@ -1748,6 +1798,22 @@
           {
            "k": "fig",
            "auto": 1,
+           "apic": 1,
+           "cap": "Mulch and compost, End marks",
+           "imgs": [
+            {
+             "img": "x_ag7_soilcare",
+             "cap": "Mulch and compost"
+            },
+            {
+             "img": "x_endmarks",
+             "cap": "End marks"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
            "ld": 1,
            "big": true,
            "cap": "Draw it: A hoe (jembe) and a panga",
@@ -1755,22 +1821,6 @@
             {
              "img": "ld_jembe",
              "cap": "The finished drawing with labels"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Protective equipment, Mulch and compost",
-           "imgs": [
-            {
-             "img": "x_ptppekit",
-             "cap": "Protective equipment"
-            },
-            {
-             "img": "x_ag7_soilcare",
-             "cap": "Mulch and compost"
             }
            ]
           },
@@ -1945,6 +1995,25 @@
            "width": 4
           },
           {
+           "o": "im",
+           "src": "x_soap",
+           "x": 997.12,
+           "y": 186,
+           "w": 264.88,
+           "h": 227,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Soap",
+           "x": 1129.56,
+           "y": 451,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
+          },
+          {
            "o": "w",
            "t": "wash hands before and after",
            "x": 160,
@@ -2003,6 +2072,15 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_pttoolcare",
+           "x": 962,
+           "y": 10,
+           "w": 300,
+           "h": 160,
+           "blend": true
           },
           {
            "o": "w",
@@ -2456,25 +2534,32 @@
        "title": "Care, Safety and Welfare of Animals",
        "pics": [
         {
+         "img": "x_soap",
+         "label": "Soap",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
          "img": "x_handwash",
          "label": "Washing hands",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_pttoolcare",
+         "label": "Caring for tools",
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
          "img": "x_tenseline",
          "label": "Past, present and later",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_i7foodbasket",
-         "label": "Food to feed the needy",
-         "x": 175,
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -2637,6 +2722,10 @@
            "cap": "Soap, Washing hands",
            "imgs": [
             {
+             "img": "x_soap",
+             "cap": "Soap"
+            },
+            {
              "img": "x_handwash",
              "cap": "Washing hands"
             }
@@ -2663,6 +2752,10 @@
            "apic": 1,
            "cap": "Caring for tools, Past, present and later",
            "imgs": [
+            {
+             "img": "x_pttoolcare",
+             "cap": "Caring for tools"
+            },
             {
              "img": "x_tenseline",
              "cap": "Past, present and later"

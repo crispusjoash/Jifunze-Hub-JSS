@@ -100,7 +100,7 @@
           },
           {
            "o": "im",
-           "src": "x_ptkenyaresources",
+           "src": "x_battery",
            "x": 1021.76,
            "y": 197,
            "w": 240.24,
@@ -109,7 +109,7 @@
           },
           {
            "o": "w",
-           "t": "Kenya resources",
+           "t": "Battery",
            "x": 1141.88,
            "y": 441,
            "s": 28,
@@ -246,25 +246,32 @@
        "title": "Sources of Electricity",
        "pics": [
         {
+         "img": "x_battery",
+         "label": "Battery",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
          "img": "x_ptkenyaresources",
          "label": "Kenya resources",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
          "img": "x_ag7_soilpoll",
          "label": "Causes of soil pollution",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
-         "img": "x_turbine",
-         "label": "Turbine",
-         "x": 175,
+         "img": "x_boat",
+         "label": "Boat on the waves",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -418,8 +425,12 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Kenya resources, Battery",
+           "cap": "Battery, Kenya resources",
            "imgs": [
+            {
+             "img": "x_battery",
+             "cap": "Battery"
+            },
             {
              "img": "x_ptkenyaresources",
              "cap": "Kenya resources"
@@ -451,6 +462,10 @@
             {
              "img": "x_ag7_soilpoll",
              "cap": "Causes of soil pollution"
+            },
+            {
+             "img": "x_lightning",
+             "cap": "Lightning"
             }
            ]
           },
@@ -723,11 +738,25 @@
        "title": "Simple Electric Circuits",
        "pics": [
         {
-         "img": "ld_electric_cell_circuit",
-         "label": "Draw it: A simple electric circuit with symbols",
-         "x": 50,
-         "y": 40,
-         "w": 540
+         "img": "x_d_circuit_series",
+         "label": "Series circuit",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_d_circuit_parallel",
+         "label": "Parallel circuit",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_ptnonmetalprops",
+         "label": "Properties of materials",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
        ],
        "steps": [
@@ -1139,6 +1168,15 @@
            "width": 4
           },
           {
+           "o": "im",
+           "src": "x_battery",
+           "x": 962,
+           "y": 10,
+           "w": 300,
+           "h": 160,
+           "blend": true
+          },
+          {
            "o": "w",
            "t": "speaker, guitar, TV: sound",
            "x": 160,
@@ -1190,23 +1228,30 @@
         {
          "img": "x_s7_appliances",
          "label": "Electrical appliances",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_tv",
-         "label": "Television",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "img": "x_ph7_sci_socket",
+         "label": "Extension lead",
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
-         "img": "x_ptdrawfields",
-         "label": "Drawings in many fields",
-         "x": 175,
+         "img": "x_battery",
+         "label": "Battery",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_valueadd",
+         "label": "Adding value to produce",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -1323,11 +1368,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Electrical appliances, Money in daily life",
+           "cap": "Electrical appliances, Extension lead",
            "imgs": [
             {
              "img": "x_s7_appliances",
              "cap": "Electrical appliances"
+            },
+            {
+             "img": "x_ph7_sci_socket",
+             "cap": "Extension lead"
             }
            ]
           },
@@ -1343,12 +1392,12 @@
            "cap": "Battery, Adding value to produce",
            "imgs": [
             {
-             "img": "x_s7_appliances",
-             "cap": "Electrical appliances"
+             "img": "x_battery",
+             "cap": "Battery"
             },
             {
-             "img": "x_tv",
-             "cap": "Television"
+             "img": "x_ag7_valueadd",
+             "cap": "Adding value to produce"
             }
            ]
           },
@@ -1491,7 +1540,7 @@
           },
           {
            "o": "im",
-           "src": "x_s7_appliances",
+           "src": "x_ph7_sci_socket",
            "x": 962,
            "y": 10,
            "w": 300,
@@ -1559,6 +1608,25 @@
            "width": 4
           },
           {
+           "o": "im",
+           "src": "x_ptictdevices",
+           "x": 891.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "ICT tools",
+           "x": 1056.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
+          },
+          {
            "o": "w",
            "t": "lighting and cooking",
            "x": 160,
@@ -1608,25 +1676,32 @@
        "title": "Safety and Uses of Electricity",
        "pics": [
         {
+         "img": "x_ph7_sci_socket",
+         "label": "Extension lead",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
          "img": "x_s7_appliances",
          "label": "Electrical appliances",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_lightning",
+         "label": "Lightning",
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
          "img": "x_ptcompeverywhere",
          "label": "Computers at work",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_ptmetaluses",
-         "label": "Uses of metals",
-         "x": 175,
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -1750,8 +1825,12 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Electrical appliances, Lightning",
+           "cap": "Extension lead, Electrical appliances",
            "imgs": [
+            {
+             "img": "x_ph7_sci_socket",
+             "cap": "Extension lead"
+            },
             {
              "img": "x_s7_appliances",
              "cap": "Electrical appliances"
@@ -1780,12 +1859,12 @@
            "cap": "ICT tools, Factory",
            "imgs": [
             {
-             "img": "x_s7_appliances",
-             "cap": "Electrical appliances"
+             "img": "x_ptictdevices",
+             "cap": "ICT tools"
             },
             {
-             "img": "x_ptcompeverywhere",
-             "cap": "Computers at work"
+             "img": "x_factory",
+             "cap": "Factory"
             }
            ]
           },

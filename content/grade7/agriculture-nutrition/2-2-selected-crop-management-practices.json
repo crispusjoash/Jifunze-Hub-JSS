@@ -158,6 +158,15 @@
            "width": 4
           },
           {
+           "o": "im",
+           "src": "x_ag7_runoff",
+           "x": 962,
+           "y": 10,
+           "w": 300,
+           "h": 160,
+           "blend": true
+          },
+          {
            "o": "w",
            "t": "remove extra and weak seedlings",
            "x": 160,
@@ -662,23 +671,30 @@
         {
          "img": "x_ag7_weeding",
          "label": "Weeding between crop rows",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
          "img": "x_ag7_treehole",
          "label": "Planting a tree seedling",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
-         "img": "x_maize",
-         "label": "Maize",
-         "x": 175,
+         "img": "x_seedling",
+         "label": "Seedling",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_runoff",
+         "label": "Surface run-off",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -889,12 +905,12 @@
            "cap": "Surface run-off, Trees help us",
            "imgs": [
             {
-             "img": "x_seedling",
-             "cap": "Seedling"
+             "img": "x_ag7_runoff",
+             "cap": "Surface run-off"
             },
             {
-             "img": "x_ag7_treehole",
-             "cap": "Planting a tree seedling"
+             "img": "x_ag7_treegrow",
+             "cap": "Trees help us"
             }
            ]
           },
@@ -1150,6 +1166,15 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_soilcare",
+           "x": 962,
+           "y": 10,
+           "w": 300,
+           "h": 160,
+           "blend": true
           },
           {
            "o": "w",
@@ -1587,11 +1612,32 @@
        "title": "Weeding",
        "pics": [
         {
-         "img": "ld_jembe",
-         "label": "Draw it: A hoe (jembe) and a panga",
-         "x": 50,
-         "y": 40,
-         "w": 540
+         "img": "x_ag7_weeding",
+         "label": "Weeding between crop rows",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_ph7_agri_weeding",
+         "label": "Weeding by hand",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_soilcare",
+         "label": "Mulch and compost",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_insect",
+         "label": "Insect pest",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1753,15 +1799,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Weeding between crop rows, Mulch and compost",
+           "cap": "Weeding between crop rows, Weeding by hand",
            "imgs": [
             {
              "img": "x_ag7_weeding",
              "cap": "Weeding between crop rows"
             },
             {
-             "img": "x_ag7_soilcare",
-             "cap": "Mulch and compost"
+             "img": "x_ph7_agri_weeding",
+             "cap": "Weeding by hand"
             }
            ]
           },
@@ -1785,15 +1831,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Carving a javelin from a stick, Flame",
+           "cap": "Mulch and compost, Carving a javelin from a stick",
            "imgs": [
-            {
-             "img": "x_ag7_weeding",
-             "cap": "Weeding between crop rows"
-            },
             {
              "img": "x_ag7_soilcare",
              "cap": "Mulch and compost"
+            },
+            {
+             "img": "x_cas_carvejav",
+             "cap": "Carving a javelin from a stick"
             }
            ]
           },
@@ -2035,6 +2081,15 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_opinion",
+           "x": 962,
+           "y": 10,
+           "w": 300,
+           "h": 160,
+           "blend": true
           },
           {
            "o": "w",
@@ -2474,23 +2529,30 @@
         {
          "img": "x_ag7_weeding",
          "label": "Weeding between crop rows",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_ph7_agri_weeding",
+         "label": "Weeding by hand",
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
          "img": "x_opinion",
          "label": "Giving an opinion",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
-         "img": "x_sun",
-         "label": "Sun",
-         "x": 175,
+         "img": "x_ptfirstaid",
+         "label": "First aid box",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -2666,15 +2728,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Weeding between crop rows, Giving an opinion",
+           "cap": "Weeding between crop rows, Weeding by hand",
            "imgs": [
             {
              "img": "x_ag7_weeding",
              "cap": "Weeding between crop rows"
             },
             {
-             "img": "x_opinion",
-             "cap": "Giving an opinion"
+             "img": "x_ph7_agri_weeding",
+             "cap": "Weeding by hand"
             }
            ]
           },
@@ -2697,15 +2759,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "First aid box, Financial goal",
+           "cap": "Giving an opinion, First aid box",
            "imgs": [
-            {
-             "img": "x_ag7_weeding",
-             "cap": "Weeding between crop rows"
-            },
             {
              "img": "x_opinion",
              "cap": "Giving an opinion"
+            },
+            {
+             "img": "x_ptfirstaid",
+             "cap": "First aid box"
             }
            ]
           },

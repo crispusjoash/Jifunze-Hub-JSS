@@ -5,7 +5,7 @@ import os, sys
 HERE = os.path.dirname(os.path.abspath(__file__)); sys.path.insert(0, HERE)
 from mathboard import W, IM, Y
 
-OLD_SAY = ('Look at the picture', 'Look at these pictures', 'Pictures for this part', 'Tazama picha', 'Picha za sehemu hii')
+OLD_SAY = ('Look at this picture', 'Look at the picture', 'Look at these pictures', 'Pictures for this part', 'Tazama picha', 'Picha za sehemu hii')
 ROOM, MAXW = 230, 330
 
 def is_pic_screen(b): return bool(b.get('photo')) and b.get('say', '').startswith(OLD_SAY)

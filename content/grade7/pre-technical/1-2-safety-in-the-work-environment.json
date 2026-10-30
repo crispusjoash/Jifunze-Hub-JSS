@@ -67,7 +67,7 @@
        "title": "Physical Safety Threats",
        "beats": [
         {
-         "say": "Look at these pictures: Padlock, Computer unit, Lightning. They show real examples that connect to this topic.",
+         "say": "Look at these pictures: Work place hazards, Threats to devices, Safety signs. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -92,7 +92,7 @@
           },
           {
            "o": "im",
-           "src": "x_lock",
+           "src": "x_ptworkhazard",
            "x": 20,
            "y": 140,
            "w": 400,
@@ -100,7 +100,7 @@
           },
           {
            "o": "w",
-           "t": "Padlock",
+           "t": "Work place hazards",
            "x": 220.0,
            "y": 470,
            "s": 34,
@@ -109,7 +109,7 @@
           },
           {
            "o": "im",
-           "src": "x_cpu",
+           "src": "x_ptdevicethreat",
            "x": 440,
            "y": 140,
            "w": 400,
@@ -117,7 +117,7 @@
           },
           {
            "o": "w",
-           "t": "Computer unit",
+           "t": "Threats to devices",
            "x": 640.0,
            "y": 470,
            "s": 34,
@@ -126,7 +126,7 @@
           },
           {
            "o": "im",
-           "src": "x_lightning",
+           "src": "x_ptsafetysigns",
            "x": 860,
            "y": 140,
            "w": 400,
@@ -134,7 +134,7 @@
           },
           {
            "o": "w",
-           "t": "Lightning",
+           "t": "Safety signs",
            "x": 1060.0,
            "y": 470,
            "s": 34,
@@ -264,6 +264,68 @@
          ],
          "clear": true,
          "full": "Digital devices also face physical threats. A computer can be stolen, damaged by floods, fire or lightning, or fail because of faulty hardware. We protect them with locked rooms, surge protectors, backups and careful handling. Tell a teacher or supervisor about any hazard you see."
+        },
+        {
+         "say": "Pictures for this part: Safety signs, Padlock.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Physical threats to devices",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            743,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ptsafetysigns",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Safety signs",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_lock",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Padlock",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -657,25 +719,32 @@
        "title": "Physical Safety Threats",
        "pics": [
         {
+         "img": "x_ptworkhazard",
+         "label": "Work place hazards",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_ptdevicethreat",
+         "label": "Threats to devices",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_ptsafetysigns",
+         "label": "Safety signs",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
          "img": "x_lock",
          "label": "Padlock",
-         "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_cpu",
-         "label": "Computer unit",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_lightning",
-         "label": "Lightning",
-         "x": 175,
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -840,12 +909,12 @@
            "cap": "Pictures: Hazards in a work place",
            "imgs": [
             {
-             "img": "x_lock",
-             "cap": "Padlock"
+             "img": "x_ptworkhazard",
+             "cap": "Work place hazards"
             },
             {
-             "img": "x_cpu",
-             "cap": "Computer unit"
+             "img": "x_ptdevicethreat",
+             "cap": "Threats to devices"
             }
            ]
           },
@@ -871,12 +940,12 @@
            "cap": "Pictures: Physical threats to devices",
            "imgs": [
             {
-             "img": "x_lock",
-             "cap": "Padlock"
+             "img": "x_ptsafetysigns",
+             "cap": "Safety signs"
             },
             {
-             "img": "x_cpu",
-             "cap": "Computer unit"
+             "img": "x_lock",
+             "cap": "Padlock"
             }
            ]
           },
@@ -1027,7 +1096,7 @@
        "title": "Online Threats",
        "beats": [
         {
-         "say": "Look at this picture: Padlock. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Safety signs, Protective equipment, First aid box. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -1052,16 +1121,50 @@
           },
           {
            "o": "im",
-           "src": "x_lock",
-           "x": 360,
+           "src": "x_ptsafetysigns",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Padlock",
+           "t": "Safety signs",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ptppekit",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Protective equipment",
            "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ptfirstaid",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "First aid box",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1190,6 +1293,68 @@
          ],
          "clear": true,
          "full": "Keep safe online. Do not accept requests from people you do not know. Do not click strange links. Use strong passwords and never share them. Keep personal details such as your address, phone number and photos private. Tell a trusted adult if something online makes you afraid or uncomfortable."
+        },
+        {
+         "say": "Pictures for this part: Staying safe online, Protecting personal data.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Staying safe online",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            540,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ptsafeonline",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Staying safe online",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ptdatalock",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Protecting personal data",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -1634,11 +1799,32 @@
        "title": "Online Threats",
        "pics": [
         {
-         "img": "x_lock",
-         "label": "Padlock",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "img": "x_ptsafetysigns",
+         "label": "Safety signs",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_ptppekit",
+         "label": "Protective equipment",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_ptsafeonline",
+         "label": "Staying safe online",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ptdatalock",
+         "label": "Protecting personal data",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1789,8 +1975,12 @@
            "cap": "Pictures: Common online threats",
            "imgs": [
             {
-             "img": "x_lock",
-             "cap": "Padlock"
+             "img": "x_ptsafetysigns",
+             "cap": "Safety signs"
+            },
+            {
+             "img": "x_ptppekit",
+             "cap": "Protective equipment"
             }
            ]
           },
@@ -1808,6 +1998,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Staying safe online.</b> Keep safe online. Do not accept requests from people you do not know. Do not click strange links. Use strong passwords and never share them. Keep personal details such as your address, phone number and photos private. Tell a trusted adult if something online makes you afraid or uncomfortable."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Staying safe online",
+           "imgs": [
+            {
+             "img": "x_ptsafeonline",
+             "cap": "Staying safe online"
+            },
+            {
+             "img": "x_ptdatalock",
+             "cap": "Protecting personal data"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -1960,7 +2166,7 @@
        "title": "Safety Rules and Regulations",
        "beats": [
         {
-         "say": "Look at this picture: Laptop. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Protecting personal data, Protective equipment, Safety signs. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -1985,16 +2191,50 @@
           },
           {
            "o": "im",
-           "src": "x_laptop",
-           "x": 360,
+           "src": "x_ptdatalock",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Laptop",
+           "t": "Protecting personal data",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ptppekit",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Protective equipment",
            "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ptsafetysigns",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Safety signs",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2123,6 +2363,68 @@
          ],
          "clear": true,
          "full": "There are rules for computers and the internet too. Use only the devices you are allowed to use. Keep your login private and log out when you finish. Respect other people online. Report anything unsafe. We practise by role playing safe and unsafe behaviour for ourselves and for others."
+        },
+        {
+         "say": "Pictures for this part: Laptop, Shutting down.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Rules for digital work",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            616,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_laptop",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Laptop",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ptshutdown",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Shutting down",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2691,11 +2993,32 @@
        "title": "Safety Rules and Regulations",
        "pics": [
         {
+         "img": "x_ptdatalock",
+         "label": "Protecting personal data",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_ptppekit",
+         "label": "Protective equipment",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
          "img": "x_laptop",
          "label": "Laptop",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ptcompeverywhere",
+         "label": "Computers at work",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -2887,8 +3210,12 @@
            "cap": "Pictures: Rules for a safe workshop",
            "imgs": [
             {
-             "img": "x_laptop",
-             "cap": "Laptop"
+             "img": "x_ptdatalock",
+             "cap": "Protecting personal data"
+            },
+            {
+             "img": "x_ptppekit",
+             "cap": "Protective equipment"
             }
            ]
           },
@@ -2906,6 +3233,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Rules for digital work.</b> There are rules for computers and the internet too. Use only the devices you are allowed to use. Keep your login private and log out when you finish. Respect other people online. Report anything unsafe. We practise by role playing safe and unsafe behaviour for ourselves and for others."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Rules for digital work",
+           "imgs": [
+            {
+             "img": "x_laptop",
+             "cap": "Laptop"
+            },
+            {
+             "img": "x_ptshutdown",
+             "cap": "Shutting down"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -3074,7 +3417,7 @@
        "title": "Observing Safety at Work",
        "beats": [
         {
-         "say": "Look at this picture: Fire extinguisher. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: First aid box, Safety signs, Protective equipment. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -3099,16 +3442,50 @@
           },
           {
            "o": "im",
-           "src": "x_fireext",
-           "x": 360,
+           "src": "x_ptfirstaid",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Fire extinguisher",
+           "t": "First aid box",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ptsafetysigns",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Safety signs",
            "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ptppekit",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Protective equipment",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -3237,6 +3614,68 @@
          ],
          "clear": true,
          "full": "Safe work protects people, tools and the environment. It reduces injuries and loss of property, and it helps work to be done better and faster. Safe behaviour also prepares us for emergencies such as fire or floods, where we follow the plan, stay calm and move to the assembly point."
+        },
+        {
+         "say": "Pictures for this part: Threats to devices, Coarse and fine tilth.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Why safety matters",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            514,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ptdevicethreat",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Threats to devices",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_tilth",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Coarse and fine tilth",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -3657,11 +4096,32 @@
        "title": "Observing Safety at Work",
        "pics": [
         {
-         "img": "x_fireext",
-         "label": "Fire extinguisher",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "img": "x_ptfirstaid",
+         "label": "First aid box",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_ptsafetysigns",
+         "label": "Safety signs",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_ptdevicethreat",
+         "label": "Threats to devices",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_pttoolmatch",
+         "label": "Choosing the right tool",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -3801,8 +4261,12 @@
            "cap": "Pictures: Safe working habits",
            "imgs": [
             {
-             "img": "x_fireext",
-             "cap": "Fire extinguisher"
+             "img": "x_ptfirstaid",
+             "cap": "First aid box"
+            },
+            {
+             "img": "x_ptsafetysigns",
+             "cap": "Safety signs"
             }
            ]
           },
@@ -3828,8 +4292,12 @@
            "cap": "Pictures: Why safety matters",
            "imgs": [
             {
-             "img": "x_fireext",
-             "cap": "Fire extinguisher"
+             "img": "x_ptdevicethreat",
+             "cap": "Threats to devices"
+            },
+            {
+             "img": "x_ag7_tilth",
+             "cap": "Coarse and fine tilth"
             }
            ]
           },

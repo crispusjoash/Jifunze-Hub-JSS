@@ -66,6 +66,85 @@
        "title": "Methods of Dimensioning",
        "beats": [
         {
+         "say": "Look at these pictures: Dimensioning, Technical drawing, Plane shapes. They show real examples that connect to this topic.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Methods of Dimensioning",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            641,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ptdimensions",
+           "x": 20,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Dimensioning",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ptdrawtools",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Technical drawing",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ptplanegeo",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Plane shapes",
+           "x": 1060.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "Dimensioning gives the sizes of an object on a drawing. A dimension has an extension line, a dimension line with arrowheads, and the number. Dimensions are written in millimetres, and the unit is not repeated on each one.",
          "ops": [
           {
@@ -184,6 +263,68 @@
          ],
          "clear": true,
          "full": "There are four kinds of dimensions. Linear dimensions show straight lengths and heights. Radial dimensions show the radius of an arc or circle with R. Angular dimensions show angles in degrees. Arc dimensions show the length of a curved edge. Choose the kind that suits the part you are measuring."
+        },
+        {
+         "say": "Pictures for this part: Kinds of dimensions, Combined shape.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Kinds of dimensions",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            540,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ptdimkinds",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Kinds of dimensions",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ptcombinedshape",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Combined shape",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -534,11 +675,32 @@
        "title": "Methods of Dimensioning",
        "pics": [
         {
-         "img": "x_box",
-         "label": "Ball above a box",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "img": "x_ptdimensions",
+         "label": "Dimensioning",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_ptdrawtools",
+         "label": "Technical drawing",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_ptdimkinds",
+         "label": "Kinds of dimensions",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ptcombinedshape",
+         "label": "Combined shape",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -671,6 +833,22 @@
            "p": "<b>Parts of a dimension.</b> Dimensioning gives the sizes of an object on a drawing. A dimension has an extension line, a dimension line with arrowheads, and the number. Dimensions are written in millimetres, and the unit is not repeated on each one. Write the number above the dimension line so it can be read easily."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Parts of a dimension",
+           "imgs": [
+            {
+             "img": "x_ptdimensions",
+             "cap": "Dimensioning"
+            },
+            {
+             "img": "x_ptdrawtools",
+             "cap": "Technical drawing"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -684,6 +862,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Kinds of dimensions.</b> There are four kinds of dimensions. Linear dimensions show straight lengths and heights. Radial dimensions show the radius of an arc or circle with R. Angular dimensions show angles in degrees. Arc dimensions show the length of a curved edge. Choose the kind that suits the part you are measuring."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Kinds of dimensions",
+           "imgs": [
+            {
+             "img": "x_ptdimkinds",
+             "cap": "Kinds of dimensions"
+            },
+            {
+             "img": "x_ptcombinedshape",
+             "cap": "Combined shape"
+            }
+           ]
           },
           {
            "k": "dia",
@@ -833,7 +1027,7 @@
        "title": "Constructing Combined Shapes",
        "beats": [
         {
-         "say": "Look at this picture: Ceramic tiles. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Combined shape, Plane shapes, Dimensioning. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -858,16 +1052,50 @@
           },
           {
            "o": "im",
-           "src": "x_tiles",
-           "x": 360,
+           "src": "x_ptcombinedshape",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Ceramic tiles",
+           "t": "Combined shape",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ptplanegeo",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Plane shapes",
            "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ptdimensions",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Dimensioning",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -996,6 +1224,68 @@
          ],
          "clear": true,
          "full": "To draw a combined shape: draw a light centre line, construct the main shape such as a rectangle with a ruler and set square, find the centre of the top edge, then use compasses to draw the semicircle. Check all measurements, then darken the outline and rub out the light construction lines."
+        },
+        {
+         "say": "Pictures for this part: Types of lines, Dimensioning.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Steps in drawing",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            464,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ptlinetypes",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Types of lines",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ptdimensions",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Dimensioning",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -1373,18 +1663,32 @@
        "title": "Constructing Combined Shapes",
        "pics": [
         {
-         "img": "x_tiles",
-         "label": "Ceramic tiles",
-         "x": 20,
-         "y": 70,
-         "w": 290
+         "img": "x_ptcombinedshape",
+         "label": "Combined shape",
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_tapemeasure",
-         "label": "Tape measure",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "img": "x_ptplanegeo",
+         "label": "Plane shapes",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_ptgeoworkplace",
+         "label": "Shapes in buildings",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ptlinetypes",
+         "label": "Types of lines",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1517,8 +1821,12 @@
            "cap": "Pictures: What a combined shape is",
            "imgs": [
             {
-             "img": "x_tiles",
-             "cap": "Ceramic tiles"
+             "img": "x_ptcombinedshape",
+             "cap": "Combined shape"
+            },
+            {
+             "img": "x_ptplanegeo",
+             "cap": "Plane shapes"
             }
            ]
           },
@@ -1544,12 +1852,12 @@
            "cap": "Pictures: Steps in drawing",
            "imgs": [
             {
-             "img": "x_ruler",
-             "cap": "Ruler"
+             "img": "x_ptlinetypes",
+             "cap": "Types of lines"
             },
             {
-             "img": "x_tapemeasure",
-             "cap": "Tape measure"
+             "img": "x_ptdimensions",
+             "cap": "Dimensioning"
             }
            ]
           },
@@ -1700,6 +2008,85 @@
        "title": "Dimensioning Combined Shapes",
        "beats": [
         {
+         "say": "Look at these pictures: Combined shape, Dimensioning, Plane shapes. They show real examples that connect to this topic.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Dimensioning Combined Shapes",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            768,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ptcombinedshape",
+           "x": 20,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Combined shape",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ptdimensions",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Dimensioning",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ptplanegeo",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Plane shapes",
+           "x": 1060.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "After drawing, we dimension. There are three ways of showing dimensions on combined shapes. In parallel dimensioning, all dimensions start from one baseline and run in parallel.",
          "ops": [
           {
@@ -1818,6 +2205,68 @@
          ],
          "clear": true,
          "full": "Dimension carefully. Put dimensions outside the shape where possible. Do not cross dimension lines. Place the smaller dimensions nearer the shape and the larger ones further out. Give every size needed to make the object and do not repeat any. Check your drawing against a partner's."
+        },
+        {
+         "say": "Pictures for this part: Neat dimensions, Technical drawing.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Rules for neat dimensions",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            692,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ptdimrules",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Neat dimensions",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ptdrawtools",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Technical drawing",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2194,8 +2643,15 @@
          "w": 290
         },
         {
-         "img": "x_arrowcycle",
-         "label": "A cycle",
+         "img": "x_ptdimrules",
+         "label": "Neat dimensions",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_ptdimensions",
+         "label": "Dimensioning",
          "x": 175,
          "y": 240,
          "w": 290
@@ -2334,9 +2790,41 @@
            "p": "<b>Three forms of dimensioning.</b> After drawing, we dimension. There are three ways of showing dimensions on combined shapes. In parallel dimensioning, all dimensions start from one baseline and run in parallel. In chain dimensioning, dimensions follow one another in a line. In combined dimensioning, both are used on the same drawing."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Three forms of dimensioning",
+           "imgs": [
+            {
+             "img": "x_ptcombinedshape",
+             "cap": "Combined shape"
+            },
+            {
+             "img": "x_ptdimensions",
+             "cap": "Dimensioning"
+            }
+           ]
+          },
+          {
            "k": "p",
            "auto": 1,
            "p": "<b>Rules for neat dimensions.</b> Dimension carefully. Put dimensions outside the shape where possible. Do not cross dimension lines. Place the smaller dimensions nearer the shape and the larger ones further out. Give every size needed to make the object and do not repeat any. Check your drawing against a partner's."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Rules for neat dimensions",
+           "imgs": [
+            {
+             "img": "x_ptdimrules",
+             "cap": "Neat dimensions"
+            },
+            {
+             "img": "x_ptdrawtools",
+             "cap": "Technical drawing"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -2498,7 +2986,7 @@
        "title": "Plane Geometry in the Work Environment",
        "beats": [
         {
-         "say": "Look at these pictures: Ceramic tiles, Tape measure. They show real examples that connect to this topic.",
+         "say": "Look at these pictures: Shapes in buildings, Plane shapes, Combined shape. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -2523,16 +3011,16 @@
           },
           {
            "o": "im",
-           "src": "x_tiles",
-           "x": 70,
+           "src": "x_ptgeoworkplace",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Ceramic tiles",
-           "x": 350.0,
+           "t": "Shapes in buildings",
+           "x": 220.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2540,16 +3028,33 @@
           },
           {
            "o": "im",
-           "src": "x_tapemeasure",
-           "x": 650,
+           "src": "x_ptplanegeo",
+           "x": 440,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Tape measure",
-           "x": 930.0,
+           "t": "Plane shapes",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ptcombinedshape",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Combined shape",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2678,6 +3183,68 @@
          ],
          "clear": true,
          "full": "Accurate drawing saves materials and time because mistakes are found on paper before cutting. Work neatly, check measurements twice and share ideas with others. In groups, draw and dimension a combined shape found around you, such as a window, and present it to the class."
+        },
+        {
+         "say": "Pictures for this part: Dimensioning, Combined shape.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Accuracy and teamwork",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            590,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ptdimensions",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Dimensioning",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ptcombinedshape",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Combined shape",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -3071,18 +3638,32 @@
        "title": "Plane Geometry in the Work Environment",
        "pics": [
         {
-         "img": "x_tiles",
-         "label": "Ceramic tiles",
-         "x": 20,
-         "y": 70,
-         "w": 290
+         "img": "x_ptgeoworkplace",
+         "label": "Shapes in buildings",
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_tapemeasure",
-         "label": "Tape measure",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "img": "x_ptplanegeo",
+         "label": "Plane shapes",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_ptdrawtools",
+         "label": "Technical drawing",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ptcombinedshape",
+         "label": "Combined shape",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -3218,12 +3799,12 @@
            "cap": "Pictures: Where geometry is used",
            "imgs": [
             {
-             "img": "x_tiles",
-             "cap": "Ceramic tiles"
+             "img": "x_ptgeoworkplace",
+             "cap": "Shapes in buildings"
             },
             {
-             "img": "x_tapemeasure",
-             "cap": "Tape measure"
+             "img": "x_ptplanegeo",
+             "cap": "Plane shapes"
             }
            ]
           },
@@ -3239,12 +3820,12 @@
            "cap": "Pictures: Accuracy and teamwork",
            "imgs": [
             {
-             "img": "x_tiles",
-             "cap": "Ceramic tiles"
+             "img": "x_ptdimensions",
+             "cap": "Dimensioning"
             },
             {
-             "img": "x_tapemeasure",
-             "cap": "Tape measure"
+             "img": "x_ptcombinedshape",
+             "cap": "Combined shape"
             }
            ]
           },

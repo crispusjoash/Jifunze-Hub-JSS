@@ -65,6 +65,85 @@
        "title": "Gapping and Thinning",
        "beats": [
         {
+         "say": "Look at these pictures: Weeding between crop rows, Planting a tree seedling, Seedling. They show real examples that connect to this topic.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Gapping and Thinning",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            565,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_weeding",
+           "x": 20,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Weeding between crop rows",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_treehole",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Planting a tree seedling",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_seedling",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Seedling",
+           "x": 1060.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "Gapping means replacing seeds that failed to germinate or seedlings that died, so that no gaps remain in the crop. It is done one to two weeks after planting, when the gaps can be seen.",
          "ops": [
           {
@@ -183,6 +262,68 @@
          ],
          "clear": true,
          "full": "Thinning means removing extra seedlings from a place where more than one has grown, leaving the strongest. It is done when the seedlings are small, often when they have two to four leaves, and after rain or watering so that the soil is moist. Pull or cut the weaker seedlings gently so as not to disturb the roots of the one remaining. Thinning prevents crowding and competition for light, water and nutrients. For example, thin maize to one or two plants per hole."
+        },
+        {
+         "say": "Pictures for this part: Surface run-off, Trees help us.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Thinning",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            261,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_runoff",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Surface run-off",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_treegrow",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Trees help us",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -651,11 +792,32 @@
        "title": "Gapping and Thinning",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_ag7_weeding",
+         "label": "Weeding between crop rows",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_treehole",
+         "label": "Planting a tree seedling",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_seedling",
+         "label": "Seedling",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_runoff",
+         "label": "Surface run-off",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -829,6 +991,22 @@
            "p": "<b>Gapping.</b> Gapping means replacing seeds that failed to germinate or seedlings that died, so that no gaps remain in the crop. It is done one to two weeks after planting, when the gaps can be seen. Use seeds or seedlings of the same crop and variety, and plant them at the same depth, then water. Gapping gives the correct plant population and a good yield."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Gapping",
+           "imgs": [
+            {
+             "img": "x_ag7_weeding",
+             "cap": "Weeding between crop rows"
+            },
+            {
+             "img": "x_ag7_treehole",
+             "cap": "Planting a tree seedling"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -842,6 +1020,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Thinning.</b> Thinning means removing extra seedlings from a place where more than one has grown, leaving the strongest. It is done when the seedlings are small, often when they have two to four leaves, and after rain or watering so that the soil is moist. Pull or cut the weaker seedlings gently so as not to disturb the roots of the one remaining. Thinning prevents crowding and competition for light, water and nutrients. For example, thin maize to one or two plants per hole."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Thinning",
+           "imgs": [
+            {
+             "img": "x_ag7_runoff",
+             "cap": "Surface run-off"
+            },
+            {
+             "img": "x_ag7_treegrow",
+             "cap": "Trees help us"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -994,7 +1188,7 @@
        "title": "Weeding",
        "beats": [
         {
-         "say": "Look at this picture: Insect pest. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Weeding between crop rows, Mulch and compost, Insect pest. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -1019,16 +1213,50 @@
           },
           {
            "o": "im",
-           "src": "x_insect",
-           "x": 360,
+           "src": "x_ag7_weeding",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Weeding between crop rows",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_soilcare",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Mulch and compost",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_insect",
+           "x": 860,
+           "y": 140,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
            "t": "Insect pest",
-           "x": 640.0,
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1157,6 +1385,68 @@
          ],
          "clear": true,
          "full": "Safe weeding: wear closed shoes and a hat; use tools correctly; do not work with your back to others who are using tools; and wash your hands after. Put the weeds in a compost heap, or use them as mulch if they do not have seeds. Do not burn weeds near crops. Do not use herbicides unless a trained adult does so according to the label."
+        },
+        {
+         "say": "Pictures for this part: Carving a javelin from a stick, Flame.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Weeding safely",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            413,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_cas_carvejav",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Carving a javelin from a stick",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_flame",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Flame",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -1558,11 +1848,32 @@
        "title": "Weeding",
        "pics": [
         {
-         "img": "ld_jembe",
-         "label": "Draw it: A hoe (jembe) and a panga",
-         "x": 50,
-         "y": 40,
-         "w": 540
+         "img": "x_ag7_weeding",
+         "label": "Weeding between crop rows",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_soilcare",
+         "label": "Mulch and compost",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_insect",
+         "label": "Insect pest",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ss_cropsanimals",
+         "label": "Early crops, animals",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1727,8 +2038,12 @@
            "cap": "Pictures: Why and how to weed",
            "imgs": [
             {
-             "img": "x_insect",
-             "cap": "Insect pest"
+             "img": "x_ag7_weeding",
+             "cap": "Weeding between crop rows"
+            },
+            {
+             "img": "x_ag7_soilcare",
+             "cap": "Mulch and compost"
             }
            ]
           },
@@ -1754,8 +2069,12 @@
            "cap": "Pictures: Weeding safely",
            "imgs": [
             {
-             "img": "x_insect",
-             "cap": "Insect pest"
+             "img": "x_cas_carvejav",
+             "cap": "Carving a javelin from a stick"
+            },
+            {
+             "img": "x_flame",
+             "cap": "Flame"
             }
            ]
           },
@@ -1906,6 +2225,85 @@
        "title": "Earthing-up and Appreciating Management Practices",
        "beats": [
         {
+         "say": "Look at these pictures: Weeding between crop rows, Giving an opinion, Maize. They show real examples that connect to this topic.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Earthing-up and Appreciating Management Practices",
+           "x": 60,
+           "y": 74,
+           "s": 50,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            1209,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_weeding",
+           "x": 20,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Weeding between crop rows",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_opinion",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Giving an opinion",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_maize",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Maize",
+           "x": 1060.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "Earthing-up means heaping soil around the base of the crop plants. It is done on crops such as potatoes, maize and beans. In potatoes it covers the tubers so they do not turn green from sunlight, and protects them from pests.",
          "ops": [
           {
@@ -2024,6 +2422,68 @@
          ],
          "clear": true,
          "full": "Each management practice has its purpose: gapping and thinning give the right plant population, weeding reduces competition, and earthing-up supports the crop and protects tubers. Together they improve the yield and quality of the crop. When you present these practices to the class, speak clearly, use pictures or a demonstration and respect others' opinions. Plant spacing and numbers link to measuring in mathematics."
+        },
+        {
+         "say": "Pictures for this part: Financial goal, Link.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Importance and presentations",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            768,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ptgoaltarget",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Financial goal",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_chain",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Link",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2425,11 +2885,32 @@
        "title": "Earthing-up and Appreciating Management Practices",
        "pics": [
         {
-         "img": "x_sun",
-         "label": "Sun",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "img": "x_ag7_weeding",
+         "label": "Weeding between crop rows",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_opinion",
+         "label": "Giving an opinion",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_ptgoaltarget",
+         "label": "Financial goal",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_treegrow",
+         "label": "Trees help us",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -2608,12 +3089,12 @@
            "cap": "Pictures: Earthing-up",
            "imgs": [
             {
-             "img": "x_sun",
-             "cap": "Sun"
+             "img": "x_ag7_weeding",
+             "cap": "Weeding between crop rows"
             },
             {
-             "img": "x_bean",
-             "cap": "Bean"
+             "img": "x_opinion",
+             "cap": "Giving an opinion"
             }
            ]
           },
@@ -2639,8 +3120,12 @@
            "cap": "Pictures: Importance and presentations",
            "imgs": [
             {
-             "img": "x_maize",
-             "cap": "Maize"
+             "img": "x_ptgoaltarget",
+             "cap": "Financial goal"
+            },
+            {
+             "img": "x_chain",
+             "cap": "Link"
             }
            ]
           },

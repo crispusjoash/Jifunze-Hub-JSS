@@ -65,7 +65,7 @@
        "title": "Sorting and Preparing Loose Coloured Articles",
        "beats": [
         {
-         "say": "Look at these pictures: Soap, Washing hands, Kitchen sink. They show real examples that connect to this topic.",
+         "say": "Look at these pictures: Washing coloured clothes, Washing hands, Kitchen sink. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -90,7 +90,7 @@
           },
           {
            "o": "im",
-           "src": "x_soap",
+           "src": "x_ag7_laundry",
            "x": 20,
            "y": 140,
            "w": 400,
@@ -98,7 +98,7 @@
           },
           {
            "o": "w",
-           "t": "Soap",
+           "t": "Washing coloured clothes",
            "x": 220.0,
            "y": 470,
            "s": 34,
@@ -262,6 +262,68 @@
          ],
          "clear": true,
          "full": "Sort before washing. Separate white, light-coloured and dark or loose coloured articles; also separate very dirty articles from lightly soiled ones. Wash loose coloured articles alone, in cold or lukewarm water, so that their dye does not stain others. Empty pockets, mend tears and fasten zips and buttons. Treat stains first: remove fresh stains with cold water and soak badly soiled items for a short time only. Use enough soap or detergent as directed."
+        },
+        {
+         "say": "Pictures for this part: Wool and knitting needles, Coarse and fine tilth.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Sorting and preparing",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            590,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_knitting",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Wool and knitting needles",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_tilth",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Coarse and fine tilth",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -687,18 +749,32 @@
        "title": "Sorting and Preparing Loose Coloured Articles",
        "pics": [
         {
-         "img": "x_handwash",
-         "label": "Washing hands",
-         "x": 20,
-         "y": 70,
-         "w": 290
+         "img": "x_ag7_laundry",
+         "label": "Washing coloured clothes",
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_kitchen",
-         "label": "Kitchen sink",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "img": "x_handwash",
+         "label": "Washing hands",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_knitting",
+         "label": "Wool and knitting needles",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_tilth",
+         "label": "Coarse and fine tilth",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -882,6 +958,10 @@
            "cap": "Pictures: What loose colour is",
            "imgs": [
             {
+             "img": "x_ag7_laundry",
+             "cap": "Washing coloured clothes"
+            },
+            {
              "img": "x_handwash",
              "cap": "Washing hands"
             }
@@ -909,12 +989,12 @@
            "cap": "Pictures: Sorting and preparing",
            "imgs": [
             {
-             "img": "x_soap",
-             "cap": "Soap"
+             "img": "x_ag7_knitting",
+             "cap": "Wool and knitting needles"
             },
             {
-             "img": "x_handwash",
-             "cap": "Washing hands"
+             "img": "x_ag7_tilth",
+             "cap": "Coarse and fine tilth"
             }
            ]
           },
@@ -1065,7 +1145,7 @@
        "title": "Washing by Kneading and Squeezing",
        "beats": [
         {
-         "say": "Look at this picture: Washing hands. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Washing coloured clothes, Soap, Washing hands. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -1090,16 +1170,50 @@
           },
           {
            "o": "im",
-           "src": "x_handwash",
-           "x": 360,
+           "src": "x_ag7_laundry",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Washing coloured clothes",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_soap",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Soap",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_handwash",
+           "x": 860,
+           "y": 140,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
            "t": "Washing hands",
-           "x": 640.0,
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1228,6 +1342,68 @@
          ],
          "clear": true,
          "full": "Rinse the article several times in clean water, kneading and squeezing, until no soap or colour comes out. A last rinse in cold water helps to keep the colour. Squeeze or wring out the water gently, without twisting hard. Use clean water, wash your hands afterwards and pour the used water carefully, for example on a tree or the garden if it has only mild soap, and not into a river or drinking water."
+        },
+        {
+         "say": "Pictures for this part: Wool and knitting needles, Framed suspended garden.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Rinsing",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            235,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_knitting",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Wool and knitting needles",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_suspgarden",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Framed suspended garden",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -1645,11 +1821,32 @@
        "title": "Washing by Kneading and Squeezing",
        "pics": [
         {
-         "img": "x_handwash",
-         "label": "Washing hands",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "img": "x_ag7_laundry",
+         "label": "Washing coloured clothes",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_soap",
+         "label": "Soap",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_runner",
+         "label": "Person running",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_knitting",
+         "label": "Wool and knitting needles",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1804,8 +2001,12 @@
            "cap": "Pictures: Washing",
            "imgs": [
             {
-             "img": "x_handwash",
-             "cap": "Washing hands"
+             "img": "x_ag7_laundry",
+             "cap": "Washing coloured clothes"
+            },
+            {
+             "img": "x_soap",
+             "cap": "Soap"
             }
            ]
           },
@@ -1831,8 +2032,12 @@
            "cap": "Pictures: Rinsing",
            "imgs": [
             {
-             "img": "x_soap",
-             "cap": "Soap"
+             "img": "x_ag7_knitting",
+             "cap": "Wool and knitting needles"
+            },
+            {
+             "img": "x_ag7_suspgarden",
+             "cap": "Framed suspended garden"
             }
            ]
           },
@@ -1983,6 +2188,85 @@
        "title": "Drying, Finishing and Taking Responsibility",
        "beats": [
         {
+         "say": "Look at these pictures: Washing coloured clothes, Sun, Using a computer. They show real examples that connect to this topic.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Drying, Finishing and Taking Responsibility",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            1149,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_laundry",
+           "x": 20,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Washing coloured clothes",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_sun",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Sun",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ptcomputertask",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Using a computer",
+           "x": 1060.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "Dry loose coloured articles in the shade, not in direct strong sunlight, which fades the colour. Turn them inside out, hang them on a clean line, spread them straight, and do not leave them in a damp heap.",
          "ops": [
           {
@@ -2101,6 +2385,68 @@
          ],
          "clear": true,
          "full": "Finishing includes ironing, folding and storing. Iron coloured cotton on the wrong side, using a moderate heat and the iron's setting for the cloth, while the cloth is slightly damp. Keep the iron cord and the hot iron away from children, put it on its heel when you pause and unplug it when done. Fold the clothes neatly and store them in a clean, dry place. Share the tasks at home and school, and be responsible for your own clothes: laundering keeps us healthy and presentable."
+        },
+        {
+         "say": "Pictures for this part: Characters and setting, Clock.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Finishing",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            286,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_characards",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Characters and setting",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_clock",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Clock",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2494,11 +2840,32 @@
        "title": "Drying, Finishing and Taking Responsibility",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_ag7_laundry",
+         "label": "Washing coloured clothes",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_sun",
+         "label": "Sun",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_knitting",
+         "label": "Wool and knitting needles",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_treegrow",
+         "label": "Trees help us",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -2676,6 +3043,22 @@
            "p": "<b>Drying.</b> Dry loose coloured articles in the shade, not in direct strong sunlight, which fades the colour. Turn them inside out, hang them on a clean line, spread them straight, and do not leave them in a damp heap. Dry them away from dust and animals. Clothes must be fully dry before they are stored, otherwise they smell and grow mould. White items and underwear may be dried in the sun, because sunlight helps to kill germs."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Drying",
+           "imgs": [
+            {
+             "img": "x_ag7_laundry",
+             "cap": "Washing coloured clothes"
+            },
+            {
+             "img": "x_sun",
+             "cap": "Sun"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -2689,6 +3072,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Finishing.</b> Finishing includes ironing, folding and storing. Iron coloured cotton on the wrong side, using a moderate heat and the iron's setting for the cloth, while the cloth is slightly damp. Keep the iron cord and the hot iron away from children, put it on its heel when you pause and unplug it when done. Fold the clothes neatly and store them in a clean, dry place. Share the tasks at home and school, and be responsible for your own clothes: laundering keeps us healthy and presentable."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Finishing",
+           "imgs": [
+            {
+             "img": "x_characards",
+             "cap": "Characters and setting"
+            },
+            {
+             "img": "x_clock",
+             "cap": "Clock"
+            }
+           ]
           },
           {
            "k": "ul",

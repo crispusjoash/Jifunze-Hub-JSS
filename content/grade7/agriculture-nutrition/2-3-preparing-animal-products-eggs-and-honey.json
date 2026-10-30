@@ -65,6 +65,85 @@
        "title": "Preparing Eggs: Sorting and Grading",
        "beats": [
         {
+         "say": "Look at these pictures: Boiled eggs, Honey in a jar, Coarse and fine tilth. They show real examples that connect to this topic.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Preparing Eggs: Sorting and Grading",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            946,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_egg",
+           "x": 20,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Boiled eggs",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_honey",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Honey in a jar",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_tilth",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Coarse and fine tilth",
+           "x": 1060.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "Eggs are a good source of protein, vitamins and minerals. To prepare them for use and sale, first collect them often, at least twice a day, from clean nests. Sort them: remove cracked, dirty or misshapen eggs.",
          "ops": [
           {
@@ -183,6 +262,68 @@
          ],
          "clear": true,
          "full": "Grading is sorting eggs by size, for example small, medium and large, using a weighing scale or a grading tray. Wipe dirty eggs with a dry cloth or fine sandpaper; do not soak them in water, because the water can enter through the shell. Wash only if necessary and use them first. Always wash your hands before and after handling eggs."
+        },
+        {
+         "say": "Pictures for this part: Weighing scale, Coarse and fine tilth.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Grading and cleaning",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            565,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_scale",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Weighing scale",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_tilth",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Coarse and fine tilth",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -584,11 +725,32 @@
        "title": "Preparing Eggs: Sorting and Grading",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_ag7_egg",
+         "label": "Boiled eggs",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_honey",
+         "label": "Honey in a jar",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_tilth",
+         "label": "Coarse and fine tilth",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_veggiesteam",
+         "label": "Steaming vegetables",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -766,6 +928,22 @@
            "p": "<b>Collecting and sorting.</b> Eggs are a good source of protein, vitamins and minerals. To prepare them for use and sale, first collect them often, at least twice a day, from clean nests. Sort them: remove cracked, dirty or misshapen eggs. Check quality by candling, holding the egg in front of a bright light in a dim place. A good egg shows a small, firm yolk and clear white with a small air space. Do not use eggs with blood spots, dark shadows, cracks or a bad smell."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Collecting and sorting",
+           "imgs": [
+            {
+             "img": "x_ag7_egg",
+             "cap": "Boiled eggs"
+            },
+            {
+             "img": "x_ag7_honey",
+             "cap": "Honey in a jar"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -779,6 +957,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Grading and cleaning.</b> Grading is sorting eggs by size, for example small, medium and large, using a weighing scale or a grading tray. Wipe dirty eggs with a dry cloth or fine sandpaper; do not soak them in water, because the water can enter through the shell. Wash only if necessary and use them first. Always wash your hands before and after handling eggs."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Grading and cleaning",
+           "imgs": [
+            {
+             "img": "x_scale",
+             "cap": "Weighing scale"
+            },
+            {
+             "img": "x_ag7_tilth",
+             "cap": "Coarse and fine tilth"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -927,7 +1121,7 @@
        "title": "Packing and Storing Eggs",
        "beats": [
         {
-         "say": "Look at these pictures: Kitchen sink, Plywood layers. They show real examples that connect to this topic.",
+         "say": "Look at these pictures: Boiled eggs, Honey in a jar, Litmus paper test. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -952,16 +1146,16 @@
           },
           {
            "o": "im",
-           "src": "x_kitchen",
-           "x": 70,
+           "src": "x_ag7_egg",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Kitchen sink",
-           "x": 350.0,
+           "t": "Boiled eggs",
+           "x": 220.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -969,16 +1163,33 @@
           },
           {
            "o": "im",
-           "src": "x_plywood",
-           "x": 650,
+           "src": "x_ag7_honey",
+           "x": 440,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Plywood layers",
-           "x": 930.0,
+           "t": "Honey in a jar",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_s7_litmus",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Litmus paper test",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1107,6 +1318,68 @@
          ],
          "clear": true,
          "full": "Store eggs in a cool, clean, dry, well-ventilated place away from strong smells, direct sunlight and pests. A refrigerator keeps them fresh for several weeks. Label the pack with the date, use the oldest first, and if you are selling them state the size grade. Test for freshness by placing an egg in clean water: a fresh egg sinks and lies flat; an old egg stands up or floats and should not be eaten."
+        },
+        {
+         "say": "Pictures for this part: Calendar, Egg.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Storing eggs",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            362,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_calendar",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Calendar",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_egg",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Egg",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -1535,25 +1808,32 @@
        "title": "Packing and Storing Eggs",
        "pics": [
         {
-         "img": "x_kitchen",
-         "label": "Kitchen sink",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "img": "x_ag7_egg",
+         "label": "Boiled eggs",
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_plywood",
-         "label": "Plywood layers",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "img": "x_ag7_honey",
+         "label": "Honey in a jar",
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
-         "img": "x_sun",
-         "label": "Sun",
-         "x": 175,
+         "img": "x_calendar",
+         "label": "Calendar",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_hen",
+         "label": "A hen",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -1709,12 +1989,12 @@
            "cap": "Pictures: Packing eggs",
            "imgs": [
             {
-             "img": "x_kitchen",
-             "cap": "Kitchen sink"
+             "img": "x_ag7_egg",
+             "cap": "Boiled eggs"
             },
             {
-             "img": "x_plywood",
-             "cap": "Plywood layers"
+             "img": "x_ag7_honey",
+             "cap": "Honey in a jar"
             }
            ]
           },
@@ -1740,12 +2020,12 @@
            "cap": "Pictures: Storing eggs",
            "imgs": [
             {
-             "img": "x_sun",
-             "cap": "Sun"
+             "img": "x_calendar",
+             "cap": "Calendar"
             },
             {
-             "img": "x_kitchen",
-             "cap": "Kitchen sink"
+             "img": "x_egg",
+             "cap": "Egg"
             }
            ]
           },
@@ -1900,6 +2180,85 @@
        "title": "Preparing Honey",
        "beats": [
         {
+         "say": "Look at these pictures: Honey in a jar, Boiled eggs, Protective equipment. They show real examples that connect to this topic.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Preparing Honey",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            438,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_honey",
+           "x": 20,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Honey in a jar",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_egg",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Boiled eggs",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ptppekit",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Protective equipment",
+           "x": 1060.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "Honey is made by bees from nectar and stored in honeycombs in a beehive. Honey is harvested when the combs are capped with wax. A beekeeper wears protective clothing, a veil and gloves, and uses smoke to calm the bees.",
          "ops": [
           {
@@ -2018,6 +2377,68 @@
          ],
          "clear": true,
          "full": "Crushing and straining method: 1. Cut the capped combs from the frames into a clean bowl. 2. Crush the combs with a clean wooden or stainless steel spoon. 3. Pour the crushed honey into a clean cloth or sieve over a clean container and let it drip, without squeezing hard, so that wax and dirt stay behind. 4. Pour the strained honey into clean, dry, glass or food-grade containers with tight lids. 5. Label with the date and type. Keep honey in a cool place; it lasts a long time, and it should not be given to babies under one year."
+        },
+        {
+         "say": "Pictures for this part: Calendar, Broken glass and spills.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Crushing and straining",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            616,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_calendar",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Calendar",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_s7_spill",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Broken glass and spills",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2467,11 +2888,32 @@
        "title": "Preparing Honey",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_ag7_honey",
+         "label": "Honey in a jar",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_egg",
+         "label": "Boiled eggs",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_ptppekit",
+         "label": "Protective equipment",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_calendar",
+         "label": "Calendar",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -2620,6 +3062,22 @@
            "p": "<b>Harvesting honey safely.</b> Honey is made by bees from nectar and stored in honeycombs in a beehive. Honey is harvested when the combs are capped with wax. A beekeeper wears protective clothing, a veil and gloves, and uses smoke to calm the bees. Only trained, adult beekeepers should open the hive; learners watch from a safe distance because bee stings can be dangerous, especially to people who are allergic."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Harvesting honey safely",
+           "imgs": [
+            {
+             "img": "x_ag7_honey",
+             "cap": "Honey in a jar"
+            },
+            {
+             "img": "x_ag7_egg",
+             "cap": "Boiled eggs"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -2633,6 +3091,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Crushing and straining.</b> Crushing and straining method: 1. Cut the capped combs from the frames into a clean bowl. 2. Crush the combs with a clean wooden or stainless steel spoon. 3. Pour the crushed honey into a clean cloth or sieve over a clean container and let it drip, without squeezing hard, so that wax and dirt stay behind. 4. Pour the strained honey into clean, dry, glass or food-grade containers with tight lids. 5. Label with the date and type. Keep honey in a cool place; it lasts a long time, and it should not be given to babies under one year."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Crushing and straining",
+           "imgs": [
+            {
+             "img": "x_calendar",
+             "cap": "Calendar"
+            },
+            {
+             "img": "x_s7_spill",
+             "cap": "Broken glass and spills"
+            }
+           ]
           },
           {
            "k": "ul",

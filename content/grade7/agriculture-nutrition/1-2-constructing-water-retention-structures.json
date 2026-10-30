@@ -66,7 +66,7 @@
        "title": "Surface Run-off and Its Use in Gardening",
        "beats": [
         {
-         "say": "Look at these pictures: Soil layers, Rain cloud. They show real examples that connect to this topic.",
+         "say": "Look at these pictures: Surface run-off, Soil layers, Rain cloud. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -91,16 +91,33 @@
           },
           {
            "o": "im",
-           "src": "x_soil",
-           "x": 70,
+           "src": "x_ag7_runoff",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Surface run-off",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_soil",
+           "x": 440,
+           "y": 140,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
            "t": "Soil layers",
-           "x": 350.0,
+           "x": 640.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -109,15 +126,15 @@
           {
            "o": "im",
            "src": "x_raincloud",
-           "x": 650,
+           "x": 860,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
            "t": "Rain cloud",
-           "x": 930.0,
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -246,6 +263,68 @@
          ],
          "clear": true,
          "full": "Run-off can be conserved in water retention ditches and pits. A ditch or pit holds the water for a while so that it soaks into the soil and feeds the roots of the crops growing next to it. This gives crops water in dry spells, recharges the ground water, reduces floods and soil erosion, and saves the work of carrying water."
+        },
+        {
+         "say": "Pictures for this part: Trees help us, Water pan.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Why conserve run-off",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            565,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_treegrow",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Trees help us",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_waterpan",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Water pan",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -647,11 +726,32 @@
        "title": "Surface Run-off and Its Use in Gardening",
        "pics": [
         {
-         "img": "ld_water_cycle_bw",
-         "label": "Draw it: The water cycle",
-         "x": 50,
-         "y": 40,
-         "w": 540
+         "img": "x_ag7_runoff",
+         "label": "Surface run-off",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_soil",
+         "label": "Soil layers",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_treegrow",
+         "label": "Trees help us",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_waterpan",
+         "label": "Water pan",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -842,12 +942,12 @@
            "cap": "Pictures: What run-off is",
            "imgs": [
             {
-             "img": "x_soil",
-             "cap": "Soil layers"
+             "img": "x_ag7_runoff",
+             "cap": "Surface run-off"
             },
             {
-             "img": "x_raincloud",
-             "cap": "Rain cloud"
+             "img": "x_soil",
+             "cap": "Soil layers"
             }
            ]
           },
@@ -873,12 +973,12 @@
            "cap": "Pictures: Why conserve run-off",
            "imgs": [
             {
-             "img": "x_soil",
-             "cap": "Soil layers"
+             "img": "x_ag7_treegrow",
+             "cap": "Trees help us"
             },
             {
-             "img": "x_raincloud",
-             "cap": "Rain cloud"
+             "img": "x_ag7_waterpan",
+             "cap": "Water pan"
             }
            ]
           },
@@ -1029,7 +1129,7 @@
        "title": "Constructing Retention Ditches and Pits",
        "beats": [
         {
-         "say": "Look at this picture: Terraces. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Water pan, Surface run-off, Mulch and compost. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -1054,16 +1154,50 @@
           },
           {
            "o": "im",
-           "src": "x_terrace",
-           "x": 360,
+           "src": "x_ag7_waterpan",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Terraces",
+           "t": "Water pan",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_runoff",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Surface run-off",
            "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_soilcare",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Mulch and compost",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1192,6 +1326,68 @@
          ],
          "clear": true,
          "full": "A retention pit is dug where a crop will be planted. Dig a pit about 60 cm by 60 cm and 60 cm deep, with a small furrow or channel guiding run-off into it. Pile the soil on the lower side to make a bank, and mix some compost or manure with the soil you put back around the crop. Keep the pits away from buildings and keep children safe around open pits by covering or marking them. Use tools safely and work in groups."
+        },
+        {
+         "say": "Pictures for this part: Mulch and compost, Bank.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Retention pit",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            387,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_soilcare",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Mulch and compost",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_bank",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Bank",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -1625,11 +1821,32 @@
        "title": "Constructing Retention Ditches and Pits",
        "pics": [
         {
+         "img": "x_ag7_waterpan",
+         "label": "Water pan",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_runoff",
+         "label": "Surface run-off",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_soilcare",
+         "label": "Mulch and compost",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
          "img": "x_terrace",
          "label": "Terraces",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1784,8 +2001,12 @@
            "cap": "Pictures: Retention ditch",
            "imgs": [
             {
-             "img": "x_terrace",
-             "cap": "Terraces"
+             "img": "x_ag7_waterpan",
+             "cap": "Water pan"
+            },
+            {
+             "img": "x_ag7_runoff",
+             "cap": "Surface run-off"
             }
            ]
           },
@@ -1803,6 +2024,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Retention pit.</b> A retention pit is dug where a crop will be planted. Dig a pit about 60 cm by 60 cm and 60 cm deep, with a small furrow or channel guiding run-off into it. Pile the soil on the lower side to make a bank, and mix some compost or manure with the soil you put back around the crop. Keep the pits away from buildings and keep children safe around open pits by covering or marking them. Use tools safely and work in groups."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Retention pit",
+           "imgs": [
+            {
+             "img": "x_ag7_soilcare",
+             "cap": "Mulch and compost"
+            },
+            {
+             "img": "x_bank",
+             "cap": "Bank"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -1951,6 +2188,85 @@
        "title": "Establishing a Crop and Working Together",
        "beats": [
         {
+         "say": "Look at these pictures: Water pan, Surface run-off, Mulch and compost. They show real examples that connect to this topic.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Establishing a Crop and Working Together",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            1073,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_waterpan",
+           "x": 20,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Water pan",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_runoff",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Surface run-off",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_soilcare",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Mulch and compost",
+           "x": 1060.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
+        },
+        {
          "say": "Crops planted beside retention structures use the stored water. Suitable crops include banana suckers, sugarcane, Napier grass and arrowroot, which like moist soil.",
          "ops": [
           {
@@ -2069,6 +2385,68 @@
          ],
          "clear": true,
          "full": "Constructing and caring for the structures is team work. Share roles such as marking, digging, carrying and planting, help one another and keep to safety rules. Check the structures after heavy rain and repair broken banks. Using run-off protects the environment, solves the damage caused by excess water and saves water for farming."
+        },
+        {
+         "say": "Pictures for this part: Coarse and fine tilth, Planting a tree seedling.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Team work and care",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            514,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_tilth",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Coarse and fine tilth",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_treehole",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Planting a tree seedling",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2462,11 +2840,32 @@
        "title": "Establishing a Crop and Working Together",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_ag7_waterpan",
+         "label": "Water pan",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_runoff",
+         "label": "Surface run-off",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_soilcare",
+         "label": "Mulch and compost",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ag7_tilth",
+         "label": "Coarse and fine tilth",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -2620,6 +3019,22 @@
            "p": "<b>Crops for retention structures.</b> Crops planted beside retention structures use the stored water. Suitable crops include banana suckers, sugarcane, Napier grass and arrowroot, which like moist soil. Plant banana suckers in a pit with manure, sugarcane setts and Napier cuttings along the bank, and arrowroot in the wetter part. Water the crop at first, mulch with dry grass to keep the moisture, and weed regularly."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Crops for retention structures",
+           "imgs": [
+            {
+             "img": "x_ag7_waterpan",
+             "cap": "Water pan"
+            },
+            {
+             "img": "x_ag7_runoff",
+             "cap": "Surface run-off"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -2633,6 +3048,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Team work and care.</b> Constructing and caring for the structures is team work. Share roles such as marking, digging, carrying and planting, help one another and keep to safety rules. Check the structures after heavy rain and repair broken banks. Using run-off protects the environment, solves the damage caused by excess water and saves water for farming."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Team work and care",
+           "imgs": [
+            {
+             "img": "x_ag7_tilth",
+             "cap": "Coarse and fine tilth"
+            },
+            {
+             "img": "x_ag7_treehole",
+             "cap": "Planting a tree seedling"
+            }
+           ]
           },
           {
            "k": "ul",

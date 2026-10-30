@@ -54,5 +54,5 @@ def read_shared(grade, mid, t, q, steps, ans):
         if bd: return bd
     return None
 
-import figboard7b
-READERS = figboard7b.READERS + [read_shared]      # the Grade 7 only pictures first, then the shared Grade 8 / 9 readers
+import figboard7b, figboard7c
+READERS = figboard7b.READERS + figboard7c.READERS + [read_shared]      # the Grade 7 only pictures first, then the shared Grade 8 / 9 readers

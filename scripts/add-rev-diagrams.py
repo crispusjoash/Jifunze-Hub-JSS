@@ -8,7 +8,7 @@ def plain(t): return re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', ' ', t or '')).strip
 tot = {'set': 0, 'cleared': 0, 'mismatch': 0}
 for g in ('grade7', 'grade8', 'grade9'):
     for f in glob.glob(os.path.join(R, 'content', g, '*', '*-*.json')):
-        if g == 'grade7' and '%smathematics%s' % (os.sep, os.sep) in f: continue      # Grade 7 maths is finished by its own builders
+        if os.environ.get('ONLY') and os.environ['ONLY'] not in f.replace(os.sep, '/'): continue      # ONLY=grade7/mathematics limits a run to one folder
         m = json.load(open(f, encoding='utf-8'))
         if 'topics' not in m: continue
         ch = False

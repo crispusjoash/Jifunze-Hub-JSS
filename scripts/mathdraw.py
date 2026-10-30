@@ -192,6 +192,14 @@ def render(bd, path_prefix):
 
 
 # ================================================================ pictures of every step for the revision notes
+def _save(im, path):
+    import time
+    for k in range(6):      # Windows sometimes refuses a write while another process scans the folder
+        try: im.save(path, optimize=True); return
+        except OSError:
+            if k == 5: raise
+            time.sleep(0.5)
+
 def frames(bd, prefix, outdir, maxw=1000, box=None):
     """Renders the board beat by beat on a light background (ink accumulates, as on the board), crops all frames to the same tight box round the drawing,
     saves large PNGs outdir/<prefix>_<n>.png and returns [(name, short caption, longer caption)]"""
@@ -226,6 +234,6 @@ def frames(bd, prefix, outdir, maxw=1000, box=None):
                 t = __import__('mathfmt').to_text(o['t']); sz = max(o.get('s', 42), 30); fnt = f(sz * 0.95); tw = __import__('mathfmt').text_width(dr, t, fnt)
                 __import__('mathfmt').draw_text(dr, (o['x'] - (tw / 2 if o.get('k') == 'center' else 0), o['y'] - sz * 0.8), t, fnt, c)
         im = im.crop(tuple(int(v) for v in box)); sc = min(1.6, maxw / im.width); im = im.resize((int(im.width * sc), int(im.height * sc)), Image.LANCZOS)
-        name = '%s_%d' % (prefix, i); im.save(os.path.join(outdir, name + '.png'), optimize=True)
+        name = '%s_%d' % (prefix, i); _save(im, os.path.join(outdir, name + '.png'))
         say = bd['beats'][i]['say']; short = say.split('. ')[0][:60].rstrip('.') ; out.append((name, short, say))
     return out

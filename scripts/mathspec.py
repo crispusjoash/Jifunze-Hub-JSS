@@ -37,7 +37,9 @@ def _lines(lines, has_ops):
     mx = max(len(l.replace(chr(92) + 'f', '')) for l in lines)
     s = 52 if mx <= 20 else 46 if mx <= 28 else 40 if mx <= 36 else 34
     y0 = 180; n = len(lines); dy = min(int(s * 1.3), int((440 - y0) / max(1, n - 1))) if n > 1 else 0
-    if has_ops: return steps(lines, 90, 165, dy=44, s=36, colors=COLS)
+    if has_ops:
+        so = 36 if GRADE != 7 else (36 if mx <= 22 else 30 if mx <= 27 else 26 if mx <= 32 else 22 if mx <= 38 else 19)
+        return steps(lines, 60 if GRADE == 7 else 90, 165, dy=44 if GRADE != 7 else 50, s=so, colors=COLS)
     return steps(lines, 640, y0, dy=dy, s=s, colors=COLS, k='center')
 
 PLOT_MODS = ('4-2',)      # Grade 8 module whose worked examples are drawn on a Cartesian plane (Grade 9: 2-2 and 4-1, see mathmod.add_worked)
@@ -102,6 +104,9 @@ def build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani'):
         bs = []
         for j, bt in enumerate(t['beats']):
             say, hd, lines = bt[0], bt[1], bt[2]; ops = bt[3] if len(bt) > 3 else None
+            if ops is None and GRADE == 7:      # Grade 7: a drawn figure beside the text (maths7/conceptfig7.py)
+                try: ops = __import__('conceptfig7').figure(ID, i + 1, j + 1)
+                except ImportError: ops = None
             short = say
             if len(say) > 240:
                 sents = _re.split(r'(?<=[.?!])\s+', say); short = ''

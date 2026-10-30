@@ -66,7 +66,7 @@
        "title": "Elements of Weather",
        "beats": [
         {
-         "say": "Look at this picture: Rain cloud. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Elements of weather, Thermometer, Rain cloud. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -91,16 +91,50 @@
           },
           {
            "o": "im",
-           "src": "x_raincloud",
-           "x": 360,
+           "src": "x_ss_weatherel",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Elements of weather",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_thermometer",
+           "x": 440,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Thermometer",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_raincloud",
+           "x": 860,
+           "y": 140,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
            "t": "Rain cloud",
-           "x": 640.0,
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -229,6 +263,68 @@
          ],
          "clear": true,
          "full": "Each element is measured with an instrument: a thermometer measures temperature in degrees Celsius; a rain gauge measures rainfall in millimetres; a wind vane shows wind direction; an anemometer measures wind speed; a hygrometer measures humidity; a barometer measures pressure; a sunshine recorder measures hours of sunshine. These are kept in a weather station."
+        },
+        {
+         "say": "Pictures for this part: Descant recorder, Rain cloud.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Instruments",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            337,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_cas_descant",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Descant recorder",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_raincloud",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Rain cloud",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -579,11 +675,32 @@
        "title": "Elements of Weather",
        "pics": [
         {
+         "img": "x_ss_weatherel",
+         "label": "Elements of weather",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_thermometer",
+         "label": "Thermometer",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
          "img": "x_raincloud",
          "label": "Rain cloud",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_cas_descant",
+         "label": "Descant recorder",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -745,8 +862,12 @@
            "cap": "Pictures: Elements",
            "imgs": [
             {
-             "img": "x_raincloud",
-             "cap": "Rain cloud"
+             "img": "x_ss_weatherel",
+             "cap": "Elements of weather"
+            },
+            {
+             "img": "x_thermometer",
+             "cap": "Thermometer"
             }
            ]
           },
@@ -772,8 +893,8 @@
            "cap": "Pictures: Instruments",
            "imgs": [
             {
-             "img": "x_thermometer",
-             "cap": "Thermometer"
+             "img": "x_cas_descant",
+             "cap": "Descant recorder"
             },
             {
              "img": "x_raincloud",
@@ -929,7 +1050,7 @@
        "title": "Constructing Weather Instruments and a Weather Station",
        "beats": [
         {
-         "say": "Look at these pictures: Compass, Rain cloud, Tree. They show real examples that connect to this topic.",
+         "say": "Look at these pictures: Compass, Elements of weather, Rain cloud. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -971,7 +1092,7 @@
           },
           {
            "o": "im",
-           "src": "x_raincloud",
+           "src": "x_ss_weatherel",
            "x": 440,
            "y": 140,
            "w": 400,
@@ -979,7 +1100,7 @@
           },
           {
            "o": "w",
-           "t": "Rain cloud",
+           "t": "Elements of weather",
            "x": 640.0,
            "y": 470,
            "s": 34,
@@ -988,7 +1109,7 @@
           },
           {
            "o": "im",
-           "src": "x_tree",
+           "src": "x_raincloud",
            "x": 860,
            "y": 140,
            "w": 400,
@@ -996,7 +1117,7 @@
           },
           {
            "o": "w",
-           "t": "Tree",
+           "t": "Rain cloud",
            "x": 1060.0,
            "y": 470,
            "s": 34,
@@ -1128,7 +1249,7 @@
          "full": "Siting a weather station: place it in an open, level place away from buildings and trees; fence it for safety; place the thermometer in a shaded, white, ventilated box (Stevenson screen) about 1.2 m above the ground; and place the rain gauge about 30 cm above the ground, far from trees. Record readings at the same time each day."
         },
         {
-         "say": "Pictures for this part: Ball above a box.",
+         "say": "Pictures for this part: Rain cloud, Surface run-off down a slope.",
          "ops": [
           {
            "o": "w",
@@ -1153,16 +1274,33 @@
           },
           {
            "o": "im",
-           "src": "x_box",
-           "x": 360,
+           "src": "x_raincloud",
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Ball above a box",
-           "x": 640.0,
+           "t": "Rain cloud",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_runoff",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Surface run-off down a slope",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1555,23 +1693,30 @@
         {
          "img": "x_compassrose",
          "label": "Compass",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_ss_weatherel",
+         "label": "Elements of weather",
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
          "img": "x_raincloud",
          "label": "Rain cloud",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
-         "img": "x_box",
-         "label": "Ball above a box",
-         "x": 175,
+         "img": "x_s7_barmagnet",
+         "label": "Bar magnet and its poles",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -1718,8 +1863,8 @@
              "cap": "Compass"
             },
             {
-             "img": "x_raincloud",
-             "cap": "Rain cloud"
+             "img": "x_ss_weatherel",
+             "cap": "Elements of weather"
             }
            ]
           },
@@ -1745,8 +1890,12 @@
            "cap": "Pictures: Siting a weather station",
            "imgs": [
             {
-             "img": "x_box",
-             "cap": "Ball above a box"
+             "img": "x_raincloud",
+             "cap": "Rain cloud"
+            },
+            {
+             "img": "x_ag7_runoff",
+             "cap": "Surface run-off down a slope"
             }
            ]
           },
@@ -1893,7 +2042,7 @@
        "title": "Significance of Weather and Responding to It",
        "beats": [
         {
-         "say": "Look at this picture: Rain cloud. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Dressing for the weather, Rain cloud, Lightning. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -1918,16 +2067,50 @@
           },
           {
            "o": "im",
-           "src": "x_raincloud",
-           "x": 360,
+           "src": "x_ss_weatherwear",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Dressing for the weather",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_raincloud",
+           "x": 440,
+           "y": 140,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
            "t": "Rain cloud",
            "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_lightning",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Lightning",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2058,7 +2241,7 @@
          "full": "We respond appropriately: carry an umbrella and wear warm clothing when cold or rainy, wear light clothing, a hat and drink water when hot, avoid trees and open fields during lightning, avoid crossing flooded rivers and roads, drive carefully in fog and rain, and follow warnings from the weather department. Careers related to weather include meteorologist, weather forecaster and climate scientist."
         },
         {
-         "say": "Pictures for this part: Visual Arts.",
+         "say": "Pictures for this part: A scientist at work, Washing coloured clothes.",
          "ops": [
           {
            "o": "w",
@@ -2083,16 +2266,33 @@
           },
           {
            "o": "im",
-           "src": "x_careers",
-           "x": 360,
+           "src": "x_s7_scientist",
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Visual Arts",
-           "x": 640.0,
+           "t": "A scientist at work",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ag7_laundry",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Washing coloured clothes",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2467,18 +2667,32 @@
        "title": "Significance of Weather and Responding to It",
        "pics": [
         {
-         "img": "x_raincloud",
-         "label": "Rain cloud",
-         "x": 20,
-         "y": 70,
-         "w": 290
+         "img": "x_ss_weatherwear",
+         "label": "Dressing for the weather",
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_car",
-         "label": "Car",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "img": "x_raincloud",
+         "label": "Rain cloud",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_lightning",
+         "label": "Lightning",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_s7_scientist",
+         "label": "A scientist at work",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -2633,6 +2847,10 @@
            "cap": "Pictures: Significance",
            "imgs": [
             {
+             "img": "x_ss_weatherwear",
+             "cap": "Dressing for the weather"
+            },
+            {
              "img": "x_raincloud",
              "cap": "Rain cloud"
             }
@@ -2660,8 +2878,12 @@
            "cap": "Pictures: Responding to weather",
            "imgs": [
             {
-             "img": "x_careers",
-             "cap": "Visual Arts"
+             "img": "x_s7_scientist",
+             "cap": "A scientist at work"
+            },
+            {
+             "img": "x_ag7_laundry",
+             "cap": "Washing coloured clothes"
             }
            ]
           },

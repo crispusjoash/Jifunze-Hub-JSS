@@ -67,7 +67,7 @@
        "title": "Position, Shape and Size of Africa",
        "beats": [
         {
-         "say": "Look at these pictures: Compass, Cross, River. They show real examples that connect to this topic.",
+         "say": "Look at these pictures: Compass, Key features of Africa, Cross. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -109,7 +109,7 @@
           },
           {
            "o": "im",
-           "src": "x_cross",
+           "src": "x_ss_africafeatures",
            "x": 440,
            "y": 140,
            "w": 400,
@@ -117,7 +117,7 @@
           },
           {
            "o": "w",
-           "t": "Cross",
+           "t": "Key features of Africa",
            "x": 640.0,
            "y": 470,
            "s": 34,
@@ -126,7 +126,7 @@
           },
           {
            "o": "im",
-           "src": "x_river",
+           "src": "x_cross",
            "x": 860,
            "y": 140,
            "w": 400,
@@ -134,7 +134,7 @@
           },
           {
            "o": "w",
-           "t": "River",
+           "t": "Cross",
            "x": 1060.0,
            "y": 470,
            "s": 34,
@@ -264,6 +264,68 @@
          ],
          "clear": true,
          "full": "Africa is bordered by the Mediterranean Sea on the north, the Red Sea and Indian Ocean on the east, the Atlantic Ocean on the west and the meeting point of the Atlantic and Indian Oceans in the south. It is wider in the north and narrows to the south. It has 54 countries. Positive features include huge rivers, lakes, mountains, fertile land, minerals, wildlife and rich cultures."
+        },
+        {
+         "say": "Pictures for this part: Boat on the waves, Moses and the Red Sea.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Shape and countries",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            540,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_boat",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Boat on the waves",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_redsea",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Moses and the Red Sea",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -616,16 +678,30 @@
         {
          "img": "x_compassrose",
          "label": "Compass",
-         "x": 20,
-         "y": 70,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_mountain",
-         "label": "Mountain",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "img": "x_ss_africafeatures",
+         "label": "Key features of Africa",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_boat",
+         "label": "Boat on the waves",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_cross",
+         "label": "Cross",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -779,6 +855,10 @@
             {
              "img": "x_compassrose",
              "cap": "Compass"
+            },
+            {
+             "img": "x_ss_africafeatures",
+             "cap": "Key features of Africa"
             }
            ]
           },
@@ -804,12 +884,12 @@
            "cap": "Pictures: Shape and countries",
            "imgs": [
             {
-             "img": "x_cross",
-             "cap": "Cross"
+             "img": "x_boat",
+             "cap": "Boat on the waves"
             },
             {
-             "img": "x_mountain",
-             "cap": "Mountain"
+             "img": "x_redsea",
+             "cap": "Moses and the Red Sea"
             }
            ]
           },
@@ -956,7 +1036,7 @@
        "title": "Latitudes and Longitudes",
        "beats": [
         {
-         "say": "Look at these pictures: Compass, Place on a map. They show real examples that connect to this topic.",
+         "say": "Look at these pictures: Latitudes and longitudes, Compass, Bar magnet and its poles. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -981,16 +1061,16 @@
           },
           {
            "o": "im",
-           "src": "x_compassrose",
-           "x": 70,
+           "src": "x_ss_latlong",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Compass",
-           "x": 350.0,
+           "t": "Latitudes and longitudes",
+           "x": 220.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -998,16 +1078,33 @@
           },
           {
            "o": "im",
-           "src": "x_mappin",
-           "x": 650,
+           "src": "x_compassrose",
+           "x": 440,
            "y": 140,
-           "w": 560,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Place on a map",
-           "x": 930.0,
+           "t": "Compass",
+           "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_s7_barmagnet",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Bar magnet and its poles",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -1136,6 +1233,68 @@
          ],
          "clear": true,
          "full": "Longitudes are lines running from the North Pole to the South Pole. The Prime Meridian is 0° through Greenwich in London. Places east of it have east longitudes; places west have west longitudes. The 180° line is the International Date Line. To locate a place, give its latitude first and then longitude, for example Nairobi is about 1°S, 37°E."
+        },
+        {
+         "say": "Pictures for this part: Bar magnet and its poles, Sports.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Longitudes",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            311,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_s7_barmagnet",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Bar magnet and its poles",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_athlete",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Sports",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -1470,11 +1629,32 @@
        "title": "Latitudes and Longitudes",
        "pics": [
         {
-         "img": "ld_africa_map",
-         "label": "Draw it: Outline map of Africa",
-         "x": 50,
-         "y": 40,
-         "w": 540
+         "img": "x_ss_latlong",
+         "label": "Latitudes and longitudes",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_compassrose",
+         "label": "Compass",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_s7_barmagnet",
+         "label": "Bar magnet and its poles",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_athlete",
+         "label": "Sports",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1671,6 +1851,22 @@
           {
            "k": "fig",
            "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Latitudes",
+           "imgs": [
+            {
+             "img": "x_ss_latlong",
+             "cap": "Latitudes and longitudes"
+            },
+            {
+             "img": "x_compassrose",
+             "cap": "Compass"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
            "ld": 1,
            "big": true,
            "cap": "Draw it: Outline map of Africa",
@@ -1678,22 +1874,6 @@
             {
              "img": "ld_africa_map",
              "cap": "The finished drawing with labels"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Pictures: Latitudes",
-           "imgs": [
-            {
-             "img": "x_compassrose",
-             "cap": "Compass"
-            },
-            {
-             "img": "x_mappin",
-             "cap": "Place on a map"
             }
            ]
           },
@@ -1715,6 +1895,22 @@
           {
            "k": "fig",
            "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Longitudes",
+           "imgs": [
+            {
+             "img": "x_s7_barmagnet",
+             "cap": "Bar magnet and its poles"
+            },
+            {
+             "img": "x_athlete",
+             "cap": "Sports"
+            }
+           ]
+          },
+          {
+           "k": "fig",
+           "auto": 1,
            "ld": 1,
            "big": true,
            "cap": "Draw it: A bar magnet and its field",
@@ -1722,18 +1918,6 @@
             {
              "img": "ld_magnet_field",
              "cap": "The finished drawing with labels"
-            }
-           ]
-          },
-          {
-           "k": "fig",
-           "auto": 1,
-           "apic": 1,
-           "cap": "Pictures: Longitudes",
-           "imgs": [
-            {
-             "img": "x_mappin",
-             "cap": "Place on a map"
             }
            ]
           },
@@ -1880,7 +2064,7 @@
        "title": "Calculating Time",
        "beats": [
         {
-         "say": "Look at this picture: Place on a map. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Time zones, God creates the world. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -1905,16 +2089,33 @@
           },
           {
            "o": "im",
-           "src": "x_mappin",
-           "x": 360,
+           "src": "x_ss_timezones",
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
           },
           {
            "o": "w",
-           "t": "Place on a map",
-           "x": 640.0,
+           "t": "Time zones",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_creation",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "God creates the world",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2043,6 +2244,68 @@
          ],
          "clear": true,
          "full": "To find the time at another place: find the difference in longitude, divide by 15 to get hours, then add if the place is east, or subtract if west. Example: when it is 12 noon at 0° (Greenwich), it is 3 pm at 45°E, because 45 ÷ 15 = 3 hours ahead. East Africa Time is based on 45°E, which is 3 hours ahead of Greenwich. At 30°W it would be 2 hours behind, 10 am."
+        },
+        {
+         "say": "Pictures for this part: Compass, Scientific calculator.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Method",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            210,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_compassrose",
+           "x": 70,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Compass",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_calculator",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Scientific calculator",
+           "x": 930.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          }
+         ],
+         "clear": true,
+         "photo": true
         }
        ]
       },
@@ -2385,11 +2648,32 @@
        "title": "Calculating Time",
        "pics": [
         {
-         "img": "x_mappin",
-         "label": "Place on a map",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "img": "x_ss_timezones",
+         "label": "Time zones",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_creation",
+         "label": "God creates the world",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_compassrose",
+         "label": "Compass",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_calculator",
+         "label": "Scientific calculator",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -2564,8 +2848,12 @@
            "cap": "Pictures: Time and longitude",
            "imgs": [
             {
-             "img": "x_mappin",
-             "cap": "Place on a map"
+             "img": "x_ss_timezones",
+             "cap": "Time zones"
+            },
+            {
+             "img": "x_creation",
+             "cap": "God creates the world"
             }
            ]
           },
@@ -2583,6 +2871,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Method.</b> To find the time at another place: find the difference in longitude, divide by 15 to get hours, then add if the place is east, or subtract if west. Example: when it is 12 noon at 0° (Greenwich), it is 3 pm at 45°E, because 45 ÷ 15 = 3 hours ahead. East Africa Time is based on 45°E, which is 3 hours ahead of Greenwich. At 30°W it would be 2 hours behind, 10 am."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Pictures: Method",
+           "imgs": [
+            {
+             "img": "x_compassrose",
+             "cap": "Compass"
+            },
+            {
+             "img": "x_calculator",
+             "cap": "Scientific calculator"
+            }
+           ]
           },
           {
            "k": "ul",
@@ -2726,7 +3030,7 @@
        "title": "Types of Maps",
        "beats": [
         {
-         "say": "Look at this picture: Place on a map. It shows real examples that connect to this topic.",
+         "say": "Look at these pictures: Key features of Africa, Place on a map, Strands of Pre-Technical Studies. They show real examples that connect to this topic.",
          "ops": [
           {
            "o": "w",
@@ -2751,16 +3055,50 @@
           },
           {
            "o": "im",
-           "src": "x_mappin",
-           "x": 360,
+           "src": "x_ss_africafeatures",
+           "x": 20,
            "y": 140,
-           "w": 560,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Key features of Africa",
+           "x": 220.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_mappin",
+           "x": 440,
+           "y": 140,
+           "w": 400,
            "h": 290
           },
           {
            "o": "w",
            "t": "Place on a map",
            "x": 640.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ptstrands",
+           "x": 860,
+           "y": 140,
+           "w": 400,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Strands of Pre-Technical Studies",
+           "x": 1060.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -2891,7 +3229,7 @@
          "full": "A topographical map is a detailed map of a small area drawn to scale, showing natural and man-made features. A sketch map is a rough drawing of an area, not drawn to scale, to show the main features. An atlas map is in a book of maps, showing continents, countries, climate or vegetation, and may be physical, political or thematic."
         },
         {
-         "say": "Pictures for this part: A globe.",
+         "say": "Pictures for this part: Map, Diasporas on a map.",
          "ops": [
           {
            "o": "w",
@@ -2916,16 +3254,33 @@
           },
           {
            "o": "im",
-           "src": "x_globe",
-           "x": 360,
+           "src": "x_map",
+           "x": 70,
            "y": 140,
            "w": 560,
            "h": 290
           },
           {
            "o": "w",
-           "t": "A globe",
-           "x": 640.0,
+           "t": "Map",
+           "x": 350.0,
+           "y": 470,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "im",
+           "src": "x_ss_diasporadots",
+           "x": 650,
+           "y": 140,
+           "w": 560,
+           "h": 290
+          },
+          {
+           "o": "w",
+           "t": "Diasporas on a map",
+           "x": 930.0,
            "y": 470,
            "s": 34,
            "c": "yellow",
@@ -3284,18 +3639,32 @@
        "title": "Types of Maps",
        "pics": [
         {
-         "img": "x_mappin",
-         "label": "Place on a map",
-         "x": 20,
-         "y": 70,
-         "w": 290
+         "img": "x_ss_africafeatures",
+         "label": "Key features of Africa",
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_globe",
-         "label": "A globe",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "img": "x_mappin",
+         "label": "Place on a map",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_map",
+         "label": "Map",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ss_diasporadots",
+         "label": "Diasporas on a map",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -3447,6 +3816,10 @@
            "cap": "Pictures: Uses and types",
            "imgs": [
             {
+             "img": "x_ss_africafeatures",
+             "cap": "Key features of Africa"
+            },
+            {
              "img": "x_mappin",
              "cap": "Place on a map"
             }
@@ -3474,8 +3847,12 @@
            "cap": "Pictures: Description",
            "imgs": [
             {
-             "img": "x_globe",
-             "cap": "A globe"
+             "img": "x_map",
+             "cap": "Map"
+            },
+            {
+             "img": "x_ss_diasporadots",
+             "cap": "Diasporas on a map"
             }
            ]
           },

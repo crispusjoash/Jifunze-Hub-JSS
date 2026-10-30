@@ -8,7 +8,7 @@ GLOSS = [("Descriptive text", "Writing that paints a clear picture of how someth
 
 T = [
  tp("Describing Pictures of Ailments",
-    ("Look at pictures of ailments and write what you see: 他头疼。 (Tā tóuténg.) 她发烧了。 (Tā fāshāo le.) 我感冒了。 (Wǒ gǎnmào le.) 他肚子疼，很恶心。 (Tā dùzi téng, hěn ěxin.) The word 了 (le) shows a new state.", "Write what you see", "他头疼 tā tóuténg|她发烧了 tā fāshāo le|我感冒了 wǒ gǎnmào le|他肚子疼 tā dùzi téng"),
+    ("Look at pictures of ailments and write what you see: 他头疼。 (Tā tóuténg.) 她发烧了。 (Tā fāshāo le.) 我感冒了。 (Wǒ gǎnmào le.) 他肚子疼，很恶心。 (Tā dùzi téng, hěn ěxīn.) The word 了 (le) shows a new state.", "Write what you see", "他头疼 tā tóuténg|她发烧了 tā fāshāo le|我感冒了 wǒ gǎnmào le|他肚子疼 tā dùzi téng"),
     ("Fill the blanks: 我脚___。 (疼) 老师去医院___。 (看病) Then complete a story from the opening sentence 昨天我不舒服。 (Zuótiān wǒ bù shūfu.) and continue with what hurt and what you did.", "Blanks and openings", "我脚疼 wǒ jiǎo téng|老师去医院看病|start: 昨天我不舒服|add what hurt and what you did"),
     ("Sentence", [("我感冒了。 wǒ gǎnmào le", "I have a cold."), ("他头疼。 tā tóuténg", "He has a headache."), ("她发烧了。 tā fāshāo le", "She has a fever."), ("我脚疼。 wǒ jiǎo téng", "My foot hurts.")]),
     ("Picture sentences", "Write a sentence for each picture.", "Look at the picture.|Name the ailment.|Write a short sentence.|Check the characters."),

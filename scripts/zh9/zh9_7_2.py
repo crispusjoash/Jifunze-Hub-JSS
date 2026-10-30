@@ -8,7 +8,7 @@ GLOSS = [("Ailment", "A common illness or pain."), ("Silent reading", "Reading w
 
 T = [
  tp("Matching Ailments and Completing Sentences",
-    ("Read the flashcards aloud and match them with pictures: 头疼 (tóuténg, headache), 恶心 (ěxin, feeling sick), 发烧 (fāshāo, fever) and 感冒 (gǎnmào, a cold). Say the tone of each syllable clearly.", "Flashcards", "头疼 tóuténg: headache|恶心 ěxin: feeling sick|发烧 fāshāo: fever|感冒 gǎnmào: a cold"),
+    ("Read the flashcards aloud and match them with pictures: 头疼 (tóuténg, headache), 恶心 (ěxīn, feeling sick), 发烧 (fāshāo, fever) and 感冒 (gǎnmào, a cold). Say the tone of each syllable clearly.", "Flashcards", "头疼 tóuténg: headache|恶心 ěxīn: feeling sick|发烧 fāshāo: fever|感冒 gǎnmào: a cold"),
     ("Fill the gaps with the right word: 我脚___。 (Wǒ jiǎo ___.) → 疼 (téng). 老师去医院___。 (Lǎoshī qù yīyuàn ___.) → 看病 (kànbìng, see a doctor). Read the completed sentences to a partner and share the meaning.", "Fill in the gaps", "我脚疼 wǒ jiǎo téng|老师去医院看病|choose the missing word|share the meaning"),
     ("Ailment", [("头疼 tóuténg", "Headache"), ("感冒 gǎnmào", "A cold"), ("看病 kànbìng", "See a doctor"), ("脚疼 jiǎo téng", "A sore foot")]),
     ("Gap fill", "Complete the sentences.", "Read the sentence.|Find the missing word.|Write it.|Read it aloud."),

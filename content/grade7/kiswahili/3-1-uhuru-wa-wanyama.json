@@ -97,6 +97,25 @@
            "width": 4
           },
           {
+           "o": "im",
+           "src": "x_ph7_sw_simba",
+           "x": 830.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Simba",
+           "x": 995.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
+          },
+          {
            "o": "w",
            "t": "sanaa ya lugha",
            "x": 160,
@@ -154,6 +173,25 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_novela",
+           "x": 793.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Novela",
+           "x": 958.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
           },
           {
            "o": "w",
@@ -504,18 +542,32 @@
        "title": "Tanzu za Fasihi: Fasihi Andishi na Simulizi",
        "pics": [
         {
-         "img": "x_simulizi",
-         "label": "Hadithi simulizi",
-         "x": 20,
-         "y": 70,
-         "w": 290
+         "img": "x_ph7_sw_simba",
+         "label": "Simba",
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_nyimbo",
-         "label": "Nyimbo",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "img": "x_simulizi",
+         "label": "Hadithi simulizi",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_novela",
+         "label": "Novela",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_bembelezi",
+         "label": "Wimbo wa bembelezi",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -695,15 +747,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Hadithi simulizi, Novela",
+           "cap": "Simba, Hadithi simulizi",
            "imgs": [
+            {
+             "img": "x_ph7_sw_simba",
+             "cap": "Simba"
+            },
             {
              "img": "x_simulizi",
              "cap": "Hadithi simulizi"
-            },
-            {
-             "img": "x_nyimbo",
-             "cap": "Nyimbo"
             }
            ]
           },
@@ -726,15 +778,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Wimbo wa bembelezi, Vitabu",
+           "cap": "Novela, Wimbo wa bembelezi",
            "imgs": [
             {
              "img": "x_novela",
              "cap": "Novela"
             },
             {
-             "img": "x_simulizi",
-             "cap": "Hadithi simulizi"
+             "img": "x_bembelezi",
+             "cap": "Wimbo wa bembelezi"
             }
            ]
           },
@@ -901,6 +953,25 @@
            "width": 4
           },
           {
+           "o": "im",
+           "src": "x_ph7_sw_simba",
+           "x": 879.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Simba",
+           "x": 1044.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
+          },
+          {
            "o": "w",
            "t": "kitabu cha kubuni",
            "x": 160,
@@ -958,6 +1029,25 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_wahusika",
+           "x": 768.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Wahusika",
+           "x": 933.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
           },
           {
            "o": "w",
@@ -1327,11 +1417,32 @@
        "title": "Kusoma kwa Kina: Novela",
        "pics": [
         {
-         "img": "x_kisa",
-         "label": "Picha na anwani",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "img": "x_ph7_sw_simba",
+         "label": "Simba",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_novela",
+         "label": "Novela",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_books",
+         "label": "Vitabu",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_openbook",
+         "label": "Kitabu kilichofunguliwa",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1496,11 +1607,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Novela, Wahusika",
+           "cap": "Simba, Novela",
            "imgs": [
             {
-             "img": "x_kisa",
-             "cap": "Picha na anwani"
+             "img": "x_ph7_sw_simba",
+             "cap": "Simba"
+            },
+            {
+             "img": "x_novela",
+             "cap": "Novela"
             }
            ]
           },
@@ -1523,11 +1638,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Vitabu, Picha na anwani",
+           "cap": "Wahusika, Vitabu",
            "imgs": [
             {
-             "img": "x_kisa",
-             "cap": "Picha na anwani"
+             "img": "x_wahusika",
+             "cap": "Wahusika"
+            },
+            {
+             "img": "x_books",
+             "cap": "Vitabu"
             }
            ]
           },
@@ -1698,6 +1817,25 @@
            "width": 4
           },
           {
+           "o": "im",
+           "src": "x_ph7_sw_ngombe",
+           "x": 928.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Ng'ombe",
+           "x": 1093.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
+          },
+          {
            "o": "w",
            "t": "teua mada",
            "x": 160,
@@ -1755,6 +1893,25 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_kuandika",
+           "x": 842.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Kuandika",
+           "x": 1007.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
           },
           {
            "o": "w",
@@ -2151,11 +2308,32 @@
        "title": "Insha za Kubuni",
        "pics": [
         {
-         "img": "x_kisa",
-         "label": "Picha na anwani",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "img": "x_ph7_sw_ngombe",
+         "label": "Ng'ombe",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_ph7_sw_mbuzi",
+         "label": "Mbuzi",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_kuandika",
+         "label": "Kuandika",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_pencil",
+         "label": "Penseli",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -2298,11 +2476,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Vidokezo, Insha",
+           "cap": "Ng'ombe, Mbuzi",
            "imgs": [
             {
-             "img": "x_kisa",
-             "cap": "Picha na anwani"
+             "img": "x_ph7_sw_ngombe",
+             "cap": "Ng'ombe"
+            },
+            {
+             "img": "x_ph7_sw_mbuzi",
+             "cap": "Mbuzi"
             }
            ]
           },
@@ -2328,12 +2510,12 @@
            "cap": "Kuandika, Penseli",
            "imgs": [
             {
-             "img": "x_vidokezo",
-             "cap": "Vidokezo"
+             "img": "x_kuandika",
+             "cap": "Kuandika"
             },
             {
-             "img": "x_insha",
-             "cap": "Insha"
+             "img": "x_pencil",
+             "cap": "Penseli"
             }
            ]
           },
@@ -2508,6 +2690,25 @@
            "width": 4
           },
           {
+           "o": "im",
+           "src": "x_ph7_sw_ngombe",
+           "x": 756.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Ng'ombe",
+           "x": 921.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
+          },
+          {
            "o": "w",
            "t": "mnyama - wanyama",
            "x": 160,
@@ -2565,6 +2766,25 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_vitenzi",
+           "x": 866.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Vitenzi",
+           "x": 1031.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
           },
           {
            "o": "w",
@@ -2899,11 +3119,32 @@
        "title": "Nomino za Wingi na za Vitenzi-jina",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_ph7_sw_ngombe",
+         "label": "Ng'ombe",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
+         "img": "x_nomino",
+         "label": "Nomino",
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_bird",
+         "label": "Ndege",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_books",
+         "label": "Vitabu",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -3081,6 +3322,22 @@
            "p": "<b>Nomino za wingi.</b> Nomino za wingi huonyesha zaidi ya kitu kimoja. Mifano: mnyama - wanyama, mtoto - watoto, kitabu - vitabu, mti - miti, ndege - ndege. Mfano: Wanyama wana haki ya kuishi huru."
           },
           {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Ng'ombe, Nomino",
+           "imgs": [
+            {
+             "img": "x_ph7_sw_ngombe",
+             "cap": "Ng'ombe"
+            },
+            {
+             "img": "x_nomino",
+             "cap": "Nomino"
+            }
+           ]
+          },
+          {
            "k": "ul",
            "auto": 1,
            "items": [
@@ -3094,6 +3351,22 @@
            "k": "p",
            "auto": 1,
            "p": "<b>Vitenzi-jina.</b> Nomino za vitenzi-jina hutumia kitenzi kama nomino kwa kuongeza ku-. Mifano ni kulinda, kulisha, kuwinda na kucheza. Mfano: Kulinda wanyama ni wajibu wetu. Kuwinda ovyo ni kosa."
+          },
+          {
+           "k": "fig",
+           "auto": 1,
+           "apic": 1,
+           "cap": "Vitenzi, Mbuzi",
+           "imgs": [
+            {
+             "img": "x_vitenzi",
+             "cap": "Vitenzi"
+            },
+            {
+             "img": "x_ph7_sw_mbuzi",
+             "cap": "Mbuzi"
+            }
+           ]
           },
           {
            "k": "ul",

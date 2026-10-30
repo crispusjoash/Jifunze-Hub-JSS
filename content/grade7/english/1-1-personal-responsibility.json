@@ -182,6 +182,25 @@
            "width": 4
           },
           {
+           "o": "im",
+           "src": "x_mask",
+           "x": 879.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Mask",
+           "x": 1044.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
+          },
+          {
            "o": "w",
            "t": "name the person clearly",
            "x": 160,
@@ -568,23 +587,30 @@
         {
          "img": "x_intro",
          "label": "Saying who you are",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
          "img": "x_greeting",
          "label": "Greeting and introducing",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
-         "img": "x_i7morningsun",
-         "label": "Morning sun",
-         "x": 175,
+         "img": "x_mask",
+         "label": "Mask",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_bubble",
+         "label": "Conversation",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -768,12 +794,12 @@
            "cap": "Mask, Clock",
            "imgs": [
             {
-             "img": "x_intro",
-             "cap": "Saying who you are"
+             "img": "x_mask",
+             "cap": "Mask"
             },
             {
-             "img": "x_greeting",
-             "cap": "Greeting and introducing"
+             "img": "x_clock",
+             "cap": "Clock"
             }
            ]
           },
@@ -945,7 +971,7 @@
           },
           {
            "o": "im",
-           "src": "x_readerkid",
+           "src": "x_ph7_en_oldbook",
            "x": 916.0,
            "y": 158,
            "w": 330,
@@ -954,7 +980,7 @@
           },
           {
            "o": "w",
-           "t": "A learner reading",
+           "t": "An old storybook",
            "x": 1081.0,
            "y": 479,
            "s": 28,
@@ -1024,7 +1050,7 @@
           },
           {
            "o": "im",
-           "src": "x_ptcasestudy",
+           "src": "x_ph7_pt_setsquare",
            "x": 756.0,
            "y": 158,
            "w": 330,
@@ -1033,7 +1059,7 @@
           },
           {
            "o": "w",
-           "t": "Case study",
+           "t": "A set square",
            "x": 921.0,
            "y": 479,
            "s": 28,
@@ -1402,18 +1428,32 @@
        "title": "Extensive Reading: Independent Reading",
        "pics": [
         {
+         "img": "x_ph7_en_oldbook",
+         "label": "An old storybook",
+         "x": 30,
+         "y": 26,
+         "w": 260
+        },
+        {
          "img": "x_readerkid",
          "label": "A learner reading",
-         "x": 20,
-         "y": 70,
-         "w": 290
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_newspaper",
+         "label": "Newspaper",
+         "x": 30,
+         "y": 247,
+         "w": 260
         },
         {
          "img": "x_ptdatalock",
          "label": "Protecting personal data",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -1562,8 +1602,12 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "A learner reading, A shelf of books",
+           "cap": "An old storybook, A learner reading",
            "imgs": [
+            {
+             "img": "x_ph7_en_oldbook",
+             "cap": "An old storybook"
+            },
             {
              "img": "x_readerkid",
              "cap": "A learner reading"
@@ -1590,8 +1634,12 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Case study, Combined shape",
+           "cap": "A set square, Case study",
            "imgs": [
+            {
+             "img": "x_ph7_pt_setsquare",
+             "cap": "A set square"
+            },
             {
              "img": "x_ptcasestudy",
              "cap": "Case study"
@@ -1843,6 +1891,25 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ptservicesexamples",
+           "x": 879.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Services",
+           "x": 1044.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
           },
           {
            "o": "w",
@@ -2215,23 +2282,30 @@
         {
          "img": "x_nounstag",
          "label": "Person, place, thing",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
-         "img": "x_ptlettering",
-         "label": "Letters and numbers",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "img": "x_determiners",
+         "label": "Determiners",
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
-         "img": "x_funnel",
-         "label": "From general to specific",
-         "x": 175,
+         "img": "x_flock",
+         "label": "Flock of birds",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ptservicesexamples",
+         "label": "Services",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -2385,6 +2459,10 @@
             {
              "img": "x_nounstag",
              "cap": "Person, place, thing"
+            },
+            {
+             "img": "x_determiners",
+             "cap": "Determiners"
             }
            ]
           },
@@ -2399,6 +2477,10 @@
            "apic": 1,
            "cap": "Services, Adjectives describe nouns",
            "imgs": [
+            {
+             "img": "x_ptservicesexamples",
+             "cap": "Services"
+            },
             {
              "img": "x_adjective",
              "cap": "Adjectives describe nouns"
@@ -2665,6 +2747,15 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_adjective",
+           "x": 891.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
           },
           {
            "o": "w",
@@ -3063,16 +3154,30 @@
         {
          "img": "x_trickster",
          "label": "A trickster hare",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
          "img": "x_storytell",
          "label": "Telling a story",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 350,
+         "y": 14,
+         "w": 260
+        },
+        {
+         "img": "x_adjective",
+         "label": "Adjectives describe nouns",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_balancescale",
+         "label": "Balanced scale",
+         "x": 350,
+         "y": 240,
+         "w": 260
         }
        ],
        "steps": [
@@ -3258,6 +3363,10 @@
             {
              "img": "x_adjective",
              "cap": "Adjectives describe nouns"
+            },
+            {
+             "img": "x_balancescale",
+             "cap": "Balanced scale"
             }
            ]
           },
@@ -3504,6 +3613,25 @@
            ],
            "c": "yellow",
            "width": 4
+          },
+          {
+           "o": "im",
+           "src": "x_ptdimensions",
+           "x": 842.0,
+           "y": 158,
+           "w": 330,
+           "h": 283,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Dimensioning",
+           "x": 1007.0,
+           "y": 479,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
           },
           {
            "o": "w",
@@ -3867,23 +3995,30 @@
         {
          "img": "x_neatwrite",
          "label": "Neat handwriting",
-         "x": 20,
-         "y": 20,
-         "w": 290
+         "x": 30,
+         "y": 26,
+         "w": 260
         },
         {
          "img": "x_spellcheck",
          "label": "Spelling correctly",
-         "x": 330,
-         "y": 20,
-         "w": 290
+         "x": 350,
+         "y": 14,
+         "w": 260
         },
         {
-         "img": "x_ptdimrules",
-         "label": "Neat dimensions",
-         "x": 175,
+         "img": "x_pencil",
+         "label": "Pencil",
+         "x": 30,
+         "y": 247,
+         "w": 260
+        },
+        {
+         "img": "x_ptdimensions",
+         "label": "Dimensioning",
+         "x": 350,
          "y": 240,
-         "w": 290
+         "w": 260
         }
        ],
        "steps": [
@@ -4066,6 +4201,10 @@
            "apic": 1,
            "cap": "Dimensioning, Neat dimensions",
            "imgs": [
+            {
+             "img": "x_ptdimensions",
+             "cap": "Dimensioning"
+            },
             {
              "img": "x_ptdimrules",
              "cap": "Neat dimensions"

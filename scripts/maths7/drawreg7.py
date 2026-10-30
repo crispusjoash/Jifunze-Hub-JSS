@@ -23,6 +23,7 @@ REG = {
          4: [lambda: G.circle_board(3.5), lambda: G.concentric_board(2, 4), lambda: figboard.hexagon(3)]},
  '5-1': {2: [lambda: G.picto_board([('Monday', 30), ('Tuesday', 45), ('Wednesday', 20)], 10)], 3: [D8.bar_graph], 4: [lambda: G.pie_board([('Food', 12000), ('Rent', 9000), ('Fees', 6000), ('Other', 9000)], 36000)], 5: [D8.line_graph_data]},
 }
+import drawreg7_more; drawreg7_more.merge(REG)
 # a builder that fails (a changed helper) is dropped quietly so that one broken board never stops a build; boards of one module must have different titles
 def _build(reg):
     out = {}

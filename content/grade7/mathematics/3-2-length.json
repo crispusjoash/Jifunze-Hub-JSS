@@ -2021,6 +2021,151 @@
          ]
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Adding lengths",
+       "beats": [
+        {
+         "say": "Add the metres and the centimetres separately.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Adding lengths",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            394,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "total 6 m 25 cm",
+           "x": 640,
+           "y": 150,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            160,
+            180
+           ],
+           "b": [
+            1060.0,
+            180
+           ],
+           "c": "yellow",
+           "width": 3
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "3 m 45 cm: 345.",
+         "ops": [
+          {
+           "o": "pg",
+           "pts": [
+            [
+             160,
+             220
+            ],
+            [
+             656.8,
+             220
+            ],
+            [
+             656.8,
+             300
+            ],
+            [
+             160,
+             300
+            ]
+           ],
+           "c": "blue",
+           "close": true,
+           "fill": "rgba(120,170,255,.35)"
+          },
+          {
+           "o": "w",
+           "t": "3 m 45 cm",
+           "x": 408.4,
+           "y": 270,
+           "s": 26,
+           "c": "blue",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "2 m 80 cm: 280.",
+         "ops": [
+          {
+           "o": "pg",
+           "pts": [
+            [
+             656.8,
+             220
+            ],
+            [
+             1060.0,
+             220
+            ],
+            [
+             1060.0,
+             300
+            ],
+            [
+             656.8,
+             300
+            ]
+           ],
+           "c": "orange",
+           "close": true,
+           "fill": "rgba(255,170,90,.35)"
+          },
+          {
+           "o": "w",
+           "t": "2 m 80 cm",
+           "x": 858.4,
+           "y": 270,
+           "s": 26,
+           "c": "orange",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "125 cm = 1 m 25 cm, so the total is 6 m 25 cm.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "125 cm = 1 m 25 cm, so the total is 6 m 25 cm.",
+           "x": 640,
+           "y": 380,
+           "s": 26,
+           "c": "yellow",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -2034,7 +2179,7 @@
        "title": "Operations with Length",
        "pics": [
         {
-         "img": "g7c_formula_03c00430",
+         "img": "g7m_3_2_t2_0_3",
          "label": "",
          "x": 0,
          "y": 0,
@@ -2182,6 +2327,44 @@
        "steps": [
         {
          "t": "<div class=\"wk-q\"><i>Question</i><span>A rope 7 m 50 cm long is cut into 5 equal pieces.</span><span>Find the length of each piece.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Adding lengths",
+       "pics": [
+        {
+         "img": "g7m_3_2_t2_0_3",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<ul class=\"pt\"><li>Add the metres and the centimetres separately</li></ul>",
+         "pic": "g7m_3_2_t2_0_0"
+        },
+        {
+         "t": "<ul class=\"pt\"><li>3 m 45 cm: 345</li></ul>",
+         "pic": "g7m_3_2_t2_0_1"
+        },
+        {
+         "t": "<ul class=\"pt\"><li>2 m 80 cm: 280</li></ul>",
+         "pic": "g7m_3_2_t2_0_2"
+        },
+        {
+         "t": "<ul class=\"pt\"><li>125 cm = 1 m 25 cm, so the total is 6 m 25 cm</li></ul>",
+         "pic": "g7m_3_2_t2_0_3"
         }
        ]
       }
@@ -2365,6 +2548,47 @@
             ]
            ],
            "a": "1 m 50 cm"
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How it is drawn, step by step: Adding lengths",
+         "kiq": false,
+         "b": [
+          {
+           "k": "fig",
+           "cap": "Steps 1–2",
+           "imgs": [
+            {
+             "img": "g7m_3_2_t2_0_0",
+             "cap": "Result",
+             "d": "Add the metres and the centimetres separately."
+            },
+            {
+             "img": "g7m_3_2_t2_0_1",
+             "cap": "Result",
+             "d": "3 m 45 cm: 345."
+            }
+           ],
+           "big": true
+          },
+          {
+           "k": "fig",
+           "cap": "Steps 3–4",
+           "imgs": [
+            {
+             "img": "g7m_3_2_t2_0_2",
+             "cap": "Result",
+             "d": "2 m 80 cm: 280."
+            },
+            {
+             "img": "g7m_3_2_t2_0_3",
+             "cap": "Result",
+             "d": "125 cm = 1 m 25 cm, so the total is 6 m 25 cm."
+            }
+           ],
+           "big": true
           }
          ]
         }

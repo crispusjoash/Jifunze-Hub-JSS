@@ -578,6 +578,231 @@
          ]
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Sides of a right-angled triangle",
+       "beats": [
+        {
+         "say": "Step 1. Draw the right-angled triangle. The side opposite the right angle is the hypotenuse c. Write the known sides and put a ? on the one we want.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Sides of a right-angled triangle",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            826,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "pg",
+           "pts": [
+            [
+             436.68,
+             362.03999999999996
+            ],
+            [
+             543.84,
+             362.03999999999996
+            ],
+            [
+             436.68,
+             219.16
+            ]
+           ],
+           "c": "white",
+           "close": true
+          },
+          {
+           "o": "pg",
+           "pts": [
+            [
+             459.24,
+             362.03999999999996
+            ],
+            [
+             459.24,
+             339.48
+            ],
+            [
+             436.68,
+             339.48
+            ]
+           ],
+           "c": "pink",
+           "close": false
+          },
+          {
+           "o": "w",
+           "t": "3 cm",
+           "x": 490.26,
+           "y": 395.88,
+           "s": 28.2,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "4 cm",
+           "x": 370.88,
+           "y": 290.6,
+           "s": 28.2,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "? cm",
+           "x": 546.66,
+           "y": 281.2,
+           "s": 28.2,
+           "c": "green",
+           "k": "center"
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "Step 2. Draw a square on each side. The squares have areas a², b² and c². Pythagoras says: the two small squares together are as big as the square on the hypotenuse.",
+         "ops": [
+          {
+           "o": "pg",
+           "pts": [
+            [
+             436.68,
+             362.03999999999996
+            ],
+            [
+             543.84,
+             362.03999999999996
+            ],
+            [
+             543.84,
+             469.20000000000005
+            ],
+            [
+             436.68,
+             469.20000000000005
+            ]
+           ],
+           "c": "blue",
+           "close": true,
+           "fill": "rgba(120,170,255,.35)"
+          },
+          {
+           "o": "w",
+           "t": "a²",
+           "x": 490.26,
+           "y": 426.9,
+           "s": 31.959999999999997,
+           "c": "blue",
+           "k": "center"
+          },
+          {
+           "o": "pg",
+           "pts": [
+            [
+             436.68,
+             362.03999999999996
+            ],
+            [
+             436.68,
+             219.16
+            ],
+            [
+             293.8,
+             219.16
+            ],
+            [
+             293.8,
+             362.03999999999996
+            ]
+           ],
+           "c": "orange",
+           "close": true,
+           "fill": "rgba(255,170,90,.35)"
+          },
+          {
+           "o": "w",
+           "t": "b²",
+           "x": 365.24,
+           "y": 301.88,
+           "s": 31.959999999999997,
+           "c": "orange",
+           "k": "center"
+          },
+          {
+           "o": "pg",
+           "pts": [
+            [
+             543.84,
+             362.03999999999996
+            ],
+            [
+             436.68,
+             219.16
+            ],
+            [
+             579.56,
+             112.0
+            ],
+            [
+             686.72,
+             254.88
+            ]
+           ],
+           "c": "green",
+           "close": true,
+           "fill": "rgba(120,230,150,.35)"
+          },
+          {
+           "o": "w",
+           "t": "c²",
+           "x": 561.7,
+           "y": 248.29999999999998,
+           "s": 31.959999999999997,
+           "c": "green",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "Step 3. a² + b² = c², so c² = 3² + 4² = 9 + 16 = 25, and c = √25 = 5 cm.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "c² = 9 + 16 = 25",
+           "x": 981.88,
+           "y": 202.23999999999998,
+           "s": 30.08,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "w",
+           "t": "c = 5 cm",
+           "x": 981.88,
+           "y": 258.64,
+           "s": 35.72,
+           "c": "pink",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -591,7 +816,7 @@
        "title": "Sides of a Right-Angled Triangle",
        "pics": [
         {
-         "img": "g7c_righttri_996533fb",
+         "img": "g7m_3_1_t1_0_2",
          "label": "",
          "x": 0,
          "y": 0,
@@ -703,6 +928,40 @@
        "steps": [
         {
          "t": "<div class=\"wk-q\"><i>Question</i><span>Triangle PQR has the right angle at Q.</span><span>PQ = 6 cm and QR = 8 cm.</span><span>Which side is the hypotenuse and which are the shorter sides?</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Sides of a right-angled triangle",
+       "pics": [
+        {
+         "img": "g7m_3_1_t1_0_2",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<ul class=\"pt\"><li>Step 1</li><li>Draw the <b>right-angled triangle</b></li><li>The side opposite the right angle is the <b>hypotenuse</b> c</li><li>Write the known sides and put a ?</li><li>on the one we want</li></ul>",
+         "pic": "g7m_3_1_t1_0_0"
+        },
+        {
+         "t": "<ul class=\"pt\"><li>Step 2</li><li>Draw a square on each side</li><li>The squares have areas a², b² and c²</li><li>Pythagoras says: the two small squares together are as big as the square on the <b>hypotenuse</b></li></ul>",
+         "pic": "g7m_3_1_t1_0_1"
+        },
+        {
+         "t": "<ul class=\"pt\"><li>Step 3</li><li>a² + b² = c², so c² = 3² + 4² = 9 + 16 = 25, and c = √25 = 5 cm</li></ul>",
+         "pic": "g7m_3_1_t1_0_2"
         }
        ]
       }
@@ -859,6 +1118,42 @@
             ]
            ],
            "a": "Hypotenuse PR; shorter sides PQ and QR"
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How it is drawn, step by step: Sides of a right-angled triangle",
+         "kiq": false,
+         "b": [
+          {
+           "k": "fig",
+           "cap": "Steps 1–2",
+           "imgs": [
+            {
+             "img": "g7m_3_1_t1_0_0",
+             "cap": "Step 1",
+             "d": "Step 1. Draw the right-angled triangle. The side opposite the right angle is the hypotenuse c. Write the known sides and put a ? on the one we want."
+            },
+            {
+             "img": "g7m_3_1_t1_0_1",
+             "cap": "Step 2",
+             "d": "Step 2. Draw a square on each side. The squares have areas a², b² and c². Pythagoras says: the two small squares together are as big as the square on the hypotenuse."
+            }
+           ],
+           "big": true
+          },
+          {
+           "k": "fig",
+           "cap": "Steps 3–3",
+           "imgs": [
+            {
+             "img": "g7m_3_1_t1_0_2",
+             "cap": "Step 3",
+             "d": "Step 3. a² + b² = c², so c² = 3² + 4² = 9 + 16 = 25, and c = √25 = 5 cm."
+            }
+           ],
+           "big": true
           }
          ]
         }
@@ -5678,32 +5973,238 @@
       },
       {
        "type": "npad",
-       "title": "Drawing example 4: The Pythagorean relationship",
-       "pics": [
-        {
-         "img": "g7m_3_1_t3_0_2",
-         "label": "",
-         "x": 0,
-         "y": 0,
-         "w": 400
-        },
-        {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 0,
-         "y": 0,
-         "w": 96
-        }
-       ],
+       "title": "Worked example 1 of 7",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 1 of 7",
+        "diagram": "g7c_righttri_996533fb",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "x + 9 − 9 = 20 − 9",
+          "why": "Subtract 9 from both sides."
+         },
+         {
+          "line": "x = 11",
+          "why": "Simplify."
+         },
+         {
+          "line": "Check: 11 + 9 = 20",
+          "why": "It balances."
+         }
+        ],
+        "answer": "x = 11"
+       },
        "steps": [
         {
-         "t": "<h4>The Pythagorean relationship</h4><ul class=\"pt\"><li>Step 1</li><li>Draw the <b>right-angled triangle</b></li><li>The side opposite the right angle is the <b>hypotenuse</b> c</li><li>Write the known sides and put a ?</li><li>on the one we want</li></ul>"
-        },
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Solve x + 9 = 20.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 2 of 7",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 2 of 7",
+        "diagram": "g7c_righttri_996533fb",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "3x = 19 − 4",
+          "why": "Subtract 4 from both sides."
+         },
+         {
+          "line": "3x = 15",
+          "why": "Simplify."
+         },
+         {
+          "line": "x = 15 ÷ 3",
+          "why": "Divide both sides by 3."
+         },
+         {
+          "line": "x = 5",
+          "why": "The answer."
+         }
+        ],
+        "answer": "x = 5"
+       },
+       "steps": [
         {
-         "t": "<ul class=\"pt\"><li>Step 2</li><li>Draw a square on each side</li><li>The squares have areas a², b² and c²</li><li>Pythagoras says: the two small squares together are as big as the square on the <b>hypotenuse</b></li></ul>"
-        },
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Solve 3x + 4 = 19.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 3 of 7",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 3 of 7",
+        "diagram": "g7c_righttri_996533fb",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "4x − 2x = 8 + 6",
+          "why": "Collect x terms on one side."
+         },
+         {
+          "line": "2x = 14",
+          "why": "Simplify."
+         },
+         {
+          "line": "x = 7",
+          "why": "Divide by 2."
+         }
+        ],
+        "answer": "x = 7"
+       },
+       "steps": [
         {
-         "t": "<ul class=\"pt\"><li>Step 3</li><li>a² + b² = c², so c² = 6² + 8² = 36 + 64 = 100, and c = √100 = 10 cm</li></ul>"
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Solve 4x − 6 = 2x + 8.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 4 of 7",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 4 of 7",
+        "diagram": "fb7_3_1_t3_3_2",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Subtract 7 from both sides",
+          "why": "The inverse of adding 7 is subtracting 7."
+         },
+         {
+          "line": "x + 7 − 7 = 15 − 7",
+          "why": "Keep the equation balanced."
+         },
+         {
+          "line": "x = 8",
+          "why": "Work out."
+         },
+         {
+          "line": "Check: 8 + 7 = 15 ✓",
+          "why": "Put the answer back."
+         }
+        ],
+        "answer": "x = 8"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Solve x + 7 = 15.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 5 of 7",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 5 of 7",
+        "diagram": "fb7_3_1_t3_4_2",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Add 5 to both sides: 3x = 21",
+          "why": "Undo the − 5 first."
+         },
+         {
+          "line": "Divide both sides by 3",
+          "why": "Undo the × 3."
+         },
+         {
+          "line": "x = 7",
+          "why": "21 ÷ 3 = 7."
+         },
+         {
+          "line": "Check: 3 × 7 − 5 = 16 ✓",
+          "why": "Check."
+         }
+        ],
+        "answer": "x = 7"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Solve 3x − 5 = 16.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 6 of 7",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 6 of 7",
+        "diagram": "fb7_3_1_t3_5_2",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Subtract 3 from both sides: x/4 = 5",
+          "why": "Undo the + 3."
+         },
+         {
+          "line": "Multiply both sides by 4",
+          "why": "Undo the ÷ 4."
+         },
+         {
+          "line": "x = 20",
+          "why": "5 × 4 = 20."
+         },
+         {
+          "line": "Check: 20 ÷ 4 + 3 = 8 ✓",
+          "why": "Check."
+         }
+        ],
+        "answer": "x = 20"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Solve x/4 + 3 = 8.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Worked example 7 of 7",
+       "wide": true,
+       "pics": [],
+       "work": {
+        "title": "Worked example 7 of 7",
+        "diagram": "fb7_3_1_t3_6_2",
+        "alabel": "Answer",
+        "steps": [
+         {
+          "line": "Subtract 3x from both sides: 2x + 2 = 10",
+          "why": "Collect the x terms on one side."
+         },
+         {
+          "line": "Subtract 2 from both sides: 2x = 8",
+          "why": "Collect the numbers on the other side."
+         },
+         {
+          "line": "Divide by 2: x = 4",
+          "why": "8 ÷ 2 = 4."
+         },
+         {
+          "line": "Check: 5 × 4 + 2 = 22 and 3 × 4 + 10 = 22 ✓",
+          "why": "Both sides are equal."
+         }
+        ],
+        "answer": "x = 4"
+       },
+       "steps": [
+        {
+         "t": "<div class=\"wk-q\"><i>Question</i><span>Solve 5x + 2 = 3x + 10.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
         }
        ]
       },

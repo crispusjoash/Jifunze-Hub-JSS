@@ -3933,6 +3933,151 @@
          ]
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Discount",
+       "beats": [
+        {
+         "say": "The marked price is split into the discount and the price paid.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Discount",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            250,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "marked price 1 500",
+           "x": 640,
+           "y": 150,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            160,
+            180
+           ],
+           "b": [
+            1060.0,
+            180
+           ],
+           "c": "yellow",
+           "width": 3
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "discount 300: 300.",
+         "ops": [
+          {
+           "o": "pg",
+           "pts": [
+            [
+             160,
+             220
+            ],
+            [
+             340.0,
+             220
+            ],
+            [
+             340.0,
+             300
+            ],
+            [
+             160,
+             300
+            ]
+           ],
+           "c": "orange",
+           "close": true,
+           "fill": "rgba(120,170,255,.35)"
+          },
+          {
+           "o": "w",
+           "t": "discount 300",
+           "x": 250.0,
+           "y": 270,
+           "s": 26,
+           "c": "orange",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "paid 1 200: 1200.",
+         "ops": [
+          {
+           "o": "pg",
+           "pts": [
+            [
+             340.0,
+             220
+            ],
+            [
+             1060.0,
+             220
+            ],
+            [
+             1060.0,
+             300
+            ],
+            [
+             340.0,
+             300
+            ]
+           ],
+           "c": "green",
+           "close": true,
+           "fill": "rgba(255,170,90,.35)"
+          },
+          {
+           "o": "w",
+           "t": "paid 1 200",
+           "x": 700.0,
+           "y": 270,
+           "s": 26,
+           "c": "green",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "20% of 1 500 = 300, so the price paid is 1 200.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "20% of 1 500 = 300, so the price paid is 1 200.",
+           "x": 640,
+           "y": 380,
+           "s": 26,
+           "c": "yellow",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -3946,7 +4091,7 @@
        "title": "Discount",
        "pics": [
         {
-         "img": "g7c_formula_8907d987",
+         "img": "g7m_3_7_t2_0_3",
          "label": "",
          "x": 0,
          "y": 0,
@@ -3962,10 +4107,12 @@
        ],
        "steps": [
         {
-         "t": "<ul class=\"pt\"><li>A <b>discount</b> is a reduction in the price of goods</li><li>Discount = marked price − selling price</li><li>A shirt marked Sh 800 is sold at Sh 700, so the discount is Sh 100</li><li>Percentage discount = discount ÷ marked price × 100 = 100 ÷ 800 × 100 = 12.5%</li></ul>"
+         "t": "<ul class=\"pt\"><li>A <b>discount</b> is a reduction in the price of goods</li><li>Discount = marked price − selling price</li><li>A shirt marked Sh 800 is sold at Sh 700, so the discount is Sh 100</li><li>Percentage discount = discount ÷ marked price × 100 = 100 ÷ 800 × 100 = 12.5%</li></ul>",
+         "pic": "g7m_3_7_t2_0_0"
         },
         {
-         "t": "<h4>Selling price</h4><ul class=\"pt\"><li>If we know the percentage <b>discount</b>, we can find the selling price</li><li>A TV marked Sh 20 000 has a 15% discount</li><li>Discount = 15% of 20 000 = 3 000</li><li>Selling price = 20 000 − 3 000 = Sh 17 000</li><li>Or SP = 85% of 20 000 = 17 000</li></ul>"
+         "t": "<h4>Selling price</h4><ul class=\"pt\"><li>If we know the percentage <b>discount</b>, we can find the selling price</li><li>A TV marked Sh 20 000 has a 15% discount</li><li>Discount = 15% of 20 000 = 3 000</li><li>Selling price = 20 000 − 3 000 = Sh 17 000</li><li>Or SP = 85% of 20 000 = 17 000</li></ul>",
+         "pic": "g7m_3_7_t2_0_2"
         }
        ]
       },
@@ -4110,7 +4257,7 @@
        "title": "Drawing example 1: Percentage of an amount",
        "pics": [
         {
-         "img": "g7c_formula_8907d987",
+         "img": "g7m_3_7_t2_0_3",
          "label": "",
          "x": 0,
          "y": 0,
@@ -4144,7 +4291,7 @@
        "title": "Drawing example 4: Percentage of an amount",
        "pics": [
         {
-         "img": "g7c_formula_8907d987",
+         "img": "g7m_3_7_t2_0_3",
          "label": "",
          "x": 0,
          "y": 0,
@@ -4170,6 +4317,44 @@
         },
         {
          "t": "<ul class=\"pt\"><li><b>Discount</b> = 15% of Ksh 3200 = 15 ÷ 100 × 3200 = Ksh 480</li><li>Selling price = 3200 − 480 = Ksh 2720</li></ul>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Discount",
+       "pics": [
+        {
+         "img": "g7m_3_7_t2_0_3",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<ul class=\"pt\"><li>The marked price is split into the <b>discount</b> and the price paid</li></ul>",
+         "pic": "g7m_3_7_t2_0_0"
+        },
+        {
+         "t": "<ul class=\"pt\"><li><b>discount</b> 300: 300</li></ul>",
+         "pic": "g7m_3_7_t2_0_1"
+        },
+        {
+         "t": "<ul class=\"pt\"><li>paid 1 200: 1200</li></ul>",
+         "pic": "g7m_3_7_t2_0_2"
+        },
+        {
+         "t": "<ul class=\"pt\"><li>20% of 1 500 = 300, so the price paid is 1 200</li></ul>",
+         "pic": "g7m_3_7_t2_0_3"
         }
        ]
       }
@@ -4365,6 +4550,47 @@
             ]
            ],
            "a": "Sh 2 720"
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How it is drawn, step by step: Discount",
+         "kiq": false,
+         "b": [
+          {
+           "k": "fig",
+           "cap": "Steps 1–2",
+           "imgs": [
+            {
+             "img": "g7m_3_7_t2_0_0",
+             "cap": "Result",
+             "d": "The marked price is split into the discount and the price paid."
+            },
+            {
+             "img": "g7m_3_7_t2_0_1",
+             "cap": "Result",
+             "d": "discount 300: 300."
+            }
+           ],
+           "big": true
+          },
+          {
+           "k": "fig",
+           "cap": "Steps 3–4",
+           "imgs": [
+            {
+             "img": "g7m_3_7_t2_0_2",
+             "cap": "Result",
+             "d": "paid 1 200: 1200."
+            },
+            {
+             "img": "g7m_3_7_t2_0_3",
+             "cap": "Result",
+             "d": "20% of 1 500 = 300, so the price paid is 1 200."
+            }
+           ],
+           "big": true
           }
          ]
         }
@@ -5098,6 +5324,151 @@
          ]
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Commission",
+       "beats": [
+        {
+         "say": "Pay = basic salary + commission.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Commission",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            298,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "total pay 27 000",
+           "x": 640,
+           "y": 150,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            160,
+            180
+           ],
+           "b": [
+            1060.0,
+            180
+           ],
+           "c": "yellow",
+           "width": 3
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "salary 15 000: 15000.",
+         "ops": [
+          {
+           "o": "pg",
+           "pts": [
+            [
+             160,
+             220
+            ],
+            [
+             660.0,
+             220
+            ],
+            [
+             660.0,
+             300
+            ],
+            [
+             160,
+             300
+            ]
+           ],
+           "c": "blue",
+           "close": true,
+           "fill": "rgba(120,170,255,.35)"
+          },
+          {
+           "o": "w",
+           "t": "salary 15 000",
+           "x": 410.0,
+           "y": 270,
+           "s": 26,
+           "c": "blue",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "commission 12 000: 12000.",
+         "ops": [
+          {
+           "o": "pg",
+           "pts": [
+            [
+             660.0,
+             220
+            ],
+            [
+             1060.0,
+             220
+            ],
+            [
+             1060.0,
+             300
+            ],
+            [
+             660.0,
+             300
+            ]
+           ],
+           "c": "orange",
+           "close": true,
+           "fill": "rgba(255,170,90,.35)"
+          },
+          {
+           "o": "w",
+           "t": "commission 12 000",
+           "x": 860.0,
+           "y": 270,
+           "s": 26,
+           "c": "orange",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "4% of 300 000 = 12 000, so the pay is Sh 27 000.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "4% of 300 000 = 12 000, so the pay is Sh 27 000.",
+           "x": 640,
+           "y": 380,
+           "s": 26,
+           "c": "yellow",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -5111,7 +5482,7 @@
        "title": "Commission",
        "pics": [
         {
-         "img": "g7c_formula_36c65670",
+         "img": "g7m_3_7_t3_0_3",
          "label": "",
          "x": 0,
          "y": 0,
@@ -5127,10 +5498,12 @@
        ],
        "steps": [
         {
-         "t": "<ul class=\"pt\"><li><b>Commission</b> is a payment to an agent for selling goods or services, usually a percentage of the sales</li><li>A salesperson earns 5% commission</li><li>If she sells goods worth Sh 80 000, her commission is 5% of 80 000 = Sh 4 000</li></ul>"
+         "t": "<ul class=\"pt\"><li><b>Commission</b> is a payment to an agent for selling goods or services, usually a percentage of the sales</li><li>A salesperson earns 5% commission</li><li>If she sells goods worth Sh 80 000, her commission is 5% of 80 000 = Sh 4 000</li></ul>",
+         "pic": "g7m_3_7_t3_0_0"
         },
         {
-         "t": "<h4>Percentage commission</h4><ul class=\"pt\"><li>Percentage <b>commission</b> = commission ÷ sales × 100</li><li>An agent who earns Sh 3 000 on sales of Sh 60 000 earns 3 000 ÷ 60 000 × 100 = 5%</li><li>Some people earn a basic salary plus commission: Sh 15 000 + 4% of Sh 100 000 = 15 000 + 4 000 = Sh 19 000</li></ul>"
+         "t": "<h4>Percentage commission</h4><ul class=\"pt\"><li>Percentage <b>commission</b> = commission ÷ sales × 100</li><li>An agent who earns Sh 3 000 on sales of Sh 60 000 earns 3 000 ÷ 60 000 × 100 = 5%</li><li>Some people earn a basic salary plus commission: Sh 15 000 + 4% of Sh 100 000 = 15 000 + 4 000 = Sh 19 000</li></ul>",
+         "pic": "g7m_3_7_t3_0_2"
         }
        ]
       },
@@ -5232,7 +5605,7 @@
        "title": "Drawing example 1: Percentage of an amount",
        "pics": [
         {
-         "img": "g7c_formula_36c65670",
+         "img": "g7m_3_7_t3_0_3",
          "label": "",
          "x": 0,
          "y": 0,
@@ -5258,6 +5631,44 @@
         },
         {
          "t": "<ul class=\"pt\"><li><b>Commission</b> = 5% of Ksh 240000 = 5 ÷ 100 × 240000 = Ksh 12000</li></ul>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Commission",
+       "pics": [
+        {
+         "img": "g7m_3_7_t3_0_3",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<ul class=\"pt\"><li>Pay = basic salary + <b>commission</b></li></ul>",
+         "pic": "g7m_3_7_t3_0_0"
+        },
+        {
+         "t": "<ul class=\"pt\"><li>salary 15 000: 15000</li></ul>",
+         "pic": "g7m_3_7_t3_0_1"
+        },
+        {
+         "t": "<ul class=\"pt\"><li><b>commission</b> 12 000: 12000</li></ul>",
+         "pic": "g7m_3_7_t3_0_2"
+        },
+        {
+         "t": "<ul class=\"pt\"><li>4% of 300 000 = 12 000, so the pay is Sh 27 000</li></ul>",
+         "pic": "g7m_3_7_t3_0_3"
         }
        ]
       }
@@ -5416,6 +5827,47 @@
             ]
            ],
            "a": "Sh 27 000"
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How it is drawn, step by step: Commission",
+         "kiq": false,
+         "b": [
+          {
+           "k": "fig",
+           "cap": "Steps 1–2",
+           "imgs": [
+            {
+             "img": "g7m_3_7_t3_0_0",
+             "cap": "Result",
+             "d": "Pay = basic salary + commission."
+            },
+            {
+             "img": "g7m_3_7_t3_0_1",
+             "cap": "Result",
+             "d": "salary 15 000: 15000."
+            }
+           ],
+           "big": true
+          },
+          {
+           "k": "fig",
+           "cap": "Steps 3–4",
+           "imgs": [
+            {
+             "img": "g7m_3_7_t3_0_2",
+             "cap": "Result",
+             "d": "commission 12 000: 12000."
+            },
+            {
+             "img": "g7m_3_7_t3_0_3",
+             "cap": "Result",
+             "d": "4% of 300 000 = 12 000, so the pay is Sh 27 000."
+            }
+           ],
+           "big": true
           }
          ]
         }
@@ -7733,6 +8185,189 @@
          ]
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Mobile money",
+       "beats": [
+        {
+         "say": "The old balance splits into what is left, what is sent and the charge.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Mobile money",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            346,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "balance before 12 400",
+           "x": 640,
+           "y": 150,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            160,
+            180
+           ],
+           "b": [
+            1060.0,
+            180
+           ],
+           "c": "yellow",
+           "width": 3
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "left 7 340: 7340.",
+         "ops": [
+          {
+           "o": "pg",
+           "pts": [
+            [
+             160,
+             220
+            ],
+            [
+             692.741935483871,
+             220
+            ],
+            [
+             692.741935483871,
+             300
+            ],
+            [
+             160,
+             300
+            ]
+           ],
+           "c": "green",
+           "close": true,
+           "fill": "rgba(120,170,255,.35)"
+          },
+          {
+           "o": "w",
+           "t": "left 7 340",
+           "x": 426.3709677419355,
+           "y": 270,
+           "s": 26,
+           "c": "green",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "sent 5 000: 5000.",
+         "ops": [
+          {
+           "o": "pg",
+           "pts": [
+            [
+             692.741935483871,
+             220
+            ],
+            [
+             1055.6451612903224,
+             220
+            ],
+            [
+             1055.6451612903224,
+             300
+            ],
+            [
+             692.741935483871,
+             300
+            ]
+           ],
+           "c": "blue",
+           "close": true,
+           "fill": "rgba(255,170,90,.35)"
+          },
+          {
+           "o": "w",
+           "t": "sent 5 000",
+           "x": 874.1935483870968,
+           "y": 270,
+           "s": 26,
+           "c": "blue",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "charge 60: 60.",
+         "ops": [
+          {
+           "o": "pg",
+           "pts": [
+            [
+             1055.6451612903224,
+             220
+            ],
+            [
+             1059.9999999999998,
+             220
+            ],
+            [
+             1059.9999999999998,
+             300
+            ],
+            [
+             1055.6451612903224,
+             300
+            ]
+           ],
+           "c": "orange",
+           "close": true,
+           "fill": "rgba(120,230,150,.35)"
+          },
+          {
+           "o": "w",
+           "t": "charge 60",
+           "x": 1057.8225806451612,
+           "y": 270,
+           "s": 26,
+           "c": "orange",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "12 400 − 5 000 − 60 = 7 340.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "12 400 − 5 000 − 60 = 7 340.",
+           "x": 640,
+           "y": 380,
+           "s": 26,
+           "c": "yellow",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -7746,7 +8381,7 @@
        "title": "Mobile Money",
        "pics": [
         {
-         "img": "g7c_formula_be9a3505",
+         "img": "g7m_3_7_t5_0_4",
          "label": "",
          "x": 0,
          "y": 0,
@@ -7867,6 +8502,48 @@
        "steps": [
         {
          "t": "<div class=\"wk-q\"><i>Question</i><span>Otieno buys airtime worth Sh 250 and pays a bill of Sh 1 850 from his mobile money account, which had Sh 4 000.</span><span>The transaction charge is Sh 11 for the bill and nothing for airtime.</span><span>Find the balance.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Mobile money",
+       "pics": [
+        {
+         "img": "g7m_3_7_t5_0_4",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<ul class=\"pt\"><li>The old balance splits into what is left, what is sent and the charge</li></ul>",
+         "pic": "g7m_3_7_t5_0_0"
+        },
+        {
+         "t": "<ul class=\"pt\"><li>left 7 340: 7340</li></ul>",
+         "pic": "g7m_3_7_t5_0_1"
+        },
+        {
+         "t": "<ul class=\"pt\"><li>sent 5 000: 5000</li></ul>",
+         "pic": "g7m_3_7_t5_0_2"
+        },
+        {
+         "t": "<ul class=\"pt\"><li>charge 60: 60</li></ul>",
+         "pic": "g7m_3_7_t5_0_3"
+        },
+        {
+         "t": "<ul class=\"pt\"><li>12 400 − 5 000 − 60 = 7 340</li></ul>",
+         "pic": "g7m_3_7_t5_0_4"
         }
        ]
       }
@@ -8036,6 +8713,59 @@
             ]
            ],
            "a": "Sh 1 889"
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How it is drawn, step by step: Mobile money",
+         "kiq": false,
+         "b": [
+          {
+           "k": "fig",
+           "cap": "Steps 1–2",
+           "imgs": [
+            {
+             "img": "g7m_3_7_t5_0_0",
+             "cap": "Result",
+             "d": "The old balance splits into what is left, what is sent and the charge."
+            },
+            {
+             "img": "g7m_3_7_t5_0_1",
+             "cap": "Result",
+             "d": "left 7 340: 7340."
+            }
+           ],
+           "big": true
+          },
+          {
+           "k": "fig",
+           "cap": "Steps 3–4",
+           "imgs": [
+            {
+             "img": "g7m_3_7_t5_0_2",
+             "cap": "Result",
+             "d": "sent 5 000: 5000."
+            },
+            {
+             "img": "g7m_3_7_t5_0_3",
+             "cap": "Result",
+             "d": "charge 60: 60."
+            }
+           ],
+           "big": true
+          },
+          {
+           "k": "fig",
+           "cap": "Steps 5–5",
+           "imgs": [
+            {
+             "img": "g7m_3_7_t5_0_4",
+             "cap": "Result",
+             "d": "12 400 − 5 000 − 60 = 7 340."
+            }
+           ],
+           "big": true
           }
          ]
         }

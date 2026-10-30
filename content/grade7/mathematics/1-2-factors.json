@@ -771,6 +771,113 @@
          ]
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Divisibility by 3",
+       "beats": [
+        {
+         "say": "Add the digits of 4 536 to get the digit sum.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Divisibility by 3",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            466,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "digit sum 4 + 5 + 3 + 6 = 18",
+           "x": 640,
+           "y": 150,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            160,
+            180
+           ],
+           "b": [
+            1060.0,
+            180
+           ],
+           "c": "yellow",
+           "width": 3
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "digit sum: 18.",
+         "ops": [
+          {
+           "o": "pg",
+           "pts": [
+            [
+             160,
+             220
+            ],
+            [
+             1060.0,
+             220
+            ],
+            [
+             1060.0,
+             300
+            ],
+            [
+             160,
+             300
+            ]
+           ],
+           "c": "blue",
+           "close": true,
+           "fill": "rgba(120,170,255,.35)"
+          },
+          {
+           "o": "w",
+           "t": "digit sum",
+           "x": 610.0,
+           "y": 270,
+           "s": 26,
+           "c": "blue",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "18 is a multiple of 3 and of 9, so 4 536 is divisible by both.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "18 is a multiple of 3 and of 9, so 4 536 is divisible by bot",
+           "x": 640,
+           "y": 380,
+           "s": 26,
+           "c": "yellow",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -784,7 +891,7 @@
        "title": "Divisibility Tests",
        "pics": [
         {
-         "img": "g7c_formula_0657a333",
+         "img": "g7m_1_2_t1_0_2",
          "label": "",
          "x": 0,
          "y": 0,
@@ -947,6 +1054,40 @@
        "steps": [
         {
          "t": "<div class=\"wk-q\"><i>Question</i><span>Without dividing, show that 1 386 is divisible by 6.</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Divisibility by 3",
+       "pics": [
+        {
+         "img": "g7m_1_2_t1_0_2",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<ul class=\"pt\"><li>Add the digits of 4 536 to get the digit sum</li></ul>",
+         "pic": "g7m_1_2_t1_0_0"
+        },
+        {
+         "t": "<ul class=\"pt\"><li>digit sum: 18</li></ul>",
+         "pic": "g7m_1_2_t1_0_1"
+        },
+        {
+         "t": "<ul class=\"pt\"><li>18 is a multiple of 3 and of 9, so 4 536 is <b>divisible</b> by both</li></ul>",
+         "pic": "g7m_1_2_t1_0_2"
         }
        ]
       }
@@ -1244,6 +1385,42 @@
             ]
            ],
            "a": "1 386 is divisible by 6"
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How it is drawn, step by step: Divisibility by 3",
+         "kiq": false,
+         "b": [
+          {
+           "k": "fig",
+           "cap": "Steps 1–2",
+           "imgs": [
+            {
+             "img": "g7m_1_2_t1_0_0",
+             "cap": "Result",
+             "d": "Add the digits of 4 536 to get the digit sum."
+            },
+            {
+             "img": "g7m_1_2_t1_0_1",
+             "cap": "Result",
+             "d": "digit sum: 18."
+            }
+           ],
+           "big": true
+          },
+          {
+           "k": "fig",
+           "cap": "Steps 3–3",
+           "imgs": [
+            {
+             "img": "g7m_1_2_t1_0_2",
+             "cap": "Result",
+             "d": "18 is a multiple of 3 and of 9, so 4 536 is divisible by both."
+            }
+           ],
+           "big": true
           }
          ]
         }
@@ -7533,6 +7710,189 @@
          ]
         }
        ]
+      },
+      {
+       "type": "board",
+       "title": "Equal pieces of rope",
+       "beats": [
+        {
+         "say": "A 36 m rope is cut into equal pieces. The greatest piece is the GCD, 12 m.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "Equal pieces of rope",
+           "x": 60,
+           "y": 74,
+           "s": 54,
+           "c": "yellow"
+          },
+          {
+           "o": "ln",
+           "a": [
+            58,
+            94
+           ],
+           "b": [
+            538,
+            98
+           ],
+           "c": "yellow",
+           "width": 4
+          },
+          {
+           "o": "w",
+           "t": "36 m of rope in pieces of the GCD",
+           "x": 640,
+           "y": 150,
+           "s": 34,
+           "c": "yellow",
+           "k": "center"
+          },
+          {
+           "o": "ln",
+           "a": [
+            160,
+            180
+           ],
+           "b": [
+            1060.0,
+            180
+           ],
+           "c": "yellow",
+           "width": 3
+          }
+         ],
+         "clear": true
+        },
+        {
+         "say": "12 m: 12 m.",
+         "ops": [
+          {
+           "o": "pg",
+           "pts": [
+            [
+             160,
+             220
+            ],
+            [
+             460.0,
+             220
+            ],
+            [
+             460.0,
+             300
+            ],
+            [
+             160,
+             300
+            ]
+           ],
+           "c": "blue",
+           "close": true,
+           "fill": "rgba(120,170,255,.35)"
+          },
+          {
+           "o": "w",
+           "t": "12 m",
+           "x": 310.0,
+           "y": 270,
+           "s": 26,
+           "c": "blue",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "12 m: 12 m.",
+         "ops": [
+          {
+           "o": "pg",
+           "pts": [
+            [
+             460.0,
+             220
+            ],
+            [
+             760.0,
+             220
+            ],
+            [
+             760.0,
+             300
+            ],
+            [
+             460.0,
+             300
+            ]
+           ],
+           "c": "orange",
+           "close": true,
+           "fill": "rgba(255,170,90,.35)"
+          },
+          {
+           "o": "w",
+           "t": "12 m",
+           "x": 610.0,
+           "y": 270,
+           "s": 26,
+           "c": "orange",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "12 m: 12 m.",
+         "ops": [
+          {
+           "o": "pg",
+           "pts": [
+            [
+             760.0,
+             220
+            ],
+            [
+             1060.0,
+             220
+            ],
+            [
+             1060.0,
+             300
+            ],
+            [
+             760.0,
+             300
+            ]
+           ],
+           "c": "green",
+           "close": true,
+           "fill": "rgba(120,230,150,.35)"
+          },
+          {
+           "o": "w",
+           "t": "12 m",
+           "x": 910.0,
+           "y": 270,
+           "s": 26,
+           "c": "green",
+           "k": "center"
+          }
+         ]
+        },
+        {
+         "say": "There are 36 ÷ 12 = 3 pieces.",
+         "ops": [
+          {
+           "o": "w",
+           "t": "There are 36 ÷ 12 = 3 pieces.",
+           "x": 640,
+           "y": 380,
+           "s": 26,
+           "c": "yellow",
+           "k": "center"
+          }
+         ]
+        }
+       ]
       }
      ]
     },
@@ -7546,7 +7906,7 @@
        "title": "Applying GCD and LCM",
        "pics": [
         {
-         "img": "g7c_formula_c16f8ca4",
+         "img": "g7m_1_2_t4_0_4",
          "label": "",
          "x": 0,
          "y": 0,
@@ -7807,6 +8167,48 @@
        "steps": [
         {
          "t": "<div class=\"wk-q\"><i>Question</i><span>A teacher has 48 pencils and 72 erasers to share equally among as many learners as possible, with none left over.</span><span>How many learners are there and what does each get?</span></div><p class=\"wk-go\"><b>Let us work through it step by step.</b></p>"
+        }
+       ]
+      },
+      {
+       "type": "npad",
+       "title": "Equal pieces of rope",
+       "pics": [
+        {
+         "img": "g7m_1_2_t4_0_4",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 400
+        },
+        {
+         "img": "char:amani:point",
+         "label": "",
+         "x": 0,
+         "y": 0,
+         "w": 96
+        }
+       ],
+       "steps": [
+        {
+         "t": "<ul class=\"pt\"><li>A 36 m rope is cut into equal pieces</li><li>The greatest piece is the <b>GCD</b>, 12 m</li></ul>",
+         "pic": "g7m_1_2_t4_0_0"
+        },
+        {
+         "t": "<ul class=\"pt\"><li>12 m: 12 m</li></ul>",
+         "pic": "g7m_1_2_t4_0_1"
+        },
+        {
+         "t": "<ul class=\"pt\"><li>12 m: 12 m</li></ul>",
+         "pic": "g7m_1_2_t4_0_2"
+        },
+        {
+         "t": "<ul class=\"pt\"><li>12 m: 12 m</li></ul>",
+         "pic": "g7m_1_2_t4_0_3"
+        },
+        {
+         "t": "<ul class=\"pt\"><li>There are 36 ÷ 12 = 3 pieces</li></ul>",
+         "pic": "g7m_1_2_t4_0_4"
         }
        ]
       }
@@ -8082,6 +8484,59 @@
             ]
            ],
            "a": "24 learners, each with 2 pencils and 3 erasers"
+          }
+         ]
+        },
+        {
+         "t": "q",
+         "h": "How it is drawn, step by step: Equal pieces of rope",
+         "kiq": false,
+         "b": [
+          {
+           "k": "fig",
+           "cap": "Steps 1–2",
+           "imgs": [
+            {
+             "img": "g7m_1_2_t4_0_0",
+             "cap": "Result",
+             "d": "A 36 m rope is cut into equal pieces. The greatest piece is the GCD, 12 m."
+            },
+            {
+             "img": "g7m_1_2_t4_0_1",
+             "cap": "Result",
+             "d": "12 m: 12 m."
+            }
+           ],
+           "big": true
+          },
+          {
+           "k": "fig",
+           "cap": "Steps 3–4",
+           "imgs": [
+            {
+             "img": "g7m_1_2_t4_0_2",
+             "cap": "Result",
+             "d": "12 m: 12 m."
+            },
+            {
+             "img": "g7m_1_2_t4_0_3",
+             "cap": "Result",
+             "d": "12 m: 12 m."
+            }
+           ],
+           "big": true
+          },
+          {
+           "k": "fig",
+           "cap": "Steps 5–5",
+           "imgs": [
+            {
+             "img": "g7m_1_2_t4_0_4",
+             "cap": "Result",
+             "d": "There are 36 ÷ 12 = 3 pieces."
+            }
+           ],
+           "big": true
           }
          ]
         }

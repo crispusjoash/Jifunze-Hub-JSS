@@ -57,7 +57,7 @@ export function create(container, hooks) {
   const cv = renderer.domElement; cv.style.cssText = 'display:block;width:100%;height:100%;touch-action:none;border-radius:6px'; container.append(cv);
 
   const scene = new Scene();
-  const bg = document.createElement('canvas'); bg.width = 4; bg.height = 256; { const c = bg.getContext('2d'), gr = c.createLinearGradient(0, 0, 0, 256); gr.addColorStop(0, '#9fb4c4'); gr.addColorStop(1, '#4b5d6b'); c.fillStyle = gr; c.fillRect(0, 0, 4, 256); }
+  const bg = document.createElement('canvas'); bg.width = 4; bg.height = 256; { const c = bg.getContext('2d'), gr = c.createLinearGradient(0, 0, 0, 256); gr.addColorStop(0, '#b7a4d6'); gr.addColorStop(1, '#4a3a6b'); c.fillStyle = gr; c.fillRect(0, 0, 4, 256); }
   const bgTex = new CanvasTexture(bg); bgTex.colorSpace = SRGBColorSpace; scene.background = bgTex;
 
   // soft studio reflections (generated, no image files)
@@ -77,9 +77,9 @@ export function create(container, hooks) {
   const rnd = (() => { let s = 7; return () => ((s = (s * 16807) % 2147483647) / 2147483647); })();
   const marble = (base, vein) => tex((c) => { c.fillStyle = base; c.fillRect(0, 0, 256, 256); c.lineWidth = 1.4; for (let i = 0; i < 9; i++) { c.strokeStyle = vein; c.globalAlpha = 0.12 + rnd() * 0.18; c.beginPath(); let x = rnd() * 256, y = 0; c.moveTo(x, y); for (let k = 0; k < 6; k++) { x += (rnd() - 0.5) * 70; y += 45; c.lineTo(x, y); } c.stroke(); } c.globalAlpha = 1; });
   const wood = (base, grain) => tex((c) => { c.fillStyle = base; c.fillRect(0, 0, 256, 256); for (let i = 0; i < 70; i++) { c.strokeStyle = grain; c.globalAlpha = 0.07 + rnd() * 0.12; c.lineWidth = 1 + rnd() * 2; const y = rnd() * 256; c.beginPath(); c.moveTo(0, y); c.bezierCurveTo(80, y + (rnd() - 0.5) * 14, 170, y + (rnd() - 0.5) * 14, 256, y + (rnd() - 0.5) * 8); c.stroke(); } c.globalAlpha = 1; });
-  const lightMat = new MeshStandardMaterial({ map: marble('#efe3c9', '#b79e74'), roughness: 0.28, metalness: 0 });
-  const darkMat = new MeshStandardMaterial({ map: marble('#5a3420', '#24100a'), roughness: 0.3, metalness: 0 });
-  const frameMat = new MeshStandardMaterial({ map: wood('#4a2a17', '#1f0e05'), roughness: 0.4, metalness: 0 });
+  const lightMat = new MeshStandardMaterial({ map: marble('#f0e4fb', '#c4a8e6'), roughness: 0.28, metalness: 0 });
+  const darkMat = new MeshStandardMaterial({ map: marble('#8a5cc4', '#4a2a78'), roughness: 0.3, metalness: 0 });
+  const frameMat = new MeshStandardMaterial({ map: wood('#3d1f66', '#1a0d33'), roughness: 0.4, metalness: 0 });
   const board = new Group(); scene.add(board);
   const tileGeo = new BoxGeometry(1, 0.2, 1), tiles = [], hl = {};
   for (let f = 0; f < 8; f++) for (let r = 0; r < 8; r++) {
@@ -87,7 +87,7 @@ export function create(container, hooks) {
   }
   const slab = new Mesh(new BoxGeometry(9.4, 0.5, 9.4), frameMat); slab.position.y = -0.4; slab.receiveShadow = true; board.add(slab);
   [[0, -4.35, 9.8, 0.62], [0, 4.35, 9.8, 0.62], [-4.35, 0, 0.62, 8.2], [4.35, 0, 0.62, 8.2]].forEach(([x, z, w, d]) => { const m = new Mesh(new BoxGeometry(w, 0.3, d), frameMat); m.position.set(x, -0.03, z); m.receiveShadow = true; m.castShadow = true; board.add(m); });
-  const table = new Mesh(new PlaneGeometry(60, 60), new MeshStandardMaterial({ color: 0x35424d, roughness: 0.8 })); table.rotation.x = -Math.PI / 2; table.position.y = -0.66; table.receiveShadow = true; scene.add(table);
+  const table = new Mesh(new PlaneGeometry(60, 60), new MeshStandardMaterial({ color: 0x3a2d55, roughness: 0.8 })); table.rotation.x = -Math.PI / 2; table.position.y = -0.66; table.receiveShadow = true; scene.add(table);
 
   // highlight overlays (one set per square, toggled)
   const ov = (c, a) => new MeshBasicMaterial({ color: c, transparent: true, opacity: a, depthWrite: false, polygonOffset: true, polygonOffsetFactor: -2 });

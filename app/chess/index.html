@@ -97,7 +97,7 @@ button { font:inherit; cursor:pointer; }
     <div id="hist"></div>
     <div class="tools">
       <button class="btn alt" id="undo">&#8630; Undo</button><button class="btn alt" id="draw">&#189; Offer draw</button>
-      <button class="btn alt" id="resign">&#9873; Resign</button><button class="btn" id="new">New game</button>
+      <button class="btn alt" id="resign">&#9873; Resign</button><button class="btn alt" id="snd">&#128266; Sound</button><button class="btn" id="new">New game</button>
     </div>
     <button class="btn alt" id="exit">&#10005; Exit chess</button>
   </div>
@@ -109,6 +109,30 @@ button { font:inherit; cursor:pointer; }
 (function () {
   'use strict';
   const $ = (s) => document.querySelector(s);
+
+  // ---------- sound effects (synthesised with Web Audio: no audio files)
+  const SND = (function () {
+    let ac = null, on = true;
+    try { on = localStorage.getItem('chess-sound') !== 'off'; } catch (e) {}
+    function ctx() { if (!ac) { try { ac = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { return null; } } if (ac.state === 'suspended') ac.resume(); return ac; }
+    function tone(f, t0, dur, type, vol, f2) {
+      const a = ctx(); if (!a) return; const o = a.createOscillator(), g2 = a.createGain(), t = a.currentTime + t0;
+      o.type = type || 'sine'; o.frequency.setValueAtTime(f, t); if (f2) o.frequency.exponentialRampToValueAtTime(f2, t + dur);
+      g2.gain.setValueAtTime(0.0001, t); g2.gain.exponentialRampToValueAtTime(vol, t + 0.006); g2.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+      o.connect(g2); g2.connect(a.destination); o.start(t); o.stop(t + dur + 0.02);
+    }
+    function knock(t0, vol, f) { tone(f || 190, t0, 0.09, 'triangle', vol, (f || 190) * 0.55); tone((f || 190) * 3.1, t0, 0.04, 'square', vol * 0.25); }
+    const fx = {
+      move() { knock(0, 0.5); }, capture() { knock(0, 0.7, 150); knock(0.07, 0.5, 120); },
+      castle() { knock(0, 0.45); knock(0.14, 0.5, 170); }, check() { knock(0, 0.5); tone(880, 0.1, 0.16, 'sine', 0.22); tone(1175, 0.2, 0.2, 'sine', 0.2); },
+      promote() { [523, 659, 784, 1047].forEach((f, i) => tone(f, i * 0.08, 0.18, 'triangle', 0.25)); },
+      win() { [523, 659, 784, 1047].forEach((f, i) => tone(f, i * 0.12, 0.3, 'triangle', 0.3)); tone(1047, 0.5, 0.6, 'sine', 0.25); },
+      lose() { [392, 330, 262].forEach((f, i) => tone(f, i * 0.2, 0.35, 'sine', 0.3)); },
+      draw() { tone(440, 0, 0.3, 'sine', 0.25); tone(440, 0.25, 0.4, 'sine', 0.2); }, start() { knock(0, 0.35); knock(0.12, 0.35, 230); },
+      illegal() { tone(140, 0, 0.14, 'sawtooth', 0.15); }
+    };
+    return { play(n) { if (on && fx[n]) { try { fx[n](); } catch (e) {} } }, get on() { return on; }, toggle() { on = !on; try { localStorage.setItem('chess-sound', on ? 'on' : 'off'); } catch (e) {} if (on) fx.move(); return on; } };
+  })();
   const LEVELS = { 1: { name: 'Easy', level: 1, randomness: 120 }, 2: { name: 'Medium', level: 3, randomness: 0 }, 3: { name: 'Hard', level: 4, randomness: 0 } };
   const PVAL = { p: 1, n: 3, b: 3, r: 5, q: 9, k: 0 }, NAME = { w: 'White', b: 'Black' };
   const img = (c, t) => `<img src="../vendor/chess/pieces/${c}${t.toUpperCase()}.svg" alt="">`;
@@ -140,7 +164,8 @@ button { font:inherit; cursor:pointer; }
   $('#flip').onclick = () => { cfg.flip = !cfg.flip; $('#flip').textContent = 'Turn the board each move: ' + (cfg.flip ? 'On' : 'Off'); $('#flip').classList.toggle('on', cfg.flip); modeUI(); };
   document.querySelectorAll('#modeseg button').forEach((b) => b.onclick = () => { cfg.mode = b.dataset.m; modeUI(); });
   function modeUI() { document.querySelectorAll('#modeseg button').forEach((b) => b.classList.toggle('on', b.dataset.m === cfg.mode)); $('#o-cpu').style.display = cfg.mode === 'cpu' ? '' : 'none'; $('#o-two').style.display = cfg.mode === 'two' ? '' : 'none'; }
-  $('#start').onclick = () => newGame(); $('#new').onclick = () => confirmBox('Start a new game?', 'The current game will be lost.', 'New game', () => newGame());
+  const sndLabel = () => { $('#snd').innerHTML = SND.on ? '&#128266; Sound' : '&#128263; Muted'; }; sndLabel(); $('#snd').onclick = () => { SND.toggle(); sndLabel(); };
+  $('#start').onclick = () => { SND.play('start'); newGame(); }; $('#new').onclick = () => confirmBox('Start a new game?', 'The current game will be lost.', 'New game', () => newGame());
   $('#exit').onclick = () => { stopThinking(); if (window.parent !== window) window.parent.postMessage({ type: 'chess-exit' }, '*'); else showMenu(); };
   function showMenu() { stopThinking(); $('#game').classList.remove('show'); $('#menu').style.display = 'flex'; }
 
@@ -224,7 +249,8 @@ button { font:inherit; cursor:pointer; }
     const m = g.move({ from, to, promotion }); if (!m) return;
     last = { from: m.from, to: m.to }; sel = null; targets = [];
     if (cfg.mode === 'two' && cfg.flip) flipped = g.turn() === 'b';
-    refresh(); if (!checkEnd()) askComputer();
+    refresh(); const ended = checkEnd();
+    if (!ended) { SND.play(m.promotion ? 'promote' : g.inCheck() ? 'check' : (m.flags.includes('k') || m.flags.includes('q')) ? 'castle' : m.captured ? 'capture' : 'move'); askComputer(); }
   }
   function checkEnd() {
     if (g.isCheckmate()) return end('Checkmate!', `${NAME[g.turn() === 'w' ? 'b' : 'w']} wins the game.`, g.turn() === 'w' ? 'b' : 'w');
@@ -235,7 +261,7 @@ button { font:inherit; cursor:pointer; }
     return false;
   }
   function end(title, msg, winner) {
-    over = true; stopThinking(); refresh();
+    over = true; stopThinking(); refresh(); SND.play(!winner ? 'draw' : (cfg.mode === 'cpu' && winner !== human) ? 'lose' : 'win');
     let line = msg; if (cfg.mode === 'cpu' && winner) line += winner === human ? ' Well done, you beat the computer!' : ' Good try! Play again to get your revenge.';
     $('#ovc').innerHTML = `<h1>${winner ? '&#127942; ' : ''}${title}</h1><p>${line}</p><div class="row"><button class="btn" id="o-new">Play again</button><button class="btn alt" id="o-view">View board</button><button class="btn alt" id="o-menu">Menu</button></div>`;
     $('#ov').classList.add('show');

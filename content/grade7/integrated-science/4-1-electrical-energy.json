@@ -99,6 +99,25 @@
            "width": 4
           },
           {
+           "o": "im",
+           "src": "x_battery",
+           "x": 1021.76,
+           "y": 197,
+           "w": 240.24,
+           "h": 206,
+           "blend": true
+          },
+          {
+           "o": "w",
+           "t": "Battery",
+           "x": 1141.88,
+           "y": 441,
+           "s": 28,
+           "c": "yellow",
+           "k": "center",
+           "blend": true
+          },
+          {
            "o": "w",
            "t": "hydro: falling water",
            "x": 160,
@@ -160,7 +179,7 @@
           },
           {
            "o": "im",
-           "src": "x_ag7_soilpoll",
+           "src": "x_ptkenyaresources",
            "x": 916.0,
            "y": 158,
            "w": 330,
@@ -169,7 +188,7 @@
           },
           {
            "o": "w",
-           "t": "Causes of soil polluti.",
+           "t": "Kenya resources",
            "x": 1081.0,
            "y": 479,
            "s": 28,
@@ -227,22 +246,22 @@
        "title": "Sources of Electricity",
        "pics": [
         {
+         "img": "x_battery",
+         "label": "Battery",
+         "x": 20,
+         "y": 20,
+         "w": 290
+        },
+        {
          "img": "x_ptkenyaresources",
          "label": "Kenya resources",
-         "x": 20,
+         "x": 330,
          "y": 20,
          "w": 290
         },
         {
          "img": "x_ag7_soilpoll",
          "label": "Causes of soil pollution",
-         "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_turbine",
-         "label": "Turbine",
          "x": 175,
          "y": 240,
          "w": 290
@@ -399,11 +418,11 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Battery, Kenya resources",
+           "cap": "Battery, Turbine",
            "imgs": [
             {
-             "img": "x_ptkenyaresources",
-             "cap": "Kenya resources"
+             "img": "x_battery",
+             "cap": "Battery"
             }
            ]
           },
@@ -411,7 +430,6 @@
            "k": "ul",
            "auto": 1,
            "items": [
-            "Battery",
             "hydro: falling water",
             "geothermal: steam from underground",
             "solar, wind, tidal and wave",
@@ -427,8 +445,12 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Causes of soil pollution, Lightning",
+           "cap": "Kenya resources, Causes of soil pollution",
            "imgs": [
+            {
+             "img": "x_ptkenyaresources",
+             "cap": "Kenya resources"
+            },
             {
              "img": "x_ag7_soilpoll",
              "cap": "Causes of soil pollution"
@@ -439,7 +461,7 @@
            "k": "ul",
            "auto": 1,
            "items": [
-            "Kenya resources",
+            "Causes of soil polluti.",
             "fossil fuels: coal, petroleum",
             "natural gas and nuclear",
             "burning fuels pollutes",
@@ -1786,7 +1808,6 @@
            "k": "ul",
            "auto": 1,
            "items": [
-            "ICT tools",
             "lighting and cooking",
             "industry and hospitals",
             "communication",

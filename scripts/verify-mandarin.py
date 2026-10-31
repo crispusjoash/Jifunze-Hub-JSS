@@ -1,5 +1,5 @@
-"""Checks every Chinese word, phrase and sentence in content/grade9/mandarin/*.json against independent sources and writes art/verify-mandarin.tsv.
-Sources: (1) the KICD Mandarin Grade 9 design text (_g7/mandarin9.txt), (2) CC-CEDICT (words, pinyin, English), (3) pypinyin (readings from Unihan and phrase data).
+"""Checks every Chinese word, phrase and sentence in content/grade7|8|9/mandarin/*.json against independent sources and writes art/verify-mandarin.tsv.
+Sources: (1) the KICD Mandarin design text of that grade (_g7/mandarin7.txt, mandarin8.txt, mandarin9.txt), (2) CC-CEDICT (words, pinyin, English), (3) pypinyin (readings from Unihan and phrase data).
 Accepted differences: erhua (儿 written as r), neutral tones, and the tone changes of 一 (yī, yí, yì) and 不 (bù, bú) before another tone.
 Usage: python scripts/verify-mandarin.py <path to cedict_ts.u8>"""
 import glob, json, os, re, sys, unicodedata
@@ -9,7 +9,11 @@ from pypinyin import pinyin, Style
 
 HERE = os.path.dirname(os.path.abspath(__file__)); R = os.path.join(HERE, '..')
 CED = sys.argv[1]
-PDF = re.sub(r'[^一-鿿]', '', open(os.path.join(R, '_g7', 'mandarin9.txt'), encoding='utf-8').read())
+PDFS = dict((g, re.sub(r'[^一-鿿]', '', open(os.path.join(R, '_g7', 'mandarin%d.txt' % g), encoding='utf-8').read())) for g in (7, 8, 9))
+sys.path.insert(0, HERE)
+from zhpy_data import SRC as _SRC
+RECOMB = dict((re.sub(r'[^一-鿿]', '', k), v) for k, v in _SRC.items())
+#  # items the specs flag as recombined from the design's own words
 
 TONEMARK = {'a': 'āáǎà', 'e': 'ēéěè', 'i': 'īíǐì', 'o': 'ōóǒò', 'u': 'ūúǔù', 'ü': 'ǖǘǚǜ'}
 def numtone(syl):
@@ -86,12 +90,12 @@ def py_expected(chars):
 BLOCK = re.compile(r'[一-鿿][一-鿿，。？！、：；…?!+/]*')
 WORD = re.compile(r"[A-Za-zāáǎàēéěèīíǐìōóǒòūúǔùǖǘǚǜü'’]+")
 def following_pinyin(text, end, nletters):
-    rest = re.sub(r'^[\s(:：\-–]+', '', text[end:]); got, letters, pos = [], 0, 0
+    rest = re.sub(r'^[\s(:：\-–…]+', '', text[end:]); got, letters, pos = [], 0, 0
     while letters < nletters:
         m = WORD.match(rest, pos)
         if not m: break
         got.append(m.group(0)); letters += len(plain_of(m.group(0))); pos = m.end()
-        pos += re.match(r'[\s,.?!;:]*', rest[pos:]).end()
+        pos += re.match(r'[\s,.?!;:…]*', rest[pos:]).end()
     return ''.join(got)
 
 def strings(o):
@@ -102,7 +106,8 @@ def strings(o):
         for v in o.values(): yield from strings(v)
 
 rows = OrderedDict()
-for f in sorted(glob.glob(os.path.join(R, 'content', 'grade9', 'mandarin', '[0-9]-[0-9]-*.json'))):
+for g, f in [(g, f) for g in (7, 8, 9) for f in sorted(glob.glob(os.path.join(R, 'content', 'grade%d' % g, 'mandarin', '[0-9]-[0-9]-*.json')))]:
+    PDF = PDFS[g]
     mod = json.load(open(f, encoding='utf-8')); b = os.path.basename(f).split('-'); mid = b[0] + '.' + b[1]
     parts = [('glossary', mod.get('glossary', [])), ('assessment', mod.get('assessment', [])), ('game', mod.get('game', []))] + [(t['id'], t) for t in mod['topics']]
     for tid, obj in parts:
@@ -110,7 +115,7 @@ for f in sorted(glob.glob(os.path.join(R, 'content', 'grade9', 'mandarin', '[0-9
             s = re.sub(r'<[^>]+>', '', s)
             for m in BLOCK.finditer(s):
                 block = m.group(0); chars = re.sub(r'[^一-鿿]', '', block)
-                key = (mid, tid, block)
+                key = (g, mid, tid, block)
                 if key in rows or not chars: continue
                 chars_ = chars.replace('儿', '') if False else chars
                 exp_syl = py_expected(chars); exp = ''.join(exp_syl)
@@ -119,7 +124,7 @@ for f in sorted(glob.glob(os.path.join(R, 'content', 'grade9', 'mandarin', '[0-9
                 first = plain_of(exp_syl[0]) if exp_syl else ''
                 has_py = bool(src) and plain_of(src).startswith(first)
                 in_pdf = chars in PDF
-                gloss = ''
+                gloss = ''; mt = None; py_ok = False
                 if has_py:
                     mt = segment_match(chars, tuple(srcl[:len(split_tone(exp))] if False else srcl))
                     # compare with pypinyin (tones allowed to differ only for neutral, 一, 不)
@@ -146,12 +151,15 @@ for f in sorted(glob.glob(os.path.join(R, 'content', 'grade9', 'mandarin', '[0-9
                     ced = ' '.join(c for c in chars); st = 'no pinyin shown at this spot (same word checked where pinyin is shown)'
                     segs = [];
                 if in_pdf: st += ' | in KICD PDF'
-                rows[key] = (mid, tid, block, src, exp, ced, gloss[:100], 'yes' if in_pdf else 'no', st)
+                nconf = (1 if in_pdf else 0) + (1 if mt else 0) + (1 if has_py and py_ok else 0)
+                sourcetxt = 'KICD design' if in_pdf else RECOMB.get(chars.replace(' ', ''), 'not in the design (dictionary-checked only)')
+                if not has_py: nconf = '-'
+                rows[key] = (str(g), mid, tid, block, src, exp, ced, gloss[:100], 'yes' if in_pdf else 'no', sourcetxt, str(nconf), st)
 
 os.makedirs(os.path.join(R, 'art'), exist_ok=True)
 with open(os.path.join(R, 'art', 'verify-mandarin.tsv'), 'w', encoding='utf-8') as o:
-    o.write('module\ttopic\tcharacters\tpinyin_in_lesson\tpinyin_pypinyin\tpinyin_cedict\tcedict_english\tin_KICD_pdf\tstatus\n')
+    o.write('grade\tmodule\ttopic\tcharacters\tpinyin_in_lesson\tpinyin_pypinyin\tpinyin_cedict\tcedict_english\tin_KICD_pdf\tsource\tconfirmations\tstatus\n')
     for r in rows.values(): o.write('\t'.join(r) + '\n')
-bad = [r for r in rows.values() if not r[8].startswith(('confirmed', 'no pinyin shown'))]
+bad = [r for r in rows.values() if not r[11].startswith(('confirmed', 'no pinyin shown'))]
 print(len(rows), 'items;', len(bad), 'need a look')
-for r in bad: print(r[0], r[1], r[2], '|', r[3], '|', r[4], '|', r[5], '|', r[8])
+for r in bad: print(r[0], r[1], r[2], r[3], '|', r[4], '|', r[5], '|', r[6], '|', r[11])

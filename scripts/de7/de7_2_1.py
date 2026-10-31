@@ -1,0 +1,9 @@
+"""German Grade 7: 2.1 Greetings: Reading"""
+from _gen import *
+
+ID, TITLE = "2-1", "Greetings: Reading"
+MOD, OUT = module_for("rd", 0, ID, TITLE)
+
+
+def module():
+    return MOD

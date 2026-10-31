@@ -784,3 +784,11 @@ sup.mj { top: -.5em; } sub.mj { top: .28em; }
 .mmat table { border-collapse: collapse; display: inline-table; }
 .mmat td { padding: .08em .4em; text-align: center; }
 .opt .mfr, .bz-btn .mfr, .ml-o .mfr, .gr-ca .mfr, button .mfr { font-size: .9em; }
+
+/* movie.js: silent Play mode for the notes cards */
+.mv-btn { position:absolute; right:14px; top:8px; z-index:20; border:0; border-radius:18px; padding:6px 16px; font:700 15px "Segoe UI",Arial; color:#fff; background:#6a1fd0; cursor:pointer; box-shadow:0 2px 6px rgba(0,0,0,.3); }
+.mv-btn.on { background:#d8453b; }
+.scene.kit.mv-in { animation:mvfade .7s ease-out; }
+@keyframes mvfade { from { opacity:0; transform:scale(1.02); } to { opacity:1; transform:none; } }
+.mv-play .kit .kp-item img { animation:mvdrift 9s ease-in-out infinite alternate; }
+@keyframes mvdrift { from { transform:scale(1); } to { transform:scale(1.07) translate(-1%,-1%); } }

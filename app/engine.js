@@ -36,6 +36,20 @@ function ribbon(p0, p1, p2, p3, w0, w1, fill) {
 }
 const RIB = `<defs><linearGradient id="rg" x1="0" x2="1"><stop offset="0" stop-color="#e9ddf6"/><stop offset=".5" stop-color="#9c70cf"/><stop offset="1" stop-color="#5B2C8F"/></linearGradient></defs>`;
 
+// long titles: shrink a label until it fits its box, and keep every node of a menu inside the page (bottom and top rows were cut off)
+function fitMenu(m) {
+  const fr = m.getBoundingClientRect(), k = (fr.width / 1014) || 1;
+  const shrink = (e, ok, min) => { let f = parseFloat(getComputedStyle(e).fontSize) || 14; while (!ok() && f > min) { f -= 0.5; e.style.fontSize = f + 'px'; } };
+  m.querySelectorAll('.leaf').forEach((d) => shrink(d, () => d.scrollHeight <= d.clientHeight + 1 && d.scrollWidth <= d.clientWidth + 1, 8));
+  const mt = m.querySelector('.maptitle'); if (mt) shrink(mt, () => mt.scrollHeight <= 150, 11);
+  const dense = [...m.querySelectorAll('.node.dense')], rowH = dense.length > 1 ? 410 / (Math.ceil(dense.length / 2) - 1) : 80;
+  m.querySelectorAll('.node .pill').forEach((p) => shrink(p, () => p.getBoundingClientRect().height / k <= (p.closest('.dense') ? rowH - 3 : 74), p.closest('.dense') ? 9 : 11));
+  m.querySelectorAll('.node').forEach((n) => {
+    const r = n.getBoundingClientRect(); let dy = 0;
+    if (r.bottom > fr.bottom - 4 * k) dy = (fr.bottom - 4 * k - r.bottom) / k; else if (r.top < fr.top + 2 * k) dy = (fr.top + 2 * k - r.top) / k;
+    if (dy) n.style.top = (parseFloat(n.style.top) + dy) + 'px';
+  });
+}
 function hubMenu({ strip, hubTitle, hubSub, nodes, foot }) {
   reset(strip); const m = el('div', 'map'); const cx = 507, cy = 262, rx = 335, ry = 168, n = nodes.length; let rib = RIB;
   const dense = n > 8, rows = Math.ceil(n / 2);
@@ -52,7 +66,7 @@ function hubMenu({ strip, hubTitle, hubSub, nodes, foot }) {
     d.innerHTML = `<div class="avatar" style="${low ? side + ';bottom:2px;left:auto;transform:none;' + (pos[k][0] < cx - 20 ? '' : 'right:auto;left:calc(100% - 6px);') : ''}">${person(nd.avatar || 'zuri', 'stand', low ? 84 : 96)}</div><div class="badge" style="left:-14px;top:-6px">${esc(nd.badge)}</div><div class="pill">${esc(nd.label)}</div><span class="tag">${esc(nd.tag || '')}</span>`;
     d.onclick = nd.onclick; m.append(d);
   });
-  if (foot) put(m, el('div', 'ret', foot.text)).onclick = foot.onclick; view.append(m);
+  if (foot) put(m, el('div', 'ret', foot.text)).onclick = foot.onclick; view.append(m); fitMenu(m);
 }
 
 // ---------- screens
@@ -107,7 +121,7 @@ function moduleMap(mod) {
     const top = y, yc = top + rowH / 2, endx = 596, st = `top:${top}px;height:${rowH}px`, two = `display:flex;align-items:center;line-height:1.15;${st}`;
     rib += ribbon(O, [O[0] + 140, O[1]], [470, yc], [endx, yc], 22, 3, 'url(#rg)') + `<circle cx="${endx}" cy="${yc}" r="5" fill="#5B2C8F"/>`;
     if (x.item) { const done = (prog[itemKey(mod, x.topic, x.item)] || {}).done; html += `<div class="leaf fadein ${done ? 'done' : ''}" style="${two};font-weight:700;color:#111;font-size:15px" data-i="${esc(x.topic.id + '/' + x.item.id)}"><span class="ico">${{ lesson: '▶', quiz: '?', game: '★' }[x.item.type] || '▶'}</span>${esc(x.title)}</div>`; }
-    else if (x.tnode) { const n = x.tnode.items.length, d = doneOf(x.tnode); html += `<div class="leaf fadein ${d === n ? 'done' : ''}" title="${esc(x.title)}" style="${two};font-weight:700;color:#111;font-size:${rowH >= 36 ? 14 : 13}px" data-tn="${esc(x.tnode.id)}"><span class="ico">▶</span><span style="display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:${rowH >= 36 ? 2 : 1};overflow:hidden">${esc(x.title)} <span style="font-weight:400;color:#666;font-size:12px">· ${d} of ${n} done</span></span></div>`; }
+    else if (x.tnode) { const n = x.tnode.items.length, d = doneOf(x.tnode); html += `<div class="leaf fadein ${d === n ? 'done' : ''}" title="${esc(x.title)}" style="${two};font-weight:700;color:#111;font-size:${rowH >= 36 ? 14 : 13}px" data-tn="${esc(x.tnode.id)}"><span class="ico">▶</span><span style="display:block;min-width:0">${esc(x.title)} <span style="font-weight:400;color:#666;font-size:12px">· ${d} of ${n} done</span></span></div>`; }
     else if (x.group) { const ts = mod.topics.filter((t) => x.group.topics.includes(t.id)), nd = ts.reduce((a, t) => a + doneOf(t), 0), ni = ts.reduce((a, t) => a + t.items.length, 0);
       html += `<div class="leaf fadein ${nd === ni ? 'done' : ''}" style="${two};font-weight:700;color:#111;font-size:15px" data-g="${esc(x.group.id)}"><span class="ico">▶</span>${esc(x.title)} <span style="font-weight:400;color:#666;font-size:12.5px">&nbsp;· ${ts.length} topics, ${nd} of ${ni} done</span></div>`; }
     else { const type = x.game ? 'game' : 'assessment', done = (prog[mod.id + ':' + type] || {}).done; html += `<div class="leaf fadein ${done ? 'done' : ''}" style="${two};font-weight:700;color:#111;font-size:15px" data-i="${type}"><span class="ico">${x.game ? '★' : '✎'}</span>${esc(x.title)}</div>`; }
@@ -122,7 +136,7 @@ function moduleMap(mod) {
     if (d.dataset.g) { ctx.group = d.dataset.g; return moduleMap(mod); }
     if (d.dataset.tn) { ctx.topic = d.dataset.tn; return moduleMap(mod); }
     const i = d.dataset.i; const found = i === 'game' ? { item: { ...mod.game, type: 'game', title: 'Module game' } } : i === 'assessment' ? { item: { ...mod.assessment, type: 'assessment', title: 'Module assessment' } } : (() => { const [tid, iid] = i.split('/'), t = mod.topics.find((q) => q.id === tid); return { item: t.items.find((q) => q.id === iid), topic: t }; })(); runItem(mod, found.topic, found.item); });   // item ids (n1, rv ...) repeat in every topic, so look up inside the clicked topic
-  view.append(m); setUI({ strip: `${mod.title} | Mindmap`, banner: '' });
+  view.append(m); fitMenu(m); setUI({ strip: `${mod.title} | Mindmap`, banner: '' });
 }
 
 const itemKey = (mod, topic, it) => mod.id + ':' + (topic ? topic.id + '/' : '') + it.id;

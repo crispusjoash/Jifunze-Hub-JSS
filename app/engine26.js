@@ -47,9 +47,16 @@
   };
   const strip = (sc, txt, ready) => { let b = sc.querySelector('.fsn-bar'); if (!b) { b = el('div', 'fsn-bar'); sc.append(b); } b.innerHTML = `<span>${txt}</span>`; b.classList.toggle('ready', !!ready); };
   const mod = () => (window.ictl && window.ictl.ctx && window.ictl.ctx.mod) || null;
+  // too many points for the card: shrink the whole text block (fonts, bullets, gaps) until it fits its box, before it is typed in
+  const fitText = (root) => {
+    const c = root.closest('.kp-body') || root, t = root.closest('ul.kp-list') || root; t.style.zoom = ''; if (!c.clientHeight) return;   // a revealed point shrinks the whole list, so the points that follow fit too
+    let z = 1; while (c.scrollHeight > c.clientHeight + 1 && z > 0.45) { z = Math.round((z - 0.04) * 100) / 100; t.style.zoom = z; }
+  };
+  window.ictlFitText = fitText;
   // typewriter: the text of an element is typed out character by character (bold and glossary words keep their markup), with a blinking cursor
   const typeIn = (root, cps = 60) => {
     if (window.ictlTypeset) window.ictlTypeset(root);
+    fitText(root);
     const nodes = []; const tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: (n) => (n.parentElement && n.parentElement.closest('.kp-prev')) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT }); while (tw.nextNode()) nodes.push(tw.currentNode);
     const full = nodes.map((n) => n.nodeValue), caret = el('span', 'kp-caret'), st = { done: false }; let i = 0, c = 0, timer = null;
     const finish = () => { clearTimeout(timer); nodes.forEach((n, j) => { n.nodeValue = full[j]; }); caret.remove(); st.done = true; };
@@ -69,7 +76,7 @@
     const body = np.querySelector('.kp-body'), cnt = np.querySelector('.kp-count'), ty = typer(), gimg = p.poses ? area.querySelector('.kp-item img') : null, gname = gimg ? p.pics[0].img.split(':')[1] : '';
     const draw = () => { const s = S[k]; if (gimg) gimg.src = imgSrc('char:' + gname + ':' + p.poses[k % p.poses.length]); if (s.pic) { const pim = area.querySelector('.kp-item:not(.is-char) img'); if (pim) pim.src = imgSrc(s.pic); } body.innerHTML = `<div class="kp-text">${gloss(s.t, mod())}</div>`; cnt.innerHTML = S.map((_, i) => `<i class="${i === k ? 'on' : i < k ? 'seen' : ''}"></i>`).join(''); light(area, s.on); ring(area, s.ring, s.tag); if (!fast()) sfx.play('click');
       ty.go(body.querySelector('.kp-text')); strip(sc, 'Click on Next to continue.', k === N - 1); };
-    draw(); window.__kit = { kind: 'npad', steps: N, get k() { return k; } };
+    draw(); window.__kit = { kind: 'npad', steps: N, get k() { return k; }, go(i) { if (i >= 0 && i < N && i !== k) { k = i; draw(); } } };
     return { advance: () => { if (ty.busy()) { ty.finish(); return true; } if (k < N - 1) { k++; draw(); return true; } return false; }, back: () => { if (k > 0) { k--; draw(); return true; } return false; } };
   };
 

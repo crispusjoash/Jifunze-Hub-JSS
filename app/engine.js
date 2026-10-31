@@ -20,7 +20,7 @@ function setUI({ strip = '', back = false, next = false, banner = '', fill = 0 }
   const b = $('#banner'); b.dataset.text = banner; if (window.ictlStrip) window.ictlStrip(); else { b.textContent = banner; b.classList.toggle('on', !!banner); }   // engine25 docks the player and page text on this strip
 }
 $('#next').onclick = () => ui.onNext && ui.onNext(); $('#back').onclick = () => ui.onBack && ui.onBack();
-$('#close').onclick = () => courseMenu(); $('#t-menu').onclick = () => (ctx.mod ? moduleMap(ctx.mod) : courseMenu());
+$('#close').onclick = () => (window.__chessExit ? window.__chessExit() : (ctx.mod || ctx.strand) ? courseMenu() : gradeMenu());   // X: leave chess, or the current lesson/module (to the course menu), or a menu (to the main grades menu) $('#t-menu').onclick = () => (ctx.mod ? moduleMap(ctx.mod) : courseMenu());
 $('#t-font').onclick = () => frame.style.setProperty('--fs', frame.style.getPropertyValue('--fs') === '1.2' ? '1' : '1.2');
 function overlay(html) { const o = $('#overlay'); if (!o.hidden) { o.hidden = true; return; } o.innerHTML = html; o.hidden = false; }
 $('#t-help').onclick = () => overlay('<h2>How to use Jifunze Hub</h2><dl><dt>Next / Back arrows</dt><dd>Move through a lesson. Next unlocks when an activity is complete.</dd><dt>Menu button</dt><dd>Returns to the module map.</dd><dt>Book button</dt><dd>Opens the glossary.</dd><dt>A button</dt><dd>Makes the text bigger or smaller.</dd><dt>Quick questions, Game, Assessment</dt><dd>Practice and check what you learned.</dd></dl>');
@@ -83,12 +83,13 @@ async function courseMenu() {
 function setSubject(sj) { ctx.subject = sj; ctx.grade = sj.grade || 9; BASE = sj.base; ctx.map = null; ctx.mod = null; ctx.strand = null; }
 function gradeMenu() {
   ctx.mod = null; ctx.strand = null;
-  hubMenu({ strip: 'Grades', hubTitle: 'Jifunze Hub', hubSub: 'Junior Secondary School: choose your grade', nodes: [7, 8, 9].map((g, i) => ({ label: 'Grade ' + g, badge: String(g), avatar: ['zuri', 'baraka', 'amani'][i], tag: 'All subjects', onclick: () => { ctx.grade = g; subjectMenu(); } })) });
+  hubMenu({ strip: 'Grades', hubTitle: 'Jifunze Hub', hubSub: 'Junior Secondary School: choose your grade', nodes: [7, 8, 9].map((g, i) => ({ label: 'Grade ' + g, badge: String(g), avatar: ['zuri', 'baraka', 'amani'][i], tag: 'All subjects', onclick: () => { ctx.grade = g; subjectMenu(); } })).concat([{ label: 'Chess', badge: '♞', avatar: 'owl', tag: 'Play the computer or a friend', onclick: () => { window.__chessFrom = 'grades'; window.openChess && window.openChess(); } }]) });
 }
 function subjectMenu() {
   ctx.mod = null; ctx.strand = null; const g = ctx.grade || 9; const top = SUBJECTS.filter((sj) => !sj.group && (sj.grade || 9) === g);
   const nodes = top.map((sj) => ({ label: sj.title, badge: sj.badge, avatar: sj.avatar, tag: 'Grade ' + g, onclick: () => { setSubject(sj); courseMenu(); } }));
   if (SUBJECTS.some((sj) => sj.group === 're' && (sj.grade || 9) === g)) nodes.push({ label: 'Religious Education', badge: 'R', avatar: 'zuri', tag: 'Grade ' + g + ': ' + SUBJECTS.filter((sj) => sj.group === 're' && (sj.grade || 9) === g).map((sj) => sj.title.split(' ')[0]).join(', '), onclick: reMenu });
+  nodes.push({ label: 'Chess', badge: '♞', avatar: 'owl', tag: 'Play the computer or a friend', onclick: () => { window.__chessFrom = 'subjects'; window.openChess && window.openChess(); } });
   hubMenu({ strip: 'Subjects', hubTitle: 'Grade ' + g, hubSub: 'Choose a subject', nodes, foot: { text: 'Change grade', onclick: gradeMenu } });
 }
 function reMenu() {

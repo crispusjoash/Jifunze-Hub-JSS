@@ -1,31 +1,418 @@
 {
  "_doc": "Human picture review for every grade, applied by scripts/apply-pic-review.py (last picture step of finish-all.sh). topics: 'g<grade>:<subject folder>:<module>:<topic id>' -> ban (pictures removed from that topic's cards, boards and revision figures) and swap (picture replaced by a relevant one, with its label). relabel: picture key -> [old label, new label] everywhere. boards: picture slots of one board screen set by hand. Audit of 3 Nov 2026.",
  "topics": {
-  "g7:french:2-1:t3": {"swap": {"x_ag7_tilth": ["x_letter", "A letter: who wrote it?"]}, "why": "soil tilth photo on a reading-for-details page"},
-  "g7:hindu-religious-education:5-2:t2": {"swap": {"x_ag7_weeding": ["x_mala", "A mala (prayer beads)"]}, "why": "weeding photo on the mala and chanting page"},
-  "g7:islamic-religious-education:3-2:t4": {"ban": ["x_ag7_knitting"], "why": "knitting photo on the Tawheed page"},
-  "g7:mandarin:3-1:t2": {"swap": {"x_cardsbet": ["x_coin", "Coins for buying and selling"], "x_moneybag": ["x_coin", "Coins for buying and selling"]}, "why": "gambling picture on the marketplace words page"},
-  "g9:integrated-science:2-2:t3": {"ban": ["ld_food_chain_bw"], "why": "food chain drawing on classifying animals by dentition"},
-  "g9:pre-technical:4-1:t1": {"ban": ["ld_screwdriver_spanner"], "why": "screwdriver and spanner are driving tools (module 4.2), not holding tools"},
-  "g9:pre-technical:4-1:t3": {"ban": ["ld_screwdriver_spanner"], "why": "same"},
-  "g9:pre-technical:1-3:t3": {"swap": {"x_graph": ["x_stethoscope", "Caring for people"]}, "why": "bar graph on the talents and careers card"}
+  "g7:french:2-1:t3": {
+   "swap": {
+    "x_ag7_tilth": [
+     "x_letter",
+     "A letter: who wrote it?"
+    ]
+   },
+   "why": "soil tilth photo on a reading-for-details page"
+  },
+  "g7:hindu-religious-education:5-2:t2": {
+   "swap": {
+    "x_ag7_weeding": [
+     "x_mala",
+     "A mala (prayer beads)"
+    ]
+   },
+   "why": "weeding photo on the mala and chanting page"
+  },
+  "g7:islamic-religious-education:3-2:t4": {
+   "ban": [
+    "x_ag7_knitting"
+   ],
+   "why": "knitting photo on the Tawheed page"
+  },
+  "g7:mandarin:3-1:t2": {
+   "swap": {
+    "x_cardsbet": [
+     "x_coin",
+     "Coins for buying and selling"
+    ],
+    "x_moneybag": [
+     "x_coin",
+     "Coins for buying and selling"
+    ]
+   },
+   "why": "gambling picture on the marketplace words page"
+  },
+  "g9:integrated-science:2-2:t3": {
+   "ban": [
+    "ld_food_chain_bw"
+   ],
+   "why": "food chain drawing on classifying animals by dentition"
+  },
+  "g9:pre-technical:4-1:t1": {
+   "ban": [
+    "ld_screwdriver_spanner"
+   ],
+   "why": "screwdriver and spanner are driving tools (module 4.2), not holding tools"
+  },
+  "g9:pre-technical:4-1:t3": {
+   "ban": [
+    "ld_screwdriver_spanner"
+   ],
+   "why": "same"
+  },
+  "g9:pre-technical:1-3:t3": {
+   "swap": {
+    "x_graph": [
+     "x_stethoscope",
+     "Caring for people"
+    ]
+   },
+   "why": "bar graph on the talents and careers card"
+  },
+  "g8:pre-technical:1-3:t1": {
+   "ban": [
+    "x_pyramid"
+   ],
+   "why": "pyramid photo on a pyramid-scheme example"
+  },
+  "g8:pre-technical:1-3:t3": {
+   "ban": [
+    "x_pyramid"
+   ],
+   "why": "pyramid photo on a pyramid-scheme example"
+  },
+  "g8:pre-technical:5-4:t4": {
+   "ban": [
+    "x_pyramid"
+   ],
+   "why": "pyramid photo on a pyramid-scheme example"
+  }
  },
- "own_subject": {"x_ag7_": "agriculture-nutrition"},
+ "own_subject": {
+  "x_ag7_": "agriculture-nutrition"
+ },
  "_own_subject": "photos of a subject's own practical work (soil tilth, weeding, laundry, knitting...) stay in that subject; the automatic placement had put them on unrelated pages (English intonation, swimming, globalisation...). allow lists the topics where they do belong.",
  "allow": {
-  "g7:christian-religious-education:2-3:t2": ["x_ag7_treegrow"], "g7:christian-religious-education:2-3:t3": ["x_ag7_treegrow"],
-  "g7:english:7-1:t2": ["x_ag7_treegrow"], "g7:english:7-1:t3": ["x_ag7_treehole"],
-  "g7:pre-technical:3-1:t4": ["x_ag7_soilpoll"]
+  "g7:christian-religious-education:2-3:t2": [
+   "x_ag7_treegrow"
+  ],
+  "g7:christian-religious-education:2-3:t3": [
+   "x_ag7_treegrow"
+  ],
+  "g7:english:7-1:t2": [
+   "x_ag7_treegrow"
+  ],
+  "g7:english:7-1:t3": [
+   "x_ag7_treehole"
+  ],
+  "g7:pre-technical:3-1:t4": [
+   "x_ag7_soilpoll"
+  ],
+  "g9:pre-technical:1-3:t3": [
+   "x_stethoscope",
+   "x_saw",
+   "x_hammerwrench"
+  ]
  },
  "relabel": {
-  "x_football": ["A sphere", "A football"]
+  "x_football": [
+   "A sphere",
+   "A football"
+  ]
  },
  "boards": [
-  {"file": "grade9/pre-technical/1-1-raised-platforms.json", "topic": "t1", "title": "Raised platforms and what we use them for", "beat": 3,
-   "slots": [["icon:ramp", "Ramp"], ["icon:mobileTower", "Mobile platform"], ["icon:workbench", "Work bench"]], "why": "the Ramps screen showed ladders, a trestle and a stool"},
-  {"file": "grade9/pre-technical/1-3-self-exploration.json", "topic": "t3", "title": "Talents and the careers they can lead to", "beat": 0,
-   "slots": [["icon:cMusician", "Musician"], ["icon:photo-kipchoge", "Athlete"], ["icon:cDesigner", "Designer"], ["icon:cDeveloper", "Developer"], ["icon:cAgri", "Agriculture"], ["icon:cPresenter", "Presenter"]], "why": "one picture per talent named on the screen"},
-  {"file": "grade9/pre-technical/1-3-self-exploration.json", "topic": "t3", "title": "Talents and the careers they can lead to", "beat": 3,
-   "slots": [["x_stethoscope", "Nurse, doctor"], ["x_saw", "Carpenter"], ["x_hammerwrench", "Tools for making"]], "why": "the caring and building screen repeated the athlete, teacher and farmer photos"}
- ]
+  {
+   "file": "grade9/pre-technical/1-1-raised-platforms.json",
+   "topic": "t1",
+   "title": "Raised platforms and what we use them for",
+   "beat": 3,
+   "slots": [
+    [
+     "icon:ramp",
+     "Ramp"
+    ],
+    [
+     "icon:mobileTower",
+     "Mobile platform"
+    ],
+    [
+     "icon:workbench",
+     "Work bench"
+    ]
+   ],
+   "why": "the Ramps screen showed ladders, a trestle and a stool"
+  },
+  {
+   "file": "grade9/pre-technical/1-3-self-exploration.json",
+   "topic": "t3",
+   "title": "Talents and the careers they can lead to",
+   "beat": 0,
+   "slots": [
+    [
+     "icon:cMusician",
+     "Musician"
+    ],
+    [
+     "icon:photo-kipchoge",
+     "Athlete"
+    ],
+    [
+     "icon:cDesigner",
+     "Designer"
+    ],
+    [
+     "icon:cDeveloper",
+     "Developer"
+    ],
+    [
+     "icon:cAgri",
+     "Agriculture"
+    ],
+    [
+     "icon:cPresenter",
+     "Presenter"
+    ]
+   ],
+   "why": "one picture per talent named on the screen"
+  },
+  {
+   "file": "grade9/pre-technical/1-3-self-exploration.json",
+   "topic": "t3",
+   "title": "Talents and the careers they can lead to",
+   "beat": 3,
+   "slots": [
+    [
+     "x_stethoscope",
+     "Nurse, doctor"
+    ],
+    [
+     "x_saw",
+     "Carpenter"
+    ],
+    [
+     "x_hammerwrench",
+     "Tools for making"
+    ]
+   ],
+   "why": "the caring and building screen repeated the athlete, teacher and farmer photos"
+  }
+ ],
+ "_replace": "Pictures that are simply the wrong photo for their name (reviewed by eye, 4 Nov 2026), replaced everywhere: key -> [new key, new label or null to keep the label]. remove: taken off every page. keep_generic: general pictures that may sit on a page without being named there (literacy pictures in language subjects, symbols in their own religion).",
+ "replace": {
+  "x_quran": [
+   "x_ph7_ire_rehal",
+   "Qur'an on a stand"
+  ],
+  "x_justice": [
+   "x_balancescale",
+   "Scales of justice"
+  ],
+  "x_scales": [
+   "x_balancescale",
+   null
+  ],
+  "x_babyshoes": [
+   "x_cradle",
+   "A baby cradle"
+  ],
+  "x_hammer": [
+   "hammer",
+   "Hammer"
+  ],
+  "x_bicycle": [
+   "x_ph7_en_bicycle",
+   "A bicycle"
+  ],
+  "x_trophy": [
+   "x_ph7_en_trophy",
+   "A trophy"
+  ],
+  "x_ruler": [
+   "x_ph7_pt_steelrule",
+   "A steel rule"
+  ],
+  "x_ladder": [
+   "icon:ladder",
+   "A ladder"
+  ],
+  "x_dustbin": [
+   "x_recycle",
+   "A dustbin"
+  ],
+  "x_rugbypass": [
+   "x_rugbyball",
+   "Rugby"
+  ],
+  "x_rustnail": [
+   "nail",
+   "Nails"
+  ],
+  "x_tilapia": [
+   "ld_fish",
+   "A fish"
+  ],
+  "x_ph7_ss_maize": [
+   "x_maize",
+   "Maize"
+  ],
+  "chair": [
+   "icon:woodChair",
+   "Furniture"
+  ],
+  "x_dictionary": [
+   "x_dictionary2",
+   "Dictionary"
+  ]
+ },
+ "remove": [
+  "x_shovel",
+  "x_kale",
+  "x_turbine",
+  "x_triplejump",
+  "x_mirror"
+ ],
+ "science_only": [
+  "x_s7_femalerepro",
+  "x_s7_malerepro",
+  "ld_female_repro",
+  "ld_male_repro"
+ ],
+ "families": {
+  "x_s7_": "integrated-science",
+  "x_i7": "islamic-religious-education",
+  "x_cas_": "creative-arts-sports",
+  "x_ss_": "social-studies",
+  "x_pt": "pre-technical",
+  "x_ph7_agri_": "agriculture-nutrition",
+  "x_ph7_cas_": "creative-arts-sports",
+  "x_ph7_cre_": "christian-religious-education",
+  "x_ph7_en_": "english",
+  "x_ph7_hre_": "hindu-religious-education",
+  "x_ph7_ire_": "islamic-religious-education",
+  "x_ph7_pt_": "pre-technical",
+  "x_ph7_sci_": "integrated-science",
+  "x_ph7_ss_": "social-studies",
+  "x_ph7_sw_": "kiswahili"
+ },
+ "keep_generic": {
+  "language": [
+   "x_bubble",
+   "x_abc",
+   "x_pen",
+   "x_pencil",
+   "x_notebook",
+   "x_neatwrite",
+   "x_punct",
+   "x_endmarks",
+   "x_spellcheck",
+   "x_sentenceblocks",
+   "x_speechturns",
+   "x_openbook",
+   "x_dictionary",
+   "x_dictionary2",
+   "x_mouth",
+   "x_ear",
+   "x_magnifier",
+   "x_poemlines",
+   "x_greeting",
+   "x_listenphones",
+   "x_readerkid",
+   "x_kuandika",
+   "x_kusoma",
+   "x_kuzungumza",
+   "x_kusikiliza",
+   "x_herufi",
+   "x_intro",
+   "x_nounstag"
+  ],
+  "christian-religious-education": [
+   "x_bible",
+   "x_openbible",
+   "x_cross",
+   "x_church",
+   "x_dove2",
+   "x_praying",
+   "x_worship",
+   "x_ph7_cre_openbible"
+  ],
+  "islamic-religious-education": [
+   "x_ph7_ire_rehal",
+   "x_ph7_ire_quran2",
+   "x_crescent",
+   "x_mosque",
+   "x_prayermat",
+   "x_tasbih",
+   "x_kaaba"
+  ],
+  "hindu-religious-education": [
+   "x_om",
+   "x_dharma",
+   "x_dharmawheel",
+   "x_mala",
+   "x_meditator",
+   "x_lotus",
+   "x_diya",
+   "x_temple",
+   "x_buddha",
+   "x_fourfaiths",
+   "x_khanda",
+   "x_jainhand"
+  ]
+ },
+ "languages": [
+  "english",
+  "kiswahili",
+  "french",
+  "german",
+  "arabic",
+  "mandarin"
+ ],
+ "also_named": {
+  "x_milk": "dairy cream cheese yoghurt",
+  "x_meat": "butcher butchery beef chicken",
+  "x_fruit": "market greengrocer banana mango orange",
+  "x_fruitbasket": "market greengrocer banana mango orange fruits",
+  "x_bread2": "bakery baker loaf",
+  "x_loaves": "bakery baker loaf",
+  "x_calendar": "date dates month months birthday week weekday year",
+  "x_clock": "hour hours oclock minute minutes schedule",
+  "x_mappin": "location locate direction directions address where map",
+  "x_compassrose": "direction directions north south east west map",
+  "x_shop": "market shopping buy sell seller customer",
+  "x_i7stall": "market shopping buy sell trade",
+  "x_ss_stall": "market trade buy sell",
+  "x_knife": "kitchen cook cooking cut utensil",
+  "x_pot": "kitchen cook cooking utensil",
+  "x_bowl": "kitchen food meal eat",
+  "x_kitchen": "cook cooking utensil",
+  "x_hospital": "doctor nurse clinic patient sick medicine illness health",
+  "x_stethoscope": "doctor nurse clinic patient sick medicine illness health",
+  "x_raincloud": "rain raining weather",
+  "x_sun": "sunny weather solar",
+  "x_clouds": "weather cloudy",
+  "x_staff": "music melody rhythm notes pitch song",
+  "x_note": "music melody rhythm song",
+  "x_dancers": "dance dancing",
+  "x_athlete": "athletics race running sport sports",
+  "x_runner": "athletics race running sport sports",
+  "x_church": "christian christians worship congregation",
+  "x_people": "community citizen citizens society team crowd",
+  "x_family": "parent parents mother father children relative relatives",
+  "x_lion": "wild animal animals",
+  "x_zebra": "wild animal animals",
+  "x_goat": "animal animals livestock farm",
+  "x_sheep": "animal animals livestock farm",
+  "x_hen": "animal animals poultry chicken farm",
+  "x_plane": "travel flight airport transport",
+  "x_ph7_en_plane": "travel flight airport transport",
+  "x_tree": "forest trees vegetation",
+  "x_laptop": "computer digital ict",
+  "x_calculator": "calculate calculation accounts",
+  "x_curtains": "play drama theatre",
+  "x_actors": "play drama theatre",
+  "x_graph": "data statistics population chart",
+  "x_globe": "world earth global",
+  "x_bone": "fracture skeleton fossil",
+  "x_flame": "fire burn burns",
+  "x_lightning": "storm electricity",
+  "x_maize": "crop crops farming harvest",
+  "x_handshake": "agreement peace promise greeting",
+  "x_scroll": "poem verse scripture"
+ }
 }

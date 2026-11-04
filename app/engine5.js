@@ -64,7 +64,7 @@ kinds.explore = (p, v, api) => {
     svg.innerHTML = ''; const to = centre(hots[k]), from = (() => { const sr = sc.getBoundingClientRect(), r = call.getBoundingClientRect(), s = scale(); return { x: (r.left - sr.left) / s - 4, y: (r.top - sr.top) / s + 26 }; })();
     const cx = (from.x + to.x) / 2, cy = from.y - Math.abs(from.x - to.x) * 0.08, dx = to.x - cx, dy = to.y - cy, d = Math.hypot(dx, dy) || 1, ex = to.x - (dx / d) * 24, ey = to.y - (dy / d) * 24, ang = Math.atan2(dy, dx) * 180 / Math.PI;
     const path = document.createElementNS('http://www.w3.org/2000/svg', 'path'); path.setAttribute('d', `M${from.x},${from.y} Q${cx},${cy} ${ex},${ey}`); path.setAttribute('class', 'xline'); svg.append(path);
-    const len = path.getTotalLength(); path.style.strokeDasharray = len; path.style.strokeDashoffset = len; path.getBoundingClientRect(); path.style.transition = 'stroke-dashoffset .7s ease'; path.style.strokeDashoffset = 0;
+    let len = 0; try { len = path.getTotalLength(); } catch (err) { /* the page was left while it was drawing */ } path.style.strokeDasharray = len; path.style.strokeDashoffset = len; path.getBoundingClientRect(); path.style.transition = 'stroke-dashoffset .7s ease'; path.style.strokeDashoffset = 0;
     const head = document.createElementNS('http://www.w3.org/2000/svg', 'polygon'); head.setAttribute('points', '0,0 -22,-9 -22,9'); head.setAttribute('class', 'xhead'); head.setAttribute('transform', `translate(${ex},${ey}) rotate(${ang})`); svg.append(head);
     const dot = document.createElementNS('http://www.w3.org/2000/svg', 'circle'); dot.setAttribute('cx', from.x); dot.setAttribute('cy', from.y); dot.setAttribute('r', 5); dot.setAttribute('class', 'xdot'); svg.append(dot);
   }

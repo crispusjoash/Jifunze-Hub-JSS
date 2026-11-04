@@ -103,7 +103,10 @@ function strandMenu(s) {
     nodes: s.subStrands.map((x, i) => ({ label: `${x.id} ${x.title}`, badge: x.id, avatar: av[i % 3], tag: x.file ? `${x.lessons} lessons` : 'coming soon', locked: !x.file, onclick: () => x.file ? openModule(x) : toast('This module is still being written.') })),
     foot: { text: 'Return to Course Menu', onclick: courseMenu } });
 }
-async function openModule(sub) { ctx.mod = await (await fetch(BASE + sub.file)).json(); ctx.mod.sub = sub; ctx.group = null; ctx.topic = null; moduleMap(ctx.mod); }
+// The correct option is stored first in the lesson files, so options are shuffled each time a module opens: 'always pick the first one' must not score full marks.
+function shuffleOptions(mod) { const mix = (qs) => (qs || []).forEach((q) => { const a = q.options; if (!Array.isArray(a)) return; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } });
+  (mod.topics || []).forEach((t) => (t.items || []).forEach((it) => { if (it.type === 'quiz') mix(it.questions); })); mix(mod.assessment && mod.assessment.questions); return mod; }
+async function openModule(sub) { ctx.mod = shuffleOptions(await (await fetch(BASE + sub.file)).json()); ctx.mod.sub = sub; ctx.group = null; ctx.topic = null; moduleMap(ctx.mod); }
 
 function moduleMap(mod) {
   // three levels of mind map: module -> (groups ->) topics -> the lessons of one topic; each level shows only one kind of branch so the page stays clear

@@ -113,7 +113,7 @@ kinds.drawsteps = (p, v, api) => {
   const draw = (k) => {
     const st = S[k], tmp = document.createElementNS('http://www.w3.org/2000/svg', 'g'); tmp.innerHTML = st.add; const grp = tmp.firstChild; svg.append(grp); grp.classList.add('new');
     if (st.kind === 'final') { svg.querySelectorAll('.o-con, .o-con2, .o-con-front, .o-tick').forEach((e) => e.classList.add('gone')); }
-    grp.querySelectorAll('line, polygon, path').forEach((e) => { const L = e.getTotalLength ? e.getTotalLength() : 100; e.style.strokeDasharray = L; e.style.strokeDashoffset = L; e.getBoundingClientRect(); e.style.transition = 'stroke-dashoffset .9s ease'; e.style.strokeDashoffset = 0; });
+    grp.querySelectorAll('line, polygon, path').forEach((e) => { let L = 100; try { if (e.getTotalLength) L = e.getTotalLength(); } catch (err) { /* the page was left while it was drawing */ } e.style.strokeDasharray = L; e.style.strokeDashoffset = L; e.getBoundingClientRect(); e.style.transition = 'stroke-dashoffset .9s ease'; e.style.strokeDashoffset = 0; });
     setTimeout(() => grp.classList.remove('new'), 1400);
   };
   const show = (k) => { i = k; num.textContent = `Step ${k + 1} of ${N}`; cap.textContent = ''; const t = el('span', '', esc(S[k].cap)); cap.append(t); quickType(t, 2.6); dots.forEach((d, j) => { d.classList.toggle('on', j < k); d.classList.toggle('cur', j === k); }); fill.style.width = Math.round((k / N) * 100) + '%'; sfx.play('click'); draw(k); };

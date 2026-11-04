@@ -3,9 +3,13 @@ Applies art/pic-review.json:
   * topics  'g<grade>:<folder>:<module>:<topic id>' -> ban: pictures taken off the topic's notes cards, video boards and revision figures;
                                                     swap: picture replaced by a relevant one (key and label) in the same places;
   * relabel picture key -> [old label, new label] in every lesson;
-  * boards  the picture slots of one board screen, set by hand (laid out on the usual 2 x 2 grid, or 3 x 2 for five or six pictures).
+  * boards  the picture slots of one board screen, set by hand (laid out on the usual 2 x 2 grid, or 3 x 2 for five or six pictures);
+  * replace / remove  pictures that are the wrong photo for their name, everywhere;
+  * also_named  words that show a picture belongs although its own name is not used (milk: dairy);
+  * strict placement (every subject except mathematics): the picture beside a worked example stays only if the example's own words name it; another subject's picture only if its page names it;
+    any other photo or line drawing only if its page or topic names it, apart from the general pictures in keep_generic; reproductive diagrams stay in Integrated Science.
 Idempotent."""
-import json, os, glob
+import json, os, glob, re, collections
 HERE = os.path.dirname(os.path.abspath(__file__)); R = os.path.join(HERE, '..')
 REV = json.load(open(os.path.join(R, 'art', 'pic-review.json'), encoding='utf-8'))
 LAY = {1: [(110, 30, 420)], 2: [(20, 70, 290), (330, 70, 290)], 3: [(20, 20, 290), (330, 20, 290), (175, 240, 290)], 4: [(30, 26, 260), (350, 14, 260), (30, 247, 260), (350, 240, 260)]}
@@ -17,7 +21,9 @@ def fix_pics(pics, ban, swap):
     gone = [i for i, q in enumerate(pics) if K(q.get('img')) in ban]; ch = bool(gone)
     out = [dict(q) for i, q in enumerate(pics) if i not in gone]
     for q in out:
-        if K(q.get('img')) in swap: q['img'], q['label'] = swap[q['img']]; ch = True
+        if K(q.get('img')) in swap:
+            new, lab = swap[q['img']]; q['img'] = new; ch = True
+            if lab: q['label'] = lab
     if gone and len(out) in LAY:
         for q, (x, y, w) in zip(out, LAY[len(out)]): q.update(x=x, y=y, w=w)
     return (out, gone) if ch else None
@@ -36,7 +42,7 @@ def fix_beats(beats, ban, swap):
             if o.get('o') == 'im' and K(o.get('src')) in swap:
                 new, lab = swap[o['src']]; o['src'] = new; bch = True
                 nxt = ops[i + 1] if i + 1 < len(ops) else None
-                if nxt and nxt.get('o') == 'w' and (nxt.get('k') == 'center') and (nxt.get('blend') == o.get('blend')): nxt['t'] = lab if len(lab) <= 24 else lab[:22] + '.'
+                if lab and nxt and nxt.get('o') == 'w' and (nxt.get('k') == 'center') and (nxt.get('blend') == o.get('blend')): nxt['t'] = lab if len(lab) <= 24 else lab[:22] + '.'
             keep.append(o); i += 1
         if bch: b['ops'] = keep; ch = True
     return ch
@@ -51,7 +57,9 @@ def fix_figs(o, ban, swap):
                     if isinstance(blk, dict) and blk.get('k') == 'fig' and isinstance(blk.get('imgs'), list):
                         imgs = [dict(q) for q in blk['imgs'] if K(q.get('img')) not in ban]
                         for q in imgs:
-                            if K(q.get('img')) in swap: q['img'], q['cap'] = swap[q['img']]
+                            if K(q.get('img')) in swap:
+                                new, lab = swap[q['img']]; q['img'] = new
+                                if lab: q['cap'] = lab
                         if imgs != blk['imgs']:
                             ch = True
                             if not imgs: continue
@@ -145,23 +153,125 @@ def sync_caps(o):
         for v in o: ch = sync_caps(v) or ch
     return ch
 
+# ---- strict placement: a picture has to be named by the words around it
+STOP = set('the and for with from that this into your their there what when which about make made used using use also have has are was were can will not but all any one two like such than then them they its our out how why who picture photo image drawing draw diagram finished labels good time people person group work kind place water hand light line day new big small first word name man woman life thing part way'.split())
+def plain(t): return re.sub(r'<[^>]+>', ' ', str(t or '')).lower()
+def stem(w):
+    for suf in ('ies', 'ing', 'es', 'ed', 's'):
+        if w.endswith(suf) and len(w) - len(suf) >= 3: return w[:-len(suf)]
+    return w
+def words(t): return {stem(w) for w in re.findall(r'[a-zà-ÿ]{3,}', plain(t)) if w not in STOP}
+SKIPKEY = {'img', 'src', 'label', 'cap', 'label_sw', 'diagram', 'alt', 'x', 'y', 'w', 'h', 'o', 'c', 's', 'type', 'id', 'bg', 'char', 'on'}
+def strings(o, out):
+    if isinstance(o, str): out.append(o)
+    elif isinstance(o, list):
+        for v in o: strings(v, out)
+    elif isinstance(o, dict):
+        if o.get('o') == 'im' or o.get('blend') or o.get('k') == 'fig': return
+        for k, v in o.items():
+            if k not in SKIPKEY: strings(v, out)
+def text_words(*objs):
+    out = []
+    for o in objs: strings(o, out)
+    return words(' '.join(out))
+PLANLAB = collections.defaultdict(set)
+for _f in ('pic-plan.json', 'pic-plan-g8.json', 'pic-plan-g7.json', 'pic-plan-linedraw.json'):
+    _d = json.load(open(os.path.join(R, 'art', _f), encoding='utf-8')); _d = _d.get('pics') or _d.get('drawings') or {}
+    for _k, _v in _d.items():
+        for _a in ('label', 'label_sw', 'title', 'sw_title'):
+            if _v.get(_a): PLANLAB[_k].add(_v[_a])
+def own_name(key):
+    """the words that name a picture: its key and its label in the picture plans"""
+    k = re.sub(r'^(x_ph\d+_[a-z]+_|x_ag\d+_|x_s\d+_|x_i\d+|x_cas_|x_ss_|x_pt|x_|ld_)', '', key); k0 = re.sub(r'^(x_|ld_)', '', key)
+    n = words(re.sub(r'_s\d+$|_sw$', '', k).replace('_', ' '))
+    for l in PLANLAB.get(k0, ()) | PLANLAB.get(re.sub(r'_sw$', '', k0), ()): n |= words(l)
+    n |= words(REV.get('also_named', {}).get(key, ''))
+    return n
+FAMILY = sorted(REV.get('families', {}).items(), key=lambda x: -len(x[0])); SCIENCE = set(REV.get('science_only', [])); GEN = REV.get('keep_generic', {}); LANGS = set(REV.get('languages', []))
+def family(key): return next((s for p, s in FAMILY if key.startswith(p)), None)
+def judged(key): return bool(K(key)) and key.startswith(('x_', 'ld_')) and not key.startswith('x_d_')       # diagrams, frames and pictures placed by hand are not judged
+def misplaced(key, folder, near, topic, allowed):
+    """near: the words of the page or revision section the picture is on; topic: the words of the whole topic"""
+    if not judged(key) or key in allowed: return False
+    if key in SCIENCE: return folder != 'integrated-science'
+    n = own_name(key); owner = family(key)
+    if owner == folder or key in GEN.get(folder, ()) or (folder in LANGS and key in GEN.get('language', ())): return False
+    if owner: return not (n & near)      # another subject's picture must be named on the page itself
+    return not (n & near) and not (n & topic)
+def bad_worked(key, folder, example, allowed):
+    """the picture beside a worked example stays only if the example's own words name it"""
+    if not judged(key) or key in allowed: return False
+    if key in SCIENCE: return folder != 'integrated-science'
+    return not (own_name(key) & example)
+def tidy_topic(t, folder, allowed):
+    topic = text_words(t); n = 0
+    for it in t.get('items', []):
+        if it.get('type') == 'quiz': continue
+        for p in it.get('pages', []):
+            ty = p.get('type')
+            if ty == 'npad':
+                near = text_words(p); w = p.get('work')
+                if isinstance(w, dict) and bad_worked(w.get('diagram'), folder, near, allowed): del w['diagram']; n += 1
+                pics = p.get('pics') or []
+                ban = {q['img'] for q in pics if misplaced(q.get('img'), folder, near, topic, allowed)}
+                if ban and walk_topic(p, ban, {}): n += 1
+                seen = set(); dup = [i for i, q in enumerate(p.get('pics') or []) if K(q.get('img')) in seen or seen.add(K(q.get('img')))]
+                if dup:
+                    p['pics'] = [q for i, q in enumerate(p['pics']) if i not in dup]; n += 1
+                    if len(p['pics']) in LAY:
+                        for q, (x, y, w_) in zip(p['pics'], LAY[len(p['pics'])]): q.update(x=x, y=y, w=w_)
+                if not p.get('pics') and not p.get('work') and not p.get('wide'): p['pics'] = [{'img': 'char:zuri:point', 'label': '', 'x': 231, 'y': 11, 'w': 178}]; n += 1      # no empty picture panel
+                L = len(p.get('pics') or [])
+                for st in p.get('steps', []):
+                    if isinstance(st, dict) and isinstance(st.get('on'), list) and any(j >= L for j in st['on']): st['on'] = [j for j in st['on'] if j < L]; n += 1
+            elif ty == 'board':
+                for b in p.get('beats', []):
+                    near = text_words(b) | words(p.get('title'))
+                    ban = {o['src'] for o in b.get('ops', []) if o.get('o') == 'im' and misplaced(o.get('src'), folder, near, topic, allowed)}
+                    if ban and fix_beats([b], ban, {}): n += 1
+            elif ty == 'revnotes':
+                for s in p.get('sections', []):
+                    near = text_words(s)
+                    for b in s.get('b', []):
+                        if isinstance(b, dict) and b.get('k') == 'wk' and bad_worked(b.get('img'), folder, text_words(b), allowed): del b['img']; n += 1
+                    ban = {q['img'] for b in s.get('b', []) if isinstance(b, dict) and b.get('k') == 'fig' for q in b.get('imgs', []) if misplaced(q.get('img'), folder, near, topic, allowed)}
+                    if ban and fix_figs(s, ban, {}): n += 1
+    return n
+def swap_all(o, swap):
+    """pictures that sit elsewhere (explorer items, cards, hubs...): the plain 'img' field"""
+    ch = False
+    if isinstance(o, dict):
+        if K(o.get('img')) in swap:
+            new, lab = swap[o['img']]; o['img'] = new; ch = True
+            for f in ('label', 'cap'):
+                if lab and f in o: o[f] = lab
+        for v in o.values(): ch = swap_all(v, swap) or ch
+    elif isinstance(o, list):
+        for v in o: ch = swap_all(v, swap) or ch
+    return ch
+
 OWN = REV.get('own_subject', {}); ALLOW = {k: set(v) for k, v in REV.get('allow', {}).items()}
-stat = {'topics': 0, 'own': 0, 'relabel': 0, 'boards': 0, 'caps': 0}
+REPL = {k: tuple(v) for k, v in REV.get('replace', {}).items()}; GONE = set(REV.get('remove', []))
+stat = {'topics': 0, 'own': 0, 'relabel': 0, 'boards': 0, 'caps': 0, 'replaced': 0, 'strict': 0}
 for f in sorted(glob.glob(os.path.join(R, 'content', 'grade*', '*', '*.json'))):
     parts = f.replace(os.sep, '/').split('/'); grade, folder, mod = parts[-3][5:], parts[-2], '-'.join(os.path.basename(f).split('-')[:2])
+    if folder in ('mathematics', '_prekit') or os.path.basename(f) == 'curriculum-map.json': continue      # maths pictures are drawn for their own working
     m = json.load(open(f, encoding='utf-8')); ch = False
     for t in m.get('topics', []):
         tk = 'g%s:%s:%s:%s' % (grade, folder, mod, t.get('id'))
+        if walk_topic(t, GONE, REPL) | fix_figs(t, GONE, REPL) | swap_all(t, REPL): ch = True; stat['replaced'] += 1
+        spec = REV['topics'].get(tk)      # the hand-picked swaps come first, so the rules below judge the pictures that were chosen
+        if spec:
+            ban = set(spec.get('ban', [])); swap = {k: tuple(v) for k, v in spec.get('swap', {}).items()}
+            if walk_topic(t, ban, swap) | fix_figs(t, ban, swap): ch = True; stat['topics'] += 1
         stray = {k for k in keys_in(t, set()) for p, subj in OWN.items() if k.startswith(p) and folder != subj} - ALLOW.get(tk, set())
         if stray and walk_topic(t, stray, {}) | fix_figs(t, stray, {}): ch = True; stat['own'] += 1
-        spec = REV['topics'].get(tk)
-        if not spec: continue
-        ban = set(spec.get('ban', [])); swap = {k: tuple(v) for k, v in spec.get('swap', {}).items()}
-        if walk_topic(t, ban, swap) | fix_figs(t, ban, swap): ch = True; stat['topics'] += 1
+        n = tidy_topic(t, folder, ALLOW.get(tk, set()) | {v[0] for v in (spec or {}).get('swap', {}).values()})
+        if n: ch = True; stat['strict'] += n
     if relabel(m, REV.get('relabel', {})): ch = True; stat['relabel'] += 1
     rel = '/'.join(parts[-3:])
     for spec in REV.get('boards', []):
         if spec['file'] == rel and set_board(m, spec): ch = True; stat['boards'] += 1
     if sync_caps(m): ch = True; stat['caps'] += 1
     if ch: json.dump(m, open(f, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
-print('picture review: %(topics)d topics fixed, %(own)d topics cleared of other subjects\' photos, %(relabel)d lessons relabelled, %(boards)d board screens set, %(caps)d lessons with figure captions resynced' % stat)
+print('picture review: %(replaced)d topics with wrong photos replaced, %(strict)d misplaced pictures taken off, %(topics)d topics fixed by hand, %(own)d topics cleared of other subjects\' photos, %(relabel)d lessons relabelled, %(boards)d board screens set, %(caps)d lessons with figure captions resynced' % stat)

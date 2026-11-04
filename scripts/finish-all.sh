@@ -37,6 +37,7 @@ python scripts/apply-solids.py
 python scripts/prune-pics.py
 python scripts/add-rev-diagrams.py
 python scripts/apply-g9-review.py
+python scripts/apply-pic-review.py
 python scripts/swlabels.py
 python scripts/retitle.py
 python scripts/audit-pics.py --fix

@@ -1,6 +1,6 @@
 """Swahili names for the picture labels, so Kiswahili modules never show English words (used by apply-pics.py and rv-enrich.py; running this file patches the existing Kiswahili modules)."""
 import json, glob, os
-SWL = {'A coin': 'Sarafu', 'A dustbin': 'Pipa la taka', 'A sphere': 'Tufe', 'Books': 'Vitabu', 'Broom': 'Ufagio', 'Diary': 'Shajara', 'Goat': 'Mbuzi', 'Handshake': 'Kupeana mkono', 'Headphones': 'Vipokea sauti',
+SWL = {'A coin': 'Sarafu', 'A dustbin': 'Pipa la taka', 'A sphere': 'Tufe', 'A football': 'Mpira wa miguu', 'Books': 'Vitabu', 'Broom': 'Ufagio', 'Diary': 'Shajara', 'Goat': 'Mbuzi', 'Handshake': 'Kupeana mkono', 'Headphones': 'Vipokea sauti',
        'Kenyan flag': 'Bendera ya Kenya', 'Megaphone': 'Kipaza sauti', 'Scales of justice': 'Mizani ya haki', 'Seedling': 'Mche', 'Stethoscope': 'Stetoskopu', 'Tablet': 'Kishikwambi', 'Traffic light': 'Taa za barabarani'}
 TITLES = {'Watch and learn': 'Tazama na ujifunze', 'Notes cards': 'Kadi za maelezo', 'Try it': 'Jaribu mwenyewe', 'Revision notes': 'Maelezo ya marudio', 'Quick questions': 'Maswali mafupi', 'Worked examples': 'Mifano iliyotatuliwa'}
 def sw(label): return SWL.get(label, label)

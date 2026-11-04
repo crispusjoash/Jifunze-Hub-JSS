@@ -54,7 +54,7 @@ MAP = {
  'water_tank': [(8, AG, '1-2', [1, 3])], 'drip_irrigation': [(8, AG, '1-2', [1])], 'kitchen_garden': [(8, AG, '2-1', [2, 3])], 'seedbed': [(8, AG, '2-1', [2])], 'crop_rotation': [(8, AG, '2-3', [2])],
  'poultry_house': [(8, AG, '2-2', [2])], 'bird_hen': [(8, AG, '2-2', [1, 2])], 'fish': [(8, AG, '2-4', [1, 2])], 'fish_pond': [(9, AG, '1-3', [1, 4])], 'goat_cow': [(9, AG, '1-3', [1])], 'zero_grazing': [(9, AG, '1-3', [1])],
  'beehive': [(9, AG, '1-3', [4])], 'compost_heap': [(9, AG, '2-1', [1, 4])], 'granary': [(9, AG, '2-2', [1, 2, 5])], 'grafting': [(9, AG, '4-1', [1, 2])],
- 'hammer': [(9, PT, '4-2', [1, 3])], 'screwdriver_spanner': [(9, PT, '4-2', [1, 2, 3]), (9, PT, '4-1', [1])], 'saw': [(8, PT, '4-1', [1, 2])], 'try_square': [(8, PT, '4-1', [1]), (9, PT, '3-1', [2])],
+ 'hammer': [(9, PT, '4-2', [1, 3])], 'screwdriver_spanner': [(9, PT, '4-2', [1, 2, 3])], 'saw': [(8, PT, '4-1', [1, 2])], 'try_square': [(8, PT, '4-1', [1]), (9, PT, '3-1', [2])],
  'wood_joints': [(9, PT, '3-1', [2, 3])], 'oblique_cube': [(9, PT, '2-1', [1, 2, 3])], 'electric_plug': [(8, IS, '3-1', [3])],
  'netball_court': [(8, CAS, '2-4', [1, 2, 3, 4])], 'volleyball_court': [(8, CAS, '2-6', [1, 3, 4])], 'athletics_track': [(8, CAS, '2-2', [3])], 'swimming_pool': [(8, CAS, '2-8', [1, 2, 3, 4])],
  'basketball_court': [(9, CA, '2-9', [1, 2])], 'piano_keys': [(8, CAS, '1-2', [4]), (8, CAS, '2-3', [2])], 'staff': [(8, CAS, '1-2', [4]), (8, CAS, '2-1', [2]), (8, CAS, '2-3', [2, 3]), (9, CA, '1-2', [3, 5])],

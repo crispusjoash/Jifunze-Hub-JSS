@@ -1,0 +1,31 @@
+{
+ "_doc": "Human picture review for every grade, applied by scripts/apply-pic-review.py (last picture step of finish-all.sh). topics: 'g<grade>:<subject folder>:<module>:<topic id>' -> ban (pictures removed from that topic's cards, boards and revision figures) and swap (picture replaced by a relevant one, with its label). relabel: picture key -> [old label, new label] everywhere. boards: picture slots of one board screen set by hand. Audit of 3 Nov 2026.",
+ "topics": {
+  "g7:french:2-1:t3": {"swap": {"x_ag7_tilth": ["x_letter", "A letter: who wrote it?"]}, "why": "soil tilth photo on a reading-for-details page"},
+  "g7:hindu-religious-education:5-2:t2": {"swap": {"x_ag7_weeding": ["x_mala", "A mala (prayer beads)"]}, "why": "weeding photo on the mala and chanting page"},
+  "g7:islamic-religious-education:3-2:t4": {"ban": ["x_ag7_knitting"], "why": "knitting photo on the Tawheed page"},
+  "g7:mandarin:3-1:t2": {"swap": {"x_cardsbet": ["x_coin", "Coins for buying and selling"], "x_moneybag": ["x_coin", "Coins for buying and selling"]}, "why": "gambling picture on the marketplace words page"},
+  "g9:integrated-science:2-2:t3": {"ban": ["ld_food_chain_bw"], "why": "food chain drawing on classifying animals by dentition"},
+  "g9:pre-technical:4-1:t1": {"ban": ["ld_screwdriver_spanner"], "why": "screwdriver and spanner are driving tools (module 4.2), not holding tools"},
+  "g9:pre-technical:4-1:t3": {"ban": ["ld_screwdriver_spanner"], "why": "same"},
+  "g9:pre-technical:1-3:t3": {"swap": {"x_graph": ["x_stethoscope", "Caring for people"]}, "why": "bar graph on the talents and careers card"}
+ },
+ "own_subject": {"x_ag7_": "agriculture-nutrition"},
+ "_own_subject": "photos of a subject's own practical work (soil tilth, weeding, laundry, knitting...) stay in that subject; the automatic placement had put them on unrelated pages (English intonation, swimming, globalisation...). allow lists the topics where they do belong.",
+ "allow": {
+  "g7:christian-religious-education:2-3:t2": ["x_ag7_treegrow"], "g7:christian-religious-education:2-3:t3": ["x_ag7_treegrow"],
+  "g7:english:7-1:t2": ["x_ag7_treegrow"], "g7:english:7-1:t3": ["x_ag7_treehole"],
+  "g7:pre-technical:3-1:t4": ["x_ag7_soilpoll"]
+ },
+ "relabel": {
+  "x_football": ["A sphere", "A football"]
+ },
+ "boards": [
+  {"file": "grade9/pre-technical/1-1-raised-platforms.json", "topic": "t1", "title": "Raised platforms and what we use them for", "beat": 3,
+   "slots": [["icon:ramp", "Ramp"], ["icon:mobileTower", "Mobile platform"], ["icon:workbench", "Work bench"]], "why": "the Ramps screen showed ladders, a trestle and a stool"},
+  {"file": "grade9/pre-technical/1-3-self-exploration.json", "topic": "t3", "title": "Talents and the careers they can lead to", "beat": 0,
+   "slots": [["icon:cMusician", "Musician"], ["icon:photo-kipchoge", "Athlete"], ["icon:cDesigner", "Designer"], ["icon:cDeveloper", "Developer"], ["icon:cAgri", "Agriculture"], ["icon:cPresenter", "Presenter"]], "why": "one picture per talent named on the screen"},
+  {"file": "grade9/pre-technical/1-3-self-exploration.json", "topic": "t3", "title": "Talents and the careers they can lead to", "beat": 3,
+   "slots": [["x_stethoscope", "Nurse, doctor"], ["x_saw", "Carpenter"], ["x_hammerwrench", "Tools for making"]], "why": "the caring and building screen repeated the athlete, teacher and farmer photos"}
+ ]
+}

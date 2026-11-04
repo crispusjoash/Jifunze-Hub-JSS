@@ -216,7 +216,25 @@ def frames(bd, prefix, outdir, maxw=1000, box=None):
     gx0, gx1, gy0, gy1 = min(p[0] for p in geo), max(p[0] for p in geo), min(p[1] for p in geo), max(p[1] for p in geo)
     near = lambda o: all(gx0 - 130 <= q[0] <= gx1 + 130 and gy0 - 90 <= q[1] <= gy1 + 90 for q in _bounds(o))
     pts = [p for o in per[-1] if (o['o'] != 'w' or near(o)) for p in _bounds(o)]; pad = 28
-    box = box or (max(0, min(p[0] for p in pts) - pad), max(0, min(p[1] for p in pts) - pad), min(1280, max(p[0] for p in pts) + pad), min(640, max(p[1] for p in pts) + pad)); out = []
+    if not box:
+        box = [max(0, min(p[0] for p in pts) - pad), max(0, min(p[1] for p in pts) - pad), min(1280, max(p[0] for p in pts) + pad), min(640, max(p[1] for p in pts) + pad)]
+        # grow the box until nothing drawn in any frame crosses its edge (text far from the drawing stays out; text the box cuts through is taken in whole)
+        mf = __import__('mathfmt'); dr0 = ImageDraw.Draw(Image.new('RGB', (8, 8)))
+        def tb(o):
+            if o['o'] != 'w': return _bounds(o)
+            sz = max(o.get('s', 42), 30); tw = mf.text_width(dr0, mf.to_text(o['t']), f(sz * 0.95)); x = o['x'] - (tw / 2 if o.get('k') == 'center' else 0)
+            return [(x, o['y'] - sz * 0.8), (x + tw, o['y'] + sz * 0.35)]
+        seen = {id(o): o for ops in per for o in ops}; grow = True
+        while grow:
+            grow = False
+            for o in seen.values():
+                bb = tb(o)
+                if not bb: continue
+                x0, y0, x1, y1 = min(p[0] for p in bb), min(p[1] for p in bb), max(p[0] for p in bb), max(p[1] for p in bb)
+                if x1 < box[0] or x0 > box[2] or y1 < box[1] or y0 > box[3]: continue
+                nb = [max(0, min(box[0], x0 - 12)), max(0, min(box[1], y0 - 12)), min(1280, max(box[2], x1 + 12)), min(640, max(box[3], y1 + 12))]
+                if nb != box: box = nb; grow = True
+    out = []
     for i, ops in enumerate(per):
         im = Image.new('RGB', (1280, 640), (255, 255, 255)); dr = ImageDraw.Draw(im)
         for o in ops:

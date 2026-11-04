@@ -36,5 +36,6 @@ module.exports = (h) => { const { P, O, C, E, R, LN, PG, DASH, T, ARR, LB } = h;
    labels: [LB(100,150,40,150,L('Circle'),'r'), LB(290,70,330,20,L('Lines (rows)'),'r'), LB(340,190,350,262,L('Zigzag'),'r')].map((x) => x) }) },
  { key: 'stage_plan', title: 'A stage plan', rx: 'stage plan|upstage|downstage|stage left|stage right|backstage', draw: (L) => ({
    layers: [R(60,40,280,140,0) + LN(60,40,340,40,6), R(110,200,180,50,0,'#fff',2) + T(200,232,'Audience','middle',16), [0,1,2].map((r) => [0,1,2].map((c) => LN(60 + c * 93,40 + r * 47,60 + c * 93,40 + r * 47,0)).join('')).join('') + DASH('M153,40 L153,180') + DASH('M247,40 L247,180') + DASH('M60,87 L340,87') + DASH('M60,134 L340,134')],
-   labels: [LB(100,60,10,30,L('Stage left'),'r'), LB(300,60,330,30,L('Stage right'),'r'), LB(200,60,200,16,L('Upstage (back)'),'r'), LB(200,160,330,190,L('Downstage (front)'),'r')].map((x) => x) }) },
+   // stage right and stage left are the actor's right and left when facing the audience, so seen from the audience they are reversed
+   labels: [LB(100,60,10,30,L('Stage right'),'r'), LB(300,60,330,30,L('Stage left'),'r'), LB(200,60,200,16,L('Upstage (back)'),'r'), LB(200,160,330,190,L('Downstage (front)'),'r'), T(200,282,L("Right and left are the actor's, facing the audience"),'middle',13,false)].map((x) => x) }) },
 ]; };

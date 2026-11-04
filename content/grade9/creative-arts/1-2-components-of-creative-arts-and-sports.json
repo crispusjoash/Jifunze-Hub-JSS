@@ -537,11 +537,12 @@
        "title": "Elements of a play",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_k_theatre",
+         "label": "On stage",
+         "x": 110,
+         "y": 30,
+         "w": 420,
+         "hand": true
         }
        ],
        "steps": [
@@ -948,8 +949,9 @@
       {
        "topic": "Describe the elements of a play",
        "type": "tf",
-       "q": "The plot is the series of events in a play.",
-       "answer": true
+       "q": "The plot is not the series of events in a play.",
+       "answer": false,
+       "_neg": 1
       }
      ]
     }
@@ -1784,17 +1786,24 @@
        "title": "Power and reaction time",
        "pics": [
         {
-         "img": "x_sprintstart",
+         "img": "x_k_sprint",
          "label": "Reaction time at the start",
          "x": 20,
-         "y": 70,
+         "y": 20,
          "w": 290
         },
         {
          "img": "x_athlete",
          "label": "Sports",
          "x": 330,
-         "y": 70,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_whistle",
+         "label": "Whistle",
+         "x": 175,
+         "y": 240,
          "w": 290
         }
        ],
@@ -1821,7 +1830,6 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_sprintstart",
         "alabel": "Answer",
         "steps": [
          {
@@ -2105,8 +2113,7 @@
              "Calculate."
             ]
            ],
-           "a": "0.17 s",
-           "img": "x_sprintstart"
+           "a": "0.17 s"
           },
           {
            "k": "wk",
@@ -2217,8 +2224,9 @@
       {
        "topic": "Perform activities that enhance power and reaction time",
        "type": "tf",
-       "q": "We should warm up before power training.",
-       "answer": true
+       "q": "We should not warm up before power training.",
+       "answer": false,
+       "_neg": 1
       }
      ]
     }
@@ -9522,24 +9530,17 @@
        "title": "Elements of a Play and Roles in Society",
        "pics": [
         {
-         "img": "x_actors",
+         "img": "x_k_theatre",
          "label": "Theatre",
          "x": 20,
-         "y": 20,
+         "y": 70,
          "w": 290
         },
         {
          "img": "x_athlete",
          "label": "Sports",
          "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_curtains",
-         "label": "Stage",
-         "x": 175,
-         "y": 240,
+         "y": 70,
          "w": 290
         }
        ],
@@ -9578,7 +9579,6 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_actors",
         "alabel": "Answer",
         "steps": [
          {
@@ -9606,7 +9606,6 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_actors",
         "alabel": "Answer",
         "steps": [
          {
@@ -9793,8 +9792,7 @@
              "Role."
             ]
            ],
-           "a": "Story, education, entertainment",
-           "img": "x_actors"
+           "a": "Story, education, entertainment"
           },
           {
            "k": "wk",
@@ -9813,8 +9811,7 @@
              "Pairs."
             ]
            ],
-           "a": "6 pairs",
-           "img": "x_actors"
+           "a": "6 pairs"
           }
          ]
         }

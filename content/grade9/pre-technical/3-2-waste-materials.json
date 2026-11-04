@@ -946,11 +946,12 @@
        "title": "What is waste?",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_k_waste",
+         "label": "Waste heap",
+         "x": 110,
+         "y": 30,
+         "w": 420,
+         "hand": true
         }
        ],
        "steps": [
@@ -1089,6 +1090,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
+        "diagram": "x_k_waste",
         "alabel": "Answer",
         "steps": [
          {
@@ -1404,7 +1406,8 @@
              "Collect."
             ]
            ],
-           "a": "Organic and recyclable"
+           "a": "Organic and recyclable",
+           "img": "x_k_waste"
           },
           {
            "k": "wk",
@@ -2055,9 +2058,16 @@
         {
          "img": "x_handwash",
          "label": "Washing hands",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 20,
+         "y": 70,
+         "w": 290
+        },
+        {
+         "img": "x_lungs",
+         "label": "Lungs",
+         "x": 330,
+         "y": 70,
+         "w": 290
         }
        ],
        "steps": [
@@ -3829,11 +3839,19 @@
        "title": "Reduce, reuse and recycle",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_recycle",
+         "label": "Separate bins",
+         "x": 20,
+         "y": 70,
+         "w": 290,
+         "hand": true
+        },
+        {
+         "img": "x_recycle3",
+         "label": "Recycle",
+         "x": 330,
+         "y": 70,
+         "w": 290
         }
        ],
        "steps": [
@@ -3932,8 +3950,8 @@
        "title": "Key inquiry question",
        "pics": [
         {
-         "img": "x_recycle3",
-         "label": "Recycle",
+         "img": "x_river",
+         "label": "River",
          "x": 110,
          "y": 30,
          "w": 420
@@ -4096,7 +4114,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 3 of 3",
-        "diagram": "ld_compost_heap",
+        "diagram": "x_recycle",
         "alabel": "Answer",
         "steps": [
          {
@@ -4443,7 +4461,7 @@
             ]
            ],
            "a": "55%, 66 kg",
-           "img": "ld_compost_heap"
+           "img": "x_recycle"
           }
          ]
         }
@@ -5170,11 +5188,12 @@
        "title": "Effects of poor waste handling",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_k_waste",
+         "label": "Waste heap",
+         "x": 110,
+         "y": 30,
+         "w": 420,
+         "hand": true
         }
        ],
        "steps": [
@@ -5195,11 +5214,12 @@
        "title": "Benefits of proper handling",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_recycle",
+         "label": "Separate bins",
+         "x": 110,
+         "y": 30,
+         "w": 420,
+         "hand": true
         }
        ],
        "steps": [
@@ -5220,11 +5240,12 @@
        "title": "Conserving resources and biodiversity",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_k_conservation",
+         "label": "Caring for the Earth",
+         "x": 110,
+         "y": 30,
+         "w": 420,
+         "hand": true
         }
        ],
        "steps": [
@@ -5247,6 +5268,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
+        "diagram": "x_k_waste",
         "alabel": "Answer",
         "steps": [
          {
@@ -5410,7 +5432,8 @@
              "Clean surroundings."
             ]
            ],
-           "a": "Health and environment"
+           "a": "Health and environment",
+           "img": "x_k_waste"
           },
           {
            "k": "wk",
@@ -5482,8 +5505,9 @@
       {
        "topic": "Appreciate the need for proper handling of waste materials",
        "type": "tf",
-       "q": "Compost can help school gardens grow better.",
-       "answer": true
+       "q": "Compost cannot help school gardens grow better.",
+       "answer": false,
+       "_neg": 1
       },
       {
        "topic": "Appreciate the need for proper handling of waste materials",
@@ -5583,9 +5607,10 @@
    {
     "topic": "Identify waste materials found in the environment",
     "type": "tf",
-    "q": "Old batteries and phones are electronic waste.",
-    "answer": true,
-    "outcome": "a"
+    "q": "Old batteries and phones are not electronic waste.",
+    "answer": false,
+    "outcome": "a",
+    "_neg": 1
    },
    {
     "topic": "Identify waste materials found in the environment",

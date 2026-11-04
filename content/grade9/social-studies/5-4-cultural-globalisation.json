@@ -108,25 +108,6 @@
            "width": 4
           },
           {
-           "o": "im",
-           "src": "x_kiondo",
-           "x": 990.4000000000001,
-           "y": 183,
-           "w": 271.5999999999999,
-           "h": 233,
-           "blend": true
-          },
-          {
-           "o": "w",
-           "t": "Kiondo",
-           "x": 1126.2,
-           "y": 454,
-           "s": 28,
-           "c": "yellow",
-           "k": "center",
-           "blend": true
-          },
-          {
            "o": "w",
            "t": "culture: a way of life",
            "x": 160,
@@ -706,11 +687,18 @@
        "title": "Culture that travels",
        "pics": [
         {
-         "img": "x_kiondo",
-         "label": "Kiondo",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "img": "x_k_kikoi",
+         "label": "Kikoi",
+         "x": 20,
+         "y": 70,
+         "w": 290
+        },
+        {
+         "img": "x_tv",
+         "label": "Television",
+         "x": 330,
+         "y": 70,
+         "w": 290
         }
        ],
        "steps": [
@@ -851,6 +839,7 @@
            "k": "ul",
            "auto": 1,
            "items": [
+            "Kiondo",
             "culture: a way of life",
             "trade, travel, media, internet",
             "cultures meet and share",
@@ -1026,8 +1015,9 @@
       {
        "topic": "Identify cultural elements and practices that have acquired a global recognition and status",
        "type": "tf",
-       "q": "Safari is a Swahili word used worldwide.",
-       "answer": true
+       "q": "Safari is not a Swahili word used worldwide.",
+       "answer": false,
+       "_neg": 1
       }
      ]
     }
@@ -2122,11 +2112,11 @@
        "title": "Preserving culture",
        "pics": [
         {
-         "img": "char:zuri:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_k_culture",
+         "label": "k_culture",
+         "x": 110,
+         "y": 30,
+         "w": 420
         }
        ],
        "steps": [
@@ -2149,6 +2139,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
+        "diagram": "x_k_culture",
         "alabel": "Answer",
         "steps": [
          {
@@ -2378,7 +2369,8 @@
              "Documentation."
             ]
            ],
-           "a": "Teach, celebrate, record"
+           "a": "Teach, celebrate, record",
+           "img": "x_k_culture"
           },
           {
            "k": "wk",
@@ -2855,11 +2847,11 @@
        "title": "Healthy relationships between cultures",
        "pics": [
         {
-         "img": "char:zuri:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_k_culture",
+         "label": "k_culture",
+         "x": 110,
+         "y": 30,
+         "w": 420
         }
        ],
        "steps": [
@@ -2879,6 +2871,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
+        "diagram": "x_k_culture",
         "alabel": "Answer",
         "steps": [
          {
@@ -3080,7 +3073,8 @@
              "Fairness."
             ]
            ],
-           "a": "Respect, dialogue, equality"
+           "a": "Respect, dialogue, equality",
+           "img": "x_k_culture"
           },
           {
            "k": "wk",
@@ -3521,11 +3515,12 @@
        "title": "Responsible global citizens",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_globalcitizen",
+         "label": "Global citizens",
+         "x": 110,
+         "y": 30,
+         "w": 420,
+         "hand": true
         }
        ],
        "steps": [
@@ -3780,8 +3775,9 @@
       {
        "topic": "Appreciate values and cultural elements which promote responsible global citizenship",
        "type": "tf",
-       "q": "We should be proud of our culture and curious about others.",
-       "answer": true
+       "q": "We should not be proud of our culture and curious about others.",
+       "answer": false,
+       "_neg": 1
       }
      ]
     }

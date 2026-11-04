@@ -684,7 +684,7 @@
          "w": 290
         },
         {
-         "img": "x_actors",
+         "img": "x_k_theatre",
          "label": "Theatre",
          "x": 330,
          "y": 20,
@@ -1151,8 +1151,9 @@
       {
        "topic": "Identify careers in Creative Arts and Sports",
        "type": "tf",
-       "q": "There are careers in Creative Arts and Sports besides performing.",
-       "answer": true
+       "q": "There are not careers in Creative Arts and Sports besides performing.",
+       "answer": false,
+       "_neg": 1
       }
      ]
     }
@@ -1710,8 +1711,8 @@
          "w": 290
         },
         {
-         "img": "x_curtains",
-         "label": "Stage",
+         "img": "x_shop",
+         "label": "Shop",
          "x": 175,
          "y": 240,
          "w": 290
@@ -1737,6 +1738,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
+        "diagram": "x_shop",
         "alabel": "Answer",
         "steps": [
          {
@@ -1768,6 +1770,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
+        "diagram": "x_shop",
         "alabel": "Answer",
         "steps": [
          {
@@ -1971,7 +1974,8 @@
              "Profit."
             ]
            ],
-           "a": "Ksh 10 000"
+           "a": "Ksh 10 000",
+           "img": "x_shop"
           },
           {
            "k": "wk",
@@ -1989,7 +1993,8 @@
              "Service."
             ]
            ],
-           "a": "Tickets or studio"
+           "a": "Tickets or studio",
+           "img": "x_shop"
           }
          ]
         }
@@ -2447,11 +2452,12 @@
        "title": "Appreciating careers",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_k_professions",
+         "label": "Careers",
+         "x": 110,
+         "y": 30,
+         "w": 420,
+         "hand": true
         }
        ],
        "steps": [
@@ -3120,24 +3126,17 @@
        "title": "Careers in Music and Theatre Arts",
        "pics": [
         {
-         "img": "x_actors",
+         "img": "x_k_theatre",
          "label": "Theatre",
          "x": 20,
-         "y": 20,
+         "y": 70,
          "w": 290
         },
         {
          "img": "x_dancers",
          "label": "Dancers",
          "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_note",
-         "label": "Music note",
-         "x": 175,
-         "y": 240,
+         "y": 70,
          "w": 290
         }
        ],
@@ -3170,7 +3169,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
-        "diagram": "x_actors",
+        "diagram": "x_k_theatre",
         "alabel": "Answer",
         "steps": [
          {
@@ -3202,7 +3201,6 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_actors",
         "alabel": "Answer",
         "steps": [
          {
@@ -3389,7 +3387,7 @@
             ]
            ],
            "a": "Composer, actor, director",
-           "img": "x_actors"
+           "img": "x_k_theatre"
           },
           {
            "k": "wk",
@@ -3408,8 +3406,7 @@
              "Cost."
             ]
            ],
-           "a": "Ksh 15 000",
-           "img": "x_actors"
+           "a": "Ksh 15 000"
           }
          ]
         }
@@ -4936,8 +4933,9 @@
       {
        "topic": "Identify entrepreneurial opportunities",
        "type": "tf",
-       "q": "Content creation can earn an income.",
-       "answer": true
+       "q": "Content creation cannot earn an income.",
+       "answer": false,
+       "_neg": 1
       }
      ]
     }

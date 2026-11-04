@@ -1817,8 +1817,9 @@
       {
        "topic": "Classify economic resources in Kenya",
        "type": "tf",
-       "q": "Skilled workers are human resources.",
-       "answer": true
+       "q": "Skilled workers are not human resources.",
+       "answer": false,
+       "_neg": 1
       }
      ]
     }
@@ -3395,15 +3396,15 @@
          "w": 290
         },
         {
-         "img": "x_pttoolcare",
-         "label": "Caring for tools",
+         "img": "x_pollution",
+         "label": "Pollution",
          "x": 330,
          "y": 20,
          "w": 290
         },
         {
-         "img": "x_stumps",
-         "label": "Cut-down trees",
+         "img": "x_pttoolcare",
+         "label": "Caring for tools",
          "x": 175,
          "y": 240,
          "w": 290
@@ -3556,11 +3557,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Kenya resources",
+           "cap": "Kenya resources, Pollution",
            "imgs": [
             {
              "img": "x_ptkenyaresources",
              "cap": "Kenya resources"
+            },
+            {
+             "img": "x_pollution",
+             "cap": "Pollution"
             }
            ]
           },

@@ -587,6 +587,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
+        "diagram": "x_states",
         "alabel": "Answer",
         "steps": [
          {
@@ -610,6 +611,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
+        "diagram": "x_mic",
         "alabel": "Answer",
         "steps": [
          {
@@ -753,7 +755,7 @@
              "cap": "Speaking up"
             },
             {
-             "img": "x_ph7_ss_fortjesus",
+             "img": "x_fort",
              "cap": "Fort Jesus, Mombasa"
             }
            ]
@@ -788,7 +790,8 @@
              ""
             ]
            ],
-           "a": "What happened."
+           "a": "What happened.",
+           "img": "x_states"
           },
           {
            "k": "wk",
@@ -810,7 +813,8 @@
              ""
             ]
            ],
-           "a": "Summary: Use an introduction, body and conclusion.; Answer who, what, where, when.; Speak clearly."
+           "a": "Summary: Use an introduction, body and conclusion.; Answer who, what, where, when.; Speak clearly.",
+           "img": "x_mic"
           }
          ]
         }
@@ -877,8 +881,9 @@
       {
        "topic": "Oral reports",
        "type": "tf",
-       "q": "We should speak clearly.",
-       "answer": true
+       "q": "We should not speak clearly.",
+       "answer": false,
+       "_neg": 1
       }
      ]
     }
@@ -1418,6 +1423,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
+        "diagram": "x_speedgauge",
         "alabel": "Answer",
         "steps": [
          {
@@ -1441,6 +1447,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
+        "diagram": "x_predict",
         "alabel": "Answer",
         "steps": [
          {
@@ -1616,7 +1623,8 @@
              ""
             ]
            ],
-           "a": "Reading in groups of words."
+           "a": "Reading in groups of words.",
+           "img": "x_speedgauge"
           },
           {
            "k": "wk",
@@ -1638,7 +1646,8 @@
              ""
             ]
            ],
-           "a": "Summary: Preview and predict.; Read in phrases.; Reread and time yourself."
+           "a": "Summary: Preview and predict.; Read in phrases.; Reread and time yourself.",
+           "img": "x_predict"
           }
          ]
         }
@@ -3019,7 +3028,7 @@
          "w": 290
         },
         {
-         "img": "x_scroll",
+         "img": "x_k_scrolllaw",
          "label": "Poem",
          "x": 175,
          "y": 240,
@@ -3043,6 +3052,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
+        "diagram": "x_poemlines",
         "alabel": "Answer",
         "steps": [
          {
@@ -3066,6 +3076,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
+        "diagram": "x_poemlines",
         "alabel": "Answer",
         "steps": [
          {
@@ -3244,7 +3255,8 @@
              ""
             ]
            ],
-           "a": "The speaker."
+           "a": "The speaker.",
+           "img": "x_poemlines"
           },
           {
            "k": "wk",
@@ -3266,7 +3278,8 @@
              ""
             ]
            ],
-           "a": "Summary: Read the title and read aloud.; Find the subject matter.; Spot the message."
+           "a": "Summary: Read the title and read aloud.; Find the subject matter.; Spot the message.",
+           "img": "x_poemlines"
           }
          ]
         }
@@ -3810,21 +3823,14 @@
          "img": "x_poster",
          "label": "Notice board",
          "x": 20,
-         "y": 20,
+         "y": 70,
          "w": 290
         },
         {
          "img": "x_noticeboard",
          "label": "A notice board",
          "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_ptlettering",
-         "label": "Letters and numbers",
-         "x": 175,
-         "y": 240,
+         "y": 70,
          "w": 290
         }
        ],
@@ -3973,15 +3979,11 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Notice board, Letters and numbers",
+           "cap": "Notice board",
            "imgs": [
             {
              "img": "x_poster",
              "cap": "Notice board"
-            },
-            {
-             "img": "x_ptlettering",
-             "cap": "Letters and numbers"
             }
            ]
           },
@@ -4132,8 +4134,9 @@
       {
        "topic": "Notices and posters",
        "type": "tf",
-       "q": "Notices are short.",
-       "answer": true
+       "q": "Notices are not short.",
+       "answer": false,
+       "_neg": 1
       }
      ]
     }

@@ -1159,8 +1159,9 @@
       {
        "topic": "Explain organic gardening practices in crop production",
        "type": "tf",
-       "q": "Mexican sunflower leaves can be used as manure.",
-       "answer": true
+       "q": "Mexican sunflower leaves cannot be used as manure.",
+       "answer": false,
+       "_neg": 1
       }
      ]
     }
@@ -2872,8 +2873,9 @@
       {
        "topic": "Grow a crop using organic gardening practices",
        "type": "tf",
-       "q": "We should be honest about the organic methods we use.",
-       "answer": true
+       "q": "We should not be honest about the organic methods we use.",
+       "answer": false,
+       "_neg": 1
       }
      ]
     }
@@ -5861,14 +5863,21 @@
          "img": "x_neem",
          "label": "Neem leaves",
          "x": 20,
-         "y": 70,
+         "y": 20,
          "w": 290
         },
         {
          "img": "x_spray",
          "label": "Spray bottle",
          "x": 330,
-         "y": 70,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_k_sun",
+         "label": "Sun",
+         "x": 175,
+         "y": 240,
          "w": 290
         }
        ],

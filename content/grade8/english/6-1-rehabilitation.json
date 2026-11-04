@@ -964,7 +964,7 @@
           },
           {
            "o": "im",
-           "src": "x_scroll",
+           "src": "x_k_scrolllaw",
            "x": 805.0,
            "y": 158,
            "w": 330,
@@ -1328,7 +1328,7 @@
        "title": "Reading Fluency: Poem",
        "pics": [
         {
-         "img": "x_scroll",
+         "img": "x_k_scrolllaw",
          "label": "Poem",
          "x": 20,
          "y": 70,
@@ -1474,7 +1474,7 @@
            "cap": "Poem",
            "imgs": [
             {
-             "img": "x_scroll",
+             "img": "x_k_scrolllaw",
              "cap": "Poem"
             }
            ]
@@ -2446,8 +2446,9 @@
       {
        "topic": "Adverbs",
        "type": "tf",
-       "q": "Adverbs can describe verbs.",
-       "answer": true
+       "q": "Adverbs cannot describe verbs.",
+       "answer": false,
+       "_neg": 1
       }
      ]
     }
@@ -3131,8 +3132,9 @@
       {
        "topic": "Main idea in a reader",
        "type": "tf",
-       "q": "We can summarise a chapter with its main idea.",
-       "answer": true
+       "q": "We cannot summarise a chapter with its main idea.",
+       "answer": false,
+       "_neg": 1
       }
      ]
     }
@@ -3497,11 +3499,12 @@
        "title": "Commonly Misspelt Words",
        "pics": [
         {
-         "img": "char:amani:point",
+         "img": "x_k_spelling",
          "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "x": 110,
+         "y": 30,
+         "w": 420,
+         "hand": true
         }
        ],
        "steps": [

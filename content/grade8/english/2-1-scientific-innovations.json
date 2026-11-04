@@ -820,8 +820,9 @@
       {
        "topic": "Performing songs",
        "type": "tf",
-       "q": "Songs can teach lessons.",
-       "answer": true
+       "q": "Songs cannot teach lessons.",
+       "answer": false,
+       "_neg": 1
       }
      ]
     }
@@ -867,7 +868,7 @@
           },
           {
            "o": "im",
-           "src": "x_scroll",
+           "src": "x_k_scrolllaw",
            "x": 879.0,
            "y": 158,
            "w": 330,
@@ -1402,7 +1403,7 @@
        "title": "Simple Poems",
        "pics": [
         {
-         "img": "x_scroll",
+         "img": "x_k_scrolllaw",
          "label": "Poem",
          "x": 20,
          "y": 70,
@@ -1433,6 +1434,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
+        "diagram": "x_k_scrolllaw",
         "alabel": "Answer",
         "steps": [
          {
@@ -1464,7 +1466,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
-        "diagram": "x_scroll",
+        "diagram": "x_k_scrolllaw",
         "alabel": "Answer",
         "steps": [
          {
@@ -1589,7 +1591,7 @@
            "cap": "Poem, Pen",
            "imgs": [
             {
-             "img": "x_scroll",
+             "img": "x_k_scrolllaw",
              "cap": "Poem"
             },
             {
@@ -1664,7 +1666,8 @@
              "abab."
             ]
            ],
-           "a": "4 lines, rhyme scheme abab"
+           "a": "4 lines, rhyme scheme abab",
+           "img": "x_k_scrolllaw"
           },
           {
            "k": "wk",
@@ -1683,7 +1686,7 @@
             ]
            ],
            "a": "3 stanzas",
-           "img": "x_scroll"
+           "img": "x_k_scrolllaw"
           }
          ]
         }
@@ -1750,8 +1753,9 @@
       {
        "topic": "Simple poems",
        "type": "tf",
-       "q": "Poems can be read aloud.",
-       "answer": true
+       "q": "Poems cannot be read aloud.",
+       "answer": false,
+       "_neg": 1
       }
      ]
     }
@@ -4009,15 +4013,11 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Punctuation marks, Clock",
+           "cap": "Punctuation marks",
            "imgs": [
             {
              "img": "x_punct",
              "cap": "Punctuation marks"
-            },
-            {
-             "img": "x_clock",
-             "cap": "Clock"
             }
            ]
           },

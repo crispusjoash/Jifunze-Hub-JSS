@@ -1,6 +1,6 @@
-"""Repairs question data that the checks found (not mathematics, whose quizzes come from their own builders):
+"""Repairs question data that the checks found:
   * a multiple-choice question that offers the same wrong answer twice gets another wrong answer from the same lesson;
-  * a question repeated word for word inside one quiz is removed the second time.
+  * a question repeated word for word inside one quiz is removed the second time (mathematics too).
 Idempotent.  Usage: python scripts/fix-question-data.py"""
 import json, glob, os, re
 HERE = os.path.dirname(os.path.abspath(__file__)); R = os.path.join(HERE, '..')
@@ -9,7 +9,8 @@ def latin(t): return not re.search(r'[؀-ۿ一-鿿]', t)
 n_opt = n_q = 0
 for f in sorted(glob.glob(os.path.join(R, 'content', 'grade*', '*', '*.json'))):
     parts = f.replace(os.sep, '/').split('/')
-    if parts[-2] in ('mathematics', '_prekit') or parts[-1] == 'curriculum-map.json': continue
+    if parts[-2] == '_prekit' or parts[-1] == 'curriculum-map.json': continue
+    maths = parts[-2] == 'mathematics'
     m = json.load(open(f, encoding='utf-8')); ch = False
     quizzes = [it for t in m.get('topics', []) for it in t.get('items', []) if it.get('type') == 'quiz']
     if m.get('assessment'): quizzes.append(m['assessment'])
@@ -25,7 +26,7 @@ for f in sorted(glob.glob(os.path.join(R, 'content', 'grade*', '*', '*.json'))):
             if key and key != 'fill the gaps' and q.get('type') != 'fill' and key in seen: n_q += 1; ch = True; continue
             seen.add(key); keep.append(q)
             have = [o.get('text') for o in q.get('options') or [] if isinstance(o.get('text'), str)]
-            if len(set(have)) == len(have): continue
+            if maths or len(set(have)) == len(have): continue
             used = set()
             for o in q['options']:
                 t = o.get('text')

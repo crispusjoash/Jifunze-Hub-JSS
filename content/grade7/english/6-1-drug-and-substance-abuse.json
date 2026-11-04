@@ -865,8 +865,9 @@
       {
        "topic": "Taking turns",
        "type": "tf",
-       "q": "Eye contact shows you are listening.",
-       "answer": true
+       "q": "Eye contact shows you are not listening.",
+       "answer": false,
+       "_neg": 1
       }
      ]
     }
@@ -3331,8 +3332,9 @@
       {
        "topic": "Songs and lullabies",
        "type": "tf",
-       "q": "Songs can carry messages.",
-       "answer": true
+       "q": "Songs cannot carry messages.",
+       "answer": false,
+       "_neg": 1
       }
      ]
     }
@@ -3817,16 +3819,9 @@
         {
          "img": "x_spellcheck",
          "label": "Spelling correctly",
-         "x": 20,
-         "y": 70,
-         "w": 290
-        },
-        {
-         "img": "x_dictionary2",
-         "label": "Dictionary",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "x": 110,
+         "y": 30,
+         "w": 420
         }
        ],
        "steps": [
@@ -4002,15 +3997,11 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Spelling correctly, Dictionary",
+           "cap": "Spelling correctly",
            "imgs": [
             {
              "img": "x_spellcheck",
              "cap": "Spelling correctly"
-            },
-            {
-             "img": "x_dictionary2",
-             "cap": "Dictionary"
             }
            ]
           },

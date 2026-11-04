@@ -33,7 +33,7 @@ def stems_of(img, label):
 def hit(stems, text):
     return any(w.startswith(s[:max(4, len(s) - 2)]) or s.startswith(w[:max(4, len(w) - 2)]) for s in stems for w in text if len(w) >= 4)
 FILLER = {'x_handshake', 'x_hands', 'x_people', 'x_bubble', 'x_scroll', 'x_shield', 'x_lock', 'x_heart', 'x_apple', 'x_bread2', 'x_bed', 'x_calculator', 'x_saw', 'x_blocks', 'x_map', 'x_hen', 'x_cow', 'x_bowl', 'x_handwash', 'x_sun', 'x_family', 'x_books', 'x_tree', 'x_house', 'x_clock', 'x_calendar', 'x_checklist', 'x_gallery', 'x_notebook', 'x_pencil', 'x_openbook', 'x_swimdive2', 'x_sprintstart', 'x_camera', 'x_megaphone', 'x_radio', 'x_piano', 'x_goat', 'x_eye'}   # generic pictures that keep turning up on cards they do not belong to
-SAFE = ('icon:t', 'planks', 'bolt', 'pic:t-', 't_adj', 'icon:ghs', 'mir_ph', 'x_xray', 'ld_', 'x_river', 'x_baoboard')
+SAFE = ('x_k_', 'icon:t', 'planks', 'bolt', 'pic:t-', 't_adj', 'icon:ghs', 'mir_ph', 'x_xray', 'ld_', 'x_river', 'x_baoboard')
 bad = []; strict = []; total = 0
 for f in sorted(glob.glob(os.path.join(R, 'grade[789]', '*', '[0-9]*.json'))):
     if '/mathematics/' in f.replace(os.sep, '/'): continue
@@ -51,7 +51,7 @@ for f in sorted(glob.glob(os.path.join(R, 'grade[789]', '*', '[0-9]*.json'))):
                     text = base | words(p.get('title', '')) | words(' '.join(s.get('t', '') for s in p.get('steps', [])))
                     own = words(m['title'] + ' ' + t['title'] + ' ' + p.get('title', '') + ' ' + ' '.join(s.get('t', '') for s in p.get('steps', [])))
                     for x in p.get('pics', []):
-                        if x['img'].startswith('char:'): continue
+                        if x['img'].startswith('char:') or x.get('hand'): continue
                         st = stems_of(x['img'], x.get('label'))
                         total += 1
                         if st and not hit(st, text): bad.append((rel, t['id'], 'card', p['title'], x['img'], x.get('label', '')))

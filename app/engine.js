@@ -104,7 +104,8 @@ function strandMenu(s) {
     foot: { text: 'Return to Course Menu', onclick: courseMenu } });
 }
 // The correct option is stored first in the lesson files, so options are shuffled each time a module opens: 'always pick the first one' must not score full marks.
-function shuffleOptions(mod) { const mix = (qs) => (qs || []).forEach((q) => { const a = q.options; if (!Array.isArray(a)) return; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } });
+function shuffleOptions(mod) { const mix = (qs) => (qs || []).forEach((q) => { const a = q.options; if (!Array.isArray(a)) return; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } if (a.every((o) => /^[A-Z]$/.test(o.label || ''))) a.forEach((o, k) => { o.label = String.fromCharCode(65 + k); }); });
+  const mixBank = (qs) => (qs || []).forEach((q) => { const a = q.bank; if (!Array.isArray(a)) return; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } }); (mod.topics || []).forEach((t) => (t.items || []).forEach((it) => { if (it.type === 'quiz') mixBank(it.questions); })); mixBank(mod.assessment && mod.assessment.questions);
   (mod.topics || []).forEach((t) => (t.items || []).forEach((it) => { if (it.type === 'quiz') mix(it.questions); })); mix(mod.assessment && mod.assessment.questions); return mod; }
 async function openModule(sub) { ctx.mod = shuffleOptions(await (await fetch(BASE + sub.file)).json()); ctx.mod.sub = sub; ctx.group = null; ctx.topic = null; moduleMap(ctx.mod); }
 
@@ -262,9 +263,9 @@ function playGame(mod, item, strip, done) {
     const sc = stage({ bg: 'sitesvg', props: [{ k: 'ladder', a: [210, 70, 330, 0, 60, 9] }] }); view.append(sc);
     const c = el('div', 'climber', person('baraka', 'climb', 150)); c.style.left = '368px'; c.style.bottom = (60 + r * 70) + 'px'; sc.append(c);
     const top = el('div', 'hm-top', `<div class="hm-clue">Q${r + 1}. ${esc(q.clue)}</div><div class="hm-word"></div><div class="lives"></div>`); const fb = el('div', 'gamefb'); const keys = el('div', 'keys');
-    const draw = () => { top.querySelector('.hm-word').textContent = [...ans].map((ch) => (ch === ' ' ? '  ' : got.has(ch) ? ch : '_')).join(' '); top.querySelector('.lives').textContent = '❤'.repeat(lives) + '♡'.repeat(6 - lives); };
+    const draw = () => { top.querySelector('.hm-word').textContent = [...ans].map((ch) => (ch === ' ' ? '  ' : got.has(ch) || !/[A-Z]/.test(ch) ? ch : '_')).join(' '); top.querySelector('.lives').textContent = '❤'.repeat(lives) + '♡'.repeat(6 - lives); };
     LETTERS.split('').forEach((ch) => { const k = el('button', 'key', ch); k.onclick = () => { if (over || k.classList.contains('used')) return; k.classList.add('used'); if (ans.includes(ch)) { got.add(ch); k.classList.add('hit'); } else { lives--; c.classList.remove('shakeme'); void c.offsetWidth; c.classList.add('shakeme'); } draw();
-      const won = [...ans].every((x) => x === ' ' || got.has(x)); if (won || lives === 0) { over = true; if (won) { score++; c.style.bottom = (60 + (r + 1) * 70) + 'px'; } else c.style.bottom = '60px';
+      const won = [...ans].every((x) => !/[A-Z]/.test(x) || got.has(x)); if (won || lives === 0) { over = true; if (won) { score++; c.style.bottom = (60 + (r + 1) * 70) + 'px'; } else c.style.bottom = '60px';
         fb.innerHTML = `<div class="bubble">${won ? 'Wow! You got it right.' : 'Oh no! The answer was ' + ans + '.'}</div>`; const n = el('button', '', r + 1 < rounds.length ? 'Next question' : 'Finish'); n.onclick = () => { if (++r < rounds.length) round(); else end(); }; fb.append(n); } }; keys.append(k); });
     sc.append(top, fb, keys); draw(); setUI({ strip, next: false, fill: r / rounds.length });
   }

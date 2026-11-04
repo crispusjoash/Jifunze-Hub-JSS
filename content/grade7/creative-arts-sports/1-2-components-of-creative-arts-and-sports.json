@@ -930,8 +930,9 @@
       {
        "topic": "Describe the elements and principles of Visual Arts",
        "type": "tf",
-       "q": "Balance is a principle of Visual Arts.",
-       "answer": true
+       "q": "Balance is not a principle of Visual Arts.",
+       "answer": false,
+       "_neg": 1
       }
      ]
     }
@@ -1053,25 +1054,6 @@
            ],
            "c": "yellow",
            "width": 4
-          },
-          {
-           "o": "im",
-           "src": "x_periodic",
-           "x": 891.0,
-           "y": 158,
-           "w": 330,
-           "h": 283,
-           "blend": true
-          },
-          {
-           "o": "w",
-           "t": "Periodic table",
-           "x": 1056.0,
-           "y": 479,
-           "s": 28,
-           "c": "yellow",
-           "k": "center",
-           "blend": true
           },
           {
            "o": "w",
@@ -1705,11 +1687,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Story: start to end",
+           "cap": "Story: start to end, Periodic table",
            "imgs": [
             {
              "img": "x_cas_storyarc",
              "cap": "Story: start to end"
+            },
+            {
+             "img": "x_periodic",
+             "cap": "Periodic table"
             }
            ]
           },
@@ -1722,8 +1708,12 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Periodic table",
+           "cap": "Story: start to end, Periodic table",
            "imgs": [
+            {
+             "img": "x_cas_storyarc",
+             "cap": "Story: start to end"
+            },
             {
              "img": "x_periodic",
              "cap": "Periodic table"
@@ -1734,6 +1724,7 @@
            "k": "ul",
            "auto": 1,
            "items": [
+            "Periodic table",
             "pick a known folktale",
             "name characters and setting",
             "tell the plot in order",

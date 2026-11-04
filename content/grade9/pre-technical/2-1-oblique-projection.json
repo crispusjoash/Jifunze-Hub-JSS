@@ -2350,11 +2350,12 @@
        "title": "Sketching without instruments",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_k_sketch",
+         "label": "Freehand sketch",
+         "x": 110,
+         "y": 30,
+         "w": 420,
+         "hand": true
         }
        ],
        "steps": [
@@ -2426,7 +2427,6 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 3",
-        "diagram": "ld_oblique_cube",
         "alabel": "Answer",
         "steps": [
          {
@@ -2462,7 +2462,6 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 3",
-        "diagram": "ld_oblique_cube",
         "alabel": "Answer",
         "steps": [
          {
@@ -2494,7 +2493,6 @@
        "pics": [],
        "work": {
         "title": "Worked example 3 of 3",
-        "diagram": "ld_oblique_cube",
         "alabel": "Answer",
         "steps": [
          {
@@ -2691,8 +2689,7 @@
              "Complete the cube."
             ]
            ],
-           "a": "Front 40 × 40 mm; receding lines 20 mm long at 45°",
-           "img": "ld_oblique_cube"
+           "a": "Front 40 × 40 mm; receding lines 20 mm long at 45°"
           },
           {
            "k": "wk",
@@ -2715,8 +2712,7 @@
              "Half of the depth."
             ]
            ],
-           "a": "Front 60 × 30 mm; receding lines 20 mm",
-           "img": "ld_oblique_cube"
+           "a": "Front 60 × 30 mm; receding lines 20 mm"
           },
           {
            "k": "wk",
@@ -2738,8 +2734,7 @@
              "Cabinet looks more natural."
             ]
            ],
-           "a": "Receding lines 40 mm (cavalier) against 20 mm (cabinet)",
-           "img": "ld_oblique_cube"
+           "a": "Receding lines 40 mm (cavalier) against 20 mm (cabinet)"
           }
          ]
         }
@@ -3531,11 +3526,19 @@
        "title": "Steps for drawing a shaped block (cabinet)",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_k_cabinet",
+         "label": "Shaped block",
+         "x": 20,
+         "y": 70,
+         "w": 290,
+         "hand": true
+        },
+        {
+         "img": "x_ph7_pt_steelrule",
+         "label": "A steel rule",
+         "x": 330,
+         "y": 70,
+         "w": 290
         }
        ],
        "steps": [
@@ -4059,8 +4062,9 @@
       {
        "topic": "Draw shaped blocks in oblique projection",
        "type": "tf",
-       "q": "You should look after drawing instruments and keep them clean.",
-       "answer": true
+       "q": "You should not look after drawing instruments and keep them clean.",
+       "answer": false,
+       "_neg": 1
       },
       {
        "topic": "Draw shaped blocks in oblique projection",
@@ -5286,9 +5290,10 @@
    {
     "topic": "Sketch given drawings in oblique projection",
     "type": "tf",
-    "q": "Construction lines are drawn thin and light.",
-    "answer": true,
-    "outcome": "b"
+    "q": "Construction lines are not drawn thin and light.",
+    "answer": false,
+    "outcome": "b",
+    "_neg": 1
    },
    {
     "topic": "Draw shaped blocks in oblique projection",

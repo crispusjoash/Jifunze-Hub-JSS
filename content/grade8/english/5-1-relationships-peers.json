@@ -587,15 +587,15 @@
          "w": 290
         },
         {
-         "img": "x_sheep",
-         "label": "Sheep",
+         "img": "x_ship",
+         "label": "Ship",
          "x": 330,
          "y": 20,
          "w": 290
         },
         {
-         "img": "x_ship",
-         "label": "Ship",
+         "img": "x_sheep",
+         "label": "Sheep",
          "x": 175,
          "y": 240,
          "w": 290
@@ -762,15 +762,15 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Sheep, Ship",
+           "cap": "Ship, Sheep",
            "imgs": [
-            {
-             "img": "x_sheep",
-             "cap": "Sheep"
-            },
             {
              "img": "x_ship",
              "cap": "Ship"
+            },
+            {
+             "img": "x_sheep",
+             "cap": "Sheep"
             }
            ]
           },
@@ -2074,11 +2074,12 @@
        "title": "Adjectives",
        "pics": [
         {
-         "img": "char:zuri:point",
+         "img": "x_sentenceblocks",
          "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "x": 110,
+         "y": 30,
+         "w": 420,
+         "hand": true
         }
        ],
        "steps": [
@@ -2457,8 +2458,9 @@
       {
        "topic": "Adjectives",
        "type": "tf",
-       "q": "Adjectives can come after the verb be.",
-       "answer": true
+       "q": "Adjectives cannot come after the verb be.",
+       "answer": false,
+       "_neg": 1
       }
      ]
     }

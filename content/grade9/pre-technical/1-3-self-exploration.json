@@ -2280,8 +2280,9 @@
       {
        "topic": "Explain ways of nurturing talents and abilities",
        "type": "tf",
-       "q": "Feedback from others can help your talent grow.",
-       "answer": true
+       "q": "Feedback from others cannot help your talent grow.",
+       "answer": false,
+       "_neg": 1
       },
       {
        "topic": "Explain ways of nurturing talents and abilities",
@@ -3282,15 +3283,15 @@
        "title": "Talents and the careers they can lead to",
        "pics": [
         {
-         "img": "x_athlete",
-         "label": "Sports",
+         "img": "x_stethoscope",
+         "label": "Caring for people",
          "x": 20,
          "y": 70,
          "w": 290
         },
         {
-         "img": "x_stethoscope",
-         "label": "Caring for people",
+         "img": "x_athlete",
+         "label": "Sports",
          "x": 330,
          "y": 70,
          "w": 290
@@ -4303,11 +4304,12 @@
        "title": "Using talents ethically",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_talents",
+         "label": "Talents",
+         "x": 110,
+         "y": 30,
+         "w": 420,
+         "hand": true
         }
        ],
        "steps": [
@@ -4328,11 +4330,12 @@
        "title": "Using talents and abilities ethically",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_talents",
+         "label": "Talents",
+         "x": 110,
+         "y": 30,
+         "w": 420,
+         "hand": true
         }
        ],
        "steps": [
@@ -4355,6 +4358,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
+        "diagram": "x_talents",
         "alabel": "Answer",
         "steps": [
          {
@@ -4382,6 +4386,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
+        "diagram": "x_talents",
         "alabel": "Answer",
         "steps": [
          {
@@ -4590,7 +4595,8 @@
              "Consequence."
             ]
            ],
-           "a": "Unethical"
+           "a": "Unethical",
+           "img": "x_talents"
           },
           {
            "k": "wk",
@@ -4608,7 +4614,8 @@
              "Service."
             ]
            ],
-           "a": "Honest work and service"
+           "a": "Honest work and service",
+           "img": "x_talents"
           }
          ]
         }
@@ -6065,9 +6072,10 @@
    {
     "topic": "Explain ways of nurturing talents and abilities",
     "type": "tf",
-    "q": "Clubs and societies are places to show and develop talents.",
-    "answer": true,
-    "outcome": "a"
+    "q": "Clubs and societies are not places to show and develop talents.",
+    "answer": false,
+    "outcome": "a",
+    "_neg": 1
    },
    {
     "topic": "Explain ways of nurturing talents and abilities",

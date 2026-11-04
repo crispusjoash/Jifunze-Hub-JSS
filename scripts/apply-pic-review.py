@@ -184,12 +184,12 @@ def own_name(key):
     """the words that name a picture: its key and its label in the picture plans"""
     k = re.sub(r'^(x_ph\d+_[a-z]+_|x_ag\d+_|x_s\d+_|x_i\d+|x_cas_|x_ss_|x_pt|x_|ld_)', '', key); k0 = re.sub(r'^(x_|ld_)', '', key)
     n = words(re.sub(r'_s\d+$|_sw$', '', k).replace('_', ' '))
-    for l in PLANLAB.get(k0, ()) | PLANLAB.get(re.sub(r'_sw$', '', k0), ()): n |= words(l)
+    for l in PLANLAB.get(k0, set()) | PLANLAB.get(re.sub(r'_sw$', '', k0), set()): n |= words(l)
     n |= words(REV.get('also_named', {}).get(key, ''))
     return n
 FAMILY = sorted(REV.get('families', {}).items(), key=lambda x: -len(x[0])); SCIENCE = set(REV.get('science_only', [])); GEN = REV.get('keep_generic', {}); LANGS = set(REV.get('languages', []))
 def family(key): return next((s for p, s in FAMILY if key.startswith(p)), None)
-def judged(key): return bool(K(key)) and key.startswith(('x_', 'ld_')) and not key.startswith('x_d_')       # diagrams, frames and pictures placed by hand are not judged
+def judged(key): return bool(K(key)) and key.startswith(('x_', 'ld_')) and not key.startswith(('x_d_', 'x_k_'))       # diagrams, frames and pictures placed by hand are not judged
 def misplaced(key, folder, near, topic, allowed):
     """near: the words of the page or revision section the picture is on; topic: the words of the whole topic"""
     if not judged(key) or key in allowed: return False
@@ -213,7 +213,7 @@ def tidy_topic(t, folder, allowed):
                 near = text_words(p); w = p.get('work')
                 if isinstance(w, dict) and bad_worked(w.get('diagram'), folder, near, allowed): del w['diagram']; n += 1
                 pics = p.get('pics') or []
-                ban = {q['img'] for q in pics if misplaced(q.get('img'), folder, near, topic, allowed)}
+                ban = {q['img'] for q in pics if not q.get('hand') and misplaced(q.get('img'), folder, near, topic, allowed)}
                 if ban and walk_topic(p, ban, {}): n += 1
                 seen = set(); dup = [i for i, q in enumerate(p.get('pics') or []) if K(q.get('img')) in seen or seen.add(K(q.get('img')))]
                 if dup:

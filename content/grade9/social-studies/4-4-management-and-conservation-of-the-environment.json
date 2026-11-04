@@ -510,18 +510,12 @@
        "title": "Causes of degradation",
        "pics": [
         {
-         "img": "x_wind",
-         "label": "Wind",
-         "x": 20,
-         "y": 70,
-         "w": 290
-        },
-        {
-         "img": "x_soil",
-         "label": "Soil layers",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "img": "x_pollution",
+         "label": "Pollution",
+         "x": 110,
+         "y": 30,
+         "w": 420,
+         "hand": true
         }
        ],
        "steps": [
@@ -1531,8 +1525,9 @@
       {
        "topic": "Describe the effects of environmental degradation in society",
        "type": "tf",
-       "q": "Degradation can cause species to become extinct.",
-       "answer": true
+       "q": "Degradation cannot cause species to become extinct.",
+       "answer": false,
+       "_neg": 1
       }
      ]
     }
@@ -2818,11 +2813,12 @@
        "title": "Creative conservation",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_k_conservation",
+         "label": "Caring for the Earth",
+         "x": 110,
+         "y": 30,
+         "w": 420,
+         "hand": true
         }
        ],
        "steps": [
@@ -2842,6 +2838,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
+        "diagram": "x_k_conservation",
         "alabel": "Answer",
         "steps": [
          {
@@ -3023,7 +3020,8 @@
              "Recycle."
             ]
            ],
-           "a": "Trees, grey water, sorting"
+           "a": "Trees, grey water, sorting",
+           "img": "x_k_conservation"
           },
           {
            "k": "wk",
@@ -3392,11 +3390,12 @@
        "title": "Why it matters",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_k_conservation",
+         "label": "Caring for the Earth",
+         "x": 110,
+         "y": 30,
+         "w": 420,
+         "hand": true
         }
        ],
        "steps": [
@@ -3440,6 +3439,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
+        "diagram": "x_k_conservation",
         "alabel": "Answer",
         "steps": [
          {
@@ -3555,7 +3555,8 @@
              "Message."
             ]
            ],
-           "a": "Plant a tree, secure the future"
+           "a": "Plant a tree, secure the future",
+           "img": "x_k_conservation"
           }
          ]
         }
@@ -3600,8 +3601,9 @@
       {
        "topic": "Acknowledge the importance of managing and conserving the environment",
        "type": "tf",
-       "q": "Caring for the environment is everyone's duty.",
-       "answer": true
+       "q": "Caring for the environment is not everyone's duty.",
+       "answer": false,
+       "_neg": 1
       }
      ]
     }

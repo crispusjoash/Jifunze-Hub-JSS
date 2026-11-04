@@ -964,9 +964,9 @@
         {
          "img": "x_bubble",
          "label": "Conversation",
-         "x": 20,
-         "y": 70,
-         "w": 290
+         "x": 110,
+         "y": 30,
+         "w": 420
         }
        ],
        "steps": [
@@ -1156,15 +1156,11 @@
            "k": "fig",
            "auto": 1,
            "apic": 1,
-           "cap": "Conversation, Handshake",
+           "cap": "Conversation",
            "imgs": [
             {
              "img": "x_bubble",
              "cap": "Conversation"
-            },
-            {
-             "img": "x_handshake",
-             "cap": "Handshake"
             }
            ]
           },
@@ -1338,8 +1334,9 @@
       {
        "topic": "Polite words and calls",
        "type": "tf",
-       "q": "We should speak clearly and slowly on the telephone.",
-       "answer": true
+       "q": "We should not speak clearly and slowly on the telephone.",
+       "answer": false,
+       "_neg": 1
       }
      ]
     }
@@ -3643,11 +3640,12 @@
        "title": "Class Reader: Sequencing",
        "pics": [
         {
-         "img": "char:amani:point",
+         "img": "x_k_story",
          "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "x": 110,
+         "y": 30,
+         "w": 420,
+         "hand": true
         }
        ],
        "steps": [
@@ -4838,8 +4836,9 @@
       {
        "topic": "Neat handwriting",
        "type": "tf",
-       "q": "Neat work is easy to read.",
-       "answer": true
+       "q": "Neat work is not easy to read.",
+       "answer": false,
+       "_neg": 1
       }
      ]
     }

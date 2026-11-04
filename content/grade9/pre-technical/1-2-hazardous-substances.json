@@ -1058,21 +1058,14 @@
          "img": "x_bleach",
          "label": "Bleach",
          "x": 20,
-         "y": 20,
+         "y": 70,
          "w": 290
         },
         {
          "img": "x_insect",
          "label": "Insect pest",
          "x": 330,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_battery",
-         "label": "Battery",
-         "x": 175,
-         "y": 240,
+         "y": 70,
          "w": 290
         }
        ],
@@ -1521,9 +1514,10 @@
       {
        "topic": "Identify hazardous substances in the environment",
        "type": "tf",
-       "q": "Old batteries and empty chemical containers can be hazardous waste.",
-       "answer": true,
-       "_new": 1
+       "q": "Old batteries and empty chemical containers cannot be hazardous waste.",
+       "answer": false,
+       "_new": 1,
+       "_neg": 1
       },
       {
        "topic": "Identify hazardous substances in the environment",
@@ -5485,16 +5479,9 @@
         {
          "img": "x_handwash",
          "label": "Washing hands",
-         "x": 20,
-         "y": 70,
-         "w": 290
-        },
-        {
-         "img": "x_flame",
-         "label": "Flame",
-         "x": 330,
-         "y": 70,
-         "w": 290
+         "x": 110,
+         "y": 30,
+         "w": 420
         }
        ],
        "steps": [
@@ -5518,14 +5505,7 @@
          "img": "x_handwash",
          "label": "Washing hands",
          "x": 20,
-         "y": 20,
-         "w": 290
-        },
-        {
-         "img": "x_flame",
-         "label": "Flame",
-         "x": 330,
-         "y": 20,
+         "y": 70,
          "w": 290
         }
        ],
@@ -6710,11 +6690,12 @@
        "title": "Why safety matters",
        "pics": [
         {
-         "img": "char:zuri:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_ph7_pt_hardhat",
+         "label": "Hard hat",
+         "x": 110,
+         "y": 30,
+         "w": 420,
+         "hand": true
         }
        ],
        "steps": [
@@ -7096,8 +7077,9 @@
    {
     "outcome": "a",
     "type": "tf",
-    "q": "Petrol and paraffin are hazardous substances.",
-    "answer": true
+    "q": "Petrol and paraffin are not hazardous substances.",
+    "answer": false,
+    "_neg": 1
    },
    {
     "outcome": "b",
@@ -7248,10 +7230,11 @@
    {
     "topic": "Identify hazardous substances in the environment",
     "type": "tf",
-    "q": "Hazardous substances can be found on farms and in homes.",
-    "answer": true,
+    "q": "Hazardous substances cannot be found on farms and in homes.",
+    "answer": false,
     "_new": 1,
-    "outcome": "a"
+    "outcome": "a",
+    "_neg": 1
    },
    {
     "topic": "Classify hazardous substances found in the locality",

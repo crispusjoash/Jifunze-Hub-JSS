@@ -520,6 +520,13 @@
          "x": 20,
          "y": 70,
          "w": 290
+        },
+        {
+         "img": "x_k_sun",
+         "label": "Sun",
+         "x": 330,
+         "y": 70,
+         "w": 290
         }
        ],
        "steps": [
@@ -1236,11 +1243,19 @@
        "title": "Summarising a Talk on Weather",
        "pics": [
         {
-         "img": "char:zuri:point",
+         "img": "x_k_writing",
          "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "x": 20,
+         "y": 70,
+         "w": 290,
+         "hand": true
+        },
+        {
+         "img": "x_k_sun",
+         "label": "Sun",
+         "x": 330,
+         "y": 70,
+         "w": 290
         }
        ],
        "steps": [
@@ -1260,6 +1275,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
+        "diagram": "x_k_writing",
         "alabel": "Answer",
         "steps": [
          {
@@ -1283,6 +1299,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
+        "diagram": "x_k_writing",
         "alabel": "Answer",
         "steps": [
          {
@@ -1397,7 +1414,8 @@
              ""
             ]
            ],
-           "a": "A short account of the main points."
+           "a": "A short account of the main points.",
+           "img": "x_k_writing"
           },
           {
            "k": "wk",
@@ -1419,7 +1437,8 @@
              ""
             ]
            ],
-           "a": "Summary: Note only the key ideas.; Use your own words.; Keep it short."
+           "a": "Summary: Note only the key ideas.; Use your own words.; Keep it short.",
+           "img": "x_k_writing"
           }
          ]
         }
@@ -1958,11 +1977,12 @@
        "title": "Caring for the Environment",
        "pics": [
         {
-         "img": "char:amani:point",
+         "img": "x_cleanup",
          "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "x": 110,
+         "y": 30,
+         "w": 420,
+         "hand": true
         }
        ],
        "steps": [
@@ -2208,8 +2228,9 @@
       {
        "topic": "Caring for the environment",
        "type": "tf",
-       "q": "Caring for the environment is everyone's job.",
-       "answer": true
+       "q": "Caring for the environment is not everyone's job.",
+       "answer": false,
+       "_neg": 1
       }
      ]
     }

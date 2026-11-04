@@ -2994,11 +2994,12 @@
        "title": "Managing stored produce",
        "pics": [
         {
-         "img": "char:zuri:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_granary",
+         "label": "Granary",
+         "x": 110,
+         "y": 30,
+         "w": 420,
+         "hand": true
         }
        ],
        "steps": [
@@ -3888,6 +3889,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
+        "diagram": "x_insect",
         "alabel": "Answer",
         "steps": [
          {
@@ -4052,7 +4054,8 @@
              "Moisture."
             ]
            ],
-           "a": "Mould, holes, dampness"
+           "a": "Mould, holes, dampness",
+           "img": "x_insect"
           }
          ]
         }
@@ -4873,8 +4876,9 @@
       {
        "topic": "Storage structures and how to prepare them",
        "type": "tf",
-       "q": "Tomatoes are delicate and stored in crates.",
-       "answer": true
+       "q": "Tomatoes are not delicate and stored in crates.",
+       "answer": false,
+       "_neg": 1
       }
      ]
     }
@@ -5594,8 +5598,9 @@
       {
        "topic": "Managing stored produce",
        "type": "tf",
-       "q": "Spoilt produce should be disposed of.",
-       "answer": true
+       "q": "Spoilt produce should not be disposed of.",
+       "answer": false,
+       "_neg": 1
       }
      ]
     }

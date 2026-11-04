@@ -864,8 +864,9 @@
       {
        "topic": "Discuss harmony and unity in a picture",
        "type": "tf",
-       "q": "Repeating colours can help a picture look united.",
-       "answer": true
+       "q": "Repeating colours cannot help a picture look united.",
+       "answer": false,
+       "_neg": 1
       }
      ]
     }
@@ -3202,9 +3203,16 @@
         {
          "img": "x_palette",
          "label": "An artist painting",
-         "x": 110,
-         "y": 30,
-         "w": 420
+         "x": 20,
+         "y": 70,
+         "w": 290
+        },
+        {
+         "img": "x_rainbow",
+         "label": "Rainbow",
+         "x": 330,
+         "y": 70,
+         "w": 290
         }
        ],
        "steps": [
@@ -3689,8 +3697,9 @@
       {
        "topic": "Classify analogous colours on a colour wheel for painting",
        "type": "tf",
-       "q": "Colour can change the mood of a picture.",
-       "answer": true
+       "q": "Colour cannot change the mood of a picture.",
+       "answer": false,
+       "_neg": 1
       }
      ]
     }
@@ -4354,11 +4363,12 @@
        "title": "A colour gradation strip",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_k_gradation",
+         "label": "Colour gradation",
+         "x": 110,
+         "y": 30,
+         "w": 420,
+         "hand": true
         }
        ],
        "steps": [
@@ -4378,6 +4388,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
+        "diagram": "x_k_gradation",
         "alabel": "Answer",
         "steps": [
          {
@@ -4550,7 +4561,8 @@
              "Gradation."
             ]
            ],
-           "a": "Blue, blue-green mixes, green"
+           "a": "Blue, blue-green mixes, green",
+           "img": "x_k_gradation"
           },
           {
            "k": "wk",
@@ -6055,11 +6067,12 @@
        "title": "Appreciating pictures",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_gallery",
+         "label": "Art gallery",
+         "x": 110,
+         "y": 30,
+         "w": 420,
+         "hand": true
         }
        ],
        "steps": [

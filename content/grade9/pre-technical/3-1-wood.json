@@ -1249,11 +1249,12 @@
        "title": "Wood and where it comes from",
        "pics": [
         {
-         "img": "char:zuri:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_k_planks",
+         "label": "Wood",
+         "x": 110,
+         "y": 30,
+         "w": 420,
+         "hand": true
         }
        ],
        "steps": [
@@ -1271,11 +1272,12 @@
        "title": "Softwood",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_k_softwood",
+         "label": "Softwood tree",
+         "x": 110,
+         "y": 30,
+         "w": 420,
+         "hand": true
         }
        ],
        "steps": [
@@ -1299,11 +1301,12 @@
        "title": "Hardwood",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_k_hardwood",
+         "label": "Hardwood tree",
+         "x": 110,
+         "y": 30,
+         "w": 420,
+         "hand": true
         }
        ],
        "steps": [
@@ -1487,6 +1490,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 3 of 3",
+        "diagram": "x_k_planks",
         "alabel": "Answer",
         "steps": [
          {
@@ -1850,7 +1854,8 @@
              "Multiply."
             ]
            ],
-           "a": "0.015 m³; Ksh 450"
+           "a": "0.015 m³; Ksh 450",
+           "img": "x_k_planks"
           }
          ]
         }
@@ -4722,7 +4727,7 @@
        "title": "Matching wood to its use",
        "pics": [
         {
-         "img": "x_chair",
+         "img": "icon:woodChair",
          "label": "Chair",
          "x": 110,
          "y": 30,
@@ -5885,11 +5890,19 @@
        "title": "Why wood is important",
        "pics": [
         {
-         "img": "char:zuri:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_k_planks",
+         "label": "Wood",
+         "x": 20,
+         "y": 70,
+         "w": 290,
+         "hand": true
+        },
+        {
+         "img": "x_tree",
+         "label": "Tree",
+         "x": 330,
+         "y": 70,
+         "w": 290
         }
        ],
        "steps": [
@@ -5910,11 +5923,12 @@
        "title": "Using wood wisely",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_k_conservation",
+         "label": "Caring for the Earth",
+         "x": 110,
+         "y": 30,
+         "w": 420,
+         "hand": true
         }
        ],
        "steps": [
@@ -5935,11 +5949,19 @@
        "title": "Key inquiry question",
        "pics": [
         {
-         "img": "char:amani:point",
-         "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "img": "x_k_planks",
+         "label": "Wood",
+         "x": 20,
+         "y": 70,
+         "w": 290,
+         "hand": true
+        },
+        {
+         "img": "x_tree",
+         "label": "Tree",
+         "x": 330,
+         "y": 70,
+         "w": 290
         }
        ],
        "steps": [
@@ -6236,8 +6258,9 @@
       {
        "topic": "Value the importance of wood in day-to-day life",
        "type": "tf",
-       "q": "We should plant trees to replace the wood we use.",
-       "answer": true
+       "q": "We should not plant trees to replace the wood we use.",
+       "answer": false,
+       "_neg": 1
       },
       {
        "topic": "Value the importance of wood in day-to-day life",
@@ -6525,9 +6548,10 @@
    {
     "topic": "Value the importance of wood in day-to-day life",
     "type": "tf",
-    "q": "We should plant trees to replace those we cut.",
-    "answer": true,
-    "outcome": "d"
+    "q": "We should not plant trees to replace those we cut.",
+    "answer": false,
+    "outcome": "d",
+    "_neg": 1
    },
    {
     "topic": "Value the importance of wood in day-to-day life",

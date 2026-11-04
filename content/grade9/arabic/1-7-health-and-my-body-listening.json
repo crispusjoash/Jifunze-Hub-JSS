@@ -1965,11 +1965,26 @@
        "title": "At the Doctor",
        "pics": [
         {
-         "img": "char:amani:point",
+         "img": "x_k_doctor",
          "label": "",
-         "x": 231,
-         "y": 11,
-         "w": 178
+         "x": 20,
+         "y": 20,
+         "w": 290,
+         "hand": true
+        },
+        {
+         "img": "x_hospital",
+         "label": "Hospital",
+         "x": 330,
+         "y": 20,
+         "w": 290
+        },
+        {
+         "img": "x_pills",
+         "label": "Medicine",
+         "x": 175,
+         "y": 240,
+         "w": 290
         }
        ],
        "steps": [
@@ -1989,6 +2004,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 1 of 2",
+        "diagram": "x_k_doctor",
         "alabel": "Answer",
         "steps": [
          {
@@ -2012,6 +2028,7 @@
        "pics": [],
        "work": {
         "title": "Worked example 2 of 2",
+        "diagram": "x_k_doctor",
         "alabel": "Answer",
         "steps": [
          {
@@ -2126,7 +2143,8 @@
              ""
             ]
            ],
-           "a": "⁧دواء⁩ (dawa')."
+           "a": "⁧دواء⁩ (dawa').",
+           "img": "x_k_doctor"
           },
           {
            "k": "wk",
@@ -2148,7 +2166,8 @@
              ""
             ]
            ],
-           "a": "Summary: It helps you recover.; Medicine must be taken correctly.; It teaches how to stay healthy."
+           "a": "Summary: It helps you recover.; Medicine must be taken correctly.; It teaches how to stay healthy.",
+           "img": "x_k_doctor"
           }
          ]
         }
@@ -2215,8 +2234,9 @@
       {
        "topic": "At the doctor",
        "type": "tf",
-       "q": "We should follow the doctor's advice.",
-       "answer": true
+       "q": "We should not follow the doctor's advice.",
+       "answer": false,
+       "_neg": 1
       }
      ]
     }

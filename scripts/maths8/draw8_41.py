@@ -158,7 +158,7 @@ BOARDS = {
     1: [lambda: bisect_line(6, 60), lambda: bisect_line(8, 50), lambda: bisect_line(10, 40), lambda: bisect_angle(50), lambda: bisect_angle(80), lambda: bisect_angle(100)],
     2: [angle60_30, angle120, angle90_45, angle90_end, angle135],
     3: [lambda: triangle_sss(6, 4, 5, 45), lambda: triangle_sss(7, 5, 6, 40), lambda: triangle_sss(5, 5, 5, 50), lambda: triangle_sas(6, 4, 60), lambda: triangle_sas(5, 4, 90), lambda: triangle_sas(7, 5, 60)],
-    4: [lambda: circumcircle(6, 4, 5, 45), lambda: circumcircle(5, 4, 3, 50), lambda: circumcircle(6, 5, 5, 45), lambda: incircle(6, 4, 5, 60), lambda: incircle(5, 4, 3, 70), lambda: incircle(6, 5, 5, 60)],
+    9: [lambda: circumcircle(6, 4, 5, 45), lambda: circumcircle(5, 4, 3, 50), lambda: circumcircle(6, 5, 5, 45), lambda: incircle(6, 4, 5, 60), lambda: incircle(5, 4, 3, 70), lambda: incircle(6, 5, 5, 60)],
 }
 
 if __name__ == '__main__':

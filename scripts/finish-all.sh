@@ -44,6 +44,7 @@ python scripts/audit-pics.py --fix
 python scripts/apply-pic-fill.py
 python scripts/fix-question-data.py
 python scripts/balance-truefalse.py
+python scripts/fix-drawing-cards.py
 set +e
 bad=0
 for d in content/grade7/* content/grade8/* content/grade9/*; do

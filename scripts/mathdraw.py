@@ -2,7 +2,7 @@
 A drawing is a list of steps (say, [ops]); seq() turns it into a board where every step is one beat and the ink of earlier steps stays on the board.
 Board is 1280 x 640; keep all ink above y = 488 (the explanation strip starts at y = 498).
 Run  python scripts/mathdraw.py  to render every drawing board to scratchpad PNGs for checking."""
-import sys, os, math
+import sys, os, math, re
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from mathboard import *
 
@@ -200,6 +200,10 @@ def _save(im, path):
             if k == 5: raise
             time.sleep(0.5)
 
+def clean_end(bd):
+    """the finished picture leaves out an instrument still shown in use (toolsreg pictures pass a box and keep theirs)"""
+    return any(o.get('tmp') for o in bd['beats'][-1].get('ops', []))
+
 def frames(bd, prefix, outdir, maxw=1000, box=None):
     """Renders the board beat by beat on a light background (ink accumulates, as on the board), crops all frames to the same tight box round the drawing,
     saves large PNGs outdir/<prefix>_<n>.png and returns [(name, short caption, longer caption)]"""
@@ -212,6 +216,7 @@ def frames(bd, prefix, outdir, maxw=1000, box=None):
         keep = [o for o in b['ops'] if not (_bounds(o) and max(p[1] for p in _bounds(o)) < 104 and o['o'] in ('w', 'ln'))]
         ops_all = ops_all + [o for o in keep if not o.get('tmp')]
         per.append(list(ops_all) + [o for o in keep if o.get('tmp')])
+    if not box and clean_end(bd): per[-1] = list(ops_all)
     geo = [p for o in per[-1] if o['o'] != 'w' for p in _bounds(o)] or [p for o in per[-1] for p in _bounds(o)]
     gx0, gx1, gy0, gy1 = min(p[0] for p in geo), max(p[0] for p in geo), min(p[1] for p in geo), max(p[1] for p in geo)
     near = lambda o: all(gx0 - 130 <= q[0] <= gx1 + 130 and gy0 - 90 <= q[1] <= gy1 + 90 for q in _bounds(o))

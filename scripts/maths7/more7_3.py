@@ -85,12 +85,12 @@ EXTRA = {
   revs=[('ul', 'How do we avoid mistakes with a protractor?', ['<b>Centre</b> on the vertex, <b>zero line</b> on one arm.', 'Use the scale that starts at <b>0 on your arm</b>.', '<b>Estimate</b> the angle first.'], False)],
   prac=[('An angle looks a little less than a right angle. Is it acute or obtuse? Type the word.', 'acute', 'Less than 90°.', ['acute'])],
   quiz=[('m', 'The vertex of an angle is:', 'its corner', ['its arm', 'its size', 'its arc']), ('t', 'We place the centre of the protractor on the vertex.', True)]),
- ('4-2', 4): dict(
+ ('4-2', 5): dict(
   beats=[('The parts of a circle: the centre, the radius (centre to the circle), the diameter (across through the centre, twice the radius), the circumference (the distance round), a chord (joins two points on the circle), an arc (part of the circumference) and a sector (a slice between two radii). To construct a circle set the compasses to the radius, put the needle on the centre and turn the pencil.',
           'Parts of a circle', ['radius, diameter', 'chord, arc, sector', 'circumference', 'compasses set to the radius'])],
   revs=[('ul', 'How do we construct circles?', ['Mark the <b>centre</b>, set the compasses to the <b>radius</b>.', 'The <b>diameter</b> is twice the radius.', 'A <b>chord</b> joins two points on the circle.'], False)],
   prac=[('A circle has diameter 9 cm. What radius do you set on the compasses in cm? Type the number.', '4.5', 'Half of 9.', ['4.5'])],
-  quiz=[('m', 'A line joining two points on a circle is a:', 'chord', ['radius', 'sector', 'diameter']), ('t', 'The diameter is twice the radius.', True)]),
+  quiz=[('m', 'A line joining two points on a circle is a:', 'chord', ['radius', 'sector', 'tangent']), ('t', 'The diameter is twice the radius.', True)]),
 
  # ---------------------------------------------------------------- 5.1 Data handling
  ('5-1', 1): dict(

@@ -1,0 +1,5 @@
+[{"eval":"(async()=>{const w=ms=>new Promise(r=>setTimeout(r,ms)); const m=await (await fetch('../content/grade9/mathematics/4-2-scale-drawing.json')).json(); ictl.ctx.mod=m; const t=m.topics[0]; const it=JSON.parse(JSON.stringify(t.items[0])); it.pages=[it.pages[0]]; ictl.runItem(m,t,it); await w(2500); window.ictlFast=false; window.__board.seek(4,0.9);})()","wait":3500,"shot":"bv_tools_protractor"},
+ {"eval":"window.__board.seek(8,0.9)","wait":900,"shot":"bv_tools_compasses"},
+ {"eval":"window.__board.seek(9,0.9)","wait":900,"shot":"bv_tools_compasses_after"},
+ {"eval":"(async()=>{const w=ms=>new Promise(r=>setTimeout(r,ms)); const m=await (await fetch('../content/grade9/mathematics/4-2-scale-drawing.json')).json(); ictl.ctx.mod=m; const t=m.topics[1]; const it=JSON.parse(JSON.stringify(t.items[0])); const idx=it.pages.findIndex(p=>/Drawing example 1/.test(p.title)); it.pages=[it.pages[idx]]; ictl.runItem(m,t,it); await w(2500); window.__board.seek(3,0.95);})()","wait":3000,"shot":"bv_bearing_protractor"},
+ {"eval":"window.__board.seek(4,0.95)","wait":900,"shot":"bv_bearing_final"}]

@@ -165,8 +165,8 @@ def spec7(mid, t, q='', ans='', name=''):
         if t == 4: return ('polygon', dict(n=6, side=6, title='Interior angles: (n − 2) × 180°'))
         return ('angles', dict(kind={1: 'line', 2: 'parallel'}.get(t, 'para')))
     if mid == '4-2':
-        title = {1: 'Using a protractor', 2: 'Bisecting angles', 3: 'Constructing triangles'}.get(t, 'Constructing circles')
-        lines = {1: ['centre on the vertex', '0 line on one arm', 'read from 0', 'mark and join'], 2: ['arc from the vertex', 'equal arcs from the marks', 'join to the crossing'], 3: ['draw the base', 'arc from each end', 'join to the crossing']}.get(t, ['centre = fixed point', 'set the radius', 'turn the pencil'])
+        title = {1: 'Using a protractor', 2: 'Bisecting angles', 3: 'Multiples of 7.5°', 4: 'Constructing triangles'}.get(t, 'Constructing circles')
+        lines = {1: ['centre on the vertex', '0 line on one arm', 'read from 0', 'mark and join'], 2: ['arc from the vertex', 'equal arcs from the marks', 'join to the crossing'], 3: ['step 60° and 120° round an arc', 'bisect between two lines', 'repeat to reach the angle'], 4: ['draw the base', 'arc from each end', 'join to the crossing']}.get(t, ['centre = fixed point', 'set the radius', 'turn the pencil'])
         return _fm(title, *lines)
     if mid == '5-1':
         if t == 2: return _fm('Pictograph', 'choose a key: 1 symbol = 10', 'symbols = value ÷ key', 'half a symbol = half the key')

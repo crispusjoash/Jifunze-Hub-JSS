@@ -1,0 +1,7 @@
+[
+ {"eval":"ictl.openChess()","wait":1200,"shot":"c3_1_setup"},
+ {"eval":"(async()=>{const c=document.getElementById('chess-frame').contentWindow; c.document.querySelector('.col[data-v=\"w\"]').click(); c.document.getElementById('start').click(); await new Promise(r=>setTimeout(r,2500)); return [c.__chess.view3d, !!c.__chess.r3]})()","wait":1500,"shot":"c3_2_start_3d"},
+ {"eval":"(async()=>{const k=document.getElementById('chess-frame').contentWindow.__chess; k.click('e2'); await new Promise(r=>setTimeout(r,500)); return 1})()","wait":600,"shot":"c3_3_selected"},
+ {"eval":"(async()=>{const k=document.getElementById('chess-frame').contentWindow.__chess; k.click('e4'); await new Promise(r=>setTimeout(r,250)); return 1})()","wait":300,"shot":"c3_4_sliding"},
+ {"eval":"(async()=>{const k=document.getElementById('chess-frame').contentWindow.__chess; for(let i=0;i<40&&k.thinking;i++) await new Promise(r=>setTimeout(r,250)); await new Promise(r=>setTimeout(r,900)); return k.game.history().join(' ')})()","wait":300,"shot":"c3_5_after_reply"}
+]

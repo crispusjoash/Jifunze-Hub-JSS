@@ -293,13 +293,18 @@ def read_construct7(grade, mid, t, q, steps, ans):
         if re.search(r'60°.*30°', qq): return C.angle60_30()
         if re.search(r'90°.*45°', qq): return C.angle90_45()
     if t == 3:
+        import draw8_41b
+        m = re.search(r'angle of (\d+(?:\.\d+)?)°', qq)
+        if m and float(m.group(1)) == 120: return C.angle120()
+        if m and float(m.group(1)) in draw8_41b.RECIPES: return draw8_41b.angle_by(float(m.group(1)))
+    if t == 4:
         m = re.search(r'sides (\d+(?:\.\d+)?) cm, (\d+(?:\.\d+)?) cm and (\d+(?:\.\d+)?) cm', qq)
         if m: a, b, c = (float(m.group(i)) for i in (1, 2, 3)); return C.triangle_sss(int(a) if a == int(a) else a, int(b) if b == int(b) else b, int(c) if c == int(c) else c, 45)
         m = re.search(r'equilateral triangle of sides? (\d+(?:\.\d+)?) cm', qq)
         if m: a = float(m.group(1)); return C.triangle_sss(int(a), int(a), int(a), 50)
         m = re.search(r'AB = (\d+(?:\.\d+)?) cm and AC = (\d+(?:\.\d+)?) cm and the angle at A equal to (\d+)', qq)
         if m: return C.triangle_sas(int(float(m.group(1))), int(float(m.group(2))), int(m.group(3)))
-    if t == 4:
+    if t == 5:
         m = re.search(r'regular hexagon of side (\d+(?:\.\d+)?) cm', qq)
         if m: return figboard.hexagon(float(m.group(1)))
         m = re.search(r'circle of radius (\d+(?:\.\d+)?) cm', qq)

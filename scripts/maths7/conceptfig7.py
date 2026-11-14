@@ -285,8 +285,9 @@ R('4-1', 3, 3, lambda: [PG([(X0 + 80, 400), (X0 + 440, 400), (X0 + 440, 180), (X
 R('4-1', 4, 1, lambda: polygon(6, diag=True)); R('4-1', 4, 2, lambda: polygon(5, ext=True))
 # ---------------------------------------------------------------- 4.2
 R('4-2', 1, 1, lambda: protractor(70)); R('4-2', 1, 2, lambda: protractor(70)); R('4-2', 1, 3, lambda: protractor(110))
-R('4-2', 2, 1, lambda: bisect()); R('4-2', 2, 2, lambda: flow(['60°', 'bisect → 30°', '90°', 'bisect → 45°'], c=[BL, OR, GR, PK])); R('4-2', 3, 1, lambda: compass_tri()); R('4-2', 3, 2, lambda: compass_tri())
-R('4-2', 4, 1, lambda: circle(('r', 'd'))); R('4-2', 4, 2, lambda: circle(('r', 'c'))); R('4-2', 4, 3, lambda: circle(('r', 'd', 'c', 's', 'C')))
+R('4-2', 2, 1, lambda: bisect()); R('4-2', 2, 2, lambda: flow(['60°', 'bisect → 30°', '90°', 'bisect → 45°'], c=[BL, OR, GR, PK])); R('4-2', 3, 1, lambda: flow(['60° + 60° = 120°', 'bisect 60°, 120° → 90°', 'bisect 90°, 120° → 105°'], c=[BL, OR, GR])); R('4-2', 3, 2, lambda: flow(['60°', '÷ 2 → 30°', '÷ 2 → 15°', '÷ 2 → 7.5°'], c=[BL, OR, GR, PK])); R('4-2', 3, 3, lambda: table(['angle', 'bisect between'], [['37.5°', '30° and 45°'], ['52.5°', '45° and 60°'], ['67.5°', '60° and 75°'], ['97.5°', '90° and 105°']], 160, [190, 320]))
+R('4-2', 4, 1, lambda: compass_tri()); R('4-2', 4, 2, lambda: compass_tri())
+R('4-2', 5, 1, lambda: circle(('r', 'd'))); R('4-2', 5, 2, lambda: circle(('r', 'c'))); R('4-2', 5, 3, lambda: circle(('r', 'd', 'c', 's', 'C')))
 # ---------------------------------------------------------------- 5.1
 R('5-1', 1, 1, lambda: table(['item', 'tally'], [['football', '||||'], ['netball', '||||'], ['running', '||||']], 180, [260, 270])); R('5-1', 1, 2, lambda: table(['sport', 'frequency'], [['football', 9], ['netball', 5], ['running', 4], ['swimming', 2]], 160, [300, 230])); R('5-1', 1, 3, lambda: table(['item', 'tally', 'f'], [['A', '||||', 5], ['B', '|||', 3]], 190, [180, 200, 150]))
 R('5-1', 2, 1, lambda: pictograph([('Mon', 2), ('Tue', 4), ('Wed', 3)], 'key: ● = 10 learners')); R('5-1', 2, 2, lambda: pictograph([('A', 2), ('B', 3), ('C', 5)], 'key: ● = 50'))

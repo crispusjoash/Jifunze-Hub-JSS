@@ -1,0 +1,5 @@
+[
+ {"eval":"ictl.openChess()","wait":1000},
+ {"eval":"(()=>{const f=document.getElementById('chess-frame'); f.style.cssText='position:absolute;left:300px;top:0;width:375px;height:560px;border:2px solid #000;background:#fff'; const c=f.contentWindow; c.document.getElementById('flip').click(); c.document.getElementById('start').click(); const k=c.__chess; k.click('e2');k.click('e4'); return 1})()","wait":900,"shot":"chess_8_phone_two_player"},
+ {"eval":"(()=>{const c=document.getElementById('chess-frame').contentWindow; c.document.getElementById('exit').click(); return 1})()","wait":300}
+]

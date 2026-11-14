@@ -262,7 +262,7 @@ def hexagon(cm):
              ('Step 2. Mark a point A on the circle. Keep the compasses at the same %s cm. Put the needle on A and mark an arc on the circle: this is B.' % _n(cm), [named('A', pts[0], 0, -22), thru(pts[0], r, pts[1], 18), named('B', pts[1], 26, -10)], I.compasses(pts[0], r, ang(pts[0], pts[1]) + 20, names=False))]
     for i in range(2, 6):
         steps.append(('Step %d. Move the needle to %s and mark %s on the circle with the same opening.' % (i + 1, names[i - 1], names[i]), [thru(pts[i - 1], r, pts[i], 18), named(names[i], pts[i], 26 if pts[i][0] >= O[0] else -26, -10 if pts[i][1] <= O[1] else 30)], I.compasses(pts[i - 1], r, ang(pts[i - 1], pts[i]) + 20, names=False)))
-    steps.append(('Step 7. Join the six points in order with a ruler: AB, BC, CD, DE, EF and FA. This is the regular hexagon. Each side is %s cm, so the perimeter is 6 × %s = %s cm.' % (_n(cm), _n(cm), _n(6 * cm)), [PG(pts, GR), W('perimeter = 6 × %s = %s cm' % (_n(cm), _n(6 * cm)), 1010, 200, s=30, c=Y, k='center')]))
+    steps.append(('Step 7. Join the six points in order with a ruler: AB, BC, CD, DE, EF and FA. This is the regular hexagon. Each side is %s cm, so the perimeter is 6 × %s = %s cm.' % (_n(cm), _n(cm), _n(6 * cm)), [PG(pts, GR), W('perimeter = 6 × %s = %s cm' % (_n(cm), _n(6 * cm)), 1070, 150, s=30, c=Y, k='center')]))
     return autofit(seq('Regular hexagon of side %s cm' % _n(cm), steps))
 
 def read_construct(grade, mid, t, q, steps, ans):
@@ -278,7 +278,7 @@ def read_construct(grade, mid, t, q, steps, ans):
         if re.search(r'45', ql) or 'mitre' in low: return C.angle90_45()
         return C.angle60_30()
     if t == 3:
-        if 'hexagon' in low or 'hexagonal' in low: return hexagon(nums[0] if nums else 3)
+        if 'equilateral' in low: return C.triangle_sss(int(nums[0]), int(nums[0]), int(nums[0]), 50)
         mm = re.search(r'sides? (\d+(?:\.\d+)?)\s*(m|cm)[^.]*?(\d+(?:\.\d+)?)\s*(?:m|cm)[^.]*?(\d+(?:\.\d+)?)\s*(?:m|cm)', ql)
         sc = re.search(r'1\s*cm\s*:\s*(\d+(?:\.\d+)?)\s*m', ql)
         if mm and sc:
@@ -286,7 +286,10 @@ def read_construct(grade, mid, t, q, steps, ans):
             return C.triangle_sss(int(a), int(b), int(c), 45) if a == int(a) and b == int(b) and c == int(c) else C.triangle_sss(a, b, c, 45)
         mm = re.search(r'AB = (\d+(?:\.\d+)?) cm and AC = (\d+(?:\.\d+)?) cm and the angle at A equal to (\d+)', ql)
         if mm: return C.triangle_sas(int(float(mm.group(1))), int(float(mm.group(2))), int(mm.group(3)))
-    if t == 4:
+    if t in (4, 5, 6, 7, 8):
+        import draw8_41b
+        return draw8_41b.read8(t, q)
+    if t == 9:
         mm = re.search(r'sides? (?:of )?(\d+)\D+(\d+)\D+(\d+) cm', ql) or re.search(r'sides (\d+), (\d+) and (\d+)', ql) or re.search(r'(\d+), (\d+) and (\d+) cm', ql)
         if mm:
             a, b, c = (int(mm.group(i)) for i in (1, 2, 3))

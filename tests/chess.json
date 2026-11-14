@@ -1,0 +1,12 @@
+[
+ {"eval":"ictl.gradeMenu()","wait":900,"shot":"chess_1_grade_menu"},
+ {"eval":"ictl.subjectMenu()","wait":900,"shot":"chess_1b_subject_menu"},
+ {"eval":"ictl.openChess()","wait":1200,"shot":"chess_2_menu"},
+ {"eval":"(()=>{const c=document.getElementById('chess-frame').contentWindow; c.document.querySelector('.lv[data-v=\"2\"]').click(); c.document.querySelector('.col[data-v=\"w\"]').click(); c.document.getElementById('start').click(); const k=c.__chess; k.click('e2'); k.click('e4'); return 'ok'})()","wait":300,"shot":"chess_3_vs_cpu_thinking"},
+ {"eval":"(async()=>{const c=document.getElementById('chess-frame').contentWindow,k=c.__chess; for(let i=0;i<40&&k.thinking;i++) await new Promise(r=>setTimeout(r,250)); k.click('g1'); return k.game.history().join(' ')})()","wait":600,"shot":"chess_4_vs_cpu_selected"},
+ {"eval":"(async()=>{const c=document.getElementById('chess-frame').contentWindow,k=c.__chess; k.click('f3'); for(let i=0;i<60&&k.thinking;i++) await new Promise(r=>setTimeout(r,250)); c.document.getElementById('undo').click(); return k.game.history().join(' ')})()","wait":500},
+ {"eval":"(async()=>{const c=document.getElementById('chess-frame').contentWindow,k=c.__chess; c.document.getElementById('exit').click(); await new Promise(r=>setTimeout(r,800)); return document.querySelector('#strip').textContent})()","wait":600,"shot":"chess_5_after_exit"},
+ {"eval":"ictl.openChess()","wait":1000},
+ {"eval":"(()=>{const c=document.getElementById('chess-frame').contentWindow; c.document.getElementById('flip').click(); c.document.getElementById('start').click(); const k=c.__chess; k.click('f2');k.click('f3');k.click('e7');k.click('e5');k.click('g2');k.click('g4'); return k.game.history().join(' ')})()","wait":700,"shot":"chess_6_two_player_flipped"},
+ {"eval":"(()=>{const c=document.getElementById('chess-frame').contentWindow,k=c.__chess; k.click('d8');k.click('h4'); return [k.game.history().join(' '),k.game.isCheckmate()]})()","wait":800,"shot":"chess_7_checkmate"}
+]

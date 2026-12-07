@@ -1,586 +1,1886 @@
 {
- "_doc": "Human picture review for every grade, applied by scripts/apply-pic-review.py (last picture step of finish-all.sh). topics: 'g<grade>:<subject folder>:<module>:<topic id>' -> ban (pictures removed from that topic's cards, boards and revision figures) and swap (picture replaced by a relevant one, with its label). relabel: picture key -> [old label, new label] everywhere. boards: picture slots of one board screen set by hand. Audit of 3 Nov 2026.",
- "topics": {
-  "g7:french:2-1:t3": {
-   "swap": {
-    "x_ag7_tilth": [
-     "x_letter",
-     "A letter: who wrote it?"
+  "_doc": "Human picture review for every grade, applied by scripts/apply-pic-review.py (last picture step of finish-all.sh). topics: 'g<grade>:<subject folder>:<module>:<topic id>' -> ban (pictures removed from that topic's cards, boards and revision figures) and swap (picture replaced by a relevant one, with its label). relabel: picture key -> [old label, new label] everywhere. boards: picture slots of one board screen set by hand. Audit of 3 Nov 2026.",
+  "topics": {
+    "g7:french:2-1:t3": {
+      "swap": {
+        "x_ag7_tilth": [
+          "x_letter",
+          "A letter: who wrote it?"
+        ],
+        "x_vowels": [
+          "x_mouth",
+          "Speaking clearly"
+        ]
+      },
+      "why": "soil tilth photo on a reading-for-details page",
+      "ban": []
+    },
+    "g7:hindu-religious-education:5-2:t2": {
+      "swap": {
+        "x_ag7_weeding": [
+          "x_mala",
+          "A mala (prayer beads)"
+        ],
+        "ld_tasbih": [
+          "x_mala",
+          "Prayer beads (mala)"
+        ]
+      },
+      "why": "weeding photo on the mala and chanting page",
+      "ban": []
+    },
+    "g7:islamic-religious-education:3-2:t4": {
+      "ban": [
+        "x_ag7_knitting"
+      ],
+      "why": "knitting photo on the Tawheed page"
+    },
+    "g7:mandarin:3-1:t2": {
+      "swap": {
+        "x_cardsbet": [
+          "x_coin",
+          "Coins for buying and selling"
+        ],
+        "x_moneybag": [
+          "x_coin",
+          "Coins for buying and selling"
+        ]
+      },
+      "why": "gambling picture on the marketplace words page"
+    },
+    "g9:integrated-science:2-2:t3": {
+      "ban": [
+        "ld_food_chain_bw"
+      ],
+      "why": "food chain drawing on classifying animals by dentition"
+    },
+    "g9:pre-technical:4-1:t1": {
+      "ban": [
+        "ld_screwdriver_spanner"
+      ],
+      "why": "screwdriver and spanner are driving tools (module 4.2), not holding tools"
+    },
+    "g9:pre-technical:4-1:t3": {
+      "ban": [
+        "ld_screwdriver_spanner"
+      ],
+      "why": "same"
+    },
+    "g9:pre-technical:1-3:t3": {
+      "swap": {
+        "x_graph": [
+          "x_stethoscope",
+          "Caring for people"
+        ]
+      },
+      "why": "bar graph on the talents and careers card"
+    },
+    "g8:pre-technical:1-3:t1": {
+      "ban": [
+        "x_pyramid"
+      ],
+      "why": "pyramid photo on a pyramid-scheme example"
+    },
+    "g8:pre-technical:1-3:t3": {
+      "ban": [
+        "x_pyramid"
+      ],
+      "why": "pyramid photo on a pyramid-scheme example"
+    },
+    "g8:pre-technical:5-4:t4": {
+      "ban": [
+        "x_pyramid"
+      ],
+      "why": "pyramid photo on a pyramid-scheme example"
+    },
+    "g9:kiswahili:5-1:t4": {
+      "swap": {
+        "x_sentenceblocks": [
+          "x_sentensi",
+          "Sentensi"
+        ]
+      }
+    },
+    "g7:agriculture-nutrition:3-2:t2": {
+      "ban": [
+        "x_ag7_knitting"
+      ]
+    },
+    "g7:agriculture-nutrition:4-1:t1": {
+      "ban": [
+        "x_k_moneybag",
+        "x_ptcomputersizes"
+      ],
+      "swap": {
+        "x_pttoolcare": [
+          "x_ag7_knitting",
+          "Knitting tools"
+        ]
+      },
+      "why": "audit 2026-11-23: Computer sizes picture (ICT) on knitting tools and materials"
+    },
+    "g7:agriculture-nutrition:4-1:t3": {
+      "ban": [
+        "x_sewing",
+        "x_s7_siunits"
+      ]
+    },
+    "g7:agriculture-nutrition:2-1:t1": {
+      "ban": [
+        "x_ag7_treegrow"
+      ]
+    },
+    "g7:creative-arts-sports:2-4:t5": {
+      "ban": [
+        "x_cas_swimcheer"
+      ]
+    },
+    "g7:creative-arts-sports:2-8:t2": {
+      "ban": [
+        "x_cas_jumpshot"
+      ]
+    },
+    "g7:creative-arts-sports:2-1:t1": {
+      "ban": [
+        "x_ptbudgetfactors"
+      ]
+    },
+    "g7:creative-arts-sports:2-1:t2": {
+      "ban": [
+        "x_cas_jumpshot"
+      ]
+    },
+    "g7:creative-arts-sports:2-5:t2": {
+      "ban": [
+        "x_cas_windowcard",
+        "x_ptmarkingset"
+      ]
+    },
+    "g7:creative-arts-sports:2-3:t3": {
+      "ban": [
+        "x_ph7_cas_beads"
+      ]
+    },
+    "g7:creative-arts-sports:2-9:t3": {
+      "ban": [
+        "x_ph7_cas_beads"
+      ],
+      "swap": {
+        "x_cas_stencil": [
+          "x_cas_blockprint",
+          "Block printing"
+        ]
+      }
+    },
+    "g7:creative-arts-sports:1-1:t3": {
+      "ban": [
+        "x_cas_carvejav"
+      ]
+    },
+    "g7:english:15-1:t1": {
+      "ban": [
+        "x_ph7_en_lion"
+      ],
+      "swap": {
+        "x_states": [
+          "x_k_present",
+          "Oral presentation"
+        ]
+      }
+    },
+    "g7:english:2-1:t3": {
+      "ban": [
+        "x_ph7_en_microscope"
+      ]
+    },
+    "g7:english:7-1:t1": {
+      "ban": [
+        "x_ptbudgetfactors"
+      ]
+    },
+    "g7:english:10-1:t5": {
+      "ban": [
+        "x_ph7_pt_hardhat"
+      ]
+    },
+    "g7:pre-technical:4-2:t3": {
+      "ban": [
+        "x_ptbudgetfactors"
+      ]
+    },
+    "g7:pre-technical:1-1:t3": {
+      "ban": [
+        "x_agree"
+      ]
+    },
+    "g7:social-studies:2-6:t3": {
+      "ban": [
+        "x_agree"
+      ],
+      "swap": {
+        "x_poemlines": [
+          "x_ss_mediation",
+          "Resolving conflict"
+        ]
+      }
+    },
+    "g7:social-studies:4-4:t1": {
+      "ban": [
+        "x_hospital2"
+      ]
+    },
+    "g7:christian-religious-education:4-1:t3": {
+      "ban": [
+        "x_hospital2"
+      ]
+    },
+    "g7:agriculture-nutrition:2-3:t1": {
+      "ban": [
+        "x_ag7_tilth"
+      ],
+      "swap": {
+        "x_ag7_egg": [
+          "x_ph7_agri_eggs",
+          "Eggs for grading"
+        ]
+      }
+    },
+    "g7:agriculture-nutrition:3-1:t3": {
+      "ban": [
+        "x_tenseline"
+      ],
+      "swap": {
+        "x_i7foodbasket": [
+          "x_handwash",
+          "Washing hands"
+        ]
+      }
+    },
+    "g7:agriculture-nutrition:4-1:t2": {
+      "ban": [
+        "x_ph7_cas_macrame"
+      ]
+    },
+    "g7:agriculture-nutrition:4-3:t1": {
+      "ban": [
+        "x_ph7_cre_chips"
+      ]
+    },
+    "g7:agriculture-nutrition:4-3:t3": {
+      "ban": [
+        "x_burningbush",
+        "x_ph7_hre_goldentemple"
+      ],
+      "why": "audit 2026-11-23: Golden Temple (Sikh shrine) used on a frying/roasting value-addition card; unrelated and r"
+    },
+    "g7:creative-arts-sports:2-4:t4": {
+      "ban": [
+        "x_ptshutdown"
+      ]
+    },
+    "g7:creative-arts-sports:2-6:t2": {
+      "ban": [
+        "x_box",
+        "x_cas_javthrow"
+      ],
+      "why": "audit 2026-11-23: Javelin throw picture on football trapping card"
+    },
+    "g7:arabic:3-3:t1": {
+      "ban": [
+        "x_shelf"
+      ]
+    },
+    "g9:mandarin:2-3:t1": {
+      "ban": [
+        "x_box"
+      ]
+    },
+    "g7:agriculture-nutrition:1-1:t1": {
+      "ban": [],
+      "swap": {
+        "x_spray": [
+          "x_review_garden_sprayer",
+          "Garden sprayer"
+        ],
+        "x_insect": [
+          "x_review_garden_sprayer",
+          "Garden sprayer"
+        ]
+      }
+    },
+    "g7:agriculture-nutrition:2-3:t2": {
+      "ban": [],
+      "swap": {
+        "x_kitchen": [
+          "x_ph7_agri_eggs",
+          "Eggs for grading"
+        ]
+      }
+    },
+    "g7:agriculture-nutrition:2-3:t3": {
+      "ban": [
+        "x_ptppekit"
+      ],
+      "swap": {
+        "x_ag7_egg": [
+          "x_ag7_honey",
+          "Honey"
+        ]
+      }
+    },
+    "g7:agriculture-nutrition:2-4:t3": {
+      "ban": [],
+      "swap": {
+        "x_ag7_veggiewash": [
+          "x_ag7_veggiesteam",
+          "Steaming vegetables"
+        ]
+      }
+    },
+    "g7:agriculture-nutrition:3-1:t2": {
+      "ban": [],
+      "swap": {
+        "x_ag7_soilcare": [
+          "x_handwash",
+          "Washing hands"
+        ]
+      }
+    },
+    "g7:agriculture-nutrition:4-2:t1": {
+      "ban": [],
+      "swap": {
+        "x_ag7_veggiewash": [
+          "x_ag7_suspgarden",
+          "Suspended garden"
+        ]
+      }
+    },
+    "g7:agriculture-nutrition:4-3:t2": {
+      "ban": [],
+      "swap": {
+        "x_handwash": [
+          "x_ag7_veggiewash",
+          "Washing produce"
+        ]
+      }
+    },
+    "g7:agriculture-nutrition:4-4:t2": {
+      "ban": [],
+      "swap": {
+        "x_ptnaturalsynthetic": [
+          "x_ag7_soapmaking",
+          "Making soap"
+        ]
+      }
+    },
+    "g7:agriculture-nutrition:4-4:t3": {
+      "ban": [],
+      "swap": {
+        "x_pttoolcare": [
+          "x_ag7_soapmaking",
+          "Making soap"
+        ]
+      }
+    },
+    "g7:arabic:3-1:t2": {
+      "ban": [
+        "x_neatwrite"
+      ]
+    },
+    "g7:arabic:3-2:t2": {
+      "ban": [
+        "x_neatwrite"
+      ]
+    },
+    "g7:arabic:3-9:t2": {
+      "ban": [
+        "x_neatwrite"
+      ]
+    },
+    "g7:christian-religious-education:4-2:t2": {
+      "ban": [],
+      "swap": {
+        "x_boytemple": [
+          "x_dedication",
+          "Jesus dedicated"
+        ]
+      }
+    },
+    "g7:creative-arts-sports:2-4:t3": {
+      "ban": [],
+      "swap": {
+        "x_cas_jumpshot": [
+          "x_cas_handpass",
+          "Passing in handball"
+        ]
+      }
+    },
+    "g7:english:1-1:t2": {
+      "ban": [],
+      "swap": {
+        "x_ptdatalock": [
+          "x_k_reading",
+          "Independent reading"
+        ],
+        "x_ptsafeonline": [
+          "x_k_reading",
+          "Independent reading"
+        ]
+      }
+    },
+    "g7:english:1-1:t5": {
+      "ban": [],
+      "swap": {
+        "x_ptdimrules": [
+          "x_neatwrite",
+          "Neat handwriting"
+        ]
+      }
+    },
+    "g7:english:10-1:t1": {
+      "ban": [],
+      "swap": {
+        "x_states": [
+          "x_k_present",
+          "Oral presentation"
+        ]
+      }
+    },
+    "g7:english:11-1:t2": {
+      "ban": [],
+      "swap": {
+        "x_careers": [
+          "x_ptcareerpath",
+          "Exploring careers"
+        ]
+      }
+    },
+    "g8:english:11-1:t2": {
+      "ban": [],
+      "swap": {
+        "x_careers": [
+          "x_ptcareerpath",
+          "Exploring careers"
+        ]
+      }
+    },
+    "g9:christian-religious-education:1-1:t5": {
+      "ban": [],
+      "swap": {
+        "x_careers": [
+          "x_ptcareerpath",
+          "Exploring careers"
+        ]
+      }
+    },
+    "g9:creative-arts:1-1:t5": {
+      "ban": [],
+      "swap": {
+        "x_careers": [
+          "x_ptcareerpath",
+          "Exploring careers"
+        ]
+      }
+    },
+    "g9:pre-technical:1-3:t5": {
+      "ban": [],
+      "swap": {
+        "x_careers": [
+          "x_ptcareerpath",
+          "Exploring careers"
+        ]
+      }
+    },
+    "g7:english:15-1:t3": {
+      "ban": [],
+      "swap": {
+        "x_states": [
+          "x_yesno",
+          "Positive and negative"
+        ]
+      }
+    },
+    "g7:english:5-1:t4": {
+      "ban": [],
+      "swap": {
+        "x_cas_folkclassify": [
+          "x_storytell",
+          "Oral storytelling"
+        ]
+      }
+    },
+    "g7:french:2-2:t3": {
+      "ban": [],
+      "swap": {
+        "x_vowels": [
+          "x_mouth",
+          "Speaking clearly"
+        ]
+      }
+    },
+    "g7:french:2-3:t3": {
+      "ban": [],
+      "swap": {
+        "x_vowels": [
+          "x_mouth",
+          "Speaking clearly"
+        ]
+      }
+    },
+    "g7:french:2-4:t3": {
+      "ban": [],
+      "swap": {
+        "x_vowels": [
+          "x_mouth",
+          "Speaking clearly"
+        ]
+      }
+    },
+    "g7:french:2-5:t3": {
+      "ban": [],
+      "swap": {
+        "x_vowels": [
+          "x_mouth",
+          "Speaking clearly"
+        ]
+      }
+    },
+    "g7:french:2-6:t3": {
+      "ban": [],
+      "swap": {
+        "x_vowels": [
+          "x_mouth",
+          "Speaking clearly"
+        ]
+      }
+    },
+    "g7:french:2-7:t3": {
+      "ban": [],
+      "swap": {
+        "x_vowels": [
+          "x_mouth",
+          "Speaking clearly"
+        ]
+      }
+    },
+    "g7:french:2-8:t3": {
+      "ban": [],
+      "swap": {
+        "x_vowels": [
+          "x_mouth",
+          "Speaking clearly"
+        ]
+      }
+    },
+    "g7:french:2-9:t3": {
+      "ban": [],
+      "swap": {
+        "x_vowels": [
+          "x_mouth",
+          "Speaking clearly"
+        ]
+      }
+    },
+    "g7:hindu-religious-education:3-1:t1": {
+      "ban": [],
+      "swap": {
+        "x_ptgoaltarget": [
+          "x_helping",
+          "Helping others"
+        ]
+      }
+    },
+    "g7:hindu-religious-education:3-1:t2": {
+      "ban": [],
+      "swap": {
+        "x_ptsafeonline": [
+          "x_peacedove",
+          "Non-violence and peace"
+        ]
+      }
+    },
+    "g7:hindu-religious-education:4-2:t1": {
+      "ban": [],
+      "swap": {
+        "x_ph7_hre_lantern": [
+          "x_ph7_hre_diya",
+          "Aarti lamp"
+        ]
+      }
+    },
+    "g7:hindu-religious-education:4-2:t2": {
+      "ban": [
+        "x_bowl",
+        "x_fruitbasket"
+      ]
+    },
+    "g7:hindu-religious-education:5-2:t4": {
+      "ban": [],
+      "swap": {
+        "ld_tasbih": [
+          "x_mala",
+          "Prayer beads (mala)"
+        ]
+      }
+    },
+    "g7:integrated-science:1-2:t1": {
+      "ban": [],
+      "swap": {
+        "x_ptsymbolsabbr": [
+          "x_s7_hazards",
+          "Hazard warning signs"
+        ]
+      }
+    },
+    "g7:integrated-science:1-3:t2": {
+      "ban": [],
+      "swap": {
+        "x_diya": [
+          "ld_bunsen",
+          "Bunsen burner"
+        ]
+      }
+    },
+    "g7:integrated-science:2-2:t5": {
+      "ban": [],
+      "swap": {
+        "x_goggles": [
+          "x_ph7_sci_goggles",
+          "Safety goggles"
+        ]
+      }
+    },
+    "g7:integrated-science:3-2:t1": {
+      "ban": [],
+      "swap": {
+        "x_s7_kidney": [
+          "ld_skin",
+          "Section of the skin"
+        ]
+      }
+    },
+    "g7:integrated-science:4-1:t2": {
+      "ban": [],
+      "swap": {
+        "x_ptmetaltests": [
+          "ld_electric_cell_circuit",
+          "Simple electric circuit"
+        ],
+        "x_ptnonmetalprops": [
+          "ld_electric_cell_circuit",
+          "Simple electric circuit"
+        ]
+      }
+    },
+    "g7:integrated-science:4-1:t3": {
+      "ban": [],
+      "swap": {
+        "x_ptdrawfields": [
+          "x_s7_appliances",
+          "Electrical appliances"
+        ]
+      }
+    },
+    "g7:integrated-science:4-2:t1": {
+      "ban": [],
+      "swap": {
+        "x_ptmaterialuses": [
+          "x_s7_barmagnet",
+          "Testing with a magnet"
+        ]
+      }
+    },
+    "g7:integrated-science:4-2:t3": {
+      "ban": [],
+      "swap": {
+        "x_ptmaterialuses": [
+          "x_s7_barmagnet",
+          "Testing with a magnet"
+        ]
+      }
+    },
+    "g7:islamic-religious-education:2-2:t1": {
+      "ban": [],
+      "swap": {
+        "x_i7worldcivil": [
+          "x_i7hadithbook",
+          "Book of Hadith"
+        ]
+      }
+    },
+    "g7:islamic-religious-education:3-2:t2": {
+      "ban": [
+        "x_ballot"
+      ]
+    },
+    "g7:islamic-religious-education:5-3:t4": {
+      "ban": [],
+      "swap": {
+        "x_i7distancing": [
+          "x_i7helpline",
+          "Seeking counselling"
+        ]
+      }
+    },
+    "g7:mandarin:1-1:t2": {
+      "ban": [],
+      "swap": {
+        "x_cas_preserve": [
+          "x_intro",
+          "Introducing yourself"
+        ]
+      }
+    },
+    "g7:mandarin:9-3:t2": {
+      "ban": [],
+      "swap": {
+        "x_openbook": [
+          "x_k_writing",
+          "Writing location words"
+        ]
+      }
+    },
+    "g7:pre-technical:2-2:t2": {
+      "ban": [],
+      "swap": {
+        "x_ptdatalock": [
+          "x_ptdrawtools",
+          "Technical drawing"
+        ]
+      }
+    },
+    "g7:pre-technical:4-2:t2": {
+      "ban": [],
+      "swap": {
+        "x_ptmoneychars": [
+          "x_ptgoodsservices",
+          "Goods and services"
+        ],
+        "x_pttoolcare": [
+          "x_ptgoodsservices",
+          "Goods and services"
+        ]
+      }
+    },
+    "g7:social-studies:1-2:t1": {
+      "ban": [],
+      "swap": {
+        "x_ph7_cre_phone": [
+          "x_ptcareerpath",
+          "Career opportunities"
+        ]
+      }
+    },
+    "g7:social-studies:2-1:t1": {
+      "ban": [],
+      "swap": {
+        "x_bed": [
+          "x_ss_mugumo",
+          "Traditional origin story"
+        ]
+      }
+    },
+    "g7:social-studies:2-4:t2": {
+      "ban": [],
+      "swap": {
+        "x_ss_slaveroutes": [
+          "x_coin",
+          "Currency in trade"
+        ]
+      }
+    },
+    "g7:social-studies:4-1:t1": {
+      "ban": [],
+      "swap": {
+        "x_ptgeoworkplace": [
+          "x_campfire",
+          "Oral historical sources"
+        ]
+      }
+    },
+    "g7:social-studies:4-1:t3": {
+      "ban": [],
+      "swap": {
+        "x_ptcomputersizes": [
+          "x_mylibrary",
+          "Preserving written records"
+        ]
+      }
+    },
+    "g7:social-studies:4-3:t1": {
+      "ban": [],
+      "swap": {
+        "x_boat": [
+          "ld_africa_map",
+          "Outline map of Africa"
+        ]
+      }
+    },
+    "g7:social-studies:4-5:t3": {
+      "ban": [],
+      "swap": {
+        "x_ptsafetysigns": [
+          "x_ss_weatherel",
+          "Elements of weather"
+        ]
+      }
+    },
+    "g7:social-studies:5-1:t3": {
+      "ban": [],
+      "swap": {
+        "x_ss_panafrican": [
+          "x_ss_scramble",
+          "Partition of Africa"
+        ]
+      }
+    },
+    "g7:social-studies:5-3:t1": {
+      "ban": [],
+      "swap": {
+        "x_ss_panafrican": [
+          "x_k_rights",
+          "Human rights"
+        ]
+      }
+    },
+    "g7:social-studies:5-4:t3": {
+      "ban": [],
+      "swap": {
+        "x_ballot": [
+          "x_ss_panafrican",
+          "Pan-African unity"
+        ]
+      }
+    },
+    "g8:agriculture-nutrition:2-1:t2": {
+      "ban": [],
+      "swap": {
+        "x_bed": [
+          "ld_kitchen_garden",
+          "Plan of a kitchen garden"
+        ]
+      }
+    },
+    "g8:agriculture-nutrition:2-1:t3": {
+      "ban": [],
+      "swap": {
+        "x_bed": [
+          "ld_kitchen_garden",
+          "Plan of a kitchen garden"
+        ]
+      }
+    },
+    "g8:creative-arts-sports:2-1:t3": {
+      "ban": [],
+      "swap": {
+        "x_runner": [
+          "x_cas_rhythmnotes",
+          "Notes and rests"
+        ]
+      }
+    },
+    "g8:creative-arts-sports:2-2:t3": {
+      "ban": [],
+      "swap": {
+        "x_k_sprint": [
+          "x_athlete",
+          "Distance running"
+        ]
+      }
+    },
+    "g9:creative-arts:2-3:t3": {
+      "ban": [],
+      "swap": {
+        "x_marathon2": [
+          "x_athlete",
+          "Distance running"
+        ]
+      }
+    },
+    "g8:creative-arts-sports:2-8:t2": {
+      "ban": [],
+      "swap": {
+        "x_cas_pencildive": [
+          "x_review_water_treading",
+          "Treading water"
+        ]
+      }
+    },
+    "g8:creative-arts-sports:2-8:t4": {
+      "ban": [],
+      "swap": {
+        "x_cas_pencildive": [
+          "x_review_water_treading",
+          "Treading water"
+        ]
+      }
+    },
+    "g8:creative-arts-sports:2-8:t5": {
+      "ban": [],
+      "swap": {
+        "x_cas_pencildive": [
+          "x_cas_swimcheer",
+          "Encouraging swimmers"
+        ]
+      }
+    },
+    "g8:creative-arts-sports:3-1:t3": {
+      "ban": [],
+      "swap": {
+        "x_rings": [
+          "ld_dance_formations",
+          "Folk dance formations"
+        ]
+      }
+    },
+    "g8:hindu-religious-education:5-1:t1": {
+      "ban": [],
+      "swap": {
+        "x_buddha": [
+          "x_helping",
+          "Selfless service"
+        ]
+      }
+    },
+    "g8:integrated-science:1-3:t3": {
+      "ban": [],
+      "swap": {
+        "x_soil": [
+          "x_ph7_pt_extinguisher",
+          "Fire extinguisher"
+        ]
+      }
+    },
+    "g8:integrated-science:2-3:t3": {
+      "ban": [],
+      "swap": {
+        "x_calendar": [
+          "ld_female_repro",
+          "Female reproductive system"
+        ]
+      }
+    },
+    "g8:integrated-science:3-1:t1": {
+      "ban": [],
+      "swap": {
+        "x_cell": [
+          "x_battery",
+          "Electrical cell"
+        ]
+      }
+    },
+    "g8:islamic-religious-education:1-1:t3": {
+      "ban": [],
+      "swap": {
+        "x_ph7_ire_tasbih": [
+          "x_ph7_ire_rehal",
+          "The Qur'an"
+        ]
+      }
+    },
+    "g8:pre-technical:3-1:t3": {
+      "ban": [],
+      "swap": {
+        "x_careers": [
+          "x_plywood",
+          "Plywood composite"
+        ]
+      }
+    },
+    "g8:pre-technical:3-2:t3": {
+      "ban": [],
+      "swap": {
+        "x_careers": [
+          "x_pottery",
+          "Ceramic pot"
+        ]
+      }
+    },
+    "g8:social-studies:1-2:t1": {
+      "ban": [],
+      "swap": {
+        "x_plate": [
+          "x_k_selfesteem",
+          "Positive self-esteem"
+        ]
+      }
+    },
+    "g8:social-studies:3-3:t3": {
+      "ban": [
+        "x_workers"
+      ]
+    },
+    "g8:social-studies:4-2:t1": {
+      "ban": [],
+      "swap": {
+        "x_periodic": [
+          "x_ss_weatherel",
+          "Elements of weather"
+        ]
+      }
+    },
+    "g8:social-studies:4-4:t1": {
+      "ban": [
+        "x_states"
+      ]
+    },
+    "g9:agriculture-nutrition:1-3:t2": {
+      "ban": [],
+      "swap": {
+        "x_stick": [
+          "x_review_integrated_farm",
+          "Integrated farm model"
+        ],
+        "x_cropsanimals": [
+          "x_review_integrated_farm",
+          "Integrated farm model"
+        ]
+      }
+    },
+    "g9:agriculture-nutrition:1-3:t5": {
+      "ban": [],
+      "swap": {
+        "x_stick": [
+          "x_review_integrated_farm",
+          "Integrated farm model"
+        ],
+        "x_fish": [
+          "x_review_integrated_farm",
+          "Integrated farm model"
+        ],
+        "x_cropsanimals": [
+          "x_review_integrated_farm",
+          "Integrated farm model"
+        ]
+      }
+    },
+    "g9:agriculture-nutrition:4-2:t3": {
+      "ban": [
+        "x_bowl"
+      ]
+    },
+    "g9:arabic:1-7:t2": {
+      "ban": [
+        "x_states"
+      ]
+    },
+    "g9:arabic:2-1:t3": {
+      "ban": [],
+      "swap": {
+        "x_chain": [
+          "x_openbook",
+          "Reading Arabic"
+        ]
+      }
+    },
+    "g9:arabic:2-7:t2": {
+      "ban": [],
+      "swap": {
+        "x_abc": [
+          "x_mouth",
+          "Reading aloud"
+        ]
+      }
+    },
+    "g9:arabic:2-8:t1": {
+      "ban": [],
+      "swap": {
+        "x_periodic": [
+          "x_ss_weatherel",
+          "Weather information"
+        ]
+      }
+    },
+    "g9:islamic-religious-education:2-1:t3": {
+      "ban": [],
+      "swap": {
+        "x_ph7_ire_manuscript": [
+          "x_i7hadithbook",
+          "Book of Hadith"
+        ]
+      }
+    },
+    "g9:islamic-religious-education:6-2:t3": {
+      "ban": [],
+      "swap": {
+        "x_i7fastcalendar": [
+          "x_calendar",
+          "Keeping track of time"
+        ]
+      }
+    },
+    "g9:islamic-religious-education:6-5:t2": {
+      "ban": [],
+      "swap": {
+        "x_i7contract": [
+          "x_i7handshake",
+          "Keeping agreements"
+        ]
+      }
+    },
+    "g9:mandarin:7-2:t1": {
+      "ban": [
+        "x_abc"
+      ]
+    },
+    "g9:social-studies:3-2:t4": {
+      "ban": [],
+      "swap": {
+        "x_ledger": [
+          "x_notebook",
+          "Recording knowledge"
+        ]
+      }
+    },
+    "g9:social-studies:3-4:t3": {
+      "ban": [],
+      "swap": {
+        "x_graph": [
+          "x_review_population_pyramid",
+          "Age-sex pyramid"
+        ]
+      }
+    },
+    "g7:christian-religious-education:1-1:t1": {
+      "ban": [],
+      "swap": {
+        "x_i7foundation": [
+          "x_ph7_cre_openbible",
+          "The Bible"
+        ]
+      }
+    },
+    "g7:pre-technical:4-2:t4": {
+      "ban": [],
+      "swap": {
+        "x_workers": [
+          "x_review_teamwork",
+          "Working together"
+        ]
+      }
+    },
+    "g8:pre-technical:4-2:t1": {
+      "ban": [],
+      "swap": {
+        "x_workers": [
+          "x_review_teamwork",
+          "Working together"
+        ]
+      }
+    },
+    "g8:pre-technical:4-2:t2": {
+      "ban": [],
+      "swap": {
+        "x_workers": [
+          "x_review_teamwork",
+          "Working together"
+        ]
+      }
+    },
+    "g8:pre-technical:4-2:t3": {
+      "ban": [],
+      "swap": {
+        "x_workers": [
+          "x_review_teamwork",
+          "Working together"
+        ]
+      }
+    },
+    "g9:christian-religious-education:1-1:t3": {
+      "ban": [],
+      "swap": {
+        "x_workers": [
+          "x_review_teamwork",
+          "Working together"
+        ]
+      }
+    },
+    "g9:christian-religious-education:1-1:t6": {
+      "ban": [],
+      "swap": {
+        "x_workers": [
+          "x_review_teamwork",
+          "Working together"
+        ]
+      }
+    },
+    "g9:christian-religious-education:1-1:t7": {
+      "ban": [],
+      "swap": {
+        "x_workers": [
+          "x_review_teamwork",
+          "Working together"
+        ]
+      }
+    },
+    "g9:pre-technical:5-2:t1": {
+      "ban": [],
+      "swap": {
+        "x_workers": [
+          "x_review_teamwork",
+          "Working together"
+        ]
+      }
+    },
+    "g9:social-studies:3-4:t5": {
+      "ban": [],
+      "swap": {
+        "x_workers": [
+          "x_review_teamwork",
+          "Working together"
+        ]
+      }
+    },
+    "g8:pre-technical:1-4:t2": {
+      "ban": [],
+      "swap": {
+        "x_workers": [
+          "x_ptppekit",
+          "Protective equipment"
+        ]
+      }
+    },
+    "g9:agriculture-nutrition:1-1:t4": {
+      "ban": [],
+      "swap": {
+        "ld_jembe": [
+          "x_review_hay_bale",
+          "Baled hay"
+        ]
+      }
+    },
+    "g9:social-studies:4-4:t1": {
+      "ban": [],
+      "swap": {
+        "x_wind": [
+          "x_review_wind_erosion",
+          "Wind erosion"
+        ]
+      }
+    },
+    "g7:hindu-religious-education:2-1:t3": {
+      "ban": [
+        "x_khanda"
+      ],
+      "swap": {},
+      "why": "audit 2026-11-23: Sikh khanda emblem on a Buddhist Suttanipata scripture card"
+    },
+    "g7:social-studies:4-4:t3": {
+      "ban": [
+        "x_plywood"
+      ],
+      "swap": {},
+      "why": "audit 2026-11-23: Plywood layers picture on card asking for the three layers of the Earth (crust, mantle, co"
+    },
+    "g7:islamic-religious-education:5-1:t2": {
+      "ban": [
+        "x_s7_phscale"
+      ],
+      "swap": {},
+      "why": "audit 2026-11-23: Science pH colour scale (acid/neutral/base) shown on Islamic morality card; picture from a"
+    },
+    "g7:mandarin:8-1:t1": {
+      "ban": [
+        "x_springbalance"
+      ],
+      "swap": {},
+      "why": "audit 2026-11-23: Spring balance (physics instrument) shown for 春天 spring season"
+    },
+    "g7:mandarin:8-2:t2": {
+      "ban": [
+        "x_springbalance"
+      ],
+      "swap": {},
+      "why": "audit 2026-11-23: Spring balance shown for seasons in a weather report"
+    },
+    "g7:mandarin:8-3:t2": {
+      "ban": [
+        "x_springbalance"
+      ],
+      "swap": {},
+      "why": "audit 2026-11-23: Spring balance shown for weather writing/clothes collage"
+    },
+    "g7:social-studies:2-2:t1": {
+      "ban": [
+        "x_ph7_ss_greatzim"
+      ],
+      "swap": {},
+      "why": "audit 2026-11-23: Great Zimbabwe ruins shown on the Ancient Egypt card ('Egypt gave the world')"
+    },
+    "g7:social-studies:2-2:t2": {
+      "ban": [
+        "x_ss_civgift"
+      ],
+      "swap": {},
+      "why": "audit 2026-11-23: Gift envelope icon on Great Zimbabwe location card; keys 1333/1334 appear swapped"
+    },
+    "g8:creative-arts-sports:2-5:t1": {
+      "ban": [
+        "x_scale"
+      ],
+      "swap": {},
+      "why": "audit 2026-11-23: Kitchen weighing scale shown on descant recorder card; should be recorder or music scale."
+    },
+    "g9:christian-religious-education:2-2:t3": {
+      "ban": [
+        "x_prayermat"
+      ],
+      "swap": {},
+      "why": "audit 2026-11-23: Islamic prayer mat with mihrab on a Christian RE card about praying for leaders."
+    },
+    "g9:christian-religious-education:2-3:t7": {
+      "ban": [
+        "x_temple"
+      ],
+      "swap": {},
+      "why": "audit 2026-11-23: Buddha-statue temple photo for Solomon temple (Christian RE): other religion shown."
+    },
+    "g8:hindu-religious-education:2-1:t2": {
+      "ban": [
+        "x_buddha"
+      ],
+      "swap": {},
+      "why": "audit 2026-11-23: Buddha statue on a card about the Jain Uttaradhyayan Sutra (a Jain scripture)"
+    },
+    "g9:christian-religious-education:3-3:t2": {
+      "ban": [
+        "x_prayermat"
+      ],
+      "swap": {},
+      "why": "audit 2026-11-23: Islamic prayer rug (mihrab design) on a Christian parable-on-prayer card"
+    },
+    "g9:social-studies:1-2:t6": {
+      "ban": [
+        "x_staff"
+      ],
+      "swap": {},
+      "why": "audit 2026-11-23: Music staff (stave) on support systems challenges card; 'staff' pun, unrelated"
+    },
+    "g8:integrated-science:2-2:t1": {
+      "ban": [
+        "ld_volcano"
+      ],
+      "swap": {},
+      "why": "audit 2026-11-23: Volcano cross-section on a card about diffusion/dissolving a solid in a liquid"
+    },
+    "g8:integrated-science:2-3:t4": {
+      "ban": [
+        "ld_volcano"
+      ],
+      "swap": {},
+      "why": "audit 2026-11-23: Volcano cross-section on STIs symptoms and prevention card"
+    },
+    "g9:integrated-science:1-2:t4": {
+      "ban": [
+        "ld_volcano"
+      ],
+      "swap": {},
+      "why": "audit 2026-11-23: Volcano cross-section diagram on rusting-of-metals card"
+    },
+    "g9:integrated-science:2-2:t7": {
+      "ban": [
+        "ld_plant_cell"
+      ],
+      "swap": {},
+      "why": "audit 2026-11-23: Plant cell diagram on vitamins/minerals/roughage card"
+    },
+    "g9:integrated-science:2-4:t2": {
+      "ban": [
+        "ld_compost_heap"
+      ],
+      "swap": {},
+      "why": "audit 2026-11-23: Compost heap layers diagram on food chains and webs card"
+    }
+  },
+  "own_subject": {
+    "x_ag7_": "agriculture-nutrition"
+  },
+  "_own_subject": "photos of a subject's own practical work (soil tilth, weeding, laundry, knitting...) stay in that subject; the automatic placement had put them on unrelated pages (English intonation, swimming, globalisation...). allow lists the topics where they do belong.",
+  "allow": {
+    "g7:christian-religious-education:2-3:t2": [
+      "x_ag7_treegrow"
+    ],
+    "g7:christian-religious-education:2-3:t3": [
+      "x_ag7_treegrow"
+    ],
+    "g7:english:7-1:t2": [
+      "x_ag7_treegrow"
+    ],
+    "g7:english:7-1:t3": [
+      "x_ag7_treehole"
+    ],
+    "g7:pre-technical:3-1:t4": [
+      "x_ag7_soilpoll"
+    ],
+    "g9:pre-technical:1-3:t3": [
+      "x_stethoscope",
+      "x_saw",
+      "x_hammerwrench"
     ]
-   },
-   "why": "soil tilth photo on a reading-for-details page"
   },
-  "g7:hindu-religious-education:5-2:t2": {
-   "swap": {
-    "x_ag7_weeding": [
-     "x_mala",
-     "A mala (prayer beads)"
+  "relabel": {
+    "x_football": [
+      "A sphere",
+      "A football"
     ]
-   },
-   "why": "weeding photo on the mala and chanting page"
   },
-  "g7:islamic-religious-education:3-2:t4": {
-   "ban": [
-    "x_ag7_knitting"
-   ],
-   "why": "knitting photo on the Tawheed page"
-  },
-  "g7:mandarin:3-1:t2": {
-   "swap": {
-    "x_cardsbet": [
-     "x_coin",
-     "Coins for buying and selling"
+  "boards": [
+    {
+      "file": "grade9/pre-technical/1-1-raised-platforms.json",
+      "topic": "t1",
+      "title": "Raised platforms and what we use them for",
+      "beat": 3,
+      "slots": [
+        [
+          "icon:ramp",
+          "Ramp"
+        ],
+        [
+          "icon:mobileTower",
+          "Mobile platform"
+        ],
+        [
+          "icon:workbench",
+          "Work bench"
+        ]
+      ],
+      "why": "the Ramps screen showed ladders, a trestle and a stool"
+    },
+    {
+      "file": "grade9/pre-technical/1-3-self-exploration.json",
+      "topic": "t3",
+      "title": "Talents and the careers they can lead to",
+      "beat": 0,
+      "slots": [
+        [
+          "icon:cMusician",
+          "Musician"
+        ],
+        [
+          "icon:photo-kipchoge",
+          "Athlete"
+        ],
+        [
+          "icon:cDesigner",
+          "Designer"
+        ],
+        [
+          "icon:cDeveloper",
+          "Developer"
+        ],
+        [
+          "icon:cAgri",
+          "Agriculture"
+        ],
+        [
+          "icon:cPresenter",
+          "Presenter"
+        ]
+      ],
+      "why": "one picture per talent named on the screen"
+    },
+    {
+      "file": "grade9/pre-technical/1-3-self-exploration.json",
+      "topic": "t3",
+      "title": "Talents and the careers they can lead to",
+      "beat": 3,
+      "slots": [
+        [
+          "x_stethoscope",
+          "Nurse, doctor"
+        ],
+        [
+          "x_saw",
+          "Carpenter"
+        ],
+        [
+          "x_hammerwrench",
+          "Tools for making"
+        ]
+      ],
+      "why": "the caring and building screen repeated the athlete, teacher and farmer photos"
+    }
+  ],
+  "_replace": "Pictures that are simply the wrong photo for their name (reviewed by eye, 4 Nov 2026), replaced everywhere: key -> [new key, new label or null to keep the label]. remove: taken off every page. keep_generic: general pictures that may sit on a page without being named there (literacy pictures in language subjects, symbols in their own religion).",
+  "replace": {
+    "x_quran": [
+      "x_ph7_ire_rehal",
+      "Qur'an on a stand"
+    ],
+    "x_justice": [
+      "x_balancescale",
+      "Scales of justice"
+    ],
+    "x_scales": [
+      "x_balancescale",
+      null
+    ],
+    "x_babyshoes": [
+      "x_cradle",
+      "A baby cradle"
+    ],
+    "x_hammer": [
+      "hammer",
+      "Hammer"
+    ],
+    "x_bicycle": [
+      "x_ph7_en_bicycle",
+      "A bicycle"
+    ],
+    "x_trophy": [
+      "x_ph7_en_trophy",
+      "A trophy"
+    ],
+    "x_ruler": [
+      "x_ph7_pt_steelrule",
+      "A steel rule"
+    ],
+    "x_ladder": [
+      "icon:ladder",
+      "A ladder"
+    ],
+    "x_dustbin": [
+      "x_recycle",
+      "A dustbin"
+    ],
+    "x_rugbypass": [
+      "x_k_rugby",
+      null
+    ],
+    "x_rustnail": [
+      "nail",
+      "Nails"
+    ],
+    "x_tilapia": [
+      "ld_fish",
+      "A fish"
+    ],
+    "x_ph7_ss_maize": [
+      "x_maize",
+      "Maize"
+    ],
+    "chair": [
+      "icon:woodChair",
+      "Furniture"
+    ],
+    "x_dictionary": [
+      "x_dictionary2",
+      "Dictionary"
+    ],
+    "x_actors": [
+      "x_k_theatre",
+      null
+    ],
+    "x_alufoil": [
+      "x_k_foil",
+      null
+    ],
+    "x_bread": [
+      "x_bread2",
+      null
+    ],
+    "x_chair": [
+      "icon:woodChair",
+      null
+    ],
+    "x_hands": [
+      "x_helping",
+      null
+    ],
+    "x_handshake": [
+      "x_i7handshake",
+      null
+    ],
+    "x_kikoi": [
+      "x_k_kikoi",
+      null
+    ],
+    "x_hibiscus": [
+      "x_flower",
+      null
+    ],
+    "x_honeycomb2": [
+      "x_k_hexagons",
+      null
+    ],
+    "x_haybale": [
+      "x_k_haystack",
+      null
+    ],
+    "x_medal": [
+      "x_k_medal",
+      null
+    ],
+    "x_milk": [
+      "x_k_milk",
+      null
     ],
     "x_moneybag": [
-     "x_coin",
-     "Coins for buying and selling"
+      "x_k_moneybag",
+      null
+    ],
+    "x_mosaic": [
+      "x_k_mosaic",
+      null
+    ],
+    "x_ph7_agri_hoe": [
+      "x_k_jembe",
+      null
+    ],
+    "x_ph7_cre_elephant": [
+      "x_k_elephant",
+      null
+    ],
+    "x_ph7_cre_seedling": [
+      "x_seedling",
+      null
+    ],
+    "x_ph7_ss_mtkenya": [
+      "x_mountain",
+      null
+    ],
+    "x_ph7_ss_fortjesus": [
+      "x_fort",
+      null
+    ],
+    "x_ph7_ss_thermometer": [
+      "x_thermometer",
+      null
+    ],
+    "x_podium": [
+      "x_k_present",
+      null
+    ],
+    "x_rugbyball": [
+      "x_k_rugby",
+      null
+    ],
+    "x_rugbykick": [
+      "x_k_rugby",
+      null
+    ],
+    "x_soccerball": [
+      "x_ph7_cas_football",
+      null
+    ],
+    "x_shillings2": [
+      "x_kenya_notes",
+      null
+    ],
+    "x_sprintstart": [
+      "x_k_sprint",
+      null
+    ],
+    "x_stageplay": [
+      "x_k_theatre",
+      null
+    ],
+    "x_stoneage": [
+      "x_handaxe",
+      null
+    ],
+    "x_swimdive2": [
+      "x_cas_pencildive",
+      null
+    ],
+    "x_tiles": [
+      "x_k_tiles",
+      null
+    ],
+    "x_trafficlight": [
+      "x_k_trafficlight",
+      null
+    ],
+    "x_tank2": [
+      "x_k_watertank",
+      null
+    ],
+    "x_watertank": [
+      "x_k_watertank",
+      null
+    ],
+    "x_workers2": [
+      "x_k_professions",
+      null
+    ],
+    "x_sun": [
+      "x_k_sun",
+      null
+    ],
+    "x_scroll": [
+      "x_k_scrolllaw",
+      null
+    ],
+    "x_woodcross": [
+      "x_k_woodcross",
+      null
+    ],
+    "x_megaphone": [
+      "x_k_megaphone",
+      null
+    ],
+    "x_tasbih": [
+      "x_ph7_ire_tasbih",
+      null
+    ],
+    "x_kenya_watertank": [
+      "x_k_watertank",
+      null
     ]
-   },
-   "why": "gambling picture on the marketplace words page"
   },
-  "g9:integrated-science:2-2:t3": {
-   "ban": [
-    "ld_food_chain_bw"
-   ],
-   "why": "food chain drawing on classifying animals by dentition"
+  "remove": [
+    "x_shovel",
+    "x_kale",
+    "x_turbine",
+    "x_triplejump",
+    "x_mirror"
+  ],
+  "science_only": [
+    "x_s7_femalerepro",
+    "x_s7_malerepro",
+    "ld_female_repro",
+    "ld_male_repro"
+  ],
+  "families": {
+    "x_s7_": "integrated-science",
+    "x_i7": "islamic-religious-education",
+    "x_cas_": "creative-arts-sports",
+    "x_ss_": "social-studies",
+    "x_pt": "pre-technical",
+    "x_ph7_agri_": "agriculture-nutrition",
+    "x_ph7_cas_": "creative-arts-sports",
+    "x_ph7_cre_": "christian-religious-education",
+    "x_ph7_en_": "english",
+    "x_ph7_hre_": "hindu-religious-education",
+    "x_ph7_ire_": "islamic-religious-education",
+    "x_ph7_pt_": "pre-technical",
+    "x_ph7_sci_": "integrated-science",
+    "x_ph7_ss_": "social-studies",
+    "x_ph7_sw_": "kiswahili"
   },
-  "g9:pre-technical:4-1:t1": {
-   "ban": [
-    "ld_screwdriver_spanner"
-   ],
-   "why": "screwdriver and spanner are driving tools (module 4.2), not holding tools"
-  },
-  "g9:pre-technical:4-1:t3": {
-   "ban": [
-    "ld_screwdriver_spanner"
-   ],
-   "why": "same"
-  },
-  "g9:pre-technical:1-3:t3": {
-   "swap": {
-    "x_graph": [
-     "x_stethoscope",
-     "Caring for people"
+  "keep_generic": {
+    "language": [
+      "x_bubble",
+      "x_abc",
+      "x_pen",
+      "x_pencil",
+      "x_notebook",
+      "x_neatwrite",
+      "x_punct",
+      "x_endmarks",
+      "x_spellcheck",
+      "x_sentenceblocks",
+      "x_speechturns",
+      "x_openbook",
+      "x_dictionary",
+      "x_dictionary2",
+      "x_mouth",
+      "x_ear",
+      "x_magnifier",
+      "x_poemlines",
+      "x_greeting",
+      "x_listenphones",
+      "x_readerkid",
+      "x_kuandika",
+      "x_kusoma",
+      "x_kuzungumza",
+      "x_kusikiliza",
+      "x_herufi",
+      "x_intro",
+      "x_nounstag"
+    ],
+    "christian-religious-education": [
+      "x_bible",
+      "x_openbible",
+      "x_cross",
+      "x_church",
+      "x_dove2",
+      "x_praying",
+      "x_worship",
+      "x_ph7_cre_openbible"
+    ],
+    "islamic-religious-education": [
+      "x_ph7_ire_rehal",
+      "x_ph7_ire_quran2",
+      "x_crescent",
+      "x_mosque",
+      "x_prayermat",
+      "x_tasbih",
+      "x_kaaba"
+    ],
+    "hindu-religious-education": [
+      "x_om",
+      "x_dharma",
+      "x_dharmawheel",
+      "x_mala",
+      "x_meditator",
+      "x_lotus",
+      "x_diya",
+      "x_temple",
+      "x_buddha",
+      "x_fourfaiths",
+      "x_khanda",
+      "x_jainhand"
     ]
-   },
-   "why": "bar graph on the talents and careers card"
   },
-  "g8:pre-technical:1-3:t1": {
-   "ban": [
-    "x_pyramid"
-   ],
-   "why": "pyramid photo on a pyramid-scheme example"
-  },
-  "g8:pre-technical:1-3:t3": {
-   "ban": [
-    "x_pyramid"
-   ],
-   "why": "pyramid photo on a pyramid-scheme example"
-  },
-  "g8:pre-technical:5-4:t4": {
-   "ban": [
-    "x_pyramid"
-   ],
-   "why": "pyramid photo on a pyramid-scheme example"
-  },
-  "g9:kiswahili:5-1:t4": {
-   "swap": {
-    "x_sentenceblocks": [
-     "x_sentensi",
-     "Sentensi"
-    ]
-   }
+  "languages": [
+    "english",
+    "kiswahili",
+    "french",
+    "german",
+    "arabic",
+    "mandarin"
+  ],
+  "also_named": {
+    "x_milk": "dairy cream cheese yoghurt",
+    "x_meat": "butcher butchery beef chicken",
+    "x_fruit": "market greengrocer banana mango orange",
+    "x_fruitbasket": "market greengrocer banana mango orange fruits",
+    "x_bread2": "bakery baker loaf",
+    "x_loaves": "bakery baker loaf",
+    "x_calendar": "date dates month months birthday week weekday year",
+    "x_clock": "hour hours oclock minute minutes schedule",
+    "x_mappin": "location locate direction directions address where map",
+    "x_compassrose": "direction directions north south east west map",
+    "x_shop": "market shopping buy sell seller customer",
+    "x_i7stall": "market shopping buy sell trade",
+    "x_ss_stall": "market trade buy sell",
+    "x_knife": "kitchen cook cooking cut utensil",
+    "x_pot": "kitchen cook cooking utensil",
+    "x_bowl": "kitchen food meal eat",
+    "x_kitchen": "cook cooking utensil",
+    "x_hospital": "doctor nurse clinic patient sick medicine illness health",
+    "x_stethoscope": "doctor nurse clinic patient sick medicine illness health",
+    "x_raincloud": "rain raining weather",
+    "x_sun": "sunny weather solar",
+    "x_clouds": "weather cloudy",
+    "x_staff": "music melody rhythm notes pitch song",
+    "x_note": "music melody rhythm song",
+    "x_dancers": "dance dancing",
+    "x_athlete": "athletics race running sport sports",
+    "x_runner": "athletics race running sport sports",
+    "x_church": "christian christians worship congregation",
+    "x_people": "community citizen citizens society team crowd",
+    "x_family": "parent parents mother father children relative relatives",
+    "x_lion": "wild animal animals",
+    "x_zebra": "wild animal animals",
+    "x_goat": "animal animals livestock farm",
+    "x_sheep": "animal animals livestock farm",
+    "x_hen": "animal animals poultry chicken farm",
+    "x_plane": "travel flight airport transport",
+    "x_ph7_en_plane": "travel flight airport transport",
+    "x_tree": "forest trees vegetation",
+    "x_laptop": "computer digital ict",
+    "x_calculator": "calculate calculation accounts",
+    "x_curtains": "play drama theatre",
+    "x_actors": "play drama theatre",
+    "x_graph": "data statistics population chart",
+    "x_globe": "world earth global",
+    "x_bone": "fracture skeleton fossil",
+    "x_flame": "fire burn burns",
+    "x_lightning": "storm electricity",
+    "x_maize": "crop crops farming harvest",
+    "x_handshake": "agreement peace promise greeting",
+    "x_scroll": "poem verse scripture"
   }
- },
- "own_subject": {
-  "x_ag7_": "agriculture-nutrition"
- },
- "_own_subject": "photos of a subject's own practical work (soil tilth, weeding, laundry, knitting...) stay in that subject; the automatic placement had put them on unrelated pages (English intonation, swimming, globalisation...). allow lists the topics where they do belong.",
- "allow": {
-  "g7:christian-religious-education:2-3:t2": [
-   "x_ag7_treegrow"
-  ],
-  "g7:christian-religious-education:2-3:t3": [
-   "x_ag7_treegrow"
-  ],
-  "g7:english:7-1:t2": [
-   "x_ag7_treegrow"
-  ],
-  "g7:english:7-1:t3": [
-   "x_ag7_treehole"
-  ],
-  "g7:pre-technical:3-1:t4": [
-   "x_ag7_soilpoll"
-  ],
-  "g9:pre-technical:1-3:t3": [
-   "x_stethoscope",
-   "x_saw",
-   "x_hammerwrench"
-  ]
- },
- "relabel": {
-  "x_football": [
-   "A sphere",
-   "A football"
-  ]
- },
- "boards": [
-  {
-   "file": "grade9/pre-technical/1-1-raised-platforms.json",
-   "topic": "t1",
-   "title": "Raised platforms and what we use them for",
-   "beat": 3,
-   "slots": [
-    [
-     "icon:ramp",
-     "Ramp"
-    ],
-    [
-     "icon:mobileTower",
-     "Mobile platform"
-    ],
-    [
-     "icon:workbench",
-     "Work bench"
-    ]
-   ],
-   "why": "the Ramps screen showed ladders, a trestle and a stool"
-  },
-  {
-   "file": "grade9/pre-technical/1-3-self-exploration.json",
-   "topic": "t3",
-   "title": "Talents and the careers they can lead to",
-   "beat": 0,
-   "slots": [
-    [
-     "icon:cMusician",
-     "Musician"
-    ],
-    [
-     "icon:photo-kipchoge",
-     "Athlete"
-    ],
-    [
-     "icon:cDesigner",
-     "Designer"
-    ],
-    [
-     "icon:cDeveloper",
-     "Developer"
-    ],
-    [
-     "icon:cAgri",
-     "Agriculture"
-    ],
-    [
-     "icon:cPresenter",
-     "Presenter"
-    ]
-   ],
-   "why": "one picture per talent named on the screen"
-  },
-  {
-   "file": "grade9/pre-technical/1-3-self-exploration.json",
-   "topic": "t3",
-   "title": "Talents and the careers they can lead to",
-   "beat": 3,
-   "slots": [
-    [
-     "x_stethoscope",
-     "Nurse, doctor"
-    ],
-    [
-     "x_saw",
-     "Carpenter"
-    ],
-    [
-     "x_hammerwrench",
-     "Tools for making"
-    ]
-   ],
-   "why": "the caring and building screen repeated the athlete, teacher and farmer photos"
-  }
- ],
- "_replace": "Pictures that are simply the wrong photo for their name (reviewed by eye, 4 Nov 2026), replaced everywhere: key -> [new key, new label or null to keep the label]. remove: taken off every page. keep_generic: general pictures that may sit on a page without being named there (literacy pictures in language subjects, symbols in their own religion).",
- "replace": {
-  "x_quran": [
-   "x_ph7_ire_rehal",
-   "Qur'an on a stand"
-  ],
-  "x_justice": [
-   "x_balancescale",
-   "Scales of justice"
-  ],
-  "x_scales": [
-   "x_balancescale",
-   null
-  ],
-  "x_babyshoes": [
-   "x_cradle",
-   "A baby cradle"
-  ],
-  "x_hammer": [
-   "hammer",
-   "Hammer"
-  ],
-  "x_bicycle": [
-   "x_ph7_en_bicycle",
-   "A bicycle"
-  ],
-  "x_trophy": [
-   "x_ph7_en_trophy",
-   "A trophy"
-  ],
-  "x_ruler": [
-   "x_ph7_pt_steelrule",
-   "A steel rule"
-  ],
-  "x_ladder": [
-   "icon:ladder",
-   "A ladder"
-  ],
-  "x_dustbin": [
-   "x_recycle",
-   "A dustbin"
-  ],
-  "x_rugbypass": [
-   "x_k_rugby",
-   null
-  ],
-  "x_rustnail": [
-   "nail",
-   "Nails"
-  ],
-  "x_tilapia": [
-   "ld_fish",
-   "A fish"
-  ],
-  "x_ph7_ss_maize": [
-   "x_maize",
-   "Maize"
-  ],
-  "chair": [
-   "icon:woodChair",
-   "Furniture"
-  ],
-  "x_dictionary": [
-   "x_dictionary2",
-   "Dictionary"
-  ],
-  "x_actors": [
-   "x_k_theatre",
-   null
-  ],
-  "x_alufoil": [
-   "x_k_foil",
-   null
-  ],
-  "x_bread": [
-   "x_bread2",
-   null
-  ],
-  "x_chair": [
-   "icon:woodChair",
-   null
-  ],
-  "x_hands": [
-   "x_helping",
-   null
-  ],
-  "x_handshake": [
-   "x_i7handshake",
-   null
-  ],
-  "x_kikoi": [
-   "x_k_kikoi",
-   null
-  ],
-  "x_hibiscus": [
-   "x_flower",
-   null
-  ],
-  "x_honeycomb2": [
-   "x_k_hexagons",
-   null
-  ],
-  "x_haybale": [
-   "x_k_haystack",
-   null
-  ],
-  "x_medal": [
-   "x_k_medal",
-   null
-  ],
-  "x_milk": [
-   "x_k_milk",
-   null
-  ],
-  "x_moneybag": [
-   "x_k_moneybag",
-   null
-  ],
-  "x_mosaic": [
-   "x_k_mosaic",
-   null
-  ],
-  "x_ph7_agri_hoe": [
-   "x_k_jembe",
-   null
-  ],
-  "x_ph7_cre_elephant": [
-   "x_k_elephant",
-   null
-  ],
-  "x_ph7_cre_seedling": [
-   "x_seedling",
-   null
-  ],
-  "x_ph7_ss_mtkenya": [
-   "x_mountain",
-   null
-  ],
-  "x_ph7_ss_fortjesus": [
-   "x_fort",
-   null
-  ],
-  "x_ph7_ss_thermometer": [
-   "x_thermometer",
-   null
-  ],
-  "x_podium": [
-   "x_k_present",
-   null
-  ],
-  "x_rugbyball": [
-   "x_k_rugby",
-   null
-  ],
-  "x_rugbykick": [
-   "x_k_rugby",
-   null
-  ],
-  "x_soccerball": [
-   "x_ph7_cas_football",
-   null
-  ],
-  "x_shillings2": [
-   "x_kenya_notes",
-   null
-  ],
-  "x_sprintstart": [
-   "x_k_sprint",
-   null
-  ],
-  "x_stageplay": [
-   "x_k_theatre",
-   null
-  ],
-  "x_stoneage": [
-   "x_handaxe",
-   null
-  ],
-  "x_swimdive2": [
-   "x_cas_pencildive",
-   null
-  ],
-  "x_tiles": [
-   "x_k_tiles",
-   null
-  ],
-  "x_trafficlight": [
-   "x_k_trafficlight",
-   null
-  ],
-  "x_tank2": [
-   "x_k_watertank",
-   null
-  ],
-  "x_watertank": [
-   "x_k_watertank",
-   null
-  ],
-  "x_workers2": [
-   "x_k_professions",
-   null
-  ],
-  "x_sun": [
-   "x_k_sun",
-   null
-  ],
-  "x_scroll": [
-   "x_k_scrolllaw",
-   null
-  ],
-  "x_woodcross": [
-   "x_k_woodcross",
-   null
-  ],
-  "x_megaphone": [
-   "x_k_megaphone",
-   null
-  ],
-  "x_tasbih": [
-   "x_ph7_ire_tasbih",
-   null
-  ],
-  "x_kenya_watertank": [
-   "x_k_watertank",
-   null
-  ]
- },
- "remove": [
-  "x_shovel",
-  "x_kale",
-  "x_turbine",
-  "x_triplejump",
-  "x_mirror"
- ],
- "science_only": [
-  "x_s7_femalerepro",
-  "x_s7_malerepro",
-  "ld_female_repro",
-  "ld_male_repro"
- ],
- "families": {
-  "x_s7_": "integrated-science",
-  "x_i7": "islamic-religious-education",
-  "x_cas_": "creative-arts-sports",
-  "x_ss_": "social-studies",
-  "x_pt": "pre-technical",
-  "x_ph7_agri_": "agriculture-nutrition",
-  "x_ph7_cas_": "creative-arts-sports",
-  "x_ph7_cre_": "christian-religious-education",
-  "x_ph7_en_": "english",
-  "x_ph7_hre_": "hindu-religious-education",
-  "x_ph7_ire_": "islamic-religious-education",
-  "x_ph7_pt_": "pre-technical",
-  "x_ph7_sci_": "integrated-science",
-  "x_ph7_ss_": "social-studies",
-  "x_ph7_sw_": "kiswahili"
- },
- "keep_generic": {
-  "language": [
-   "x_bubble",
-   "x_abc",
-   "x_pen",
-   "x_pencil",
-   "x_notebook",
-   "x_neatwrite",
-   "x_punct",
-   "x_endmarks",
-   "x_spellcheck",
-   "x_sentenceblocks",
-   "x_speechturns",
-   "x_openbook",
-   "x_dictionary",
-   "x_dictionary2",
-   "x_mouth",
-   "x_ear",
-   "x_magnifier",
-   "x_poemlines",
-   "x_greeting",
-   "x_listenphones",
-   "x_readerkid",
-   "x_kuandika",
-   "x_kusoma",
-   "x_kuzungumza",
-   "x_kusikiliza",
-   "x_herufi",
-   "x_intro",
-   "x_nounstag"
-  ],
-  "christian-religious-education": [
-   "x_bible",
-   "x_openbible",
-   "x_cross",
-   "x_church",
-   "x_dove2",
-   "x_praying",
-   "x_worship",
-   "x_ph7_cre_openbible"
-  ],
-  "islamic-religious-education": [
-   "x_ph7_ire_rehal",
-   "x_ph7_ire_quran2",
-   "x_crescent",
-   "x_mosque",
-   "x_prayermat",
-   "x_tasbih",
-   "x_kaaba"
-  ],
-  "hindu-religious-education": [
-   "x_om",
-   "x_dharma",
-   "x_dharmawheel",
-   "x_mala",
-   "x_meditator",
-   "x_lotus",
-   "x_diya",
-   "x_temple",
-   "x_buddha",
-   "x_fourfaiths",
-   "x_khanda",
-   "x_jainhand"
-  ]
- },
- "languages": [
-  "english",
-  "kiswahili",
-  "french",
-  "german",
-  "arabic",
-  "mandarin"
- ],
- "also_named": {
-  "x_milk": "dairy cream cheese yoghurt",
-  "x_meat": "butcher butchery beef chicken",
-  "x_fruit": "market greengrocer banana mango orange",
-  "x_fruitbasket": "market greengrocer banana mango orange fruits",
-  "x_bread2": "bakery baker loaf",
-  "x_loaves": "bakery baker loaf",
-  "x_calendar": "date dates month months birthday week weekday year",
-  "x_clock": "hour hours oclock minute minutes schedule",
-  "x_mappin": "location locate direction directions address where map",
-  "x_compassrose": "direction directions north south east west map",
-  "x_shop": "market shopping buy sell seller customer",
-  "x_i7stall": "market shopping buy sell trade",
-  "x_ss_stall": "market trade buy sell",
-  "x_knife": "kitchen cook cooking cut utensil",
-  "x_pot": "kitchen cook cooking utensil",
-  "x_bowl": "kitchen food meal eat",
-  "x_kitchen": "cook cooking utensil",
-  "x_hospital": "doctor nurse clinic patient sick medicine illness health",
-  "x_stethoscope": "doctor nurse clinic patient sick medicine illness health",
-  "x_raincloud": "rain raining weather",
-  "x_sun": "sunny weather solar",
-  "x_clouds": "weather cloudy",
-  "x_staff": "music melody rhythm notes pitch song",
-  "x_note": "music melody rhythm song",
-  "x_dancers": "dance dancing",
-  "x_athlete": "athletics race running sport sports",
-  "x_runner": "athletics race running sport sports",
-  "x_church": "christian christians worship congregation",
-  "x_people": "community citizen citizens society team crowd",
-  "x_family": "parent parents mother father children relative relatives",
-  "x_lion": "wild animal animals",
-  "x_zebra": "wild animal animals",
-  "x_goat": "animal animals livestock farm",
-  "x_sheep": "animal animals livestock farm",
-  "x_hen": "animal animals poultry chicken farm",
-  "x_plane": "travel flight airport transport",
-  "x_ph7_en_plane": "travel flight airport transport",
-  "x_tree": "forest trees vegetation",
-  "x_laptop": "computer digital ict",
-  "x_calculator": "calculate calculation accounts",
-  "x_curtains": "play drama theatre",
-  "x_actors": "play drama theatre",
-  "x_graph": "data statistics population chart",
-  "x_globe": "world earth global",
-  "x_bone": "fracture skeleton fossil",
-  "x_flame": "fire burn burns",
-  "x_lightning": "storm electricity",
-  "x_maize": "crop crops farming harvest",
-  "x_handshake": "agreement peace promise greeting",
-  "x_scroll": "poem verse scripture"
- }
 }

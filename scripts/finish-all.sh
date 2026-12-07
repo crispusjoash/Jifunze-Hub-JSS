@@ -45,6 +45,40 @@ python scripts/apply-pic-fill.py
 python scripts/fix-question-data.py
 python scripts/balance-truefalse.py
 python scripts/fix-drawing-cards.py
+python scripts/rebuild-grade8-frames.py --grades 7 8 9
+python scripts/build-pretech-strand1.py
+node scripts/build-visual-support.cjs
+python scripts/repair-visual-demonstrations.py
+python scripts/build-jss-models.py
+python scripts/repair-language-display.py
+python scripts/repair-language-alignment.py
+python scripts/repair-topic-coverage.py
+python scripts/build-guided-practice.py
+python scripts/repair-content-structures.py
+python scripts/repair-worked-references.py
+python scripts/repair-reference-context.py
+python scripts/build-atom-study-cards.py
+python scripts/sync-card-revisions.py
+python scripts/repair-quiz-references.py
+python scripts/repair-assessment-outcomes.py
+python scripts/repair-maths-table-display.py
+node scripts/build-reviewed-context-visuals.cjs
+python scripts/apply-context-review.py
+python scripts/repair-release-content.py
+python scripts/repair-board-text.py --apply
+python scripts/repair-content-structures.py
+python scripts/sync-card-revisions.py
+python scripts/rebuild-grade8-frames.py --grades 7 8 9 --files-from test_screenshots/release-repairs/board-text.json
+node scripts/linedraw.js
+node scripts/build-anatomy-diagrams.cjs
+node scripts/build-maths-tables.cjs
+node scripts/test-maths-core.cjs
+python scripts/repair-anatomy-references.py
+python scripts/build-jss-note-visuals.py
+python scripts/build-jss-review-index.py
+python scripts/validate-cards.py
+python scripts/validate-release-repairs.py
+python scripts/audit-repair-coverage.py
 set +e
 bad=0
 for d in content/grade7/* content/grade8/* content/grade9/*; do

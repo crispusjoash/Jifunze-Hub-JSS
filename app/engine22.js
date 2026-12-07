@@ -6,7 +6,7 @@
   const treeSvg = (s, k) => { const c = ['#2f8f3a', '#3da64a', '#277a31'][k % 3]; return `<svg viewBox="0 0 60 80" width="${s}" height="${s * 1.33}"><rect x="27" y="46" width="7" height="30" rx="2" fill="#7a4a24"/><circle cx="30" cy="30" r="22" fill="${c}"/><circle cx="18" cy="42" r="14" fill="${c}" opacity=".95"/><circle cx="43" cy="42" r="14" fill="${c}" opacity=".95"/><circle cx="24" cy="24" r="9" fill="#5cc062" opacity=".55"/></svg>`; };
   const smogSvg = (s) => `<svg viewBox="0 0 80 50" width="${s}" height="${s * .62}"><g fill="#6d6d78" opacity=".85"><circle cx="24" cy="30" r="16"/><circle cx="42" cy="22" r="18"/><circle cx="58" cy="32" r="14"/><rect x="14" y="30" width="54" height="16" rx="8"/></g></svg>`;
   function bank(mod, max) {
-    const out = []; const take = (q) => { if (!q || !q.q) return; const t = q.type || 'mcq';
+    const out = []; const take = (q) => { if (!q || !q.q || q.kcpeDiagram) return; const t = q.type || 'mcq';
       if (t === 'tf') out.push({ q: q.q, opts: [{ t: 'True', ok: q.answer === true }, { t: 'False', ok: q.answer === false }] });
       else if (t === 'mcq' && q.options) { const ok = q.options.filter((o) => o.correct), bad = q.options.filter((o) => !o.correct); if (!ok.length || !bad.length) return; const k = out.length, pick = ok[k % ok.length]; const wrongs = bad.slice(0, 3);
         const opts = [{ t: pick.text, ok: true }, ...wrongs.map((w) => ({ t: w.text, ok: false }))]; const r = (k * 7 + 3) % opts.length; out.push({ q: q.q, opts: opts.slice(r).concat(opts.slice(0, r)) }); } };

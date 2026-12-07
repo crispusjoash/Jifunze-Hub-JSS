@@ -31,7 +31,7 @@ def keys(html, n=3):
     if ks: return ks
     t = plain(html).split(' ')[:5]
     return [' '.join(t)] if t else []
-def clip(t, n=30): return t if len(t) <= n else t[:n - 1].rsplit(' ', 1)[0] + '…'
+def clip(t, n=30): return t  # Layout/pagination must preserve every authored word.
 
 def pics_ops(pics):
     ops = []

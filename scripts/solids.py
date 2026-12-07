@@ -101,33 +101,46 @@ def net(name):
         sq(1.4, 1.2, tw, L, MID); sq(0, 1.2, 1.4 * u, L, LIGHT); sq(2.8, 1.2, 1.4 * u, L, MID) if False else None
         for (cx, cy, w, h, f) in ((0, 1.2, 1.4 * u, L, LIGHT), (1.4, 1.2, 1.4 * u, L, MID), (2.8, 1.2, 1.4 * u, L, LIGHT)): sq(cx, cy, w, h, f)
         tri = lambda pts: (c.d.polygon(pts, fill=MID), c.poly(pts, BL, 6))
-        tri([(X0 + 1.4 * u, Y0 + 1.2 * u), (X0 + 2.8 * u, Y0 + 1.2 * u), (X0 + 2.1 * u, Y0 + 0.1 * u)]); tri([(X0 + 1.4 * u, Y0 + 1.2 * u + L), (X0 + 2.8 * u, Y0 + 1.2 * u + L), (X0 + 2.1 * u, Y0 + 1.2 * u + L + 1.1 * u)])
+        # The three rectangles have equal widths: the end triangles therefore
+        # need three equal sides, rather than a shorter sloping side.
+        altitude = tw * math.sqrt(3) / 2
+        tri([(X0 + 1.4 * u, Y0 + 1.2 * u), (X0 + 2.8 * u, Y0 + 1.2 * u), (X0 + 2.1 * u, Y0 + 1.2 * u - altitude)]); tri([(X0 + 1.4 * u, Y0 + 1.2 * u + L), (X0 + 2.8 * u, Y0 + 1.2 * u + L), (X0 + 2.1 * u, Y0 + 1.2 * u + L + altitude)])
     elif name == 'pyramid':
         sq(1, 1); 
         for pts in (((X0 + 1 * u, Y0 + 1 * u), (X0 + 2 * u, Y0 + 1 * u), (X0 + 1.5 * u, Y0 - 0.1 * u)), ((X0 + 1 * u, Y0 + 2 * u), (X0 + 2 * u, Y0 + 2 * u), (X0 + 1.5 * u, Y0 + 3.1 * u)), ((X0 + 1 * u, Y0 + 1 * u), (X0 + 1 * u, Y0 + 2 * u), (X0 - 0.1 * u, Y0 + 1.5 * u)), ((X0 + 2 * u, Y0 + 1 * u), (X0 + 2 * u, Y0 + 2 * u), (X0 + 3.1 * u, Y0 + 1.5 * u))):
             c.d.polygon(pts, fill=MID); c.poly(list(pts), BL, 6)
     elif name == 'cylinder':
         r = 55; L = 2 * math.pi * r; cx = 330
-        c.d.rectangle([cx - L / 2, 255, cx + L / 2, 385], fill=MID, outline=BL, width=6); c.d.ellipse([cx - r, 110, cx + r, 110 + 2 * r], fill=LIGHT, outline=BL, width=6); c.d.ellipse([cx - r, 400, cx + r, 400 + 2 * r], fill=LIGHT, outline=BL, width=6)
-        c.text((cx, 320), 'length = 2πr', 28, OR); c.text((cx - L / 2 - 14, 320), 'h', 30, OR, 'rm'); c.text((cx + r + 60, 165), 'circle (top)', 26, GR, 'lm'); c.text((cx + r + 60, 455), 'circle (bottom)', 26, GR, 'lm')
+        c.d.rectangle([cx - L / 2, 255, cx + L / 2, 385], fill=MID, outline=BL, width=6); c.d.ellipse([cx - r, 255 - 2 * r, cx + r, 255], fill=LIGHT, outline=BL, width=6); c.d.ellipse([cx - r, 385, cx + r, 385 + 2 * r], fill=LIGHT, outline=BL, width=6)
+        c.text((cx, 320), 'length = 2πr', 28, OR); c.text((cx - L / 2 - 14, 320), 'h', 30, OR, 'rm'); c.text((cx + r + 60, 200), 'circle (top)', 26, GR, 'lm'); c.text((cx + r + 60, 440), 'circle (bottom)', 26, GR, 'lm')
     else:
         r = 70; s_ = 210; ang = r / float(s_) * 360; cx, cy = 400, 120
         c.d.pieslice([cx - s_, cy - s_, cx + s_, cy + s_], 90 - ang / 2, 90 + ang / 2, fill=MID, outline=BL, width=6); c.d.ellipse([cx - r, cy + s_, cx + r, cy + s_ + 2 * r], fill=LIGHT, outline=BL, width=6)
         c.text((cx + 150, cy + 130), 'sector: the curved side', 26, GR, 'lm'); c.text((cx + r + 30, cy + s_ + r), 'circle: the base', 26, GR, 'lm')
-    c.text((640, 560), NETTEXT[name][1], 26, GR, 'lm') if False else c.text((500, 590), NETTEXT[name][1], 28, GR)
+    import textwrap
+    lines = textwrap.wrap(NETTEXT[name][1], 66)
+    footer_y = 604 if len(lines) == 1 else 570
+    for i, line in enumerate(lines): c.text((500, footer_y + i * 34), line, 28, GR)
     return c.im
 def net_pic(name):
     path = os.path.join(CUT, 'x_d_net_%s.png' % name)
     if not os.path.exists(path): net(name).save(path, optimize=True)
     return 'x_d_net_' + name
 
-def gallery(key, names):
+def gallery(key, names, force=False):
     """several solids side by side in one picture (the pictures of a question that names several solids)"""
     from PIL import Image
     path = os.path.join(CUT, key + '.png')
-    if not os.path.exists(path):
-        ims = [draw(n).convert('RGB').crop((40, 60, 600, 600)) for n in names]; cols = 3 if len(ims) > 3 else len(ims); rows = (len(ims) + cols - 1) // cols
-        w, h = ims[0].size; sc = 0.6; tw, th = int(w * sc), int(h * sc); sh = Image.new('RGB', (cols * tw, rows * th), 'white')
-        for i, im in enumerate(ims): sh.paste(im.resize((tw, th)), ((i % cols) * tw, (i // cols) * th))
+    if force or not os.path.exists(path):
+        from PIL import ImageDraw
+        from carddia import F
+        # Exclude the original full-width title completely, then give each
+        # cropped shape its own heading inside its gallery cell.
+        ims = [draw(n).convert('RGB').crop((0, 80, 640, 600)) for n in names]; cols = 3 if len(ims) > 3 else len(ims); rows = (len(ims) + cols - 1) // cols
+        w, h = ims[0].size; sc = 0.8; tw, th = int(w * sc), int(h * sc); heading = 54; sh = Image.new('RGB', (cols * tw, rows * (th + heading)), 'white'); pen = ImageDraw.Draw(sh)
+        for i, im in enumerate(ims):
+            x,y=(i % cols)*tw,(i//cols)*(th+heading)
+            pen.text((x+tw/2,y+28), TITLE[names[i]], font=F(25), fill=INK, anchor='mm')
+            sh.paste(im.resize((tw, th)), (x, y+heading))
         sh.save(path, optimize=True)
     return key

@@ -32,7 +32,7 @@
     const d = el('div', 'kp-work'); d.innerHTML = `<div class="kpw-head">${w.title || ''}</div>${w.diagram ? `<div class="kpw-dia"><img src="${imgSrc(w.diagram)}" alt=""></div>` : ''}<ol class="kpw-steps">${w.steps.map((st) => `<li><div class="m">${st.line}</div>${st.why ? `<div class="w">${st.why}</div>` : ''}</li>`).join('')}</ol><div class="kpw-ans"><b>${w.alabel || 'Answer'}</b>${w.answer}</div>`;
     const fit = () => { let fs = 22, dh = w.diagram ? 170 : 0; const img = d.querySelector('.kpw-dia img'); const set = () => { d.style.setProperty('--wf', fs + 'px'); if (img) img.style.maxHeight = dh + 'px'; };
       set(); while (d.scrollHeight > d.clientHeight + 1 && (fs > 11 || dh > 0)) { if (dh > 140) dh -= 10; else if (fs > 17) fs -= 1; else if (dh > 100) dh -= 10; else if (fs > 13) fs -= 1; else if (dh > 60) dh -= 10; else if (fs > 11) fs -= 1; else dh -= 10; set(); } };
-    setTimeout(fit, 0); const im = d.querySelector('.kpw-dia img'); if (im && !im.complete) im.addEventListener('load', fit); requestAnimationFrame(() => requestAnimationFrame(fit)); return d;
+    const sizeObserver=new ResizeObserver(fit);sizeObserver.observe(d);const removed=new MutationObserver(()=>{if(!d.isConnected){sizeObserver.disconnect();removed.disconnect();}});removed.observe(document.getElementById('view'),{childList:true});setTimeout(fit, 0); const im = d.querySelector('.kpw-dia img'); if (im && !im.complete) im.addEventListener('load', fit); requestAnimationFrame(() => requestAnimationFrame(fit)); return d;
   };
   const layoutPics = (area) => {
     const all = [...area.querySelectorAll('.kp-item')]; if (!all.length || area.classList.contains('manual')) return;
@@ -57,6 +57,8 @@
   const typeIn = (root, cps = 60) => {
     if (window.ictlTypeset) window.ictlTypeset(root);
     fitText(root);
+    // Notes are readable immediately; their entrance animation must not delay Next.
+    if (window.ictl?.ctx?.subject?.id === 'math8' && root.closest('.scene.kit')) return { done: true, finish() {} };
     const nodes = []; const tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, { acceptNode: (n) => (n.parentElement && n.parentElement.closest('.kp-prev')) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT }); while (tw.nextNode()) nodes.push(tw.currentNode);
     const full = nodes.map((n) => n.nodeValue), caret = el('span', 'kp-caret'), st = { done: false }; let i = 0, c = 0, timer = null;
     const finish = () => { clearTimeout(timer); nodes.forEach((n, j) => { n.nodeValue = full[j]; }); caret.remove(); st.done = true; };
@@ -64,21 +66,25 @@
     st.finish = finish; if (fast() || !nodes.length) { finish(); return st; } nodes.forEach((n) => { n.nodeValue = ''; }); nodes[0].parentNode.insertBefore(caret, nodes[0].nextSibling); timer = setTimeout(tick, 150); return st;
   };
   window.typeText = typeIn;
-  // practice cards (scenario stories, match / sort / order instructions) are built by activity() in engine.js: type their text too
-  const baseActivity = activity; activity = function (p, v, title, hint) { const r = baseActivity(p, v, title, hint); const t = r.pn.querySelector(':scope > p'); if (t) typeIn(t, 70); return r; };
+  // Scenario questions are ready to read as soon as the choices appear.
+  const baseActivity = activity; activity = function (p, v, title, hint) { const r = baseActivity(p, v, title, hint); const prompt = r.pn.querySelector(':scope > .activity-prompt'); if (prompt && p.type !== 'scenario') typeIn(prompt, 70); return r; };
   const typer = () => { let t = null; return { go: (elm) => { if (t) t.finish(); t = elm ? typeIn(elm) : null; }, busy: () => !!t && !t.done, finish: () => { if (t) t.finish(); } }; };
 
   // ---------- npad: notepad + acting picture
   kinds.npad = (p, v, api) => {
-    const sc = el('div', 'scene board kit'); v.append(sc); const S = p.steps, N = S.length; let k = 0;
-    const np = pad(p.title, p.wide ? 'wk' : ''), area = scene(p.pics, p.wide ? 'wk' : ''); if (p.manual) area.classList.add('manual'); sc.append(np, area); layoutPics(area);
+    const sc = el('div', 'scene board kit reading-card'); v.append(sc); const S = p.steps, N = S.length; let k = 0;
+    const np = pad(ictlLessonTitle(p.title), p.wide ? 'wk' : ''), area = scene(p.pics, p.wide ? 'wk' : ''); if (p.manual) area.classList.add('manual'); sc.append(np, area); layoutPics(area);
+    const artResize = new ResizeObserver(() => layoutPics(area)); artResize.observe(area);
+    const artDispose = new MutationObserver(() => { if (!sc.isConnected) { artResize.disconnect(); artDispose.disconnect(); } }); artDispose.observe(v, {childList:true});
     if (p.work) { area.remove(); sc.append(workPanel(p.work, imgSrc)); } glossPop(sc, mod());
     const body = np.querySelector('.kp-body'), cnt = np.querySelector('.kp-count'), ty = typer(), gimg = p.poses ? area.querySelector('.kp-item img') : null, gname = gimg ? p.pics[0].img.split(':')[1] : '';
-    const draw = () => { const s = S[k]; if (gimg) gimg.src = imgSrc('char:' + gname + ':' + p.poses[k % p.poses.length]); if (s.pic) { const pim = area.querySelector('.kp-item:not(.is-char) img'); if (pim) pim.src = imgSrc(s.pic); } body.innerHTML = `<div class="kp-text">${gloss(s.t, mod())}</div>`; cnt.innerHTML = S.map((_, i) => `<i class="${i === k ? 'on' : i < k ? 'seen' : ''}"></i>`).join(''); light(area, s.on); ring(area, s.ring, s.tag); if (!fast()) sfx.play('click');
-      ty.go(body.querySelector('.kp-text')); strip(sc, 'Click on Next to continue.', k === N - 1); };
+    const draw = () => { const s = S[k]; if (gimg) gimg.src = imgSrc('char:' + gname + ':' + p.poses[k % p.poses.length]); if (s.pic) { const pim = area.querySelector('.kp-item:not(.is-char) img'); if (pim) pim.src = imgSrc(s.pic); } body.innerHTML = `<div class="kp-text">${gloss(s.t, mod())}</div>`; cnt.innerHTML = S.map((_, i) => `<i class="${i === k ? 'on' : i < k ? 'seen' : ''}"></i>`).join(''); light(area, s.on); ring(area, s.ring, s.tag); p.onCardDraw?.(area, k); if (!fast()) sfx.play('click');
+      /* Revision text is immediate; long cards use the lesson arrows for continuation. */ strip(sc, 'Click on Next to continue.', k === N - 1); };
     draw(); window.__kit = { kind: 'npad', steps: N, get k() { return k; }, go(i) { if (i >= 0 && i < N && i !== k) { k = i; draw(); } } };
     return { advance: () => { if (ty.busy()) { ty.finish(); return true; } if (k < N - 1) { k++; draw(); return true; } return false; }, back: () => { if (k > 0) { k--; draw(); return true; } return false; } };
   };
+
+  window.ictlPrimaryCardRenderer = kinds.npad;
 
   // ---------- reveal: points revealed one at a time, each with its own picture
   kinds.reveal = (p, v, api) => {
@@ -94,7 +100,7 @@
 
   // ---------- explorer: guided click-to-explore (cluster of pictures, or numbered points on one picture)
   kinds.explorer = (p, v, api) => {
-    const sc = el('div', 'scene board kit'); v.append(sc); const pts = !!p.points, L = pts ? p.points : p.items, N = L.length; let seen = new Set(), cur = 0, done = false;
+    const sc = el('div', 'scene board kit explorer-page'); v.append(sc); const pts = !!p.points, L = pts ? p.points : p.items, N = L.length; let seen = new Set(), cur = 0, done = false;
     let area;
     if (pts) { area = scene([{ img: p.img, x: p.pic.x, y: p.pic.y, w: p.pic.w }], 'pts'); const f = area.querySelector('.kp-item'); L.forEach((q, i) => { const b = el('button', 'kp-pt', `${i + 1}`); b.style.cssText = `left:${q.x * 100}%;top:${q.y * 100}%`; b.dataset.i = i; f.append(b); }); }
     else if (p.centre.img.startsWith('char:')) {   // guide-centred clusters become a tidy grid (more pictures fit without overlapping)
@@ -103,7 +109,18 @@
     else { const c = p.centre, cx = AW / 2, cy = AH / 2 - 4, mw = Math.max(...L.map((q) => q.w || 150)), mh = Math.max(...L.map((q) => (q.w || 150) * (q.h || 0.7))), rx = AW / 2 - mw / 2 - 16, ry = AH / 2 - mh / 2 - 44;   // items on an oval round the centre picture
       const ch0 = c.w * (c.h || 0.72), ch = Math.min(ch0, 2 * (ry - mh / 2) - 8), cw = c.w * ch / ch0;
       const items = [{ img: c.img, x: cx - cw / 2, y: cy - ch / 2, w: cw }].concat(L.map((q, i) => { const a = -Math.PI / 2 + (i * 2 * Math.PI) / N, w = q.w || 150; return { img: q.img, label: q.label, x: cx + Math.cos(a) * rx - w / 2, y: cy + Math.sin(a) * ry - w * (q.h || 0.7) / 2, w }; })); area = scene(items, 'cluster'); area.querySelector('.kp-item').classList.add('centre'); }
-    const info = el('div', 'kp-info', `<div class="kp-band"><span>${esc(p.title)}</span></div><div class="kp-body">${p.intro || 'Click on each highlighted picture to find out more.'}</div>`); sc.append(area, info); glossPop(sc, mod());
+    const info = el('div', 'kp-info', `<div class="kp-band"><span>${esc(p.title)}</span></div><div class="kp-body">${p.intro || 'Click on each highlighted picture to find out more.'}</div>`); sc.append(area, info);
+    const figures=[...area.querySelectorAll('.kp-item')],original=figures.map(f=>({f,x:parseFloat(f.style.left)||0,y:parseFloat(f.style.top)||0,w:parseFloat(f.style.width)||150}));
+    const arrange=()=>{
+      const width=area.clientWidth,height=area.clientHeight;if(!width||!height)return;
+      if(area.classList.contains('grid')){
+        const cols=N<=3?N:N<=4?2:N<=6?3:4,rows=Math.ceil(N/cols),cw=width/cols,ch=height/rows;
+        figures.forEach((f,i)=>{const row=Math.floor(i/cols),count=Math.min(cols,N-row*cols),col=i-row*cols;f.style.left=((width-count*cw)/2+col*cw+8)+'px';f.style.top=(row*ch+10)+'px';f.style.width=(cw-16)+'px';f.style.height=(ch-20)+'px';});
+      }else{const scale=Math.min(width/AW,height/AH),x=(width-AW*scale)/2,y=(height-AH*scale)/2;for(const o of original){o.f.style.left=(x+o.x*scale)+'px';o.f.style.top=(y+o.y*scale)+'px';o.f.style.width=o.w*scale+'px';}}
+    };
+    const explorerResize=new ResizeObserver(arrange);explorerResize.observe(area);arrange();
+    const explorerRemoved=new MutationObserver(()=>{if(!sc.isConnected){explorerResize.disconnect();explorerRemoved.disconnect();}});explorerRemoved.observe(v,{childList:true});
+    glossPop(sc, mod());
     const nodes = pts ? [...area.querySelectorAll('.kp-pt')] : [...area.querySelectorAll('.kp-item')].slice(area.classList.contains('grid') ? 0 : 1);
     const mark = () => nodes.forEach((n, i) => { n.classList.toggle('next', !done && i === cur); n.classList.toggle('seen', seen.has(i)); n.classList.toggle('fade', seen.size > 0 && i !== last && !(!done && i === cur)); });
     let last = -1; const ty = typer();

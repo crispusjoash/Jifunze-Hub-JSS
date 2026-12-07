@@ -66,6 +66,10 @@ def B(say, *ops, clear=False, dur=None):
         if isinstance(o, list): flat.extend(o)
         elif o: flat.append(o)
     b = {'say': say, 'ops': flat}
+    tables = [o['tableData'] for o in flat if isinstance(o, dict) and o.get('tableData')]
+    if tables:
+        caption = next((o.get('t', '') for o in flat if o.get('o') == 'w' and o.get('y', 999) < 105), '')
+        b['teaching'] = [dict(kind='table', caption=caption, source='authored-table-data', **table) for table in tables]
     if clear: b['clear'] = True
     if dur: b['dur'] = dur
     return b
@@ -99,7 +103,7 @@ def fill(topic, text, answers):
 # ---------------------------------------------------------------- more drawing helpers
 import math
 def F(a, b): return chr(92) + 'f{%s|%s}' % (a, b)     # a fraction inside text
-def TBL(rows, x, y, cw, rh, s=34, colors=None, head=True, cws=None):
+def TBL(rows, x, y, cw, rh, s=34, colors=None, head=True, cws=None, wrap=False):
     """a chalk table: rows of strings, column width cw (or a list cws), row height rh; the first row is a yellow header when head=True"""
     cws = cws or [cw] * len(rows[0]); tw = sum(cws); out = []
     for r in range(len(rows) + 1): out.append(LN((x, y + r * rh), (x + tw, y + r * rh), GY, width=3))
@@ -110,7 +114,13 @@ def TBL(rows, x, y, cw, rh, s=34, colors=None, head=True, cws=None):
         cx = x
         for c, t in enumerate(row):
             col = Y if (head and r == 0) else (colors[r][c] if colors and colors[r][c] else WH)
-            out.append(W(str(t), cx + cws[c] / 2, y + r * rh + rh * 0.68, s=s, c=col, k='center')); cx += cws[c]
+            if wrap:
+                import textwrap
+                lines = textwrap.wrap(str(t), max(4, int((cws[c] - 22) / (s * .60))), break_long_words=False, break_on_hyphens=False) or ['']
+                for i, line in enumerate(lines): out.append(W(line, cx + cws[c] / 2, y + r * rh + rh / 2 + (i - (len(lines) - 1) / 2) * s * 1.15 + s * .3, s=s, c=col, k='center'))
+            else: out.append(W(str(t), cx + cws[c] / 2, y + r * rh + rh * 0.68, s=s, c=col, k='center'))
+            cx += cws[c]
+    out[0]['tableData'] = {'cols': [str(v) for v in rows[0]] if head else [], 'rows': [[str(v) for v in row] for row in (rows[1:] if head else rows)]}
     return out
 def DIM(a, b, text, c=PK, off=(0, -28), s=32):
     """a dimension line: arrows both ways with a label"""

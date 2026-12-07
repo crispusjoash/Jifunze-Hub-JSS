@@ -14,7 +14,9 @@
 #cover .play i { width:0; height:0; border-left:44px solid #24113D; border-top:28px solid transparent; border-bottom:28px solid transparent; margin-left:12px; } #cover:hover .play { transform:scale(1.08); }
 #cover .cap { position:absolute; left:0; right:0; top:430px; text-align:center; color:#d9c7f0; font-size:16px; animation:fadein 1s 1.4s both; transition:opacity .4s; }
 #cover .vbar { position:absolute; left:30px; right:30px; bottom:26px; height:6px; background:rgba(255,255,255,.2); border-radius:3px; overflow:hidden; } #cover .vbar i { display:block; height:100%; width:0; background:var(--amber); } #cover.go .vbar i { width:100%; transition:width 3.2s linear; }
-#cover .cast { position:absolute; bottom:50px; opacity:0; transform:translateY(60px); transition:all .7s; } #cover.go .cast { opacity:1; transform:none; } #cover.go .play { opacity:0; transform:scale(.4); pointer-events:none; } #cover.go .cap { opacity:0; }
+/* Centre the intro cast as one group in the full-width shell. */
+#cover .intro-cast { position:absolute;left:50%;bottom:50px;display:flex;align-items:flex-end;gap:64px;width:max-content;transform:translateX(-50%); }
+#cover .cast { position:relative;flex:none;opacity:0;transform:translateY(60px);transition:opacity .7s,transform .7s; } #cover.go .cast { opacity:1; transform:none; } #cover.go .play { opacity:0; transform:scale(.4); pointer-events:none; } #cover.go .cap { opacity:0; }
 #cover.go .lm { top:40px; } #cover.go .sub { top:150px; } #cover .tag2 { position:absolute; left:0; right:0; top:250px; text-align:center; color:var(--cream); font:800 46px "Segoe UI"; opacity:0; transition:opacity .8s .6s; } #cover.go .tag2 { opacity:1; }
 @keyframes fadein { from { opacity:0; transform:translateY(8px);} }
 
@@ -809,4 +811,39 @@ sup.mj { top: -.5em; } sub.mj { top: .28em; }
 .mv-seg.done i { background:#7b35d6; } .mv-seg.cur i { background:#bfa6ee; }
 .mv-seg u { position:absolute; inset:0; background:#7b35d6; transform-origin:left; transform:scaleX(0); }
 .mv-seg:hover i { height:8px; }
+
+/* Grade 8 mathematics: quiet, automatic entrances with no timed page advance. */
+.web-notes .kp-pad, .web-notes .kp-work { animation:notes-enter .35s ease-out both; }
+.web-notes .kp-text { animation:notes-enter .3s ease-out both; }
+.web-notes .kpw-steps li { animation:notes-enter .35s ease-out var(--note-delay, 0ms) backwards; }
+.web-notes .kp-item.mv-pop { animation-duration:.4s; }
+.web-notes .kp-item.mv-draw, .web-notes .kpw-dia.mv-draw { animation-duration:.65s; }
+.web-notes .kp-item figcaption.mv-hit { transform:none; animation:none; }
+.web-notes.text-notes .kp-pad { width:650px; }
+.web-notes.text-notes .kp-area { left:710px; width:270px; }
+.web-notes.text-notes .kp-area .is-char { left:50px !important; top:80px !important; width:150px !important; }
+.web-notes .wk-q .gl { display:inline; margin:0; }
+@keyframes notes-enter { from { opacity:0; transform:translateY(6px); } to { opacity:1; transform:none; } }
+@media (prefers-reduced-motion:reduce) {
+  .scene.kit.web-notes, .web-notes *, .web-notes *::before, .web-notes *::after { animation:none !important; transition:none !important; }
+}
 @keyframes mvfill { from { transform:scaleX(0); } to { transform:scaleX(1); } }
+
+/* Shared lesson navigation: labelled actions and a compact tools menu. */
+#lesson-tools summary:focus-visible { outline:3px solid #dba32c; outline-offset:3px; }
+#lesson-tools { position:relative; }
+#lesson-tools summary { list-style:none; cursor:pointer; border:1px solid #d6c7e7; border-radius:10px; padding:10px 16px; color:#633c95; font:600 15px "Segoe UI",sans-serif; }
+#lesson-tools summary::-webkit-details-marker { display:none; }
+#lesson-tools summary::after { content:' ▴'; font-size:11px; margin-left:8px; }
+#lesson-tools[open] summary { background:#ede4f7; }
+#lesson-tools #tools { position:absolute; bottom:54px; left:0; width:235px; background:#fff; border:1px solid #ddcfeb; border-radius:14px; padding:8px; box-shadow:0 12px 36px #28163c33; }
+#lesson-tools:not([open]) #tools { display:none; }
+#lesson-tools #tools button { display:flex; align-items:center; gap:12px; width:100%; min-height:44px; margin:0; padding:8px 10px; font-size:20px; border-radius:8px; color:#8254af; text-align:left; }
+#lesson-tools #tools button::after { content:attr(title); font:500 14px "Segoe UI",sans-serif; color:#493458; }
+#lesson-tools #tools button:hover { background:#f3edf9; }
+
+/* ===== Print / Save-as-PDF watermark and advert (shown ONLY when printing; never on screen) ===== */
+@media print {
+  body::before { content:"Jifunze Hub  \2022  Call / WhatsApp 0794 533 588"; position:fixed; top:46%; left:50%; width:max-content; transform:translate(-50%,-50%) rotate(-32deg); white-space:nowrap; font:800 44px/1.1 Arial,Helvetica,sans-serif; letter-spacing:1px; color:rgba(91,43,168,.13) !important; z-index:2147483647; pointer-events:none; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+  body::after { content:"Jifunze Hub \2014 Call or WhatsApp 0794 533 588 \2022 Use it on Android, iPhone and Windows"; position:fixed; left:0; right:0; bottom:5mm; box-sizing:border-box; text-align:center; font:700 10.5pt/1.3 Arial,Helvetica,sans-serif; color:#5b2ba8 !important; padding:7px 138px 7px 52px; border-top:1px solid #d9c9f0; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 48'%3E%3Crect x='2' y='2' width='44' height='44' rx='11' fill='%23f5a623'/%3E%3Crect x='9' y='11' width='30' height='22' rx='4' fill='%2324113d'/%3E%3Cpath d='M21 16l10 6-10 6z' fill='%23f5a623'/%3E%3Crect x='17' y='36' width='14' height='3' rx='1.5' fill='%2324113d'/%3E%3C/svg%3E") left 12px center/30px 30px no-repeat, url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 108 24'%3E%3Cg%3E%3Cpath d='M3.5 2.1L13.6 12 3.5 21.9z' fill='%2300a0ff'/%3E%3Cpath d='M3.5 2.1L16.6 9.2 13.6 12z' fill='%2300e676'/%3E%3Cpath d='M16.6 9.2L21 12 16.6 14.8 13.6 12z' fill='%23ffc400'/%3E%3Cpath d='M3.5 21.9L13.6 12 16.6 14.8z' fill='%23ff3d57'/%3E%3C/g%3E%3Cg transform='translate(42 0)'%3E%3Cpath d='M12.152 6.896c-.948 0-2.415-1.078-3.96-1.04-2.04.027-3.91 1.183-4.961 3.014-2.117 3.675-.546 9.103 1.519 12.09 1.013 1.454 2.208 3.09 3.792 3.039 1.52-.065 2.09-.987 3.935-.987 1.831 0 2.35.987 3.96.948 1.637-.026 2.676-1.48 3.676-2.948 1.156-1.688 1.636-3.325 1.662-3.415-.039-.013-3.182-1.221-3.22-4.857-.026-3.04 2.48-4.494 2.597-4.559-1.429-2.09-3.623-2.324-4.39-2.376-2-.156-3.675 1.09-4.61 1.09zM15.53 3.83c.843-1.012 1.4-2.427 1.245-3.83-1.207.052-2.662.805-3.532 1.818-.78.896-1.454 2.338-1.273 3.714 1.338.104 2.715-.688 3.559-1.701' fill='%23222'/%3E%3C/g%3E%3Cg transform='translate(78 0)' fill='none' stroke='%23222' stroke-width='2' stroke-linejoin='round'%3E%3Crect x='1' y='3' width='22' height='14' rx='2'/%3E%3Cpath d='M8 21h8M12 17v4' stroke-linecap='round'/%3E%3C/g%3E%3C/svg%3E") right 12px center/108px 24px no-repeat, #fff; z-index:2147483647; -webkit-print-color-adjust:exact; print-color-adjust:exact; }
+}

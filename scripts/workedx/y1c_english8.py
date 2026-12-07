@@ -89,7 +89,7 @@ WORKED[(E, '5-1', 4)] = [
  ('Spot dialogue: "Where are you? asked Mum." Mark the spoken words.', [('Spoken words go inside speech marks', 'Rule.'), ('"Where are you?"', 'Dialogue.')], '"Where are you?" asked Mum.'),
  ('Spot repetition: "Run, run, run!" Effect?', [('The word repeats', 'Repetition.'), ('Effect: urgency', 'Meaning.')], 'Repetition shows urgency.')]
 WORKED[(E, '5-1', 5)] = [
- ('Plan a friendly letter: sections.', [('Address and date top right', 'Heading.'), ('Greeting: Dear Amina,', 'Informal.'), ('Body: news and questions', 'Content.'), ('Close: Your friend, Njeri', 'Ending.')], 'Address, greeting, body, closing'),
+ ('Plan a friendly letter: sections.', [('Address and date top right', ''), ('Greeting: Dear Amina,', 'Informal.'), ('Body: news and questions', 'Content.'), ('Close: Your friend, Njeri', 'Ending.')], 'Address, greeting, body, closing'),
  ('Write the first line of the body.', [('Ask how they are', 'Polite.'), ('Write', 'I hope you are well. I am writing to tell you about our trip.')], 'I hope you are well. I am writing to tell you about our trip.')]
 
 # ---- 6.1 Rehabilitation

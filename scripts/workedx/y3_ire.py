@@ -12,7 +12,7 @@ WORKED[(K8, '1-1', 2)] = [
  ('What did Uthman (R.A.) do?', [('People read in different dialects, causing disputes', 'Problem.'), ('He made copies from Hafsa\'s copy in the Quraish dialect', 'Standardised.'), ('He sent copies to main cities', 'Distribution.')], 'He standardised and distributed copies.')]
 WORKED[(K8, '1-1', 3)] = [
  ('Recite Surah Al-Ikhlas and state its message.', [('It has four verses', 'Short surah.'), ('"Say: He is Allah, the One" (112:1)', 'Tawhid.'), ('"He neither begets nor is born" (112:3)', 'Allah has no partner.')], 'Allah is One.'),
- ('Give two reasons why Muslims must preserve the Qur\'an.', [('It is Allah\'s final guidance (Q 15:9)', 'Divine word.'), ('It guides daily life', 'Use.')], 'It is guidance protected by Allah.')]
+ ('Give two reasons why Muslims must preserve the Qur\'an.', [('It is Allah\'s final guidance (Q 15:9)', 'Divine word.'), ('It guides daily life', '')], 'It is guidance protected by Allah.')]
 
 # ---- 1.2 Divisions of the Qur'an
 WORKED[(K8, '1-2', 1)] = [

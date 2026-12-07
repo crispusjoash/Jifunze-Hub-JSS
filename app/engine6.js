@@ -104,7 +104,7 @@ function buildSteps(p) {
 }
 
 kinds.drawsteps = (p, v, api) => {
-  const { sc, a, pn } = activity(p, v, p.title, p.hint || 'Watch the drawing being made, step by step. You can pause or replay.');
+  const { sc, a, pn } = activity(p, v, p.title, p.hint || (p.manual ? 'Build the drawing one step at a time. Use Next step or the arrow below.' : 'Watch the drawing being made, step by step. You can pause or replay.'));
   a.remove(); pn.style.cssText = 'left:20px;top:12px;width:974px;max-height:483px;padding:10px 14px';
   const { W, H, S } = buildSteps(p), N = S.length;
   const area = el('div', 'dsarea'), side = el('div', 'dsside', `<div class="dsnum"></div><div class="dscap"></div><div class="dsdots">${S.map(() => '<i></i>').join('')}</div><div class="vbar2"><button class="vb-play" title="Pause / play">⏸</button><button class="vb-re" title="Replay">↻</button><button class="vb-next" title="Next step">⏭</button><div class="vb-track"><i></i></div></div>`);
@@ -126,6 +126,14 @@ kinds.drawsteps = (p, v, api) => {
   pb.onclick = () => { if (done) return; if (!paused) { paused = true; clearTimeout(timer); pb.textContent = '▶'; } else { paused = false; pb.textContent = '⏸'; timer = setTimeout(nextStep, 300); } };
   side.querySelector('.vb-next').onclick = () => { paused = false; pb.textContent = '⏸'; nextStep(); };
   side.querySelector('.vb-re').onclick = () => { clearTimeout(timer); done = false; paused = false; i = -1; pb.disabled = false; pb.textContent = '⏸'; svg.querySelectorAll('g.o-sg').forEach((g) => g.remove()); svg.querySelectorAll('.gone').forEach((e) => e.classList.remove('gone')); dots.forEach((d) => d.classList.remove('on', 'cur')); timer = setTimeout(nextStep, 400); };
+  if(p.manual){
+    paused=true;pb.hidden=true;
+    const one=()=>{clearTimeout(timer);if(done)return false;if(i+1<N){show(i+1);return true}finish();return true};
+    side.querySelector('.vb-next').onclick=one;
+    side.querySelector('.vb-re').onclick=()=>{clearTimeout(timer);done=false;i=-1;svg.querySelectorAll('g.o-sg').forEach(g=>g.remove());dots.forEach(d=>d.classList.remove('on','cur'));one()};
+    one();
+    return {gate:false,advance:one,back:()=>{if(i<=0)return true;const target=i-1;done=false;svg.querySelectorAll('g.o-sg').forEach(g=>g.remove());for(let j=0;j<=target;j++)draw(j);i=target;num.textContent=`Step ${i+1} of ${N}`;cap.textContent=S[i].cap;dots.forEach((d,j)=>{d.classList.toggle('on',j<i);d.classList.toggle('cur',j===i)});return true},destroy(){clearTimeout(timer)}};
+  }
   timer = setTimeout(nextStep, 700);
   return { gate: true, advance: () => { if (!done) { clearTimeout(timer); while (i + 1 < N) { show(i + 1); } finish(); return true; } return false; } };
 };

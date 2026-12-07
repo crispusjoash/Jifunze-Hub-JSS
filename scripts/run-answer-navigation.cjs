@@ -1,0 +1,1 @@
+delete process.env.ELECTRON_RUN_AS_NODE;const r=require('child_process').spawnSync('C:/Users/JOASH/Documents/Codex/jss-validation-runtime/electron.exe',['scripts/test-answer-navigation.cjs'],{stdio:'inherit'});process.exit(r.status??1);

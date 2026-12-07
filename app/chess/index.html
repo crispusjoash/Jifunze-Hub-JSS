@@ -4,321 +4,46 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Chess</title>
-<style>
-/* Chess for Jifunze Hub. Rules: chess.js (BSD-2). Computer: js-chess-engine (MIT) in a Web Worker. Pieces: Chessnut (Apache-2.0). See ../vendor/LICENSES.md */
-:root { --purple:#5B2C8F; --mid:#9c70cf; --light:#e9ddf6; --amber:#f5b400; --good:#2e9d57; --bad:#d6453d; --sq:min(12vh,90px); }
-* { box-sizing:border-box; }
-html,body { margin:0; height:100%; font-family:'Segoe UI',system-ui,Arial,sans-serif; color:#2b1747; background:linear-gradient(160deg,#f3ecfb,#e4d6f5); overflow:hidden; user-select:none; -webkit-user-select:none; }
-button { font:inherit; cursor:pointer; }
-.btn { border:0; background:var(--purple); color:#fff; font-weight:700; padding:9px 14px; border-radius:12px; box-shadow:0 3px 0 rgba(0,0,0,.3); }
-.btn:active { transform:translateY(2px); box-shadow:0 1px 0 rgba(0,0,0,.3); }
-.btn.alt { background:#fff; color:var(--purple); border:2px solid var(--purple); box-shadow:0 3px 0 rgba(91,44,143,.35); }
-.btn.on { background:var(--amber); color:#2a1a00; }
-.btn:disabled { opacity:.4; cursor:default; }
-#menu { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; overflow:auto; padding:10px; }
-.card { background:#fff; border:3px solid var(--purple); border-radius:20px; padding:16px 22px; max-width:640px; width:100%; box-shadow:0 8px 20px rgba(60,20,100,.25); text-align:center; }
-.card h1 { margin:0 0 4px; color:var(--purple); font-size:26px; } .card h1 span { font-size:30px; }
-.card p { margin:2px 0 8px; font-size:14px; }
-.modes { display:flex; gap:12px; margin:8px 0; } .mode { flex:1; border:3px solid var(--light); border-radius:16px; padding:10px; background:#faf6ff; } .mode.sel { border-color:var(--purple); background:#f1e7fb; }
-.mode h2 { margin:0 0 4px; font-size:17px; color:var(--purple); } .mode small { display:block; font-size:12px; margin-bottom:6px; }
-.row { display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin:6px 0; } .lab { font-weight:700; font-size:13px; color:var(--purple); width:100%; }
-#game { position:absolute; inset:0; display:none; align-items:center; justify-content:center; gap:14px; padding:8px; }
-#game.show { display:flex; }
-#wrap { position:relative; flex:none; }
-#board { position:relative; width:calc(var(--sq) * 8); height:calc(var(--sq) * 8); border:4px solid var(--purple); border-radius:8px; box-shadow:0 6px 16px rgba(60,20,100,.35); background:#fff; touch-action:manipulation; }
-.sq { position:absolute; width:12.5%; height:12.5%; }
-.sq.l { background:#f0e4fb; } .sq.d { background:#a67fd6; }
-.sq.last::before { content:''; position:absolute; inset:0; background:rgba(245,180,0,.5); }
-.sq.sel::before { content:''; position:absolute; inset:0; background:rgba(46,157,87,.55); }
-.sq.chk::before { content:''; position:absolute; inset:0; background:radial-gradient(circle,rgba(214,69,61,.95) 0,rgba(214,69,61,.7) 45%,rgba(214,69,61,0) 75%); }
-.sq.mv::after { content:''; position:absolute; left:34%; top:34%; width:32%; height:32%; border-radius:50%; background:rgba(46,157,87,.7); }
-.sq.cap::after { content:''; position:absolute; inset:4%; border-radius:50%; border:calc(var(--sq) * .09) solid rgba(46,157,87,.8); }
-.sq img { position:absolute; inset:2%; width:96%; height:96%; pointer-events:none; z-index:1; }
-.sq .co { position:absolute; font-size:calc(var(--sq) * .17); font-weight:700; opacity:.7; z-index:0; } .sq.l .co { color:#7a4db3; } .sq.d .co { color:#f0e4fb; }
-.sq .co.r { left:3px; top:1px; } .sq .co.f { right:3px; bottom:0; }
-#panel { width:min(270px,34vw); display:flex; flex-direction:column; gap:7px; }
-#status { background:#fff; border:3px solid var(--purple); border-radius:14px; padding:8px 12px; font-weight:700; font-size:15px; min-height:56px; display:flex; align-items:center; gap:8px; }
-#status.warn { border-color:var(--bad); } #status.warn #stxt { color:var(--bad); }
-.dot { width:16px; height:16px; border-radius:50%; border:2px solid var(--purple); flex:none; } .dot.w { background:#fff; } .dot.b { background:#2b1747; }
-.spin { width:16px; height:16px; border:3px solid var(--light); border-top-color:var(--purple); border-radius:50%; animation:sp .8s linear infinite; flex:none; } @keyframes sp { to { transform:rotate(360deg); } }
-#caps { background:#fff; border-radius:12px; padding:3px 8px; min-height:28px; font-size:12px; display:flex; flex-wrap:wrap; align-items:center; gap:0; } #caps img { width:20px; height:20px; margin-right:-6px; }
-#caps div { display:flex; align-items:center; width:100%; min-height:22px; }
-#hist { background:#fff; border-radius:12px; padding:5px 9px; font-size:12px; flex:1; min-height:40px; overflow:auto; line-height:1.5; }
-#hist b { color:var(--purple); }
-.tools { display:grid; grid-template-columns:1fr 1fr; gap:6px; } .tools .btn { padding:7px 6px; font-size:13px; }
-#ov { position:absolute; inset:0; background:rgba(40,15,70,.55); display:none; align-items:center; justify-content:center; z-index:9; padding:10px; }
-#ov.show { display:flex; }
-#ov .card { max-width:360px; } #ov h1 { font-size:24px; }
-.promo { display:flex; gap:8px; justify-content:center; margin-top:8px; } .promo button { background:var(--light); border:3px solid var(--purple); border-radius:12px; padding:2px; width:calc(var(--sq) * .9); height:calc(var(--sq) * .9); } .promo img { width:100%; height:100%; }
-@media (max-width:700px), (max-aspect-ratio:1/1) {
-  #game { flex-direction:column; justify-content:flex-start; gap:6px; padding:6px; overflow:auto; }
-  #panel { width:min(100%,calc(var(--sq) * 8 + 8px)); flex-direction:row; flex-wrap:wrap; gap:5px; }
-  #status { flex:1 1 100%; min-height:40px; padding:5px 10px; font-size:14px; } #hist { display:none; } #caps { flex:1 1 100%; }
-  .tools { grid-template-columns:repeat(4,1fr); width:100%; } .tools .btn { font-size:12px; padding:7px 3px; }
-  .modes { flex-direction:column; } .card { padding:12px 14px; }
-}
-
-#board3d { position:relative; width:calc(var(--sq) * 8 + 8px); height:calc(var(--sq) * 8 + 8px); display:none; border-radius:6px; box-shadow:0 4px 14px rgba(0,0,0,.35); overflow:hidden; background:#4a3070; }
-.v3 #board { display:none; } .v3 #board3d { display:block; }
-.hint3 { font-size:11px; color:#777; text-align:center; display:none; } .v3 .hint3 { display:block; }
-
-/* captured pieces sidebar */
-#caps { display:block; padding:0; overflow:hidden; background:#fff; }
-.caprow { padding:6px 10px 7px; border-top:1px solid #e3e3e3; } .caprow:first-child { border-top:0; }
-.capwho { font-size:12px; color:#555; display:flex; align-items:center; gap:6px; } .capwho b { color:#222; font-size:13px; } .capwho .dot { width:11px; height:11px; border-width:1.5px; }
-.capwho i { margin-left:auto; font-style:normal; font-weight:700; color:#fff; background:var(--purple); border-radius:9px; padding:0 7px; font-size:12px; } .capwho i:empty { display:none; }
-.cappcs { display:flex; flex-wrap:wrap; align-items:center; min-height:30px; padding-top:3px; } .cappcs img { width:26px; height:26px; margin-right:-9px; } .cappcs img:last-child { margin-right:0; } .cappcs .none { font-size:12px; color:#999; }
-</style>
+<link rel="stylesheet" href="chess.css">
 </head>
 <body>
+<header id="chess-header"><a class="chess-wordmark" href="#" id="home-chess">♞ <span>Jifunze <b>Chess</b></span></a><nav aria-label="Chess menus"><details id="game-menu"><summary>Game</summary><div class="chess-menu"><button id="menu-new">New game against computer <kbd>F2</kbd></button><button id="menu-friend">New game against human <kbd>F3</kbd></button><button id="menu-undo">Undo <kbd>Ctrl+Z</kbd></button><button id="statistics">Statistics <kbd>F4</kbd></button><button id="options">Options <kbd>F5</kbd></button><button id="appearance">Change Appearance <kbd>F7</kbd></button><button id="menu-controls">Show controls</button><button id="menu-fullscreen">Full screen</button><button id="menu-resign">Resign</button><button id="menu-exit">Exit chess</button></div></details><button id="help">How to play</button></nav><span id="game-summary">A classic game of strategy</span></header>
 <div id="menu">
   <div class="card setup">
-    <h1><span>&#9822;</span> Chess</h1>
+    <div class="setup-emblem">♞</div><p class="eyebrow">CLASSIC CHESS</p><h1>Choose your game.</h1><p class="setup-intro">Play the computer or share the board with a friend.</p>
     <div class="seg" id="modeseg"><button class="on" data-m="cpu">Play the computer</button><button data-m="two">Play a friend</button></div>
     <div id="o-cpu">
-      <div class="row"><span class="lab">Level</span><button class="btn lv" data-v="1">Easy</button><button class="btn lv alt" data-v="2">Medium</button><button class="btn lv alt" data-v="3">Hard</button></div>
+      <div class="row level-row"><label class="lab" for="difficulty">Computer level <strong id="difficulty-name">3 · Casual</strong></label><input id="difficulty" type="range" min="1" max="10" value="3"><div class="range-labels"><span>1 · Beginner</span><span>10 · Challenging</span></div></div>
       <div class="row"><span class="lab">You play</span><button class="btn col alt" data-v="w">White</button><button class="btn col alt" data-v="b">Black</button><button class="btn col" data-v="r">Random</button></div>
     </div>
     <div id="o-two" style="display:none"><p>Two players share this screen and take turns. White starts.</p><div class="row"><button class="btn alt" id="flip">Turn the board each move: Off</button></div></div>
     <div class="row" id="o-view"><span class="lab">Board view</span><button class="btn vw" data-v="3d">3D</button><button class="btn vw alt" data-v="flat">Simple</button></div>
-    <button class="btn go" id="start">Start game</button>
+    <div class="setup-actions"><button class="btn go" id="start">Start game →</button><button class="btn alt" id="resume" hidden>Continue saved game</button></div><p id="save-info"></p>
   </div>
 </div>
 <div id="game">
   <div id="wrap"><div id="board"></div><div id="board3d"></div></div>
   <div id="panel">
     <div id="status"><span id="sdot" class="dot w"></span><span id="stxt"></span></div>
-    <div class="tools"><button class="btn alt" id="viewbtn">Simple view</button><button class="btn alt" id="turn">&#8635; Turn board</button></div>
-    <div class="hint3">Drag the board to look around</div>
+    <div class="tools camera-tools"><button class="btn alt" id="viewbtn">2D board</button><button class="btn alt" id="turn">&#8635; Turn board</button><button class="btn alt" id="reset-camera">Reset camera</button><button class="btn alt" id="top-camera">Top view</button></div>
+    <div class="hint3">Drag to look around · scroll to zoom</div>
     <div id="caps">
       <div class="caprow"><div class="capwho"><span class="dot w"></span><b id="cw-who">White</b> captured <i id="adv-w"></i></div><div class="cappcs" id="cap-w"></div></div>
       <div class="caprow"><div class="capwho"><span class="dot b"></span><b id="cb-who">Black</b> captured <i id="adv-b"></i></div><div class="cappcs" id="cap-b"></div></div>
     </div>
-    <div id="hist"></div>
+    <div class="history-label">MOVE HISTORY</div><div id="hist" aria-label="Move history"></div>
     <div class="tools">
-      <button class="btn alt" id="undo">&#8630; Undo</button><button class="btn alt" id="draw">&#189; Offer draw</button>
+      <button class="btn alt" id="undo">&#8630; Undo</button><button class="btn alt" id="hint">◇ Hint</button><button class="btn alt" id="draw">&#189; Offer draw</button>
       <button class="btn alt" id="resign">&#9873; Resign</button><button class="btn alt" id="snd">&#128266; Sound</button><button class="btn" id="new">New game</button>
     </div>
     <button class="btn alt" id="exit">&#10005; Exit chess</button>
   </div>
 </div>
+<footer id="chess-footer"><span>Click a piece, then its destination.</span><span id="save-status">Your game is saved on this device.</span></footer>
 <div id="ov"><div class="card" id="ovc"></div></div>
 <script src="../vendor/chess/chess.min.js"></script>
 <!-- chess3d.js (three.js, MIT) is loaded only when the 3D view is used -->
-<script>
-(function () {
-  'use strict';
-  const $ = (s) => document.querySelector(s);
-
-  // ---------- sound effects (synthesised with Web Audio: no audio files)
-  const SND = (function () {
-    let ac = null, on = true;
-    try { on = localStorage.getItem('chess-sound') !== 'off'; } catch (e) {}
-    function ctx() { if (!ac) { try { ac = new (window.AudioContext || window.webkitAudioContext)(); } catch (e) { return null; } } if (ac.state === 'suspended') ac.resume(); return ac; }
-    function tone(f, t0, dur, type, vol, f2) {
-      const a = ctx(); if (!a) return; const o = a.createOscillator(), g2 = a.createGain(), t = a.currentTime + t0;
-      o.type = type || 'sine'; o.frequency.setValueAtTime(f, t); if (f2) o.frequency.exponentialRampToValueAtTime(f2, t + dur);
-      g2.gain.setValueAtTime(0.0001, t); g2.gain.exponentialRampToValueAtTime(vol, t + 0.006); g2.gain.exponentialRampToValueAtTime(0.0001, t + dur);
-      o.connect(g2); g2.connect(a.destination); o.start(t); o.stop(t + dur + 0.02);
-    }
-    function knock(t0, vol, f) { tone(f || 190, t0, 0.09, 'triangle', vol, (f || 190) * 0.55); tone((f || 190) * 3.1, t0, 0.04, 'square', vol * 0.25); }
-    const fx = {
-      move() { knock(0, 0.5); }, capture() { knock(0, 0.7, 150); knock(0.07, 0.5, 120); },
-      castle() { knock(0, 0.45); knock(0.14, 0.5, 170); }, check() { knock(0, 0.5); tone(880, 0.1, 0.16, 'sine', 0.22); tone(1175, 0.2, 0.2, 'sine', 0.2); },
-      promote() { [523, 659, 784, 1047].forEach((f, i) => tone(f, i * 0.08, 0.18, 'triangle', 0.25)); },
-      win() { [523, 659, 784, 1047].forEach((f, i) => tone(f, i * 0.12, 0.3, 'triangle', 0.3)); tone(1047, 0.5, 0.6, 'sine', 0.25); },
-      lose() { [392, 330, 262].forEach((f, i) => tone(f, i * 0.2, 0.35, 'sine', 0.3)); },
-      draw() { tone(440, 0, 0.3, 'sine', 0.25); tone(440, 0.25, 0.4, 'sine', 0.2); }, start() { knock(0, 0.35); knock(0.12, 0.35, 230); },
-      illegal() { tone(140, 0, 0.14, 'sawtooth', 0.15); }
-    };
-    return { play(n) { if (on && fx[n]) { try { fx[n](); } catch (e) {} } }, get on() { return on; }, toggle() { on = !on; try { localStorage.setItem('chess-sound', on ? 'on' : 'off'); } catch (e) {} if (on) fx.move(); return on; } };
-  })();
-  const LEVELS = { 1: { name: 'Easy', level: 1, randomness: 120 }, 2: { name: 'Medium', level: 3, randomness: 0 }, 3: { name: 'Hard', level: 4, randomness: 0 } };
-  const PVAL = { p: 1, n: 3, b: 3, r: 5, q: 9, k: 0 }, NAME = { w: 'White', b: 'Black' };
-  const img = (c, t) => `<img src="../vendor/chess/pieces/${c}${t.toUpperCase()}.svg" alt="">`;
-  const cfg = { mode: 'cpu', level: 1, colour: 'r', flip: false };
-  let view3d = false, r3 = null, r3Loading = false, g, human = 'w', cpu = null, flipped = false, sel = null, targets = [], last = null, over = false, worker = null, jobId = 0, thinking = false, draws = 0;
-
-  // ---------- 3D / Simple view (same game state, another renderer; falls back to Simple if WebGL is missing or slow)
-  const store = { get() { try { return localStorage.getItem('chess.view'); } catch (e) { return null; } }, set(v) { try { localStorage.setItem('chess.view', v); } catch (e) {} } };
-  let want3d = store.get() !== 'flat';
-  function syncViewUI() { document.querySelectorAll('.vw').forEach((b) => b.classList.toggle('alt', (b.dataset.v === '3d') !== want3d)); $('#viewbtn').textContent = view3d ? 'Simple view' : '3D view'; $('#game').classList.toggle('v3', view3d); }
-  function setView(v3, remember) {
-    want3d = v3; if (remember !== false) store.set(v3 ? '3d' : 'flat');
-    if (!v3) { view3d = false; syncViewUI(); if (g) render(); return; }
-    if (r3) { view3d = true; syncViewUI(); if (g) render(); return; }
-    if (r3Loading) return; r3Loading = true;
-    const sc = document.createElement('script'); sc.src = 'chess3d.js';
-    sc.onload = () => { r3Loading = false; try { r3 = window.Chess3D.create($('#board3d'), { onSquare: (n) => click(n), onSlow: () => { setView(false, false); } }); } catch (e) { r3 = null; } if (r3 && want3d) { view3d = true; } else { view3d = false; want3d = false; } syncViewUI(); if (g) render(); };
-    sc.onerror = () => { r3Loading = false; view3d = false; want3d = false; syncViewUI(); };
-    document.head.append(sc);
-  }
-  document.querySelectorAll('.vw').forEach((b) => b.onclick = () => { want3d = b.dataset.v === '3d'; store.set(b.dataset.v); syncViewUI(); });
-  $('#viewbtn').onclick = () => setView(!view3d);
-  $('#turn').onclick = () => { flipped = !flipped; render(); };
-
-  // ---------- menu
-  function pick(sel, v) { document.querySelectorAll(sel).forEach((b) => { const on = b.dataset.v === v; b.classList.toggle('alt', !on); }); }
-  document.querySelectorAll('.lv').forEach((b) => b.onclick = () => { cfg.level = +b.dataset.v; pick('.lv', b.dataset.v); });
-  document.querySelectorAll('.col').forEach((b) => b.onclick = () => { cfg.colour = b.dataset.v; pick('.col', b.dataset.v); });
-  $('#flip').onclick = () => { cfg.flip = !cfg.flip; $('#flip').textContent = 'Turn the board each move: ' + (cfg.flip ? 'On' : 'Off'); $('#flip').classList.toggle('on', cfg.flip); modeUI(); };
-  document.querySelectorAll('#modeseg button').forEach((b) => b.onclick = () => { cfg.mode = b.dataset.m; modeUI(); });
-  function modeUI() { document.querySelectorAll('#modeseg button').forEach((b) => b.classList.toggle('on', b.dataset.m === cfg.mode)); $('#o-cpu').style.display = cfg.mode === 'cpu' ? '' : 'none'; $('#o-two').style.display = cfg.mode === 'two' ? '' : 'none'; }
-  const sndLabel = () => { $('#snd').innerHTML = SND.on ? '&#128266; Sound' : '&#128263; Muted'; }; sndLabel(); $('#snd').onclick = () => { SND.toggle(); sndLabel(); };
-  $('#start').onclick = () => { SND.play('start'); newGame(); }; $('#new').onclick = () => confirmBox('Start a new game?', 'The current game will be lost.', 'New game', () => newGame());
-  $('#exit').onclick = () => { stopThinking(); if (window.parent !== window) window.parent.postMessage({ type: 'chess-exit' }, '*'); else showMenu(); };
-  function showMenu() { stopThinking(); $('#game').classList.remove('show'); $('#menu').style.display = 'flex'; }
-
-  // ---------- engine worker
-  function getWorker() {
-    if (worker) return worker;
-    worker = new Worker('../vendor/chess/engine-worker.js');
-    worker.onmessage = (e) => {
-      const d = e.data; if (d.id !== jobId || !thinking) return; thinking = false;
-      if (d.error || !d.move) { $('#stxt').textContent = 'The computer could not move. Try a new game.'; return; }
-      const [f, t] = Object.entries(d.move)[0];
-      const lm = g.moves({ verbose: true }).find((m) => m.from === f.toLowerCase() && m.to === t.toLowerCase() && (!m.promotion || m.promotion === 'q'));
-      if (lm) doMove(lm.from, lm.to, lm.promotion);
-    };
-    return worker;
-  }
-  function stopThinking() { thinking = false; jobId++; }
-  function askComputer() {
-    if (over || cfg.mode !== 'cpu' || g.turn() === human) return;
-    thinking = true; const id = ++jobId; refresh();
-    const L = LEVELS[cfg.level];
-    setTimeout(() => { if (thinking && id === jobId) getWorker().postMessage({ id, fen: g.fen(), level: L.level, randomness: L.randomness }); }, 350);
-  }
-
-  // ---------- game
-  function newGame() {
-    stopThinking(); g = new Chess(); sel = null; targets = []; last = null; over = false; draws = 0; closeOv();
-    human = cfg.colour === 'r' ? (Math.random() < 0.5 ? 'w' : 'b') : cfg.colour;
-    flipped = cfg.mode === 'cpu' ? human === 'b' : false;
-    $('#menu').style.display = 'none'; $('#game').classList.add('show'); $('#draw').disabled = false; $('#resign').disabled = false;
-    fit(); setView(want3d, false); if (!want3d) syncViewUI(); refresh(); askComputer();
-  }
-  function fit() {
-    const g = $('#game'), narrow = matchMedia('(max-width:700px), (max-aspect-ratio:1/1)').matches;
-    const W = innerWidth, H = innerHeight;
-    const s = narrow ? Math.min((W - 28) / 8, (H - 190) / 8) : Math.min((H - 40) / 8, (W - 330) / 8);
-    document.documentElement.style.setProperty('--sq', Math.max(28, Math.floor(s)) + 'px');
-  }
-  addEventListener('resize', fit);
-
-  function render() {
-    if (view3d && r3) {
-      const pcs = []; for (const row of g.board()) for (const p of row) if (p) pcs.push({ sq: p.square, type: p.type, color: p.color });
-      r3.update({ pieces: pcs, sel, targets: targets.map((m) => ({ to: m.to, cap: !!g.get(m.to) || m.flags.includes('e') })), last, check: g.inCheck() ? kingSq(g.turn()) : null, flipped });
-      return;
-    }
-    renderFlat();
-  }
-  function renderFlat() {
-    const b = $('#board'); b.innerHTML = '';
-    const checkSq = g.inCheck() ? kingSq(g.turn()) : null;
-    for (let r = 0; r < 8; r++) for (let f = 0; f < 8; f++) {
-      const file = flipped ? 7 - f : f, rank = flipped ? r : 7 - r, name = 'abcdefgh'[file] + (rank + 1);
-      const d = document.createElement('div'); d.className = 'sq ' + ((file + rank) % 2 ? 'l' : 'd'); d.dataset.sq = name;
-      d.style.left = f * 12.5 + '%'; d.style.top = r * 12.5 + '%';
-      if (last && (name === last.from || name === last.to)) d.classList.add('last');
-      if (name === sel) d.classList.add('sel');
-      if (name === checkSq) d.classList.add('chk');
-      const t = targets.find((m) => m.to === name); if (t) d.classList.add(g.get(name) || t.flags.includes('e') ? 'cap' : 'mv');
-      if (f === 0) d.insertAdjacentHTML('beforeend', `<span class="co r">${rank + 1}</span>`); if (r === 7) d.insertAdjacentHTML('beforeend', `<span class="co f">${'abcdefgh'[file]}</span>`);
-      const p = g.get(name); if (p) d.insertAdjacentHTML('beforeend', img(p.color, p.type));
-      d.onclick = () => click(name); b.append(d);
-    }
-  }
-  function kingSq(c) { for (const row of g.board()) for (const p of row) if (p && p.type === 'k' && p.color === c) return p.square; }
-  function canMove() { return !over && !thinking && (cfg.mode === 'two' || g.turn() === human); }
-  function click(name) {
-    if (!canMove()) return;
-    const t = targets.filter((m) => m.to === name);
-    if (sel && t.length) { if (t[0].promotion) return askPromotion(sel, name); return doMove(sel, name); }
-    const p = g.get(name);
-    if (p && p.color === g.turn() && name !== sel) { sel = name; targets = g.moves({ square: name, verbose: true }); } else { sel = null; targets = []; }
-    render();
-  }
-  function askPromotion(from, to) {
-    const c = g.turn();
-    $('#ovc').innerHTML = `<h1>Promote your pawn</h1><p>Choose a new piece.</p><div class="promo">${['q', 'r', 'b', 'n'].map((t) => `<button data-t="${t}">${img(c, t)}</button>`).join('')}</div>`;
-    $('#ov').classList.add('show'); $('#ovc').querySelectorAll('button').forEach((b) => b.onclick = () => { closeOv(); doMove(from, to, b.dataset.t); });
-  }
-  function doMove(from, to, promotion) {
-    const m = g.move({ from, to, promotion }); if (!m) return;
-    last = { from: m.from, to: m.to }; sel = null; targets = [];
-    if (cfg.mode === 'two' && cfg.flip) flipped = g.turn() === 'b';
-    refresh(); const ended = checkEnd();
-    if (!ended) { SND.play(m.promotion ? 'promote' : g.inCheck() ? 'check' : (m.flags.includes('k') || m.flags.includes('q')) ? 'castle' : m.captured ? 'capture' : 'move'); askComputer(); }
-  }
-  function checkEnd() {
-    if (g.isCheckmate()) return end('Checkmate!', `${NAME[g.turn() === 'w' ? 'b' : 'w']} wins the game.`, g.turn() === 'w' ? 'b' : 'w');
-    if (g.isStalemate()) return end('Stalemate', 'The player to move has no legal moves but is not in check. It is a draw.');
-    if (g.isInsufficientMaterial()) return end('Draw', 'Neither side has enough pieces left to checkmate.');
-    if (g.isThreefoldRepetition()) return end('Draw', 'The same position happened three times.');
-    if (g.isDraw()) return end('Draw', 'Fifty moves passed with no capture or pawn move.');
-    return false;
-  }
-  function end(title, msg, winner) {
-    over = true; stopThinking(); refresh(); SND.play(!winner ? 'draw' : (cfg.mode === 'cpu' && winner !== human) ? 'lose' : 'win');
-    let line = msg; if (cfg.mode === 'cpu' && winner) line += winner === human ? ' Well done, you beat the computer!' : ' Good try! Play again to get your revenge.';
-    $('#ovc').innerHTML = `<h1>${winner ? '&#127942; ' : ''}${title}</h1><p>${line}</p><div class="row"><button class="btn" id="o-new">Play again</button><button class="btn alt" id="o-view">View board</button><button class="btn alt" id="o-menu">Menu</button></div>`;
-    $('#ov').classList.add('show');
-    $('#o-new').onclick = () => newGame(); $('#o-view').onclick = closeOv; $('#o-menu').onclick = () => { closeOv(); showMenu(); };
-    return true;
-  }
-  function closeOv() { $('#ov').classList.remove('show'); }
-  function confirmBox(title, msg, yes, fn, no) {
-    $('#ovc').innerHTML = `<h1>${title}</h1><p>${msg}</p><div class="row"><button class="btn" id="c-y">${yes}</button><button class="btn alt" id="c-n">${no || 'Cancel'}</button></div>`;
-    $('#ov').classList.add('show'); $('#c-y').onclick = () => { closeOv(); fn(); }; $('#c-n').onclick = closeOv;
-  }
-  function material(c) { let s = 0; for (const row of g.board()) for (const p of row) if (p && p.color === c) s += PVAL[p.type]; return s; }
-
-  $('#undo').onclick = () => {
-    if (!g.history().length) return; stopThinking(); over = false; closeOv();
-    g.undo(); if (cfg.mode === 'cpu') while (g.turn() !== human && g.history().length) g.undo();
-    const h = g.history({ verbose: true }); last = h.length ? { from: h[h.length - 1].from, to: h[h.length - 1].to } : null; sel = null; targets = [];
-    if (cfg.mode === 'two' && cfg.flip) flipped = g.turn() === 'b';
-    refresh(); askComputer();
-  };
-  $('#resign').onclick = () => { if (over) return; const who = cfg.mode === 'cpu' ? human : g.turn();
-    confirmBox('Resign?', `${cfg.mode === 'cpu' ? 'Give up this game' : NAME[who] + ' gives up'} and let ${NAME[who === 'w' ? 'b' : 'w']} win?`, 'Resign', () => end('Resigned', `${NAME[who]} resigned. ${NAME[who === 'w' ? 'b' : 'w']} wins.`, who === 'w' ? 'b' : 'w')); };
-  $('#draw').onclick = () => {
-    if (over || thinking) return;
-    if (cfg.mode === 'two') return confirmBox('Draw offer', `${NAME[g.turn()]} offers a draw. ${NAME[g.turn() === 'w' ? 'b' : 'w']}, do you accept?`, 'Accept draw', () => end('Draw agreed', 'Both players agreed to a draw.'), 'Decline');
-    const cc = human === 'w' ? 'b' : 'w', fair = g.history().length >= 30 && material(cc) <= material(human);
-    if (fair) return end('Draw agreed', 'The computer accepted your draw offer.');
-    $('#ovc').innerHTML = `<h1>Draw offer</h1><p>${g.history().length < 30 ? 'The computer says it is too early to draw. Keep playing!' : 'The computer thinks it is doing better and says no.'}</p><div class="row"><button class="btn" id="c-n">OK</button></div>`;
-    $('#ov').classList.add('show'); $('#c-n').onclick = closeOv;
-  };
-
-  function refresh() {
-    render();
-    const turn = g.turn(); let txt, warn = false;
-    if (over) txt = g.isCheckmate() ? `Checkmate! ${NAME[turn === 'w' ? 'b' : 'w']} wins.` : 'Game over.';
-    else if (thinking) txt = 'Computer is thinking...';
-    else if (cfg.mode === 'two') txt = `${NAME[turn]} to move`;
-    else txt = turn === human ? `Your turn (${NAME[human]})` : 'Computer to move';
-    if (!over && g.inCheck()) { txt += ' - Check!'; warn = true; }
-    $('#stxt').textContent = txt; $('#status').classList.toggle('warn', warn);
-    const sd = $('#sdot'); sd.className = thinking ? 'spin' : 'dot ' + turn;
-    // captured pieces and move list
-    const cap = { w: [], b: [] }; const start = { p: 8, n: 2, b: 2, r: 2, q: 1 }; const have = { w: { p: 0, n: 0, b: 0, r: 0, q: 0 }, b: { p: 0, n: 0, b: 0, r: 0, q: 0 } };
-    for (const row of g.board()) for (const p of row) if (p && p.type !== 'k') have[p.color][p.type]++;
-    for (const c of ['w', 'b']) for (const t of 'qrbnp') for (let i = have[c][t]; i < start[t]; i++) cap[c].push(img(c, t));
-    const who = (c) => cfg.mode === 'cpu' ? (c === human ? 'You' : 'Computer') : NAME[c], lead = material('w') - material('b');
-    $('#cw-who').textContent = who('w'); $('#cb-who').textContent = who('b');
-    $('#cap-w').innerHTML = cap.b.join('') || '<span class="none">nothing yet</span>'; $('#cap-b').innerHTML = cap.w.join('') || '<span class="none">nothing yet</span>';
-    $('#adv-w').textContent = lead > 0 ? '+' + lead : ''; $('#adv-b').textContent = lead < 0 ? '+' + (-lead) : ''
-    const h = g.history(); let s = ''; for (let i = 0; i < h.length; i += 2) s += `<b>${i / 2 + 1}.</b> ${h[i]} ${h[i + 1] || ''}&nbsp; `;
-    const hs = $('#hist'); hs.innerHTML = s || 'Moves will show here.'; hs.scrollTop = hs.scrollHeight;
-    $('#undo').disabled = !h.length || thinking;
-  }
-  window.__chess = { get view3d() { return view3d; }, setView, get r3() { return r3; }, get game() { return g; }, cfg, click, doMove, get thinking() { return thinking; }, get over() { return over; }, newGame };
-  window.addEventListener('message', (e) => { if (e.data && e.data.type === 'chess-fit') fit(); });
-  syncViewUI(); fit();
-})();
-</script>
+<script src="chess-dialogs.js"></script>
+<script src="chess-game.js"></script>
 </body>
 </html>

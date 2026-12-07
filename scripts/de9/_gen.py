@@ -150,7 +150,8 @@ def module_for(sk, ti, sid, title, lessons=None):
           ("How do we do cloze tests and dictations?", ["Read the <b>whole</b> sentence first.", "Choose the word that <b>fits</b>.", "Listen <b>twice</b> in a dictation.", "Check <b>spelling</b> at the end."]),
           ("Fill the gap: %s (1 mark)" % gap, gw),
           [("m", "Which word fills the gap? %s" % gap, gw, _opts('', pool, 3, ti)), ("m", "How do you say '%s' in German?" % ph[5][1], ph[5][0], _opts(ph[5][0], pde, 3, 2)), ("t", TFACT[(ti + 7) % 9][0], TFACT[(ti + 7) % 9][1])])
-    T = [t1, t2, t3]
+    from language_alignment import align_specs
+    T = align_specs(sk, t1, t2, t3)
     for t in T:
         t['prac'] = [p if p[0] != 'match' or not isinstance(p[2][0], tuple) else p for p in t['prac']]
     GLOSSM = _gloss(th, sk)

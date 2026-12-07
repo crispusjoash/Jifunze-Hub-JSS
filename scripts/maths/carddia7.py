@@ -110,7 +110,7 @@ def spec7(mid, t, q='', ans='', name=''):
         m = _FR.search(q)
         if t == 4: return _fm('Reciprocals', 'turn the fraction upside down', 'a/b becomes b/a', 'divide by a fraction:', 'multiply by its reciprocal')
         if m and int(m.group(2)) <= 12 and int(m.group(1)) <= int(m.group(2)): return ('fractionbar', dict(num=int(m.group(1)), den=int(m.group(2)), title='Fractions: equal parts'))
-        return ('fractionbar', dict(num=3, den=4, title='Fractions: equal parts'))
+        return None  # No arbitrary fraction for unrelated questions or concept pages.
     if mid == '1-4':
         if t == 1: return _fm('Decimal places', '0.1 = one tenth', '0.01 = one hundredth', '0.001 = one thousandth', 'each place is 10 times smaller')
         if t == 2: return _fm('Multiplying decimals', 'ignore the points', 'multiply the whole numbers', 'count the decimal places', 'put the point back')

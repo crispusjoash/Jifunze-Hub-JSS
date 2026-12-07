@@ -76,7 +76,14 @@ kinds.scene = (p, v, api) => {
 
 // ---------- activity prompts reveal quickly instead of appearing all at once
 const _activity = activity;
-window.activity = (p, v, title, hint) => { const r = _activity(p, v, title, hint); quickType(r.pn.querySelector('h2'), 2.6); const hp = r.pn.querySelector('p'); if (hp) quickType(hp, 3); return r; };
+window.activity = (p, v, title, hint) => {
+  const result = _activity(p, v, title, hint);
+  if (p.type === 'scenario') return result;
+  quickType(result.pn.querySelector('h2'), 2.6);
+  const prompt = result.pn.querySelector('.activity-prompt');
+  if (prompt) quickType(prompt, 3);
+  return result;
+};
 
 // ---------- every topic opens with a title card (the learning outcome, plus the module's key inquiry questions on the first topic)
 const _runItem = runItem;

@@ -2,6 +2,7 @@
 and a diagram of the topic's key points, after the existing KICD-question block.  Idempotent (section flag 'full').  Run after build-*.py and apply-pics.py.
 Usage: python scripts/rv-enrich.py"""
 import json, os, glob, sys, re
+from teaching_structures import structures, revision_block
 R = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..', 'content', 'grade9')
 DIRS = ['creative-arts', 'integrated-science', 'agriculture-nutrition', 'social-studies', 'kiswahili', 'english', 'christian-religious-education', 'hindu-religious-education', 'islamic-religious-education', '../grade8/english', '../grade8/kiswahili', '../grade8/christian-religious-education', '../grade8/islamic-religious-education', '../grade8/hindu-religious-education', '../grade8/social-studies', '../grade8/pre-technical', '../grade8/agriculture-nutrition', '../grade8/integrated-science', '../grade8/creative-arts-sports'] + ['../grade7/' + _d for _d in ('english', 'kiswahili', 'christian-religious-education', 'islamic-religious-education', 'hindu-religious-education', 'social-studies', 'pre-technical', 'agriculture-nutrition', 'integrated-science', 'creative-arts-sports')]
 
@@ -19,14 +20,21 @@ def enrich(t):
     sec['b'] = [b for b in sec['b'] if not b.get('auto')]
     ps, dias = [], []
     for bd in boards:
+        ink = []
         for b in bd['beats']:
             if b.get('photo'): continue
+            if b.get('clear'): ink = []
+            ink += b.get('ops', [])
             tx = texts(b)
             if not tx: continue
             head, rest = tx[0], tx[1:]
             say = b.get('full', b['say'])
             h2 = head.rstrip('.:;, ')
             ps.append({'k': 'p', 'auto': 1, 'p': ('<b>%s</b> %s' if h2.endswith(('?', '!')) else '<b>%s.</b> %s') % (h2, say)})
+            data = structures(dict(b, ops=ink))
+            if data:
+                ps.extend(revision_block(item) for item in data)
+                continue
             # a diagram only where it adds structure (term: meaning, formulas, flows); otherwise plain headed notes with bullet points
             items = []
             for x in rest:

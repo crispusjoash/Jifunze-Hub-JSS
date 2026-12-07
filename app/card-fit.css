@@ -1,0 +1,32 @@
+/* Reading cards use the existing lesson arrows for continuation, never a scrollbar. */
+.sn-caption,.ml-copy,.pt-copy { display:flex;flex-direction:column;overflow:hidden;min-height:0; }
+.sn-caption>.sn-kicker,.sn-caption>h3,.ml-copy>.ml-kicker,.ml-copy>h3 { flex-shrink:0; }
+.sn-caption>.sn-copy,.ml-copy>.ml-text,.pt-copy>.pt-explanation { flex:1;min-height:0; }
+.pt-copy>h3,.pt-copy>.pt-kicker,.pt-copy>.pt-observation { flex-shrink:0; }
+.pt-notes-panel { display:flex;flex-direction:column;overflow:hidden; }
+.pt-notes-content { flex:1;min-height:0; }
+.cf-paged { display:flex!important;flex-direction:column!important;min-height:0;overflow:hidden!important;gap:0; }
+.cf-viewport { flex:1;min-height:0;overflow:hidden;position:relative;width:100%; }
+.cf-sheet { display:flow-root;overflow-wrap:anywhere;min-width:0; }
+.cf-sheet table { width:100%;table-layout:fixed; }
+.cf-sheet td,.cf-sheet th { overflow-wrap:anywhere; }
+.cf-sheet p,.cf-sheet li { font-size:inherit; }
+.cf-page { flex:0 0 27px;display:flex;align-items:end;font:600 11px/1.3 "Segoe UI",sans-serif;color:#826799; }
+.cf-page:empty { visibility:hidden; }
+.sn-working { overflow:hidden; }
+.sn-working>.sn-working-diagram { flex:0 1 auto;min-height:0;max-height:40%!important; }
+.sn-working>.sn-working-diagram:only-of-type { min-height:0; }
+.cf-working-text { flex:1;min-height:0; }
+.cf-working-text .sn-working-lines { overflow:visible;flex:none; }
+.cf-working-text .sn-working-answer { margin-top:8px; }
+.gp-task { display:flex;flex-direction:column;overflow:hidden; }
+.gp-task>h3,.gp-task>.gp-instruction { flex-shrink:0; }
+.gp-reading,.gp-source,.tw-notes-body,.ml-notes-body { flex:1;min-height:0;overflow:hidden; }
+.cf-sheet.gp-points { display:flex;flex-direction:column;gap:10px;padding:0;margin:0; }
+.tw-vocab-detail .cf-sheet>strong { display:block;font:750 29px/1.4 "Segoe UI",sans-serif;color:#61407c; }
+.tw-vocab-detail .cf-sheet>p { font:500 19px/1.5 "Segoe UI",sans-serif;color:#80618e; }
+.tw-vocab-detail .cf-sheet>button { padding:10px 13px;border:1px solid #d7c5e3;border-radius:9px;background:#f5edf9;color:#6b4487;font:650 13px "Segoe UI",sans-serif;cursor:pointer;margin-top:12px; }
+.tw-vocab-detail { flex:1; }
+.tw-map-nodes.cf-paged,.tw-vocab-grid.cf-paged { flex:1; }
+.cf-sheet>.tw-fact-node { display:block;width:100%;box-sizing:border-box;margin-bottom:8px;text-align:start; }
+.cf-sheet>.tw-vocab-word { margin-bottom:8px; }

@@ -366,6 +366,7 @@ GEN = dict(polygon=polygon, sector=sector, trio=trio, simtri=simtri, numberline=
            cone=cone, sphere=sphere, pyramid=pyramid, righttri=righttri, compass=compass, probscale=probscale, matrix=matrix, balance=balance, table=table, clock=clock, worldstrip=worldstrip, dtgraph=dtgraph)
 
 def make(spec, grade=9):
+    if spec is None: return None
     gen, args = spec; key = 'g%dc_%s_%s' % (grade, gen, hashlib.md5(json.dumps([gen, args], sort_keys=True, default=list).encode()).hexdigest()[:8])
     path = os.path.join(CUT, key + '.png')
     if not os.path.exists(path):
@@ -479,9 +480,11 @@ def spec(grade, mid, t, q='', ans='', name=''):
         if mid == '5-1': return ('bars', dict(labels=['10-19', '20-29', '30-39', '40-49'], values=[4, 9, 7, 3], title='Grouped frequency'))
         if mid == '5-2': return ('probscale', dict(mark=.5, lab='P = 1/2', title='Probability scale'))
     else:
-        if mid == '1-1': j = _jumps(q) or _jumps(ans); return ('numberline', j) if j else ('numberline', dict(lo=-8, hi=8, points=[(-3, M + '3'), (4, '4')]))
-        if mid == '1-2': return ('fractionbar', dict(num=3, den=4, title='Fractions: equal parts'))
-        if mid == '1-3': return ('numberline', dict(lo=0, hi=2, points=[(0.5, '0.5'), (1.25, '1.25')], title='Decimals on the number line'))
+        if mid == '1-1':
+            j = _jumps(q) or _jumps(ans)
+            return ('numberline', j) if j else None
+        if mid == '1-2': return None  # Fractions need the example's own values; use its authored drawing.
+        if mid == '1-3': return None   # A fixed decimal line does not explain every decimal topic.
         if mid == '1-4': return ('rect', dict(w=5, h=5, unit='cm', title='Square: area = side \u00d7 side'))
         if mid == '1-5': return ('ratiobar', dict(parts=[2, 3], labels=['2 parts', '3 parts'], title='Sharing in a ratio'))
         if mid == '2-1': return ('balance', dict(left='3x + 2', right='3x + 2', title='Like terms combine'))
@@ -501,6 +504,8 @@ def spec(grade, mid, t, q='', ans='', name=''):
     return ('formula', dict(title=name or 'Key idea', lines=['read the question', 'write the working', 'check the answer']))
 
 def topic_spec(grade, mid, t, name=''):
+    if grade == 8 and mid == '1-1' and t in (2, 3, 4):
+        return ('numberline', dict(lo=-8, hi=8))
     if grade == 9 and (mid, t) in FORM: return FORM[(mid, t)]
     return spec(grade, mid, t, '', '', name)
 
@@ -727,4 +732,4 @@ def example_spec(grade, mid, t, q, ans, name='', steps=None):
     if ex: return ex
     if grade == 9 and (mid, t) in FORM and mid not in ('1-1',): sp = FORM[(mid, t)]
     else: sp = spec(grade, mid, t, q, ans, name)
-    return (sp[0], _fit_dims(sp[0], sp[1], q)) if q else sp
+    return (sp[0], _fit_dims(sp[0], sp[1], q)) if sp and q else sp

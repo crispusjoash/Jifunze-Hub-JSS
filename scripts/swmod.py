@@ -12,6 +12,7 @@ from scimod import *
 COLS = [[BL, GR, OR, Y], [GR, BL, PK, Y], [OR, BL, GR, PK], [Y, GR, BL, OR], [PK, BL, GR, Y]]
 
 def _steps(items, ci):
+    if isinstance(items, str): items = items.split('|')
     n = len(items); col = COLS[ci % len(COLS)]
     if n <= 3:
         return steps(items, 160, 240, dy=95, s=46, colors=col[:n])

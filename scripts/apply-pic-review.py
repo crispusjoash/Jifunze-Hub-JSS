@@ -252,26 +252,30 @@ def swap_all(o, swap):
 
 OWN = REV.get('own_subject', {}); ALLOW = {k: set(v) for k, v in REV.get('allow', {}).items()}
 REPL = {k: tuple(v) for k, v in REV.get('replace', {}).items()}; GONE = set(REV.get('remove', []))
-stat = {'topics': 0, 'own': 0, 'relabel': 0, 'boards': 0, 'caps': 0, 'replaced': 0, 'strict': 0}
-for f in sorted(glob.glob(os.path.join(R, 'content', 'grade*', '*', '*.json'))):
-    parts = f.replace(os.sep, '/').split('/'); grade, folder, mod = parts[-3][5:], parts[-2], '-'.join(os.path.basename(f).split('-')[:2])
-    if folder in ('mathematics', '_prekit') or os.path.basename(f) == 'curriculum-map.json': continue      # maths pictures are drawn for their own working
-    m = json.load(open(f, encoding='utf-8')); ch = False
-    for t in m.get('topics', []):
-        tk = 'g%s:%s:%s:%s' % (grade, folder, mod, t.get('id'))
-        if walk_topic(t, GONE, REPL) | fix_figs(t, GONE, REPL) | swap_all(t, REPL): ch = True; stat['replaced'] += 1
-        spec = REV['topics'].get(tk)      # the hand-picked swaps come first, so the rules below judge the pictures that were chosen
-        if spec:
-            ban = set(spec.get('ban', [])); swap = {k: tuple(v) for k, v in spec.get('swap', {}).items()}
-            if walk_topic(t, ban, swap) | fix_figs(t, ban, swap): ch = True; stat['topics'] += 1
-        stray = {k for k in keys_in(t, set()) for p, subj in OWN.items() if k.startswith(p) and folder != subj} - ALLOW.get(tk, set())
-        if stray and walk_topic(t, stray, {}) | fix_figs(t, stray, {}): ch = True; stat['own'] += 1
-        n = tidy_topic(t, folder, ALLOW.get(tk, set()) | {v[0] for v in (spec or {}).get('swap', {}).values()})
-        if n: ch = True; stat['strict'] += n
-    if relabel(m, REV.get('relabel', {})): ch = True; stat['relabel'] += 1
-    rel = '/'.join(parts[-3:])
-    for spec in REV.get('boards', []):
-        if spec['file'] == rel and set_board(m, spec): ch = True; stat['boards'] += 1
-    if sync_caps(m): ch = True; stat['caps'] += 1
-    if ch: json.dump(m, open(f, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
-print('picture review: %(replaced)d topics with wrong photos replaced, %(strict)d misplaced pictures taken off, %(topics)d topics fixed by hand, %(own)d topics cleared of other subjects\' photos, %(relabel)d lessons relabelled, %(boards)d board screens set, %(caps)d lessons with figure captions resynced' % stat)
+def main():
+    stat = {'topics': 0, 'own': 0, 'relabel': 0, 'boards': 0, 'caps': 0, 'replaced': 0, 'strict': 0}
+    for f in sorted(glob.glob(os.path.join(R, 'content', 'grade*', '*', '*.json'))):
+        parts = f.replace(os.sep, '/').split('/'); grade, folder, mod = parts[-3][5:], parts[-2], '-'.join(os.path.basename(f).split('-')[:2])
+        if folder in ('mathematics', '_prekit') or os.path.basename(f) == 'curriculum-map.json': continue      # maths pictures are drawn for their own working
+        m = json.load(open(f, encoding='utf-8')); ch = False
+        for t in m.get('topics', []):
+            tk = 'g%s:%s:%s:%s' % (grade, folder, mod, t.get('id'))
+            if walk_topic(t, GONE, REPL) | fix_figs(t, GONE, REPL) | swap_all(t, REPL): ch = True; stat['replaced'] += 1
+            spec = REV['topics'].get(tk)      # the hand-picked swaps come first, so the rules below judge the pictures that were chosen
+            if spec:
+                ban = set(spec.get('ban', [])); swap = {k: tuple(v) for k, v in spec.get('swap', {}).items()}
+                if walk_topic(t, ban, swap) | fix_figs(t, ban, swap): ch = True; stat['topics'] += 1
+            stray = {k for k in keys_in(t, set()) for p, subj in OWN.items() if k.startswith(p) and folder != subj} - ALLOW.get(tk, set())
+            if stray and walk_topic(t, stray, {}) | fix_figs(t, stray, {}): ch = True; stat['own'] += 1
+            n = tidy_topic(t, folder, ALLOW.get(tk, set()) | {v[0] for v in (spec or {}).get('swap', {}).values()})
+            if n: ch = True; stat['strict'] += n
+        if relabel(m, REV.get('relabel', {})): ch = True; stat['relabel'] += 1
+        rel = '/'.join(parts[-3:])
+        for spec in REV.get('boards', []):
+            if spec['file'] == rel and set_board(m, spec): ch = True; stat['boards'] += 1
+        if sync_caps(m): ch = True; stat['caps'] += 1
+        if ch: json.dump(m, open(f, 'w', encoding='utf-8'), indent=1, ensure_ascii=False)
+    print('picture review: %(replaced)d topics with wrong photos replaced, %(strict)d misplaced pictures taken off, %(topics)d topics fixed by hand, %(own)d topics cleared of other subjects\' photos, %(relabel)d lessons relabelled, %(boards)d board screens set, %(caps)d lessons with figure captions resynced' % stat)
+
+
+if __name__ == '__main__': main()

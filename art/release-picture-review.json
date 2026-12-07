@@ -1,0 +1,2500 @@
+{
+  "source": "Deployment scan M1 and art/picture-context-decisions.json; immutable context inventory at commit 877e01a7.",
+  "requiredContext": {
+    "x_hospital2": "hospital|clinic|healthcare|medical",
+    "x_agree": "subject.{0,25}verb|verb.{0,25}subject|grammar|kiima|upatanisho",
+    "x_ptbudgetfactors": "budget|financial|finance|saving|income|money|expenses|cash",
+    "x_cas_windowcard": "window.{0,8}card|card.{0,8}window|kadi.{0,12}dirisha",
+    "x_ph7_cas_beads": "bead|ushanga|shanga",
+    "x_cas_jumpshot": "handball",
+    "x_cas_swimcheer": "swim|backstroke|breaststroke|pool",
+    "x_ag7_knitting": "knit|purl|cast.{0,4}on|cast.{0,4}off",
+    "x_k_moneybag": "money|cash|saving|financial|budget|finance|currency|income|shilling|ksh",
+    "x_sewing": "sewing machine|machine stitch|treadle|bobbin",
+    "x_states": "\\b(?:matter|solids?|liquids?|gas|gases|gaseous|physical states?)\\b",
+    "x_periodic": "\\b(?:periodic table|chemical\\w*|atoms?|atomic|protons?|electrons?)\\b",
+    "x_bed": "\\b(?:sleep\\w*|bedrooms?|furniture|patients?|hospital|ward|kitanda|kulala)\\b",
+    "x_cell": "cytoplasm|nucleus|membrane|animal cell|plant cell|living cell|unicellular",
+    "x_stick": "\\b(?:walking stick|walking aid|elderly|cane|fimbo)\\b",
+    "x_cas_pencildive": "\\bdiv(?:e|es|ing)\\b|pencil dive",
+    "x_i7distancing": "COVID|coronavirus|respiratory|airborne|social distancing|physical distancing",
+    "x_i7contract": "marriage|nikah|mahr|dowry|husband|wife",
+    "x_i7fastcalendar": "Ramadan|fasting|saum|sawm",
+    "x_ptdimrules": "dimension|dimensioning|technical drawing",
+    "x_ptmoneychars": "currency|money|medium of exchange|legal tender",
+    "x_goggles": "swim|swimming|pool|water sport",
+    "x_careers": "paint|artist|visual art|landscape|gallery"
+  },
+  "topics": {
+    "g7:agriculture-nutrition:3-2:t2": {
+      "ban": [
+        "x_ag7_knitting"
+      ],
+      "reason": "Hand-knitting supplies do not demonstrate washing by kneading and squeezing."
+    },
+    "g7:agriculture-nutrition:4-1:t1": {
+      "ban": [
+        "x_k_moneybag",
+        "x_ptcomputersizes"
+      ],
+      "reason": "Computer/device sizes do not illustrate knitting needles or yarn.",
+      "swap": {
+        "x_pttoolcare": [
+          "x_ag7_knitting",
+          "Knitting tools"
+        ]
+      }
+    },
+    "g7:agriculture-nutrition:4-1:t3": {
+      "ban": [
+        "x_sewing",
+        "x_s7_siunits"
+      ],
+      "reason": "A sewing machine does not demonstrate casting off hand knitting. An SI-units chart does not demonstrate casting off knitted stitches."
+    },
+    "g7:agriculture-nutrition:2-1:t1": {
+      "ban": [
+        "x_ag7_treegrow"
+      ],
+      "reason": "Benefits of trees do not demonstrate soil tilth."
+    },
+    "g7:creative-arts-sports:2-4:t5": {
+      "ban": [
+        "x_cas_swimcheer"
+      ],
+      "reason": "Swimming does not demonstrate a handball jump shot."
+    },
+    "g7:creative-arts-sports:2-8:t2": {
+      "ban": [
+        "x_cas_jumpshot"
+      ],
+      "reason": "Handball does not demonstrate swimming water entry."
+    },
+    "g7:creative-arts-sports:2-1:t1": {
+      "ban": [
+        "x_ptbudgetfactors"
+      ],
+      "reason": "Financial goals are not rhythmic-pattern factors."
+    },
+    "g7:creative-arts-sports:2-1:t2": {
+      "ban": [
+        "x_cas_jumpshot"
+      ],
+      "reason": "Handball does not demonstrate composing rhythm."
+    },
+    "g7:creative-arts-sports:2-5:t2": {
+      "ban": [
+        "x_cas_windowcard",
+        "x_ptmarkingset"
+      ],
+      "reason": "A window card does not show a stencil motif. Workshop marking-out tools do not demonstrate cutting a paper stencil of a musical instrument."
+    },
+    "g7:creative-arts-sports:2-3:t3": {
+      "ban": [
+        "x_ph7_cas_beads"
+      ],
+      "reason": "A beaded necklace does not show a window card."
+    },
+    "g7:creative-arts-sports:2-9:t3": {
+      "ban": [
+        "x_ph7_cas_beads"
+      ],
+      "reason": "Beading does not demonstrate block printing. Raised-block printing and cutting a stencil are different techniques.",
+      "swap": {
+        "x_cas_stencil": [
+          "x_cas_blockprint",
+          "Block printing"
+        ]
+      }
+    },
+    "g7:creative-arts-sports:1-1:t3": {
+      "ban": [
+        "x_cas_carvejav"
+      ],
+      "reason": "Carving a javelin does not demonstrate making a categories chart."
+    },
+    "g7:english:15-1:t1": {
+      "ban": [
+        "x_ph7_en_lion"
+      ],
+      "reason": "Wildlife does not demonstrate an oral classroom report. The verb states selected a diagram of physical states of matter in a speech/report lesson.",
+      "swap": {
+        "x_states": [
+          "x_k_present",
+          "Oral presentation"
+        ]
+      }
+    },
+    "g7:english:2-1:t3": {
+      "ban": [
+        "x_ph7_en_microscope"
+      ],
+      "reason": "A microscope does not teach count/non-count nouns in this lesson."
+    },
+    "g7:english:7-1:t1": {
+      "ban": [
+        "x_ptbudgetfactors"
+      ],
+      "reason": "Financial goals do not demonstrate listening for details."
+    },
+    "g7:english:10-1:t5": {
+      "ban": [
+        "x_ph7_pt_hardhat"
+      ],
+      "reason": "Site PPE does not demonstrate packing/shopping lists."
+    },
+    "g7:pre-technical:4-2:t3": {
+      "ban": [
+        "x_ptbudgetfactors"
+      ],
+      "reason": "Financial goals are different from factors of production."
+    },
+    "g7:pre-technical:1-1:t3": {
+      "ban": [
+        "x_agree"
+      ],
+      "reason": "Subject-verb agreement is different from interest in careers."
+    },
+    "g7:social-studies:2-6:t3": {
+      "ban": [
+        "x_agree"
+      ],
+      "reason": "Subject-verb agreement is different from conflict resolution. A short English poem is not a demonstration of mediation or conflict resolution.",
+      "swap": {
+        "x_poemlines": [
+          "x_ss_mediation",
+          "Resolving conflict"
+        ]
+      }
+    },
+    "g7:social-studies:4-4:t1": {
+      "ban": [
+        "x_hospital2"
+      ],
+      "reason": "A mission hospital does not demonstrate the origin of Earth."
+    },
+    "g7:christian-religious-education:4-1:t3": {
+      "ban": [
+        "x_hospital2"
+      ],
+      "reason": "A mission hospital does not illustrate the annunciation and birth of John."
+    },
+    "g7:agriculture-nutrition:2-3:t1": {
+      "ban": [
+        "x_ag7_tilth"
+      ],
+      "reason": "Coarse/fine soil tilth does not show sorting or grading eggs. Sorting, grading and storing unbroken eggs require an egg reference, not boiling eggs or a kitchen sink.",
+      "swap": {
+        "x_ag7_egg": [
+          "x_ph7_agri_eggs",
+          "Eggs for grading"
+        ]
+      }
+    },
+    "g7:agriculture-nutrition:3-1:t3": {
+      "ban": [
+        "x_tenseline"
+      ],
+      "reason": "A grammar tense timeline does not illustrate animal handling or welfare. The hygiene instructions explicitly require handwashing; a seedling mulch bed or food basket for human charity does not show safe animal handling.",
+      "swap": {
+        "x_i7foodbasket": [
+          "x_handwash",
+          "Washing hands"
+        ]
+      }
+    },
+    "g7:agriculture-nutrition:4-1:t2": {
+      "ban": [
+        "x_ph7_cas_macrame"
+      ],
+      "reason": "Macrame knots do not demonstrate cast-on, knit or purl stitches."
+    },
+    "g7:agriculture-nutrition:4-3:t1": {
+      "ban": [
+        "x_ph7_cre_chips"
+      ],
+      "reason": "These are casino gaming chips, not potato or cassava food chips."
+    },
+    "g7:agriculture-nutrition:4-3:t3": {
+      "ban": [
+        "x_burningbush",
+        "x_ph7_hre_goldentemple"
+      ],
+      "reason": "A temple photograph is unrelated to frying and roasting crops; remove the keyword collision while retaining the food-preparation explanation.",
+      "reasonsByImage": {
+        "x_ph7_hre_goldentemple": "A temple photograph is unrelated to frying and roasting crops; remove the keyword collision while retaining the food-preparation explanation."
+      }
+    },
+    "g7:creative-arts-sports:2-4:t4": {
+      "ban": [
+        "x_ptshutdown"
+      ],
+      "reason": "A computer shutdown diagram does not demonstrate handball dribbling."
+    },
+    "g7:creative-arts-sports:2-6:t2": {
+      "ban": [
+        "x_box"
+      ],
+      "reason": "A ball above a box is a prepositions illustration, not a football trapping demonstration."
+    },
+    "g7:arabic:3-3:t1": {
+      "ban": [
+        "x_shelf"
+      ],
+      "reason": "The labelled divisions of Bible books do not teach Arabic shopping-place vocabulary."
+    },
+    "g9:mandarin:2-3:t1": {
+      "ban": [
+        "x_box"
+      ],
+      "reason": "A ball above a box is a prepositions illustration, not Chinese character stroke order."
+    },
+    "g7:agriculture-nutrition:1-1:t1": {
+      "ban": [],
+      "reason": "Chemical misuse is a cause of soil pollution; a cosmetic spray bottle or a pest is not the demonstrated cause.",
+      "swap": {
+        "x_spray": [
+          "x_review_garden_sprayer",
+          "Garden sprayer"
+        ],
+        "x_insect": [
+          "x_review_garden_sprayer",
+          "Garden sprayer"
+        ]
+      }
+    },
+    "g7:agriculture-nutrition:2-3:t2": {
+      "ban": [],
+      "reason": "Sorting, grading and storing unbroken eggs require an egg reference, not boiling eggs or a kitchen sink.",
+      "swap": {
+        "x_kitchen": [
+          "x_ph7_agri_eggs",
+          "Eggs for grading"
+        ]
+      }
+    },
+    "g7:agriculture-nutrition:2-3:t3": {
+      "ban": [
+        "x_ptppekit",
+        "x_ptmaterialuses"
+      ],
+      "reason": "A building-material uses chart does not illustrate honey harvesting, crushing, straining or packing. Retain the real beekeeping/honey illustrations and explanation.",
+      "swap": {
+        "x_ag7_egg": [
+          "x_ag7_honey",
+          "Honey"
+        ]
+      },
+      "reasonsByImage": {
+        "x_ptmaterialuses": "A building-material uses chart does not illustrate honey harvesting, crushing, straining or packing. Retain the real beekeeping/honey illustrations and explanation."
+      }
+    },
+    "g7:agriculture-nutrition:2-4:t3": {
+      "ban": [],
+      "reason": "Washing vegetables is not the steaming method being explained.",
+      "swap": {
+        "x_ag7_veggiewash": [
+          "x_ag7_veggiesteam",
+          "Steaming vegetables"
+        ]
+      }
+    },
+    "g7:agriculture-nutrition:3-1:t2": {
+      "ban": [
+        "x_kitchen"
+      ],
+      "reason": "A domestic kitchen sink does not demonstrate cleaning animal housing, feeders or waterers. The lesson explicitly requires separate animal and kitchen cleaning tools; this photograph is misleading here.",
+      "swap": {
+        "x_ag7_soilcare": [
+          "x_handwash",
+          "Washing hands"
+        ]
+      },
+      "reasonsByImage": {
+        "x_kitchen": "A domestic kitchen sink does not demonstrate cleaning animal housing, feeders or waterers. The lesson explicitly requires separate animal and kitchen cleaning tools; this photograph is misleading here."
+      }
+    },
+    "g7:agriculture-nutrition:4-2:t1": {
+      "ban": [
+        "x_ptmaterialuses"
+      ],
+      "reason": "The house-materials chart does not show a framed suspended garden or its hanging containers; it is unnecessary alongside the relevant garden resources.",
+      "swap": {
+        "x_ag7_veggiewash": [
+          "x_ag7_suspgarden",
+          "Suspended garden"
+        ]
+      },
+      "reasonsByImage": {
+        "x_ptmaterialuses": "The house-materials chart does not show a framed suspended garden or its hanging containers; it is unnecessary alongside the relevant garden resources."
+      }
+    },
+    "g7:agriculture-nutrition:4-3:t2": {
+      "ban": [],
+      "reason": "The preparation step washes produce, rather than demonstrating washing hands.",
+      "swap": {
+        "x_handwash": [
+          "x_ag7_veggiewash",
+          "Washing produce"
+        ]
+      }
+    },
+    "g7:agriculture-nutrition:4-4:t2": {
+      "ban": [],
+      "reason": "Soap ingredients and mixing steps are not workshop tool maintenance or a chart of unrelated natural and synthetic materials.",
+      "swap": {
+        "x_ptnaturalsynthetic": [
+          "x_ag7_soapmaking",
+          "Making soap"
+        ]
+      }
+    },
+    "g7:agriculture-nutrition:4-4:t3": {
+      "ban": [],
+      "reason": "Soap ingredients and mixing steps are not workshop tool maintenance or a chart of unrelated natural and synthetic materials.",
+      "swap": {
+        "x_pttoolcare": [
+          "x_ag7_soapmaking",
+          "Making soap"
+        ]
+      }
+    },
+    "g7:arabic:3-1:t2": {
+      "ban": [
+        "x_neatwrite"
+      ],
+      "reason": "Latin Aa/Bb handwriting is not an example of writing the Arabic words in this task; retain the actual Arabic text and vocabulary panels."
+    },
+    "g7:arabic:3-2:t2": {
+      "ban": [
+        "x_neatwrite",
+        "x_spellcheck"
+      ],
+      "reason": "The pictured spelling word is English \"beauty\", whereas this topic practises Arabic family/profession words."
+    },
+    "g7:arabic:3-9:t2": {
+      "ban": [
+        "x_neatwrite"
+      ],
+      "reason": "Latin Aa/Bb handwriting is not an example of writing the Arabic words in this task; retain the actual Arabic text and vocabulary panels."
+    },
+    "g7:christian-religious-education:4-2:t2": {
+      "ban": [],
+      "reason": "The twelve-year-old Jesus in the temple is a different event from the dedication of the baby.",
+      "swap": {
+        "x_boytemple": [
+          "x_dedication",
+          "Jesus dedicated"
+        ]
+      }
+    },
+    "g7:creative-arts-sports:2-4:t3": {
+      "ban": [],
+      "reason": "A shot at the goal is different from the pass to a teammate being taught.",
+      "swap": {
+        "x_cas_jumpshot": [
+          "x_cas_handpass",
+          "Passing in handball"
+        ]
+      }
+    },
+    "g7:english:1-1:t2": {
+      "ban": [],
+      "reason": "The lesson teaches choosing and reading texts, not data-security procedures.",
+      "swap": {
+        "x_ptdatalock": [
+          "x_k_reading",
+          "Independent reading"
+        ],
+        "x_ptsafeonline": [
+          "x_k_reading",
+          "Independent reading"
+        ]
+      }
+    },
+    "g7:english:1-1:t5": {
+      "ban": [],
+      "reason": "Dimensioning rules for a technical drawing are not handwriting letter formation.",
+      "swap": {
+        "x_ptdimrules": [
+          "x_neatwrite",
+          "Neat handwriting"
+        ]
+      }
+    },
+    "g7:english:10-1:t1": {
+      "ban": [],
+      "reason": "The verb states selected a diagram of physical states of matter in a speech/report lesson.",
+      "swap": {
+        "x_states": [
+          "x_k_present",
+          "Oral presentation"
+        ]
+      }
+    },
+    "g7:english:11-1:t2": {
+      "ban": [],
+      "reason": "A landscape painting is not a diagram of career choices or professional pathways.",
+      "swap": {
+        "x_careers": [
+          "x_ptcareerpath",
+          "Exploring careers"
+        ]
+      }
+    },
+    "g8:english:11-1:t2": {
+      "ban": [],
+      "reason": "A landscape painting is not a diagram of career choices or professional pathways.",
+      "swap": {
+        "x_careers": [
+          "x_ptcareerpath",
+          "Exploring careers"
+        ]
+      }
+    },
+    "g9:christian-religious-education:1-1:t5": {
+      "ban": [],
+      "reason": "A landscape painting is not a diagram of career choices or professional pathways.",
+      "swap": {
+        "x_careers": [
+          "x_ptcareerpath",
+          "Exploring careers"
+        ]
+      }
+    },
+    "g9:creative-arts:1-1:t5": {
+      "ban": [],
+      "reason": "A landscape painting is not a diagram of career choices or professional pathways.",
+      "swap": {
+        "x_careers": [
+          "x_ptcareerpath",
+          "Exploring careers"
+        ]
+      }
+    },
+    "g9:pre-technical:1-3:t5": {
+      "ban": [],
+      "reason": "A landscape painting is not a diagram of career choices or professional pathways.",
+      "swap": {
+        "x_careers": [
+          "x_ptcareerpath",
+          "Exploring careers"
+        ]
+      }
+    },
+    "g7:english:15-1:t3": {
+      "ban": [],
+      "reason": "Affirmative statements do not concern solid, liquid and gaseous states of matter.",
+      "swap": {
+        "x_states": [
+          "x_yesno",
+          "Positive and negative"
+        ]
+      }
+    },
+    "g7:english:5-1:t4": {
+      "ban": [],
+      "reason": "A classification chart of folk songs does not classify oral narratives.",
+      "swap": {
+        "x_cas_folkclassify": [
+          "x_storytell",
+          "Oral storytelling"
+        ]
+      }
+    },
+    "g7:french:2-1:t3": {
+      "ban": [],
+      "reason": "The English five-vowel chart is not a complete reference for French pronunciation; the actual French examples remain in the notes.",
+      "swap": {
+        "x_vowels": [
+          "x_mouth",
+          "Speaking clearly"
+        ]
+      }
+    },
+    "g7:french:2-2:t3": {
+      "ban": [],
+      "reason": "The English five-vowel chart is not a complete reference for French pronunciation; the actual French examples remain in the notes.",
+      "swap": {
+        "x_vowels": [
+          "x_mouth",
+          "Speaking clearly"
+        ]
+      }
+    },
+    "g7:french:2-3:t3": {
+      "ban": [],
+      "reason": "The English five-vowel chart is not a complete reference for French pronunciation; the actual French examples remain in the notes.",
+      "swap": {
+        "x_vowels": [
+          "x_mouth",
+          "Speaking clearly"
+        ]
+      }
+    },
+    "g7:french:2-4:t3": {
+      "ban": [],
+      "reason": "The English five-vowel chart is not a complete reference for French pronunciation; the actual French examples remain in the notes.",
+      "swap": {
+        "x_vowels": [
+          "x_mouth",
+          "Speaking clearly"
+        ]
+      }
+    },
+    "g7:french:2-5:t3": {
+      "ban": [],
+      "reason": "The English five-vowel chart is not a complete reference for French pronunciation; the actual French examples remain in the notes.",
+      "swap": {
+        "x_vowels": [
+          "x_mouth",
+          "Speaking clearly"
+        ]
+      }
+    },
+    "g7:french:2-6:t3": {
+      "ban": [],
+      "reason": "The English five-vowel chart is not a complete reference for French pronunciation; the actual French examples remain in the notes.",
+      "swap": {
+        "x_vowels": [
+          "x_mouth",
+          "Speaking clearly"
+        ]
+      }
+    },
+    "g7:french:2-7:t3": {
+      "ban": [],
+      "reason": "The English five-vowel chart is not a complete reference for French pronunciation; the actual French examples remain in the notes.",
+      "swap": {
+        "x_vowels": [
+          "x_mouth",
+          "Speaking clearly"
+        ]
+      }
+    },
+    "g7:french:2-8:t3": {
+      "ban": [],
+      "reason": "The English five-vowel chart is not a complete reference for French pronunciation; the actual French examples remain in the notes.",
+      "swap": {
+        "x_vowels": [
+          "x_mouth",
+          "Speaking clearly"
+        ]
+      }
+    },
+    "g7:french:2-9:t3": {
+      "ban": [],
+      "reason": "The English five-vowel chart is not a complete reference for French pronunciation; the actual French examples remain in the notes.",
+      "swap": {
+        "x_vowels": [
+          "x_mouth",
+          "Speaking clearly"
+        ]
+      }
+    },
+    "g7:hindu-religious-education:3-1:t1": {
+      "ban": [],
+      "reason": "Compassion and hard work are not specifically financial targets.",
+      "swap": {
+        "x_ptgoaltarget": [
+          "x_helping",
+          "Helping others"
+        ]
+      }
+    },
+    "g7:hindu-religious-education:3-1:t2": {
+      "ban": [],
+      "reason": "Jain non-violence and non-stealing are not internet-security instructions.",
+      "swap": {
+        "x_ptsafeonline": [
+          "x_peacedove",
+          "Non-violence and peace"
+        ]
+      }
+    },
+    "g7:hindu-religious-education:4-2:t1": {
+      "ban": [],
+      "reason": "A Vesak lantern identifies another festival; the Durga Pooja text explicitly discusses aarti.",
+      "swap": {
+        "x_ph7_hre_lantern": [
+          "x_ph7_hre_diya",
+          "Aarti lamp"
+        ]
+      }
+    },
+    "g7:hindu-religious-education:4-2:t2": {
+      "ban": [
+        "x_bowl",
+        "x_fruitbasket"
+      ],
+      "reason": "The source explains a restricted plain meal and explicitly excludes these foods; a mixed curry and fruit basket contradict that explanation."
+    },
+    "g7:hindu-religious-education:5-2:t2": {
+      "ban": [],
+      "reason": "Use the mala reference named in the Hindu devotional notes rather than a diagram explicitly labelled tasbih.",
+      "swap": {
+        "ld_tasbih": [
+          "x_mala",
+          "Prayer beads (mala)"
+        ]
+      }
+    },
+    "g7:hindu-religious-education:5-2:t4": {
+      "ban": [],
+      "reason": "Use the mala reference named in the Hindu devotional notes rather than a diagram explicitly labelled tasbih.",
+      "swap": {
+        "ld_tasbih": [
+          "x_mala",
+          "Prayer beads (mala)"
+        ]
+      }
+    },
+    "g7:integrated-science:1-2:t1": {
+      "ban": [],
+      "reason": "Diameter, radius and centre-line abbreviations are not laboratory hazard symbols.",
+      "swap": {
+        "x_ptsymbolsabbr": [
+          "x_s7_hazards",
+          "Hazard warning signs"
+        ]
+      }
+    },
+    "g7:integrated-science:1-3:t2": {
+      "ban": [],
+      "reason": "A religious clay lamp is not the heating apparatus named in the laboratory table.",
+      "swap": {
+        "x_diya": [
+          "ld_bunsen",
+          "Bunsen burner"
+        ]
+      }
+    },
+    "g7:integrated-science:2-2:t5": {
+      "ban": [],
+      "reason": "Swimming goggles and swimming lessons do not demonstrate laboratory eye protection.",
+      "swap": {
+        "x_goggles": [
+          "x_ph7_sci_goggles",
+          "Safety goggles"
+        ]
+      }
+    },
+    "g7:integrated-science:3-2:t1": {
+      "ban": [],
+      "reason": "This page asks for the parts of the skin; use the skin section rather than the neighbouring topic's kidney diagram.",
+      "swap": {
+        "x_s7_kidney": [
+          "ld_skin",
+          "Section of the skin"
+        ]
+      }
+    },
+    "g7:integrated-science:4-1:t2": {
+      "ban": [],
+      "reason": "Material tests and non-metal properties do not demonstrate the series/parallel circuits in this revision section.",
+      "swap": {
+        "x_ptmetaltests": [
+          "ld_electric_cell_circuit",
+          "Simple electric circuit"
+        ],
+        "x_ptnonmetalprops": [
+          "ld_electric_cell_circuit",
+          "Simple electric circuit"
+        ]
+      }
+    },
+    "g7:integrated-science:4-1:t3": {
+      "ban": [],
+      "reason": "Architectural and tailoring drawing symbols do not show the electrical appliances listed in the lesson.",
+      "swap": {
+        "x_ptdrawfields": [
+          "x_s7_appliances",
+          "Electrical appliances"
+        ]
+      }
+    },
+    "g7:integrated-science:4-2:t1": {
+      "ban": [],
+      "reason": "A house labelled with building materials does not show magnetic attraction or a magnetic-materials test.",
+      "swap": {
+        "x_ptmaterialuses": [
+          "x_s7_barmagnet",
+          "Testing with a magnet"
+        ]
+      }
+    },
+    "g7:integrated-science:4-2:t3": {
+      "ban": [],
+      "reason": "A house labelled with building materials does not show magnetic attraction or a magnetic-materials test.",
+      "swap": {
+        "x_ptmaterialuses": [
+          "x_s7_barmagnet",
+          "Testing with a magnet"
+        ]
+      }
+    },
+    "g7:islamic-religious-education:2-2:t1": {
+      "ban": [],
+      "reason": "Worldly gain in a hadith does not call for a diagram of world civilisation.",
+      "swap": {
+        "x_i7worldcivil": [
+          "x_i7hadithbook",
+          "Book of Hadith"
+        ]
+      }
+    },
+    "g7:islamic-religious-education:3-2:t2": {
+      "ban": [
+        "x_ballot"
+      ],
+      "reason": "Voting for a leader does not illustrate worshipping leaders or attributing divine powers to them."
+    },
+    "g7:islamic-religious-education:5-3:t4": {
+      "ban": [],
+      "reason": "Drug-abuse counselling is explicitly taught; a COVID distancing sign is unrelated to that remedy.",
+      "swap": {
+        "x_i7distancing": [
+          "x_i7helpline",
+          "Seeking counselling"
+        ]
+      }
+    },
+    "g7:mandarin:1-1:t2": {
+      "ban": [
+        "x_greeting",
+        "x_intro"
+      ],
+      "reason": "English-only greeting artwork is unnecessary beside the actual Chinese self-introduction model. An English My name is Baraka bubble does not model the Chinese name/age/home phrases being practised.",
+      "swap": {
+        "x_cas_preserve": [
+          "x_intro",
+          "Introducing yourself"
+        ]
+      },
+      "reasonsByImage": {
+        "x_greeting": "English-only greeting artwork is unnecessary beside the actual Chinese self-introduction model.",
+        "x_intro": "An English My name is Baraka bubble does not model the Chinese name/age/home phrases being practised."
+      }
+    },
+    "g7:mandarin:9-3:t2": {
+      "ban": [],
+      "reason": "This task writes sentences and positions; a photo of an open book does not explain the relationships.",
+      "swap": {
+        "x_openbook": [
+          "x_k_writing",
+          "Writing location words"
+        ]
+      }
+    },
+    "g7:pre-technical:2-2:t2": {
+      "ban": [],
+      "reason": "Exact drawing information is not personal-data protection.",
+      "swap": {
+        "x_ptdatalock": [
+          "x_ptdrawtools",
+          "Technical drawing"
+        ]
+      }
+    },
+    "g7:pre-technical:4-2:t2": {
+      "ban": [],
+      "reason": "The actual goods/services comparison is required, rather than characteristics of currency or caring for tools.",
+      "swap": {
+        "x_ptmoneychars": [
+          "x_ptgoodsservices",
+          "Goods and services"
+        ],
+        "x_pttoolcare": [
+          "x_ptgoodsservices",
+          "Goods and services"
+        ]
+      }
+    },
+    "g7:social-studies:1-2:t1": {
+      "ban": [],
+      "reason": "The listed opportunities are career pathways; social-media app icons do not describe them.",
+      "swap": {
+        "x_ph7_cre_phone": [
+          "x_ptcareerpath",
+          "Career opportunities"
+        ]
+      }
+    },
+    "g7:social-studies:2-1:t1": {
+      "ban": [],
+      "reason": "The Agikuyu origin narrative names the sacred mugumo tree; a sleeping bed is unrelated.",
+      "swap": {
+        "x_bed": [
+          "x_ss_mugumo",
+          "Traditional origin story"
+        ]
+      }
+    },
+    "g7:social-studies:2-4:t2": {
+      "ban": [],
+      "reason": "The introduction of money needs a currency reference, not an unqualified slave-trade route illustration.",
+      "swap": {
+        "x_ss_slaveroutes": [
+          "x_coin",
+          "Currency in trade"
+        ]
+      }
+    },
+    "g7:social-studies:4-1:t1": {
+      "ban": [],
+      "reason": "Oral traditions are explicitly listed; a diagram of geometric shapes in a modern house does not identify historical evidence.",
+      "swap": {
+        "x_ptgeoworkplace": [
+          "x_campfire",
+          "Oral historical sources"
+        ]
+      }
+    },
+    "g7:social-studies:4-1:t3": {
+      "ban": [],
+      "reason": "Libraries and archives preserve written records; a computer-size classification does not teach preservation.",
+      "swap": {
+        "x_ptcomputersizes": [
+          "x_mylibrary",
+          "Preserving written records"
+        ]
+      }
+    },
+    "g7:social-studies:4-3:t1": {
+      "ban": [],
+      "reason": "Africa's position and shape require a geographic reference rather than a boat.",
+      "swap": {
+        "x_boat": [
+          "ld_africa_map",
+          "Outline map of Africa"
+        ]
+      }
+    },
+    "g7:social-studies:4-5:t3": {
+      "ban": [],
+      "reason": "Workshop prohibition/exit signs do not illustrate weather or weather warnings.",
+      "swap": {
+        "x_ptsafetysigns": [
+          "x_ss_weatherel",
+          "Elements of weather"
+        ]
+      }
+    },
+    "g7:social-studies:5-1:t3": {
+      "ban": [],
+      "reason": "The partition and colonial allocation are distinct from the later Pan-African unity movement.",
+      "swap": {
+        "x_ss_panafrican": [
+          "x_ss_scramble",
+          "Partition of Africa"
+        ]
+      }
+    },
+    "g7:social-studies:5-3:t1": {
+      "ban": [],
+      "reason": "A Pan-African flag does not show the classification of human rights being taught.",
+      "swap": {
+        "x_ss_panafrican": [
+          "x_k_rights",
+          "Human rights"
+        ]
+      }
+    },
+    "g7:social-studies:5-4:t3": {
+      "ban": [],
+      "reason": "This section discusses diaspora support for Pan-Africanism, rather than a voting procedure.",
+      "swap": {
+        "x_ballot": [
+          "x_ss_panafrican",
+          "Pan-African unity"
+        ]
+      }
+    },
+    "g8:agriculture-nutrition:2-1:t2": {
+      "ban": [],
+      "reason": "The word bed refers to a growing plot, not sleeping furniture.",
+      "swap": {
+        "x_bed": [
+          "ld_kitchen_garden",
+          "Plan of a kitchen garden"
+        ]
+      }
+    },
+    "g8:agriculture-nutrition:2-1:t3": {
+      "ban": [],
+      "reason": "The word bed refers to a growing plot, not sleeping furniture.",
+      "swap": {
+        "x_bed": [
+          "ld_kitchen_garden",
+          "Plan of a kitchen garden"
+        ]
+      }
+    },
+    "g8:creative-arts-sports:2-1:t3": {
+      "ban": [],
+      "reason": "Running athletes do not show a four-bar rhythmic pattern in three-time.",
+      "swap": {
+        "x_runner": [
+          "x_cas_rhythmnotes",
+          "Notes and rests"
+        ]
+      }
+    },
+    "g8:creative-arts-sports:2-2:t3": {
+      "ban": [
+        "ld_heart"
+      ],
+      "reason": "An internal heart diagram does not demonstrate running posture, pacing, staggered starts, arm action or recovery. It is unnecessary in this middle-distance running topic.",
+      "swap": {
+        "x_k_sprint": [
+          "x_athlete",
+          "Distance running"
+        ]
+      },
+      "reasonsByImage": {
+        "ld_heart": "An internal heart diagram does not demonstrate running posture, pacing, staggered starts, arm action or recovery. It is unnecessary in this middle-distance running topic."
+      }
+    },
+    "g9:creative-arts:2-3:t3": {
+      "ban": [
+        "ld_heart"
+      ],
+      "reason": "This outcome identifies long-distance race types and their benefits to Kenya. Heart anatomy does not illustrate either the race distances or those benefits.",
+      "swap": {
+        "x_marathon2": [
+          "x_athlete",
+          "Distance running"
+        ]
+      },
+      "reasonsByImage": {
+        "ld_heart": "This outcome identifies long-distance race types and their benefits to Kenya. Heart anatomy does not illustrate either the race distances or those benefits."
+      }
+    },
+    "g8:creative-arts-sports:2-8:t2": {
+      "ban": [],
+      "reason": "An upright swimmer sculls and keeps the head above water; a pencil dive illustrates the opposite body action.",
+      "swap": {
+        "x_cas_pencildive": [
+          "x_review_water_treading",
+          "Treading water"
+        ]
+      }
+    },
+    "g8:creative-arts-sports:2-8:t4": {
+      "ban": [],
+      "reason": "An upright swimmer sculls and keeps the head above water; a pencil dive illustrates the opposite body action.",
+      "swap": {
+        "x_cas_pencildive": [
+          "x_review_water_treading",
+          "Treading water"
+        ]
+      }
+    },
+    "g8:creative-arts-sports:2-8:t5": {
+      "ban": [],
+      "reason": "The lesson teaches acknowledging swimming effort, rather than performing a pencil dive.",
+      "swap": {
+        "x_cas_pencildive": [
+          "x_cas_swimcheer",
+          "Encouraging swimmers"
+        ]
+      }
+    },
+    "g8:creative-arts-sports:3-1:t3": {
+      "ban": [],
+      "reason": "A wedding ring does not show the movements or formations being analysed.",
+      "swap": {
+        "x_rings": [
+          "ld_dance_formations",
+          "Folk dance formations"
+        ]
+      }
+    },
+    "g8:hindu-religious-education:5-1:t1": {
+      "ban": [],
+      "reason": "The Karma Yog section explains selfless action and service, not a description of the Buddha.",
+      "swap": {
+        "x_buddha": [
+          "x_helping",
+          "Selfless service"
+        ]
+      }
+    },
+    "g8:integrated-science:1-3:t3": {
+      "ban": [],
+      "reason": "A cross-section of soil horizons is not a fire-control method; sand is only one specifically named material.",
+      "swap": {
+        "x_soil": [
+          "x_ph7_pt_extinguisher",
+          "Fire extinguisher"
+        ]
+      }
+    },
+    "g8:integrated-science:2-3:t3": {
+      "ban": [],
+      "reason": "The source explains fertilisation and implantation in the oviduct and uterus, not recording dates on a calendar.",
+      "swap": {
+        "x_calendar": [
+          "ld_female_repro",
+          "Female reproductive system"
+        ]
+      }
+    },
+    "g8:integrated-science:3-1:t1": {
+      "ban": [],
+      "reason": "An electrical source cell is different from the pictured biological cell.",
+      "swap": {
+        "x_cell": [
+          "x_battery",
+          "Electrical cell"
+        ]
+      }
+    },
+    "g8:islamic-religious-education:1-1:t3": {
+      "ban": [],
+      "reason": "Recitation and preservation of the Qur'an are not a counting-beads exercise.",
+      "swap": {
+        "x_ph7_ire_tasbih": [
+          "x_ph7_ire_rehal",
+          "The Qur'an"
+        ]
+      }
+    },
+    "g8:pre-technical:3-1:t3": {
+      "ban": [],
+      "reason": "Plywood is one of the composite materials explicitly listed; a landscape painting is not a construction-material example.",
+      "swap": {
+        "x_careers": [
+          "x_plywood",
+          "Plywood composite"
+        ]
+      }
+    },
+    "g8:pre-technical:3-2:t3": {
+      "ban": [],
+      "reason": "The lesson concerns ceramic materials and their uses, not the generic landscape painting selected as careers.",
+      "swap": {
+        "x_careers": [
+          "x_pottery",
+          "Ceramic pot"
+        ]
+      }
+    },
+    "g8:social-studies:1-2:t1": {
+      "ban": [],
+      "reason": "Balanced self-esteem does not refer to a balanced meal.",
+      "swap": {
+        "x_plate": [
+          "x_k_selfesteem",
+          "Positive self-esteem"
+        ]
+      }
+    },
+    "g8:social-studies:3-3:t3": {
+      "ban": [
+        "x_workers"
+      ],
+      "reason": "An uncontextualised historical labour photo does not establish the effects of the Trans-Saharan slave trade; retain the lesson's explicit effects and social-justice explanation."
+    },
+    "g8:social-studies:4-2:t1": {
+      "ban": [],
+      "reason": "Weather elements are not chemical elements in the periodic table.",
+      "swap": {
+        "x_periodic": [
+          "x_ss_weatherel",
+          "Elements of weather"
+        ]
+      }
+    },
+    "g8:social-studies:4-4:t1": {
+      "ban": [
+        "x_states"
+      ],
+      "reason": "Historic city states are unrelated to physical states of matter; retain the actual historical-sites table."
+    },
+    "g9:agriculture-nutrition:1-3:t2": {
+      "ban": [],
+      "reason": "Sticking materials together is not a walking stick; crops and livestock are the enterprises named by the model. The model needs crops, livestock, compost and pond-water links; a walking stick selected by the verb stick and a marine reef photograph do not show those links.",
+      "swap": {
+        "x_stick": [
+          "x_review_integrated_farm",
+          "Integrated farm model"
+        ],
+        "x_cropsanimals": [
+          "x_review_integrated_farm",
+          "Integrated farm model"
+        ]
+      }
+    },
+    "g9:agriculture-nutrition:1-3:t5": {
+      "ban": [],
+      "reason": "Sticking materials together is not a walking stick; crops and livestock are the enterprises named by the model. The model needs crops, livestock, compost and pond-water links; a walking stick selected by the verb stick and a marine reef photograph do not show those links.",
+      "swap": {
+        "x_stick": [
+          "x_review_integrated_farm",
+          "Integrated farm model"
+        ],
+        "x_fish": [
+          "x_review_integrated_farm",
+          "Integrated farm model"
+        ],
+        "x_cropsanimals": [
+          "x_review_integrated_farm",
+          "Integrated farm model"
+        ]
+      }
+    },
+    "g9:agriculture-nutrition:4-2:t3": {
+      "ban": [
+        "x_bowl"
+      ],
+      "reason": "A mixed cooked curry does not show preparing and drying sliced vegetables in a sun dryer."
+    },
+    "g9:arabic:1-7:t2": {
+      "ban": [
+        "x_states"
+      ],
+      "reason": "States of health are not the three physical states of matter; keep the actual Arabic health words and their meanings."
+    },
+    "g9:arabic:2-1:t3": {
+      "ban": [],
+      "reason": "Reading connects people metaphorically; a chain link is not a reading illustration.",
+      "swap": {
+        "x_chain": [
+          "x_openbook",
+          "Reading Arabic"
+        ]
+      }
+    },
+    "g9:arabic:2-7:t2": {
+      "ban": [
+        "x_punct"
+      ],
+      "reason": "The picture uses Latin comma/question-mark forms, whereas the Arabic examples here use Arabic ، and ؟. Keep the actual Arabic text and punctuation examples.",
+      "swap": {
+        "x_abc": [
+          "x_mouth",
+          "Reading aloud"
+        ]
+      }
+    },
+    "g9:arabic:2-8:t1": {
+      "ban": [],
+      "reason": "The given Arabic example is a weather report, not a periodic table of chemical elements.",
+      "swap": {
+        "x_periodic": [
+          "x_ss_weatherel",
+          "Weather information"
+        ]
+      }
+    },
+    "g9:islamic-religious-education:2-1:t3": {
+      "ban": [],
+      "reason": "A Qur'an manuscript is a different text from the Hadith compilation being explained.",
+      "swap": {
+        "x_ph7_ire_manuscript": [
+          "x_i7hadithbook",
+          "Book of Hadith"
+        ]
+      }
+    },
+    "g9:islamic-religious-education:6-2:t3": {
+      "ban": [],
+      "reason": "A fasting-days chart is not an iddah explanation.",
+      "swap": {
+        "x_i7fastcalendar": [
+          "x_calendar",
+          "Keeping track of time"
+        ]
+      }
+    },
+    "g9:islamic-religious-education:6-5:t2": {
+      "ban": [],
+      "reason": "A marriage contract is not a loan or borrowing agreement.",
+      "swap": {
+        "x_i7contract": [
+          "x_i7handshake",
+          "Keeping agreements"
+        ]
+      }
+    },
+    "g9:mandarin:7-2:t1": {
+      "ban": [
+        "x_abc"
+      ],
+      "reason": "English ABC blocks do not show the Chinese illness words to be matched; retain the actual Chinese flashcards and sentences."
+    },
+    "g9:social-studies:3-2:t4": {
+      "ban": [
+        "x_notebook"
+      ],
+      "reason": "A stack of colourful notebook covers shows neither indigenous knowledge nor how to record an elder interview. It is decorative and adds no information to this explanation.",
+      "swap": {
+        "x_ledger": [
+          "x_notebook",
+          "Recording knowledge"
+        ]
+      },
+      "reasonsByImage": {
+        "x_notebook": "A stack of colourful notebook covers shows neither indigenous knowledge nor how to record an elder interview. It is decorative and adds no information to this explanation."
+      }
+    },
+    "g9:social-studies:3-4:t3": {
+      "ban": [
+        "x_pyramid"
+      ],
+      "reason": "The actual picture is the Sphinx/Giza monument, not an age-sex population pyramid. The old references were removed or replaced in population-image-cleanup.json. Keep this explicit ban so generated image candidates cannot reintroduce the monument beside population charts.",
+      "swap": {
+        "x_graph": [
+          "x_review_population_pyramid",
+          "Age-sex pyramid"
+        ]
+      },
+      "reasonsByImage": {
+        "x_pyramid": "The actual picture is the Sphinx/Giza monument, not an age-sex population pyramid. The old references were removed or replaced in population-image-cleanup.json. Keep this explicit ban so generated image candidates cannot reintroduce the monument beside population charts."
+      }
+    },
+    "g7:christian-religious-education:1-1:t1": {
+      "ban": [],
+      "reason": "The IMAN-labelled faith building is not a Christian scripture reference; this CRE page explains learning from the Bible.",
+      "swap": {
+        "x_i7foundation": [
+          "x_ph7_cre_openbible",
+          "The Bible"
+        ]
+      }
+    },
+    "g7:pre-technical:4-2:t4": {
+      "ban": [],
+      "reason": "Use an explicit contemporary teamwork illustration for employment and production, rather than an uncontextualised archival labour photo.",
+      "swap": {
+        "x_workers": [
+          "x_review_teamwork",
+          "Working together"
+        ]
+      }
+    },
+    "g8:pre-technical:4-2:t1": {
+      "ban": [],
+      "reason": "Use an explicit contemporary teamwork illustration for employment and production, rather than an uncontextualised archival labour photo.",
+      "swap": {
+        "x_workers": [
+          "x_review_teamwork",
+          "Working together"
+        ]
+      }
+    },
+    "g8:pre-technical:4-2:t2": {
+      "ban": [],
+      "reason": "Use an explicit contemporary teamwork illustration for employment and production, rather than an uncontextualised archival labour photo.",
+      "swap": {
+        "x_workers": [
+          "x_review_teamwork",
+          "Working together"
+        ]
+      }
+    },
+    "g8:pre-technical:4-2:t3": {
+      "ban": [],
+      "reason": "Use an explicit contemporary teamwork illustration for employment and production, rather than an uncontextualised archival labour photo.",
+      "swap": {
+        "x_workers": [
+          "x_review_teamwork",
+          "Working together"
+        ]
+      }
+    },
+    "g9:christian-religious-education:1-1:t3": {
+      "ban": [],
+      "reason": "Use an explicit contemporary teamwork illustration for employment and production, rather than an uncontextualised archival labour photo.",
+      "swap": {
+        "x_workers": [
+          "x_review_teamwork",
+          "Working together"
+        ]
+      }
+    },
+    "g9:christian-religious-education:1-1:t6": {
+      "ban": [],
+      "reason": "Use an explicit contemporary teamwork illustration for employment and production, rather than an uncontextualised archival labour photo.",
+      "swap": {
+        "x_workers": [
+          "x_review_teamwork",
+          "Working together"
+        ]
+      }
+    },
+    "g9:christian-religious-education:1-1:t7": {
+      "ban": [],
+      "reason": "Use an explicit contemporary teamwork illustration for employment and production, rather than an uncontextualised archival labour photo.",
+      "swap": {
+        "x_workers": [
+          "x_review_teamwork",
+          "Working together"
+        ]
+      }
+    },
+    "g9:pre-technical:5-2:t1": {
+      "ban": [],
+      "reason": "Use an explicit contemporary teamwork illustration for employment and production, rather than an uncontextualised archival labour photo.",
+      "swap": {
+        "x_workers": [
+          "x_review_teamwork",
+          "Working together"
+        ]
+      }
+    },
+    "g9:social-studies:3-4:t5": {
+      "ban": [
+        "x_heartbeat",
+        "x_review_teamwork"
+      ],
+      "reason": "Two people carrying a parcel illustrate cooperation, not the population structures of Kenya and Germany. A previously improved drawing is still irrelevant in this placement.",
+      "swap": {
+        "x_workers": [
+          "x_review_teamwork",
+          "Working together"
+        ]
+      },
+      "reasonsByImage": {
+        "x_heartbeat": "The heartbeat symbol does not compare birth rates, life expectancy distributions or national population structures.",
+        "x_review_teamwork": "Two people carrying a parcel illustrate cooperation, not the population structures of Kenya and Germany. A previously improved drawing is still irrelevant in this placement."
+      }
+    },
+    "g8:pre-technical:1-4:t2": {
+      "ban": [],
+      "reason": "The lesson lists PPE; an archival labour photo does not demonstrate the equipment.",
+      "swap": {
+        "x_workers": [
+          "x_ptppekit",
+          "Protective equipment"
+        ]
+      }
+    },
+    "g9:agriculture-nutrition:1-1:t4": {
+      "ban": [],
+      "reason": "Show the tied forage bale being described, rather than a diagram of a hoe and panga.",
+      "swap": {
+        "ld_jembe": [
+          "x_review_hay_bale",
+          "Baled hay"
+        ]
+      }
+    },
+    "g9:social-studies:4-4:t1": {
+      "ban": [],
+      "reason": "A wind-energy turbine does not show wind removing exposed topsoil, which is the cause of degradation taught here.",
+      "swap": {
+        "x_wind": [
+          "x_review_wind_erosion",
+          "Wind erosion"
+        ]
+      }
+    },
+    "g9:pre-technical:4-1:t5": {
+      "ban": [
+        "house",
+        "icon:woodChair"
+      ]
+    },
+    "g9:pre-technical:4-2:t5": {
+      "ban": [
+        "gear",
+        "house",
+        "icon:woodChair"
+      ]
+    },
+    "g7:arabic:1-5:t2": {
+      "ban": [
+        "x_sentenceblocks"
+      ],
+      "reason": "The picture teaches the English SVO sentence \"Zuri reads a book\"; it does not illustrate the Arabic instructions, particles or sentences taught here."
+    },
+    "g7:arabic:3-2:t1": {
+      "ban": [
+        "x_spellcheck"
+      ],
+      "reason": "The pictured spelling word is English \"beauty\", whereas this topic practises Arabic family/profession words."
+    },
+    "g7:arabic:3-3:t2": {
+      "ban": [
+        "x_sentenceblocks"
+      ],
+      "reason": "The picture teaches the English SVO sentence \"Zuri reads a book\"; it does not illustrate the Arabic instructions, particles or sentences taught here."
+    },
+    "g7:arabic:3-6:t2": {
+      "ban": [
+        "x_punct",
+        "x_endmarks"
+      ],
+      "reason": "The picture teaches a Latin question mark, while the actual Arabic questions use ؟. The correct editable examples are retained."
+    },
+    "g7:arabic:3-6:t3": {
+      "ban": [
+        "x_punct"
+      ],
+      "reason": "The picture uses Latin comma/question-mark forms, whereas the Arabic examples here use Arabic ، and ؟. Keep the actual Arabic text and punctuation examples."
+    },
+    "g8:arabic:3-3:t2": {
+      "ban": [
+        "x_sentenceblocks"
+      ],
+      "reason": "The picture teaches the English SVO sentence \"Zuri reads a book\"; it does not illustrate the Arabic instructions, particles or sentences taught here."
+    },
+    "g8:arabic:3-5:t1": {
+      "ban": [
+        "x_punct"
+      ],
+      "reason": "The picture uses Latin comma/question-mark forms, whereas the Arabic examples here use Arabic ، and ؟. Keep the actual Arabic text and punctuation examples."
+    },
+    "g8:arabic:3-5:t2": {
+      "ban": [
+        "x_punct"
+      ],
+      "reason": "The picture uses Latin comma/question-mark forms, whereas the Arabic examples here use Arabic ، and ؟. Keep the actual Arabic text and punctuation examples."
+    },
+    "g8:arabic:3-5:t3": {
+      "ban": [
+        "x_punct"
+      ],
+      "reason": "The picture uses Latin comma/question-mark forms, whereas the Arabic examples here use Arabic ، and ؟. Keep the actual Arabic text and punctuation examples."
+    },
+    "g9:arabic:1-6:t2": {
+      "ban": [
+        "x_sentenceblocks"
+      ],
+      "reason": "The picture teaches the English SVO sentence \"Zuri reads a book\"; it does not illustrate the Arabic instructions, particles or sentences taught here."
+    },
+    "g9:arabic:2-1:t1": {
+      "ban": [
+        "x_abc"
+      ],
+      "reason": "Latin A/B/C tiles do not illustrate Arabic greetings, right-to-left reading or Arabic short vowels."
+    },
+    "g9:arabic:3-1:t3": {
+      "ban": [
+        "x_punct"
+      ],
+      "reason": "The picture uses Latin comma/question-mark forms, whereas the Arabic examples here use Arabic ، and ؟. Keep the actual Arabic text and punctuation examples."
+    },
+    "g7:arabic:2-8:t1": {
+      "ban": [
+        "x_springbalance"
+      ],
+      "reason": "The topic gathers ideas about summer, winter and other weather conditions; the spring-balance photo is a word-association error."
+    },
+    "g7:french:1-8:t1": {
+      "ban": [
+        "x_springbalance"
+      ],
+      "reason": "The topic gathers ideas about summer, winter and other weather conditions; the spring-balance photo is a word-association error."
+    },
+    "g7:german:1-8:t1": {
+      "ban": [
+        "x_springbalance"
+      ],
+      "reason": "The topic gathers ideas about summer, winter and other weather conditions; the spring-balance photo is a word-association error."
+    },
+    "g7:german:2-8:t2": {
+      "ban": [
+        "x_springbalance"
+      ],
+      "reason": "The topic gathers ideas about summer, winter and other weather conditions; the spring-balance photo is a word-association error."
+    },
+    "g9:arabic:3-8:t1": {
+      "ban": [
+        "x_springbalance"
+      ],
+      "reason": "The topic gathers ideas about summer, winter and other weather conditions; the spring-balance photo is a word-association error."
+    },
+    "g7:creative-arts-sports:2-5:t4": {
+      "ban": [
+        "x_ptdrawtools"
+      ],
+      "reason": "A dimensioned cuboid and pencil do not illustrate musical technical exercises, instrument fingering, scales or solo performance."
+    },
+    "g7:integrated-science:2-1:t4": {
+      "ban": [
+        "x_k_moneybag",
+        "x_ptmoneyuses"
+      ],
+      "reason": "A diagram of money functions does not demonstrate any separation method. The page already has relevant separation examples; mentioning sale proceeds does not make this financial chart necessary."
+    },
+    "g7:arabic:2-8:t3": {
+      "ban": [
+        "x_poemlines"
+      ],
+      "reason": "The topic teaches Arabic rhyming pairs and kitchen descriptions; the English cat/mat/hat example is unrelated."
+    },
+    "g7:arabic:3-7:t1": {
+      "ban": [
+        "x_poemlines",
+        "x_rhyme",
+        "x_k_scrolllaw"
+      ],
+      "reason": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence.",
+      "reasonsByImage": {
+        "x_k_scrolllaw": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence."
+      }
+    },
+    "g7:arabic:3-7:t2": {
+      "ban": [
+        "x_poemlines",
+        "x_rhyme",
+        "x_k_scrolllaw"
+      ],
+      "reason": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence.",
+      "reasonsByImage": {
+        "x_k_scrolllaw": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence."
+      }
+    },
+    "g7:arabic:3-7:t3": {
+      "ban": [
+        "x_poemlines",
+        "x_rhyme"
+      ],
+      "reason": "The English rhyming-word graphic is unrelated to the Arabic body-parts poem and its model lines."
+    },
+    "g8:arabic:2-8:t3": {
+      "ban": [
+        "x_poemlines"
+      ],
+      "reason": "The topic teaches Arabic rhyming pairs and kitchen descriptions; the English cat/mat/hat example is unrelated."
+    },
+    "g8:arabic:2-9:t1": {
+      "ban": [
+        "x_poemlines"
+      ],
+      "reason": "The topic teaches Arabic rhyming pairs and kitchen descriptions; the English cat/mat/hat example is unrelated."
+    },
+    "g8:arabic:3-6:t2": {
+      "ban": [
+        "x_poemlines",
+        "x_k_scrolllaw"
+      ],
+      "reason": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence.",
+      "reasonsByImage": {
+        "x_k_scrolllaw": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence."
+      }
+    },
+    "g7:hindu-religious-education:6-1:t4": {
+      "ban": [
+        "x_crown"
+      ],
+      "reason": "The photo shows a European jewelled royal crown. The topic describes the Sikh dastar/turban as a metaphorical crown of honour; the royal crown misrepresents the actual item."
+    },
+    "g7:social-studies:4-4:t3": {
+      "ban": [
+        "x_plywood"
+      ],
+      "reason": "Plywood veneer layers do not illustrate Earth's crust, mantle and core or the effects of rotation and revolution."
+    },
+    "g7:agriculture-nutrition:3-1:t1": {
+      "ban": [
+        "x_trough",
+        "x_insect",
+        "x_ss_cropsanimals"
+      ],
+      "reason": "The generic green beetle icon does not depict the named animal parasites or demonstrate a hygiene practice; it is unnecessary in this hygiene lesson. The mixed crops-and-animal economy icon does not show hygiene in animal rearing; retain the actual cleaning and handwashing illustrations.",
+      "reasonsByImage": {
+        "x_insect": "The generic green beetle icon does not depict the named animal parasites or demonstrate a hygiene practice; it is unnecessary in this hygiene lesson.",
+        "x_ss_cropsanimals": "The mixed crops-and-animal economy icon does not show hygiene in animal rearing; retain the actual cleaning and handwashing illustrations."
+      }
+    },
+    "g8:agriculture-nutrition:4-2:t1": {
+      "ban": [
+        "x_trough"
+      ],
+      "reason": "The stone trough is filled with flowers; use a schematic of the actual waterer or the question-specific measured trough."
+    },
+    "g8:agriculture-nutrition:4-2:t2": {
+      "ban": [
+        "x_trough"
+      ],
+      "reason": "The stone trough is filled with flowers; use a schematic of the actual waterer or the question-specific measured trough."
+    },
+    "g8:agriculture-nutrition:4-2:t3": {
+      "ban": [
+        "x_trough"
+      ],
+      "reason": "The stone trough is filled with flowers; use a schematic of the actual waterer or the question-specific measured trough."
+    },
+    "g7:creative-arts-sports:3-1:t5": {
+      "ban": [
+        "x_ph7_sci_balance"
+      ],
+      "reason": "A physical electronic weighing balance does not demonstrate compositional balance in a landscape painting. The actual visual-art explanation is retained."
+    },
+    "g7:arabic:3-1:t1": {
+      "ban": [
+        "x_neatwrite"
+      ],
+      "reason": "Latin Aa/Bb handwriting is not a model for the joined right-to-left Arabic greetings being practised. The actual Arabic text examples remain."
+    },
+    "g7:french:3-8:t1": {
+      "ban": [
+        "x_ptlettering"
+      ],
+      "reason": "Technical alphabet lettering does not display real Kenyan banknote security features. Remove this unrelated illustration without changing currency guidance."
+    },
+    "g8:integrated-science:2-3:t1": {
+      "ban": [
+        "x_egg"
+      ],
+      "reason": "A basket of bird eggs does not depict a human ovum or the menstrual cycle; this is a biological word-sense mismatch."
+    },
+    "g7:pre-technical:5-2:t3": {
+      "ban": [
+        "x_ptlettering"
+      ],
+      "reason": "Technical alphabet lettering does not display real Kenyan banknote security features. Remove this unrelated illustration without changing currency guidance."
+    },
+    "g7:agriculture-nutrition:2-4:t2": {
+      "ban": [
+        "x_ph7_hre_goldentemple"
+      ],
+      "reason": "A Sikh temple does not illustrate grilling or roasting food. The word golden in food preparation does not establish image relevance.",
+      "reasonsByImage": {
+        "x_ph7_hre_goldentemple": "A Sikh temple does not illustrate grilling or roasting food. The word golden in food preparation does not establish image relevance."
+      }
+    },
+    "g7:mandarin:1-1:t1": {
+      "ban": [
+        "x_greeting"
+      ],
+      "reason": "An English Hello bubble adds no useful model for these Mandarin greetings and tones. The actual Chinese phrases and pinyin remain.",
+      "reasonsByImage": {
+        "x_greeting": "An English Hello bubble adds no useful model for these Mandarin greetings and tones. The actual Chinese phrases and pinyin remain."
+      }
+    },
+    "g7:mandarin:1-2:t1": {
+      "ban": [
+        "x_greeting"
+      ],
+      "reason": "English-only Hello artwork does not demonstrate the Chinese phrases, pinyin or tones in this reading exercise.",
+      "reasonsByImage": {
+        "x_greeting": "English-only Hello artwork does not demonstrate the Chinese phrases, pinyin or tones in this reading exercise."
+      }
+    },
+    "g7:mandarin:1-3:t1": {
+      "ban": [
+        "x_greeting",
+        "x_intro",
+        "x_neatwrite"
+      ],
+      "reason": "Remove decorative English greeting artwork from the Chinese handwriting model; preserve all Chinese text. An English introduction bubble is not a Chinese writing example; the real Chinese model remains. Latin Aa/Bb handwriting does not demonstrate forming Chinese characters in this writing practice.",
+      "reasonsByImage": {
+        "x_greeting": "Remove decorative English greeting artwork from the Chinese handwriting model; preserve all Chinese text.",
+        "x_intro": "An English introduction bubble is not a Chinese writing example; the real Chinese model remains.",
+        "x_neatwrite": "Latin Aa/Bb handwriting does not demonstrate forming Chinese characters in this writing practice."
+      }
+    },
+    "g7:mandarin:6-3:t2": {
+      "ban": [
+        "x_neatwrite"
+      ],
+      "reason": "Latin handwriting does not model the Chinese food and weight characters 斤/公斤 taught here.",
+      "reasonsByImage": {
+        "x_neatwrite": "Latin handwriting does not model the Chinese food and weight characters 斤/公斤 taught here."
+      }
+    },
+    "g7:mandarin:9-3:t1": {
+      "ban": [
+        "x_neatwrite"
+      ],
+      "reason": "Latin handwriting does not model the Chinese place-name characters taught here.",
+      "reasonsByImage": {
+        "x_neatwrite": "Latin handwriting does not model the Chinese place-name characters taught here."
+      }
+    },
+    "g7:mandarin:6-1:t2": {
+      "ban": [
+        "x_shoplist"
+      ],
+      "reason": "The English maize-flour/sugar/milk/soap checklist neither models a Mandarin list nor matches the Chinese meat, bread, noodles and quantities taught here.",
+      "reasonsByImage": {
+        "x_shoplist": "The English maize-flour/sugar/milk/soap checklist neither models a Mandarin list nor matches the Chinese meat, bread, noodles and quantities taught here."
+      }
+    },
+    "g8:arabic:2-6:t1": {
+      "ban": [
+        "x_bread"
+      ],
+      "reason": "The old bread asset shows a building. Food-picture prediction and خبز vocabulary need actual bread; use the existing clear bread photograph.",
+      "replacements": {
+        "x_bread": "x_bread2"
+      }
+    },
+    "g8:agriculture-nutrition:2-3:t2": {
+      "ban": [
+        "x_spray"
+      ],
+      "reason": "The old photograph is explicitly labelled Shoe Care. Crop pest-control examples need a garden sprayer, not a shoe product.",
+      "replacements": {
+        "x_spray": "x_review_garden_sprayer"
+      }
+    },
+    "g8:agriculture-nutrition:2-3:t3": {
+      "ban": [
+        "x_spray"
+      ],
+      "reason": "Botanical pesticide application must not be illustrated by a shoe-care product. Retain the existing teacher-supervised garden-sprayer schematic.",
+      "replacements": {
+        "x_spray": "x_review_garden_sprayer"
+      }
+    },
+    "g9:agriculture-nutrition:2-1:t3": {
+      "ban": [
+        "x_spray"
+      ],
+      "reason": "Organic crop-care spray preparation is unrelated to the shoe-care bottle in the old photograph.",
+      "replacements": {
+        "x_spray": "x_review_garden_sprayer"
+      }
+    },
+    "g9:agriculture-nutrition:2-1:t5": {
+      "ban": [
+        "x_spray"
+      ],
+      "reason": "A garden sprayer is an appropriate application tool for the stated crop-care context; a shoe product is not.",
+      "replacements": {
+        "x_spray": "x_review_garden_sprayer"
+      }
+    },
+    "g9:agriculture-nutrition:2-1:t6": {
+      "ban": [
+        "x_spray"
+      ],
+      "reason": "Crop pest-control spray guidance must show garden equipment instead of shoe-care packaging.",
+      "replacements": {
+        "x_spray": "x_review_garden_sprayer"
+      }
+    },
+    "g7:creative-arts-sports:2-1:t3": {
+      "ban": [
+        "x_ss_valuetree"
+      ],
+      "reason": "A tree of moral values does not represent musical note values, rests, sight-reading or rhythmic dictation.",
+      "reasonsByImage": {
+        "x_ss_valuetree": "A tree of moral values does not represent musical note values, rests, sight-reading or rhythmic dictation."
+      }
+    },
+    "g7:creative-arts-sports:2-8:t3": {
+      "ban": [
+        "x_ss_valuetree"
+      ],
+      "reason": "A moral-values tree does not demonstrate backstroke floating, kicking or arm action; remove it from this physical-technique lesson.",
+      "reasonsByImage": {
+        "x_ss_valuetree": "A moral-values tree does not demonstrate backstroke floating, kicking or arm action; remove it from this physical-technique lesson."
+      }
+    },
+    "g7:integrated-science:3-1:t4": {
+      "ban": [
+        "x_ptbudgetfactors"
+      ],
+      "reason": "A budget checklist is not a developmental-challenges management plan; the science page discusses hygiene, emotions, peer pressure and trusted adults.",
+      "reasonsByImage": {
+        "x_ptbudgetfactors": "A budget checklist is not a developmental-challenges management plan; the science page discusses hygiene, emotions, peer pressure and trusted adults."
+      }
+    },
+    "g9:pre-technical:1-1:t1": {
+      "ban": [
+        "x_workers"
+      ],
+      "reason": "The trench-digging workers photograph does not show any of the raised platforms described on this page.",
+      "reasonsByImage": {
+        "x_workers": "The trench-digging workers photograph does not show any of the raised platforms described on this page."
+      }
+    },
+    "g9:pre-technical:1-1:t4": {
+      "ban": [
+        "x_workers"
+      ],
+      "reason": "A historical ground-level digging scene does not demonstrate safe work on raised platforms or its safety equipment.",
+      "reasonsByImage": {
+        "x_workers": "A historical ground-level digging scene does not demonstrate safe work on raised platforms or its safety equipment."
+      }
+    },
+    "g7:social-studies:2-2:t1": {
+      "ban": [
+        "x_ph7_ss_greatzim"
+      ],
+      "reason": "The actual instructional page teaches Ancient Egypt and the Nile. Great Zimbabwe stone walls are a different civilisation; preserve their valid Great Zimbabwe topic uses.",
+      "reasonsByImage": {
+        "x_ph7_ss_greatzim": "The actual instructional page teaches Ancient Egypt and the Nile. Great Zimbabwe stone walls are a different civilisation; preserve their valid Great Zimbabwe topic uses."
+      }
+    },
+    "g8:social-studies:5-1:t2": {
+      "ban": [
+        "x_parliament"
+      ],
+      "reason": "The former photo is the British Columbia Parliament in Canada. Use the verified photograph of the actual Kenyan Parliament in Nairobi.",
+      "replacements": {
+        "x_parliament": "pic:reviewed-parliament-nairobi"
+      }
+    },
+    "g9:social-studies:5-1:t1": {
+      "ban": [
+        "x_parliament"
+      ],
+      "reason": "The former photo is the British Columbia Parliament in Canada. Use the verified photograph of the actual Kenyan Parliament in Nairobi.",
+      "replacements": {
+        "x_parliament": "pic:reviewed-parliament-nairobi"
+      }
+    },
+    "g9:social-studies:5-1:t2": {
+      "ban": [
+        "x_parliament"
+      ],
+      "reason": "The former photo is the British Columbia Parliament in Canada. Use the verified photograph of the actual Kenyan Parliament in Nairobi.",
+      "replacements": {
+        "x_parliament": "pic:reviewed-parliament-nairobi"
+      }
+    },
+    "g9:social-studies:5-2:t2": {
+      "ban": [
+        "x_parliament"
+      ],
+      "reason": "The former photo is the British Columbia Parliament in Canada. Use the verified photograph of the actual Kenyan Parliament in Nairobi.",
+      "replacements": {
+        "x_parliament": "pic:reviewed-parliament-nairobi"
+      }
+    },
+    "g7:arabic:2-2:t3": {
+      "ban": [
+        "x_bank"
+      ],
+      "reason": "The bank-building photograph was selected for the phrase word bank/vocabulary bank. The actual sentences teach family or hospital directions, not a financial institution; remove this word-sense mismatch.",
+      "reasonsByImage": {
+        "x_bank": "The bank-building photograph was selected for the phrase word bank/vocabulary bank. The actual sentences teach family or hospital directions, not a financial institution; remove this word-sense mismatch."
+      }
+    },
+    "g7:arabic:2-7:t3": {
+      "ban": [
+        "x_k_scrolllaw"
+      ],
+      "reason": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence.",
+      "reasonsByImage": {
+        "x_k_scrolllaw": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence."
+      }
+    },
+    "g7:arabic:2-9:t2": {
+      "ban": [
+        "x_bank"
+      ],
+      "reason": "The bank-building photograph was selected for the phrase word bank/vocabulary bank. The actual sentences teach family or hospital directions, not a financial institution; remove this word-sense mismatch.",
+      "reasonsByImage": {
+        "x_bank": "The bank-building photograph was selected for the phrase word bank/vocabulary bank. The actual sentences teach family or hospital directions, not a financial institution; remove this word-sense mismatch."
+      }
+    },
+    "g7:english:15-1:t4": {
+      "ban": [
+        "x_k_scrolllaw"
+      ],
+      "reason": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence.",
+      "reasonsByImage": {
+        "x_k_scrolllaw": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence."
+      }
+    },
+    "g7:english:2-1:t2": {
+      "ban": [
+        "x_k_scrolllaw"
+      ],
+      "reason": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence.",
+      "reasonsByImage": {
+        "x_k_scrolllaw": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence."
+      }
+    },
+    "g8:english:13-1:t1": {
+      "ban": [
+        "x_k_scrolllaw"
+      ],
+      "reason": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence.",
+      "reasonsByImage": {
+        "x_k_scrolllaw": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence."
+      }
+    },
+    "g8:english:15-1:t4": {
+      "ban": [
+        "x_k_scrolllaw"
+      ],
+      "reason": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence.",
+      "reasonsByImage": {
+        "x_k_scrolllaw": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence."
+      }
+    },
+    "g8:english:2-1:t2": {
+      "ban": [
+        "x_k_scrolllaw"
+      ],
+      "reason": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence.",
+      "reasonsByImage": {
+        "x_k_scrolllaw": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence."
+      }
+    },
+    "g8:english:3-1:t4": {
+      "ban": [
+        "x_k_scrolllaw"
+      ],
+      "reason": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence.",
+      "reasonsByImage": {
+        "x_k_scrolllaw": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence."
+      }
+    },
+    "g8:english:6-1:t2": {
+      "ban": [
+        "x_k_scrolllaw"
+      ],
+      "reason": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence.",
+      "reasonsByImage": {
+        "x_k_scrolllaw": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence."
+      }
+    },
+    "g8:english:8-1:t2": {
+      "ban": [
+        "x_k_scrolllaw"
+      ],
+      "reason": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence.",
+      "reasonsByImage": {
+        "x_k_scrolllaw": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence."
+      }
+    },
+    "g8:english:8-1:t4": {
+      "ban": [
+        "x_k_scrolllaw"
+      ],
+      "reason": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence.",
+      "reasonsByImage": {
+        "x_k_scrolllaw": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence."
+      }
+    },
+    "g9:arabic:3-7:t2": {
+      "ban": [
+        "x_k_scrolllaw"
+      ],
+      "reason": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence.",
+      "reasonsByImage": {
+        "x_k_scrolllaw": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence."
+      }
+    },
+    "g9:arabic:3-7:t3": {
+      "ban": [
+        "x_k_scrolllaw"
+      ],
+      "reason": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence.",
+      "reasonsByImage": {
+        "x_k_scrolllaw": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence."
+      }
+    },
+    "g9:english:15-1:t4": {
+      "ban": [
+        "x_k_scrolllaw"
+      ],
+      "reason": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence.",
+      "reasonsByImage": {
+        "x_k_scrolllaw": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence."
+      }
+    },
+    "g9:english:2-1:t2": {
+      "ban": [
+        "x_k_scrolllaw"
+      ],
+      "reason": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence.",
+      "reasonsByImage": {
+        "x_k_scrolllaw": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence."
+      }
+    },
+    "g9:english:3-1:t4": {
+      "ban": [
+        "x_k_scrolllaw"
+      ],
+      "reason": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence.",
+      "reasonsByImage": {
+        "x_k_scrolllaw": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence."
+      }
+    },
+    "g9:english:8-1:t1": {
+      "ban": [
+        "x_k_scrolllaw"
+      ],
+      "reason": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence.",
+      "reasonsByImage": {
+        "x_k_scrolllaw": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence."
+      }
+    },
+    "g9:english:8-1:t4": {
+      "ban": [
+        "x_k_scrolllaw"
+      ],
+      "reason": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence.",
+      "reasonsByImage": {
+        "x_k_scrolllaw": "This decorative scroll contains no readable poem, stanza, rhyme, speaker or book example. It adds no instructional information to this exact poetry/reading page; retain the written examples rather than presenting the scroll as evidence."
+      }
+    },
+    "g7:agriculture-nutrition:1-1:t2": {
+      "ban": [
+        "x_ph7_agri_laundry",
+        "x_ag7_treehole"
+      ],
+      "reason": "This photograph shows washing clothes, not safe wastewater disposal, recycling or soil-pollution control. The compost and soil-care illustrations carry the actual teaching purpose. The illustration is a seedling planting hole, not the soak pit described for safe wastewater disposal; do not imply these structures are interchangeable.",
+      "reasonsByImage": {
+        "x_ph7_agri_laundry": "This photograph shows washing clothes, not safe wastewater disposal, recycling or soil-pollution control. The compost and soil-care illustrations carry the actual teaching purpose.",
+        "x_ag7_treehole": "The illustration is a seedling planting hole, not the soak pit described for safe wastewater disposal; do not imply these structures are interchangeable."
+      }
+    },
+    "g7:agriculture-nutrition:1-2:t1": {
+      "ban": [
+        "x_ag7_treegrow"
+      ],
+      "reason": "The generic fruit-tree icon does not demonstrate collecting runoff or a retention ditch/pit. Retain the actual runoff illustrations rather than this redundant tree icon.",
+      "reasonsByImage": {
+        "x_ag7_treegrow": "The generic fruit-tree icon does not demonstrate collecting runoff or a retention ditch/pit. Retain the actual runoff illustrations rather than this redundant tree icon."
+      }
+    },
+    "g7:agriculture-nutrition:1-2:t2": {
+      "ban": [
+        "x_ag7_soilcare"
+      ],
+      "reason": "The healthy-soil roots/worm icon does not show constructing a contour ditch, its lower bank, or a water-retention pit; it is not a construction diagram.",
+      "reasonsByImage": {
+        "x_ag7_soilcare": "The healthy-soil roots/worm icon does not show constructing a contour ditch, its lower bank, or a water-retention pit; it is not a construction diagram."
+      }
+    },
+    "g7:agriculture-nutrition:1-2:t3": {
+      "ban": [
+        "x_pttoolcare",
+        "x_ag7_treehole"
+      ],
+      "reason": "A toolbox/tool-care icon does not show establishing crops beside retention structures or repairing their banks. It adds no information to this lesson's actual tasks. The tree-planting hole does not depict banana, sugarcane, Napier grass or arrowroot beside a retention structure; remove the misleading substitute.",
+      "reasonsByImage": {
+        "x_pttoolcare": "A toolbox/tool-care icon does not show establishing crops beside retention structures or repairing their banks. It adds no information to this lesson's actual tasks.",
+        "x_ag7_treehole": "The tree-planting hole does not depict banana, sugarcane, Napier grass or arrowroot beside a retention structure; remove the misleading substitute."
+      }
+    },
+    "g7:agriculture-nutrition:1-3:t2": {
+      "ban": [
+        "x_ag7_runoff",
+        "x_ag7_veggiesteam"
+      ],
+      "reason": "Rainfall flowing down a slope is unrelated to washing vegetables under clean running water. This is a running-water/runoff word-sense mismatch. This topic teaches handling, washing and cutting vegetables before cooking. The steaming-pot icon does not show those actions; retain the actual vegetable-washing illustration here and the pot in the cooking topic.",
+      "reasonsByImage": {
+        "x_ag7_runoff": "Rainfall flowing down a slope is unrelated to washing vegetables under clean running water. This is a running-water/runoff word-sense mismatch.",
+        "x_ag7_veggiesteam": "This topic teaches handling, washing and cutting vegetables before cooking. The steaming-pot icon does not show those actions; retain the actual vegetable-washing illustration here and the pot in the cooking topic."
+      }
+    },
+    "g7:agriculture-nutrition:1-4:t1": {
+      "ban": [
+        "x_animals"
+      ],
+      "reason": "The farm birds, sheep and fish-pond icon does not demonstrate trees providing wildlife habitat. Retain the actual tree and bird-nest illustrations, which show the stated benefit.",
+      "reasonsByImage": {
+        "x_animals": "The farm birds, sheep and fish-pond icon does not demonstrate trees providing wildlife habitat. Retain the actual tree and bird-nest illustrations, which show the stated benefit."
+      }
+    },
+    "g7:agriculture-nutrition:1-4:t2": {
+      "ban": [
+        "x_seedling"
+      ],
+      "reason": "The photograph shows bean seedlings, not tree seedlings or woody cuttings. The lesson already has its own tree-planting illustration; this crop photograph is an unnecessary substitute.",
+      "reasonsByImage": {
+        "x_seedling": "The photograph shows bean seedlings, not tree seedlings or woody cuttings. The lesson already has its own tree-planting illustration; this crop photograph is an unnecessary substitute."
+      }
+    },
+    "g7:agriculture-nutrition:1-4:t3": {
+      "ban": [
+        "x_pttoolcare"
+      ],
+      "reason": "A toolbox/tool-maintenance icon does not show watering, mulching, weeding, guarding or replacing young trees. Keep the actual tree-care illustrations.",
+      "reasonsByImage": {
+        "x_pttoolcare": "A toolbox/tool-maintenance icon does not show watering, mulching, weeding, guarding or replacing young trees. Keep the actual tree-care illustrations."
+      }
+    },
+    "g9:integrated-science:2-4:t5": {
+      "ban": [
+        "x_arrowcycle",
+        "x_bean"
+      ],
+      "reason": "Loose harvested bean seeds do not show root nodules, nitrogen-fixing bacteria or any nitrogen-cycle pathway. The new complete labelled cycle diagram supplies the actual teaching information.",
+      "replacements": {
+        "x_arrowcycle": "pic:reviewed-nitrogen-cycle"
+      },
+      "reasonsByImage": {
+        "x_bean": "Loose harvested bean seeds do not show root nodules, nitrogen-fixing bacteria or any nitrogen-cycle pathway. The new complete labelled cycle diagram supplies the actual teaching information."
+      }
+    },
+    "g9:integrated-science:2-4:t4": {
+      "ban": [
+        "x_interdep"
+      ],
+      "reason": "The icon shows human social connections around a globe, not plants, animals, decomposers and abiotic factors in an ecosystem. It does not demonstrate the ecological relationships this topic teaches.",
+      "reasonsByImage": {
+        "x_interdep": "The icon shows human social connections around a globe, not plants, animals, decomposers and abiotic factors in an ecosystem. It does not demonstrate the ecological relationships this topic teaches."
+      }
+    },
+    "g8:creative-arts-sports:1-2:t3": {
+      "ban": [
+        "ld_heart"
+      ],
+      "reason": "This fitness outcome teaches endurance, agility and counting pulse, not identifying internal heart chambers and vessels. The detailed anatomy figure does not show the described movement or pulse-counting technique.",
+      "reasonsByImage": {
+        "ld_heart": "This fitness outcome teaches endurance, agility and counting pulse, not identifying internal heart chambers and vessels. The detailed anatomy figure does not show the described movement or pulse-counting technique."
+      }
+    },
+    "g9:creative-arts:2-3:t4": {
+      "ban": [
+        "ld_heart"
+      ],
+      "reason": "The lesson teaches balanced starts, arm swing, stride, pacing and breathing technique. An internal heart-parts diagram does not demonstrate these actions.",
+      "reasonsByImage": {
+        "ld_heart": "The lesson teaches balanced starts, arm swing, stride, pacing and breathing technique. An internal heart-parts diagram does not demonstrate these actions."
+      }
+    },
+    "g9:integrated-science:2-4:t1": {
+      "ban": [
+        "ld_frog",
+        "ld_insect"
+      ],
+      "reason": "This outcome explains biotic and abiotic environmental factors, not frog anatomy. Remove the unrelated copy-and-label exercise and use an environmental-factors illustration instead. Naming a grasshopper's anatomical parts is outside this environmental-factors explanation. Replace the unrelated drawing exercise with a diagram aligned to living and non-living factors.",
+      "reasonsByImage": {
+        "ld_frog": "This outcome explains biotic and abiotic environmental factors, not frog anatomy. Remove the unrelated copy-and-label exercise and use an environmental-factors illustration instead.",
+        "ld_insect": "Naming a grasshopper's anatomical parts is outside this environmental-factors explanation. Replace the unrelated drawing exercise with a diagram aligned to living and non-living factors."
+      }
+    },
+    "g9:integrated-science:2-4:t3": {
+      "ban": [
+        "x_fish"
+      ],
+      "reasonsByImage": {
+        "x_fish": "The actual card explains invasive water hyacinth and Nile perch in freshwater Lake Victoria. This photograph shows marine fish on a coral reef, not the named organisms or freshwater setting; remove it rather than implying it depicts that example."
+      },
+      "reason": "The actual card explains invasive water hyacinth and Nile perch in freshwater Lake Victoria. This photograph shows marine fish on a coral reef, not the named organisms or freshwater setting; remove it rather than implying it depicts that example."
+    },
+    "g9:social-studies:1-2:t6": {
+      "ban": [
+        "x_staff"
+      ],
+      "reasonsByImage": {
+        "x_staff": "The lesson discusses school administration, counselling, school nurses and limited staffing. This picture is musical notation: the shared word staff does not make a music staff relevant to school support systems. Remove this placement; retain the explanation and relevant teaching structures."
+      },
+      "reason": "The lesson discusses school administration, counselling, school nurses and limited staffing. This picture is musical notation: the shared word staff does not make a music staff relevant to school support systems. Remove this placement; retain the explanation and relevant teaching structures."
+    },
+    "g9:social-studies:1-2:t2": {
+      "ban": [
+        "x_k_network"
+      ],
+      "reasonsByImage": {
+        "x_k_network": "The surrounding text explains confidentiality, limited access, staff shortages, stigma and wrong advice. The picture only shows a heart linked to generic people and illustrates none of these challenges; remove this decorative placement while preserving the challenge explanations."
+      },
+      "reason": "The surrounding text explains confidentiality, limited access, staff shortages, stigma and wrong advice. The picture only shows a heart linked to generic people and illustrates none of these challenges; remove this decorative placement while preserving the challenge explanations."
+    },
+    "g9:social-studies:1-2:t3": {
+      "ban": [
+        "x_k_problem"
+      ],
+      "reasonsByImage": {
+        "x_k_problem": "A large question mark beside two people adds no instructional information to the solutions lesson. The authored challenge-to-solution table supplies the relevant visual explanation; remove the generic decorative icon."
+      },
+      "reason": "A large question mark beside two people adds no instructional information to the solutions lesson. The authored challenge-to-solution table supplies the relevant visual explanation; remove the generic decorative icon."
+    },
+    "g9:social-studies:1-1:t1": {
+      "ban": [
+        "x_careers"
+      ],
+      "reasonsByImage": {
+        "x_careers": "The actual artwork is a landscape painting with animals and rocks, not senior-school pathways or careers. The lesson's authored three-pathway diagram is the relevant visual; remove this unrelated photograph."
+      },
+      "reason": "The actual artwork is a landscape painting with animals and rocks, not senior-school pathways or careers. The lesson's authored three-pathway diagram is the relevant visual; remove this unrelated photograph."
+    },
+    "g9:social-studies:1-1:t2": {
+      "ban": [
+        "x_people"
+      ],
+      "reasonsByImage": {
+        "x_people": "The posed group photograph does not show Social Sciences tracks, subjects, requirements or careers. The track diagram and accessible subject table carry the instructional comparison; remove the unrelated generic group photo."
+      },
+      "reason": "The posed group photograph does not show Social Sciences tracks, subjects, requirements or careers. The track diagram and accessible subject table carry the instructional comparison; remove the unrelated generic group photo."
+    },
+    "g9:social-studies:2-1:t1": {
+      "ban": [
+        "x_k_problem"
+      ],
+      "reasonsByImage": {
+        "x_k_problem": "A generic question mark does not show any of the named community problems or how to identify one; retain the problem-statement instructions and examples."
+      },
+      "reason": "A generic question mark does not show any of the named community problems or how to identify one; retain the problem-statement instructions and examples."
+    },
+    "g9:social-studies:2-1:t2": {
+      "ban": [
+        "x_k_problem"
+      ],
+      "reasonsByImage": {
+        "x_k_problem": "The question-mark icon does not compare solutions, feasibility or stakeholders; it adds no instructional information to this explanation."
+      },
+      "reason": "The question-mark icon does not compare solutions, feasibility or stakeholders; it adds no instructional information to this explanation."
+    },
+    "g9:social-studies:2-1:t3": {
+      "ban": [
+        "x_checklist"
+      ],
+      "reasonsByImage": {
+        "x_checklist": "The blank generic checklist does not contain the project activities, people, dates or resources. Retain the actual authored project-plan table instead."
+      },
+      "reason": "The blank generic checklist does not contain the project activities, people, dates or resources. Retain the actual authored project-plan table instead."
+    },
+    "g9:social-studies:2-1:t4": {
+      "ban": [
+        "x_checklist"
+      ],
+      "reasonsByImage": {
+        "x_checklist": "The generic checklist shows no implementation activity, protective equipment, team role or project record. It is decorative here."
+      },
+      "reason": "The generic checklist shows no implementation activity, protective equipment, team role or project record. It is decorative here."
+    },
+    "g9:social-studies:2-1:t5": {
+      "ban": [
+        "x_k_writing"
+      ],
+      "reasonsByImage": {
+        "x_k_writing": "The blank notepad icon does not show the required project-report structure or a model report and is not a worked diagram for the report question."
+      },
+      "reason": "The blank notepad icon does not show the required project-report structure or a model report and is not a worked diagram for the report question."
+    },
+    "g9:social-studies:2-1:t6": {
+      "ban": [
+        "x_people"
+      ],
+      "reasonsByImage": {
+        "x_people": "A posed group portrait does not demonstrate sharing project roles, listening or collaborative community work. Remove the unrelated photograph."
+      },
+      "reason": "A posed group portrait does not demonstrate sharing project roles, listening or collaborative community work. Remove the unrelated photograph."
+    },
+    "g9:social-studies:2-1:t7": {
+      "ban": [
+        "x_k_problem",
+        "x_tv"
+      ],
+      "reasonsByImage": {
+        "x_k_problem": "The generic question mark shows neither the motorcycle-safety example nor the tree-nursery plan and is not a worked diagram for either.",
+        "x_tv": "A photograph of an old television is incidental to a list of information sources; it does not illustrate the community research process or the road-safety project being taught."
+      },
+      "reason": "A photograph of an old television is incidental to a list of information sources; it does not illustrate the community research process or the road-safety project being taught."
+    },
+    "g9:social-studies:3-1:t1": {
+      "ban": [
+        "x_handaxe"
+      ],
+      "reason": "The original asset source identifies a Neolithic/Bronze Age scraper reused from a polished axe head, not the Early Stone Age handaxe being taught. Use the reviewed pointed, flaked handaxe schematic with accurate label endpoints.",
+      "replacements": {
+        "x_handaxe": "x_review_handaxe"
+      }
+    },
+    "g9:social-studies:3-1:t2": {
+      "ban": [
+        "x_handaxe",
+        "x_bone"
+      ],
+      "reason": "The image shows anatomical hip/femoral bone surfaces, not a bone tool, harpoon or tool-making sequence. Remove this misleading picture from Stone Age tools and their improvement examples.",
+      "replacements": {
+        "x_handaxe": "x_review_handaxe"
+      },
+      "reasonsByImage": {
+        "x_bone": "The image shows anatomical hip/femoral bone surfaces, not a bone tool, harpoon or tool-making sequence. Remove this misleading picture from Stone Age tools and their improvement examples."
+      }
+    },
+    "g9:social-studies:3-1:t3": {
+      "ban": [
+        "x_handaxe"
+      ],
+      "reason": "The original asset source identifies a Neolithic/Bronze Age scraper reused from a polished axe head, not the Early Stone Age handaxe being taught. Use the reviewed pointed, flaked handaxe schematic with accurate label endpoints.",
+      "replacements": {
+        "x_handaxe": "x_review_handaxe"
+      }
+    },
+    "g9:social-studies:3-1:t4": {
+      "ban": [
+        "x_handaxe",
+        "x_claypot"
+      ],
+      "reason": "The modern buffet bowl with food and metal spoons adds no distinct information beside the retained clear clay-pot illustration of continuing pottery use. Remove the redundant food-service photograph from the heritage discussion.",
+      "replacements": {
+        "x_handaxe": "x_review_handaxe"
+      },
+      "reasonsByImage": {
+        "x_claypot": "The modern buffet bowl with food and metal spoons adds no distinct information beside the retained clear clay-pot illustration of continuing pottery use. Remove the redundant food-service photograph from the heritage discussion."
+      }
+    },
+    "g9:social-studies:3-2:t1": {
+      "ban": [
+        "x_calendar"
+      ],
+      "reasonsByImage": {
+        "x_calendar": "A modern printed September-November 2007 wall calendar does not demonstrate reading the Sun, Moon or stars to make indigenous calendars; remove this misleading substitution."
+      },
+      "reason": "A modern printed September-November 2007 wall calendar does not demonstrate reading the Sun, Moon or stars to make indigenous calendars; remove this misleading substitution."
+    },
+    "g9:social-studies:3-2:t2": {
+      "ban": [
+        "x_maize",
+        "x_tree",
+        "x_fish",
+        "ld_terrace"
+      ],
+      "reasonsByImage": {
+        "x_maize": "The photograph shows cooked maize cobs, not crop rotation, intercropping, seed saving or granary storage. It does not illustrate the farming practices being explained.",
+        "x_tree": "A solitary tree standing in water does not illustrate sacred groves, protected forests, totem rules or seasonal conservation; remove the unrelated photograph.",
+        "x_fish": "The coral-reef fish photograph illustrates none of the conservation practices or seasonal fishing restrictions in this worked answer; retain the explanation and relevant conservation diagrams.",
+        "ld_terrace": "The revision farming explanation concerns rotation, intercropping, seed saving and granaries. The extra terrace copy drawing does not demonstrate those methods; its crop label points to a bed and the drain and slope labels point to features that are not drawn. Remove this unnecessary placement rather than retaining an inaccurate labelled illustration."
+      },
+      "reason": "The revision farming explanation concerns rotation, intercropping, seed saving and granaries. The extra terrace copy drawing does not demonstrate those methods; its crop label points to a bed and the drain and slope labels point to features that are not drawn. Remove this unnecessary placement rather than retaining an inaccurate labelled illustration."
+    },
+    "g9:social-studies:3-2:t3": {
+      "ban": [
+        "x_oldnew"
+      ],
+      "reasonsByImage": {
+        "x_oldnew": "The picture is explicitly Old Testament/New Testament Bible books, not indigenous versus modern knowledge. The shared words old/new produced a false match; retain the actual comparison table."
+      },
+      "reason": "The picture is explicitly Old Testament/New Testament Bible books, not indigenous versus modern knowledge. The shared words old/new produced a false match; retain the actual comparison table."
+    },
+    "g9:social-studies:3-3:t1": {
+      "ban": [
+        "x_raincloud",
+        "x_k_moneybag"
+      ],
+      "reasonsByImage": {
+        "x_raincloud": "A photograph of overcast clouds does not show the floods, drought or damaged livelihoods discussed as natural causes of poverty.",
+        "x_k_moneybag": "The generic full money bag does not demonstrate the economic, social, political or natural causes of poverty, and reduces a multidimensional definition to a decorative cash symbol. Remove it rather than reusing it beside conflict and natural-disaster explanations."
+      },
+      "reason": "The generic full money bag does not demonstrate the economic, social, political or natural causes of poverty, and reduces a multidimensional definition to a decorative cash symbol. Remove it rather than reusing it beside conflict and natural-disaster explanations."
+    },
+    "g9:social-studies:3-3:t2": {
+      "ban": [
+        "x_soil"
+      ],
+      "reasonsByImage": {
+        "x_soil": "The intact topsoil/subsoil/rock profile does not illustrate overgrazing, soil erosion, overfishing, resource depletion or their effect on income. Remove this false contextual match."
+      },
+      "reason": "The intact topsoil/subsoil/rock profile does not illustrate overgrazing, soil erosion, overfishing, resource depletion or their effect on income. Remove this false contextual match."
+    },
+    "g9:social-studies:3-3:t3": {
+      "ban": [
+        "x_maize",
+        "x_people"
+      ],
+      "reasonsByImage": {
+        "x_maize": "The cooked-maize photograph does not show seed support, agricultural advice, social protection or any government poverty-reduction measure.",
+        "x_people": "The posed group portrait depicts none of the named poverty-reduction programmes, income-generating activities or resource-use practices."
+      },
+      "reason": "The posed group portrait depicts none of the named poverty-reduction programmes, income-generating activities or resource-use practices."
+    },
+    "g9:social-studies:3-3:t4": {
+      "ban": [
+        "x_people"
+      ],
+      "reasonsByImage": {
+        "x_people": "The generic group portrait does not demonstrate improvements in schooling, health, peace or living standards; it adds no instructional information to the explanation."
+      },
+      "reason": "The generic group portrait does not demonstrate improvements in schooling, health, peace or living standards; it adds no instructional information to the explanation."
+    },
+    "g9:social-studies:3-4:t2": {
+      "ban": [
+        "ld_kenya_map"
+      ],
+      "reasonsByImage": {
+        "ld_kenya_map": "A labelled topographical map does not explain age-sex structure or the demographic factors being compared with Germany. Remove the unrelated draw-map detour."
+      },
+      "reason": "A labelled topographical map does not explain age-sex structure or the demographic factors being compared with Germany. Remove the unrelated draw-map detour."
+    },
+    "g9:social-studies:3-4:t4": {
+      "ban": [
+        "x_workers"
+      ],
+      "reasonsByImage": {
+        "x_workers": "The historical excavation/work-site photograph does not show population age groups, dependency or how services are allocated. It is not an illustration of the demographic workforce being discussed."
+      },
+      "reason": "The historical excavation/work-site photograph does not show population age groups, dependency or how services are allocated. It is not an illustration of the demographic workforce being discussed."
+    },
+    "g9:social-studies:4-1:t2": {
+      "ban": [
+        "x_k_mapenlarge"
+      ],
+      "reason": "The old picture stretches the map more vertically than horizontally. The corrected diagram reuses the identical feature path at uniform scales 50 and 100, with square cells in both grids; the linear enlargement factor is exactly two in both directions.",
+      "replacements": {
+        "x_k_mapenlarge": "x_review_map_enlargement"
+      }
+    },
+    "g9:social-studies:4-2:t6": {
+      "ban": [
+        "ld_rift_valley",
+        "ld_earth_layers"
+      ],
+      "reason": "Concentric Earth layers do not illustrate the fault-type mechanisms; retain the reviewed normal/reverse/strike-slip comparison instead.",
+      "replacements": {
+        "ld_rift_valley": "pic:reviewed-fault-types"
+      },
+      "reasonsByImage": {
+        "ld_earth_layers": "Concentric Earth layers do not illustrate the fault-type mechanisms; retain the reviewed normal/reverse/strike-slip comparison instead."
+      }
+    },
+    "g9:social-studies:4-2:t1": {
+      "ban": [
+        "ld_volcano"
+      ],
+      "reasonsByImage": {
+        "ld_volcano": "The old volcano copy page was unrelated to the vertical/horizontal movement explanation and its missing-feature drawing has been replaced at the volcanic-landform explanation; do not regenerate this misplaced copy."
+      },
+      "reason": "The old volcano copy page was unrelated to the vertical/horizontal movement explanation and its missing-feature drawing has been replaced at the volcanic-landform explanation; do not regenerate this misplaced copy."
+    },
+    "g9:social-studies:4-2:t3": {
+      "ban": [
+        "ld_volcano",
+        "x_fault",
+        "ld_rift_valley"
+      ],
+      "reasonsByImage": {
+        "ld_volcano": "A volcano section is not a faulting illustration. The corrected volcano section belongs at the volcanic-landform explanation, not the rift/faulting topic.",
+        "ld_rift_valley": "Use the reviewed normal-fault section with explicit fault planes, displaced beds and scarp leaders. Prevent the older generic picture from returning through gallery fallbacks."
+      },
+      "reason": "Use the reviewed normal-fault section with explicit fault planes, displaced beds and scarp leaders. Prevent the older generic picture from returning through gallery fallbacks.",
+      "replacements": {
+        "x_fault": "pic:reviewed-normal-fault"
+      }
+    },
+    "g9:social-studies:4-2:t2": {
+      "ban": [
+        "ld_earth_layers"
+      ],
+      "reasonsByImage": {
+        "ld_earth_layers": "Earth-layer rings do not illustrate continental drift or plate motion. The reviewed Pangaea reconstruction and three plate-boundary examples now accompany the exact explanations in both apps. Prevent the unrelated layer drawing from being regenerated here."
+      },
+      "reason": "Earth-layer rings do not illustrate continental drift or plate motion. The reviewed Pangaea reconstruction and three plate-boundary examples now accompany the exact explanations in both apps. Prevent the unrelated layer drawing from being regenerated here."
+    },
+    "g9:social-studies:4-2:t4": {
+      "ban": [
+        "ld_rift_valley"
+      ],
+      "reasonsByImage": {
+        "ld_rift_valley": "This topic teaches human benefits, dangers and precautions, not the faulting mechanism. Repeating a generic normal-fault diagram and an unrelated copy-drawing page does not explain those effects or depict the named lake. Keep mechanism diagrams in the formation topics and retain the complete effects and answers here."
+      },
+      "reason": "This topic teaches human benefits, dangers and precautions, not the faulting mechanism. Repeating a generic normal-fault diagram and an unrelated copy-drawing page does not explain those effects or depict the named lake. Keep mechanism diagrams in the formation topics and retain the complete effects and answers here."
+    },
+    "g9:social-studies:4-2:t5": {
+      "ban": [
+        "ld_rift_valley"
+      ],
+      "reasonsByImage": {
+        "ld_rift_valley": "The reviewed fault-landform example replaces the old generic rift picture; retain only the explicit example where its context supports it."
+      },
+      "reason": "The reviewed fault-landform example replaces the old generic rift picture; retain only the explicit example where its context supports it."
+    },
+    "g9:social-studies:4-2:t7": {
+      "ban": [
+        "ld_rift_valley"
+      ],
+      "reasonsByImage": {
+        "ld_rift_valley": "The topic now has distinct tension, compression and anticlinal-arching stages. Do not restore one generic normal-fault image as a substitute for all three explanations."
+      },
+      "reason": "The topic now has distinct tension, compression and anticlinal-arching stages. Do not restore one generic normal-fault image as a substitute for all three explanations."
+    }
+  }
+}

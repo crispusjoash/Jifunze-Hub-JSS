@@ -1186,10 +1186,10 @@ def steps_flow(q, steps, ans):
     n = len(lines); bh = min(60, 300 // n); gap = min(30, (330 - n * bh) // max(1, n - 1)) if n > 1 else 0
     y0 = 150; st_ = []
     for i, l in enumerate(lines):
-        txt = l if len(l) <= 46 else l[:44].rsplit(' ', 1)[0] + ' …'
+        txt = l
         y = y0 + i * (bh + gap)
         st_.append(('Step %d. %s' % (i + 1, l[:200]), [BX(260, y, 760, bh, COL[i % 4]), W(txt, 640, y + bh * 0.68, s=30 if len(txt) < 40 else 26, c=COL[i % 4], k='center')] + ([AR((640, y - gap), (640, y), WH, width=3)] if i and gap > 8 else [])))
-    st_.append(('So the answer is %s.' % ans[:150], [W('answer: ' + (ans if len(ans) < 40 else ans[:38] + '…'), 640, y0 + n * (bh + gap) + 30, s=34, c=GR, k='center')]))
+    st_.append(('So the answer is %s.' % ans, [W('answer: ' + ans, 640, y0 + n * (bh + gap) + 30, s=34, c=GR, k='center')]))
     return autofit(seq('The working step by step', st_))
 
 def read_all(grade, mid, t, q, steps, ans):

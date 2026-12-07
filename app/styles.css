@@ -47,6 +47,16 @@ html,body { margin:0; height:100%; background:var(--dark); overflow:hidden; font
 .card ul { margin:0; padding-left:22px; } .card li { margin:9px 0; opacity:0; animation:fadeup .5s forwards; } @keyframes fadeup { from { opacity:0; transform:translateY(8px);} to { opacity:1; transform:none; } }
 
 .panel { position:absolute; left:26px; top:18px; width:700px; max-height:470px; overflow:auto; background:rgba(255,255,255,.96); border:3px solid var(--purple); border-radius:14px; padding:16px 20px; z-index:2; animation:fadein .4s both; } .panel h2 { margin:0 0 6px; color:var(--purple); font-size:calc(21px * var(--fs)); } .panel p { margin:4px 0 12px; color:#444; }
+.panel > .activity-prompt {
+  margin: 6px 0 14px;
+  max-inline-size: 76ch;
+  color: #2e2241;
+  font-size: calc(clamp(18px, 1.75vw, 22px) * var(--fs, 1) * var(--activity-prompt-scale, 1));
+  font-weight: 500;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+
 .grid { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; } .flip { height:112px; perspective:700px; cursor:pointer; } .flip .in { position:relative; width:100%; height:100%; transition:transform .5s; transform-style:preserve-3d; } .flip.on .in { transform:rotateY(180deg); }
 .face { position:absolute; inset:0; backface-visibility:hidden; display:flex; align-items:center; justify-content:center; text-align:center; padding:8px; border-radius:12px; font-weight:600; font-size:calc(14.5px * var(--fs)); } .face.f { background:var(--purple); color:#fff; font-size:calc(18px * var(--fs)); } .face.b { background:var(--amber); color:#2a1a00; transform:rotateY(180deg); }
 .cols { display:grid; grid-template-columns:1fr 1fr; gap:22px; } .chip { background:#fff; border:2px solid var(--purple); border-radius:10px; padding:9px 12px; margin:7px 0; cursor:pointer; font-size:calc(14.5px * var(--fs)); } .chip:hover { background:#f5effb; } .chip.sel { background:var(--amber); } .chip.done { background:#e7f6ec; border-color:var(--good); cursor:default; } .chip.shake { animation:shake .3s; } @keyframes shake { 25% { transform:translateX(-6px);} 75% { transform:translateX(6px);} }

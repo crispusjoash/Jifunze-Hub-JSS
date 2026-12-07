@@ -23,15 +23,15 @@ WORKED[(K9, '1-1', 6)] = [
  ('State two duties and two rights of an employee.', [('Duties: work diligently, obey lawful instructions', 'Responsibilities.'), ('Rights: fair pay, safe conditions', 'Entitlements.')], 'Diligence and obedience; fair pay and safety.')]
 WORKED[(K9, '1-1', 7)] = [
  ('Workers have not been paid for three months. Apply Christian teaching on wages (James 5:4; Leviticus 19:13).', [('Withholding wages is condemned (James 5:4)', 'God hears workers\' cries.'), ('Talk to the employer first', 'Dialogue.'), ('If ignored, use the union or labour office', 'Lawful steps.')], 'Pay wages on time; resolve peacefully.'),
- ('Why do Christians oppose child labour?', [('Children need school and play (Mark 10:14)', 'Protection.'), ('It harms health and education', 'Effects.')], 'It denies children their rights.')]
+ ('Why do Christians oppose child labour?', [('Children need school and play (Mark 10:14)', 'Protection.'), ('It harms health and education', '')], 'It denies children their rights.')]
 
 # ---- 2.1 Christian moral values
 WORKED[(K9, '2-1', 1)] = [
  ('Name four Christian moral values a young person should uphold.', [('Honesty', 'Truthfulness.'), ('Self-control', 'Master desires.'), ('Respect and responsibility', 'Right living.')], 'Honesty, self-control, respect, responsibility.'),
- ('Link the value of self-control to Galatians 5:22-23.', [('Self-control is a fruit of the Spirit', 'Gal 5:23.'), ('It helps us avoid temptation', 'Use.')], 'Self-control is a fruit of the Spirit.')]
+ ('Link the value of self-control to Galatians 5:22-23.', [('Self-control is a fruit of the Spirit', 'Gal 5:23.'), ('It helps us avoid temptation', '')], 'Self-control is a fruit of the Spirit.')]
 WORKED[(K9, '2-1', 2)] = [
  ('State sexual practices forbidden in the Bible.', [('Adultery (Exod 20:14) and fornication (1 Cor 6:18)', 'Outside marriage.'), ('Incest (Lev 18) and prostitution', 'Forbidden relations.')], 'Adultery, fornication, incest and prostitution.'),
- ('Why does the Bible forbid these acts?', [('Our body is the temple of the Holy Spirit (1 Cor 6:19)', 'Respect.'), ('They harm people and families', 'Effects.')], 'To protect people and honour God.')]
+ ('Why does the Bible forbid these acts?', [('Our body is the temple of the Holy Spirit (1 Cor 6:19)', 'Respect.'), ('They harm people and families', '')], 'To protect people and honour God.')]
 WORKED[(K9, '2-1', 3)] = [
  ('A boy is pressed by friends to watch pornography. Apply life skills.', [('Assertiveness: say no firmly', 'Skill.'), ('Decision making: think of the effects', 'Skill.'), ('Seek help from a counsellor or pastor', 'Support.')], 'Say no, think ahead and seek help.'),
  ('Name three life skills for sexual purity.', [('Assertiveness', 'Say no.'), ('Self-esteem', 'Worth.'), ('Critical thinking', 'Resist media influence.')], 'Assertiveness, self-esteem, critical thinking.')]
@@ -178,7 +178,7 @@ WORKED[(K9, '4-2', 4)] = [
 
 # ---- 5.1 Courtship and marriage
 WORKED[(K9, '5-1', 1)] = [
- ('State three causes and three consequences of early marriage.', [('Causes: poverty, culture, peer pressure', 'Why.'), ('Consequences: dropping out, early pregnancy, health risks', 'Effects.')], 'Poverty, culture and pressure; dropout, pregnancy and risk.'),
+ ('State three causes and three consequences of early marriage.', [('Causes: poverty, culture, peer pressure', ''), ('Consequences: dropping out, early pregnancy, health risks', '')], '<div class="complete-answer"><h4>Causes of early marriage</h4><ul><li><strong>Poverty:</strong> Financial hardship can put pressure on families to arrange early marriages.</li><li><strong>Cultural pressure:</strong> Some customs encourage marriage at a young age.</li><li><strong>Peer pressure:</strong> Young people may feel pressured to marry because their friends are doing so.</li></ul><h4>Consequences of early marriage</h4><ul><li><strong>Dropping out of school:</strong> A learner may leave school to take on family responsibilities.</li><li><strong>Early pregnancy:</strong> Marriage can lead to pregnancy before a young person is ready for parenthood.</li><li><strong>Health risks:</strong> Pregnancy and childbirth at a young age can put a mother\'s health at risk.</li></ul></div>'),
  ('Give a Christian response to a family that wants to marry off a 14-year-old.', [('Remind them every child has a right to education', 'Rights.'), ('Seek help from the church and chief', 'Action.')], 'Protect the child and report.')]
 WORKED[(K9, '5-1', 2)] = [
  ('Name moral values and life skills that help avoid early marriage.', [('Self-control and respect', 'Values.'), ('Assertiveness and decision making', 'Skills.')], 'Self-control, assertiveness and decision making.'),
@@ -235,5 +235,5 @@ WORKED[(K9, '5-4', 2)] = [
  ('How did love of money hinder the rich young man? (Mark 10:17-27)', [('He kept the commandments', 'Good.'), ('Jesus told him to sell and give to the poor', 'Test.'), ('He went away sad because he had great wealth', 'Hindrance.')], 'His wealth stopped him from following Jesus.'),
  ('Which verse says it is hard for the rich to enter the kingdom?', [('Mark 10:25: a camel through the eye of a needle', 'Image.')], 'Mark 10:25.')]
 WORKED[(K9, '5-4', 3)] = [
- ('State three causes and three remedies of poverty.', [('Causes: unemployment, corruption, drought', 'Why.'), ('Remedies: skills training, fair government, small businesses', 'Solutions.')], 'Fix causes through jobs, honesty and training.'),
+ ('State three causes and three remedies of poverty.', [('Causes: unemployment, corruption, drought', ''), ('Remedies: skills training, fair government, small businesses', 'Solutions.')], 'Fix causes through jobs, honesty and training.'),
  ('A group has Ksh 10 000 to start a business. They save 20% as capital for tools. How much?', [('20% of 10 000 = 2 000', 'Percentage.')], 'Ksh 2 000.')]

@@ -35,7 +35,7 @@ window.buildQuestion = (q, label, o) => {
 async function showCredits() {
   let rows = '';
   try { const log = await (await fetch('../art/licence-log.json')).json(); rows = log.map((e) => `<tr><td>${esc(e.file.split('/').pop())}</td><td>${esc((e.author || 'Unknown').replace(/^(.+?)$/, '$1'))}</td><td>${esc(e.license)}</td><td>${esc(e.source_page.replace('https://', ''))}</td></tr>`).join(''); } catch (_) { rows = '<tr><td colspan="4">Credits list unavailable.</td></tr>'; }
-  overlay(`<h2>Picture credits</h2><p>Characters, scenes and most icons were created for Jifunze Hub with AI image tools and then edited.</p><p>The hazard pictograms, safety signs and photo below are public-domain files from Wikimedia Commons (the photo has been colour-graded and framed).</p><table class="lv" style="color:#FFF4DE"><tr><th>File</th><th>Author</th><th>Licence</th><th>Source</th></tr>${rows}</table>`);
+  overlay(`<h2>Picture credits</h2><p>Characters, scenes and most icons were created for Jifunze Hub with AI image tools and then edited.</p><p>Sourced photographs, safety signs and diagrams have the individual licences listed below. Public-domain and attribution licences are identified separately.</p><table class="lv" style="color:#FFF4DE"><tr><th>File</th><th>Author</th><th>Licence</th><th>Source</th></tr>${rows}</table>`);
 }
 const _courseMenu = courseMenu;
 window.courseMenu = async function () { await _courseMenu(); addCreditsLink(); };

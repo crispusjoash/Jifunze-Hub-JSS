@@ -1205,15 +1205,15 @@
        ],
        "exam": [
         {
-         "q": "Which are application areas of visual programming? (4 marks)<div class=\"rv-opts\"><b>A.</b> Games &nbsp;|&nbsp; <b>B.</b> Interactive stories &nbsp;|&nbsp; <b>C.</b> Animations &nbsp;|&nbsp; <b>D.</b> Quizzes and learning apps &nbsp;|&nbsp; <b>E.</b> Making paper</div>",
-         "a": "Games; Interactive stories; Animations; Quizzes and learning apps."
+         "q": "Which are application areas of visual programming? (4 marks)<div class=\"rv-opts\"><b>A.</b> Quizzes and learning apps &nbsp;|&nbsp; <b>B.</b> Making paper &nbsp;|&nbsp; <b>C.</b> Animations &nbsp;|&nbsp; <b>D.</b> Games &nbsp;|&nbsp; <b>E.</b> Interactive stories</div>",
+         "a": "Quizzes and learning apps; Animations; Games; Interactive stories."
         },
         {
          "q": "True or false? <i>In visual programming you build programs by snapping blocks together</i> (1 mark)",
          "a": "True."
         },
         {
-         "q": "How can a farmer use a visual programming app? (1 mark)<div class=\"rv-opts\"><b>A.</b> As a reminder to water or spray the crops &nbsp;|&nbsp; <b>B.</b> To print money &nbsp;|&nbsp; <b>C.</b> To change the weather</div>",
+         "q": "How can a farmer use a visual programming app? (1 mark)<div class=\"rv-opts\"><b>A.</b> To change a crop's species by pressing a button &nbsp;|&nbsp; <b>B.</b> To set the weather without forecasting it &nbsp;|&nbsp; <b>C.</b> To create money without a farming transaction &nbsp;|&nbsp; <b>D.</b> As a reminder to water or spray the crops</div>",
          "a": "As a reminder to water or spray the crops."
         }
        ]
@@ -1263,18 +1263,23 @@
        "q": "How can a farmer use a visual programming app?",
        "options": [
         {
+         "text": "To create money without a farming transaction",
+         "correct": false
+        },
+        {
+         "text": "To set the weather without forecasting it",
+         "correct": false
+        },
+        {
+         "text": "To change a crop's species by pressing a button",
+         "correct": false
+        },
+        {
          "text": "As a reminder to water or spray the crops",
          "correct": true
-        },
-        {
-         "text": "To print money",
-         "correct": false
-        },
-        {
-         "text": "To change the weather",
-         "correct": false
         }
-       ]
+       ],
+       "optionReview": "814f4c49a651"
       },
       {
        "topic": "Explain the application areas of visual programming software in solving problems",
@@ -3213,8 +3218,8 @@
        ],
        "exam": [
         {
-         "q": "How are applications developed using visual programming software? (3 marks)<div class=\"rv-opts\"><b>A.</b> Plan what the app will do &nbsp;|&nbsp; <b>B.</b> Snap blocks together in a script &nbsp;|&nbsp; <b>C.</b> Test it and fix mistakes &nbsp;|&nbsp; <b>D.</b> Never run it</div>",
-         "a": "Plan what the app will do; Snap blocks together in a script; Test it and fix mistakes."
+         "q": "How are applications developed using visual programming software? (3 marks)<div class=\"rv-opts\"><b>A.</b> Plan what the app will do &nbsp;|&nbsp; <b>B.</b> Test it and fix mistakes &nbsp;|&nbsp; <b>C.</b> Never run it &nbsp;|&nbsp; <b>D.</b> Snap blocks together in a script</div>",
+         "a": "Plan what the app will do; Test it and fix mistakes; Snap blocks together in a script."
         },
         {
          "q": "Complete the sentence: <i>A ______ repeats blocks, and an ______ block decides what to do with an answer.</i> (2 marks)",
@@ -3283,36 +3288,46 @@
        "q": "What is debugging?",
        "options": [
         {
+         "text": "Copying code without testing whether it works",
+         "correct": false
+        },
+        {
          "text": "Finding and fixing mistakes in a program",
          "correct": true
         },
         {
-         "text": "Drawing a picture",
+         "text": "Drawing pictures for a program's background",
          "correct": false
         },
         {
-         "text": "Turning off the computer",
+         "text": "Switching off a computer without checking code",
          "correct": false
         }
-       ]
+       ],
+       "optionReview": "d188a2234d51"
       },
       {
        "topic": "Create an application using visual programming software for solving problems",
        "q": "Which blocks draw a square most simply?",
        "options": [
         {
-         "text": "Pen down, then repeat 4 of: move 100, turn right 90°",
+         "text": "Pen down; move 100 once, then stop the program",
+         "correct": false
+        },
+        {
+         "text": "Pen down; repeat 4: say Hello without moving",
+         "correct": false
+        },
+        {
+         "text": "Pen down; repeat 3: move 100, turn right 120°",
+         "correct": false
+        },
+        {
+         "text": "Pen down; repeat 4: move 100, turn right 90°",
          "correct": true
-        },
-        {
-         "text": "Move 100 once",
-         "correct": false
-        },
-        {
-         "text": "Say Hello four times",
-         "correct": false
         }
-       ]
+       ],
+       "optionReview": "c9e830f9fa0b"
       },
       {
        "topic": "Create an application using visual programming software for solving problems",
@@ -3344,18 +3359,23 @@
        "q": "Which is the correct FIRST step in making an app?",
        "options": [
         {
+         "text": "Choose app colours before deciding its purpose",
+         "correct": false
+        },
+        {
          "text": "Identify the problem the app should solve",
          "correct": true
         },
         {
-         "text": "Share it with everyone",
+         "text": "Share the app with users before planning it",
          "correct": false
         },
         {
-         "text": "Fix the mistakes",
+         "text": "Fix programming errors before any code is written",
          "correct": false
         }
-       ]
+       ],
+       "optionReview": "0ae119bbb148"
       }
      ]
     }
@@ -3422,11 +3442,16 @@
          "ops": [
           {
            "o": "w",
-           "t": "• problem-solving and…",
+           "t": "• problem-solving and logical thinking",
            "x": 90,
            "y": 293,
-           "s": 40,
-           "c": "green"
+           "s": 32,
+           "c": "green",
+           "textRepair": {
+            "from": "• problem-solving and…",
+            "source": "local authored lesson"
+           },
+           "layoutExact": true
           },
           {
            "o": "w",
@@ -3491,11 +3516,16 @@
           },
           {
            "o": "w",
-           "t": "• Share devices and…",
+           "t": "• Share devices and resources fairly",
            "x": 90,
            "y": 239,
-           "s": 40,
-           "c": "blue"
+           "s": 32,
+           "c": "blue",
+           "textRepair": {
+            "from": "• Share devices and…",
+            "source": "local authored lesson"
+           },
+           "layoutExact": true
           }
          ],
          "clear": true
@@ -4101,8 +4131,8 @@
        ],
        "exam": [
         {
-         "q": "Why is visual programming useful in daily life? (3 marks)<div class=\"rv-opts\"><b>A.</b> You can make a tool for your own problem &nbsp;|&nbsp; <b>B.</b> It builds problem-solving skills &nbsp;|&nbsp; <b>C.</b> Anyone can start without typing code &nbsp;|&nbsp; <b>D.</b> It makes devices break</div>",
-         "a": "You can make a tool for your own problem; It builds problem-solving skills; Anyone can start without typing code."
+         "q": "Why is visual programming useful in daily life? (3 marks)<div class=\"rv-opts\"><b>A.</b> You can make a tool for your own problem &nbsp;|&nbsp; <b>B.</b> Anyone can start without typing code &nbsp;|&nbsp; <b>C.</b> It builds problem-solving skills &nbsp;|&nbsp; <b>D.</b> It makes devices break</div>",
+         "a": "You can make a tool for your own problem; Anyone can start without typing code; It builds problem-solving skills."
         },
         {
          "q": "True or false? <i>You should share computers fairly when working in groups</i> (1 mark)",
@@ -4277,19 +4307,24 @@
     "q": "What is a sprite?",
     "options": [
      {
+      "text": "The panel that stores all available code blocks",
+      "correct": false
+     },
+     {
       "text": "The character or object that the blocks control",
       "correct": true
      },
      {
-      "text": "The colour of the stage",
+      "text": "The background on which the characters appear",
       "correct": false
      },
      {
-      "text": "A kind of keyboard",
+      "text": "The list of saved project files on the computer",
       "correct": false
      }
     ],
-    "outcome": "a"
+    "outcome": "a",
+    "optionReview": "10a9c8e7d078"
    },
    {
     "topic": "Explain the application areas of visual programming software in solving problems",
@@ -4339,19 +4374,24 @@
     "q": "How can you draw a square using the fewest blocks?",
     "options": [
      {
+      "text": "Pen down and repeat 3 of: move, turn right 120°",
+      "correct": false
+     },
+     {
+      "text": "Pen down and repeat 4 of: move, turn right 60°",
+      "correct": false
+     },
+     {
+      "text": "Pen up and repeat 4 of: move, turn right 90°",
+      "correct": false
+     },
+     {
       "text": "Pen down and repeat 4 of: move, turn right 90°",
       "correct": true
-     },
-     {
-      "text": "Say Hello",
-      "correct": false
-     },
-     {
-      "text": "Turn left 10°",
-      "correct": false
      }
     ],
-    "outcome": "b"
+    "outcome": "b",
+    "optionReview": "1f06376916dd"
    },
    {
     "topic": "Create an application using visual programming software for solving problems",
@@ -4434,19 +4474,24 @@
     "q": "Which is a way visual programming helps in daily life?",
     "options": [
      {
+      "text": "Replacing every subject with computer games",
+      "correct": false
+     },
+     {
+      "text": "Removing the need to check program results",
+      "correct": false
+     },
+     {
       "text": "Making your own revision quiz or reminder",
       "correct": true
      },
      {
-      "text": "Making your internet slower",
-      "correct": false
-     },
-     {
-      "text": "Avoiding all learning",
+      "text": "Making a device work without any electricity",
       "correct": false
      }
     ],
-    "outcome": "c"
+    "outcome": "c",
+    "optionReview": "e4a67b4e276a"
    },
    {
     "topic": "Embrace the use of visual programming in day-to-day life",

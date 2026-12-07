@@ -8,8 +8,9 @@
   const sync = () => {
     for (const [ctl, owner] of owners) if (!owner.isConnected) { ctl.remove(); owners.delete(ctl); }
     view.querySelectorAll('.vbar2').forEach((ctl) => { if (!ctl.querySelector('.vb-play')) return; const owner = ctl.closest('.scene') || ctl.closest('#view > *') || view.firstElementChild; if (!owner) return; dock.append(ctl); owners.set(ctl, owner); });
-    const fb = view.querySelector('.fsn-bar'), own = b.dataset.text || '', txt = own || (fb ? fb.textContent.trim() : '');
+    const fb=view.querySelector('.fsn-bar'),hint=view.querySelector('.rv-hint'),own=b.dataset.text||'',txt=hint?hint.textContent.trim():own||(fb?fb.textContent.trim():'');
     if (bt.textContent !== txt) bt.textContent = txt;
+    b.classList.toggle('has-board-player',!!dock.querySelector('.bd-ctrl'));
     b.classList.toggle('ready', !!own || !!(fb && fb.classList.contains('ready')));
     b.classList.toggle('on', !!txt || dock.children.length > 0);
   };

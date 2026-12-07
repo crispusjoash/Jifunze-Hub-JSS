@@ -20,9 +20,9 @@ module.exports = (h) => { const { P, O, C, E, R, LN, PG, DASH, T, ARR, LB } = h;
  { key: 'volcano', title: 'A volcano (section)', rx: 'volcano|crater|vent|magma chamber|lava|volcanic mountain|mt kenya was formed', draw: (L) => ({
    layers: [PG('20,250 380,250 380,230 260,120 230,90 170,90 140,120 20,230', '#fff'), PG('170,90 230,90 214,70 186,70', '#fff') + O('M200,250 L200,100', 14), E(200,260,90,24,'#fff') + O('M170,70 C180,40 190,30 186,10 M220,70 C210,40 214,30 220,10', 3) + C(176,20,0)],
    labels: [LB(200,70,300,30,L('Crater'),'r'), LB(200,170,300,150,L('Vent (pipe)'),'r'), LB(200,262,300,284,L('Magma chamber'),'r'), LB(150,130,40,100,L('Layers of lava and ash'),'r'), LB(206,44,300,14,L('Ash cloud'),'r')].map((x) => x) }) },
- { key: 'rift_valley', title: 'A rift valley (faulting)', rx: 'rift valley|faulting|fault line|escarpment|block mountains', draw: (L) => ({
-   layers: [PG('20,90 120,90 160,190 240,190 280,90 380,90 380,250 20,250', '#fff'), O('M120,90 L160,190 M280,90 L240,190', 3), ARR(100,60,60,60,0) + ARR(300,60,340,60,0)],
-   labels: [LB(60,90,10,40,L('Plateau'),'r'), LB(140,140,10,200,L('Fault line'),'r'), LB(200,190,150,240,L('Floor of the valley'),'r'), LB(130,92,100,16,L('Escarpment'),'r'), LB(320,90,330,40,L('Plateau'),'r')].map((x) => x) }) },
+ { key: 'rift_valley', title: 'A rift valley (normal faulting)', rx: 'rift valley|faulting|fault line|escarpment|block mountains', draw: (L) => ({
+   layers: [PG('20,90 120,90 160,190 240,190 280,90 380,90 380,250 20,250', '#fff'), O('M120,90 L160,190 M280,90 L240,190', 3), ARR(40,60,0,60,2) + ARR(360,60,400,60,2)],
+   labels: [LB(60,90,10,40,L('Plateau'),'r'), LB(140,140,10,200,L('Fault line'),'r'), LB(200,190,150,240,L('Floor of the valley'),'r'), LB(124,100,100,16,L('Escarpment'),'r'), LB(320,90,330,40,L('Plateau'),'r'), T(200,288,'Normal-fault rift (schematic; not to scale)','middle',11,false)].map((x) => x) }) },
  { key: 'river_profile', title: 'A river from source to mouth', rx: 'river source|river mouth|tributary|meander|waterfall|river valley|course of a river|delta', draw: (L) => ({
    layers: [O('M30,40 C80,60 80,100 130,110 C180,120 200,90 230,120 C260,150 220,190 260,200 C300,210 330,210 360,260', 6), O('M60,160 C90,140 110,120 130,110', 3) + O('M300,60 C280,100 250,110 230,120', 3), R(40,236,320,10,0) ],
    labels: [LB(30,40,10,16,L('Source'),'r'), LB(80,130,10,200,L('Tributary'),'r'), LB(250,140,330,130,L('Meander'),'r'), LB(360,260,330,284,L('Mouth'),'r')].map((x) => x) }) },
@@ -32,11 +32,18 @@ module.exports = (h) => { const { P, O, C, E, R, LN, PG, DASH, T, ARR, LB } = h;
  { key: 'figure_proportions', title: 'Proportions of the human figure', rx: 'proportion|human figure|figure drawing|head lengths|eight heads|stick figure|gesture drawing', draw: (L) => ({
    layers: [LN(160,20,240,20,2) + [0,1,2,3,4,5,6,7,8].map((i) => LN(160,20 + i * 30,240,20 + i * 30,1.2)).join(''), E(200,50,16,22) + O('M200,72 L200,160 M200,84 L150,140 M200,84 L250,140 M200,160 L176,260 M200,160 L224,260', 5), DASH('M160,20 L160,260') + DASH('M240,20 L240,260')],
    labels: [LB(216,50,290,40,L('Head = 1 unit'),'r'), LB(200,110,290,100,L('Chest (2 units)'),'r'), LB(200,180,290,190,L('Hips (4 units)'),'r'), LB(200,260,290,270,L('Feet (8 units)'),'r')].map((x) => x) }) },
- { key: 'oblique_cube', title: 'Oblique drawing of a cube', rx: 'oblique|oblique projection|oblique drawing|cabinet projection|receding lines|isometric', draw: (L) => ({
-   // two loops through the heart: heart -> lungs -> heart (pulmonary), heart -> body -> heart (systemic)
-   layers: [R(140,16,120,44,8) + T(200,44,L('Lungs'),'middle',15), R(150,118,100,64,8) + LN(200,118,200,182,2) + LN(150,150,250,150,2), R(140,240,120,44,8) + T(200,268,L('Body'),'middle',15),
-     ARR(170,118,170,64,2.5) + ARR(230,62,230,116,2.5) + ARR(170,184,170,236,2.5) + ARR(230,238,230,186,2.5)],
-   labels: [LB(250,150,330,150,L('Heart'),'r'), LB(170,90,40,90,L('Pulmonary circuit'),'r'), LB(170,210,40,210,L('Systemic circuit'),'r'), LB(230,90,300,70,L('Oxygenated blood back to the heart'),'r')].map((x) => x) }) },
+ { key: 'oblique_cube', title: 'Oblique drawing of a cube', rx: 'oblique|oblique projection|oblique drawing|cabinet projection|receding lines', draw: (L) => ({
+   // Cabinet projection: true square front and half-length receding edges at 45 degrees.
+   layers: [R(100,130,140,140,0),
+     O('M100,130 L149.5,80.5 M240,130 L289.5,80.5 M240,270 L289.5,220.5', 1.5),
+     O('M149.5,80.5 L289.5,80.5 L289.5,220.5 L240,270',3) + DASH('M100,270 L149.5,220.5 L149.5,80.5 M149.5,220.5 L289.5,220.5'),
+     O('M240,130 L289.5,80.5 M240,270 L289.5,220.5',3) ],
+   labels: [T(200,24,L('Cabinet oblique: cube'),'middle',18),
+     LB(110,196,14,166,L('True square front'),'r'),
+     LB(267,105,285,57,L('Half-depth edge'),'r'),
+     T(313,141,'45°','middle',17),
+     O('M240,130 H278 M264,130 A24,24 0 0 0 257,113',1.3),
+     T(205,296,L('Hidden edges are dashed'),'middle',15)] }) },
  { key: 'wood_joints', title: 'Common wood joints', rx: 'wood joint|butt joint|mitre joint|dovetail|halving joint|mortise|tenon|dowel joint|joining wood', draw: (L) => ({
    // finger (box) joint: square fingers; dovetail: the tails flare (wider at the end), so the joint cannot be pulled apart. Drawn and named separately.
    layers: [R(30,50,80,36,0) + R(70,86,36,80,0), PG('160,50 260,50 240,90 180,90','#fff') + PG('160,50 180,90 200,170 150,170', '#fff'),

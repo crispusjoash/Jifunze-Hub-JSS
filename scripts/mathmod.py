@@ -39,7 +39,7 @@ def _head_of(b):
         if o.get('o') == 'w' and o.get('y') == 74 and o.get('s') == 54: return o.get('t')
     return None
 
-def point_steps(b, page_title, terms):
+def point_steps(b, page_title, terms, drawing_ops=None):
     """a board beat -> notes-card steps: a clear heading and point-form bullets; a card holds at most six lines so that it fits the notepad"""
     sents = [x.strip() for x in _re.split(r'(?<=[.?!])\s+', b.get('full', b['say'])) if x.strip()]
     pts = [y for x in sents for y in _bullets(x)]
@@ -69,6 +69,15 @@ def point_steps(b, page_title, terms):
             return _re.sub(r'^(Example\.?|Step \d+:|Remember:?)', lambda m: '<b>' + m.group(1) + '</b>', t)
         lis = ''.join('<li>' + bold(lead) + ('<ul>' + ''.join('<li>' + bold(x) + '</li>' for x in subs) + '</ul>' if subs else '') + '</li>' for lead, subs in grp)
         out.append({'t': hd + '<ul class="pt">' + lis + '</ul>'})
+    from teaching_structures import structures
+    teaching = structures(dict(b, ops=drawing_ops)) if drawing_ops is not None else structures(b)
+    for data in teaching: data['caption'] = h or page_title
+    for step in out:
+        if teaching:
+            step['teaching'] = teaching
+            step['kind'] = 'table' if teaching[0]['kind'] == 'table' else 'figure'
+            step['h'] = h
+            if step['kind'] == 'table': step['table'] = teaching[0]
     return out
 
 def cards(pages, gloss, guide='amani', ctx=None):
@@ -85,8 +94,11 @@ def cards(pages, gloss, guide='amani', ctx=None):
             out += mathcard.worked_cards(ctx[3], WKREG[id(pg)], 'wk', guide, ctx[0], ctx[1], ctx[2]); continue
         steps = []
         legacy = pg['title'].endswith(('worked examples', 'mifano iliyotatuliwa'))      # worked-example boards keep their step-by-step wording
+        ink = []
         for b in pg['beats']:
-            if not legacy: steps += point_steps(b, pg['title'], terms); continue
+            if b.get('clear'): ink = []
+            ink += b.get('ops', [])
+            if not legacy: steps += point_steps(b, pg['title'], terms, ink); continue
             sents = [x.strip() for x in _re.split(r'(?<=[.?!])\s+', b.get('full', b['say'])) if x.strip()]
             for i in range(0, len(sents), 2):
                 t = ' '.join(sents[i:i + 2])
@@ -150,7 +162,6 @@ def assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EXAM, QZ, ROUNDS, hero='ama
     if maths is None: maths = _is_maths_caller()
     if maths:
         if grade != 7: add_worked(ID, OUT, NT, RV)      # Grade 7 modules carry their own worked examples (scripts/maths7/worked7*.py via mathspec.build); worked9 is keyed by the same ids
-        import toolsreg; toolsreg.add(grade, ID, NT, RV, FRAMES)
     topics = []
     for i, (oid, otext) in enumerate(OUT):
         tid = 't%d' % (i + 1)
@@ -172,6 +183,8 @@ def assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EXAM, QZ, ROUNDS, hero='ama
     mod = {'id': 'g9-math-' + ID, 'title': TITLE, 'hero': hero, 'draft': True, 'kiq': KIQ, 'outcomes': [{'id': a, 'text': b, 'topic': b} for a, b in OUT if a != '+'], 'glossary': [{'term': a, 'def': b} for a, b in GLOSS], 'topics': topics,
             'game': {'rounds': [{'clue': c, 'answer': a} for c, a in ROUNDS]}, 'assessment': {'intro': 'Answer all the questions. You will see your results at the end.', 'questions': A}}
     if gr: mod['groups'] = gr
+    from assessment_helpers import repair_assessment_links
+    repair_assessment_links(mod)
     return mod
 
 def combine(OUT, NT, PR, RV, EX, QZ, exts):

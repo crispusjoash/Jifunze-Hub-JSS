@@ -22,6 +22,12 @@ def mirror_image(kind, uf, title=None):
     c = Cv(); concave = kind == 'concave'; where, chars = describe(kind, uf)
     c.title(title or ('Concave mirror' if concave else 'Convex mirror'))
     y0 = 360; f = 125.0 if concave else 120.0; Px = 760 if concave else 620; ho = 80.0
+    # Keep a highly magnified virtual image (e.g. u/f = 0.67) inside
+    # the drawing, including its arrow and label. All rays use the same scale.
+    if concave and 0 < uf < 0.95:
+        magnification = 1 / (1 - uf)
+        f = min(f, (900 - Px) * (1 - uf) / uf)
+        ho = min(ho, (y0 - 180) / magnification)
     u = uf * f; Ox = Px - u; T = (Ox, y0 - ho)
     Fx = Px - f if concave else Px + f; Cx = Px - 2 * f if concave else Px + 2 * f
     c.line((50, y0), (950, y0), GY, 4)
@@ -74,7 +80,10 @@ def mirror_image(kind, uf, title=None):
     else:
         M1 = (Px, T[1]); ray(c, [T, M1])
         d = (M1[0] - Fx, M1[1] - y0); n = math.hypot(*d); ray(c, [M1, (M1[0] + d[0] / n * 200, M1[1] + d[1] / n * 200)], BL); c.dash(M1, Fp, DASHC, 4, 16)
-        y2 = T[1] + (y0 - T[1]) * (Px - Ox) / (Fx - Ox); M2 = (Px, y2); ray(c, [T, M2]); ray(c, [M2, (M2[0] - 240, y2)], BL); c.dash(M2, Fp, DASHC, 4, 16)
+        y2 = T[1] + (y0 - T[1]) * (Px - Ox) / (Fx - Ox); M2 = (Px, y2); ray(c, [T, M2]); ray(c, [M2, (M2[0] - 240, y2)], BL)
+        # Extend the horizontal REFLECTED ray behind the mirror. A dashed
+        # line to F would extend the incident ray and miss the virtual image.
+        c.dash(M2, (Fx + 40, y2), DASHC, 4, 16)
         v = u * f / (u + f); img = (Px + v, y0 - ho * v / u); virtual = True
     # points P, F, C
     for p_, t_ in ((Px, 'P'), (Fx, 'F'), (Cx, 'C')):
@@ -90,9 +99,10 @@ def mirror_image(kind, uf, title=None):
         c.d.polygon([(ix, tip + (-22 if up else 22)), (ix - 13, tip + (6 if up else -6)), (ix + 13, tip + (6 if up else -6))], fill=PK)
         c.text((ix, (tip - 38) if up else (tip + 42)), 'image', 28, PK)
     else:
-        c.text((500, 175), 'no image forms', 30, PK)
+        c.text((500, 175), 'Image at infinity', 30, PK)
     c.text((500, 604), chars, 28, GR)
     c.text((90, 100), where, 30, PU, 'lm')
+    c.text((90, 135), 'Schematic: not to scale', 20, GY, 'lm')
     return c.im
 
 def make(kind, uf, name=None):

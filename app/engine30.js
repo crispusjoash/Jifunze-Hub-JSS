@@ -23,6 +23,8 @@
   // plain text -> marker text
   function norm(s) {
     let t = String(s);
+    // Legacy indexed radicals are roots, not an exponent followed by a root.
+    t = t.replace(/\^(?:\{3\}|3)\s*√/g, '∛');
     t = t.replace(/\x0c\{/g, '\\f{');
     t = t.replace(/<=>|<->/g, '⇌').replace(/-->|->/g, '→').replace(/<=/g, '≤').replace(/>=/g, '≥').replace(/!=/g, '≠');
     t = t.replace(/\bsqrt\(([^)]*)\)/g, '√($1)');
@@ -51,17 +53,19 @@
   const mark = (e, txt) => { const h = hh('span', 'mh', txt); e.prepend(h); return e; };
   const rootOf = (body) => body;
   // marker text -> DocumentFragment (null when nothing needs typesetting)
-  const TOK = /\\f\{([^|}]*)\|([^}]*)\}|(?<=[A-Za-z0-9)\]}])\^(\{[^}]*\}|[−-]?\d+|[a-z](?![a-z]))|(?<=[A-Za-z0-9)\]}])_(\{[^}]*\}|\d+)|[√∛](\([^)]*\)|\d+(?:\.\d+)?|[a-z])|\(([^()]*;[^()]*)\)/g;
+  const TOK = /\\f\{([^|}]*)\|([^}]*)\}|(?<=[A-Za-z0-9)\]}])\^(\{[^}]*\}|[−-]?\d+|[a-z](?![a-z]))|(?<=[A-Za-z0-9)\]}])_(\{[^}]*\}|\d+)|[√∛](\((?:[^()]|\([^()]*\))*\)|\\f\{[^|}]*\|[^}]*\}|\d+(?:\.\d+)?|[a-z])|\(([^()]*;[^()]*)\)/g;
   function typesetText(s) {
     const t = norm(s); if (t === s && !/[\^_\\]/.test(t) && !/[√∛;]/.test(t)) return null;
-    const frag = document.createDocumentFragment(); let last = 0, any = t !== s, m; TOK.lastIndex = 0;
+    // Radicands can contain fractions and powers. Each recursive call needs
+    // its own token cursor so the following terms are still processed once.
+    const tokens = new RegExp(TOK.source, TOK.flags), frag = document.createDocumentFragment(); let last = 0, any = t !== s, m;
     const text = (x) => { if (x) frag.append(document.createTextNode(x)); };
-    while ((m = TOK.exec(t))) {
+    while ((m = tokens.exec(t))) {
       let node = null;
       if (m[1] !== undefined) { node = hh('span', 'mj mfr'); node.append(hh('span', 'mn', m[1]), hh('span', 'mh', '/'), hh('span', 'md', m[2])); }
       else if (m[3] !== undefined) { node = hh('sup', 'mj'); node.append(hh('span', 'mh', '^'), document.createTextNode(m[3].replace(/^\{|\}$/g, '').replace(/^-/, M))); }
       else if (m[4] !== undefined) { node = hh('sub', 'mj'); node.append(hh('span', 'mh', '_'), document.createTextNode(m[4].replace(/^\{|\}$/g, ''))); }
-      else if (m[5] !== undefined) { const body = m[5].replace(/^\(|\)$/g, ''); node = hh('span', 'mj msq'); node.append(hh('span', 'mroot', m[0][0]), hh('span', 'mov', body)); }
+      else if (m[5] !== undefined) { const body = m[5].replace(/^\(|\)$/g, ''), radicand = hh('span', 'mov'); radicand.append(typesetText(body) || document.createTextNode(body)); node = hh('span', 'mj msq'); node.append(hh('span', 'mroot', m[0][0]), radicand); }
       else if (m[6] !== undefined) {
         const rows = m[6].split(';').map((r) => r.trim().split(/\s+/).filter(Boolean)), ok = rows.length >= 2 && rows.every((r) => r.length && r.length <= 4 && r.every((c) => /^[−+-]?\d*\.?\d*[a-z]?$/.test(c) && c !== '' && c !== M && c !== '-'));
         if (ok) { node = hh('span', 'mj mmat'); const tb = hh('table'); rows.forEach((r) => { const tr = hh('tr'); r.forEach((c) => tr.append(hh('td', '', c))); tb.append(tr); }); node.append(hh('span', 'mh', m[0]), tb); }

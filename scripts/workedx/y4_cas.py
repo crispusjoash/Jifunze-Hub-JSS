@@ -84,7 +84,7 @@ WORKED[(G8, '2-5', 1)] = [
  ('Describe correct recorder technique.', [('Hold with left hand on top', 'Hands.'), ('Cover holes with finger pads', 'Fingering.'), ('Blow gently with "too"', 'Tonguing.')], 'Hold, cover, blow gently'),
  ('Name the notes with the left thumb hole covered: B A G.', [('B: thumb and finger 1', 'Fingering.'), ('A: thumb and fingers 1 and 2', 'Fingering.'), ('G: thumb and fingers 1, 2, 3', 'Fingering.')], 'B, A, G')]
 WORKED[(G8, '2-5', 2)] = [
- ('Plan a poster on how to play the recorder.', [('Title: How to play the recorder', 'Heading.'), ('Draw hands and labelled finger holes', 'Pictures.'), ('List three tips', 'Text.')], 'Title, pictures, tips'),
+ ('Plan a poster on how to play the recorder.', [('Title: How to play the recorder', ''), ('Draw hands and labelled finger holes', ''), ('List three tips', '')], 'Title, pictures, tips'),
  ('The poster has 3 tips of 2 lines each. How many lines?', [('3 x 2', 'Multiply.'), ('= 6', 'Lines.')], '6 lines')]
 WORKED[(G8, '2-5', 3)] = [
  ('Interpret the markings: f, p, slur, staccato.', [('f: play loudly', 'Dynamics.'), ('p: play softly', 'Dynamics.'), ('Slur: join the notes', 'Smooth.'), ('Staccato: short and detached', 'Dots.')], 'Loud, soft, smooth, short'),
@@ -111,7 +111,7 @@ WORKED[(G8, '2-6', 5)] = [
  ('Appraise a partner\'s serve.', [('Praise one strength', 'Positive.'), ('Give one point to improve', 'Feedback.'), ('Encourage', 'Support.')], 'Strength, improvement, encouragement'),
  ('Score 25 to 18. By how many points did the winners win?', [('25 - 18', 'Subtract.'), ('= 7', 'Margin.')], '7 points')]
 WORKED[(G8, '2-7', 1)] = [
- ('List the parts of a play script.', [('Title and playwright', 'Heading.'), ('Characters list', 'Cast.'), ('Acts and scenes with stage directions', 'Structure.'), ('Dialogue', 'Speech.')], 'Title, cast, scenes, dialogue'),
+ ('List the parts of a play script.', [('Title and playwright', ''), ('Characters list', 'Cast.'), ('Acts and scenes with stage directions', 'Structure.'), ('Dialogue', 'Speech.')], 'Title, cast, scenes, dialogue'),
  ('How are stage directions written?', [('In brackets and italics', 'Format.'), ('They tell actors what to do', 'Purpose.')], 'In brackets')]
 WORKED[(G8, '2-7', 2)] = [
  ('Plan a one-act play on cheating in exams.', [('Characters: Amina, Baraka, teacher', 'Cast.'), ('Problem: Baraka asks Amina for answers', 'Conflict.'), ('Resolution: Amina refuses and helps him study', 'Ending.')], 'A short moral story'),
@@ -350,7 +350,7 @@ WORKED[(G9, '2-7', 4)] = [
  ('Value playing the recorder.', [('Cheap to start', 'Access.'), ('Builds reading skill', 'Skills.')], 'Access and skill'),
  ('Price Ksh 250. Class of 30 buys. Cost?', [('30 x 250', 'Multiply.'), ('= 7 500', 'Total.')], 'Ksh 7 500')]
 WORKED[(G9, '2-8', 1)] = [
- ('Parts of a script.', [('Title', 'Heading.'), ('Characters', 'Cast.'), ('Scenes', 'Structure.'), ('Dialogue and stage directions', 'Content.')], 'Title, cast, scenes, dialogue'),
+ ('Parts of a script.', [('Title', ''), ('Characters', 'Cast.'), ('Scenes', 'Structure.'), ('Dialogue and stage directions', 'Content.')], 'Title, cast, scenes, dialogue'),
  ('Which part says how an actor moves?', [('Stage directions', 'In brackets.')], 'Stage directions')]
 WORKED[(G9, '2-8', 2)] = [
  ('Plan a one-act play about drug abuse.', [('Problem: a friend is offered drugs', 'Issue.'), ('Climax: he nearly accepts', 'Tension.'), ('Resolution: he refuses and seeks help', 'Ending.')], 'A play with a clear moral'),
@@ -368,7 +368,7 @@ WORKED[(G9, '2-9', 2)] = [
  ('Dribbling.', [('Use fingertips, not the palm', 'Control.'), ('Keep the ball low and eyes up', 'Awareness.'), ('Protect with the other arm', 'Defence.')], 'Fingertips, low, protect'),
  ('Dribble 20 m in 8 seconds. Speed?', [('20 / 8', 'Divide.'), ('= 2.5 m/s', 'Speed.')], '2.5 m/s')]
 WORKED[(G9, '2-9', 3)] = [
- ('Design a logo for a team called the Eagles.', [('Pick a simple symbol: an eagle', 'Idea.'), ('Choose two colours', 'Palette.'), ('Add the name', 'Text.')], 'Eagle, colours, name'),
+ ('Design a logo for a team called the Eagles.', [('Pick a simple symbol: an eagle', 'Idea.'), ('Choose two colours', 'Palette.'), ('Add the name', '')], 'Eagle, colours, name'),
  ('Logo is 8 cm by 8 cm, enlarge 3 times. New size?', [('8 x 3', 'Multiply.'), ('= 24 cm', 'Side.')], '24 cm by 24 cm')]
 WORKED[(G9, '2-9', 4)] = [
  ('Appreciate skills.', [('Cheer teammates', 'Support.'), ('Shake hands', 'Respect.')], 'Encourage and respect'),

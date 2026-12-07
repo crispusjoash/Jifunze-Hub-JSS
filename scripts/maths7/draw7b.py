@@ -38,8 +38,9 @@ def bar_model(title, parts, total_label, intro, outro, unit=''):
     st = [(intro, [W(total_label, 640, 150, s=34, c=Y, k='center'), LN((160, 180), (160 + W_, 180), Y, width=3)])]
     for i, (lb, v, c) in enumerate(parts):
         w = W_ * v / tot
-        st.append(('%s: %s%s.' % (lb, '%g' % v, unit), [PG([(x, 220), (x + w, 220), (x + w, 300), (x, 300)], c, FIL[i % 3]), W(lb if len(parts) < 5 else '%g' % v, x + w / 2, 270, s=26, c=c, k='center')])); x += w
-    st.append((outro, [W(outro[:60], 640, 380, s=26, c=Y, k='center')]))
+        caption = ('Mark %s has a frequency of %g.' % (lb.split(':')[0], v)) if title == 'A frequency table as a bar' else '%s: %s%s.' % (lb, '%g' % v, unit)
+        st.append((caption, [PG([(x, 220), (x + w, 220), (x + w, 300), (x, 300)], c, FIL[i % 3]), W(lb if len(parts) < 5 else '%g' % v, x + w / 2, 270, s=26, c=c, k='center')])); x += w
+    st.append((outro, [W(outro, 640, 380, s=26, c=Y, k='center')]))
     return autofit(seq(title, st))
 
 def balance(title, left, right, steps_):

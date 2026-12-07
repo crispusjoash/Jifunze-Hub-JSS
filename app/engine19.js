@@ -17,11 +17,7 @@
     return { advance: () => { if (!pl.finished) { pl.skip(); return true; } return false; } };
   };
 
-  // ---- Back button: goes up one level (lesson -> module map -> strand -> course menu), shown whenever there is somewhere to go back to
-  const back = document.getElementById('back2'); const view = document.getElementById('view');
-  const refresh = () => { if (back) back.hidden = !(ctx.mod || ctx.strand || window.__chessExit); };
-  window.ictl.back = () => { if (window.__chessExit) return window.__chessExit(); if (view.querySelector('.map') && ctx.topic) { ctx.topic = null; return moduleMap(ctx.mod); } if (view.querySelector('.map') && ctx.group) { ctx.group = null; return moduleMap(ctx.mod); } if (view.querySelector('.map') && ctx.strand) return strandMenu(ctx.strand); if (ctx.mod && !view.querySelector('.map')) return moduleMap(ctx.mod); return courseMenu(); };
-  if (back) { back.onclick = () => { sfx.play('click'); window.ictl.back(); }; new MutationObserver(refresh).observe(view, { childList: true }); refresh(); }
+  // Parent navigation is owned by navigation.js.
 
   // ---- explore pages can use a cut-out picture: img:{kind:'cut', key:'pliers'}
   const exploreBase = kinds.explore; kinds.explore = (p, v, api) => { const I = p.img || {}; if (I.kind === 'cut') p = { ...p, img: { html: `<img class="xcut" src="${ART.cut(I.key)}" alt="" draggable="false">` } }; return exploreBase(p, v, api); };

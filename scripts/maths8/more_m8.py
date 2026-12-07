@@ -191,10 +191,15 @@ def extend(ID, T):
     except ImportError: WK = {}
     for (mid, n), ex in EXTRA.items():
         if mid != ID or n - 1 >= len(T): continue
+        if ID == '1-1' and n == 5: continue  # G8 outcome e covers addition/subtraction only.
         t = T[n - 1]
         t['beats'] = list(t['beats']) + list(ex.get('beats', []))
         if ex.get('revs'): t['revs'] = list(t.get('revs') or [t['rev']]) + list(ex['revs'])
         if ex.get('worked'): t['worked'] = list(t.get('worked') or WK.get((ID, n), [])) + list(ex['worked'])
         t['quiz'] = list(t['quiz']) + list(ex.get('quiz', []))
         t['prac'] = list(t['prac']) + list(ex.get('prac', []))
+    if ID == '1-1':
+        # Keep worked examples within the same outcome, including examples
+        # supplied by the shared worked-example registry.
+        T[4]['worked'] = [copy.deepcopy(x) for x in WK.get((ID, 5), []) if not any(sign in str(x) for sign in ('×','÷','multiplication','division'))]
     return T

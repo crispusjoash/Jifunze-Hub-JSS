@@ -151,5 +151,6 @@ def module_for(sk, ti, sid, title, lessons=None):
           ("How do we do cloze tests and dictations?", ["Read the <b>whole</b> sentence first.", "Choose the word that <b>fits</b>.", "Listen <b>twice</b> in a dictation.", "Check <b>accents</b> at the end."]),
           ("Fill the gap: %s (1 mark)" % gap, gw),
           [("m", "Which word fills the gap? %s" % gap, gw, _opts('', pool, 3, ti)), ("m", "How do you say '%s' in French?" % ph[5][1], ph[5][0], _opts(ph[5][0], pde, 3, 2)), ("t", TFACT[(ti + 7) % 9][0], TFACT[(ti + 7) % 9][1])])
-    T = [t1, t2, t3]
+    from language_alignment import align_specs
+    T = align_specs(sk, t1, t2, t3)
     return build(sid, title, KIQ, OUT, _gloss(th, sk), T, th['game'], hero='zuri'), OUT

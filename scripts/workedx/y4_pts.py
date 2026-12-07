@@ -132,7 +132,7 @@ WORKED[(G9, '1-1', 4)] = [
  ('A ladder reaches a wall 4 m high. By the 4 : 1 rule how far from the wall is its foot?', [('Distance = height / 4', 'Rule.'), ('= 4 / 4 = 1 m', 'Divide.')], '1 m')]
 WORKED[(G9, '1-2', 1)] = [
  ('Identify hazardous substances at home.', [('Bleach and paraffin', 'Chemicals.'), ('Pesticides and batteries', 'Poison.')], 'Cleaners, fuels, pesticides'),
- ('How do you recognise a hazardous product?', [('Hazard symbols on the label', 'Warning signs.'), ('Warnings like "keep away from children"', 'Text.')], 'By labels and symbols')]
+ ('How do you recognise a hazardous product?', [('Hazard symbols on the label', 'Hazard symbols show the type of danger.'), ('Warnings like "keep away from children"', 'Written warnings explain the precautions to take.')], 'Check the hazard symbols and read the written warnings on the product label.')]
 WORKED[(G9, '1-2', 2)] = [
  ('Classify: petrol, bleach, battery acid, rat poison.', [('Petrol: flammable', 'Burns.'), ('Bleach: corrosive/irritant', 'Skin.'), ('Battery acid: corrosive', 'Burns skin.'), ('Rat poison: toxic', 'Harms if swallowed.')], 'Flammable, irritant, corrosive, toxic'),
  ('Where are these found in the locality?', [('Garages', 'Petrol, acid.'), ('Farms', 'Pesticides.')], 'Garages and farms')]

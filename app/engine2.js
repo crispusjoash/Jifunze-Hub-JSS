@@ -21,10 +21,10 @@ function sparkles(root, x, y) { for (let i = 0; i < 12; i++) { const s = el('div
 // ---------- video-style cover
 function cover() {
   const c = el('div', ''); c.id = 'cover';
-  const cast = ['zuri', 'baraka', 'amani', 'owl'].map((w, i) => `<div class="cast" style="left:${150 + i * 200}px;transition-delay:${0.2 + i * 0.15}s">${person(w, i % 2 ? 'wave' : 'stand', w === 'owl' ? 170 : 250)}</div>`).join('');
+  const cast = ['zuri', 'baraka', 'amani', 'owl'].map((w, i) => `<div class="cast" style="transition-delay:${0.2 + i * 0.15}s">${person(w, i % 2 ? 'wave' : 'stand', w === 'owl' ? 170 : 250)}</div>`).join('');
   c.innerHTML = `<div class="blob" style="left:-60px;top:380px;width:260px;height:260px"></div><div class="blob" style="right:-40px;top:20px;width:200px;height:200px;animation-delay:-3s"></div>
     <div class="lm">${wordmark(54)}</div><div class="sub"><b>Junior Secondary School (JSS)</b> &nbsp;|&nbsp; Grades 7, 8 and 9<div class="subj">Mathematics &nbsp;|&nbsp; English &nbsp;|&nbsp; Kiswahili &nbsp;|&nbsp; Arabic &nbsp;|&nbsp; Mandarin &nbsp;|&nbsp; French &nbsp;|&nbsp; Religious Education &nbsp;|&nbsp; Pre-Technical Studies &nbsp;|&nbsp; Creative Arts and Sports &nbsp;|&nbsp; Integrated Science &nbsp;|&nbsp; Agriculture and Nutrition &nbsp;|&nbsp; Social Studies &nbsp;|&nbsp; German</div></div>
-    <div class="tag2">Let's learn!</div><div class="play"><i></i></div><div class="cap">Click to play</div>${cast}<div class="vbar"><i></i></div>`;
+    <div class="tag2">Let's learn!</div><div class="play"><i></i></div><div class="cap">Click to play</div><div class="intro-cast">${cast}</div><div class="vbar"><i></i></div>`;
   frame.append(c); let busy = false;
   c.onclick = () => { if (busy) return; busy = true; sfx.play('whoosh'); c.classList.add('go'); setTimeout(() => sfx.play('cheer'), 900);
     setTimeout(() => { c.classList.add('out'); setTimeout(() => c.remove(), 700); }, 3300); };
@@ -65,6 +65,32 @@ function buildQuestion(q, label, o) {
   root.append(el('div', 'qdots', Array.from({ length: o.n }, (_, k) => `<i class="${k < o.i ? 'on' : k === o.i ? 'cur' : ''}"></i>`).join('')));
   const qc = el('div', 'qcard', `<b>${esc(label)}</b>${t === 'fill' ? 'Complete the sentence.' : esc(q.q)}<br>${instr}`); if (q.image) qc.style.width = '640px'; root.append(qc);
   if (q.image) { const pic = el('div', 'qpic'); const sc = el('div', 'scene'); const u = ART.scene(q.image.bg || 'workshop'); sc.innerHTML = u ? `<img class="scene-img" src="${u}" style="object-position:center ${(q.image.posY ?? 0.5) * 100}%" draggable="false">` : sceneSVG(q.image.bg || 'workshop', (q.image.props || []).map((x) => PROPS[x.k](...x.a)).join('')); pic.append(sc); root.append(pic); }
+  if (q.source?.exam === 'KCPE') {
+    root.classList.add('kcpe-question');
+    qc.replaceChildren(el('b', '', esc(label)), document.createTextNode(q.q));
+    if (/^[a-f0-9]{20}\.svg$/.test(q.kcpeDiagram || '')) {
+      const url = '../art/web/sourced/kcpe/' + q.kcpeDiagram;
+      const figure = el('button', 'kcpe-diagram');
+      figure.type = 'button';
+      figure.setAttribute('aria-label', 'Enlarge diagram');
+      const image = document.createElement('img');
+      image.src = url;
+      image.alt = q.imageAlt;
+      const label = el('span', '', 'Enlarge diagram');
+      figure.append(image, label);
+      figure.onclick = () => {
+        overlay('<div class="kcpe-zoom"><button type="button" class="kcpe-zoom-close">Close diagram</button><img src="' + esc(url) + '" alt="' + esc(q.imageAlt) + '"></div>');
+        const close = $('#overlay .kcpe-zoom-close');
+        if (close) {
+          close.focus();
+          close.onclick = () => { $('#overlay').hidden = true; figure.focus(); };
+          close.parentElement.onkeydown = event => { if (event.key === 'Escape') close.click(); };
+        }
+      };
+      root.classList.add('kcpe-with-diagram');
+      root.append(figure);
+    }
+  }
   const change = () => o.onChange && o.onChange(); let items = [];
   if (t === 'mcq') { const wrap = el('div', 'opts'); items = q.options.map((op, k) => { const d = el('div', 'opt', `<span class="n">${k + 1}</span><span>${op.text}</span>`); d.onclick = () => { if (d.locked) return; sfx.play('click'); if (multi) d.classList.toggle('sel'); else { items.forEach((x) => x.classList.remove('sel')); d.classList.add('sel'); } change(); }; wrap.append(d); return d; }); root.append(wrap); }
   if (t === 'image' || t === 'tf') { const wrap = el('div', 'tiles' + (t === 'tf' ? ' tf' : q.options.length === 3 ? ' three' : '')); if (q.image) wrap.style.top = '210px';

@@ -161,9 +161,13 @@ def rv_exam(quiz):
         if t == 'tf': out.append({'q': 'True or false? <i>%s</i> (1 mark)' % q['q'].rstrip('.'), 'a': ('True.' if q['answer'] else 'False.') + (' ' + (q.get('right') if q['answer'] else q.get('wrong') or '') if (q.get('right') if q['answer'] else q.get('wrong')) else '')})
         elif t == 'fill': out.append({'q': 'Complete the sentence: <i>%s</i> (%d marks)' % (re.sub(r'\{\d+\}', '______', q['text']), len(q['answers'])), 'a': re.sub(r'\{(\d+)\}', lambda mm: '<b>%s</b>' % q['answers'][int(mm.group(1)) - 1], q['text'])})
         elif 'options' in q:
-            ok = [o.get('text') or o.get('label') for o in q['options'] if o.get('correct')]
+            import hashlib
+            # A stable order gives reproducible sheets without making every
+            # first option (or first three options) the correct answer.
+            ordered = [o for _,o in sorted(enumerate(q['options']),key=lambda pair:hashlib.sha256((q.get('q','')+'|'+str(pair[0])+'|'+str(pair[1].get('text')or pair[1].get('label'))).encode('utf-8')).digest())]
+            ok = [o.get('text') or o.get('label') for o in ordered if o.get('correct')]
             if not ok or None in ok: continue
-            opts = [o.get('text') or o.get('label') for o in q['options']]
+            opts = [o.get('text') or o.get('label') for o in ordered]
             out.append({'q': '%s (%d mark%s)<div class="rv-opts">%s</div>' % (q['q'], len(ok), '' if len(ok) == 1 else 's', ' &nbsp;|&nbsp; '.join('<b>%s.</b> %s' % ('ABCDEF'[i], t) for i, t in enumerate(opts))), 'a': '; '.join(ok) + '.'})
         kinds.add(t)
         if len(out) >= 3: break

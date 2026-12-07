@@ -151,4 +151,6 @@ def build(ID, TITLE, KIQ, OUT, GLOSS, T, GAME, hero='amani'):
     except ImportError: pass
     mod = assemble(ID, TITLE, KIQ, OUT, GLOSS, NT, PR, RV, EX, QZ, GAME, hero, grade=GRADE)
     mod['id'] = 'g%d-math-%s' % (GRADE, ID)
+    from assessment_helpers import repair_assessment_links
+    repair_assessment_links(mod)
     return mod

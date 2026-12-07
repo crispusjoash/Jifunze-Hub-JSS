@@ -48,7 +48,7 @@ T = [
   quiz=[('m', '8 − 12 + 3 =', M + '1', ['1', '7', M + '7']), ('m', '−5 + 2 − (−4) =', '1', [M + '1', '3', M + '7']), ('t', 'Combined operations are worked from left to right.', True)])
 ]
 T = more_m8.extend(ID, T)
-GLOSS = GLOSS + more_m8.GLOSS.get(ID, [])
+GLOSS = GLOSS + [g for g in more_m8.GLOSS.get(ID, []) if g[0] not in ('Like signs','Unlike signs','Undefined','BODMAS')]
 GAME = [('A whole number that may be positive, negative or zero', 'integer'), ('The integer that is neither positive nor negative', 'zero'), ('A line on which numbers are shown in order', 'number line'), ('An integer less than zero', 'negative integer')]
 
 def module():

@@ -1,0 +1,26 @@
+const {app,BrowserWindow}=require('electron'),fs=require('fs'),path=require('path');app.disableHardwareAcceleration();
+const out=path.join(__dirname,'../test_screenshots/statement-context');fs.mkdirSync(out,{recursive:true});
+async function audit(){
+ const assert=(v,m)=>{if(!v)throw Error(m)},pause=()=>new Promise(r=>requestAnimationFrame(()=>requestAnimationFrame(r))),index=await(await fetch('jss-review-index.json')).json(),modules=new Map(),samples=new Map(),report={modules:0,cards:0,statements:0,previouslyShortened:0,previouslyKeywordOnly:0,uiSamples:0,displayedParts:0};let cursor=0;
+ await Promise.all(Array.from({length:10},async()=>{while(cursor<index.entries.length){const e=index.entries[cursor++];modules.set(e,await(await fetch(`../content/grade${e.grade}/${e.folder}/${e.file}`)).json())}}));
+ for(const e of index.entries){const m=modules.get(e);if(!m.topics)continue;report.modules++;ictl.setSubject(ictl.SUBJECTS.find(s=>s.base.includes(`/grade${e.grade}/${e.folder}/`)));ictl.ctx.mod=m;
+  for(const t of m.topics)for(const item of t.items)for(const p of item.pages||[]){
+   if(p.type!=='npad'||p.work||p.learningModel||p.ptWalkthrough||p.story?.beats?.length||e.grade===9&&e.folder==='pre-technical'&&/1-[123]$/.test(m.id))continue;report.cards++;
+   for(const [unitIndex,unit]of ictlTopicWorkspace.sections(p).entries()){
+    const facts=ictlTopicWorkspace.facts(unit.html);for(const f of facts){report.statements++;assert(f.label===f.text,'Statement shortened '+p.title);const node=document.createElement('div');node.innerHTML=f.html;const bold=node.querySelector('b,strong,em')?.textContent.trim(),legacy=bold&&bold.length<65?bold:f.text.split(/[:;.!?]/)[0].split(' ').slice(0,9).join(' ');if(legacy!==f.text)report.previouslyShortened++;if(bold&&legacy===bold&&bold!==f.text)report.previouslyKeywordOnly++;}
+    if(ictlTopicWorkspace.presentation(unit,p).kind==='concept'){const key=e.grade+'/'+e.folder,rank=Math.max(0,...facts.map(f=>f.text.length));if(rank>(samples.get(key)?.rank??-1))samples.set(key,{m,p,e,unitIndex,rank});}
+   }
+  }
+ }
+ for(const {m,p,e,unitIndex}of samples.values()){
+  ictl.setSubject(ictl.SUBJECTS.find(s=>s.base.includes(`/grade${e.grade}/${e.folder}/`)));ictl.ctx.mod=m;playLesson(m,{pages:[p]},'Statement context',()=>{});document.querySelectorAll('.tw-outline button')[unitIndex].click();await pause();ictlCardFit.scan(document.getElementById('view'));await pause();
+  for(const pager of ictlCardFit.pagers(document.getElementById('view'))){const clean=s=>s.replace(/\s/g,'');assert(clean(pager.pages.flatMap(part=>part.map(n=>n.textContent)).join(''))===clean(pager.sourceText),'Continuation lost text');do{const box=pager.viewport;assert(box.firstElementChild.scrollHeight<=box.clientHeight+2,'Statement overflow '+e.grade+'/'+e.folder+' '+p.title);report.displayedParts++;}while(pager.move(1));}report.uiSamples++;
+ }
+ // Reproduce the exact maize-stover/hay screen reported by the user.
+ const m=await(await fetch('../content/grade9/agriculture-nutrition/1-1-conserving-animal-feed-hay.json')).json();ictl.setSubject(ictl.SUBJECTS.find(s=>s.base.includes('/grade9/agriculture-nutrition/')));ictl.ctx.mod=m;
+ const p=m.topics.flatMap(t=>t.items.flatMap(i=>i.pages||[])).find(p=>p.type==='npad'&&!p.work&&p.steps.some(s=>s.t.includes('<h4>Use local materials</h4>')));assert(p,'Reported lesson not found');playLesson(m,{pages:[p]},'Use local materials',()=>{});const section=ictlTopicWorkspace.sections(p).findIndex(s=>s.title==='Use local materials');document.querySelectorAll('.tw-outline button')[section].click();await pause();ictlCardFit.scan(document.getElementById('view'));await pause();
+ const pager=ictlCardFit.pagers(document.getElementById('view')).find(p=>p.node.classList.contains('tw-map-nodes'));assert(pager,'Statement cards absent');const labels=pager.pages.flatMap(nodes=>nodes.map(n=>n.textContent));
+ assert(labels.includes('Bales can be made from maize stover and straw too'),'First statement incomplete');assert(labels.includes('These residues are low in food value, so mix them with better hay or supplement with minerals'),'Hay lost its sentence');assert(labels.includes('Use only dry material, because wet hay rots and grows mould'),'Dry-material warning incomplete');assert(!labels.includes('hay'),'Inline emphasis became a separate statement');
+ document.querySelector('.tw-fact-node').click();await pause();assert(document.querySelector('.tw-copy h3').textContent==='Use local materials','Sentence duplicated as a heading');window.statementPager=pager;report.reportedCase=labels;return report;
+}
+app.whenReady().then(async()=>{const win=new BrowserWindow({show:false,width:1100,height:740,webPreferences:{offscreen:true,backgroundThrottling:false}}),report={status:'RUNNING'};try{await win.loadURL('http://localhost:5173/app/index.html?nocover=1');report.audit=await win.webContents.executeJavaScript(`(${audit.toString()})()`);await new Promise(r=>setTimeout(r,700));fs.writeFileSync(path.join(out,'local-materials.png'),(await win.capturePage()).toPNG());report.status='PASS'}catch(e){report.status='FAIL';report.error=e.stack}fs.writeFileSync(path.join(out,'result.json'),JSON.stringify(report,null,2));console.log(JSON.stringify(report));app.exit(report.status==='PASS'?0:1)});

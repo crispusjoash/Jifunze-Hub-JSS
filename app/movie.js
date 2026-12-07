@@ -4,6 +4,7 @@
 (function () {
   const $ = (s) => document.querySelector(s);
   let playing = false, timer = null, lastCard = '', lastStep = -1;
+  const webCards = new WeakMap();
   const view = () => $('#view');
   const kit = () => view() && view().querySelector('.scene.kit');
   const atEnd = () => parseInt(($('#fill') || { style: {} }).style.width || '0', 10) >= 100;
@@ -60,6 +61,29 @@
   function tick() {
     const k = kit(), btn = $('.mv-btn');
     if (!k) { if (btn) btn.remove(); if (playing) stop(); lastCard = ''; return; }
+    // JSS notes use Back/Next; never attach the old movie playback button.
+    if (/\/grade[789]\//.test(window.ictl?.ctx?.subject?.base || '')) {
+      if (playing) stop();
+      if (btn) btn.remove();
+      return;
+    }
+    // Grade 8 mathematics uses self-paced web transitions, not timed movie playback.
+    if (window.ictl?.ctx?.subject?.id === 'math8') {
+      if (playing) stop();
+      if (btn) btn.remove();
+      k.classList.add('web-notes');
+      k.classList.toggle('text-notes', !!k.querySelector('.kp-pad') && !k.querySelector('.kp-work, .kp-area .kp-item:not(.is-char)'));
+      const text = k.querySelector('.kp-text'), step = window.__kit?.k;
+      const previous = webCards.get(k);
+      if (!previous || previous.text !== text || previous.step !== step) {
+        k.querySelectorAll('.kpw-steps li').forEach((li, i) => li.style.setProperty('--note-delay', Math.min(i, 5) * 70 + 'ms'));
+        popPics(k); lightLabels(k);
+        webCards.set(k, { text, step });
+      }
+      if (!k.dataset.mv) { k.dataset.mv = 1; k.addEventListener('click', zoomHandler); }
+      scrub(k);
+      return;
+    }
     if (!btn) {
       const b = document.createElement('button'); b.className = 'mv-btn'; b.type = 'button'; b.onclick = () => { playing = !playing; setBtn(); document.body.classList.toggle('mv-play', playing); if (playing) schedule(); else stop(); };
       view().append(b); setBtn(); document.body.classList.toggle('mv-play', playing);
@@ -72,5 +96,5 @@
   }
   setInterval(tick, 250);
   ['#next', '#back'].forEach((s) => { const e = $(s); if (e) e.addEventListener('click', (ev) => { if (ev.isTrusted && playing) stop(); }); });
-  document.addEventListener('keydown', (e) => { if (e.code === 'Space' && kit() && !/INPUT|TEXTAREA|BUTTON/.test(e.target.tagName)) { e.preventDefault(); const b = $('.mv-btn'); if (b) b.click(); } });
+  document.addEventListener('keydown', (e) => { if (e.code === 'Space' && kit() && !kit().classList.contains('web-notes') && !/INPUT|TEXTAREA|BUTTON/.test(e.target.tagName)) { e.preventDefault(); const b = $('.mv-btn'); if (b) b.click(); } });
 })();

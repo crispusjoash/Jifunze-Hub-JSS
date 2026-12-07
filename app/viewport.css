@@ -1,0 +1,251 @@
+/* Full viewport shell. Lesson drawings retain a uniform coordinate scale. */
+html { width:100%;height:100%; }
+body { position:fixed;inset:0;width:auto;height:auto; }
+@supports(padding:env(safe-area-inset-top)) {
+  body { top:env(safe-area-inset-top);right:env(safe-area-inset-right);bottom:env(safe-area-inset-bottom);left:env(safe-area-inset-left); }
+}
+#frame { left:0;top:0;transform-origin:top left; }
+#view { width:100%;height:auto;bottom:70px; }
+#view > .scene,#view > .map { width:100%;height:100%; }
+.scene-svg,.scene-img { max-width:100%; }
+/* Modern lesson panels share the extra space instead of keeping fixed widths. */
+.sn-layout { grid-template-columns:minmax(300px,1fr) minmax(0,2fr); }
+.ml-layout { grid-template-columns:minmax(320px,1fr) minmax(0,2fr); }
+.tw-layout { grid-template-columns:165px minmax(290px,1fr) minmax(0,2fr); }
+.sn-caption,.sn-picture,.ml-copy,.ml-model,.tw-art { min-width:0;min-height:0; }
+/* Portrait browsers/tablets use the available height for words above visuals. */
+.portrait-layout .sn-layout,.portrait-layout .ml-layout { grid-template-columns:1fr;grid-template-rows:minmax(280px,1fr) minmax(320px,1.4fr); }
+.portrait-layout .tw-layout { grid-template-columns:190px minmax(0,1fr);grid-template-rows:minmax(300px,1fr) minmax(350px,1.4fr); }
+.portrait-layout .tw-outline { grid-row:1 / 3; }
+.portrait-layout .tw-art { grid-column:2; }
+#overlay { overflow-x:hidden; }
+
+/* Print the complete document, without the interactive viewport constraints. */
+@page { size:A4 portrait; margin:14mm 12mm 8mm; }
+@media print {
+ html,body,body.printing-notes { position:static!important;inset:auto!important;width:auto!important;height:auto!important;overflow:visible!important;background:white!important; }
+ body.printing-notes #frame,body.printing-notes #view,body.printing-notes .revscene,body.printing-notes .revsheet {
+   position:static!important;inset:auto!important;transform:none!important;width:100%!important;height:auto!important;max-height:none!important;min-height:0!important;overflow:visible!important;contain:none!important;
+ }
+ body.printing-notes #frame { font-size:11pt!important; }
+ /* The repeated table footer reserves room on every page, including old
+    Chromium/WebView versions without CSS page-margin box support. */
+ body.printing-notes::after { bottom:5mm!important;height:14mm; }
+ body.printing-notes .rv-print-layout { display:table!important;table-layout:fixed;width:100%;margin:0!important;border:0!important;background:transparent!important; }
+ body.printing-notes .rv-print-layout>tbody>tr { break-inside:auto!important;background:transparent!important; }
+ body.printing-notes .rv-print-layout>tbody>tr>td,body.printing-notes .rv-print-layout>tfoot>tr>td { padding:0!important;border:0!important;background:transparent!important; }
+ body.printing-notes .rv-print-layout>tfoot { display:table-footer-group!important; }
+ body.printing-notes .rv-print-space { height:22mm; }
+ body.printing-notes .revsheet { padding:0!important;margin:0!important;box-shadow:none!important;border:0!important; }
+ body.printing-notes .rv-top { position:static!important;display:block!important;height:auto!important;padding:10px 14px!important;margin-bottom:8px; }
+ body.printing-notes .rv-top .rv-badge { display:inline-block;white-space:nowrap; }
+ body.printing-notes .rv-top .rv-title { display:block;margin-top:5px;white-space:normal;font-size:16pt;line-height:1.3; }
+ body.printing-notes::before { font-size:30px;letter-spacing:.5px; }
+ body.printing-notes .rv-print,body.printing-notes .rv-show,body.printing-notes .rv-hint { display:none!important; }
+ body.printing-notes .qa { display:block!important;height:auto!important;max-height:none!important;overflow:visible!important; }
+ body.printing-notes .rv-sec { break-inside:auto!important; }
+ body.printing-notes h3 { break-after:avoid; }
+ body.printing-notes p,body.printing-notes li { orphans:3;widows:3; }
+ body.printing-notes .rv-wkq,body.printing-notes .rv-wks>li,body.printing-notes .rv-q { break-inside:avoid-page; }
+ body.printing-notes figure,body.printing-notes tr { break-inside:avoid; }
+ body.printing-notes thead { display:table-header-group; }
+ body.printing-notes img,body.printing-notes svg,body.printing-notes canvas { max-width:100%!important;object-fit:contain; }
+ body.printing-notes * { animation:none!important;transition:none!important;print-color-adjust:exact;-webkit-print-color-adjust:exact; }
+}
+
+/* Same notepad-and-picture screen family used in Grades 4–6. */
+.primary-style-notes .kp-pad { height:auto;bottom:42px; }
+.primary-style-notes .kp-area { width:auto;height:auto;right:24px;bottom:42px; }
+.primary-style-notes .kp-area img { max-width:100%;max-height:100%;object-fit:contain; }
+.primary-card-text-only .kp-area { display:none; }
+.primary-card-text-only .kp-pad { width:auto;right:24px; }
+.primary-style-notes .kp-count { max-height:42px;overflow:hidden;flex-wrap:wrap; }
+.portrait-layout .primary-style-notes .kp-pad { left:24px;right:24px;width:auto;height:40%;bottom:auto; }
+.portrait-layout .primary-style-notes .kp-area { left:24px;right:24px;top:44%;bottom:42px; }
+.portrait-layout .primary-card-text-only .kp-pad { height:auto;bottom:42px; }
+
+.primary-style-notes .kp-area>svg { width:100%;height:100%;object-fit:contain; }
+
+/* Keep playback controls hidden in the Notes cards fallback player. */
+.silent-notes .sn-pause[hidden] { display:none!important; }
+
+/* Compact displays keep navigation and reading text at their native size. */
+
+
+
+
+
+/* Entrance effects must not override the legacy surface scaling transform. */
+#view > .legacy-surface { animation:none!important; }
+
+
+
+
+@media screen { body { bottom:var(--keyboard-inset,0px); } @supports(padding:env(safe-area-inset-bottom)) { body { bottom:calc(env(safe-area-inset-bottom) + var(--keyboard-inset,0px)); } } }
+
+.kit .kp-body { display:flex;flex-direction:column;min-height:0; }
+.kit .kp-text { flex:1;min-height:0;overflow:hidden; }
+
+
+@media screen {
+ .reading-card .kp-pad { bottom:42px;height:auto; }
+ .reading-card .kp-area,.reading-card .kp-work { right:24px;bottom:42px;width:auto;height:auto; }
+}
+.short-layout .reading-card .kp-pad { top:8px;bottom:8px; }
+.short-layout .reading-card .kp-band { min-height:32px;height:32px; }
+.short-layout .reading-card .kp-count,.short-layout .reading-card .fsn-bar { display:none; }
+.short-layout .reading-card .kp-body { padding:8px; }
+@media screen {
+ #view > .map { inset:0;left:0;top:0;width:100%;height:100%;transform:none;animation:none!important; }
+}
+
+/* One desktop composition at every size; touch controls keep usable hit areas. */
+#bar { height:var(--navigation-height,70px); }
+#view,#overlay { bottom:var(--navigation-height,70px); }
+#banner { bottom:var(--navigation-height,70px); }
+.touch-navigation #arrows button { min-width:var(--touch-target);min-height:var(--touch-target);margin:0; }
+.touch-navigation #back2,.touch-navigation #close { position:relative; }
+.touch-navigation #back2::after,.touch-navigation #close::after { content:'';position:absolute;left:50%;top:50%;width:max(100%,var(--touch-target));height:max(100%,var(--touch-target));transform:translate(-50%,-50%); }
+
+/* Keep touch targets wholly inside the navigation bar. */
+.touch-navigation #arrows { white-space:nowrap;flex-shrink:0; }
+.touch-navigation button,.touch-navigation summary { touch-action:manipulation; }
+/* Keep the shared board transport usable at phone landscape sizes. */
+.touch-navigation #banner.has-board-player { height:calc(var(--touch-target) + 12px);line-height:normal; }
+.touch-navigation:has(#banner.has-board-player) #view { bottom:calc(var(--navigation-height,70px) + var(--touch-target) + 12px); }
+.touch-navigation #banner.has-board-player .bt { display:none; }
+.touch-navigation #banner.has-board-player .dock { inset:6px 12px;height:var(--touch-target); }
+.touch-navigation #banner.has-board-player .dock .bd-ctrl { width:100%!important;height:100%;gap:calc(var(--touch-target) * .13); }
+.touch-navigation #banner.has-board-player .dock .bd-ctrl button { flex:0 0 var(--touch-target);width:var(--touch-target);height:var(--touch-target);min-height:var(--touch-target);border-radius:12px;font-size:calc(var(--touch-target) * .38)!important;line-height:1!important; }
+.touch-navigation #banner.has-board-player .dock button svg.ic { width:calc(var(--touch-target) * .42);height:calc(var(--touch-target) * .42); }
+.touch-navigation #banner.has-board-player .dock .vb-sp,.touch-navigation #banner.has-board-player .dock .vb-note { font-size:calc(var(--touch-target) * .27);color:var(--dark); }
+.touch-navigation #banner.has-board-player .dock .vb-track { min-width:70px; }
+#view > #chess-frame { animation:none!important; }
+
+/* Avoid rescaling the whole learning surface during touch navigation. */
+.touch-navigation #view > *,#view > .bd2 { animation:none!important; }
+
+/* Fill the blackboard background without stretching its diagrams. */
+.bd2 canvas { object-fit:contain; }
+
+/* Full-width page families share the same available reading surface. */
+@media screen {
+ #view > .legacy-surface { position:absolute;inset:0;width:100%;height:100%;overflow:hidden; }
+ #view > .quiz,#view > .result,#view > .scene { inset:0;width:100%;height:100%; }
+ #view > .quiz,#view > .result,#view > .scene:not(.bd2) { animation:none!important; }
+ .kit { --note-width:clamp(300px,30%,440px); }
+ .kit .kp-pad { width:var(--note-width);height:auto;bottom:42px; }
+ .kit .kp-area,.kit .kp-work { left:calc(var(--note-width) + 46px);right:24px;bottom:42px;width:auto;height:auto; }
+ .kit.primary-card-text-only .kp-pad { width:auto;right:24px; }
+ .quiz { --question-right:340px; }
+ .quiz .qcard,.quiz .opts,.quiz .tiles,.quiz .fillq { width:auto;right:var(--question-right); }
+ .quiz.quiz-with-table { --question-right:calc(44% + 24px); }
+ .quiz.quiz-with-table .quiz-table-reference { width:40%; }
+ .quiz .qpic { right:24px; }
+ .fluid-activity > .panel { width:calc(100% - 300px);max-height:none;bottom:34px; }
+ .fluid-activity > .actor { left:auto!important;right:20px; }
+ .primary-style-notes .kp-area,.primary-style-notes .kp-work { min-width:0;min-height:0; }
+}
+
+@media screen {
+ .kit .kp-text { font-size:calc(17px * var(--fs) * var(--reading-scale,1)); }
+ .kit .kp-text h4 { font-size:calc(19px * var(--fs) * var(--reading-scale,1)); }
+ .quiz .qcard,.quiz .opt,.quiz .tile .lab,.quiz .sent,.fluid-activity .panel { font-size:calc(16px * var(--fs) * var(--reading-scale,1)); }
+ .quiz.quiz-compact-options .opts { display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px; }
+ .quiz.quiz-compact-options .opt { margin:0; }
+ .touch-navigation .quiz .opt,.touch-navigation .quiz .chip,.touch-navigation .quiz .slot { min-height:var(--touch-target); }
+ .touch-navigation .quiz .submit { height:calc(var(--touch-target) + 10px); }
+ .touch-navigation .quiz .submit button { min-height:var(--touch-target);min-width:var(--touch-target); }
+}
+
+@media screen {
+ .quiz .tiles { gap:10px;grid-auto-rows:var(--quiz-tile-height,170px); }
+ .quiz .tiles .tile { min-height:0;height:var(--quiz-tile-height,170px);overflow:hidden; }
+ .quiz .tiles .tile>img,.quiz .tiles .tile>svg { flex:1;min-height:0;max-height:calc(100% - 38px);max-width:100%;height:auto!important;width:auto!important;object-fit:contain; }
+ .quiz .tiles .tile>.lab { flex:none;line-height:1.15; }
+ .quiz .tiles .tile>.big { font-size:min(64px,calc(var(--quiz-tile-height,170px) * .4)); }
+}
+
+/* Keep the board transport readable once Play is available on every step. */
+#banner.has-board-player .dock .bd-ctrl { width:480px!important; }
+#banner.has-board-player .bt { max-width:calc(100% - 520px); }
+#banner .bd-ctrl .vb-track::before { content:'';position:absolute;inset:-8px 0; }
+#banner .bd-ctrl .vb-track:focus-visible { outline:2px solid white;outline-offset:4px; }
+
+/* Explorer pictures and their reading card use separate responsive columns. */
+.kit.explorer-page { --explorer-info:clamp(280px,30%,380px); }
+.kit.explorer-page .kp-area { left:22px;right:calc(var(--explorer-info) + 46px);top:14px;bottom:42px;width:auto;height:auto; }
+.kit.explorer-page .kp-info { right:22px;top:50%;width:var(--explorer-info);max-height:calc(100% - 70px);transform:translateY(-50%);overflow:auto; }
+.kit.explorer-page .kp-area.grid .kp-item { display:grid;grid-template-rows:minmax(0,1fr) auto;gap:6px;align-items:center;justify-items:center; }
+.kit.explorer-page .kp-area.grid .kp-item img { width:100%;height:100%;min-height:0;object-fit:contain; }
+.kit.explorer-page .kp-area.grid figcaption { margin:0;font-size:calc(14px * var(--fs) * var(--reading-scale,1));line-height:1.15;text-align:center; }
+
+/* Revision guidance is shown once in the shared instruction strip. */
+#view .rv-hint { display:none!important; }
+
+.primary-card-visual { position:absolute;inset:0;min-width:0;min-height:0; }
+.with-teacher-accent .primary-card-visual { bottom:110px; }
+.primary-style-notes .notes-teacher { position:absolute;width:auto;object-fit:contain;pointer-events:none; }
+.primary-style-notes .notes-teacher.large { left:50%;top:50%;height:min(90%,360px);max-width:90%;transform:translate(-50%,-50%); }
+.primary-style-notes .notes-teacher.accent { right:4px;bottom:0;height:100px;max-width:100px; }
+.revscene .rv-wka { font-weight:400;line-height:1.5; }
+.rv-answer-main { font-weight:400; }
+.rv-answer-explanation { margin-top:12px;border-top:1px solid #a5d5b4;padding-top:10px; }
+.rv-answer-explanation summary { cursor:pointer;font-weight:600; }
+.rv-answer-explanation ul { margin:8px 0 0;padding-left:22px; }
+.rv-answer-explanation li { margin:5px 0; }
+.rv-answer-explanation p,.revscene .qa p { margin:6px 0; }
+
+.primary-style-notes .notes-teacher>img { height:100%;width:auto;max-width:100%;object-fit:contain; }
+
+.rv-lab { position:relative;gap:30px; }
+.rv-part-pointers { position:absolute!important;inset:0;width:100%;height:100%;pointer-events:none;overflow:visible; }
+.rv-lab .rv-n { display:none; }
+.rv-lab .rv-leg { position:relative;z-index:1; }
+
+.rv-answer-explanation .answer-fact { font-weight:600; }
+.rv-answer-explanation .answer-reason { margin-top:2px;font-weight:400; }
+
+.rv-answer-main .complete-answer h4{margin:16px 0 9px;line-height:1.4}.rv-answer-main .complete-answer ul{padding-left:26px;margin:0 0 18px}.rv-answer-main .complete-answer li{margin:0 0 11px;line-height:1.55}
+.revscene .rv-answer-main strong,.revscene .rv-answer-main b{display:inline;font-size:inherit;letter-spacing:normal;text-transform:none;color:inherit;font-weight:700}
+.revscene .rv-answer-main ul,.revscene .rv-answer-main ol{margin:9px 0 0;padding-left:25px}
+.revscene .rv-answer-main li{margin:0 0 12px;line-height:1.6}
+.revscene .rv-answer-main p{margin:7px 0;line-height:1.6}
+.revscene .rv-answer-main h4{margin:14px 0 7px;font-size:1em;line-height:1.45}
+
+/* Diagram placement for the offline KCPE practice cards. */
+#view .quiz.kcpe-question { overflow: auto; padding-bottom: 64px; box-sizing: border-box; }
+#view .quiz.kcpe-question .qcard,
+#view .quiz.kcpe-question .opts {
+  position: relative;
+  inset: auto;
+  width: auto;
+  margin: 12px min(32%, 330px) 12px 24px;
+}
+#view .quiz.kcpe-question .qcard { margin-top: 26px; }
+#view .quiz.kcpe-with-diagram .qcard,
+#view .quiz.kcpe-with-diagram .opts { margin-right: 46%; }
+#view .quiz.kcpe-question .submit { position: sticky; bottom: 0; }
+#view .quiz .kcpe-diagram {
+  position: absolute;
+  inset: 48px 20px 92px 56%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  padding: 8px;
+  background: white;
+  color: #3e235b;
+  border: 1px solid #d9cbeb;
+  border-radius: 12px;
+  font: inherit;
+  cursor: zoom-in;
+}
+.kcpe-diagram img { flex: 1; width: 100%; min-height: 0; object-fit: contain; }
+.quiz.kcpe-with-diagram .owlbox { z-index: 1; pointer-events: none; bottom: -55px; height: 210px; }
+.quiz.kcpe-with-diagram .owlbox > .owl { visibility: hidden; }
+.quiz.kcpe-with-diagram .owlbox .bubble { bottom: 55px; }
+.quiz.kcpe-with-diagram .owlbox .bubble::after { display: none; }
+.kcpe-zoom { display: grid; justify-items: center; gap: 14px; }
+.kcpe-zoom img { display: block; width: min(100%, 960px); height: auto; background: white; }
+.kcpe-zoom-close { padding: 8px 16px; cursor: pointer; }

@@ -1,0 +1,71 @@
+.pt-lesson { background:#f7f4fb; color:#352544; }
+.pt-heading { position:absolute; top:17px; left:24px; right:24px; }
+.pt-heading small { font:650 11px 'Segoe UI',sans-serif; letter-spacing:1px; color:#805da0; }
+.pt-heading h2 { font:750 24px/1.2 'Segoe UI',sans-serif; margin:5px 0 0; }
+.pt-layout { position:absolute; top:78px; bottom:82px; left:24px; right:24px; display:grid; grid-template-columns:320px minmax(0,1fr); gap:18px; }
+.pt-copy,.pt-stage { border:1px solid #ded1ec; border-radius:18px; background:#fff; min-width:0; min-height:0; }
+.pt-copy { padding:22px; overflow:auto; }
+.pt-kicker { font:650 10px 'Segoe UI',sans-serif; color:#8556af; letter-spacing:1.1px; text-transform:uppercase; }
+.pt-copy h3 { font:750 24px/1.2 'Segoe UI',sans-serif; margin:12px 0; }
+.pt-explanation { font:400 calc(18px * var(--fs,1))/1.55 'Segoe UI',sans-serif; overflow-wrap:anywhere; }
+.pt-explanation p { margin:0 0 12px; }
+.pt-why { color:#766583; font-size:16px; }
+.pt-observation { font:600 15px/1.5 'Segoe UI',sans-serif; color:#3c7054; margin-top:15px; }
+.pt-stage { position:relative; display:flex; flex-direction:column; overflow:hidden; }
+.pt-art { min-height:0; flex:1; display:flex; align-items:center; }
+.pt-svg { display:block; width:100%; max-height:100%; font-family:'Segoe UI',sans-serif; }
+.pt-svg text { fill:#58426c; font-size:16px; }
+.pt-svg text { font-family:'Segoe UI',sans-serif; }
+.pt-svg .pt-object-label { text-anchor:middle; font-size:15px; font-weight:650; }
+.pt-svg .pt-small { text-anchor:middle; font-size:14px; }
+.pt-svg .pt-quantity { text-anchor:middle; font-size:23px; font-weight:750; }
+.pt-svg .pt-scene-title { text-anchor:middle; font-size:17px; font-weight:650; }
+.pt-svg .pt-calculation { text-anchor:middle; font-size:22px; font-weight:750; }
+.pt-object-bg { fill:#fffdfc; stroke:#d8cbe6; stroke-width:1.5; transition:fill .25s,stroke .25s; }
+.pt-object { cursor:pointer; }
+.pt-object.selected .pt-object-bg { fill:#fff2d4; stroke:#cba355; stroke-width:3; }
+.pt-object:focus .pt-object-bg,.pt-mini-target:focus { outline:none; stroke:#8651bc; stroke-width:3; }
+.pt-mini-target { cursor:pointer; }
+.pt-mail-text { font-size:19px!important; }
+.pt-off-text { text-anchor:middle; fill:#fff!important; font-size:25px!important; }
+.pt-model-actions { flex-shrink:0; padding:8px 14px 14px; display:flex; flex-wrap:wrap; justify-content:center; gap:8px; }
+.pt-model-actions:empty { display:none; }
+.pt-model-actions button,.pt-controls>button,.pt-notes-header button { font:600 13px 'Segoe UI',sans-serif; min-height:38px; padding:9px 12px; border:1px solid #d0bce4; border-radius:9px; background:#f4edf9; color:#603f80; cursor:pointer; }
+.pt-controls { position:absolute; bottom:16px; left:24px; right:24px; height:44px; display:flex; align-items:center; gap:10px; }
+.pt-controls .sn-practice { margin-left:auto; background:#ffda8a; border-color:#e1b359; color:#5b4215; }
+.pt-status { font:600 12px 'Segoe UI',sans-serif; color:#7d628e; min-width:95px; text-align:right; }
+.pt-steps { display:flex; gap:6px; min-width:0; overflow:auto; }
+.pt-steps button { border:0; border-radius:50%; flex:0 0 29px; height:29px; background:#e9dff3; color:#73518f; cursor:pointer; }
+.pt-steps button.on { background:#74509b; color:white; }
+.pt-controls button:focus-visible,.pt-model-actions button:focus-visible { outline:3px solid #d4a044; outline-offset:2px; }
+.pt-notes-panel { position:absolute; inset:0; z-index:12; background:#fcfaff; overflow:auto; padding:18px; }
+.pt-device-panel { position:absolute; inset:0; z-index:12; background:#fcfaff; overflow:auto; padding:14px; box-sizing:border-box; }
+.pt-device-grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:7px; }
+.pt-device-grid button { display:flex; align-items:center; gap:7px; min-height:60px; padding:7px; border:1px solid #d9cae7; border-radius:10px; background:white; color:#58426c; font:600 13px/1.3 'Segoe UI',sans-serif; cursor:pointer; }
+.pt-device-grid button svg { width:37px; height:37px; flex-shrink:0; }
+.pt-device-grid button[aria-pressed=true] { background:#fff0cc; border-color:#c49a48; }
+.pt-device-detail { font:500 15px/1.5 'Segoe UI',sans-serif; color:#5b4570; margin:10px 0 0; }
+.pt-notes-header { display:flex; align-items:center; justify-content:space-between; gap:12px; }
+.pt-notes-header h3 { font-size:18px; }
+.pt-notes-content { font:400 calc(17px * var(--fs,1))/1.55 'Segoe UI',sans-serif; overflow-wrap:anywhere; }
+.pt-notes-content h4 { font-size:19px; color:#684582; }
+.pt-practice-input { flex:1 0 90%; font:15px 'Segoe UI',sans-serif; border:1px solid #d8c7e5; border-radius:7px; padding:7px; max-height:50px; resize:vertical; }
+.pt-model-flame { transition:opacity .45s,transform .45s; transform-origin:center; }
+.pt-model-flame.out { opacity:0; transform:scale(.5); }
+.pt-pin { transition:transform .4s; }.pt-pin.pulled { transform:translateX(-35px); }
+.pt-handle { transition:transform .25s; }.pt-handle.pressed { transform:translateY(7px); }
+.pt-nozzle.sweeping { transform-origin:343px 77px; animation:pt-sweep 1.2s ease-in-out; }
+.pt-worn { animation:pt-place .4s ease-out; }
+@keyframes pt-place { from { opacity:0; transform:translateY(-8px); } to { opacity:1; transform:none; } }
+@keyframes pt-sweep { 25% { transform:rotate(-6deg); } 75% { transform:rotate(6deg); } }
+@media(prefers-reduced-motion:reduce) { .pt-lesson,.pt-lesson * { animation:none!important; transition:none!important; } }
+
+.pt-nozzle.aimed { transform-origin:343px 77px; transform:rotate(-8deg); transition:transform .4s; }
+
+.pt-lesson>.sn-interactive { top:78px; bottom:82px; left:24px; right:24px; border:1px solid #d9cae7; border-radius:18px; padding:14px 20px; }
+.pt-lesson>.sn-interactive .sn-practice-tabs { margin:8px 0; }
+.pt-lesson>.sn-interactive .sn-practice-feedback { margin:8px 0; }
+
+.pt-explanation.pt-compact { font-size:calc(16px * var(--fs,1)); line-height:1.45; }.pt-explanation ul { padding-inline-start:20px; }.pt-explanation li { margin:4px 0; }
+
+.pt-training { align-self:center; color:#816b89; font:500 12px/1.4 "Segoe UI",sans-serif; }.pt-explanation .wk-q { display:block; margin:0; padding:0; background:none; border:0; box-shadow:none; font:inherit; }.pt-explanation .wk-q span { font:inherit; }

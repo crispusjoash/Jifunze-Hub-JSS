@@ -193,12 +193,20 @@ def render(bd, path_prefix):
 
 # ================================================================ pictures of every step for the revision notes
 def _save(im, path):
-    import time
-    for k in range(6):      # Windows sometimes refuses a write while another process scans the folder
-        try: im.save(path, optimize=True); return
-        except OSError:
-            if k == 5: raise
-            time.sleep(0.5)
+    import time, tempfile
+    # A browser, previewer or scanner can hold an existing PNG open on Windows.
+    # Encode beside it first: failed replacement must not truncate a good asset.
+    descriptor, temporary = tempfile.mkstemp(prefix='.jss-frame-', suffix='.png', dir=os.path.dirname(path))
+    os.close(descriptor)
+    try:
+        im.save(temporary,format='PNG',optimize=True)
+        for attempt in range(20):
+            try: os.replace(temporary,path); return
+            except OSError:
+                if attempt==19: raise
+                time.sleep(.5)
+    finally:
+        if os.path.exists(temporary):os.unlink(temporary)
 
 def clean_end(bd):
     """the finished picture leaves out an instrument still shown in use (toolsreg pictures pass a box and keep theirs)"""
@@ -213,36 +221,58 @@ def frames(bd, prefix, outdir, maxw=1000, box=None):
     ops_all = []; per = []
     for b in bd['beats']:
         if b.get('clear'): ops_all = []
-        keep = [o for o in b['ops'] if not (_bounds(o) and max(p[1] for p in _bounds(o)) < 104 and o['o'] in ('w', 'ln'))]
+        # Remove only the standard board heading, not mathematical labels near the top.
+        keep = [o for o in b['ops'] if not (
+            (o['o'] == 'w' and o.get('x') == 60 and o.get('y') == 74 and o.get('s') == 54) or
+            (o['o'] == 'ln' and o.get('a') == [58, 94] and o.get('b', [0, 0])[1] == 98))]
         ops_all = ops_all + [o for o in keep if not o.get('tmp')]
         per.append(list(ops_all) + [o for o in keep if o.get('tmp')])
     if not box and clean_end(bd): per[-1] = list(ops_all)
-    geo = [p for o in per[-1] if o['o'] != 'w' for p in _bounds(o)] or [p for o in per[-1] for p in _bounds(o)]
-    gx0, gx1, gy0, gy1 = min(p[0] for p in geo), max(p[0] for p in geo), min(p[1] for p in geo), max(p[1] for p in geo)
-    near = lambda o: all(gx0 - 130 <= q[0] <= gx1 + 130 and gy0 - 90 <= q[1] <= gy1 + 90 for q in _bounds(o))
-    pts = [p for o in per[-1] if (o['o'] != 'w' or near(o)) for p in _bounds(o)]; pad = 28
-    if not box:
-        box = [max(0, min(p[0] for p in pts) - pad), max(0, min(p[1] for p in pts) - pad), min(1280, max(p[0] for p in pts) + pad), min(640, max(p[1] for p in pts) + pad)]
-        # grow the box until nothing drawn in any frame crosses its edge (text far from the drawing stays out; text the box cuts through is taken in whole)
-        mf = __import__('mathfmt'); dr0 = ImageDraw.Draw(Image.new('RGB', (8, 8)))
-        def tb(o):
-            if o['o'] != 'w': return _bounds(o)
-            sz = max(o.get('s', 42), 30); tw = mf.text_width(dr0, mf.to_text(o['t']), f(sz * 0.95)); x = o['x'] - (tw / 2 if o.get('k') == 'center' else 0)
-            return [(x, o['y'] - sz * 0.8), (x + tw, o['y'] + sz * 0.35)]
-        seen = {id(o): o for ops in per for o in ops}; grow = True
-        while grow:
-            grow = False
-            for o in seen.values():
-                bb = tb(o)
-                if not bb: continue
-                x0, y0, x1, y1 = min(p[0] for p in bb), min(p[1] for p in bb), max(p[0] for p in bb), max(p[1] for p in bb)
-                if x1 < box[0] or x0 > box[2] or y1 < box[1] or y0 > box[3]: continue
-                nb = [max(0, min(box[0], x0 - 12)), max(0, min(box[1], y0 - 12)), min(1280, max(box[2], x1 + 12)), min(640, max(box[3], y1 + 12))]
-                if nb != box: box = nb; grow = True
+    # Use all frames, including detached numerator/denominator labels. A crop
+    # based only on the final geometry silently discards earlier text.
+    mf = __import__('mathfmt'); dr0 = ImageDraw.Draw(Image.new('RGB', (8, 8)))
+    def tb(o):
+        if o['o'] != 'w':
+            points = _bounds(o)
+            pad = max(8, o.get('r', 0) * .4 if o['o'] == 'dt' else 8)
+            return [(x + dx, y + dy) for x, y in points for dx, dy in [(-pad, -pad), (pad, pad)]]
+        sz = o.get('s',42) if o.get('layoutExact') else max(o.get('s', 42), 30); font = f(sz * .95); text = mf.to_text(o['t'])
+        x = o['x'] - (mf.text_width(dr0, text, font) / 2 if o.get('k') == 'center' else 0)
+        y = o['y'] - sz * .8; points = []
+        small = font.font_variant(size=max(8, int(font.size * .62)))
+        for run, up in mf._runs(text):
+            runfont = small if up else font
+            left, top, right, bottom = dr0.textbbox((x, y), run, font=runfont, anchor='la')
+            points.extend([(left, top), (right, bottom)])
+            x += dr0.textlength(run, font=runfont)
+        return points
+    seen = {id(o): o for ops in per for o in ops}
+    if box is None:
+        pts = [p for o in seen.values() for p in tb(o)] or [(0, 0), (100, 100)]
+        box = [math.floor(min(p[0] for p in pts) - 28), math.floor(min(p[1] for p in pts) - 28),
+               math.ceil(max(p[0] for p in pts) + 28), math.ceil(max(p[1] for p in pts) + 28)]
+    else:
+        box = list(box)
+        # An explicit viewport may omit remote annotations, but must include
+        # the whole of any label it intersects.
+        for o in seen.values():
+            pts = tb(o)
+            if not pts: continue
+            x0, y0 = min(p[0] for p in pts), min(p[1] for p in pts)
+            x1, y1 = max(p[0] for p in pts), max(p[1] for p in pts)
+            if x1 >= box[0] and x0 <= box[2] and y1 >= box[1] and y0 <= box[3]:
+                box = [min(box[0], math.floor(x0 - 28)), min(box[1], math.floor(y0 - 28)),
+                       max(box[2], math.ceil(x1 + 28)), max(box[3], math.ceil(y1 + 28))]
+    # Render directly into the crop canvas, so labels beyond the old fixed
+    # 1280 x 640 board are preserved rather than clipped before cropping.
+    from copy import deepcopy
+    origin = box[:2]
+    size = (int(box[2] - box[0]), int(box[3] - box[1]))
     out = []
     for i, ops in enumerate(per):
-        im = Image.new('RGB', (1280, 640), (255, 255, 255)); dr = ImageDraw.Draw(im)
-        for o in ops:
+        im = Image.new('RGB', size, (255, 255, 255)); dr = ImageDraw.Draw(im)
+        for original in ops:
+            o = deepcopy(original); _shift(o, -origin[0], -origin[1])
             c = cols.get(o.get('c'), (25, 25, 25)); k = o['o']; w = max(5, int(round((o.get('width') or 3) * 1.9)))
             if k in ('ln', 'ar'): dr.line([tuple(o['a']), tuple(o['b'])], fill=c, width=w)
             elif k == 'ci': dr.ellipse([o['x'] - o['r'], o['y'] - o['r'], o['x'] + o['r'], o['y'] + o['r']], outline=c, width=w)
@@ -254,9 +284,9 @@ def frames(bd, prefix, outdir, maxw=1000, box=None):
                 pp = [tuple(q) for q in o['pts']]; dr.line(pp + ([pp[0]] if o.get('close', True) else []), fill=c, width=w)
             elif k == 'bx': dr.rectangle([o['x'], o['y'], o['x'] + o['w'], o['y'] + o['h']], outline=c, width=w)
             elif k == 'w':
-                t = __import__('mathfmt').to_text(o['t']); sz = max(o.get('s', 42), 30); fnt = f(sz * 0.95); tw = __import__('mathfmt').text_width(dr, t, fnt)
+                t = __import__('mathfmt').to_text(o['t']); sz = o.get('s',42) if o.get('layoutExact') else max(o.get('s', 42), 30); fnt = f(sz * 0.95); tw = __import__('mathfmt').text_width(dr, t, fnt)
                 __import__('mathfmt').draw_text(dr, (o['x'] - (tw / 2 if o.get('k') == 'center' else 0), o['y'] - sz * 0.8), t, fnt, c)
-        im = im.crop(tuple(int(v) for v in box)); sc = min(1.6, maxw / im.width); im = im.resize((int(im.width * sc), int(im.height * sc)), Image.LANCZOS)
+        sc = min(1.6, maxw / im.width); im = im.resize((int(im.width * sc), int(im.height * sc)), Image.LANCZOS)
         name = '%s_%d' % (prefix, i); _save(im, os.path.join(outdir, name + '.png'))
         say = bd['beats'][i]['say']; short = say.split('. ')[0][:60].rstrip('.') ; out.append((name, short, say))
     return out

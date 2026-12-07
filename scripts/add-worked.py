@@ -25,16 +25,16 @@ def sw_fix(o):
     if isinstance(o, dict): return {k: sw_fix(v) for k, v in o.items()}
     if isinstance(o, list): return [sw_fix(v) for v in o]
     if isinstance(o, str):
-        o = re.sub(r'^Now let us solve problems\. Here are (\d+) worked problems about this topic\..*$', r'Sasa tutatatua mifano. Hapa kuna mifano  ya mada hii. Tunaanza na rahisi kisha magumu zaidi. Kila hatua imeandikwa ubaoni.', o)
+        o = re.sub(r'^Now let us solve problems\. Here are (\d+) worked problems about this topic\..*$', r'Sasa tutatatua mifano. Hapa kuna mifano \g<1> ya mada hii. Tunaanza na rahisi kisha magumu zaidi. Kila hatua imeandikwa ubaoni.', o)
         o = o.replace('Now let us solve problems', 'Sasa tutatatua mifano')
-        o = re.sub(r'^(\d+) worked problems$', r'Mifano ', o).replace('easy first, trickier later', 'rahisi kwanza, magumu baadaye').replace('every step is shown', 'kila hatua inaonyeshwa')
-        o = re.sub(r'^Worked example (\d+) of (\d+)$', r'Mfano ', o)
-        o = re.sub(r'^Worked example (\d+)\.', r'Mfano .', o)
-        o = re.sub(r'^Example (\d+): step (\d+) of (\d+)$', r'Mfano : hatua ya ', o)
-        o = re.sub(r'^Example (\d+): answer$', r'Mfano : jibu', o)
-        o = re.sub(r'^Step (\d+)\.', r'Hatua ya .', o)
+        o = re.sub(r'^(\d+) worked problems$', r'Mifano \g<1>', o).replace('easy first, trickier later', 'rahisi kwanza, magumu baadaye').replace('every step is shown', 'kila hatua inaonyeshwa')
+        o = re.sub(r'^Worked example (\d+) of (\d+)$', r'Mfano \g<1>', o)
+        o = re.sub(r'^Worked example (\d+)\.', r'Mfano \g<1>.', o)
+        o = re.sub(r'^Example (\d+): step (\d+) of (\d+)$', r'Mfano \g<1>: hatua ya \g<2>', o)
+        o = re.sub(r'^Example (\d+): answer$', r'Mfano \g<1>: jibu', o)
+        o = re.sub(r'^Step (\d+)\.', r'Hatua ya \g<1>.', o)
         o = o.replace('So the answer is:', 'Basi jibu ni:').replace(': worked examples', ': mifano iliyotatuliwa')
-        o = re.sub(r'^Answer: ', 'Jibu: ', o); o = re.sub(r'^<b>Example (\d+)\.</b>', r'<b>Mfano .</b>', o)
+        o = re.sub(r'^Answer: ', 'Jibu: ', o); o = re.sub(r'^<b>Example (\d+)\.</b>', r'<b>Mfano \g<1>.</b>', o)
         o = o.replace('<b>Answer:</b>', '<b>Jibu:</b>')
         return 'Mifano iliyotatuliwa' if o == 'Worked examples' else o
     return o
@@ -107,7 +107,7 @@ print(done, 'topics now have worked examples')
 # Every other topic of the non-maths subjects gets model answers built from its own revision notes: the exam-style question with its model answer, and
 # the question headings of the revision notes with their points as the steps.  (Marked 'auto' so they are rebuilt, never doubled.)
 CLEAN = lambda t: re.sub(r'\s+', ' ', re.sub(r'<[^>]+>', '', t).replace('&nbsp;', ' ')).strip()
-def trim(t, n): return t if len(t) <= n else t[:n - 1].rsplit(' ', 1)[0].rstrip(',;:') + '...'
+def trim(t, n): return t  # Preserve complete model answers; the board layout wraps them.
 def sentences(a): return [x.strip() for x in re.split(r'(?<=[.;!?])\s+', a) if x.strip()]
 def auto_examples(rv, sw):
     ex = []; keyw = 'Wazo kuu: ' if sw else 'Key idea: '

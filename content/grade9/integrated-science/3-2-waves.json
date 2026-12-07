@@ -5460,61 +5460,16 @@
                       "width": 4
                     },
                     {
-                      "o": "w",
-                      "t": "PASSIVE",
-                      "x": 330,
-                      "y": 200,
-                      "s": 50,
-                      "c": "yellow",
-                      "k": "center"
-                    },
-                    {
-                      "o": "w",
-                      "t": "records natural waves",
-                      "x": 330,
-                      "y": 280,
-                      "s": 34,
-                      "c": "blue",
-                      "k": "center"
-                    },
-                    {
-                      "o": "w",
-                      "t": "e.g. sunlight, a satellite camera",
-                      "x": 330,
-                      "y": 350,
-                      "s": 34,
-                      "c": "green",
-                      "k": "center"
-                    },
-                    {
-                      "o": "w",
-                      "t": "ACTIVE",
-                      "x": 950,
-                      "y": 200,
-                      "s": 50,
-                      "c": "yellow",
-                      "k": "center"
-                    },
-                    {
-                      "o": "w",
-                      "t": "sends its own waves",
-                      "x": 950,
-                      "y": 280,
-                      "s": 34,
-                      "c": "orange",
-                      "k": "center"
-                    },
-                    {
-                      "o": "w",
-                      "t": "e.g. radar, echoes",
-                      "x": 950,
-                      "y": 350,
-                      "s": 34,
-                      "c": "green",
-                      "k": "center"
+                      "o": "im",
+                      "src": "g9_remote_sensing_waves",
+                      "x": 148,
+                      "y": 104,
+                      "w": 984,
+                      "h": 437
                     }
                   ],
-                  "clear": true
+                  "clear": true,
+                  "photo": true
                 },
                 {
                   "say": "Remote sensing is used to forecast the weather, map land and forests, find water and minerals, watch crops, and track floods and fires. Careers in remote sensing include meteorologists, surveyors, geographers and drone pilots.",
@@ -5596,13 +5551,6 @@
                   "w": 290
                 },
                 {
-                  "img": "x_boat",
-                  "label": "Boat on the waves",
-                  "x": 330,
-                  "y": 20,
-                  "w": 290
-                },
-                {
                   "img": "x_k_sun",
                   "label": "Sun",
                   "x": 175,
@@ -5618,7 +5566,23 @@
                   "t": "<h4>How it works</h4><ul class=\"pt\"><li>Different objects reflect, absorb and transmit waves of different wavelengths in different ways</li><li>A sensor records the waves that come back, and from them we can tell water from soil, forest from farmland, or hot from cold</li></ul>"
                 },
                 {
-                  "t": "<h4>Passive and active</h4><ul class=\"pt\"><li><b>Remote sensing</b> can be passive or active</li><li>Passive sensors record natural waves such as reflected sunlight</li><li>Active sensors send out their own waves and record the echoes, as radar does</li><li>Platforms include satellites, aircraft and drones</li></ul>"
+                  "t": "<h4>Passive and active</h4><ul class=\"pt\"><li><b>Remote sensing</b> can be passive or active</li><li>Passive sensors record natural waves such as reflected sunlight</li><li>Active sensors send out their own waves and record the echoes, as radar does</li><li>Platforms include satellites, aircraft and drones</li></ul>",
+                  "teaching": [
+                    {
+                      "kind": "boardfig",
+                      "caption": "Passive and active remote sensing",
+                      "ops": [
+                        {
+                          "o": "im",
+                          "src": "g9_remote_sensing_waves",
+                          "x": 90,
+                          "y": 56,
+                          "w": 1100,
+                          "h": 489
+                        }
+                      ]
+                    }
+                  ]
                 },
                 {
                   "t": "<h4>Uses and careers</h4><ul class=\"pt\"><li><b>Remote sensing</b> is used to forecast the weather, map land and forests, find water and minerals, watch crops, and track floods and fires</li><li>Careers in remote sensing include meteorologists, surveyors, geographers and drone pilots</li></ul>"
@@ -5713,6 +5677,17 @@
                         "It uses <b>electromagnetic waves</b>, which are reflected, absorbed or transmitted differently by different objects.",
                         "<b>Passive</b> sensors record natural waves; <b>active</b> sensors send their own (radar).",
                         "Platforms: <b>satellites, aircraft, drones</b>."
+                      ]
+                    },
+                    {
+                      "k": "fig",
+                      "big": true,
+                      "cap": "Passive and active remote sensing",
+                      "imgs": [
+                        {
+                          "img": "g9_remote_sensing_waves",
+                          "cap": "Passive sensors detect reflected sunlight. Active sensors send a pulse and detect the return."
+                        }
                       ]
                     },
                     {
